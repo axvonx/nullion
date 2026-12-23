@@ -1,4 +1,48 @@
 {
+ "Alioth": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Google Alioth",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Amdahl Multiple Domain Facility": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MDF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bao": [
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:hypervisor&sort=stars&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bao hypervisor, bao-project",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "Bao",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Barbervisor": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "Barbervisor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BitVisor": [
   {
    "source": "model memory",
@@ -15,6 +59,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Boxy": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "Boxy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Bromium Microvisor": [
   {
    "source": "model memory",
@@ -29,6 +81,14 @@
    "text": "CHARON",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "COQOS Hypervisor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OpenSynergy COQOS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CP/CMS": [
@@ -51,6 +111,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Cellular Disco": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CertiKOS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called mC2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CloudVisor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cooperative Linux": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
@@ -71,6 +155,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Diosix": [
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:hypervisor&sort=stars&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Disco": [
   {
    "source": "model memory",
@@ -79,12 +177,56 @@
    "when": "2026-12-21"
   }
  ],
+ "Dragonball": [
+  {
+   "source": "github:kata-containers/kata-containers docs/hypervisors.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Dragonball Sandbox, Kata Dragonball",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/kata-containers/kata-containers/docs/hypervisors.md",
+   "text": "Dragonball",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "EmbeddedXEN": [
   {
    "source": "https://en.wikipedia.org/wiki/EmbeddedXEN",
    "text": "EmbeddedXEN",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "GiantVM": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "GiantVM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "H3C CAS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called H3C CVK",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HOSS": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "HOSS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HP Integrity Virtual Machines": [
@@ -99,6 +241,36 @@
    "text": "HP Integrity Virtual Machines",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hedron": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cyberus Hedron",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "Hedron",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hitachi Virtage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Virtage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Huawei FusionCompute": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FusionCompute, FusionSphere",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hyper-V": [
@@ -131,6 +303,20 @@
    "text": "Microsoft Hyper-V Server 2016 [ 54 ]",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HyperBone": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "HyperBone",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HyperKit": [
@@ -139,6 +325,40 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "HyperPlatform": [
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:hypervisor&sort=stars&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "HyperPlatform",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hyperlight": [
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:kvm&sort=stars&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Microsoft Hyperlight",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IBM CP-40": [
@@ -169,6 +389,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Intel HAXM": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "Intel HAXM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "KQEMU": [
   {
    "source": "model memory",
@@ -177,12 +405,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Mac-on-Linux": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MOL, Mac on Linux",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MemoryRanger": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "MemoryRanger",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mentor Embedded Hypervisor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Siemens Embedded Hypervisor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Merge": [
   {
    "source": "https://en.wikipedia.org/wiki/Merge_%28software%29",
    "text": "Virtualisation software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MicroV": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "MicroV",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Microsoft Hyper-V Server": [
@@ -199,6 +459,50 @@
    "text": "Microsoft Virtual Server 2005 R2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MiniVisorPkg": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "MiniVisorPkg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Multiple Domain Facility": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amdahl MDF, MDF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NoirVisor": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "NoirVisor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OpenVMM": [
+  {
+   "source": "github:Wenzel/awesome-virtualization README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Microsoft OpenVMM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "OpenVMM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Oracle VM Server for SPARC": [
@@ -233,6 +537,20 @@
    "text": "Oracle VM Server for x86",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PHYP": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Hypervisor",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called POWER Hypervisor, pHyp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PR/SM": [
@@ -285,6 +603,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Propolis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Oxide Propolis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Proxmox VE": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
@@ -307,12 +633,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Qualcomm Hypervisor Execution Environment": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called QHEE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RTS Hypervisor": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
    "text": "RTS Hypervisor",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Ramooflax": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "ramooflax",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Red Hat Virtualization": [
@@ -351,12 +693,52 @@
    "when": "2026-12-07"
   }
  ],
+ "Salus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rivos Salus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Samsung RKP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Real-time Kernel Protection, uH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sangfor aSV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called aSV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SeKVM": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "SecVisor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SimpleSvm": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "SimpleSvm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SimpleVisor": [
@@ -387,6 +769,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Solo5": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called solo5-hvt, ukvm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "StratoVirt": [
+  {
+   "source": "github:kata-containers/kata-containers docs/hypervisors.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called openEuler StratoVirt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sun xVM": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
@@ -409,12 +813,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Terra": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Terra VMM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TrustVisor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "UTM": [
   {
    "source": "https://en.wikipedia.org/wiki/UTM_%28software%29",
    "text": "Virtual machine software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Uhyve": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Uhyve",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "uhyve",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "User Mode Linux": [
@@ -551,6 +985,22 @@
    "when": "2026-12-22"
   }
  ],
+ "VOSYSmonitor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VOSYS monitor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Veertu Desktop": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Anka, Veertu",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Virtual PC 7 for Mac": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
@@ -575,6 +1025,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Vitriol": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Blue_Pill_(software)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VivienneVMM": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "VivienneVMM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VxWorks Hypervisor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VxWorks MILS Platform": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
@@ -589,6 +1069,30 @@
    "text": "Discontinued Linux software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Virtualization software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Win4Lin",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Win4Lin Pro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Wind River Hypervisor": [
@@ -613,12 +1117,174 @@
    "when": "2026-12-06"
   }
  ],
+ "XMHF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called eXtensible Modular Hypervisor Framework, eXtensible and Modular Hypervisor Framework, uberXMHF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "XenClient": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Virtualization_software",
    "text": "XenClient",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "applepie": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "applepie",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gbhv": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "gbhv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "go-microvm": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "go-microvm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hvisor": [
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:hypervisor&sort=stars&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called syswonder hvisor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "hvpp": [
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:hypervisor&sort=stars&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "hvpp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "illusion-rs": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "illusion-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kHypervisor": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "kHypervisor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kvmtool": [
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:microvm&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Native Linux KVM tool, lkvm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "libkrun": [
+  {
+   "source": "github:Wenzel/awesome-virtualization README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://api.github.com/search/repositories?q=topic:microvm&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called krun",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "libkrun",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mythril": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "mythril",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "napoca": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "napoca",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "orange_slice": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "orange_slice",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rustyvisor": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "rustyvisor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "vbh": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "vbh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "vkernel": [
@@ -639,6 +1305,14 @@
    "text": "Vkernel",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "zpp_hypervisor": [
+  {
+   "source": "https://github.com/Wenzel/awesome-virtualization/README.md",
+   "text": "zpp_hypervisor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

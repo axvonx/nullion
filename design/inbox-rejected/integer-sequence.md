@@ -1106,3 +1106,138 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Cunningham chain (suggested: race) — Finite prime chains, a structure, not one integer sequence.
 - Sign sequence (suggested: heisenbug) — Generic term for any ±1 sequence; no defining rule
 - Square-difference-free set (suggested: race) — Studied as sets with a property, not a named enumerated sequence
+
+## 2026-12-22
+
+- 3x + 1 semigroup (suggested: race) — A semigroup, not a sequence of integers.
+- A001262 (suggested: heisenbug) — Bare A-number with no common name.
+- A001913 (suggested: heisenbug) — Bare A-number, not a name.
+- A002267 (suggested: heisenbug) — Bare A-number, not a name.
+- A002476 (suggested: heisenbug) — Bare A-number, not a name.
+- A003627 (suggested: heisenbug) — Bare A-number, not a name.
+- A004022 (suggested: heisenbug) — Bare A-number, not a name.
+- A004023 (suggested: heisenbug) — Bare A-number, not a name.
+- A005109 (suggested: heisenbug) — Bare A-number, not a name.
+- A005478 (suggested: heisenbug) — Bare A-number, not a name.
+- A005479 (suggested: heisenbug) — Bare A-number, not a name.
+- A006378 (suggested: heisenbug) — Bare A-number, not a name.
+- A006450 (suggested: race) — Bare A-number, not a name.
+- A006512 (suggested: leak) — Bare A-number, not a name.
+- A006562 (suggested: race) — Bare A-number, not a name.
+- A006567 (suggested: leak) — Bare A-number, not a name.
+- A007459 (suggested: heisenbug) — Bare A-number, not a name.
+- A007505 (suggested: heisenbug) — Bare A-number, not a name.
+- A007510 (suggested: heisenbug) — Bare A-number, not a name.
+- A007519 (suggested: heisenbug) — Bare A-number, not a name.
+- A007520 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A007521 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A007522 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A007528 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A007529 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A007530 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A007540 (suggested: race) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A007703 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A014127 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A018239 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A019434 (suggested: npe) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A020994 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A024770 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A024785 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A028388 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A030430 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A030431 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A030432 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A030433 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A031157 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A035497 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A037896 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A038134 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A039687 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A040017 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A040117 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A042978 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A045616 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A046066 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A046117 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A046132 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A047713 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A049575 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A050249 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A050918 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A050920 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A051131 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A051254 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A055550 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A055551 (suggested: heisenbug) — Bare OEIS A-number, not a name; scope excludes A-number-only entries
+- A055552 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A055553 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A055578 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A057705 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A063980 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A065091 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A068228 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A068229 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A068231 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A068652 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A069151 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A071062 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A074788 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A076481 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A077586 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A077798 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A080076 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A086122 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A086383 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A088165 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A090258 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A090968 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A092101 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A094133 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A098414 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A098415 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A105440 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A109611 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A111027 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A119535 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A120337 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A122094 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A123692 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A123693 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A128667 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A128668 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A128669 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A134996 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A136720 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A136721 (suggested: heisenbug) — Bare OEIS A-number, not a player-typable sequence name
+- A165210 (suggested: heisenbug) — Bare OEIS A-number, unnamed entry.
+- A165255 (suggested: heisenbug) — Bare OEIS A-number, unnamed entry.
+- A198245 (suggested: heisenbug) — Bare OEIS A-number, unnamed entry.
+- A212557 (suggested: heisenbug) — Bare OEIS A-number, unnamed entry.
+- A212583 (suggested: heisenbug) — Bare OEIS A-number, unnamed entry.
+- A234810 (suggested: heisenbug) — Bare OEIS A-number, unnamed entry.
+- A242741 (suggested: heisenbug) — Bare OEIS A-number, unnamed entry.
+- A242982 (suggested: heisenbug) — Bare OEIS A-number, unnamed entry.
+- A244260 (suggested: heisenbug) — Bare OEIS A-number, unnamed entry.
+- A298951 (suggested: heisenbug) — Bare OEIS A-number, unnamed entry.
+- Arithmetic billiards (suggested: heisenbug) — A dynamical process, not a named integer sequence.
+- Arithmetic progression (suggested: off-by-one) — Generic progression, not a specific named one.
+- Binomial coefficient (suggested: off-by-one) — Coefficient function/triangle, not a named sequence.
+- Crank of a partition (suggested: heisenbug) — A partition statistic, not a sequence.
+- Delicate (suggested: race) — Fragment of 'delicate prime'; bare word is ambiguous.
+- Digit sum (suggested: npe) — A function, not a named sequence.
+- Digital root (suggested: leak) — A function, not a named sequence.
+- Eventually stable polynomial (suggested: heisenbug) — Polynomial concept, not an integer sequence.
+- Hooley's delta function (suggested: heisenbug) — A function, not a named sequence.
+- Illegal prime (suggested: heisenbug) — Defined by content, not a rule-based sequence.
+- Industrial-grade prime (suggested: heisenbug) — Probabilistic-test notion, not a definite ordered list of integers.
+- Lucas chain (suggested: race) — Lucas chain is an addition-chain method, not an integer sequence.
+- Mills (suggested: heisenbug) — Mills is a constant/disambiguation; Mills primes would be the sequence.
+- Pillai (suggested: race) — Bare 'Pillai' is a disambiguation; incomplete name.
+- Probable prime (suggested: race) — General concept; base-dependent, so not one definite named sequence.
+- Quadruplet (suggested: race) — Quadruplet is a generic word, not a sequence.
+- Singly and doubly even (suggested: race) — Singly and doubly even are parity classes, not a named sequence.
+- Sloane counts (suggested: heisenbug) — Sloane counts is a table of counts, not a sequence.
+- Super (suggested: leak) — Bare 'Super' is a fragment, not a sequence name.
+- Wieferich pairs | Wieferich pair (suggested: heisenbug) — Its members are pairs of primes, not a sequence of integers.
+- Wolstenholme (suggested: heisenbug) — Bare surname fragment, ambiguous between Wolstenholme primes and numbers.
+- class number (suggested: race) — Class number is a number-theoretic invariant, not a sequence.

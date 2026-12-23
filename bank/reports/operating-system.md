@@ -115,6 +115,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/operating-system.md: 0.
 - Left for you in the Inbox: 35 (19 unsure, 3 proposed aliases, 13 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 21:43 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): ZeppOS, HermitCore, OP-TEE, ErlangOnXen, RSX-11S.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/operating-system.md: 0.
+- Left for you in the Inbox: 32 (16 unsure, 3 proposed aliases, 13 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Pipeline report
 
 Generated 2026-12-22 19:25 UTC by scripts/bank/pipeline.py (stages built by pipeline none). Status stays `approved`: approval is the owner's call.

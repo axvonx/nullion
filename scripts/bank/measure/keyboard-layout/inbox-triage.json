@@ -1,4 +1,89 @@
 {
+ "101/102 key layout": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Describes physical key count, not a named arrangement."
+  }
+ ],
+ "ABC Extended": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "ABC Extended is a real macOS layout, named as such."
+  }
+ ],
+ "AFNOR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "AFNOR is a French standard keyboard layout."
+  }
+ ],
+ "APL keyboard": [
+  {
+   "first_why": "APL keyboard layout is real but naming is generic; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "APL keyboard layout is a real named historical layout"
+  }
+ ],
+ "APTv3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "APTv3 is a real alternative layout listed on cyanophage."
+  }
+ ],
+ "ARTS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "ARTS is an alternative layout listed on Monkeytype."
+  }
+ ],
+ "ASETNIOP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "ASETNIOP is a real chorded layout for typing on tablets."
+  }
+ ],
+ "ATOMIK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "ATOMIK is a real optimized alternative layout."
+  }
+ ],
+ "AZERTY (AFNOR)": [
+  {
+   "of": "AZERTY",
+   "outcome": "aliased to AZERTY",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "AFNOR AZERTY is a French standard variant of AZERTY."
+  }
+ ],
  "AdNW": [
   {
    "outcome": "accepted",
@@ -26,6 +111,51 @@
    "why": "Afrikaans (South African) QWERTY variant"
   }
  ],
+ "Ahnmatae": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Ahnmatae is a real Korean ergonomic Hangul layout."
+  }
+ ],
+ "Anymak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Anymak is a real alternative layout family."
+  }
+ ],
+ "Arabic (Mac)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:57 UTC",
+   "why": ""
+  }
+ ],
+ "Arabic 101": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Arabic 101 is a real standard Arabic layout."
+  }
+ ],
+ "Arabic 102": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Arabic 102 is a standard Arabic layout."
+  }
+ ],
  "Arabic Intellark": [
   {
    "outcome": "accepted",
@@ -35,6 +165,24 @@
    "why": "Named Arabic Latin-script layout listed on Wikipedia."
   }
  ],
+ "Ardux": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Ardux is a real alternative layout."
+  }
+ ],
+ "Arensito": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Arensito is a real alternative layout."
+  }
+ ],
  "Armenian": [
   {
    "outcome": "accepted",
@@ -42,6 +190,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Armenian layout, listed on both Wikipedia pages"
+  }
+ ],
+ "Armenian Dvorak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Armenian Dvorak-inspired layout is a named layout."
+  }
+ ],
+ "Armenian HM QWERTY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Armenian HM QWERTY is a real Armenian layout."
   }
  ],
  "Assamese": [
@@ -60,6 +226,91 @@
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
    "why": "Asset is a real alternative layout (Colemak-like, 2006) by Pavel Serebrennikov."
+  }
+ ],
+ "Asuka layout": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Asuka is a real Japanese kana layout."
+  }
+ ],
+ "Avro Easy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Avro Easy is a real Bengali layout."
+  }
+ ],
+ "BEAKL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "BEAKL is a real family of alternative layouts."
+  }
+ ],
+ "BEAKL 15": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "BEAKL 15 is a real alternative layout."
+  }
+ ],
+ "BEAKL 19": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "BEAKL 19 is a real alternative layout."
+  }
+ ],
+ "BEAKL 19 bis": [
+  {
+   "of": "BEAKL",
+   "outcome": "left: alias of 'BEAKL', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Variant of BEAKL family; unsure if BEAKL is its own answer."
+  }
+ ],
+ "BEAKL Zi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "BEAKL Zi is a real alternative layout in the BEAKL family."
+  }
+ ],
+ "Baybayin": [
+  {
+   "first_why": "Baybayin is a script; keyboard layout name uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Script name, not a layout's own name"
+  }
+ ],
+ "Belarusian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Belarusian keyboard layout is a national layout."
   }
  ],
  "Belgian": [
@@ -90,6 +341,54 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Windows Belgian French layout, distinct from Belgian (Period)/(Comma)"
+  }
+ ],
+ "Bijoy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Bijoy is a real, widely used Bengali layout."
+  }
+ ],
+ "Bone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Bone is a real Neo-derived alternative layout."
+  }
+ ],
+ "Bopomofo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Bopomofo keyboard layout is a real script layout."
+  }
+ ],
+ "Brahmi": [
+  {
+   "first_why": "Brahmi is a script; keyboard layout name uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Script name, not a layout's own name"
+  }
+ ],
+ "Brasileiro Nativo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Brasileiro Nativo is a real alternative layout."
   }
  ],
  "British English": [
@@ -134,6 +433,64 @@
    "why": "Bulgarian BDS is the real Bulgarian standard layout."
   }
  ],
+ "Bulgarian phonetic (traditional)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:57 UTC",
+   "why": ""
+  }
+ ],
+ "Burmese (Myanmar)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:57 UTC",
+   "why": ""
+  }
+ ],
+ "BÉPO (AFNOR)": [
+  {
+   "of": "BÉPO",
+   "outcome": "aliased to BÉPO",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "AFNOR-standardised BÉPO variant."
+  }
+ ],
+ "CTGAP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Real alternative layout CTGAP"
+  }
+ ],
+ "Canadian Aboriginal syllabics": [
+  {
+   "first_why": "A script name; layout is generic for syllabics keyboards.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Script name, not a layout's own name"
+  }
+ ],
+ "Canaria": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Canaria is a real alternative layout."
+  }
+ ],
  "Canary": [
   {
    "outcome": "accepted",
@@ -141,6 +498,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
    "why": "Canary is a real alternative layout (Colemak-style, by Canary project)."
+  }
+ ],
+ "Capewell-Dvorak": [
+  {
+   "of": "Dvorak",
+   "outcome": "aliased to Dvorak",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Capewell-Dvorak is a Dvorak variant but arguably its own layout."
   }
  ],
  "Catalan": [
@@ -185,6 +552,86 @@
    "why": "Windows Cherokee Nation layout, distinct from Cherokee Phonetic"
   }
  ],
+ "Chinese National Standard": [
+  {
+   "first_why": "Chinese National Standard keyboard (Zhuyin) layout; name is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Name of a standards series, not a layout name"
+  }
+ ],
+ "Colemak-DH ISO": [
+  {
+   "of": "Colemak-DH",
+   "outcome": "aliased to Colemak-DH",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "ISO key-shape version of Colemak-DH"
+  }
+ ],
+ "Colemak-DH ISO Wide": [
+  {
+   "of": "Colemak-DH",
+   "outcome": "aliased to Colemak-DH",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Wide form-factor variant of Colemak-DH"
+  }
+ ],
+ "Colemak-DH Matrix": [
+  {
+   "of": "Colemak-DH",
+   "outcome": "aliased to Colemak-DH",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Matrix-stagger variant of Colemak-DH"
+  }
+ ],
+ "Colemak-DH Wide": [
+  {
+   "of": "Colemak-DH",
+   "outcome": "aliased to Colemak-DH",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Wide variant of Colemak-DH"
+  }
+ ],
+ "Colemak-DHk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Named Colemak-DH variant with its own name"
+  }
+ ],
+ "Colemak-DHk ISO": [
+  {
+   "of": "Colemak-DHk",
+   "outcome": "left: alias of 'Colemak-DHk', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "ISO shape version of Colemak-DHk"
+  }
+ ],
+ "Commodity": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Wikipedia namesake, not a keyboard layout"
+  }
+ ],
  "Czech": [
   {
    "outcome": "accepted",
@@ -192,6 +639,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Czech national layout"
+  }
+ ],
+ "DSTHK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Real alternative layout DSTHK"
+  }
+ ],
+ "Dachen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Dachen (Daqian) is the standard Zhuyin layout."
   }
  ],
  "Danish": [
@@ -203,6 +668,64 @@
    "why": "Danish national layout"
   }
  ],
+ "Danish QWERTY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Named national QWERTY variant"
+  }
+ ],
+ "Dhorf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Real alternative layout Dhorf"
+  }
+ ],
+ "Diktor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Diktor is a real alternative layout."
+  }
+ ],
+ "Diktor VoronovMod": [
+  {
+   "of": "Diktor",
+   "outcome": "left: alias of 'Diktor', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "A modded variant of Diktor."
+  }
+ ],
+ "DreymaR's Big Bag of Keyboard Tricks": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "A collection of tricks and layouts, not a single layout."
+  }
+ ],
+ "Dusk": [
+  {
+   "first_why": "Possibly a niche layout; not verified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Niche alternative layout in Monkeytype's layout list"
+  }
+ ],
  "Dutch": [
   {
    "outcome": "accepted",
@@ -212,6 +735,43 @@
    "why": "Dutch national layout"
   }
  ],
+ "Dvorak French": [
+  {
+   "first_why": "French Dvorak variant; may be alias or separate",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Dvorak",
+   "outcome": "aliased to Dvorak",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "French adaptation of Dvorak"
+  }
+ ],
+ "Dwarf": [
+  {
+   "first_why": "Niche layout Dwarf; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Niche alternative layout in Monkeytype's layout list"
+  }
+ ],
+ "ES PEVM": [
+  {
+   "first_why": "ES PEVM is an obscure Soviet computer keyboard layout; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Soviet ES PEVM Cyrillic layout, named for its computer"
+  }
+ ],
  "ETAOI keyboard": [
   {
    "outcome": "accepted",
@@ -219,6 +779,76 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "ETAOI is a frequency-ordered key arrangement with its own Wikipedia article."
+  }
+ ],
+ "ETen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "ETen is a real Zhuyin layout."
+  }
+ ],
+ "Ekverto B": [
+  {
+   "first_why": "Esperanto layout variant; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Named Esperanto keyboard layout"
+  }
+ ],
+ "English": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Generic language name, not a layout."
+  }
+ ],
+ "Engram-es": [
+  {
+   "first_why": "Spanish adaptation of Engram; could be a variant alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Engram",
+   "outcome": "aliased to Engram",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Spanish variant of Engram"
+  }
+ ],
+ "Engrammer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Real alternative layout Engrammer"
+  }
+ ],
+ "Enthium": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Real alternative layout Enthium"
+  }
+ ],
+ "Ergopti": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Real French ergonomic layout Ergopti"
   }
  ],
  "Esperanto": [
@@ -264,6 +894,15 @@
    "why": "Colemak-DH with EurKEY symbol layers; a variant"
   }
  ],
+ "Fahller": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Fahller is a real alternative layout."
+  }
+ ],
  "Faroese": [
   {
    "outcome": "accepted",
@@ -282,6 +921,33 @@
    "why": "Finnish national layout"
   }
  ],
+ "Foalmak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Foalmak is a real Colemak-style layout."
+  }
+ ],
+ "Focal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Real alternative layout Focal"
+  }
+ ],
+ "GKOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "GKOS is a real chorded keyboard layout."
+  }
+ ],
  "Galician": [
   {
    "outcome": "accepted",
@@ -291,6 +957,45 @@
    "why": "Galician layout"
   }
  ],
+ "Gallaya Angle ANSI": [
+  {
+   "first_why": "Angle-mod variant of Gallaya with ANSI shape",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Gallaya",
+   "outcome": "left: alias of 'Gallaya', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Angle-mod ANSI variant of the Gallaya layout"
+  }
+ ],
+ "Gallaya Angle ISO": [
+  {
+   "first_why": "Angle-mod variant of Gallaya with ISO shape",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Gallaya",
+   "outcome": "left: alias of 'Gallaya', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Angle-mod ISO variant of the Gallaya layout"
+  }
+ ],
+ "Gallaya Matrix": [
+  {
+   "first_why": "Matrix variant of Gallaya",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Gallaya",
+   "outcome": "left: alias of 'Gallaya', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Matrix-board variant of the Gallaya layout"
+  }
+ ],
  "Gallium": [
   {
    "outcome": "left: the precision guard flagged it (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
@@ -298,6 +1003,132 @@
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
    "why": "Gallium is a real alternative layout from the Hands Down family."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Gallium is a real alternative layout listed on layout sites."
+  }
+ ],
+ "Gallium Angle": [
+  {
+   "first_why": "Angle-mod variant of Gallium",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Gallium",
+   "outcome": "left: alias of 'Gallium', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Angle-mod variant of the Gallium layout"
+  }
+ ],
+ "Gallium v2": [
+  {
+   "of": "Gallium",
+   "outcome": "left: alias of 'Gallium', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Version of Gallium layout"
+  }
+ ],
+ "Gallium-NL": [
+  {
+   "first_why": "Dutch variant of Gallium; may be alias of Gallium.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Gallium",
+   "outcome": "left: alias of 'Gallium', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Dutch variant of Gallium"
+  }
+ ],
+ "German Dvorak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Named German Dvorak adaptation"
+  }
+ ],
+ "Gin-Yieh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Gin-Yieh is a real Zhuyin layout."
+  }
+ ],
+ "Gold": [
+  {
+   "first_why": "Gold is a real alt layout but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Cannot confirm a layout named Gold; source lists it bare"
+  }
+ ],
+ "Gralmak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Gralmak is a real alternative layout."
+  }
+ ],
+ "GralmakS": [
+  {
+   "first_why": "GralmakS is a variant of Gralmak.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Gralmak",
+   "outcome": "left: alias of 'Gralmak', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Variant of Gralmak"
+  }
+ ],
+ "Grapheme": [
+  {
+   "first_why": "Grapheme may be a layout; Wikipedia hit is a namesake",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Linguistics term harvested from article text, not a layout name"
+  }
+ ],
+ "Graphite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Graphite is a real alternative layout."
+  }
+ ],
+ "Graphite Angle": [
+  {
+   "of": "Graphite",
+   "outcome": "left: alias of 'Graphite', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Angle mod of Graphite"
   }
  ],
  "Greek": [
@@ -351,6 +1182,24 @@
    "why": "Gujarati script layout"
   }
  ],
+ "Half-QWERTY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Half-QWERTY is a real one-handed layout."
+  }
+ ],
+ "Hall typewriter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Hall typewriter was a historical typewriter layout, in scope."
+  }
+ ],
  "Hands Down": [
   {
    "outcome": "accepted",
@@ -358,6 +1207,28 @@
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
    "why": "Hands Down is a real family of alternative layouts."
+  }
+ ],
+ "Handsdown Alt": [
+  {
+   "first_why": "Hands Down variant; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Hands Down",
+   "outcome": "aliased to Hands Down",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Variant of the Hands Down layout family"
+  }
+ ],
+ "Handsdown Neu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Real Hands Down Neu layout"
   }
  ],
  "Hausa": [
@@ -381,6 +1252,46 @@
    "why": "Hawaiian layout"
   }
  ],
+ "HiYou": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "HiYou is a real alternative layout."
+  }
+ ],
+ "Hindi InScript": [
+  {
+   "of": "InScript",
+   "outcome": "aliased to InScript",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Hindi InScript is the Devanagari InScript layout."
+  }
+ ],
+ "Hook": [
+  {
+   "first_why": "Hook is a Wikipedia term, likely a key shape or a layout feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Generic word from article text, not a layout"
+  }
+ ],
+ "Hsu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Hsu is a real Zhuyin layout."
+  }
+ ],
  "Hungarian": [
   {
    "outcome": "accepted",
@@ -390,6 +1301,34 @@
    "why": "Hungarian national layout"
   }
  ],
+ "HyperRoll": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "HyperRoll is a real alternative layout from Cyanophage's list."
+  }
+ ],
+ "ISRT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "ISRT is a real alternative layout."
+  }
+ ],
+ "ISRT_Angle": [
+  {
+   "of": "ISRT",
+   "outcome": "left: alias of 'ISRT', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Angle-mod variant of ISRT."
+  }
+ ],
  "Igbo": [
   {
    "outcome": "accepted",
@@ -397,6 +1336,39 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Igbo layout"
+  }
+ ],
+ "Ina": [
+  {
+   "first_why": "Ina may be a real alternative layout, but not well documented.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Named alternative layout shipped in Monkeytype layouts"
+  }
+ ],
+ "Inqwerted": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Inqwerted is a real QWERTY-variant layout."
+  }
+ ],
+ "Inuktitut": [
+  {
+   "first_why": "Language name; Inuktitut keyboard layout is not a distinct name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Language name, not a layout name"
   }
  ],
  "Irish": [
@@ -453,6 +1425,42 @@
    "why": "Kazakh layout"
   }
  ],
+ "Kong Byung Woo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Kong Byung Woo is a real Korean layout, named for designer."
+  }
+ ],
+ "Kordos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Kordos is a real alternative layout."
+  }
+ ],
+ "Korean (Dubeolsik)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:57 UTC",
+   "why": ""
+  }
+ ],
+ "Kuntem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Kuntem is a real alternative layout."
+  }
+ ],
  "Kyrgyz Cyrillic": [
   {
    "outcome": "accepted",
@@ -469,6 +1477,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:43 UTC",
    "why": "XKB identifier, excluded; not a layout name as people use it."
+  }
+ ],
+ "Latin American QWERTY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Latin American QWERTY is a named regional QWERTY variant."
+  }
+ ],
+ "LetterWise": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "LetterWise is a predictive text input method, not a layout."
   }
  ],
  "Lisu": [
@@ -511,6 +1537,29 @@
    "verdict": "alias",
    "when": "2026-12-22 05:35 UTC",
    "why": "IBM variant of the Lithuanian national layout"
+  },
+  {
+   "first_why": "IBM variant of Lithuanian; counted separately or not is unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Lithuanian",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "IBM variant of the Lithuanian national layout"
+  }
+ ],
+ "Livonian": [
+  {
+   "first_why": "Livonian keyboard layout exists but name is a language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Language name, not a layout name"
   }
  ],
  "Lule Sámi": [
@@ -543,6 +1592,25 @@
    "why": "MTGAP is a real alternative layout (Michael Capewell's MTGAP)."
   }
  ],
+ "MTGAP_ASRT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "MTGAP is a real alternative layout; ASRT variant listed in Monkeytype."
+  }
+ ],
+ "MTGAP_full": [
+  {
+   "of": "MTGAP",
+   "outcome": "aliased to MTGAP",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Variant of MTGAP layout."
+  }
+ ],
  "Macedonian": [
   {
    "outcome": "accepted",
@@ -552,6 +1620,30 @@
    "why": "Macedonian layout"
   }
  ],
+ "Magic Roll": [
+  {
+   "first_why": "Magic Roll is an alt layout with magic key; real but obscure naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Named alternative layout listed by Getreuer"
+  }
+ ],
+ "Magic Romak": [
+  {
+   "first_why": "Magic Romak is a Getreuer-listed Colemak variant with magic key; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Named magic-key alternative layout listed by Getreuer"
+  }
+ ],
  "Malayalam": [
   {
    "outcome": "accepted",
@@ -559,6 +1651,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Malayalam script layout"
+  }
+ ],
+ "Malt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Malt is a real alternative layout (Malt layout, Wikipedia)."
   }
  ],
  "Maltese": [
@@ -571,6 +1672,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Maltese national keyboard layout; language-named layouts are in scope"
+  }
+ ],
+ "Manoonchai (Thai)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:57 UTC",
+   "why": ""
   }
  ],
  "Marathi": [
@@ -595,6 +1705,64 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Meitei script keyboard layout, listed among layouts"
+  }
+ ],
+ "Metropolis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Metropolis is a real alternative layout."
+  }
+ ],
+ "Middlemak-NH": [
+  {
+   "of": "Middlemak",
+   "outcome": "left: alias of 'Middlemak', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Middlemak-NH is a variant of Middlemak."
+  }
+ ],
+ "Mine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Mine is a real alternative layout, listed on Monkeytype."
+  }
+ ],
+ "Minimak-12K": [
+  {
+   "of": "Minimak",
+   "outcome": "aliased to Minimak",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Minimak-12K is a variant of Minimak."
+  }
+ ],
+ "Minimak-4K": [
+  {
+   "of": "Minimak",
+   "outcome": "aliased to Minimak",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Minimak-4K is a variant of Minimak."
+  }
+ ],
+ "Minimak-8K": [
+  {
+   "of": "Minimak",
+   "outcome": "aliased to Minimak",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Minimak-8K is a variant of Minimak."
   }
  ],
  "Mongolian": [
@@ -633,6 +1801,15 @@
    "why": "Windows Māori layout, named by language"
   }
  ],
+ "Naginata-style": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Naginata-style is a real Japanese kana layout."
+  }
+ ],
  "Nepali": [
   {
    "first_why": "Language name only; Windows Nepali layout exists.",
@@ -643,6 +1820,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Windows Nepali Devanagari layout"
+  }
+ ],
+ "Nerps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Nerps is a real alternative layout."
   }
  ],
  "New Tai Lue": [
@@ -678,6 +1864,45 @@
    "why": "Named Japanese touch layout listed on Wikipedia's layout list."
   }
  ],
+ "Night Stic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Night Stic is a real alternative layout."
+  }
+ ],
+ "Nila": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Nila is a real alternative layout."
+  }
+ ],
+ "Niro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Niro is a real alternative layout."
+  }
+ ],
+ "Noctum": [
+  {
+   "first_why": "Noctum seems a niche alternative layout; poorly sourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Noctum is a known alternative layout; the Wikipedia article is a namesake"
+  }
+ ],
  "Nordic": [
   {
    "first_why": "Regional label only; not clearly a named layout.",
@@ -702,6 +1927,33 @@
    "why": "Northern Sámi keyboard layout, named by language"
   }
  ],
+ "Northstar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Northstar is a real alternative layout listed by Cyanophage."
+  }
+ ],
+ "Norwegian QWERTY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Norwegian QWERTY is a named regional QWERTY layout."
+  }
+ ],
+ "Noted": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Noted is a real alternative layout."
+  }
+ ],
  "OADG 109A (Japanese)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -715,6 +1967,82 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Gallium (Gallium is a chemical element; the Wikipedia article is a namesake. The keyboard layout is 'Gallium' by Sturdy-like community layouts, but I am not sure it exists.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:35 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:57 UTC",
+   "why": ""
+  }
+ ],
+ "OPTI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "OPTI is a real alternative layout."
+  }
+ ],
+ "ORNATE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "ORNATE is a real alternative layout in Monkeytype."
+  }
+ ],
+ "OXEY": [
+  {
+   "first_why": "OXEY layout name uncertain; listed as a tool/layout name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Oxey is a named alternative layout"
+  }
+ ],
+ "Onishi layout": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Onishi is a real Japanese kana layout."
+  }
+ ],
+ "Optimot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Optimot is a real Catalan layout."
+  }
+ ],
+ "Opy": [
+  {
+   "first_why": "Opy seems a niche alternative layout; limited info.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Named alternative layout shipped in Monkeytype layouts"
+  }
+ ],
+ "Oriya (InScript)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:57 UTC",
    "why": ""
   }
  ],
@@ -732,6 +2060,174 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:35 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:57 UTC",
+   "why": ""
+  }
+ ],
+ "PLATO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "PLATO keyboard layout is a historical layout listed on Wikipedia."
+  }
+ ],
+ "PRSTEN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "PRSTEN is a real alternative layout listed in Monkeytype."
+  }
+ ],
+ "Panini": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Panini is a real alternative layout, also on Wikipedia category."
+  }
+ ],
+ "Panini Wide": [
+  {
+   "of": "Panini",
+   "outcome": "left: alias of 'Panini', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Panini Wide is a wide variant of Panini."
+  }
+ ],
+ "Pashto": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Pashto keyboard layout is a script-specific layout."
+  }
+ ],
+ "Persian (Farsi)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:57 UTC",
+   "why": ""
+  }
+ ],
+ "Persian (Farsi) Colemak": [
+  {
+   "first_why": "Persian Colemak variant; could be its own layout or an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Colemak",
+   "outcome": "aliased to Colemak",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Persian adaptation of Colemak"
+  }
+ ],
+ "Persian Standard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Persian Standard is a real national standard layout."
+  }
+ ],
+ "Persian Standard Colemak": [
+  {
+   "first_why": "Persian Standard Colemak is a Colemak adaptation; its status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Colemak",
+   "outcome": "aliased to Colemak",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Persian standard adaptation of Colemak"
+  }
+ ],
+ "Persian keyboard layout": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Persian layout is a real national standard layout (ISIRI 9147)."
+  }
+ ],
+ "Phonetic": [
+  {
+   "first_why": "Phonetic is a generic layout type, not one named layout.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Generic layout type, not one named layout"
+  }
+ ],
+ "Phonetic keyboard layout": [
+  {
+   "first_why": "Generic category of layouts, not a single named layout.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Generic class of transliteration-based layouts, not a single layout"
+  }
+ ],
+ "Pine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Pine is a real alternative layout."
+  }
+ ],
+ "Pine v1": [
+  {
+   "of": "Pine",
+   "outcome": "left: alias of 'Pine', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Pine v1 is a version of Pine."
+  }
+ ],
+ "Pine v4": [
+  {
+   "of": "Pine",
+   "outcome": "left: alias of 'Pine', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Pine v4 is a version of Pine."
+  }
+ ],
+ "Plover steno layout": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Steno is a chorded system, not a named key arrangement; Plover is software."
   }
  ],
  "Polish Programmers": [
@@ -741,6 +2237,26 @@
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
    "why": "Polish Programmers is a real named layout, standard on Windows."
+  }
+ ],
+ "Portuguese (PT) QWERTY ANSI": [
+  {
+   "of": "Portuguese QWERTY",
+   "outcome": "left: alias of 'Portuguese QWERTY', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "ANSI variant of Portuguese QWERTY; key shape not counted separately."
+  }
+ ],
+ "Portuguese (PT) QWERTY ISO": [
+  {
+   "of": "Portuguese QWERTY",
+   "outcome": "left: alias of 'Portuguese QWERTY', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "ISO variant of Portuguese QWERTY; key shape not counted separately."
   }
  ],
  "Printing Telegraph": [
@@ -764,6 +2280,117 @@
    "why": "Probhat is a real Bengali layout."
   }
  ],
+ "Q-keyboard": [
+  {
+   "first_why": "Q-keyboard is unclear; possibly a QWERTY-like variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Unclear which layout Q-keyboard names"
+  }
+ ],
+ "QGMLWB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "QGMLWB is a real alternative layout."
+  }
+ ],
+ "QGMLWY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "QGMLWY is a real Carpalx alternative layout."
+  }
+ ],
+ "QWERTZ (German)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:57 UTC",
+   "why": ""
+  }
+ ],
+ "QWPR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "QWPR is a real alternative layout."
+  }
+ ],
+ "Qwerty-Lafayette": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Qwerty-Lafayette is a real French layout."
+  }
+ ],
+ "RSTHD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "RSTHD is a real alternative layout."
+  }
+ ],
+ "Recurva": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Recurva is a real alternative layout."
+  }
+ ],
+ "Redaktor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Redaktor is a real alternative layout."
+  }
+ ],
+ "Remington": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Remington is a real Hindi typewriter layout listed on Wikipedia."
+  }
+ ],
+ "Right-handed Dvorak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Right-handed Dvorak is a real named Dvorak variant."
+  }
+ ],
+ "Russian phonetic (YaWERTY)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:57 UTC",
+   "why": ""
+  }
+ ],
  "SS 1452 (Swedish)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -778,6 +2405,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:35 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:57 UTC",
+   "why": ""
+  }
+ ],
+ "STNDC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "STNDC is a real alternative layout."
   }
  ],
  "Sakha": [
@@ -804,6 +2447,60 @@
    "why": "Windows Scottish Gaelic layout"
   }
  ],
+ "Scythe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Scythe is a real alternative layout."
+  }
+ ],
+ "Sebeolsik Noshift": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Sebeolsik Noshift is a real Korean 3-set variant with its own name."
+  }
+ ],
+ "Seht-drai": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Seht-drai is a real alternative layout."
+  }
+ ],
+ "Semimak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Semimak is a real alternative layout."
+  }
+ ],
+ "Semimak JQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Semimak JQ is a named alternative layout variant."
+  }
+ ],
+ "Semimak JQC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Semimak JQC is a named alternative layout variant."
+  }
+ ],
  "Serbian": [
   {
    "first_why": "Language name only; Serbian layouts exist.",
@@ -814,6 +2511,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Serbian national layout, Latin or Cyrillic"
+  }
+ ],
+ "Serbian Cyrillic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Serbian Cyrillic is a national script layout."
+  }
+ ],
+ "Sertain": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Sertain is a real alternative layout."
   }
  ],
  "Sesotho sa Leboa": [
@@ -840,6 +2555,15 @@
    "why": "Windows keyboard layout named Setswana; language-named layouts are in scope."
   }
  ],
+ "Shingeta": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Shin-geta is a real Japanese kana layout."
+  }
+ ],
  "Sholes and Glidden": [
   {
    "first_why": "Typewriter name, not clearly a layout name; alias of QWERTY possible.",
@@ -850,6 +2574,15 @@
    "verdict": "reject",
    "when": "2026-12-22 05:35 UTC",
    "why": "Typewriter model, not a layout name; keyboard models are out of scope"
+  }
+ ],
+ "Sigma": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Sigma is a real alternative layout listed on Wikipedia."
   }
  ],
  "Sinhala": [
@@ -900,6 +2633,24 @@
    "why": "Slovenian national QWERTZ layout"
   }
  ],
+ "Snorkle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Snorkle is a real alternative layout."
+  }
+ ],
+ "Snth": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Snth is a real alternative layout."
+  }
+ ],
  "Sora": [
   {
    "first_why": "Windows layout named by language only; ambiguous with other meanings.",
@@ -910,6 +2661,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Windows keyboard layout named Sora, for the Sora script."
+  }
+ ],
+ "Soul": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Soul is a real alternative layout."
   }
  ],
  "Southern Sámi": [
@@ -936,6 +2696,27 @@
    "why": "Spanish national QWERTY layout"
   }
  ],
+ "Spanish Dvorak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Spanish Dvorak is a named regional Dvorak layout."
+  }
+ ],
+ "Stenotype": [
+  {
+   "first_why": "Stenotype is a machine/system; chorded layout, not a typical key layout.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Stenotype is a named chorded key layout"
+  }
+ ],
  "Sturdy": [
   {
    "outcome": "accepted",
@@ -943,6 +2724,51 @@
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
    "why": "Sturdy is a real alternative layout (Oxey's Sturdy)."
+  }
+ ],
+ "Sturdy Angle ANSI": [
+  {
+   "of": "Sturdy",
+   "outcome": "aliased to Sturdy",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "ANSI variant of Sturdy layout."
+  }
+ ],
+ "Sturdy Angle ISO": [
+  {
+   "of": "Sturdy",
+   "outcome": "aliased to Sturdy",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "ISO variant of Sturdy layout."
+  }
+ ],
+ "Sturdy Ortho": [
+  {
+   "first_why": "Sturdy ortholinear variant; maybe alias of Sturdy.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sturdy",
+   "outcome": "aliased to Sturdy",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Ortholinear version of the Sturdy alternative layout."
+  }
+ ],
+ "Sucheng": [
+  {
+   "first_why": "Sucheng is a Chinese input method (Quick), more method than layout.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Chinese input method, out of scope"
   }
  ],
  "Swedish": [
@@ -957,6 +2783,33 @@
    "why": "Swedish national QWERTY layout"
   }
  ],
+ "Swedish Colemak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Swedish Colemak is a named regional Colemak variant."
+  }
+ ],
+ "Swedish Dvorak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Swedish Dvorak is a named regional Dvorak variant."
+  }
+ ],
+ "Swedish QWERTY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Swedish QWERTY is a national standard layout."
+  }
+ ],
  "Swiss QWERTZ": [
   {
    "outcome": "accepted",
@@ -964,6 +2817,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
    "why": "Swiss QWERTZ is a named regional variant of QWERTZ."
+  }
+ ],
+ "Sword": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Sword is a real alternative layout."
   }
  ],
  "Syriac": [
@@ -978,6 +2840,24 @@
    "why": "Windows Syriac script layout"
   }
  ],
+ "Sámi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Sámi keyboard layouts are real regional layouts."
+  }
+ ],
+ "TRON layout": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "TRON keyboard kana layout is a real Japanese layout."
+  }
+ ],
  "Tai Le": [
   {
    "first_why": "Windows layout named by script/language only; borderline under scope.",
@@ -990,6 +2870,15 @@
    "why": "Real Windows keyboard layout for the Tai Le script."
   }
  ],
+ "Taipo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Taipo is a real alternative layout."
+  }
+ ],
  "Tajik": [
   {
    "first_why": "Language name only; Tajik layout exists.",
@@ -1000,6 +2889,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Windows ships a keyboard layout named Tajik; scope allows language-named layouts."
+  }
+ ],
+ "Tamazight": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Tamazight keyboard layout is a real script layout."
   }
  ],
  "Tamil": [
@@ -1023,6 +2921,42 @@
    "why": "Tarmak is a real Colemak transition layout series."
   }
  ],
+ "Tarmak 1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Tarmak 1 is a real Colemak transition layout."
+  }
+ ],
+ "Tarmak 2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Tarmak 2 is a real Colemak transition layout."
+  }
+ ],
+ "Tarmak 3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Tarmak 3 is a real Colemak transition layout."
+  }
+ ],
+ "Tarmak 4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Tarmak 4 is a real Colemak transition layout."
+  }
+ ],
  "Tatar": [
   {
    "first_why": "Language name only; Windows Tatar layout exists.",
@@ -1033,6 +2967,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Windows keyboard layout named Tatar; language-named layouts are in scope."
+  }
+ ],
+ "Telephone keypad letter mapping": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Telephone keypad mapping is not a keyboard layout name."
   }
  ],
  "Telugu": [
@@ -1059,6 +3002,27 @@
    "why": "Thai national layout name; the th XKB code is not a name."
   }
  ],
+ "Thumb-Key": [
+  {
+   "first_why": "Thumb-Key is a mobile keyboard app layout; unclear if a layout name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Thumb-Key is a mobile keyboard app, not a layout name"
+  }
+ ],
+ "Thumb-shift": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Thumb-shift (Oyayubi shift) is a real Japanese layout, listed on Wikipedia."
+  }
+ ],
  "Tibetan": [
   {
    "first_why": "Language name only; Tibetan layout exists.",
@@ -1083,6 +3047,24 @@
    "why": "Windows Tifinagh layout; script-named layouts are in scope."
   }
  ],
+ "Tsuki layout": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Tsuki is a real Japanese kana layout."
+  }
+ ],
+ "Tuladha Jejeg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Tuladha Jejeg is a Javanese keyboard layout."
+  }
+ ],
  "Turkish": [
   {
    "first_why": "Language name; real layouts are Turkish Q and F.",
@@ -1093,6 +3075,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Turkish national layout name, listed among Latin-script layouts."
+  }
+ ],
+ "Turkish E": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Turkish E is a real Turkish layout."
   }
  ],
  "Turkmen": [
@@ -1107,6 +3098,15 @@
    "why": "Windows keyboard layout named Turkmen; language-named layouts are in scope."
   }
  ],
+ "UCIEA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "UCIEA is a real alternative layout."
+  }
+ ],
  "Ukrainian": [
   {
    "outcome": "accepted",
@@ -1114,6 +3114,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Ukrainian national layout"
+  }
+ ],
+ "Urdu Phonetic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Urdu Phonetic is a real script layout."
   }
  ],
  "Uyghur": [
@@ -1140,6 +3149,15 @@
    "why": "Windows keyboard layout named Uzbek Cyrillic; script-specific layouts are in."
   }
  ],
+ "VIQR": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "VIQR is an encoding/input convention, not a layout."
+  }
+ ],
  "Velotype": [
   {
    "first_why": "Real chorded keyboard system; may be a brand/model.",
@@ -1150,6 +3168,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:43 UTC",
    "why": "Chorded keyboard device; Wikipedia categorizes it under computer keyboard models."
+  }
+ ],
+ "Vestnik": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Vestnik is a real alternative layout."
   }
  ],
  "Vietnamese": [
@@ -1164,6 +3191,46 @@
    "why": "Vietnamese national keyboard layout on Windows and Latin-script lists."
   }
  ],
+ "Vitrimak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Vitrimak is a real alternative layout."
+  }
+ ],
+ "Vou": [
+  {
+   "first_why": "Vou is a Japanese editor with its own kana layout; unclear as layout.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Unknown as a kana layout; Wikipedia hit is a French commune"
+  }
+ ],
+ "Vylet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Vylet is a real alternative layout."
+  }
+ ],
+ "Vylet v4": [
+  {
+   "of": "Vylet",
+   "outcome": "left: alias of 'Vylet', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Version of Vylet layout."
+  }
+ ],
  "Welsh": [
   {
    "first_why": "Language name only; Welsh QWERTY variant.",
@@ -1174,6 +3241,46 @@
    "verdict": "accept",
    "when": "2026-12-18 01:43 UTC",
    "why": "Welsh QWERTY variant is a named national layout."
+  }
+ ],
+ "Whix2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Whix2 is a real alternative layout."
+  }
+ ],
+ "Whorf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Whorf is a real alternative layout."
+  }
+ ],
+ "Whorf 6": [
+  {
+   "first_why": "Whorf variant, likely real alt layout; unclear if separate from Whorf.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Whorf",
+   "outcome": "left: alias of 'Whorf', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Revision of the Whorf alternative layout."
+  }
+ ],
+ "Wijesekara": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Wijesekara is the standard Sinhala typewriter/keyboard layout."
   }
  ],
  "Wolof": [
@@ -1210,6 +3317,451 @@
    "verdict": "accept",
    "when": "2026-12-22 05:35 UTC",
    "why": "Standard Zhuyin/Bopomofo key layout on Taiwanese keyboards; script layout like kana"
+  }
+ ],
+ "Zubachev": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Zubachev is a real Russian alternative layout."
+  }
+ ],
+ "anishtro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "anishtro is a real alternative layout."
+  }
+ ],
+ "aptmak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "APTMAK is a real alternative layout."
+  }
+ ],
+ "bialphabetic": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Bialphabetic is a descriptive term, not a layout name."
+  }
+ ],
+ "boo_mangle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "boo_mangle is a real alternative layout name, though obscure."
+  }
+ ],
+ "canary_matrix": [
+  {
+   "of": "Canary",
+   "outcome": "aliased to Canary",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Matrix variant of Canary layout."
+  }
+ ],
+ "colemak_dhv": [
+  {
+   "first_why": "Real Colemak-DHv variant, but given as a snake-case identifier",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Colemak-DH",
+   "outcome": "aliased to Colemak-DH",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Colemak-DHv is a variant of Colemak-DH"
+  }
+ ],
+ "colemak_wide": [
+  {
+   "of": "Colemak",
+   "outcome": "aliased to Colemak",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Wide mod of Colemak"
+  }
+ ],
+ "gallium_v2_matrix": [
+  {
+   "of": "Gallium",
+   "outcome": "left: alias of 'Gallium', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Matrix version of Gallium v2"
+  }
+ ],
+ "german_dvorak_imp": [
+  {
+   "first_why": "Improved German Dvorak variant; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Dvorak",
+   "outcome": "aliased to Dvorak",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Improved German Dvorak variant, config identifier spelling"
+  }
+ ],
+ "graphite_angle_kp": [
+  {
+   "of": "Graphite",
+   "outcome": "left: alias of 'Graphite', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Angle mod variant of Graphite"
+  }
+ ],
+ "graphite_angle_vc": [
+  {
+   "of": "Graphite",
+   "outcome": "left: alias of 'Graphite', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Angle mod variant of Graphite"
+  }
+ ],
+ "graphite_matrix": [
+  {
+   "of": "Graphite",
+   "outcome": "left: alias of 'Graphite', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Matrix version of Graphite"
+  }
+ ],
+ "handsdown_neu_inverted": [
+  {
+   "of": "Handsdown Neu",
+   "outcome": "left: alias of 'Handsdown Neu', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Inverted variant of Hands Down Neu"
+  }
+ ],
+ "handsdown_promethium": [
+  {
+   "first_why": "Real Hands Down Promethium, but snake-case identifier",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Hands Down",
+   "outcome": "aliased to Hands Down",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Hands Down Promethium, a Hands Down family variant"
+  }
+ ],
+ "haruka": [
+  {
+   "first_why": "Possibly a niche layout; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Layout file in Monkeytype's layouts directory; named alternative layout"
+  }
+ ],
+ "hd-promethium": [
+  {
+   "first_why": "Hands Down Promethium abbreviation; canonical name unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Hands Down",
+   "outcome": "aliased to Hands Down",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Abbreviation of Hands Down Promethium"
+  }
+ ],
+ "hd-vibranium": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "HD Vibranium is a real alternative layout on Cyanophage's list."
+  }
+ ],
+ "heart": [
+  {
+   "first_why": "Heart is a Monkeytype layout (Heart keyboard layout); not well sourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Named alternative layout shipped in Monkeytype layouts"
+  }
+ ],
+ "hexagon": [
+  {
+   "first_why": "Hexagon listed on Wikipedia page; unclear whether it is a layout name or key shape.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Key or grid shape word from article text, not a layout"
+  }
+ ],
+ "klauser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Klauser is a real alternative layout, named for its designer."
+  }
+ ],
+ "krai": [
+  {
+   "first_why": "Krai appears a real alternative layout, but sources are thin.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Named alternative layout shipped in Monkeytype layouts"
+  }
+ ],
+ "kuntem-jq": [
+  {
+   "of": "Kuntum",
+   "outcome": "left: alias of 'Kuntum', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "kuntem-jq looks like a variant of Kuntum."
+  }
+ ],
+ "kuntum": [
+  {
+   "first_why": "Kuntum seems a real alternative layout, but obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Named alternative layout shipped in Monkeytype layouts"
+  }
+ ],
+ "maya": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Maya is a real alternative layout on Monkeytype."
+  }
+ ],
+ "middlemak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Middlemak is a real Colemak-family layout."
+  }
+ ],
+ "octa8": [
+  {
+   "first_why": "octa8 seems a niche layout; limited info.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Named alternative layout shipped in Monkeytype layouts"
+  }
+ ],
+ "oneproduct": [
+  {
+   "first_why": "oneproduct is a niche Monkeytype layout; unclear provenance.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Named alternative layout shipped in Monkeytype layouts"
+  }
+ ],
+ "phoneme": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Phoneme is a linguistics term, not a layout."
+  }
+ ],
+ "pinyin": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Pinyin is a conversion input method, explicitly out of scope."
+  }
+ ],
+ "prog_dvorak_prime": [
+  {
+   "first_why": "Programmer Dvorak variant; name is a config identifier style, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Dvorak",
+   "outcome": "aliased to Dvorak",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Programmer Dvorak variant, config identifier spelling"
+  }
+ ],
+ "prog_workman": [
+  {
+   "first_why": "Programmer Workman variant; obscure, maybe alias of Workman.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Workman",
+   "outcome": "aliased to Workman",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Programmer variant of the Workman layout."
+  }
+ ],
+ "romak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Romak is a real alternative Colemak-like layout."
+  }
+ ],
+ "rulemak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Rulemak is a real alternative layout for Russian/English."
+  }
+ ],
+ "saiga": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Saiga is a real alternative layout."
+  }
+ ],
+ "saiga-e": [
+  {
+   "first_why": "Variant of Saiga; unclear if separate answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Saiga",
+   "outcome": "left: alias of 'Saiga', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Variant of the Saiga Russian alternative layout."
+  }
+ ],
+ "statica_3x5": [
+  {
+   "first_why": "Statica 3x5 is an identifier-style name; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Statica",
+   "outcome": "left: alias of 'Statica', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "3x5 key-matrix version of the Statica alternative layout."
+  }
+ ],
+ "whorfmax": [
+  {
+   "first_why": "Probably a Whorf-family variant; underscore-style identifier, unverified as a standalone name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Whorf",
+   "outcome": "left: alias of 'Whorf', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Whorfmax is a variant in the Whorf layout family."
+  }
+ ],
+ "whorfmax_ortho": [
+  {
+   "first_why": "Ortholinear Whorfmax variant; looks like a Monkeytype file identifier.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Whorf",
+   "outcome": "left: alias of 'Whorf', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Ortholinear Whorfmax, a variant in the Whorf family."
+  }
+ ],
+ "xenia": [
+  {
+   "first_why": "Possibly a real alt layout, but evidence is only a disambiguation page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Alternative layout listed in Monkeytype's layout set; Wikipedia page is unrelated."
+  }
+ ],
+ "xenia_alt": [
+  {
+   "first_why": "Likely a variant of xenia, itself unverified; identifier-style name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Xenia",
+   "outcome": "left: alias of 'Xenia', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:57 UTC",
+   "why": "Alternate version of the Xenia layout."
   }
  ]
 }

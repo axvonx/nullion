@@ -17,3 +17,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - Open Network Install Environment (ONIE) | Open Network Install Environment (suggested: race) — ONIE is an install environment for switch operating systems; scope excludes installers
+
+## 2026-12-23
+
+- CFE (suggested: leak) — Common Firmware Environment is firmware; scope excludes firmware
+- HID Bootloader (suggested: leak) — Generic descriptive name for an MCU flash-update loader, not an OS loader
+- IO.SYS (suggested: race) — IO.SYS is the DOS system file, not a bootloader
+- Luma3DS (suggested: heisenbug) — 3DS custom firmware, not a bootloader

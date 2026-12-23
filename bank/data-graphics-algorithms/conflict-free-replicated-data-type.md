@@ -20,7 +20,7 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 
 ## Memory leak
 - Op-based counter | CRDT.Cm.Counter (auto)
-- OR-Map (auto)
+- OR-Map | Observed-Remove Map (auto)
 - Resettable counter (auto)
 
 ## Race condition
@@ -30,6 +30,17 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - Enable-wins flag | EW-Flag (auto)
 - Optimized OR-Set (auto)
 - U-Set (auto)
+- Add-wins map (auto)
+- Causal CRDT (auto)
+- Eg-walker | Event Graph Walker (auto)
+- G-Map (auto)
+- LWW-Map | Last-Writer-Wins Map (auto)
+- Merkle-CRDT (auto)
+- ORMultiMap (auto)
+- PNCounterMap (auto)
+- Recursive resets map (auto)
+- Remove-wins map (auto)
+- Flag (auto)
 
 ## Heisenbug
 - Riak DT map | Riak data type map (auto)
@@ -38,7 +49,7 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - Logoot-Undo (auto)
 - 2P2P-Graph (auto)
 - MV-Register | Multi-value register | Multi-valued register (auto)
-- RGA | Replicated Growable Array | CmRDT RGA | CRDT.Cm.RGA | CvRDT RGA | CRDT.Cv.RGA (auto)
+- RGA | Replicated Growable Array | CmRDT RGA | CRDT.Cm.RGA | CvRDT RGA | CRDT.Cv.RGA | Replicated Growable Array tree (auto)
 - Treedoc (auto)
 - Causal Tree (auto)
 - LSEQ (auto)
@@ -62,6 +73,17 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - Riak flag (auto)
 - WOOTH (auto)
 - WOOTO (auto)
+- Causal counter (auto)
+- Computational CRDT (auto)
+- FugueMax (auto)
+- G-Flag (auto)
+- Handoff counter (auto)
+- Lexicographic counter (auto)
+- OD-Flag (auto)
+- OE-Flag (auto)
+- Pure op-based CRDT (auto)
+- Riak EMCNTR (auto)
+- Sync9 (auto)
 
 ## Bit Flip
 - Kleppmann's replicated tree
@@ -69,3 +91,8 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 
 ## Inbox
 - Continuous Sequence (suggested: leak)
+- G-Graph (suggested: race)
+- Grow-only map (suggested: race)
+- MV-Map (suggested: heisenbug)
+- Pure operation-based CRDT (suggested: race)
+- Replicated tree with move (suggested: heisenbug)

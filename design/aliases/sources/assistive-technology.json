@@ -1295,6 +1295,13 @@
    "redirect": true,
    "to": "VoiceOver"
   },
+  "Accessibility Suite": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Alex voice": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1571,6 +1578,13 @@
    "redirect": false,
    "to": null
   },
+  "Eye gaze": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Eye contact"
+  },
   "Gameface": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1636,6 +1650,13 @@
    "redirect": true,
    "to": "Induction loop"
   },
+  "Invert Colors": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Joint Optical Reflective Display": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1688,6 +1709,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Closed captioning"
+  },
+  "Microsoft Immersive Reader": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "NatSpeak": {
    "disambiguation": false,
@@ -1799,6 +1827,20 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Snap and Read": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Soundscape": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Soundscape"
   },
   "SpeakQ": {
    "disambiguation": false,
@@ -1952,6 +1994,13 @@
   "TextHelp Read&Write": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Texthelp TD Snap": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

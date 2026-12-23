@@ -1,0 +1,21 @@
+--- opus call, 44s, exit 0, prompt 9333 chars, stdout 9110 chars
+ly Simple Computer"]},
+{"name": "LC-2", "aliases": ["Little Computer 2", "LC2"]}],
+"sources": [
+{"kind": "wiki", "ref": "Category:Educational abstract machines", "path": "", "why": "teaching machines by name"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_computer_simulation_software", "path": "", "why": "may name classroom machine simulators"}]},
+{"kind": "GPU, vector and coprocessor ISAs", "why": "The sources are CPU-centred, and graphics or accelerator instruction sets are filed as GPU architectures or folded into one compiler target.", "answers": [
+{"name": "Graphics Core Next", "aliases": ["GCN", "AMD GCN"]},
+{"name": "RDNA", "aliases": ["AMD RDNA"]},
+{"name": "CDNA", "aliases": ["AMD CDNA"]},
+{"name": "TeraScale", "aliases": ["AMD TeraScale", "R600"]},
+{"name": "Cell SPU", "aliases": ["SPU", "Synergistic Processing Unit", "SPE"]},
+{"name": "VideoCore IV QPU", "aliases": ["VideoCore", "QPU", "VideoCore IV"]},
+{"name": "NEC SX-Aurora Vector Engine", "aliases": ["SX-Aurora TSUBASA", "NEC VE", "Vector Engine"]},
+{"name": "Falcon", "aliases": ["Nvidia Falcon", "Fast Logic Controller", "FUC"]}],
+"sources": [
+{"kind": "url", "ref": "https://llvm.org/docs/AMDGPUUsage.html", "path": "", "why": "lists AMD GPU ISA generations"},
+{"kind": "github", "ref": "envytools/envytools", "path": "envydis", "why": "one disassembler file per Nvidia engine ISA"},
+{"kind": "wiki", "ref": "Category:Graphics microarchitectures", "path": "", "why": "GPU architectures by name"}]}
+]}
+stderr: usage: 6957 in, 5726 out

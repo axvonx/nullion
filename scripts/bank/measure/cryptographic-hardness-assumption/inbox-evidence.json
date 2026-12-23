@@ -1,10 +1,88 @@
 {
+ "Adaptive root assumption": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called adaptive root, adaptive root problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Algebraic One-More Discrete Logarithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AOMDL, algebraic OMDL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alternating Trilinear Form Equivalence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ATFE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Approximate GCD problem": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Augmented Bilinear Diffie-Hellman Exponent": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ABDHE, q-ABDHE, truncated decision ABDHE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bilinear Diffie-Hellman Exponent": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BDHE, decisional BDHE, q-BDHE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Braid Diffie-Hellman Problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Diffie-Hellman conjugacy problem, braid Diffie-Hellman conjugacy problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Class Group Discrete Logarithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CL-DLP, discrete logarithm in class groups",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Code equivalence problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called LEP, linear code equivalence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Conjugacy Search Problem": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Non-commutative_cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CSP, conjugator search problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Decisional Diffie–Hellman problem": [
@@ -23,6 +101,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Decomposition Search Problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called decomposition problem, double coset search problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Diffie-Hellman problem": [
   {
    "source": "https://nglaeser.github.io/crypto-glossary/assumptions",
@@ -36,6 +122,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Evasive LWE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called evasive learning with errors",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "General decoding problem": [
   {
    "source": "model memory",
@@ -44,12 +138,44 @@
    "when": "2026-12-21"
   }
  ],
+ "Goldreich's One-Way Function": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Goldreich PRG assumption, local PRG assumption",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Goppa code distinguishing problem": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Group Factorization Search Problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called factorization search problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Group action inverse problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GAIP, vectorization problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hard Subgroup Membership Problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HSM, HSM assumption, hard subgroup membership problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hidden subset sum problem": [
@@ -68,6 +194,22 @@
    "when": "2026-12-21"
   }
  ],
+ "KEA3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called knowledge of exponent assumption 3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kernel Matrix Diffie-Hellman": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KerMDH, kernel Diffie-Hellman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Knapsack problem": [
   {
    "source": "model memory",
@@ -76,12 +218,68 @@
    "when": "2026-12-06"
   }
  ],
+ "LRSW Assumption": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LRSW, Lysyanskaya-Rivest-Sahai-Wolf assumption",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lattice isomorphism problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LIP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Learning With Rounding": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Legendre PRF Assumption": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Legendre symbol PRF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Linear Code Equivalence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LEP, code equivalence problem, linear equivalence problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Low order assumption": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called low order problem, low-order assumption",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Matrix Code Equivalence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MCE, matrix code equivalence problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Matrix Diffie-Hellman": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MDDH, Matrix DDH, matrix decisional Diffie-Hellman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Middle-product learning with errors": [
@@ -108,12 +306,44 @@
    "when": "2026-12-21"
   }
  ],
+ "Module-LWR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MLWR, Module Learning With Rounding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Multi-Target Group Action Inverse Problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MT-GAIP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "NTRU": [
   {
    "source": "https://en.wikipedia.org/wiki/Computational_hardness_assumption",
    "text": "NTRU",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "One Endomorphism Problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OneEnd, one-endomorphism problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "One-More Diffie-Hellman": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OMDH, one-more CDH, one-more gap Diffie-Hellman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "One-more discrete logarithm": [
@@ -124,12 +354,44 @@
    "when": "2026-12-21"
   }
  ],
+ "Oracle Diffie-Hellman": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ODH, oracle Diffie-Hellman assumption",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PRF-ODH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PRF oracle Diffie-Hellman, pseudorandom function oracle Diffie-Hellman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Pairing inversion problem": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Permutation code equivalence": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PEP, permutation equivalence problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Permuted kernel problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PKP, permuted kernel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Planted clique": [
@@ -149,6 +411,30 @@
    "when": "2026-12-21"
   }
  ],
+ "Repeated squaring assumption": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called sequential squaring, time-lock puzzle assumption",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Restricted syndrome decoding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called R-SDP, restricted SDP, restricted syndrome decoding problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ring Learning With Rounding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RLWR, Ring-LWR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SIDH problem": [
   {
    "source": "model memory",
@@ -157,12 +443,122 @@
    "when": "2026-12-21"
   }
  ],
+ "Semidirect discrete logarithm problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SDLP, semidirect product discrete logarithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sequential squaring assumption": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RSW assumption, repeated squaring assumption, time-lock puzzle assumption",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Simultaneous conjugacy search problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SCSP, multiple conjugacy search problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sparse LPN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called sparse learning parity with noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Square Diffie-Hellman": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Strong Diffie-Hellman": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called StDH, strong CDH, strong DH assumption",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Strong root assumption": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called strong root problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Supersingular Decision Diffie-Hellman": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SSDDH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Supersingular computational Diffie-Hellman": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SSCDH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Supersingular decisional Diffie-Hellman": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SSDDH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Supersingular isogeny path problem": [
+  {
+   "source": "url:https://issikebrokenyet.github.io/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IsogenyPath, isogeny path problem, l-isogeny path problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Uber assumption": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Boyen uber assumption",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Unbalanced Oil and Vinegar problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called UOV assumption, unbalanced oil and vinegar problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Whipped MQ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WMQ, multi-target whipped MQ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "XDH": [
@@ -180,12 +576,50 @@
    "when": "2026-12-06"
   }
  ],
+ "dependent RSA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DRSA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "k-SIS": [
+  {
+   "source": "url:https://malb.io/sis-with-hints.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called k-Short Integer Solution",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "parallelization problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called computational group action Diffie-Hellman, group action CDH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "q-Bilinear Diffie-Hellman Exponent": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "q-Power Knowledge of Exponent": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PKE assumption, power knowledge of exponent, q-PKE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

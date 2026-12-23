@@ -7,6 +7,14 @@
    "when": "2026-12-21"
   }
  ],
+ "9cc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "A-0 System": [
   {
    "source": "https://en.wikipedia.org/wiki/A-0_System",
@@ -21,6 +29,14 @@
    "text": "ACK",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ACO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AMD compiler ACO, Mesa ACO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "AOCC": [
@@ -39,6 +55,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AdaWebPack": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "adawebpack",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Algol68toC": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_compilers",
@@ -51,6 +75,14 @@
    "text": "Algol68toC [ 2 ] [ better source needed ]",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Apache TVM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TVM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "AssemblyScript": [
@@ -90,12 +122,76 @@
    "when": "2026-12-07"
   }
  ],
+ "Boriel ZX Basic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Boriel Basic, ZX Basic compiler, zxbc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Borland C++": [
   {
    "source": "https://en.wikipedia.org/wiki/Borland_C%2B%2B",
    "text": "C++ IDE",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Brainfuck Wa-lang": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Brainfuck Wa-lang",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Brainfuck2Wasm": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Brainfuck2Wasm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BrainfuckRsWasm": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "BrainfuckRsWasm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BrainfuckWebassembly": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "BrainfuckWebassembly",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Brython": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Buble": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called buble",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bytecoder": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Bytecoder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "C++Builder": [
@@ -119,6 +215,80 @@
    "when": "2026-12-06"
   }
  ],
+ "C4wa": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "C4wa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CCS C": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CCS C Compiler, PCWHD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CMOC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cheerp": [
+  {
+   "source": "github:appcypher/awesome-wasm-langs README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Cheerp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CheerpJ": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "CheerpJ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ciao Prolog": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Ciao Prolog",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Circom": [
+  {
+   "source": "github:ventali/awesome-zk README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called circom compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Clipper": [
   {
    "source": "https://en.wikipedia.org/wiki/Clipper_%28programming_language%29",
@@ -133,6 +303,30 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Co": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Co",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cobaul": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Cobaul",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CodeVisionAVR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CVAVR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CodeWarrior": [
@@ -156,11 +350,35 @@
    "when": "2026-12-06"
   }
  ],
+ "Coi": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Coi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cosmic C": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cray C/C++": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cyber": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Cyber",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Cyclone Scheme": [
@@ -224,6 +442,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Dynamic C": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rabbit Dynamic C",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "EDG C++ Front End": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_compilers",
@@ -236,6 +462,22 @@
    "text": "EDG C++ Front End",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Eclair": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Eclair",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Eel": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Eel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "EiffelStudio": [
@@ -282,6 +524,114 @@
    "when": "2026-12-07"
   }
  ],
+ "FXC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Effect-Compiler Tool, fxc.exe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fable": [
+  {
+   "source": "url:https://github.com/jashkenas/coffeescript/wiki/List-of-languages-that-compile-to-JS",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Faust": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Faust",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fe": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://ethereum.org/en/developers/docs/smart-contracts/languages/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called fe compiler, fe-lang",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fennel": [
+  {
+   "source": "github:hengestone/lua-languages README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called fennel compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Forest": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Forest",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ForestLang": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "ForestLang",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FunC": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called func compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Futhark": [
+  {
+   "source": "wiki:Futhark (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called futhark compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FutureBASIC": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_compilers",
@@ -301,6 +651,20 @@
    "under": "refs/wikipedia-lists/List_of_compilers.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GBDK": [
+  {
+   "source": "url:https://www.nesdev.org/wiki/Tools",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GBDK-2020, Game Boy Developers Kit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GCC": [
@@ -358,6 +722,28 @@
    "under": "refs/wikipedia-lists/List_of_compilers.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GHC (WebAssembly backend)": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "GHC WASM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GHCJS": [
+  {
+   "source": "url:https://github.com/jashkenas/coffeescript/wiki/List-of-languages-that-compile-to-JS",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GNU Guile": [
@@ -462,12 +848,96 @@
    "when": "2026-12-06"
   }
  ],
+ "Gleam": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Gleam (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called gleam compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Glow": [
+  {
+   "source": "github:merrymercy/awesome-tensor-compilers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PyTorch Glow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GopherJS": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Grain": [
+  {
+   "source": "github:appcypher/awesome-wasm-langs README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Grain (company)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Grain",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GrainWeb": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "GrainWeb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Guile Hoot": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Guile Hoot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HI-TECH C": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Hi-Tech C compiler, PICC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HLSL2GLSL": [
@@ -486,12 +956,40 @@
    "when": "2026-12-06"
   }
  ],
+ "Halide": [
+  {
+   "source": "github:merrymercy/awesome-tensor-compilers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Halide (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Harmony Compiler": [
   {
    "source": "https://en.wikipedia.org/wiki/Harmony_Compiler",
    "text": "Compiler written by Peter Samson",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Hermes": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "hermes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "High Level Assembly": [
@@ -501,6 +999,20 @@
    "under": "refs/wikipedia-lists/List_of_compilers.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Huff": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called huff-rs, huffc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IAR": [
@@ -525,6 +1037,22 @@
    "text": "Implementation of Pascal programming language",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "IREE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iree-compile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ISPC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Intel ISPC, Intel SPMD Program Compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Icarus Verilog": [
@@ -685,12 +1213,110 @@
    "when": "2026-12-06"
   }
  ],
+ "JWebAssembly": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "JWebAssembly",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jakt": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Javy": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Javy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KCL": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "KCL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KCLVM": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "KCLVM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "KOMPILER": [
   {
    "source": "https://en.wikipedia.org/wiki/KOMPILER",
    "text": "KOMPILER",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Kefir": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called kefir C compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Keil C51": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called C51, Keil compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "KickC": [
+  {
+   "source": "url:https://www.nesdev.org/wiki/Tools",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kou": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Kou",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LIGO": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ligolang",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Laning and Zierler system": [
@@ -739,6 +1365,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Lobster": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Lobster",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lys": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Lys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "M2-Planet": [
   {
    "source": "model memory",
@@ -782,6 +1436,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MPLAB XC8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Microchip XC8, XC8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Megamax C": [
   {
    "source": "https://iq.opengenus.org/list-of-c-compilers",
@@ -790,12 +1452,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Melange": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Mercury": [
   {
    "source": "model memory",
    "under": "memory.json (?)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Millfork": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MinGW": [
@@ -832,6 +1510,64 @@
    "when": "2026-12-06"
   }
  ],
+ "MoonBit": [
+  {
+   "source": "github:appcypher/awesome-wasm-langs README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called moonc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "MoonBit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MoonScript": [
+  {
+   "source": "github:hengestone/lua-languages README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called moonc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NLVM": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "nlvm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NativeAOT-LLVM": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "NativeAOT-LLVM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nelua": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Nelua",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Norcroft C compiler": [
   {
    "source": "https://en.wikipedia.org/wiki/Norcroft_C_compiler",
@@ -860,6 +1596,28 @@
    "text": "OS 2200 COBOL",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OTCC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Obfuscated Tiny C Compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Odin": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called odin compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Odra ALGOL 68": [
@@ -932,6 +1690,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Oscar64": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PACT": [
@@ -1008,6 +1774,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Porffor": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Porffor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Prog8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called prog8c",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PyPy": [
   {
    "source": "batch-00.txt line 763",
@@ -1015,6 +1797,14 @@
    "under": "refs/wikipedia-lists/List_of_compilers.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Pyccel": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Pythran": [
@@ -1053,6 +1843,14 @@
    "when": "2026-12-06"
   }
  ],
+ "RPython": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "RPython",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Rakudo": [
   {
    "source": "https://en.wikipedia.org/wiki/Rakudo",
@@ -1088,6 +1886,32 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Roc": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called roc compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Roc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "roc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SAS/C": [
@@ -1146,6 +1970,34 @@
    "when": "2026-12-06"
   }
  ],
+ "ScaffCC": [
+  {
+   "source": "github:qosf/awesome-quantum-software README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Scaffold compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Scala.js": [
+  {
+   "source": "url:https://github.com/jashkenas/coffeescript/wiki/List-of-languages-that-compile-to-JS",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called scalajs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Scheme 48": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_compilers",
@@ -1181,6 +2033,80 @@
    "when": "2026-12-06"
   }
  ],
+ "Slang": [
+  {
+   "source": "url:https://www.khronos.org/spir/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.khronos.org/spirv/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called slangc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Smaller C": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called smlrc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Solang": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hyperledger Solang",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SubC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sucrase": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Svelte": [
+  {
+   "source": "wiki:Svelte",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called svelte compiler, sveltec",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SwiftWasm": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "SwiftWasm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Synergy DBL": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_compilers",
@@ -1200,6 +2126,20 @@
    "under": "refs/wikipedia-lists/List_of_compilers.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TACO": [
+  {
+   "source": "github:merrymercy/awesome-tensor-compilers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tensor Algebra Compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "TDM-GCC": [
@@ -1238,12 +2178,84 @@
    "when": "2026-12-06"
   }
  ],
+ "TeaVM": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "TeaVM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "TenDRA Compiler": [
   {
    "source": "https://en.wikipedia.org/wiki/TenDRA_Compiler",
    "text": "C/C++ compiler for POSIX-compatible operating systems",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ThetaLang": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "ThetaLang",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tint": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TinyGo": [
+  {
+   "source": "github:appcypher/awesome-wasm-langs README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "TinyGo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Traceur": [
+  {
+   "source": "url:https://github.com/jashkenas/coffeescript/wiki/List-of-languages-that-compile-to-JS",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Google Traceur, traceur-compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Transcrypt": [
+  {
+   "source": "url:https://github.com/jashkenas/coffeescript/wiki/List-of-languages-that-compile-to-JS",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Triton": [
@@ -1260,6 +2272,60 @@
    "text": "Pascal compiler",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "TurboScript": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "TurboScript",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TypeScriptToLua": [
+  {
+   "source": "github:hengestone/lua-languages README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tstl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "V": [
+  {
+   "source": "github:aalhour/awesome-compilers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:V (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called v compiler, vlang",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "V",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "VAX BASIC": [
@@ -1284,12 +2350,50 @@
    "when": "2026-12-07"
   }
  ],
+ "Vale": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called valestrom",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Virgil": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Virgil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Visual J++": [
   {
    "source": "https://en.wikipedia.org/wiki/Visual_J%2B%2B",
    "text": "Defunct Java implementation",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "WAForth": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "WAForth",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WASM Forth": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "WASM Forth",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "WATFIV": [
@@ -1300,12 +2404,82 @@
    "when": "2026-12-07"
   }
  ],
+ "Wa": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Wa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wa (凹语言)": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Wa/凹语言(English)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Walt": [
+  {
+   "source": "github:appcypher/awesome-wasm-langs README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wase": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Wase",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Watcom C": [
   {
    "source": "https://iq.opengenus.org/list-of-c-compilers",
    "text": "Watcom C",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WebAssemblyCompiler.jl": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "WebAssemblyCompiler.jl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wisp": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Wisp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wonkey": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Wonkey",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XCC": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "xcc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "XLA": [
@@ -1362,6 +2536,66 @@
    "when": "2026-12-07"
   }
  ],
+ "ZoKrates": [
+  {
+   "source": "github:ventali/awesome-zk README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "armcc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ARM Compiler 5, RealView compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "batariBASIC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bB, batariBasic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "bfwasm": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "bfwasm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "c3c": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called C3 compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cgc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cg compiler, NVIDIA Cg compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ciforth": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_compilers",
@@ -1374,6 +2608,38 @@
    "text": "ciforth [ 83 ] [ 84 ] [ 85 ]",
    "via": "authority-finds.py (compiler.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "cl2000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TI C2000 compiler, TMS320C2000 compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cry-wasm": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "cry-wasm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "eclair-lang": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "eclair-lang",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "eel-wasm": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "eel-wasm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "elixirc": [
@@ -1406,12 +2672,44 @@
    "when": "2026-12-06"
   }
  ],
+ "glslang": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called glslangValidator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "glslc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called shaderc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "groovyc": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "harec": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Hare compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "hipcc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "js_of_ocaml": [
@@ -1422,12 +2720,64 @@
    "when": "2026-12-21"
   }
  ],
+ "jz": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "jz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kotlinc": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Kotlin/Wasm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lacc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "llvm-mos": [
+  {
+   "source": "url:https://www.nesdev.org/wiki/Tools",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "luac": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "mikroC": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_ARM_Cortex-M_development_tools",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mikroC PRO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "mruby": [
@@ -1439,11 +2789,27 @@
    "when": "2026-12-06"
   }
  ],
+ "naga": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called naga-cli",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "noForth": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "nwasm": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "nwasm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "pForth": [
@@ -1455,6 +2821,20 @@
    "when": "2026-12-06"
   }
  ],
+ "quilc": [
+  {
+   "source": "github:qosf/awesome-quantum-software README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Quil compiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "shc": [
   {
    "source": "https://en.wikipedia.org/wiki/Shc_%28shell_script_compiler%29",
@@ -1463,12 +2843,44 @@
    "when": "2026-12-07"
   }
  ],
+ "shecc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "slimcc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "solc": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "wasm2lua": [
+  {
+   "source": "https://github.com/appcypher/awesome-wasm-langs/README.md",
+   "text": "Wasm2Lua",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zksolc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called era-compiler-solidity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

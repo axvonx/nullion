@@ -149,3 +149,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/3d-model-file-format.md: 1.
 - Left for you in the Inbox: 27 (24 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 23:01 UTC (Sonnet; its 158 unsure to Opus, which answered 79; precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (87): BREP, SCDOC, VUE, ASM, PTS, PTX, RBXLX, PEZ, USX, LAWRENCE, MELWORLD, MIPARTICLE, 3D Tiles, 3DMLW, ACIS SAT, Arnold ASS, Abaqus INP, BFRES, BMD, BVA, COPC, CityJSON, Exodus II, Gmsh MSH, I3S, KVX, LAS, mental ray MI, Medit, Minecraft schematic, Mitsuba XML, Nastran BDF, OpenVDB, Qubicle QB, RIB, Reality, SPZ, SU2 mesh, Source MDL, UGRID, VRMA, VRscene, VTU, XDMF, ZTL, binvox, pbrt, 3DV, AN8, ASC, ASF, BCRES, BLOCK.GBX, CKD, CORE3D, DGK, DMT, DPM, DWB, FMZ, GLM, IOB, ITEM.GBX, JAS, JMESH, MIMODEL, MM3D, P3D, PSMODEL, RLF, SCN, SHAPR, SOLID.GBX, TCW, VWX, X_B, Z3D, ZBMX, AVS UCD, Exodus, H5M, HMF, MDPA, MED, Netgen, PERMAS, tetgen.
+- Folded into an existing answer as an alias (1): SKB -> SKP.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/3d-model-file-format.md: 176.
+- Left for you in the Inbox: 97 (92 unsure, 0 proposed aliases, 5 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

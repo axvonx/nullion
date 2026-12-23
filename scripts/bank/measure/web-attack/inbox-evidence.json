@@ -1,4 +1,12 @@
 {
+ "0.CL request smuggling": [
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "0.CL request smuggling",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ALPACA": [
   {
    "source": "model memory",
@@ -15,6 +23,48 @@
    "when": "2026-12-06"
   }
  ],
+ "Access token injection": [
+  {
+   "source": "url:https://www.rfc-editor.org/rfc/rfc9700.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called token injection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Account pre-hijacking": [
+  {
+   "source": "wiki:Account pre-hijacking",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pre-account takeover, pre-hijacking",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Authorization code injection": [
+  {
+   "source": "url:https://www.rfc-editor.org/rfc/rfc9700.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OAuth code injection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Blind XPath Injection": [
   {
    "source": "https://owasp.org/www-community/attacks/",
@@ -23,12 +73,66 @@
    "when": "2026-12-06"
   }
  ],
+ "Blind request tunnelling": [
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "Blind request tunnelling",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Broken Object Level Authorization (BOLA)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called BOLA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Browser-powered request smuggling": [
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "Browser-powered request smuggling",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Business logic attack": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "CAPTCHA defeat": [
+  {
+   "source": "url:https://owasp.org/www-project-automated-threats-to-web-applications/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CAPTCHA bypass, CAPTCHA solving",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CL.0": [
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "Testing for CL.0 vulnerabilities",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CL.0 request smuggling": [
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "CL.0 request smuggling",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CRLF injection": [
@@ -45,6 +149,78 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Cache probing": [
+  {
+   "source": "github:xsleaks/wiki content/docs/attacks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://xsleaks.dev/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called browser cache probing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Card cracking": [
+  {
+   "source": "url:https://owasp.org/www-project-automated-threats-to-web-applications/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called card enumeration, card testing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Carding": [
+  {
+   "source": "url:https://owasp.org/www-project-automated-threats-to-web-applications/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called card stuffing, carding attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Client-side cache poisoning": [
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "Client-side cache poisoning",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Client-side cache poisoning with a redirect": [
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "Client-side cache poisoning With a redirect",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Client-side pause-based desync": [
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "Client-side pause-based desync",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Client-side prototype pollution": [
@@ -69,6 +245,58 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Cookie jar overflow": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cookie sandwich": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cookie sandwich attack, cookie sandwich technique",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cookiejacking": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Clickjacking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cookie jacking",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Covert redirect": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called covert redirect attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Credential cracking": [
+  {
+   "source": "url:https://owasp.org/www-project-automated-threats-to-web-applications/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called login cracking",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cross-Frame Scripting": [
@@ -125,12 +353,62 @@
    "when": "2026-12-07"
   }
  ],
+ "Cross-site flashing": [
+  {
+   "source": "local:refs/capec.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called XSF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cross-site timing attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cross-zone scripting": [
+  {
+   "source": "local:refs/capec.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DROWN": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Denial of inventory": [
+  {
+   "source": "url:https://owasp.org/www-project-automated-threats-to-web-applications/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called inventory denial, inventory hoarding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Direct Dynamic Code Evaluation": [
@@ -147,6 +425,22 @@
    "text": "Double encoding",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Double-clickjacking": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DoubleClickjacking, double clickjacking, double-clickjacking",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Drag-and-drop jacking": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Email injection": [
@@ -204,6 +498,20 @@
    "when": "2026-12-21"
   }
  ],
+ "Filejacking": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Clickjacking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called file jacking",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Forced browsing": [
   {
    "source": "https://owasp.org/www-community/attacks/",
@@ -218,6 +526,26 @@
    "text": "Form action hijacking",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Frame counting": [
+  {
+   "source": "github:xsleaks/wiki content/docs/attacks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://xsleaks.dev/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called frame counting attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Frame injection": [
@@ -241,6 +569,28 @@
    "text": "Full Path Disclosure",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "H2.CL request smuggling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called H2.CL, H2.CL desync",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "H2.TE request smuggling": [
+  {
+   "source": "url:https://portswigger.net/web-security/request-smuggling/advanced",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called H2.TE, H2.TE desync",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HEIST": [
@@ -267,6 +617,40 @@
    "when": "2026-12-21"
   }
  ],
+ "HTTP request tunnelling": [
+  {
+   "source": "url:https://portswigger.net/web-security/request-smuggling/advanced",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called request tunneling, request tunnelling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "HTTP request tunnelling",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HTTP response smuggling": [
+  {
+   "source": "local:refs/capec.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HTTP response splitting": [
   {
    "source": "model memory",
@@ -275,12 +659,58 @@
    "when": "2026-12-21"
   }
  ],
+ "HTTP verb tampering": [
+  {
+   "source": "local:refs/capec.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called HTTP method tampering, verb tampering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HTTP/2 CONTINUATION flood": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CONTINUATION flood",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HTTP/2 Rapid Reset attack": [
   {
    "source": "https://owasp.org/www-community/attacks/",
    "text": "HTTP/2 Reset Attack",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HTTP/2 request splitting": [
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "HTTP/2 request splitting",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HTTP/2 request tunnelling": [
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "HTTP/2 request tunnelling",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hash flooding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called HashDoS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "History sniffing": [
@@ -355,12 +785,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Non-blind request tunnelling using HEAD requests": [
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "Non-blind request tunnelling using HEAD requests",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OAuth mix-up attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IdP mix-up, mix-up attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Out-of-band SQL injection": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "PKCE downgrade attack": [
+  {
+   "source": "url:https://www.rfc-editor.org/rfc/rfc9700.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PKCE downgrade",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Padding oracle attack": [
@@ -371,12 +831,50 @@
    "when": "2026-12-06"
   }
  ],
+ "Pass-the-cookie": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Password reset poisoning": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Pause-based CL.0 desync": [
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "Testing for pause-based CL.0 vulnerabilities",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pause-based desync": [
+  {
+   "source": "url:https://portswigger.net/web-security/request-smuggling/advanced",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pause-based request smuggling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pause-based desync attacks": [
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "Pause-based desync attacks",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Pixel stealing attack": [
@@ -393,6 +891,34 @@
    "text": "Qrljacking",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "R.U.D.Y.": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called R.U.D.Y., RUDY, slow POST attack, slow body attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROBOT": [
+  {
+   "source": "github:testssl/testssl.sh doc/testssl.1.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Robot",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ROBOT attack, Return Of Bleichenbacher's Oracle Threat",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "RSQL injection": [
@@ -435,12 +961,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Relative Path Overwrite": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PRSSI, RPO, path-relative stylesheet import",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Resource injection": [
   {
    "source": "https://owasp.org/www-community/attacks/",
    "text": "Resource Injection",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Rosetta Flash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SOAP injection": [
@@ -467,6 +1009,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Scroll-to-text fragment leak": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Self-XSS": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
@@ -489,6 +1039,14 @@
    "text": "Server-Side Includes",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Server-side pause-based desync": [
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "Server side pause-based desync",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Server-side prototype pollution": [
@@ -523,6 +1081,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Sidejacking": [
+  {
+   "source": "local:refs/capec.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Single-packet attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called single packet attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Slow DoS attack": [
   {
    "source": "https://en.wikipedia.org/wiki/Slow_DoS_attack",
@@ -531,12 +1111,58 @@
    "when": "2026-12-07"
   }
  ],
+ "Slow read attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called slow read, slow read DoS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TE.CL": [
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "TE.CL vulnerabilities",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TE.TE": [
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "TE.TE vulnerabilities",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "TIME attack": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Triple Handshake attack": [
+  {
+   "source": "url:https://www.rfc-editor.org/rfc/rfc7457.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3SHAKE, triple handshake",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Web cache entanglement": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cache entanglement",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Web cache poisoning": [
@@ -577,6 +1203,20 @@
    "text": "XML external entity attack",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "XML signature wrapping": [
+  {
+   "source": "url:https://cheatsheetseries.owasp.org/cheatsheets/SAML_Security_Cheat_Sheet.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SAML signature wrapping, XSW, signature wrapping attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "XQuery injection": [

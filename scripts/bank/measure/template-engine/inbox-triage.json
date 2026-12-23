@@ -1,4 +1,34 @@
 {
+ "Ace": [
+  {
+   "first_why": "A Go Ace template engine exists, but the source line is the Ace editor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "yosssi/ace is a real Go HTML template engine inspired by Slim and Jade."
+  }
+ ],
+ "Airspeed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Airspeed is a Python template engine compatible with Velocity."
+  }
+ ],
+ "Amber": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Amber is a Go template engine with Jade-like syntax."
+  }
+ ],
  "Antlers": [
   {
    "outcome": "accepted",
@@ -26,6 +56,27 @@
    "why": "Beetl is a real Java template engine."
   }
  ],
+ "CL-EMB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "CL-EMB is a Common Lisp template engine."
+  }
+ ],
+ "Calliope": [
+  {
+   "first_why": "I can't confirm a template engine named Calliope.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "No known template engine named Calliope; it can't be confirmed or ruled out."
+  }
+ ],
  "Chunk Templates": [
   {
    "outcome": "accepted",
@@ -44,6 +95,15 @@
    "why": "ClearSilver is a real C template system from Neotonic."
   }
  ],
+ "Cosmo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Cosmo is a Lua template engine."
+  }
+ ],
  "Djula": [
   {
    "outcome": "accepted",
@@ -60,6 +120,13 @@
    "verdict": "accept",
    "when": "2026-12-22 06:03 UTC",
    "why": "ECR is Crystal's embedded template engine, like ERB."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Crystal's embedded template engine (Embedded Crystal), in its standard library."
   }
  ],
  "Edge": [
@@ -71,6 +138,24 @@
    "why": "Edge is AdonisJS's real template engine, with its own name."
   }
  ],
+ "Enlive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Enlive is a Clojure selector-based templating library."
+  }
+ ],
+ "ErlyDTL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "ErlyDTL is an Erlang implementation of Django templates."
+  }
+ ],
  "Ginger": [
   {
    "outcome": "accepted",
@@ -78,6 +163,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:03 UTC",
    "why": "Ginger is a real Haskell template engine, Jinja-like."
+  }
+ ],
+ "HEEx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "HEEx is Phoenix's HTML-aware EEx template language."
   }
  ],
  "HTML::Mason": [
@@ -120,6 +214,22 @@
    "verdict": "accept",
    "when": "2026-12-22 06:03 UTC",
    "why": "Snap framework's Haskell HTML template library, a real named engine."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Heist is a Haskell template engine from the Snap framework."
+  }
+ ],
+ "Horrorshow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Horrorshow is a Rust HTML templating crate."
   }
  ],
  "Jade4j": [
@@ -129,6 +239,24 @@
    "verdict": "accept",
    "when": "2026-12-22 06:03 UTC",
    "why": "Jade4j is a real Java implementation of Jade, now Pug."
+  }
+ ],
+ "Jamon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Jamon is a Java template engine."
+  }
+ ],
+ "Jtwig": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Jtwig is a Java implementation of Twig."
   }
  ],
  "Kainjow Mustache": [
@@ -174,6 +302,33 @@
    "why": "Mojo::Template is Mojolicious's real Perl template engine."
   }
  ],
+ "NHaml": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "NHaml is a .NET Haml engine."
+  }
+ ],
+ "NVelocity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "NVelocity is a .NET port of Velocity with its own name."
+  }
+ ],
+ "Nustache": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Nustache is a .NET Mustache engine."
+  }
+ ],
  "PHPTAL": [
   {
    "outcome": "accepted",
@@ -201,6 +356,15 @@
    "why": "Plim is a real Python template engine, Mako-based and Slim-like."
   }
  ],
+ "Qute": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Qute is Quarkus's template engine."
+  }
+ ],
  "Ramhorn": [
   {
    "outcome": "accepted",
@@ -208,6 +372,24 @@
    "verdict": "accept",
    "when": "2026-12-22 06:03 UTC",
    "why": "Ramhorn is a real Rust Mustache-like template engine."
+  }
+ ],
+ "Rinja": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Rinja is a Rust template engine forked from Askama."
+  }
+ ],
+ "Ructe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Ructe is a Rust compile-time template engine."
   }
  ],
  "Rythm": [
@@ -237,6 +419,52 @@
    "why": "Shpaml is a real Python indentation-based HTML templating tool."
   }
  ],
+ "Spark": [
+  {
+   "of": "Spark View Engine",
+   "outcome": "left: alias of 'Spark View Engine', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Spark is the short name for the Spark View Engine."
+  }
+ ],
+ "Spark View Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Spark View Engine was an ASP.NET MVC template engine."
+  }
+ ],
+ "Template::Alloy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Template::Alloy is a Perl Template Toolkit-compatible engine."
+  }
+ ],
+ "Template::Tiny": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Template::Tiny is a Perl template engine."
+  }
+ ],
+ "Text::MicroTemplate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Text::MicroTemplate is a Perl template engine."
+  }
+ ],
  "Text::Xslate": [
   {
    "outcome": "accepted",
@@ -244,6 +472,18 @@
    "verdict": "accept",
    "when": "2026-12-22 06:03 UTC",
    "why": "Text::Xslate is a real Perl template engine."
+  }
+ ],
+ "Tilt": [
+  {
+   "first_why": "Tilt is a Ruby wrapper over template engines, not an engine itself.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Tilt is a generic Ruby interface wrapping other template engines, not an engine."
   }
  ],
  "Underscore.js templates": [
@@ -258,6 +498,33 @@
    "why": "Underscore templates are a named JS micro-template engine, like Go templates."
   }
  ],
+ "Yarte": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "Yarte is a Rust Handlebars-like template engine."
+  }
+ ],
+ "bbmustache": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "bbmustache is an Erlang Mustache engine."
+  }
+ ],
+ "fasttemplate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "fasttemplate is a Go template library."
+  }
+ ],
  "templ": [
   {
    "outcome": "accepted",
@@ -265,6 +532,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:03 UTC",
    "why": "templ is a real Go HTML templating language."
+  }
+ ],
+ "upon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:58 UTC",
+   "why": "upon is a Rust template engine."
   }
  ]
 }

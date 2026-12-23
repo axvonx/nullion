@@ -1,4 +1,32 @@
 {
+ "Abstract tile assembly model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Abstract tile assembly model is a named formal model of computation."
+  }
+ ],
+ "Algebraic computation tree": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Algebraic computation tree is a named formal model from complexity theory."
+  }
+ ],
+ "Algebraic decision tree": [
+  {
+   "of": "Algebraic computation tree",
+   "outcome": "left: alias of 'Algebraic computation tree', which is no tiered answer",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Same model family; algebraic decision tree is a variant name."
+  }
+ ],
  "Amorphous computing": [
   {
    "first_why": "Amorphous computing is a computing paradigm/model; borderline.",
@@ -20,6 +48,24 @@
    "why": "Arithmetic circuit is a named formal model of computation, in the circuit models family."
   }
  ],
+ "Asynchronous shared memory model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Asynchronous shared memory is a standard named distributed computing model."
+  }
+ ],
+ "Beeping model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Beeping model is a named distributed computing model."
+  }
+ ],
  "CARDIAC": [
   {
    "outcome": "accepted",
@@ -27,6 +73,51 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "CARDIAC is a named cardboard model computer teaching abstraction; listed in Models of computation category."
+  }
+ ],
+ "CESK machine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "CESK machine is a named abstract machine from Felleisen and Friedman."
+  }
+ ],
+ "CONGEST model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "CONGEST is a named distributed computing model."
+  }
+ ],
+ "Cache-oblivious model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Cache-oblivious model is a named theoretical machine model."
+  }
+ ],
+ "Communication complexity model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Yao's communication model is a named formal model, theory literature."
+  }
+ ],
+ "Congested clique": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Congested clique is a named distributed computing model."
   }
  ],
  "Context-sensitive grammar": [
@@ -49,6 +140,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Named rewriting-system class in the Chomsky hierarchy"
+  },
+  {
+   "first_why": "Context-sensitive grammar is a grammar class, borderline; same as Type-1.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named rewriting-system class in the Chomsky hierarchy"
   }
  ],
  "DNA computing": [
@@ -61,6 +162,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:26 UTC",
    "why": "Unconventional computing field and hardware, not a specific formal model"
+  }
+ ],
+ "Discrete event model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Discrete event model is a named model of computation (Ptolemy)."
+  }
+ ],
+ "Dynamic dataflow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Dynamic dataflow is a named dataflow model of computation."
   }
  ],
  "Factor oracle": [
@@ -95,6 +214,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Named rewriting-system formalism, listed under automata and models of computation"
+  },
+  {
+   "first_why": "Formal grammar is a generative formalism, not strictly a machine; borderline.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named rewriting-system formalism, listed under automata and models of computation"
   }
  ],
  "Growing context-sensitive grammar": [
@@ -117,6 +246,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Named grammar class, a rewriting formalism"
+  },
+  {
+   "first_why": "Growing context-sensitive grammar is a grammar class; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named grammar class, a rewriting formalism"
   }
  ],
  "Gödel machine": [
@@ -129,6 +268,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:26 UTC",
    "why": "Hypothetical self-improving AI program, not a model of computation"
+  }
+ ],
+ "Heard-Of model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Heard-Of model is a named distributed computing model."
+  }
+ ],
+ "Heterochronous dataflow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Heterochronous dataflow is a named dataflow model from Ptolemy."
   }
  ],
  "Indexed grammar": [
@@ -151,6 +308,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Named grammar formalism (Aho), a rewriting system"
+  },
+  {
+   "first_why": "Indexed grammar is a formal grammar class; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named grammar formalism (Aho), a rewriting system"
+  }
+ ],
+ "Infinite-time Turing machine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Infinite-time Turing machine is a named hypercomputation model by Hamkins and Lewis."
   }
  ],
  "Interactive computation": [
@@ -163,6 +339,36 @@
    "verdict": "reject",
    "when": "2026-12-18 01:26 UTC",
    "why": "General concept or paradigm, not a named formal model"
+  }
+ ],
+ "Interactive proof system": [
+  {
+   "first_why": "Interactive proof system is a complexity-theory concept; model status borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Prover-verifier abstract machine modelling computation as message exchange; a named formal model."
+  }
+ ],
+ "Iterated immediate snapshot model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Iterated immediate snapshot is a named distributed computing model."
+  }
+ ],
+ "LOCAL model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "LOCAL model is a named distributed computing model by Linial."
   }
  ],
  "LOTOS": [
@@ -230,6 +436,34 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Named graph-rewriting formalism"
+  },
+  {
+   "first_why": "Linear graph grammar is a graph rewriting formalism; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named graph-rewriting formalism"
+  }
+ ],
+ "Linear optical quantum computing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Linear optical quantum computing is a named quantum computation model (KLM)."
+  }
+ ],
+ "Malament–Hogarth spacetime computer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Malament–Hogarth spacetime computer is a named hypercomputation model."
   }
  ],
  "Matrix grammar": [
@@ -252,6 +486,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Named regulated-rewriting grammar formalism"
+  },
+  {
+   "first_why": "Matrix grammar is a regulated rewriting formalism; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named regulated-rewriting grammar formalism"
   }
  ],
  "McCarthy formalism": [
@@ -266,6 +510,15 @@
    "why": "Named formalism defining computable functions"
   }
  ],
+ "Message passing model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Message passing model is a standard named distributed computing model."
+  }
+ ],
  "Non-local quantum computation": [
   {
    "outcome": "rejected",
@@ -275,6 +528,36 @@
    "why": "Non-local quantum computation is a task/method, not a named computation model."
   }
  ],
+ "Ordinal Turing machine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Ordinal Turing machine is a named hypercomputation model."
+  }
+ ],
+ "Parameterized synchronous dataflow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Parameterized synchronous dataflow is a named dataflow model."
+  }
+ ],
+ "Physarum machine": [
+  {
+   "first_why": "Physarum machine is a named unconventional model by Adamatzky; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Adamatzky's named unconventional computing model (Physarum Machines); real formal model."
+  }
+ ],
  "Polynomial-time Turing machine": [
   {
    "outcome": "rejected",
@@ -282,6 +565,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:26 UTC",
    "why": "Complexity-bounded Turing machine descriptor, not a distinct named model; complexity class related."
+  }
+ ],
+ "Pregel model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Pregel is a named vertex-centric programming model, BSP-based."
   }
  ],
  "Primitive recursive functional": [
@@ -317,6 +609,24 @@
    "why": "Q-systems is a named rewriting-system formalism from Colmerauer."
   }
  ],
+ "Quantum lambda calculus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Quantum lambda calculus is a named calculus."
+  }
+ ],
+ "Quantum random-access machine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Quantum random-access machine is a named machine model."
+  }
+ ],
  "Quantum walk": [
   {
    "first_why": "Quantum walk is a quantum computation model (universal), borderline.",
@@ -337,6 +647,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Universal model of quantum computation"
+  },
+  {
+   "outcome": "left: the precision guard flagged it (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.)",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Quantum walk is a named model of quantum computation, universal for it."
   }
  ],
  "Reo": [
@@ -351,6 +668,15 @@
    "why": "Channel-based coordination model, listed under models of computation"
   }
  ],
+ "Scenario-aware dataflow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Scenario-aware dataflow is a named dataflow model."
+  }
+ ],
  "Single pushout graph rewriting": [
   {
    "outcome": "accepted",
@@ -358,6 +684,33 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Single pushout graph rewriting is a named rewriting-system approach."
+  }
+ ],
+ "Span program": [
+  {
+   "outcome": "left: the precision guard flagged it (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.)",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Span program is a named computational model used in quantum query complexity."
+  }
+ ],
+ "Splicing system": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Splicing system (H system) is a named DNA computing formal model."
+  }
+ ],
+ "Sticker system": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Sticker system is a named DNA computing model."
   }
  ],
  "Storage modification machine": [
@@ -381,6 +734,24 @@
    "why": "Named model of computation in algebraic complexity theory"
   }
  ],
+ "Streaming model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Streaming model is a named theoretical computation model."
+  }
+ ],
+ "Synchronous reactive model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Synchronous reactive model is a named model of computation."
+  }
+ ],
  "Tagged deterministic finite automaton": [
   {
    "first_why": "Tagged DFA is an automaton variant for regex submatching; borderline.",
@@ -391,6 +762,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Named automaton variant, listed under automata"
+  }
+ ],
+ "Three Instruction Machine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Three Instruction Machine is a named abstract machine for lazy functional evaluation."
   }
  ],
  "Top-down parsing language": [
@@ -425,6 +805,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Named formal grammar formalism with a precise definition"
+  },
+  {
+   "first_why": "Tree-adjoining grammar is a formal grammar formalism; grammar borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Named formal grammar formalism with a precise definition"
   }
  ],
  "Tuple relational calculus": [
@@ -456,6 +846,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:16 UTC",
    "why": "Unrestricted grammar, a rewriting system equivalent to Turing machines"
+  },
+  {
+   "first_why": "Type-0 grammar is a Chomsky hierarchy class; grammar borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Unrestricted grammar, a rewriting system equivalent to Turing machines"
   }
  ],
  "Type-1 grammar": [
@@ -480,6 +880,26 @@
    "verdict": "alias",
    "when": "2026-12-22 05:16 UTC",
    "why": "Type-1 is the Chomsky name for context-sensitive grammar"
+  },
+  {
+   "first_why": "Type-1 grammar is a Chomsky hierarchy class; grammar borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Context-sensitive grammar",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Type-1 is the Chomsky name for context-sensitive grammar"
+  }
+ ],
+ "Type-2 Turing machine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Type-2 Turing machine is a named model in computable analysis."
   }
  ],
  "UML state machine": [
@@ -504,6 +924,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:26 UTC",
    "why": "Wang tiling is a named Turing-universal formal model in computation theory."
+  }
+ ],
+ "Work-depth model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "Work-depth model is a named parallel computation model."
+  }
+ ],
+ "ZINC abstract machine": [
+  {
+   "outcome": "left: the precision guard flagged it (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Span program (Span programs are a linear-algebraic computational model for Boolean functions (Karchmer-Wigderson), used in quantum query complexity; real and named, but classified here as complexity/lower-bound tool; unsure it counts as a computational model.); Quantum walk (Quantum walk is a quantum analogue of random walks, used as a basis for algorithms and a universal computation model, but the article describes a process, not a named model of computation per se; borderline, and I'm not sure enough to keep it. Tier also off.); ZINC abstract machine (ZAM is the OCaml bytecode interpreter's abstract machine, an implementation design rather than a theoretical computational model; falls under runtime/implementation, so out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:00 UTC",
+   "why": "ZINC abstract machine is a named abstract machine, basis of OCaml bytecode."
   }
  ]
 }

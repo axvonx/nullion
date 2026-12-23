@@ -86,6 +86,16 @@
    "verdict": "accept",
    "when": "2026-12-22 19:00 UTC",
    "why": "Indian American co-founder of the Robinhood fintech app"
+  },
+  {
+   "first_why": "Robinhood co-founder, on Asian Americans list; computing notability is fintech, borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Robinhood co-founder; Wikipedia lists him as American of Indian descent"
   }
  ],
  "Chih-Tang Sah": [
@@ -107,6 +117,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:52 UTC",
    "why": "Garbled name; the real person is Chih-Tang Sah"
+  }
+ ],
+ "Ching Tang": [
+  {
+   "first_why": "OLED chemist; Asian American but notability is display chemistry, not clearly computing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "OLED chemistry and physics is display materials, not computing"
   }
  ],
  "Coral Wong Pietsch": [
@@ -163,6 +185,16 @@
    "verdict": "accept",
    "when": "2026-12-22 19:00 UTC",
    "why": "Taiwanese American computer scientist per Wikipedia categories"
+  },
+  {
+   "first_why": "Namesake ambiguity; computing notability unknown.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Taiwanese American computer scientist per Wikipedia categories"
   }
  ],
  "Dado Banatao": [
@@ -172,6 +204,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:10 UTC",
    "why": "Filipino-American chip designer, founder of Mostron and Chips and Technologies."
+  }
+ ],
+ "Dawn Song": [
+  {
+   "first_why": "ACM Fellow in security; AAPI classification on Wikipedia unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Chinese-born American security computer scientist at Berkeley; ACM Fellow"
   }
  ],
  "Dennis Hong": [
@@ -215,6 +259,16 @@
    "run": "precision check 1/1",
    "verdict": "accept",
    "when": "2026-12-22 19:00 UTC",
+   "why": "Indian American co-founder of ConnectU social network and SumZero"
+  },
+  {
+   "first_why": "ConnectU co-founder; businessman, computing notability borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
    "why": "Indian American co-founder of ConnectU social network and SumZero"
   }
  ],
@@ -281,6 +335,16 @@
    "verdict": "accept",
    "when": "2026-12-22 19:00 UTC",
    "why": "Japanese American Apple Macintosh evangelist, tech industry figure"
+  },
+  {
+   "first_why": "Apple evangelist; marketing rather than computing work, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Japanese American Apple Macintosh evangelist, tech industry figure"
   }
  ],
  "Irene Mei Zhi Shum": [
@@ -312,6 +376,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 19:00 UTC",
+   "why": "Unknown person; no article or computing evidence"
+  },
+  {
+   "first_why": "Obscure; computing notability unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:12 UTC",
    "why": "Unknown person; no article or computing evidence"
   }
  ],
@@ -357,6 +431,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:00 UTC",
    "why": "Disambiguation page; cannot tell which Jack Hsu is listed"
+  },
+  {
+   "first_why": "Disambiguation page; subject unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Disambiguation page; cannot tell which Jack Hsu is listed"
   }
  ],
  "Jade Wu": [
@@ -371,6 +455,18 @@
    "why": "Actress and playwright, not computing"
   }
  ],
+ "Jason Wei": [
+  {
+   "first_why": "AI researcher; Wikipedia AAPI classification and article unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "No Wikipedia article found, so no AAPI classification to check"
+  }
+ ],
  "Jawed Karim": [
   {
    "outcome": "accepted",
@@ -378,6 +474,30 @@
    "verdict": "accept",
    "when": "2026-12-22 19:00 UTC",
    "why": "YouTube co-founder, Bangladeshi-American; Wikipedia classifies as American of Bangladeshi descent, notable in computing."
+  }
+ ],
+ "Jeannette Wing": [
+  {
+   "first_why": "Notable computer scientist; Wikipedia AAPI classification unverified.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Chinese American computer scientist; computational thinking, former NSF CISE head"
+  }
+ ],
+ "Jenova Chen": [
+  {
+   "first_why": "Game designer born in China; computing notability and classification uncertain.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Chinese emigrant to US; American video game designer of Thatgamecompany"
   }
  ],
  "Jianlin Cheng": [
@@ -390,6 +510,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Chinese American computer scientist, bioinformatics"
+  }
+ ],
+ "Justin Kan": [
+  {
+   "first_why": "Twitch co-founder; Asian American classification not confirmed.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Twitch co-founder; Wikipedia: American people of Chinese descent"
   }
  ],
  "Kai Huang": [
@@ -423,6 +555,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 19:00 UTC",
+   "why": "Real computer architecture professor; Wikipedia AAPI classification unknown, no lookup."
+  },
+  {
+   "first_why": "Computer architecture professor; Wikipedia classification unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:12 UTC",
    "why": "Real computer architecture professor; Wikipedia AAPI classification unknown, no lookup."
   }
  ],
@@ -459,6 +601,42 @@
    "why": "Classified only as Indian computer scientist; scope excludes nationality-only"
   }
  ],
+ "Kellee Santiago": [
+  {
+   "first_why": "Game producer; AAPI status not established.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Not classified as Asian American or Pacific Islander"
+  }
+ ],
+ "Kevin Lin": [
+  {
+   "first_why": "Ambiguous name; Twitch co-founder possible, classification unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Taiwanese American Twitch co-founder; listed in American technology company founders"
+  }
+ ],
+ "Kim Swift": [
+  {
+   "first_why": "Game designer; AAPI status not established.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Not classified as Asian American or Pacific Islander"
+  }
+ ],
  "Kinjiro Matsudaira": [
   {
    "first_why": "Obscure; computing notability unknown.",
@@ -481,6 +659,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:52 UTC",
    "why": "Bodybuilder"
+  }
+ ],
+ "Kumar Patel": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Notable for CO2 laser physics, not computing."
   }
  ],
  "Liu Jipiao": [
@@ -537,6 +724,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:00 UTC",
    "why": "US-based vision researcher; categories show no AAPI classification"
+  },
+  {
+   "first_why": "Computer vision researcher; AAPI classification unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "US-based vision researcher; categories show no AAPI classification"
   }
  ],
  "Morris Chang": [
@@ -549,6 +746,15 @@
    "verdict": "reject",
    "when": "2026-12-22 19:00 UTC",
    "why": "Wikipedia categories classify him only as Taiwanese, not Asian American."
+  }
+ ],
+ "Nasir Gebelli": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Iranian-born; not Asian American or Pacific Islander under scope."
   }
  ],
  "Niki Parmar": [
@@ -571,6 +777,40 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:00 UTC",
    "why": "Transformer co-author; no Wikipedia article or AAPI classification found."
+  },
+  {
+   "first_why": "Transformer co-author; AAPI classification on Wikipedia unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Transformer co-author; no Wikipedia article or AAPI classification found."
+  }
+ ],
+ "Percy Liang": [
+  {
+   "first_why": "Stanford AI researcher; AAPI classification unverified.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Chinese American computer scientist, Stanford AI researcher (HELM, CRFM)"
+  }
+ ],
+ "Philip Tan": [
+  {
+   "first_why": "Unclear which person; AAPI and computing notability unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Article is about a Filipino comics artist, not computing"
   }
  ],
  "Prabhat Mishra": [
@@ -603,6 +843,40 @@
    "verdict": "accept",
    "when": "2026-12-22 19:00 UTC",
    "why": "Indian emigrant; American computer scientist, hardware researcher"
+  },
+  {
+   "first_why": "Computer scientist; Wikipedia AAPI classification unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Indian emigrant; American computer scientist, hardware researcher"
+  }
+ ],
+ "Qi Lu": [
+  {
+   "first_why": "Chinese-born Microsoft executive; Wikipedia AAPI classification unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Microsoft/Baidu executive; AAPI classification on Wikipedia unverified"
+  }
+ ],
+ "Raja Koduri": [
+  {
+   "first_why": "Indian-born GPU architect; Asian American classification unverified.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Indian-born GPU architect; listed among American engineers and executives"
   }
  ],
  "Rakesh Agrawal": [
@@ -627,6 +901,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "American computer scientist of Indian origin; networking researcher"
+  }
+ ],
+ "Ravi Kannan": [
+  {
+   "first_why": "Indian-born theoretical computer scientist; classification unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Wikipedia classifies him only as an Indian mathematician"
   }
  ],
  "Ravi Sandhu": [
@@ -659,6 +945,40 @@
    "verdict": "accept",
    "when": "2026-12-22 19:00 UTC",
    "why": "Indian American security pioneer, role-based access control"
+  },
+  {
+   "first_why": "Security researcher; AAPI classification unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Indian American security pioneer, role-based access control"
+  }
+ ],
+ "Ravi Sethi": [
+  {
+   "first_why": "Compilers researcher; AAPI classification unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Dragon Book coauthor; visible categories show only Indian classification"
+  }
+ ],
+ "Robin Hunicke": [
+  {
+   "first_why": "Game designer; AAPI status not established.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Not classified as Asian American or Pacific Islander"
   }
  ],
  "Sebastian Seung": [
@@ -692,6 +1012,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:52 UTC",
    "why": "Classified only as Taiwanese; no AAPI classification"
+  }
+ ],
+ "Shree Nayar": [
+  {
+   "first_why": "Computer vision researcher; AAPI classification unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Computer vision pioneer; Wikipedia: American people of Indian descent"
   }
  ],
  "Simon Sze": [
@@ -736,6 +1068,25 @@
    "verdict": "accept",
    "when": "2026-12-22 19:00 UTC",
    "why": "Indian American AI researcher at ASU, former AAAI president"
+  },
+  {
+   "first_why": "AI researcher; AAPI classification unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Indian American AI researcher at ASU, former AAAI president"
+  }
+ ],
+ "Subhash Khot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Indian-American theoretical computer scientist, Unique Games Conjecture; in registry."
   }
  ],
  "Suhas Patil": [
@@ -777,6 +1128,16 @@
    "verdict": "accept",
    "when": "2026-12-22 19:00 UTC",
    "why": "Indian emigrant to US; American information theorist, computer scientist"
+  },
+  {
+   "first_why": "Information theorist; AAPI classification unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Indian emigrant to US; American information theorist, computer scientist"
   }
  ],
  "Thomas Zacharia": [
@@ -789,6 +1150,36 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Indian emigrant; led ORNL supercomputing (Frontier)"
+  }
+ ],
+ "Tsu-Jae King Liu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Taiwanese-American engineer, FinFET transistor inventor; hardware computing pioneer."
+  }
+ ],
+ "Yasuo Matsuyama": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "Japanese researcher; not shown as Asian American."
+  }
+ ],
+ "Yejin Choi": [
+  {
+   "first_why": "Korean-born AI researcher; Asian American classification unverified.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Jenova Chen (Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:12 UTC",
+   "why": "AI researcher; visible categories show only South Korean classification"
   }
  ],
  "Yuanyuan Zhou": [

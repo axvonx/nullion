@@ -1,4 +1,50 @@
 {
+ "Alioth": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Google's Rust KVM-based VMM, real"
+  }
+ ],
+ "Amdahl Multiple Domain Facility": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Amdahl MDF, historical mainframe hypervisor"
+  }
+ ],
+ "Azure Hypervisor": [
+  {
+   "of": "Hyper-V",
+   "outcome": "aliased to Hyper-V",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Azure's hypervisor is a customized Hyper-V"
+  }
+ ],
+ "Bao": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Bao embedded partitioning hypervisor"
+  }
+ ],
+ "Barbervisor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Barbervisor is a real Rust bare-metal hypervisor project."
+  }
+ ],
  "BitVisor": [
   {
    "outcome": "accepted",
@@ -6,6 +52,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:31 UTC",
    "why": "BitVisor is a real thin security-oriented hypervisor from Japan."
+  }
+ ],
+ "Boxy": [
+  {
+   "first_why": "Boxy is a Rust hypervisor (Bareflank-derived), but I'm not certain of the identity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Bareflank-based hypervisor for running virtual machines."
   }
  ],
  "Bromium Microvisor": [
@@ -17,6 +75,54 @@
    "why": "Bromium Microvisor is a real Xen-based microvisor for micro-virtualization."
   }
  ],
+ "COQOS Hypervisor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "OpenSynergy COQOS automotive hypervisor"
+  }
+ ],
+ "Cellular Disco": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Stanford research VMM for NUMA machines"
+  }
+ ],
+ "CertiKOS": [
+  {
+   "first_why": "Verified kernel; hypervisor status ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Certified kernel; mC2 also runs as a hypervisor booting Linux guests."
+  }
+ ],
+ "CloudVisor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "CloudVisor, SOSP 2011 security hypervisor"
+  }
+ ],
+ "Diosix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Diosix Rust RISC-V hypervisor"
+  }
+ ],
  "Disco": [
   {
    "outcome": "accepted",
@@ -24,6 +130,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:31 UTC",
    "why": "Disco is a Stanford VMM research system (1997 paper) for ccNUMA machines."
+  }
+ ],
+ "Dragonball": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Kata Containers' Dragonball VMM"
   }
  ],
  "EmbeddedXEN": [
@@ -35,6 +150,102 @@
    "why": "EmbeddedXEN is a named Xen-based embedded hypervisor project."
   }
  ],
+ "GiantVM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "GiantVM is a real distributed hypervisor based on QEMU-KVM."
+  }
+ ],
+ "H3C CAS": [
+  {
+   "first_why": "Management platform; CVK hypervisor naming unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "H3C's virtualization platform; its CVK hypervisor is KVM-based."
+  }
+ ],
+ "HOSS": [
+  {
+   "first_why": "HOSS is listed, but I can't confirm it's a hypervisor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Unknown project; listing alone does not show it is a hypervisor."
+  }
+ ],
+ "Heckler": [
+  {
+   "first_why": "Heckler is an attack on confidential VMs, not a hypervisor; could be a malicious hypervisor tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "An attack on confidential VMs, not a hypervisor."
+  }
+ ],
+ "Hedron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Hedron, NOVA-derived microhypervisor"
+  }
+ ],
+ "Hitachi Virtage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Hitachi's Virtage mainframe-style hypervisor"
+  }
+ ],
+ "Huawei FusionCompute": [
+  {
+   "first_why": "Virtualization platform; may not be a distinct hypervisor name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Huawei's server hypervisor, Xen-based then KVM-based."
+  }
+ ],
+ "HyperBone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "HyperBone is a real minimalistic VT-x hypervisor for Windows."
+  }
+ ],
+ "HyperDbg": [
+  {
+   "first_why": "HyperDbg is a hypervisor-assisted debugger built on its own hypervisor; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "A debugger product; its hypervisor is an internal component."
+  }
+ ],
  "HyperKit": [
   {
    "outcome": "accepted",
@@ -42,6 +253,66 @@
    "verdict": "accept",
    "when": "2026-12-22 05:31 UTC",
    "why": "HyperKit is a real macOS hypervisor toolkit based on xhyve, used by Docker."
+  }
+ ],
+ "HyperPlatform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "HyperPlatform, Windows VT-x hypervisor framework"
+  }
+ ],
+ "Hyperlight": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Microsoft Hyperlight micro-VM library/VMM"
+  }
+ ],
+ "Intel HAXM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Intel HAXM is a real hardware-assisted x86 hypervisor for emulator acceleration."
+  }
+ ],
+ "Mac-on-Linux": [
+  {
+   "first_why": "PowerPC Mac OS virtualizer; classification unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Ran Mac OS on PowerPC Linux using virtualization."
+  }
+ ],
+ "MemoryRanger": [
+  {
+   "first_why": "MemoryRanger is a hypervisor-based memory protection research tool; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Thin hypervisor for kernel memory isolation, built on DdiMon."
+  }
+ ],
+ "Mentor Embedded Hypervisor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Mentor/Siemens embedded hypervisor"
   }
  ],
  "Merge": [
@@ -74,6 +345,71 @@
    "verdict": "accept",
    "when": "2026-12-22 19:09 UTC",
    "why": "SCO/Locus Merge ran DOS/Windows guests via virtual 8086 mode"
+  },
+  {
+   "first_why": "Merge is a Windows-on-Unix virtualization software; unclear whether it is a true VMM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "SCO/Locus Merge ran DOS/Windows guests via virtual 8086 mode"
+  }
+ ],
+ "MicroV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "MicroV is a real Bareflank-based microhypervisor."
+  }
+ ],
+ "MiniVisorPkg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "MiniVisorPkg is a real minimal Intel VT-x hypervisor for Windows."
+  }
+ ],
+ "Multiple Domain Facility": [
+  {
+   "of": "Amdahl Multiple Domain Facility",
+   "outcome": "left: alias of 'Amdahl Multiple Domain Facility', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Same product, shortened name"
+  }
+ ],
+ "NoirVisor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "NoirVisor is a real hardware-accelerated hypervisor for VT-x and AMD-V."
+  }
+ ],
+ "OpenVMM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Microsoft OpenVMM virtual machine monitor"
+  }
+ ],
+ "PHYP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "IBM POWER Hypervisor, pHyp"
   }
  ],
  "Palacios": [
@@ -83,6 +419,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:31 UTC",
    "why": "Palacios is a real VMM from Northwestern/UNM for HPC."
+  }
+ ],
+ "Propolis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Oxide's bhyve userspace VMM"
   }
  ],
  "Proxmox Virtual Environment": [
@@ -95,6 +440,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:56 UTC",
    "why": "Proxmox VE is commonly named as a bare-metal KVM hypervisor"
+  }
+ ],
+ "Qualcomm Hypervisor Execution Environment": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Qualcomm's QHEE hypervisor"
+  }
+ ],
+ "Ramooflax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Ramooflax is a real bare-metal hypervisor for x86 with a debugger."
   }
  ],
  "Red Hat Virtualization": [
@@ -148,6 +511,39 @@
    "why": "Versioned name of SVISTA (Serenity Virtual Station), a hosted hypervisor."
   }
  ],
+ "Salus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Rivos RISC-V hypervisor/TEE manager"
+  }
+ ],
+ "Samsung RKP": [
+  {
+   "first_why": "EL2 kernel protection; not clearly a hypervisor",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Samsung's EL2 security hypervisor (uH) behind Knox kernel protection."
+  }
+ ],
+ "Sangfor aSV": [
+  {
+   "first_why": "Sangfor virtualization product; likely KVM-based",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Sangfor's KVM-based server virtualization hypervisor."
+  }
+ ],
  "SeKVM": [
   {
    "outcome": "accepted",
@@ -157,6 +553,24 @@
    "why": "SeKVM is a real verified KVM variant from Columbia research."
   }
  ],
+ "SecVisor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "SecVisor, 2007 paper tiny hypervisor"
+  }
+ ],
+ "SimpleSvm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "SimpleSvm is a real minimal AMD SVM hypervisor for Windows."
+  }
+ ],
  "SimpleVisor": [
   {
    "outcome": "accepted",
@@ -164,6 +578,27 @@
    "verdict": "accept",
    "when": "2026-12-22 05:31 UTC",
    "why": "SimpleVisor is a real minimalist Intel VT-x hypervisor by Alex Ionescu."
+  }
+ ],
+ "Solo5": [
+  {
+   "first_why": "Solo5 is a unikernel sandbox base; its hvt tender acts as a VMM, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Unikernel sandbox; its hvt (ukvm) tender is a minimal KVM-based VMM."
+  }
+ ],
+ "StratoVirt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "openEuler StratoVirt VMM"
   }
  ],
  "SubVirt": [
@@ -187,6 +622,27 @@
    "why": "Sun's Xen-derived xVM Hypervisor, a distinct named product"
   }
  ],
+ "Terra": [
+  {
+   "first_why": "Terra trusted VMM paper; name ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Trusted VMM from the SOSP 2003 Terra paper."
+  }
+ ],
+ "TrustVisor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "TrustVisor, CMU research hypervisor"
+  }
+ ],
  "UTM": [
   {
    "outcome": "accepted",
@@ -194,6 +650,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:56 UTC",
    "why": "UTM is a macOS/iOS virtual machine app built on QEMU, a hosted VMM."
+  }
+ ],
+ "Uhyve": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Uhyve unikernel hypervisor"
   }
  ],
  "VMware": [
@@ -235,6 +700,75 @@
    "why": "VMware's ESXi platform; free ESXi was sold as vSphere Hypervisor"
   }
  ],
+ "VOSYSmonitor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "VOSYSmonitor automotive hypervisor"
+  }
+ ],
+ "Veertu Desktop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Veertu Desktop, macOS hypervisor-based VM app"
+  }
+ ],
+ "ViDeZZo": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "ViDeZZo is a virtual device fuzzer, not a hypervisor."
+  }
+ ],
+ "Vitriol": [
+  {
+   "first_why": "Research Mac hypervisor rootkit; not clearly a hypervisor product",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Dai Zovi's VT-x hypervisor rootkit for Mac OS X, a thin VMM."
+  }
+ ],
+ "VivienneVMM": [
+  {
+   "first_why": "VivienneVMM is a hypervisor-based debugger built on its own VMM; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "A named VMM, used for hypervisor-based debugging."
+  }
+ ],
+ "VxWorks Hypervisor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Wind River VxWorks Hypervisor"
+  }
+ ],
+ "WeSee": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "WeSee is an attack on SEV-SNP confidential VMs, not a hypervisor."
+  }
+ ],
  "Win4Lin": [
   {
    "first_why": "Win4Lin ran Windows on Linux via a modified QEMU/virtualization; borderline.",
@@ -265,6 +799,169 @@
    "verdict": "accept",
    "when": "2026-12-22 19:09 UTC",
    "why": "Ran Windows guests on Linux via Merge, later QEMU/KQEMU"
+  },
+  {
+   "first_why": "Linux virtualization product; hypervisor status unclear",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Ran Windows on Linux; later versions were virtualization software built on QEMU/KQEMU."
+  }
+ ],
+ "XMHF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "XMHF, research hypervisor framework"
+  }
+ ],
+ "applepie": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "applepie is a real Rust hypervisor project for Apple-style x86 virtualization."
+  }
+ ],
+ "awesome-sandbox": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "awesome-sandbox is a curated list, not a hypervisor."
+  }
+ ],
+ "gbhv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "gbhv is a real Intel VT-x hypervisor for Windows."
+  }
+ ],
+ "go-microvm": [
+  {
+   "first_why": "go-microvm is a Go library for microVMs, likely a wrapper, not certain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "May be only a Go wrapper library rather than a VMM."
+  }
+ ],
+ "hvisor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "hvisor Rust Type-1 hypervisor"
+  }
+ ],
+ "hvpp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "hvpp Intel VT-x hypervisor"
+  }
+ ],
+ "illusion-rs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "illusion-rs is a real Rust UEFI hypervisor project."
+  }
+ ],
+ "kHypervisor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "kHypervisor is a real lightweight Intel VT-x hypervisor."
+  }
+ ],
+ "kvmtool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "kvmtool, lightweight KVM VMM"
+  }
+ ],
+ "libkrun": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "libkrun is a real KVM-based VMM library for microVMs."
+  }
+ ],
+ "mythril": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "mythril is a real Rust Intel hypervisor project."
+  }
+ ],
+ "napoca": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "napoca is Bitdefender's real Napoca Hypervisor, open sourced."
+  }
+ ],
+ "orange_slice": [
+  {
+   "first_why": "orange_slice is a hypervisor-related project listed, but I can't confirm details.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Brandon Falk's research kernel and hypervisor."
+  }
+ ],
+ "rustyvisor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "rustyvisor is a real Rust type-1 hypervisor project."
+  }
+ ],
+ "vbh": [
+  {
+   "first_why": "vbh is a hypervisor-based project listed, but details are uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "Possibly Bitdefender's virtualization-based hardening hypervisor; unconfirmed."
   }
  ],
  "vkernel": [
@@ -286,6 +983,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:56 UTC",
    "why": "User-level x86 code sandbox, not a virtual machine monitor"
+  }
+ ],
+ "zpp_hypervisor": [
+  {
+   "first_why": "zpp_hypervisor is a hypervisor repository, but obscure and uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:09 UTC",
+   "why": "A small C++ hypervisor project."
   }
  ]
 }

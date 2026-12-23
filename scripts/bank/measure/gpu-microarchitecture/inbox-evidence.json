@@ -1,4 +1,12 @@
 {
+ "AGX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple AGX, Apple GPU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ATI Mach": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
@@ -29,6 +37,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Albiorix": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PowerVR Albiorix",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Apple6": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple GPU family 6, Apple family 6",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Apple9": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple GPU family 9, Apple family 9",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Arctic Islands": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
@@ -43,6 +75,14 @@
    "text": "ARM Mali",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Blackhole": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CDNA": [
@@ -71,12 +111,26 @@
    "when": "2026-12-06"
   }
  ],
- "Fahrenheit": [
+ "Chunxiao": [
+  {
+   "source": "url:https://zh.wikipedia.org/wiki/摩尔线程",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
   {
    "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
+   "under": "named by claude-opus-5-6-r1; also called Chun Xiao, Moore Threads Chunxiao",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FlexGrip": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FlexGripPlus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Flipper": [
@@ -94,6 +148,14 @@
    "under": "Graphics Core Next; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "GLINT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3Dlabs GLINT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GMA": [
@@ -161,6 +223,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Glaze3D": [
+  {
+   "source": "https://en.wikipedia.org/wiki/3dfx",
+   "text": "Glaze3D",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Graphics Core Next": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
@@ -182,6 +252,14 @@
    "text": "Hollywood",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Huagang": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hua Gang, Moore Threads Huagang",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IMG A-Series": [
@@ -254,20 +332,6 @@
    "under": "PowerVR; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "Imageon": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
-   "text": "Imageon",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
-   "text": "Imageon",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "InfiniteReality": [
@@ -411,6 +475,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Maleoon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HiSilicon Maleoon, Huawei Maleoon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Mali": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
@@ -439,6 +511,12 @@
    "text": "NV2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/3dfx",
+   "text": "NV2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NV2A": [
@@ -454,6 +532,14 @@
    "under": "torvalds/linux/drivers/gpu/drm/nouveau/nvkm/engine/gr (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Nvidia NV1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/3dfx",
+   "text": "Nvidia NV1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Nyuzi": [
@@ -472,12 +558,44 @@
    "when": "2026-12-07"
   }
  ],
+ "Permedia": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 3Dlabs Permedia",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Photon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PowerVR Photon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pinghu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Moore Threads Pinghu, Ping Hu",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Pixel-Planes": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "PixelFlow": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called UNC PixelFlow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Polaris (Arctic Islands)": [
@@ -508,6 +626,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PowerVR CLX2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CLX2, Holly",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PowerVR Furian": [
   {
    "source": "https://en.wikipedia.org/wiki/PowerVR",
@@ -517,6 +643,14 @@
    "when": "2026-12-21"
   }
  ],
+ "PowerVR MBX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MBX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PowerVR Series 2": [
   {
    "source": "https://en.wikipedia.org/wiki/PowerVR",
@@ -524,6 +658,14 @@
    "under": "PowerVR; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "Quyuan": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Moore Threads Quyuan, Qu Yuan",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "R400": [
@@ -610,6 +752,12 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called N64 RCP, RCP, RDP, Reality Display Processor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "RealityEngine": [
@@ -618,6 +766,14 @@
    "text": "3D graphics hardware architecture",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Rendition Vérité V1000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/3dfx",
+   "text": "Vérité V1000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Riva 128": [
@@ -642,6 +798,20 @@
    "text": "Riva TNT2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/3dfx",
+   "text": "RIVA TNT2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "S3 Chrome": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called S3 Chrome",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "S3 Savage": [
@@ -658,6 +828,22 @@
    "text": "Accelerator graphics chipset",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Simty": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Simty core",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sudi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Moore Threads Sudi, Su Di",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "TeraScale": [
@@ -680,6 +866,14 @@
    "when": "2026-12-06"
   }
  ],
+ "TrueGPU": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lisuan TrueGPU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "UDNA": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
@@ -697,6 +891,28 @@
    "when": "2026-12-21"
   }
  ],
+ "VSA-100": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/3dfx",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3dfx VSA-100, Napalm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ventus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ventus GPGPU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VideoCore": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
@@ -709,6 +925,134 @@
    "text": "VideoCore",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VideoCore VI": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/VideoCore",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called V3D, VideoCore 6",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vivante GC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GC, Vivante",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Voodoo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/3dfx",
+   "text": "Voodoo Graphics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/3dfx",
+   "text": "Voodoo Rush",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Voodoo 4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/3dfx",
+   "text": "Voodoo 4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Voodoo 5": [
+  {
+   "source": "https://en.wikipedia.org/wiki/3dfx",
+   "text": "Voodoo 5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Voodoo Banshee": [
+  {
+   "source": "https://en.wikipedia.org/wiki/3dfx",
+   "text": "Voodoo Banshee",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Voodoo2": [
+  {
+   "source": "wiki:Category:Graphics cards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Voodoo2",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SST-2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/3dfx",
+   "text": "Voodoo2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Voodoo3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/3dfx",
+   "text": "Voodoo3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vortex": [
+  {
+   "source": "github:aolofsson/awesome-opensource-hardware README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Vortex (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Vortex GPGPU, Vortex RISC-V GPU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vérité": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/3dfx",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Rendition Verite, Verite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Xe": [

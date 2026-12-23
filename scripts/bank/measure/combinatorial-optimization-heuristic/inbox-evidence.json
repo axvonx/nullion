@@ -7,6 +7,34 @@
    "when": "2026-12-21"
   }
  ],
+ "2-opt*": [
+  {
+   "source": "github:yorak/VeRyPy README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Travelling_salesman_problem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 2-opt star",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Adaptive Novelty+": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AdaptNovelty+",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Adaptive simulated annealing": [
   {
    "source": "https://en.wikipedia.org/wiki/Adaptive_simulated_annealing",
@@ -37,6 +65,22 @@
    "text": "Ant Lion Optimizer",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Apparent tardiness cost": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ATC, ATC rule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Apparent tardiness cost rule": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ATC rule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Artificial Algae Algorithm": [
@@ -79,6 +123,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Bacterial foraging optimization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called BFO, BFOA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bat Algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
@@ -93,12 +145,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Bayesian optimization algorithm": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BOA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Best-fit bin packing": [
   {
    "source": "https://en.wikipedia.org/wiki/Best-fit_bin_packing",
    "text": "Online algorithm for bin packing",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Best-fit decreasing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BFD, best fit decreasing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Biogeography-Based Optimization": [
@@ -117,12 +191,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Bottom-left heuristic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BL heuristic, bottom-left",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bottom-left-fill": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BLF, bottom-left fill",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bumblebees Mating Optimization": [
   {
    "source": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
    "text": "Bumble Bees Mating Optimization",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CMA-ES": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
+   "text": "CMA-ES",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Campbell-Dudek-Smith heuristic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CDS, CDS heuristic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cellular evolutionary algorithm": [
@@ -173,6 +279,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Coefficient diving": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called coef diving",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Colliding Bodies Optimization": [
   {
    "source": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
@@ -187,6 +301,36 @@
    "text": "Color Harmony Algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Compact Bacterial Foraging Optimization": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
+   "text": "Compact Bacterial Foraging Optimization",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Compact genetic algorithm": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cGA, compact GA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Convex hull insertion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Coral Reefs Optimization Algorithm": [
@@ -211,6 +355,30 @@
    "text": "Cricket Algorithm",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Critical ratio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called critical ratio rule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Critical ratio rule": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called critical ratio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cross-exchange": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CROSS exchange, cross exchange",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Crow Search Algorithm": [
@@ -245,6 +413,32 @@
    "when": "2026-12-06"
   }
  ],
+ "DSatur": [
+  {
+   "source": "github:networkx/networkx networkx/algorithms/coloring/greedy_coloring.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Graph coloring",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:DSatur",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called degree of saturation, saturation largest first",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Dhole Optimization Algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
@@ -259,6 +453,14 @@
    "text": "Differential Evolution",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Distance induced neighborhood search": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DINS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Divine Religions Algorithm": [
@@ -291,6 +493,20 @@
    "text": "Eagle Strategy",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Earliest due date (EDD)": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Shifting_bottleneck_heuristic",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called EDD, EDD rule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Electromagnetic Field Optimization": [
@@ -357,6 +573,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Extended compact genetic algorithm": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ECGA, extended compact GA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Feasibility jump": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FJ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Feasibility pump": [
+  {
+   "source": "url:https://www.scipopt.org/doc/html/group__PRIMALHEURISTICS.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called feaspump",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Fiduccia–Mattheyses algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Fiduccia%E2%80%93Mattheyses_algorithm",
@@ -387,6 +639,22 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Fisher-Jaikumar algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fisher and Jaikumar, generalized assignment heuristic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fisher-Jaikumar heuristic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called generalized assignment heuristic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Flower Pollination Algorithm": [
@@ -437,6 +705,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Gravitational search algorithm": [
+  {
+   "source": "github:fcampelo/EC-Bestiary README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_metaphor-based_metaheuristics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GSA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Great Wall Construction Algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
@@ -469,6 +757,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Guided diving": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called guided dive",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Guillotine algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called guillotine packing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hannibal Barca Optimizer": [
   {
    "source": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
@@ -499,6 +803,28 @@
    "text": "Heap-Based Optimizer",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hierarchical Bayesian optimization algorithm": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hBOA, hierarchical BOA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hill climbing with learning": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
+   "text": "Hill climbing with learning",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Hunting Search": [
@@ -587,6 +913,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Leiden algorithm": [
+  {
+   "source": "wiki:Category:Network theory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Leiden algorithm",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Lightning Search Algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
@@ -595,12 +941,102 @@
    "when": "2026-12-06"
   }
  ],
+ "Linkage tree genetic algorithm": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LTGA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Lion Optimization Algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
    "text": "Lion Optimization Algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Local branching": [
+  {
+   "source": "url:https://www.scipopt.org/doc/html/group__PRIMALHEURISTICS.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called local branching heuristic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Longest processing time (LPT)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called LPT rule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Louvain method": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Community_structure",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Graph_partition",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Network theory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Louvain method",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Louvain algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MIMIC": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MIMIC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Maximal rectangles": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MaxRects, max rects",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mayfly Optimization Algorithm": [
@@ -643,6 +1079,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Most work remaining": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MWKR, MWR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Moth-Flame Optimization": [
   {
    "source": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
@@ -659,12 +1103,58 @@
    "when": "2026-12-21"
   }
  ],
+ "Multilevel graph partitioning": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Graph_partition",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called multilevel partitioning",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NEH heuristic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NEH, Nawaz-Enscore-Ham",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Nearest insertion": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Next-fit decreasing height": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NFDH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Novelty": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Novelty+",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Novelty+": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Novelty plus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Owl Search Algorithm": [
@@ -675,6 +1165,30 @@
    "when": "2026-12-06"
   }
  ],
+ "PAWS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PAWS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "POPMUSIC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called partial optimization metaheuristic under special intensification conditions",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Palmer's heuristic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Palmer slope index, slope index",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Parallel tempering": [
   {
    "source": "model memory",
@@ -683,12 +1197,60 @@
    "when": "2026-12-21"
   }
  ],
+ "PartialCol": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PartialCol algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Path cheapest arc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PATH_CHEAPEST_ARC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Petal algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called petal heuristic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Political Optimizer": [
   {
    "source": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
    "text": "Political Optimizer",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Probabilistic Incremental Program Evolution": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
+   "text": "Probabilistic incremental program evolution",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Probability Collectives": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
+   "text": "Probability collectives",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Proximity search": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called proximity heuristic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Puma Optimizer": [
@@ -723,6 +1285,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Relaxation enforced neighborhood search": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RENS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Relaxation induced neighborhood search": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RINS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "River Formation Dynamics": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_metaphor-based_metaheuristics",
@@ -737,6 +1315,28 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Route-first cluster-second": [
+  {
+   "source": "github:yorak/VeRyPy README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called route first, cluster second",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Scaling and probabilistic smoothing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SAPS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Secretary bird optimization algorithm": [
@@ -755,6 +1355,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Selfish Gene Algorithm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
+   "text": "Selfish Gene Algorithm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Shift-and-propagate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called shift and propagate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Shifting bottleneck heuristic": [
   {
    "source": "https://en.wikipedia.org/wiki/Shifting_bottleneck_heuristic",
@@ -763,12 +1379,42 @@
    "when": "2026-12-07"
   }
  ],
+ "Shortest processing time (SPT)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SPT, SPT rule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sine Cosine Algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
    "text": "Sine Cosine Algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Skyline algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called skyline bottom-left, skyline packing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Smallest-last ordering": [
+  {
+   "source": "github:networkx/networkx networkx/algorithms/coloring/greedy_coloring.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called smallest-last ordering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Snow Ablation Optimizer": [
@@ -819,6 +1465,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Spectral bisection": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Graph_partition",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called spectral partitioning",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Spider Monkey Optimization": [
   {
    "source": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
@@ -859,12 +1519,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Steady-state genetic algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SSGA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Stellar Oscillation Optimizer": [
   {
    "source": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
    "text": "Stellar Oscillation Optimizer",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Step counting hill climbing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SCHC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Stochastic Diffusion Search": [
@@ -899,12 +1575,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Survey propagation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sweep algorithm": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "TabuCol": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tabucol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Teaching-Learning-Based Optimization": [
@@ -929,6 +1621,20 @@
    "text": "Tianji’s Horse Racing Optimization",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Univariate marginal distribution algorithm (UMDA)": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called UMDA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Variable neighbourhood descent": [
@@ -995,12 +1701,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Welsh–Powell algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Welsh-Powell, largest first",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Whale Optimization Algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
    "text": "Whale Optimization Algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Worst-fit": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Bin_packing_problem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WF, worst fit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "artificial bee colony": [
@@ -1025,6 +1753,22 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "particle swarm optimization": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
+   "text": "Compact Particle Swarm Optimization",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "probSAT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

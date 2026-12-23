@@ -96,6 +96,87 @@
    "why": "Named VSA-100 Voodoo4 model, listed although never released."
   }
  ],
+ "AMD Fiji": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Fiji is a GPU codename/microarchitecture die, not a product; products are Radeon R9 Fury."
+  }
+ ],
+ "AMD Instinct MI100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Instinct MI100 is a named compute accelerator GPU."
+  }
+ ],
+ "AMD Instinct MI210": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Instinct MI210 is a named compute accelerator GPU."
+  }
+ ],
+ "AMD Instinct MI250": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Instinct MI250 is a named compute accelerator GPU."
+  }
+ ],
+ "AMD Instinct MI300A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Instinct MI300A is a named accelerator APU product."
+  }
+ ],
+ "AMD Instinct MI325X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real AMD Instinct compute accelerator."
+  }
+ ],
+ "AMD Instinct MI355X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real AMD Instinct compute accelerator."
+  }
+ ],
+ "AMD Radeon HD 4000 series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Radeon HD 4000 series is a real product line."
+  }
+ ],
+ "AMD Radeon HD 5000 series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Radeon HD 5000 series is a real product line."
+  }
+ ],
  "AMD Radeon Pro": [
   {
    "outcome": "accepted",
@@ -105,6 +186,30 @@
    "why": "Radeon Pro is a real AMD professional product line"
   }
  ],
+ "ASPEED AST2400": [
+  {
+   "first_why": "BMC graphics chip; borderline display adapter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Server VGA display adapter in ASPEED BMCs, supported by the Linux ast driver"
+  }
+ ],
+ "ASPEED AST2500": [
+  {
+   "first_why": "BMC graphics chip; borderline display adapter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Server VGA display adapter in ASPEED BMCs, supported by the Linux ast driver"
+  }
+ ],
  "ATI 8514/Ultra": [
   {
    "outcome": "accepted",
@@ -112,6 +217,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:50 UTC",
    "why": "ATI 8514/Ultra is a real historical display adapter"
+  }
+ ],
+ "ATI Graphics Solution": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real ATI Small Wonder Graphics Solution display adapter."
   }
  ],
  "ATI Graphics Wonder": [
@@ -840,6 +954,13 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Internal name of the Adreno X1-45."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real Adreno GPU name, internal name of X1-45."
   }
  ],
  "Adreno 730": [
@@ -877,6 +998,13 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Internal name of the Adreno X1-85."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real Adreno GPU name, internal name of X1-85."
   }
  ],
  "Adreno 750": [
@@ -970,6 +1098,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 04:50 UTC",
    "why": "Adreno A-series label not verifiable as a shipped product name"
+  },
+  {
+   "first_why": "A-series naming unclear; row text suggests generation label, not a product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Adreno A-series label not verifiable as a shipped product name"
   }
  ],
  "Adreno A12": [
@@ -981,6 +1119,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 04:50 UTC",
+   "why": "Adreno A-series label not verifiable as a shipped product name"
+  },
+  {
+   "first_why": "A-series naming unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:08 UTC",
    "why": "Adreno A-series label not verifiable as a shipped product name"
   }
  ],
@@ -994,6 +1142,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 04:50 UTC",
    "why": "Adreno A-series label not verifiable as a shipped product name"
+  },
+  {
+   "first_why": "A-series naming unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Adreno A-series label not verifiable as a shipped product name"
   }
  ],
  "Adreno A22": [
@@ -1005,6 +1163,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 04:50 UTC",
+   "why": "Adreno A-series label not verifiable as a shipped product name"
+  },
+  {
+   "first_why": "A-series naming unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:08 UTC",
    "why": "Adreno A-series label not verifiable as a shipped product name"
   }
  ],
@@ -1018,6 +1186,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 04:50 UTC",
    "why": "Adreno A-series label not verifiable as a shipped product name"
+  },
+  {
+   "first_why": "A-series naming unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Adreno A-series label not verifiable as a shipped product name"
   }
  ],
  "Adreno A33": [
@@ -1029,6 +1207,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 04:50 UTC",
+   "why": "Adreno A-series label not verifiable as a shipped product name"
+  },
+  {
+   "first_why": "A-series naming unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:08 UTC",
    "why": "Adreno A-series label not verifiable as a shipped product name"
   }
  ],
@@ -1142,6 +1330,13 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Wikipedia's shorthand for the HD 3650 model."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real All-in-Wonder HD product line."
   }
  ],
  "All-in-Wonder HD 3650": [
@@ -1188,6 +1383,13 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "64 MB DV variant of the same line."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real ATI All-in-Wonder product."
   }
  ],
  "All-in-Wonder VE": [
@@ -1253,6 +1455,24 @@
    "why": "Real S3 mobile graphics chipset product."
   }
  ],
+ "Biren BR100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Biren BR100 is a named GPGPU accelerator."
+  }
+ ],
+ "Biren BR104": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Biren BR104 is a named GPU product."
+  }
+ ],
  "Chips & Technologies 82C480": [
   {
    "outcome": "accepted",
@@ -1260,6 +1480,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:50 UTC",
    "why": "Real 8514/A-compatible graphics chip/adapter from Chips & Technologies."
+  }
+ ],
+ "Chips and Technologies 65550": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real C&T laptop graphics chip, a historical display adapter."
   }
  ],
  "Chips and Technologies F82C481": [
@@ -1479,6 +1708,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:50 UTC",
    "why": "Real S3 Chrome9 HCM chipset variant."
+  }
+ ],
+ "DEC TGA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "DEC TGA (ZLXp) was a real graphics adapter family."
   }
  ],
  "Dell NEC MVA-1024": [
@@ -2060,6 +2298,18 @@
    "why": "AMD FireStream compute accelerator on RV670, a named GPU lineage."
   }
  ],
+ "Flipper": [
+  {
+   "first_why": "Real GameCube GPU, but console GPU and ambiguous bare name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "ATI-designed GameCube GPU, a named integrated graphics product"
+  }
+ ],
  "GammaChrome S14": [
   {
    "outcome": "accepted",
@@ -2086,6 +2336,13 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Variant of GammaChrome S18."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real S3 GammaChrome product."
   }
  ],
  "GammaChrome S18 Pro": [
@@ -2096,6 +2353,13 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Variant of GammaChrome S18."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real S3 GammaChrome product."
   }
  ],
  "GammaChrome S19": [
@@ -2277,6 +2541,13 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "LE variant of GeForce 6150."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real GeForce 6 integrated GPU product."
   }
  ],
  "GeForce 6150SE": [
@@ -2287,6 +2558,13 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "SE variant of GeForce 6150."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real GeForce 6 integrated GPU product."
   }
  ],
  "GeForce 6200": [
@@ -2306,6 +2584,14 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "AGP bus variant of the 6200"
+  },
+  {
+   "of": "GeForce 6200",
+   "outcome": "aliased to GeForce 6200",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Bus-interface variant of GeForce 6200."
   }
  ],
  "GeForce 6200 LE": [
@@ -2325,6 +2611,14 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "512 MB memory variant of the 6200 LE"
+  },
+  {
+   "of": "GeForce 6200",
+   "outcome": "aliased to GeForce 6200",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Memory/trim variant of GeForce 6200."
   }
  ],
  "GeForce 6200 PCI": [
@@ -2335,6 +2629,14 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "PCI bus variant of the 6200"
+  },
+  {
+   "of": "GeForce 6200",
+   "outcome": "aliased to GeForce 6200",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "PCI variant of GeForce 6200."
   }
  ],
  "GeForce 6200 SE TurboCache": [
@@ -2487,6 +2789,14 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "AGP bus variant of 6800 LE"
+  },
+  {
+   "of": "GeForce 6800",
+   "outcome": "aliased to GeForce 6",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "AGP LE variant of GeForce 6800."
   }
  ],
  "GeForce 6800 Ultra AGP": [
@@ -2624,6 +2934,14 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "AGP bus variant of 7300 GT"
+  },
+  {
+   "of": "GeForce 7300 GT",
+   "outcome": "aliased to GeForce 7300 GT",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "AGP variant of 7300 GT."
   }
  ],
  "GeForce 7300 LE": [
@@ -2689,6 +3007,14 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "AGP bus variant of the 7600 GT."
+  },
+  {
+   "of": "GeForce 7600 GT",
+   "outcome": "aliased to GeForce 7600 GT",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "AGP variant of 7600 GT."
   }
  ],
  "GeForce 7600 LE": [
@@ -2717,6 +3043,14 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "AGP variant of the 7800 GS."
+  },
+  {
+   "of": "GeForce 7800 GS",
+   "outcome": "left: alias of 'GeForce 7800 GS', which is no tiered answer",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "AGP variant of 7800 GS."
   }
  ],
  "GeForce 7800 GS+ AGP": [
@@ -2729,6 +3063,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
+   "why": "Partner G71 variant of the 7800 GS AGP"
+  },
+  {
+   "first_why": "GS+ AGP is a distinct-ish variant; unclear whether to count it separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GeForce 7800 GS",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
    "why": "Partner G71 variant of the 7800 GS AGP"
   }
  ],
@@ -2767,6 +3112,14 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "AGP variant of the 7900 GS."
+  },
+  {
+   "of": "GeForce 7900 GS",
+   "outcome": "aliased to GeForce 7900 GS",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "AGP variant of 7900 GS."
   }
  ],
  "GeForce 7900 GT": [
@@ -2813,6 +3166,14 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "AGP variant of the 7950 GT."
+  },
+  {
+   "of": "GeForce 7950 GT",
+   "outcome": "aliased to GeForce 7950 GT",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "AGP variant of 7950 GT."
   }
  ],
  "GeForce 8100 + nForce 720a": [
@@ -2825,6 +3186,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
+   "why": "IGP plus chipset pairing; the GPU is GeForce 8100"
+  },
+  {
+   "first_why": "GPU plus chipset combination label, not a clean card name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GeForce 8100",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
    "why": "IGP plus chipset pairing; the GPU is GeForce 8100"
   }
  ],
@@ -2998,6 +3370,13 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Shorthand for the 8500 series, whose model is the 8500 GT."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "GeForce 8500 (GT) is a real named product line."
   }
  ],
  "GeForce 8500 GT": [
@@ -3156,6 +3535,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
+   "why": "Short form of the GeForce 9200M GS"
+  },
+  {
+   "first_why": "Fragment of 9200M/9300M GS; may not be a distinct product.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GeForce 9200M GS",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
    "why": "Short form of the GeForce 9200M GS"
   }
  ],
@@ -4163,6 +4553,17 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "OEM designation of the GT 705"
+  },
+  {
+   "first_why": "OEM-only GT 705; unclear if base-name alias or its own answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GeForce GT 705",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "OEM designation of the GT 705"
   }
  ],
  "GeForce GT 710 OEM": [
@@ -4192,6 +4593,14 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "OEM variant of GT 720."
+  },
+  {
+   "of": "GeForce GT 720",
+   "outcome": "aliased to GeForce GT 720",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "OEM variant of GT 720."
   }
  ],
  "GeForce GT 720M": [
@@ -4210,6 +4619,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
+   "why": "OEM variant of GT 730."
+  },
+  {
+   "of": "GeForce GT 730",
+   "outcome": "left: alias of 'GeForce GT 730', which is no tiered answer",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
    "why": "OEM variant of GT 730."
   }
  ],
@@ -4247,6 +4664,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
+   "why": "OEM variant of GT 740."
+  },
+  {
+   "of": "GeForce GT 740",
+   "outcome": "aliased to GeForce GT 740",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
    "why": "OEM variant of GT 740."
   }
  ],
@@ -4750,6 +5175,14 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "OEM label on the same GTX 745 product."
+  },
+  {
+   "of": "GeForce GTX 745",
+   "outcome": "aliased to GeForce GTX 745",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "OEM-labelled GTX 745."
   }
  ],
  "GeForce GTX 760": [
@@ -5182,6 +5615,17 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "16GB laptop variant of the RTX 3080 mobile"
+  },
+  {
+   "first_why": "Laptop-exclusive 16GB RTX 3080; unclear if separate or variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GeForce RTX 3080 Mobile",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "16GB laptop variant of the RTX 3080 mobile"
   }
  ],
  "GeForce RTX 3080 Mobile": [
@@ -5221,6 +5665,14 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Mobile/laptop naming of RTX 4050."
+  },
+  {
+   "of": "GeForce RTX 4050",
+   "outcome": "aliased to GeForce RTX 4050",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Mobile variant of RTX 4050."
   }
  ],
  "GeForce RTX 4060 Laptop": [
@@ -5291,6 +5743,14 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Mobile and Laptop are the same product."
+  },
+  {
+   "of": "GeForce RTX 4080",
+   "outcome": "aliased to GeForce RTX 40",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Mobile variant of RTX 4080."
   }
  ],
  "GeForce RTX 4090 Laptop": [
@@ -5310,6 +5770,14 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Mobile and Laptop are the same product."
+  },
+  {
+   "of": "GeForce RTX 4090",
+   "outcome": "aliased to GeForce RTX 40",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Mobile variant of RTX 4090."
   }
  ],
  "GeForce RTX 5050 Laptop": [
@@ -5483,6 +5951,36 @@
    "why": "Real GeForce4 Ti model."
   }
  ],
+ "Glenfly Arise": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Glenfly Arise is a real GPU product line."
+  }
+ ],
+ "Graphics Synthesizer": [
+  {
+   "first_why": "PS2 console GPU, not clearly a graphics card.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "PlayStation 2 GPU, a named graphics processor"
+  }
+ ],
+ "HyperMemory": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "HyperMemory is a memory technology feature, not a card."
+  }
+ ],
  "IBM 1501 PGC": [
   {
    "outcome": "accepted",
@@ -5490,6 +5988,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:50 UTC",
    "why": "Real historical IBM display adapter."
+  }
+ ],
+ "IBM GXT4500P": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "IBM GXT4500P is a real workstation graphics adapter."
   }
  ],
  "IMG AXE-1-16": [
@@ -5918,6 +6425,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:50 UTC",
    "why": "Named Arm Immortalis mobile GPU product"
+  }
+ ],
+ "Innosilicon Fantasy One": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Innosilicon Fantasy One is a real GPU product."
   }
  ],
  "Intel 82720": [
@@ -6616,6 +7132,45 @@
    "why": "Named Intel UHD GPU model."
   }
  ],
+ "Jingjia Micro JM5400": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Jingjia JM5400 is a real GPU product."
+  }
+ ],
+ "Jingjia Micro JM7200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Jingjia JM7200 is a real GPU product."
+  }
+ ],
+ "Jingjia Micro JM9271": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Jingjia JM9271 is a real GPU product."
+  }
+ ],
+ "Latte": [
+  {
+   "first_why": "Wii U GPU codename, console GPU and ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "AMD-made Wii U GPU, commonly named Latte"
+  }
+ ],
  "MOS Technology 8563": [
   {
    "outcome": "accepted",
@@ -6623,6 +7178,34 @@
    "verdict": "accept",
    "when": "2026-12-22 04:50 UTC",
    "why": "Real C128 80-column video controller chip, in Wikipedia graphics chips category."
+  }
+ ],
+ "Mach": [
+  {
+   "of": "ATI Mach",
+   "outcome": "aliased to ATI Mach",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Mach series is the ATI Mach graphics line."
+  }
+ ],
+ "Macintosh Display Card 8•24": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real Apple Mac NuBus display card."
+  }
+ ],
+ "Macintosh Display Card 8•24 GC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real accelerated Apple display card, distinct product from the 8•24."
   }
  ],
  "Mali-200": [
@@ -7259,6 +7842,18 @@
    "verdict": "accept",
    "when": "2026-12-22 04:50 UTC",
    "why": "Real Matrox m3D PowerVR add-in 3D board."
+  }
+ ],
+ "Merlin": [
+  {
+   "first_why": "Ambiguous bare name; unclear which Merlin product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Cannot identify the X-Calibur Merlin graphics product"
   }
  ],
  "Mobility Radeon 7000": [
@@ -7945,6 +8540,42 @@
    "why": "Real named mobile GPU model."
   }
  ],
+ "Moore Threads MTT S3000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Moore Threads MTT S3000 is a real GPU product."
+  }
+ ],
+ "Moore Threads MTT S4000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Moore Threads MTT S4000 is a real GPU product."
+  }
+ ],
+ "Moore Threads MTT S70": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Moore Threads MTT S70 is a real GPU product."
+  }
+ ],
+ "Moore Threads MTT S80": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Moore Threads MTT S80 is a real graphics card."
+  }
+ ],
  "Motorola MC6847": [
   {
    "outcome": "accepted",
@@ -7962,6 +8593,17 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Updated variant of the MC6847."
+  },
+  {
+   "first_why": "Video display generator chip variant; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Motorola 6847",
+   "outcome": "aliased to Motorola 6847",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Updated revision of the Motorola 6847 with a 96-character ROM"
   }
  ],
  "Motorola MC6847Y": [
@@ -7972,6 +8614,29 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Interlaced variant of the MC6847 video display generator."
+  },
+  {
+   "first_why": "Video display generator chip; borderline as graphics card.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Motorola 6847",
+   "outcome": "aliased to Motorola 6847",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Interlaced variant of the Motorola 6847 video display generator"
+  }
+ ],
+ "NV2A": [
+  {
+   "first_why": "Xbox GPU chip ID, possibly a die label, console GPU.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "NVIDIA's Xbox GPU, widely known by the name NV2A"
   }
  ],
  "NVIDIA GeForce 2": [
@@ -8107,6 +8772,85 @@
    "verdict": "accept",
    "when": "2026-12-22 04:50 UTC",
    "why": "Named NVIDIA Tesla compute card model."
+  }
+ ],
+ "NeoMagic MagicGraph 256": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "NeoMagic MagicGraph 256 is a real mobile graphics chip."
+  }
+ ],
+ "NeoMagic MagicGraph 256AV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "MagicGraph 256AV is a real distinct NeoMagic product."
+  }
+ ],
+ "Oak Technology OTI-077": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Oak OTI-077 is a real VGA chip and adapter."
+  }
+ ],
+ "Oberon": [
+  {
+   "first_why": "Oberon is the PS5 GPU codename; console SoC, not a card.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "PS5 GPU/APU, listed among AMD GPUs and shipped in a product"
+  }
+ ],
+ "Oberon Plus": [
+  {
+   "first_why": "Oberon Plus is a PS5 SoC codename, not a card product.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Oberon",
+   "outcome": "left: alias of 'Oberon', which is no tiered answer",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Die-shrink revision of the PS5 Oberon chip"
+  }
+ ],
+ "Picasso II": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Picasso II is a real Amiga graphics card."
+  }
+ ],
+ "Picasso IV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Picasso IV is a real Amiga graphics card."
+  }
+ ],
+ "Piccolo SD64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Piccolo SD64 is a real Amiga graphics card."
   }
  ],
  "PowerVR CLX2": [
@@ -8542,6 +9286,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 04:50 UTC",
    "why": "Listed as unannounced PowerVR core; shipping status unclear"
+  },
+  {
+   "first_why": "Listed as unannounced; may not be a shipped product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Listed as unannounced PowerVR core; shipping status unclear"
   }
  ],
  "PowerVR GX5300": [
@@ -8651,6 +9405,13 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Lite variant of MBX."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real PowerVR MBX Lite GPU core."
   }
  ],
  "PowerVR Midas3": [
@@ -9555,6 +10316,14 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Small-form-factor edition of the same GPU."
+  },
+  {
+   "of": "RTX PRO 4000 Blackwell",
+   "outcome": "aliased to RTX PRO 4000 Blackwell",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "SFF edition of RTX PRO 4000 Blackwell."
   }
  ],
  "RTX PRO 4500 Blackwell": [
@@ -9908,6 +10677,17 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Original Radeon DDR was later renamed Radeon 7200"
+  },
+  {
+   "first_why": "Original Radeon DDR; may be alias of Radeon 7200 or Radeon.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Radeon 7200",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Original Radeon DDR was later renamed Radeon 7200"
   }
  ],
  "Radeon E2400": [
@@ -10098,6 +10878,13 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Pro SKU of HD 2400."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real Radeon HD 2400 Pro product."
   }
  ],
  "Radeon HD 2400 XT": [
@@ -10108,6 +10895,13 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "XT SKU of HD 2400."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real Radeon HD 2400 XT product."
   }
  ],
  "Radeon HD 2600": [
@@ -10127,6 +10921,13 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Pro SKU of HD 2600."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Real Radeon HD 2600 Pro product."
   }
  ],
  "Radeon HD 2600 X2": [
@@ -10912,6 +11713,15 @@
    "why": "Real OEM Radeon HD 8770 card"
   }
  ],
+ "Radeon Instinct MI60": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Radeon Instinct MI60 is a real named accelerator."
+  }
+ ],
  "Radeon M300": [
   {
    "outcome": "accepted",
@@ -11524,6 +12334,14 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Special edition variant of the RX 5700 XT."
+  },
+  {
+   "of": "Radeon RX 5700 XT",
+   "outcome": "aliased to Radeon RX 5700 XT",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Anniversary edition of RX 5700 XT."
   }
  ],
  "Radeon RX 5700M": [
@@ -11655,6 +12473,32 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Liquid-cooled variant of RX Vega 64"
+  },
+  {
+   "of": "Radeon RX Vega 64",
+   "outcome": "left: alias of 'Radeon RX Vega 64', which is no tiered answer",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Liquid-cooled variant of Vega 64."
+  }
+ ],
+ "Radeon Sky series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Radeon Sky series is a real AMD server GPU line."
+  }
+ ],
+ "Radeon Vega Frontier Edition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Radeon Vega Frontier Edition is a real named card."
   }
  ],
  "Radeon X550": [
@@ -11726,6 +12570,18 @@
    "why": "Real Amiga graphics board based on the G364"
   }
  ],
+ "Reality Coprocessor": [
+  {
+   "first_why": "N64 console graphics coprocessor, not clearly a graphics card.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Nintendo 64 graphics coprocessor, a named GPU"
+  }
+ ],
  "Rendition Vérité 2200": [
   {
    "outcome": "accepted",
@@ -11742,6 +12598,24 @@
    "verdict": "accept",
    "when": "2026-12-22 04:50 UTC",
    "why": "Real Rendition Vérité V1000 3D accelerator."
+  }
+ ],
+ "Retina Z3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Retina Z3 is a real Amiga graphics card."
+  }
+ ],
+ "S.Sparse": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "S.Sparse is not a graphics product; a table fragment."
   }
  ],
  "S3 801": [
@@ -11828,6 +12702,17 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Embedded version of the Chrome S20"
+  },
+  {
+   "first_why": "Embedded variant of Chrome S20; unclear if it counts separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "S3 Chrome S20",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Embedded version of the Chrome S20"
   }
  ],
  "S3 Graphics 4300E": [
@@ -11840,6 +12725,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
+   "why": "Embedded version of the Chrome 430"
+  },
+  {
+   "first_why": "Embedded variant of Chrome 430; unclear if it counts separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "S3 Chrome 430",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:08 UTC",
    "why": "Embedded version of the Chrome 430"
   }
  ],
@@ -11868,6 +12764,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:50 UTC",
    "why": "Real S3 Savage XP mobile graphics chipset."
+  }
+ ],
+ "S3 Savage4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "S3 Savage4 is a real 3D accelerator line."
   }
  ],
  "S3 SuperSavage": [
@@ -11933,6 +12838,15 @@
    "why": "Real S3 Vision968 motion video accelerator."
   }
  ],
+ "SGI Newport": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "SGI Newport is a real graphics subsystem and named design."
+  }
+ ],
  "SiS 305": [
   {
    "outcome": "accepted",
@@ -11940,6 +12854,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:50 UTC",
    "why": "Real SiS integrated graphics core in the 630/730."
+  }
+ ],
+ "SiS 315": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "SiS 315 is a real GPU product."
   }
  ],
  "SiS 530": [
@@ -11978,6 +12901,15 @@
    "why": "Real SiS graphics chip, a lower-clocked sibling of the SiS 6326."
   }
  ],
+ "Sigma Color 400": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Sigma Designs Color 400 was a real Mac display card."
+  }
+ ],
  "Spectre 1000": [
   {
    "outcome": "accepted",
@@ -12011,6 +12943,15 @@
    "why": "Announced 3dfx Rampage-based card name; unreleased named designs are still members."
   }
  ],
+ "Sun CG3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Sun CG3 (cgthree) is a real framebuffer card."
+  }
+ ],
  "Sun CG5": [
   {
    "first_why": "Sun CG5 TMS34010 video card; thinly documented.",
@@ -12021,6 +12962,24 @@
    "verdict": "accept",
    "when": "2026-12-22 04:50 UTC",
    "why": "Sun cgfive colour framebuffer, a legacy workstation graphics board."
+  }
+ ],
+ "Sun GX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Sun GX (CG6) is a real framebuffer card."
+  }
+ ],
+ "Sun ZX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Sun ZX (Leo) is a real 3D graphics card."
   }
  ],
  "TITAN ADA": [
@@ -12109,6 +13068,24 @@
    "why": "Toshiba's own video display chip, a TMS9918 clone sold under a separate part number."
   }
  ],
+ "Trident Blade3D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Trident Blade3D is a real graphics chip line."
+  }
+ ],
+ "Trident TGUI9440": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Trident TGUI9440 is a real graphics chip."
+  }
+ ],
  "Tseng Labs ET4000/W32i": [
   {
    "outcome": "accepted",
@@ -12135,6 +13112,33 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "Original ET4000 chip variant."
+  }
+ ],
+ "Tseng Labs ET6000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Tseng ET6000 is a real graphics chip."
+  }
+ ],
+ "VBoxVGA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "VBoxVGA is VirtualBox's emulated virtual graphics adapter."
+  }
+ ],
+ "VIA UniChrome": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "VIA UniChrome is a real integrated graphics line."
   }
  ],
  "Velocity 100": [
@@ -12200,6 +13204,36 @@
    "why": "Real VideoLogic card combining PCX2 graphics and sound."
   }
  ],
+ "Viola": [
+  {
+   "first_why": "Viola is the PS5 Pro GPU codename, not a card.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "PS5 Pro GPU, listed among AMD GPUs"
+  }
+ ],
+ "Vivante": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Vivante is a company; product cores like GC2000 are the answers."
+  }
+ ],
+ "Vivante GC2000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Vivante GC2000 is a real GPU core product."
+  }
+ ],
  "Voodoo4-2 4000": [
   {
    "first_why": "Never-released model.",
@@ -12241,6 +13275,16 @@
    "verdict": "alias",
    "when": "2026-12-22 04:50 UTC",
    "why": "WD9500 is the chip set of the PWGA-1; same product."
+  },
+  {
+   "first_why": "8514/A clone chipset; unclear if separate answer or alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Western Digital's own 8514/A-compatible chipset, a separate product like other clones"
   }
  ],
  "XGI Volari V3 XT": [
@@ -12250,6 +13294,33 @@
    "verdict": "accept",
    "when": "2026-12-22 04:50 UTC",
    "why": "Real XGI Volari V3XT GPU line, a named graphics hardware product."
+  }
+ ],
+ "XGI Volari Z7": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "XGI Volari Z7 is a real graphics chip product."
+  }
+ ],
+ "Xe": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Xe is a microarchitecture, excluded; Intel Xe naming covers architecture."
+  }
+ ],
+ "ramfb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (53 more, 2 more flagged); flagged (stayed in the Inbox): Viola (Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.); Adreno 726 (A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.); ASPEED AST2500 (A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.); Adreno 741 (Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.); Latte (Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.); Oberon (Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "ramfb is a QEMU virtual display adapter, like other virtual adapters."
   }
  ]
 }

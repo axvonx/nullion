@@ -25,16 +25,25 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - shell sort | shellsort
 - timsort | tim sort
 - Sorting network | Sort network | Sorting net (auto)
+- AlphaSort (auto)
+- address calculation sort (auto)
 
 ## Race condition
 - introsort | introspective sort
 - cocktail shaker sort | cocktail sort | shaker sort | bidirectional bubble sort
 - comb sort
 - cycle sort (auto)
-- Powersort (auto)
+- Powersort | Multiway powersort (auto)
 - pancake sorting | Pancake sort | Pancake problem (auto)
 - AKS sorting network | AKS network | Ajtai Komlós Szemerédi sorting network (auto)
 - Driftsort (auto)
+- AA-sort (auto)
+- LearnedSort (auto)
+- ShiversSort (auto)
+- Glidesort (auto)
+- Radix exchange sort (auto)
+- Tree selection sort (auto)
+- Zig-zag sort (auto)
 
 ## Heisenbug
 - pdqsort | pattern-defeating quicksort
@@ -47,7 +56,7 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - merge-insertion sort | Ford–Johnson algorithm | merge insertion | Ford–Johnson sort | Merge-insert sort (auto)
 - tournament sort (auto)
 - oscillating merge sort | oscillating sort (auto)
-- samplesort (auto)
+- samplesort | TeraSort (auto)
 - Proxmap sort (auto)
 - multi-key quicksort | three-way radix quicksort | 3-way radix quicksort (auto)
 - cubesort (auto)
@@ -88,7 +97,47 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - Ipnsort (auto)
 - IPS4o | In-place Parallel Super Scalar Samplesort (auto)
 - Shearsort (auto)
+- blitsort (auto)
+- block_indirect_sort (auto)
+- bucket oblivious sort (auto)
+- drop-merge sort (auto)
+- flat_stable_sort (auto)
+- Holy grailsort (auto)
+- melsort (auto)
+- Parallel sorting by regular sampling | PSRS (auto)
+- Peeksort (auto)
+- Quadsort (auto)
+- rotatesort (auto)
+- signature sort (auto)
+- Ska sort (auto)
+- spinsort (auto)
+- sqrtsort (auto)
+- Super Scalar String Sample Sort (auto)
+- VergeSort (auto)
+- vqsort (auto)
+- α-merge sort | alpha merge sort (auto)
+- α-stack sort | alpha stack sort (auto)
 
 ## Bit Flip
 - spaghetti sort
   note: Sorting in O(n) with a fistful of uncooked spaghetti and a table.
+
+## Inbox
+- 2-way merge sort | 2-merge sort (suggested: npe)
+- BlockQuicksort (suggested: race)
+- CRadix sort (suggested: heisenbug)
+- Cole's parallel merge sort (suggested: heisenbug)
+- LCP merge sort (suggested: heisenbug)
+- Onesweep (suggested: heisenbug)
+- adaptive ShiversSort (suggested: heisenbug)
+- balanced k-way merge sort (suggested: leak)
+- balanced merge sort (suggested: npe)
+- dual-pivot quicksort (suggested: npe)
+- External merge sort (suggested: leak)
+- forward radix sort (suggested: leak)
+- Hyperquicksort (suggested: race)
+- K-way merge sort (suggested: leak)
+- list insertion sort (suggested: leak)
+- poplar sort (suggested: heisenbug)
+- Randomized Shellsort (suggested: heisenbug)
+- rotate merge sort (suggested: heisenbug)

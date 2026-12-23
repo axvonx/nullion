@@ -1,4 +1,13 @@
 {
+ "Alibaba Cloud TSDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Alibaba Cloud TSDB (HiTSDB) is a managed time-series database service."
+  }
+ ],
  "Amazon Managed Service for Prometheus": [
   {
    "outcome": "accepted",
@@ -6,6 +15,18 @@
    "verdict": "accept",
    "when": "2026-12-22 06:04 UTC",
    "why": "Managed cloud service storing Prometheus metrics; fits managed cloud services sub-kind"
+  }
+ ],
+ "ArcticDB": [
+  {
+   "first_why": "ArcticDB is a DataFrame database used for time series; not primarily a TSDB.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Man Group's ArcticDB is a store built for financial time-series and tick data."
   }
  ],
  "Argus": [
@@ -24,6 +45,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:04 UTC",
    "why": "Azure Time Series Insights was a real managed time-series storage and analytics service"
+  }
+ ],
+ "ByteSeries": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "ByteSeries is ByteDance's in-house time-series database, published in a paper."
   }
  ],
  "Chronosphere": [
@@ -59,6 +89,54 @@
    "why": "Monitoring service, not primarily a database; monitoring systems are out of scope"
   }
  ],
+ "CnosDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "CnosDB is an open-source distributed time-series database."
+  }
+ ],
+ "Exaquantum": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Exaquantum is Yokogawa's process historian, a time-series store."
+  }
+ ],
+ "FactoryTalk Historian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "FactoryTalk Historian is Rockwell's process data historian, a time-series store."
+  }
+ ],
+ "FlashDB": [
+  {
+   "first_why": "FlashDB is an embedded time-series/KV database for MCUs, but ambiguous naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "FlashDB is an embedded MCU database whose TSDB mode is a core feature."
+  }
+ ],
+ "GaussDB(for Influx)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Huawei Cloud's managed InfluxDB-compatible time-series service."
+  }
+ ],
  "Google Cloud Managed Service for Prometheus": [
   {
    "outcome": "accepted",
@@ -66,6 +144,27 @@
    "verdict": "accept",
    "when": "2026-12-22 06:04 UTC",
    "why": "Google's managed service built on Monarch for Prometheus metrics storage"
+  }
+ ],
+ "Heracles": [
+  {
+   "first_why": "Heracles is a Facebook-related paper system; time-series database status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Heracles is a VLDB 2021 storage model for monitoring time series, not the mythological namesake."
+  }
+ ],
+ "Hosted Graphite": [
+  {
+   "outcome": "left: the precision guard flagged it (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Hosted Graphite is a managed Graphite time-series service, cited by name."
   }
  ],
  "Hydrolix": [
@@ -100,6 +199,15 @@
    "why": "Managed hosting of InfluxDB, same product"
   }
  ],
+ "InfoPlus.21": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "AspenTech InfoPlus.21 is a well-known process historian."
+  }
+ ],
  "Informix TimeSeries": [
   {
    "outcome": "accepted",
@@ -107,6 +215,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:35 UTC",
    "why": "Informix TimeSeries is a named time-series storage feature, listed on Wikipedia TSDB page"
+  }
+ ],
+ "KWDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "KWDB (KaiwuDB) is an open-source distributed multi-model time-series database."
   }
  ],
  "Librato": [
@@ -127,6 +244,24 @@
    "why": "Alibaba Cloud Lindorm is a multi-model DB with a time-series engine; real, but borderline"
   }
  ],
+ "LittleTable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "LittleTable is Cisco Meraki's time-series database described in a paper."
+  }
+ ],
+ "MarketStore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "MarketStore is Alpaca's open-source financial time-series database."
+  }
+ ],
  "Netdata": [
   {
    "outcome": "rejected",
@@ -136,6 +271,36 @@
    "why": "Netdata is a monitoring agent, not primarily a store"
   }
  ],
+ "Netdata dbengine": [
+  {
+   "first_why": "Netdata's dbengine is an embedded time-series store, but it is a component name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Netdata dbengine is Netdata's named time-series storage engine."
+  }
+ ],
+ "OneTick": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "OneTick is a tick-data time-series database."
+  }
+ ],
+ "Oracle TimeSeries": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Oracle's Time Series cartridge was a historical time-series storage product."
+  }
+ ],
  "Outlyer": [
   {
    "outcome": "rejected",
@@ -143,6 +308,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:35 UTC",
    "why": "Outlyer is a monitoring SaaS, not a named store"
+  }
+ ],
+ "Peregreen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Peregreen is a time-series storage format/database from a published paper."
   }
  ],
  "PipelineDB": [
@@ -166,6 +340,15 @@
    "why": "Promscale was Timescale's PostgreSQL-based Prometheus long-term store"
   }
  ],
+ "Shakti": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Shakti is a time-series database from Arthur Whitney (k9)."
+  }
+ ],
  "SignalFx": [
   {
    "outcome": "rejected",
@@ -173,6 +356,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:35 UTC",
    "why": "SignalFx is a monitoring SaaS, not a store by name"
+  }
+ ],
+ "TempoDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "TempoDB was a hosted time-series database service, later TempoIQ."
+  }
+ ],
+ "Tencent CTSDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Tencent Cloud CTSDB is a managed time-series database."
   }
  ],
  "Thanos": [
@@ -187,6 +388,15 @@
    "why": "Prometheus long-term metrics store, like Cortex in the examples; not the Marvel villain"
   }
  ],
+ "TimeUnion": [
+  {
+   "outcome": "left: the precision guard flagged it (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.)",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "TimeUnion is a time-series store from a research paper."
+  }
+ ],
  "Timescale Cloud": [
   {
    "of": "TimescaleDB",
@@ -197,6 +407,15 @@
    "why": "Managed hosting of TimescaleDB"
   }
  ],
+ "Vhayu Velocity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Vhayu Velocity was a tick-data time-series database."
+  }
+ ],
  "Wavefront": [
   {
    "outcome": "rejected",
@@ -204,6 +423,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:35 UTC",
    "why": "Wavefront is a monitoring and analytics service, not a named store"
+  }
+ ],
+ "eDNA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "eDNA is a real-time process historian, a time-series store."
   }
  ],
  "https://github.com/mattbostock/timbala": [
@@ -247,6 +475,17 @@
    "verdict": "alias",
    "when": "2026-12-22 06:04 UTC",
    "why": "Repo URL of Mixer's μts project"
+  },
+  {
+   "first_why": "Mixer's uts is an obscure project; name and nature unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "μts",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Repo URL of Mixer's μts project"
   }
  ],
  "https://github.com/pinusdb/pinusdb": [
@@ -288,6 +527,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:04 UTC",
    "why": "Richard Artoul's experimental TSDB built on FoundationDB, named project"
+  },
+  {
+   "first_why": "tsdb-layer is a small FoundationDB-based project; name is not distinct",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Richard Artoul's experimental TSDB built on FoundationDB, named project"
   }
  ],
  "https://github.com/traildb/traildb": [
@@ -300,6 +549,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:35 UTC",
    "why": "TrailDB stores user event trails, not timestamped measurements"
+  }
+ ],
+ "tstorage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (5 more, 0 more flagged); flagged (stayed in the Inbox): Heracles (I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.); TimeUnion (TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.); Hosted Graphite (Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.); ArcticDB (ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "tstorage is an embedded time-series database library for Go."
   }
  ],
  "μts": [

@@ -1,4 +1,28 @@
 {
+ "Aho–Johnson algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Aho-Johnson, Aho-Johnson dynamic programming code generation, optimal code generation for expression trees",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arrange Balls with adjacent of different types": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Arrange Balls with adjacent of different types",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BURS instruction selection": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BURS, bottom-up rewrite system, tree-pattern instruction selection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bellman–Ford": [
   {
    "source": "https://en.wikipedia.org/wiki/Dynamic_programming",
@@ -11,6 +35,20 @@
    "text": "Bellman",
    "via": "authority-finds.py (dynamic-programming-problem.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Bellman–Ford Shortest Path",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Best time to buy and sell stock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called buy and sell stock, stock buy and sell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Binomial coefficient": [
@@ -21,12 +59,158 @@
    "when": "2026-12-06"
   }
  ],
+ "Burst balloons": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called balloon burst problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Catalan Numbers": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "nth Catalan Number",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cherry pickup": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cherry pickup problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Climbing Stairs": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Climbing Stairs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Climbing Stairs with 3 Moves": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Climbing Stairs with 3 Moves",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Count Number of Ways to Cover a Distance": [
   {
    "source": "https://www.geeksforgeeks.org/c-programs-gq/cc-dynamic-programming-programs-gq/",
    "text": "Count Number of Ways to Cover a Distance",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Count Valid Parentheses": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Count Valid Parenthesis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Count derangements": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Count Derangements",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Count of Arithmetic Subsequences": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Count of AP Subsequences",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cutting stock problem": [
+  {
+   "source": "wiki:Cutting stock problem",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called guillotine cutting, stock cutting",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DPccp": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DPccp algorithm, DPccp join enumeration",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DPhyp": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DPhyp algorithm, DPhyp join enumeration",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DPsize": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DPsize algorithm, DPsize join enumeration",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DPsub": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DPsub algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Decode ways": [
+  {
+   "source": "url:https://www.geeksforgeeks.org/dynamic-programming/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called count decodings",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Decode Ways",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Discrete Fréchet distance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Frechet distance, coupling distance",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Distinct subsequences": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called count distinct subsequences",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Dreyfus–Wagner algorithm": [
@@ -37,6 +221,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Dungeon game": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Earley parser": [
   {
    "source": "model memory",
@@ -45,12 +237,42 @@
    "when": "2026-12-21"
   }
  ],
+ "Eisner's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Eisner algorithm, projective dependency parsing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Equipment replacement problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called machine replacement problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Felsenstein's pruning algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Felsenstein's tree-pruning algorithm, pruning algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Fibonacci numbers": [
   {
    "source": "https://en.wikipedia.org/wiki/Dynamic_programming",
    "text": "fib",
    "via": "authority-finds.py (dynamic-programming-problem.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Fibonacci numbers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Fibonacci sequence": [
@@ -85,6 +307,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Hunt–McIlroy algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Hunt-McIlroy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hunt–Szymanski algorithm": [
   {
    "source": "model memory",
@@ -101,12 +331,142 @@
    "when": "2026-12-21"
   }
  ],
+ "Interleaving string": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called interleaving strings, string interleaving",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jenks natural breaks optimization": [
+  {
+   "source": "wiki:Jenks natural breaks optimization",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fisher-Jenks algorithm, Jenks natural breaks",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Join order optimization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called join ordering, join ordering problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jump Game": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Jump Game",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Karp's minimum mean cycle algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called minimum mean cycle, minimum mean weight cycle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kleene's algorithm": [
+  {
+   "source": "wiki:Kleene's algorithm",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called McNaughton–Yamada algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Largest 1-Bordered Square": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Largest X Bordered Square",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Largest Divisible Subset": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Largest Divisible Subset",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lawler–Moore algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lawler-Moore",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Linear–quadratic regulator": [
+  {
+   "source": "wiki:Category:Optimal control",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LQR, linear quadratic control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Longest Alternating Subsequence": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Dynamic_programming",
    "text": "Longest alternating subsequence",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Longest Common Increasing Subsequence": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Longest Common Increasing Subsequence",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Longest Repeating and Non-Overlapping Substring": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Longest repeating and non-overlapping substring",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Longest Subsequence with Adjacent Difference of 1": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Longest Subsequence with 1 adjacent difference",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Longest path in a DAG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DAG longest path, critical path",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Longest path problem in a DAG": [
@@ -117,6 +477,22 @@
    "when": "2026-12-21"
   }
  ],
+ "Max A's using Special Keyboard": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Max A's using Special Keyboard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Maximal rectangle": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called largest rectangle of ones",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Maximum Size Square Sub-matrix with All 1s": [
   {
    "source": "https://www.geeksforgeeks.org/c-programs-gq/cc-dynamic-programming-programs-gq/",
@@ -125,11 +501,43 @@
    "when": "2026-12-06"
   }
  ],
+ "Maximum Sum Rectangle": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Maximum sum rectangle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Maximum Sum Rectangle in a 2D Matrix": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Maximum independent set on a tree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called maximum weight independent set on trees, tree independent set",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "McCaskill algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called McCaskill, McCaskill's algorithm, RNA partition function",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Min cost to sort strings using Reversals": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Min cost to sort strings using Reversals",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Minimum Cost Path": [
@@ -155,6 +563,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Minimum Insertions to Make a Palindrome": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Minimum insertions for palindrome",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Minimum Number of Jumps to Reach End": [
   {
    "source": "https://www.geeksforgeeks.org/c-programs-gq/cc-dynamic-programming-programs-gq/",
@@ -163,12 +579,116 @@
    "when": "2026-12-06"
   }
  ],
+ "Minimum Number of Perfect Squares": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Minimum Perfect Squares",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Minimum Path Sum in a Triangle": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Min Sum in a Triangle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Minimum vertex cover on a tree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tree vertex cover",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Multiple sequence alignment": [
   {
    "source": "model memory",
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Nth Row of Pascal's Triangle": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Nth Row of Pascal Triangle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "One-dimensional k-means": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 1D k-means, Ckmeans.1d.dp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Optimal Strategy for a Game": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Optimal Strategy for a Game",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Painter's Partition Problem": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "The painter’s partition problem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Painting Fence Problem": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Painting Fence Algorithm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Palindromic Substrings": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Palindrome Substrings Count",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pascal's Triangle": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Pascal's Triangle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Permutations with K Inversions": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Permutations with K Inversions",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Planning a company party": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called maximum weight independent set on a tree",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Polygon Triangulation Counting": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Ways to Triangulate a Polygon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "RNA secondary structure prediction": [
@@ -195,12 +715,142 @@
    "when": "2026-12-06"
   }
  ],
+ "Selinger algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Selinger optimizer, System R join ordering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Selinger join ordering": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Selinger optimizer, System R join enumeration, System R optimizer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Semi-global matching": [
+  {
+   "source": "wiki:Category:Computer vision",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Semi-global matching",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SGM, semi-global block matching",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Set Partition Counting": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Ways to Partition a Set",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Shortest path in a DAG": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Stagecoach problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called stage coach problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stock Buy and Sell": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Stock Buy and Sell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stone game": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called stone game problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sum over Subsets": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Sum over Subsets",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tile Stacking Problem": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Tile Stacking Problem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tribonacci Numbers": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Tribonacci Numbers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Unique Binary Search Trees": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Count Unique BSTs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Unique Paths II": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Paths in a Grid with Obstacles",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Unique paths": [
+  {
+   "source": "url:https://www.geeksforgeeks.org/dynamic-programming/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called grid paths, robot paths in a grid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Value iteration": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MDP value iteration, value iteration algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Wagner–Whitin algorithm": [
@@ -211,12 +861,36 @@
    "when": "2026-12-21"
   }
  ],
+ "Water Overflow": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Water Overflow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Waterman–Eggert algorithm": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Weighted Climbing Stairs": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Weighted Climbing Stairs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wildcard Pattern Matching": [
+  {
+   "source": "https://www.geeksforgeeks.org/dynamic-programming/",
+   "text": "Wildcard Pattern Matching",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Zuker algorithm": [
@@ -241,6 +915,14 @@
    "text": "0/1 Knapsack Problem",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "optimal polygon triangulation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called minimum cost polygon triangulation, minimum weight triangulation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "rod cutting": [

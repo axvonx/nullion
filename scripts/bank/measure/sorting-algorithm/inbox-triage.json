@@ -1,4 +1,23 @@
 {
+ "2-way merge sort": [
+  {
+   "of": "merge sort",
+   "outcome": "left: proposed as an alias of merge sort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Variant of merge sort; variants count as the base answer."
+  }
+ ],
+ "AA-sort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "AA-sort is a real SIMD sorting algorithm (Inoue et al.)."
+  }
+ ],
  "AKS sorting network": [
   {
    "outcome": "accepted",
@@ -6,6 +25,54 @@
    "verdict": "accept",
    "when": "2026-12-22 05:58 UTC",
    "why": "AKS sorting network is a real named O(log n) depth parallel sorting network."
+  }
+ ],
+ "Ajtai": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Author surname in integer sorting table, not an algorithm name."
+  }
+ ],
+ "AlphaSort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "AlphaSort is a real cache-conscious sorting algorithm (Nyberg et al.)."
+  }
+ ],
+ "BlockQuicksort": [
+  {
+   "of": "quicksort",
+   "outcome": "left: proposed as an alias of quicksort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "BlockQuicksort is a quicksort variant."
+  }
+ ],
+ "CRadix sort": [
+  {
+   "of": "radix sort",
+   "outcome": "left: proposed as an alias of radix sort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "CRadix is a cache-efficient radix sort variant."
+  }
+ ],
+ "Cole's parallel merge sort": [
+  {
+   "of": "merge sort",
+   "outcome": "left: proposed as an alias of merge sort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Cole's parallel merge sort is a merge sort variant."
   }
  ],
  "Columnsort": [
@@ -26,6 +93,52 @@
    "why": "Driftsort is Rust's stable sort, a real named hybrid sort."
   }
  ],
+ "External merge sort": [
+  {
+   "of": "merge sort",
+   "outcome": "left: proposed as an alias of merge sort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "External merge sort is a merge sort variant."
+  }
+ ],
+ "Fredman": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Author surname, not an algorithm name."
+  }
+ ],
+ "Fredman & Willard": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Author names, not an algorithm name."
+  }
+ ],
+ "Glidesort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Glidesort is a real named hybrid stable sort."
+  }
+ ],
+ "Goodrich": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Author surname, not an algorithm name."
+  }
+ ],
  "Grailsort": [
   {
    "outcome": "accepted",
@@ -35,6 +148,43 @@
    "why": "Grailsort is a real in-place stable block merge sort."
   }
  ],
+ "Hajiaghayi": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Author surname, not an algorithm name."
+  }
+ ],
+ "Han & Thorup": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Author names, not an algorithm name."
+  }
+ ],
+ "Holy grailsort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Holy grailsort is a real in-place stable merge sort."
+  }
+ ],
+ "Hyperquicksort": [
+  {
+   "of": "quicksort",
+   "outcome": "left: proposed as an alias of quicksort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Hyperquicksort is a parallel quicksort variant."
+  }
+ ],
  "IPS4o": [
   {
    "outcome": "accepted",
@@ -42,6 +192,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:58 UTC",
    "why": "IPS4o is a real in-place parallel super scalar samplesort."
+  }
+ ],
+ "Inplacement": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Inplacement is a concept/term, not a named sorting algorithm."
   }
  ],
  "Ipnsort": [
@@ -65,6 +224,125 @@
    "why": "Merge procedure combining already-sorted lists; a component of merge sort, not a sort."
   }
  ],
+ "K-way merge sort": [
+  {
+   "of": "merge sort",
+   "outcome": "left: proposed as an alias of merge sort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "K-way merge sort is a merge sort variant."
+  }
+ ],
+ "LCP merge sort": [
+  {
+   "of": "merge sort",
+   "outcome": "left: proposed as an alias of merge sort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "LCP merge sort is a merge sort variant for strings."
+  }
+ ],
+ "LearnedSort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "LearnedSort is a real ML-based sorting algorithm."
+  }
+ ],
+ "Multiway powersort": [
+  {
+   "first_why": "Powersort variant; Powersort itself is real, variant status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Powersort",
+   "outcome": "aliased to Powersort",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Multiway Powersort (ALENEX 2023) is a Powersort variant."
+  }
+ ],
+ "Onesweep": [
+  {
+   "of": "radix sort",
+   "outcome": "left: proposed as an alias of radix sort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Onesweep is a GPU radix sort variant."
+  }
+ ],
+ "Parallel sorting by regular sampling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "PSRS is a real named parallel sorting algorithm."
+  }
+ ],
+ "Peeksort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Peeksort is a real adaptive merge sort (Munro and Wild)."
+  }
+ ],
+ "Priority queue sort": [
+  {
+   "first_why": "Priority queue sort is a real concept (heapsort family), but 'priority queue' is a data structure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "A priority queue is a data structure; ordered data structures are out."
+  }
+ ],
+ "Quadsort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Quadsort is a real named stable merge sort."
+  }
+ ],
+ "Radix exchange sort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Radix exchange sort is a real classic binary radix sort."
+  }
+ ],
+ "Randomized Shellsort": [
+  {
+   "of": "shell sort",
+   "outcome": "left: proposed as an alias of shell sort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Randomized Shellsort is a Shell sort variant."
+  }
+ ],
+ "Reif": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Author surname, not an algorithm name."
+  }
+ ],
  "Shearsort": [
   {
    "outcome": "accepted",
@@ -72,6 +350,381 @@
    "verdict": "accept",
    "when": "2026-12-22 05:58 UTC",
    "why": "Shearsort is a real mesh-parallel sorting algorithm."
+  }
+ ],
+ "Shi": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Author surname, not an algorithm name."
+  }
+ ],
+ "ShiversSort": [
+  {
+   "first_why": "Real merge-pattern policy for timsort-like sorts; variant status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Shivers' natural merge sort, a named algorithm studied in published sorting papers."
+  }
+ ],
+ "Ska sort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Ska sort is Malte Skarupke's in-place radix sort."
+  }
+ ],
+ "StackSort": [
+  {
+   "first_why": "Stack sort is real but ambiguous: Knuth's stack-sorting permutations versus a sort.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Knuth's stack sort only sorts stack-sortable permutations, so it is not a general sort."
+  }
+ ],
+ "Super Scalar String Sample Sort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Super Scalar String Sample Sort is a real published string sorting algorithm."
+  }
+ ],
+ "TeraSort": [
+  {
+   "first_why": "TeraSort is a benchmark/Hadoop sort implementation, not clearly a distinct algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "samplesort",
+   "outcome": "aliased to samplesort",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Hadoop's TeraSort is a sampling, range-partitioned samplesort implementation."
+  }
+ ],
+ "Thorup": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Author surname, not an algorithm name."
+  }
+ ],
+ "Topological sorting": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Topological sort is explicitly out of scope; orders a graph."
+  }
+ ],
+ "Tree selection sort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Tree selection sort is a real named sort, a variant of selection sort using a tournament tree."
+  }
+ ],
+ "Trie sort": [
+  {
+   "first_why": "Trie sort is plausible, but 'trie' is a data structure; scope excludes those.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "A trie is a data structure, not a sorting algorithm name."
+  }
+ ],
+ "VergeSort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "VergeSort is a real adaptive sorting algorithm (2022 paper)."
+  }
+ ],
+ "Willard": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Author surname, not an algorithm name."
+  }
+ ],
+ "Zig-zag sort": [
+  {
+   "first_why": "Zig-zag sort is obscure; may be a wiggle-sort puzzle, not a full sort.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Goodrich's Zig-zag sort (STOC 2014), a deterministic data-oblivious sort."
+  }
+ ],
+ "adaptive ShiversSort": [
+  {
+   "first_why": "Variant of ShiversSort; same status question.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ShiversSort",
+   "outcome": "left: alias of 'ShiversSort', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Jugé's adaptive variant of ShiversSort."
+  }
+ ],
+ "address calculation sort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Address calculation sort is a real, named distribution sort."
+  }
+ ],
+ "balanced k-way merge sort": [
+  {
+   "of": "merge sort",
+   "outcome": "left: proposed as an alias of merge sort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "k-way merge sort is a merge sort variant."
+  }
+ ],
+ "balanced merge sort": [
+  {
+   "of": "merge sort",
+   "outcome": "left: proposed as an alias of merge sort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Balanced merge sort is a merge sort variant."
+  }
+ ],
+ "blitsort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Blitsort is a real named block merge sort."
+  }
+ ],
+ "block_indirect_sort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "block_indirect_sort is a real Boost.Sort algorithm."
+  }
+ ],
+ "bucket oblivious sort": [
+  {
+   "first_why": "Oblivious bucket sort exists in cryptography literature; name is uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Asharov et al., 'Bucket Oblivious Sort', SOSA 2020, a real oblivious sorting algorithm."
+  }
+ ],
+ "drop-merge sort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Drop-merge sort is a real adaptive sorting algorithm."
+  }
+ ],
+ "dual-pivot quicksort": [
+  {
+   "of": "quicksort",
+   "outcome": "left: proposed as an alias of quicksort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Dual-pivot quicksort is a quicksort variant."
+  }
+ ],
+ "flat_stable_sort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "flat_stable_sort is a real Boost.Sort algorithm."
+  }
+ ],
+ "forward radix sort": [
+  {
+   "of": "radix sort",
+   "outcome": "left: proposed as an alias of radix sort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Forward radix sort is a radix sort variant."
+  }
+ ],
+ "list insertion sort": [
+  {
+   "of": "insertion sort",
+   "outcome": "left: proposed as an alias of insertion sort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "List insertion sort is an insertion sort variant."
+  }
+ ],
+ "melsort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Melsort is a real adaptive sorting algorithm (encroaching lists)."
+  }
+ ],
+ "packed sorting": [
+  {
+   "first_why": "Packed sorting is a real integer-sorting technique, but not a clear single algorithm.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "A word-packing technique for integer sorting, not one named algorithm."
+  }
+ ],
+ "parallel_stable_sort": [
+  {
+   "first_why": "Boost.Sort function for parallel stable sort; library function, algorithm unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "A Boost.Sort library function; library sort calls are out of scope."
+  }
+ ],
+ "poplar sort": [
+  {
+   "of": "smoothsort",
+   "outcome": "left: proposed as an alias of smoothsort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Poplar sort is a smoothsort-like heap variant."
+  }
+ ],
+ "rotate merge sort": [
+  {
+   "of": "merge sort",
+   "outcome": "left: proposed as an alias of merge sort (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Rotate merge sort is an in-place merge sort variant."
+  }
+ ],
+ "rotatesort": [
+  {
+   "first_why": "Rotatesort is a real mesh sorting algorithm, but sources are unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Marberg and Gafni's Rotatesort, a named mesh sorting algorithm."
+  }
+ ],
+ "signature sort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Signature sort is a real named sorting algorithm (Wikipedia/Knuth-era)."
+  }
+ ],
+ "spinsort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Spinsort is a real stable sort in Boost.Sort."
+  }
+ ],
+ "sqrtsort": [
+  {
+   "first_why": "Sqrt sort exists in block-merge literature, but naming unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Astrelin's SqrtSort, a named in-place block merge sort."
+  }
+ ],
+ "vqsort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "vqsort is Google Highway's vectorized quicksort, a real sort."
+  }
+ ],
+ "α-merge sort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "α-merge sort is a real published stable merge sort variant (Auger et al.)."
+  }
+ ],
+ "α-stack sort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "α-stack sort is a real published stack-based merge sort (Auger et al.)."
   }
  ]
 }

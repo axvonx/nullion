@@ -365,3 +365,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/home-computer-1980s.md: 0.
 - Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:07 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Hitachi Basic Master Level 3, Olivetti Prodest PC1, Panasonic FS-A1, Primo, Sony HitBit, Tandy Model 100, Toshiba HX-10.
+- Folded into an existing answer as an alias (1): Amstrad PC1640 -> Amstrad PC1512.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/home-computer-1980s.md: 0.
+- Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

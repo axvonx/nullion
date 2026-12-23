@@ -719,3 +719,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/tech-conference.md: 2.
 - Left for you in the Inbox: 6 (3 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 01:04 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (64): AI Engineer World's Fair, Ai4, All Systems Go!, AmiWest, AsiaBSDCon, Assembly, Blender Conference, Breakpoint, CEDEC, CSSconf, Clojure/conj, Collision, Commodore Vegas Expo, Config, DevOps Enterprise Summit, Developers Summit, DrupalCon, ElixirConf, EmberConf, Evoke, GOTO, GopherChina, HITCON, HashiConf, Heisenbug, Hexacon, HighLoad++, HolyJS, JJUG CCC, JPoint, Kafka Summit, KotlinConf, LEAP, Laracon, Monitorama, NDC, Next.js Conf, NixCon, ODSC, Outline, P99 CONF, PyCon JP, PyTorch Conference, Ray Summit, Revision, Rust Nation UK, SAP Sapphire, SREcon, Security Analyst Summit, ServerlessConf, Solskogen, Splunk .conf, Strata Data Conference, The AI Summit, The Gathering, The Next Web Conference, The Party, Tokyo Demo Fest, VCF East, VCF Midwest, VCF West, Velocity, VivaTech, VueConf.
+- Folded into an existing answer as an alias (1): MWC Barcelona -> MWC.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/tech-conference.md: 0.
+- Left for you in the Inbox: 5 (2 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -1,0 +1,22 @@
+--- opus call, 43s, exit 0, prompt 9626 chars, stdout 8166 chars
+c simplex noise"]},
+{"name": "Perlin surflet noise", "aliases": ["surflet noise", "Perlin surflet"]},
+{"name": "Simplectic noise", "aliases": ["simplectic"]}
+], "sources": [
+{"kind": "github", "ref": "Razaekel/noise-rs", "path": "src/core", "why": "one module per base noise"},
+{"kind": "github", "ref": "KdotJPG/OpenSimplex2", "path": "README.md", "why": "explains the variants and renames"},
+{"kind": "github", "ref": "Auburn/FastNoise2", "path": "include/FastNoise/Generators", "why": "generator headers by noise family"}
+]},
+{"kind": "Volumetric cloud noise hybrids", "why": "These composites come from game rendering talks and cloud demos, not from general-purpose noise libraries.", "answers": [
+{"name": "Perlin-Worley noise", "aliases": ["Perlin Worley", "Worley-Perlin noise"]},
+{"name": "Curly-Alligator noise", "aliases": ["curly alligator"]},
+{"name": "Inverted Worley noise", "aliases": ["inverse Worley noise", "billowy Worley"]},
+{"name": "Worley fBm", "aliases": ["fractal Worley noise", "cellular fBm"]},
+{"name": "Tileable Worley noise", "aliases": ["tiling Worley noise", "periodic Worley noise"]},
+{"name": "Tileable Perlin noise", "aliases": ["periodic Perlin noise", "tiling Perlin noise"]}
+], "sources": [
+{"kind": "github", "ref": "sebh/TileableVolumeNoise", "path": "README.md", "why": "tileable Perlin, Worley and Perlin-Worley for clouds"},
+{"kind": "url", "ref": "https://www.guerrilla-games.com/read/nubis-cubed", "path": "", "why": "Nubis cloud noise description"}
+]}
+]}
+stderr: usage: 6989 in, 5776 out

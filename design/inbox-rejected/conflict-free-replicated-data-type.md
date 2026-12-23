@@ -77,3 +77,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Replicated Object Notation (suggested: race) — RON is a data format and protocol, a product-like technique, not a CRDT type.
 - Rich-CRDTs (suggested: race) — Framework that adds invariants to CRDTs; a technique, not a type.
+
+## 2026-12-22
+
+- Delta-state CRDT (suggested: race) — Delta-state dissemination is a mechanism, excluded by scope.
+- Maram (suggested: heisenbug) — Maram not a known CRDT; likely made up.
+- Sequence CRDT (suggested: npe) — Generic family name, not a specific named type.
+- VersionVector (suggested: leak) — Version vector is a mechanism, excluded by scope.

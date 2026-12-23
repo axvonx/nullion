@@ -182,6 +182,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/woman-in-computing.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-23 02:18 UTC (Sonnet; its 45 unsure to Opus, which answered 44; precision check 9/10; flagged (stayed in the Inbox): Suki Lee (Listed only as a women video game designer category entry; unsure she is classified in computing/programming, and may be a namesake. Not confident.))
+
+- Accepted into their suggested tiers as (auto), no source names them (27): Allison Randal, Anna Lysyanskaya, Brenda Laurel, Brenda Romero, Cicely Popplewell, Deborah Estrin, Dina St Johnston, Dona Bailey, Irit Dinur, Judith Estrin, Katie Moussouris, Lea Verou, Monika Henzinger, Pattie Maes, Raia Hadsell, Ronitt Rubinfeld, Rose Dieng-Kuntz, Susan Estrada, Susan Landau, Tanja Lange, Toniann Pitassi, Valerie Aurora, Window Snyder, Xia Peisu, Allison Parrish, Holly Liu, Laura Nikolich.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/woman-in-computing.md: 43.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## woman-in-computing
 _Name a woman in computing_
 

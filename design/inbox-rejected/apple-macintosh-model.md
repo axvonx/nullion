@@ -21,3 +21,17 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Outrigger Macintosh (suggested: heisenbug) — Outrigger was an unreleased prototype Macintosh, not a shipped model.
+
+## 2026-12-23
+
+- Air (suggested: off-by-one) — Fragment from a table, not a model name
+- Angel (suggested: race) — Codename only, not an Apple-documented model name
+- Apple Workgroup Server (suggested: race) — Bare series name covering several models
+- HomeView (suggested: heisenbug) — Not a Mac model; table fragment
+- Mini Tower (suggested: leak) — Case form-factor label, not a model name
+- Paladin (suggested: heisenbug) — Internal codename, not a shipped model name
+- Power Macintosh | Power Mac (suggested: npe) — Bare series name covering many models
+- PowerBook 500 (suggested: race) — Series covering 520, 540, 550c and others
+- PowerBook 500 series (suggested: race) — Series name covering several models
+- PowerCD (suggested: heisenbug) — Apple CD-ROM drive, an accessory not a Mac
+- Quadra (suggested: npe) — Series name, ruled out

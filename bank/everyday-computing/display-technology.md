@@ -3,9 +3,9 @@ id: display-technology · domain: everyday-computing · status: approved
 > Any technology a screen or display uses to make an image (LCD, OLED, CRT, e-ink, plasma, Nixie tube); resolutions, panel sizes and connector standards are out.
 
 ## Off-by-one
-- liquid-crystal display | LCD | LED-backlit LCD | Liquid crystal | LCD screen | LCD panel | LC display | LCD panels | LCD screens | Liquid crystal (LC) display (auto)
-- OLED | AMOLED | Organic LED | organic light-emitting diode | OLED display | Active-matrix OLED | Light-emitting polymer display | Super AMOLED | Flexible OLED | Flexible organic light-emitting diode | PLED (auto)
-- cathode ray tube | CRT | CRT display | FD Trinitron | FD Trinitron/WEGA | Braun tube | picture tube | CRT screen | Cathode ray tube display (auto)
+- liquid-crystal display | LCD | LED-backlit LCD | Liquid crystal | LCD screen | LCD panel | LC display | LCD panels | LCD screens | Liquid crystal (LC) display | Blue Phase (auto)
+- OLED | AMOLED | Organic LED | organic light-emitting diode | OLED display | Active-matrix OLED | Light-emitting polymer display | Super AMOLED | Flexible OLED | Flexible organic light-emitting diode | PLED | Dynamic AMOLED | MLA OLED | P-OLED | Flexible OLED (FOLED) | flexible organic light-emitting diodes (auto)
+- cathode ray tube | CRT | CRT display | FD Trinitron | FD Trinitron/WEGA | Braun tube | picture tube | CRT screen | Cathode ray tube display | Radar CRT | Radar CRTs (auto)
 - LED display | Light-emitting diode display (auto)
 - LED (auto)
 
@@ -14,10 +14,10 @@ id: display-technology · domain: everyday-computing · status: approved
   note: obsoleted by LEDs in the 1970s, yet still glowing on every maker's desk as a clock.
 
 ## Null pointer exception
-- E Ink | Electronic paper | e-paper | Digital paper | Electronic ink (auto)
+- E Ink | Electronic paper | e-paper | Digital paper | Electronic ink | E Ink Carta | E Ink Gallery | E Ink Kaleido | E Ink Pearl | E Ink Spectra | E Ink Triton | Electric paper | Ink (auto)
 - segment display | Seven-segment display | 7-segment display (auto)
 - LED video wall | LED wall | LED video display (auto)
-- QLED | Quantum dot LED (auto)
+- QLED | Quantum dot LED | Neo QLED (auto)
 - plasma display | PDP | plasma | plasma panel | plasma display panel | Plasma screen | Plasma display screen | PDP display | Plasma panel display (auto)
 - in-plane switching | IPS | IPS LCD | AFFS | PLS | TFT IPS | In-Plane-Switching Liquid Crystal | IPS panel | IPS display | Ips monitor | PLS panel | IPS screen (auto)
 - TFT LCD | Active-matrix liquid-crystal display | thin-film transistor LCD | TFT | thin-film-transistor liquid-crystal display | AMLCD | TFT panel | TFT display | TFT screen | LCD TFT | TFT liquid-crystal display (auto)
@@ -28,6 +28,9 @@ id: display-technology · domain: everyday-computing · status: approved
 - LCD projection | LCD front-projection (auto)
 - Quantum dot (auto)
 - 7-segment (auto)
+- Waveguide display (auto)
+- Neon lamp (auto)
+- Rear-projection display (auto)
 
 ## Memory leak
 - Autostereoscopic display | Autostereoscopy | glasses-free 3D | glassesless 3D (auto)
@@ -48,6 +51,14 @@ id: display-technology · domain: everyday-computing · status: approved
 - PVA | Patterned vertical alignment (auto)
 - Passive-matrix LCD (auto)
 - Shadow-mask CRT (auto)
+- Micro-OLED (auto)
+- NanoCell (auto)
+- Pepper's ghost (auto)
+- Persistence of vision display | POV display (auto)
+- Triluminos (auto)
+- Eight-segment display | 8-segment display (auto)
+- Mini-LED backlit LCD | LCD displays with mini LED backlighting (auto)
+- QD-LCD | quantum dot LCDs (auto)
 
 ## Race condition
 - split-flap display | Solari board | split-flap | flap display | Solari departure board | Flapper board | Flap display board | Flip Display | Pragotron | Split-flap sign (auto)
@@ -73,7 +84,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - Laser Phosphor Display (auto)
 - Autostereoscopic (auto)
 - Lenticular display | lenticular (auto)
-- Retinal projection (auto)
+- Retinal projection | Retinal scanning display (auto)
 - Computer-generated holography | CGH (auto)
 - LCD rear-projection | LCD self-contained rear-projection (auto)
 - Spatial light modulator | SLM (auto)
@@ -96,6 +107,18 @@ id: display-technology · domain: everyday-computing · status: approved
 - Burroughs Self-Scan | Self-scan display (auto)
 - OCB | Optically compensated bend (auto)
 - PDLC | Polymer-dispersed liquid crystal (auto)
+- Diamondtron (auto)
+- Dual-cell LCD (auto)
+- Electrofluidic display (auto)
+- Laser beam scanning (auto)
+- Memory LCD (auto)
+- Photonic crystal display (auto)
+- QNED (auto)
+- SiPix (auto)
+- Tandem OLED (auto)
+- Computer-generated holographic display | Holographic display Computer-generated (auto)
+- Plasmonic display | Plasmonic (auto)
+- Quantum-dot LED (QD-LED) | Quantum-dot-based LEDs (auto)
 
 ## Heisenbug
 - electrowetting | EWD (auto)
@@ -121,14 +144,14 @@ id: display-technology · domain: everyday-computing · status: approved
 - holographic display | Hologram display | Holographic 3D display (auto)
 - twisted nematic field effect | Twisted nematic | TN | TN LCD | TN panel (auto)
 - 3LCD | Epson 3LCD (auto)
-- flip-disc display | Flip-dot display | flip-dot | Flip-dot sign (auto)
-- electroluminescent display | ELD | Electroluminescent | Electroluminescent (EL) display | TFEL (auto)
+- flip-disc display | Flip-dot display | flip-dot | Flip-dot sign | Electromechanical flip-dot display | Electromechanical Flip-dot (auto)
+- electroluminescent display | ELD | Electroluminescent | Electroluminescent (EL) display | TFEL | Light-emitting capacitor (auto)
 - field-emission display | FED | CNT-FED (auto)
 - segmented liquid-crystal display | Segmented LCD (auto)
 - Gyricon | Twisting ball display (auto)
 - PMOLED | Passive-matrix OLED (auto)
 - storage tube | Tektronix storage tube | Direct-view bistable storage tube (auto)
-- STN display | Super-twisted nematic | DSTN | STN | Super-Twist Nematic | Super twisted nematic display | Supertwist (auto)
+- STN display | Super-twisted nematic | DSTN | STN | Super-Twist Nematic | Super twisted nematic display | Supertwist | CSTN | FSTN (auto)
 - ferroelectric liquid crystal display | FLCD | Ferro Liquid Display | Ferro Liquid Crystal Display (auto)
 - dynamic scattering mode | DSM (auto)
 - Eidophor | Theatre television (auto)
@@ -179,6 +202,15 @@ id: display-technology · domain: everyday-computing · status: approved
 - Triniscope (auto)
 - Tactile electronic display | tactile electronic displays (auto)
 - SXRD | Silicon X-tal Reflective Display (auto)
+- CromaClear (auto)
+- Lixie display (auto)
+- Quick Response Liquid Powder Display | QRLPD (auto)
+- Talaria projector (auto)
+- Telescopic pixel display (auto)
+- Trivision (auto)
+- Additron tube (auto)
+- Geer tube (auto)
+- TDEL (auto)
 
 ## Bit Flip
 - Charactron
@@ -186,3 +218,11 @@ id: display-technology · domain: everyday-computing · status: approved
 
 ## Inbox
 - Electronic paper (e-paper) | Electronic paper technology (suggested: npe)
+- LTPO (suggested: race)
+- OLEDoS (suggested: race)
+- Talaria (suggested: heisenbug)
+- CRT (cathode ray tube) | A cathode ray tube from a small television (suggested: off-by-one)
+- Additron (suggested: heisenbug)
+- IMOD (interferometric modulator display) | MEMS display IMoD (suggested: race)
+- Nine-segment display (suggested: race)
+- Rear-projection (suggested: npe)

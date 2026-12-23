@@ -30,3 +30,24 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Play-Yan (suggested: heisenbug) — Game Boy cartridge accessory; accessories and console add-ons are out.
 - Pocket Disc (suggested: heisenbug) — Pocket Disc was a flexi-disc record format, not a player.
+
+## 2026-12-23
+
+- Lasonic (suggested: race) — Brand known mainly for boomboxes and radios, not pocketable players
+- iHiFi 760/960 (suggested: heisenbug) — Individual model numbers; iHiFi line not in bank
+- iHiFi 770 (suggested: heisenbug) — Individual model number; iHiFi line not in bank
+- iHiFi 770C (suggested: heisenbug) — Individual model number; iHiFi line not in bank
+- iHiFi 800 (suggested: heisenbug) — Individual model number; iHiFi line not in bank
+- Aigo (suggested: race) — General electronics company brand, no distinct player line named
+- Boodo Khan (suggested: heisenbug) — Boodo Khan is a Sony boombox line, not a portable media player.
+- Infinity Intimate (suggested: heisenbug) — Infinity Intimate is a speaker line, not a portable player.
+- My First Sony (suggested: leak) — Kids' general electronics line, not mainly media players
+- Onda (suggested: leak) — General electronics brand (tablets, boards), no distinct player line
+- Teclast (suggested: race) — General tablet/electronics brand, no distinct player line
+- PortalPlayer (suggested: race) — Chip maker, not a player
+- SonyNWAPort (suggested: heisenbug) — Rockbox port label, not a player name
+- Surfans F28 (suggested: heisenbug) — Individual model
+- TerraTecM3Po (suggested: heisenbug) — Individual model, port label
+- XclefMT500 (suggested: heisenbug) — Individual model, port label
+- ferenczy.coex.cz/mt-500 (suggested: heisenbug) — URL, not an answer
+- http://neuros-firmware.sourceforge.net/ (suggested: heisenbug) — URL, not an answer

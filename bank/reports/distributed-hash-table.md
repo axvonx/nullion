@@ -214,3 +214,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/distributed-hash-table.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 23:03 UTC (Sonnet; its 19 unsure to Opus, which answered 19; precision check 9/10; flagged (stayed in the Inbox): rrDHT (No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.))
+
+- Accepted into their suggested tiers as (auto), no source names them (19): Freenet, GNUnet, Beehive, Broose, Canon, Entangled, GlusterFS DHT, Holochain, HyperDHT, Khashmir, Mercury, OneHop, Open Chord, P-Ring, RELOAD, Swarm, TON DHT, Whānau, Znet.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/distributed-hash-table.md: 13.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -11,6 +11,15 @@
    "why": "Real managed Flink service; scope admits managed services like Amazon's."
   }
  ],
+ "Alibaba Cloud Realtime Compute for Apache Flink": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Managed Flink service by Alibaba Cloud; named managed service like Azure Stream Analytics."
+  }
+ ],
  "Apache Flume": [
   {
    "outcome": "rejected",
@@ -18,6 +27,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:35 UTC",
    "why": "Flume is a log data collection/ingestion tool, not a stream processing engine."
+  }
+ ],
+ "Apache MiNiFi": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "MiNiFi is an edge data collection agent, not a stream processor."
   }
  ],
  "Apache NiFi": [
@@ -41,6 +59,46 @@
    "why": "Apache Pekko is the Akka fork and includes Pekko Streams."
   }
  ],
+ "Apache Pekko Streams": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Pekko Streams is the Akka Streams fork, a named embedded stream library."
+  }
+ ],
+ "Apache RocketMQ Streams": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "RocketMQ Streams is a lightweight stream processing library."
+  }
+ ],
+ "Apache Spark": [
+  {
+   "first_why": "Spark is mainly batch; streaming part is Spark Structured Streaming. Alias vs. separate answer is the owner's call.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Spark Structured Streaming",
+   "outcome": "aliased to Spark Structured Streaming",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:44 UTC",
+   "why": "Project name for Spark's streaming engine; not batch-only, so a project-name alias."
+  }
+ ],
+ "Bacon.js": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Bacon.js is a functional reactive programming stream library."
+  }
+ ],
  "Beava": [
   {
    "first_why": "Obscure project; cannot verify what it is.",
@@ -61,6 +119,53 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:01 UTC",
    "why": "Cannot verify what beava is"
+  },
+  {
+   "first_why": "Obscure project; cannot verify what it is.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:44 UTC",
+   "why": "Cannot verify what beava is"
+  },
+  {
+   "first_why": "Obscure project; cannot verify what it is.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Cannot verify what beava is"
+  }
+ ],
+ "Blink": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Alibaba Blink was a Flink fork for stream processing."
+  }
+ ],
+ "BriskStream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "BriskStream is a research stream processing system for multicore from a paper."
+  }
+ ],
+ "Broadway": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Elixir Broadway is a library for concurrent data ingestion pipelines."
   }
  ],
  "Brooklin": [
@@ -95,6 +200,26 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:01 UTC",
    "why": "Unclear which Bruin is meant; may be a batch pipeline tool"
+  },
+  {
+   "first_why": "Ambiguous name; unclear project.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:44 UTC",
+   "why": "Unclear which Bruin is meant; may be a batch pipeline tool"
+  },
+  {
+   "first_why": "Ambiguous name; unclear project.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Unclear which Bruin is meant; may be a batch pipeline tool"
   }
  ],
  "COMA": [
@@ -117,6 +242,35 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:01 UTC",
    "why": "Cannot identify the COMA stream system"
+  },
+  {
+   "first_why": "Listed on Wikipedia stream processing page; COMA is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:44 UTC",
+   "why": "Cannot identify the COMA stream system"
+  },
+  {
+   "first_why": "Listed on Wikipedia stream processing page; COMA is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Cannot identify the COMA stream system"
+  }
+ ],
+ "Cloudera Streaming Analytics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Cloudera's managed Flink-based streaming product, a named managed service."
   }
  ],
  "Coast": [
@@ -155,6 +309,42 @@
    "why": "Real Confluent managed Flink service; managed services are in scope."
   }
  ],
+ "Coral8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Coral8 was a real CEP engine."
+  }
+ ],
+ "DBSP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "DBSP is a named incremental computation model/paper for streams."
+  }
+ ],
+ "DBToaster": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "DBToaster is a research system for incremental view maintenance over streams."
+  }
+ ],
+ "DataTorrent RTS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "DataTorrent RTS was a commercial Apex-based stream platform."
+  }
+ ],
  "Databus": [
   {
    "first_why": "LinkedIn Databus is change data capture; not clearly stream processing.",
@@ -167,6 +357,54 @@
    "why": "LinkedIn change data capture transport, not a stream processor"
   }
  ],
+ "Decodable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Decodable is a managed stream processing platform."
+  }
+ ],
+ "Delta Live Tables": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Databricks Delta Live Tables is a declarative streaming pipeline framework."
+  }
+ ],
+ "DeltaStream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "DeltaStream is a streaming database/processing platform."
+  }
+ ],
+ "Denormalized": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Denormalized is a stream processing engine built on DataFusion."
+  }
+ ],
+ "Drizzle": [
+  {
+   "first_why": "Drizzle could be the stream processor or the TypeScript ORM; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Drizzle: Berkeley RISELab stream processing system, SOSP 2017 paper."
+  }
+ ],
  "Embiot": [
   {
    "first_why": "Embiot is an IoT edge stream processing engine by Telchemy; plausible.",
@@ -177,6 +415,33 @@
    "verdict": "accept",
    "when": "2026-12-18 01:35 UTC",
    "why": "Telchemy's edge stream analytics engine"
+  }
+ ],
+ "Epsio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Epsio is an incremental view maintenance streaming engine."
+  }
+ ],
+ "Estuary Flow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Estuary Flow is a real-time data pipeline and streaming platform."
+  }
+ ],
+ "Feldera": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Feldera is an incremental streaming engine built on DBSP."
   }
  ],
  "Flotilla": [
@@ -199,6 +464,26 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:01 UTC",
    "why": "Cannot identify which Flotilla project is meant"
+  },
+  {
+   "first_why": "Ambiguous; Flotilla may be a streaming project, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:44 UTC",
+   "why": "Cannot identify which Flotilla project is meant"
+  },
+  {
+   "first_why": "Ambiguous; Flotilla may be a streaming project, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Cannot identify which Flotilla project is meant"
   }
  ],
  "Gazette": [
@@ -213,6 +498,33 @@
    "why": "Gazette streaming broker with a stateful consumer processing framework"
   }
  ],
+ "GenStage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "GenStage is an Elixir library for stream-like demand-driven pipelines."
+  }
+ ],
+ "Goka": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Goka is a Go Kafka stream processing library."
+  }
+ ],
+ "Highland.js": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Highland.js is a Node.js stream processing library."
+  }
+ ],
  "Hydroflow": [
   {
    "outcome": "accepted",
@@ -220,6 +532,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:01 UTC",
    "why": "Hydroflow is a real Rust dataflow runtime from Berkeley for distributed/streaming programs."
+  }
+ ],
+ "JStorm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "JStorm is Alibaba's Storm reimplementation."
   }
  ],
  "Jubatus": [
@@ -232,6 +553,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:35 UTC",
    "why": "Distributed online machine learning framework over data streams"
+  }
+ ],
+ "Kinetic Rule Language": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Kinetic Rule Language is a rule language, not a processing system."
   }
  ],
  "MOA (Massive Online Analysis)": [
@@ -248,6 +578,38 @@
    "verdict": "not asked",
    "when": "2026-12-22 06:01 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:44 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:48 UTC",
+   "why": ""
+  }
+ ],
+ "Microsoft StreamInsight": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "StreamInsight is a Microsoft CEP engine."
+  }
+ ],
+ "Monix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Monix is a Scala reactive streams library."
   }
  ],
  "Noria": [
@@ -262,6 +624,34 @@
    "why": "MIT OSDI 2018 streaming dataflow system; the Wikipedia article is a namesake."
   }
  ],
+ "Oracle CEP": [
+  {
+   "of": "Oracle Event Processing",
+   "outcome": "left: alias of 'Oracle Event Processing', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Oracle CEP is the earlier name of Oracle Event Processing."
+  }
+ ],
+ "Oracle Event Processing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Oracle Event Processing is a CEP product."
+  }
+ ],
+ "Puma": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Facebook Puma is a real-time stream processing system."
+  }
+ ],
  "RudderStack": [
   {
    "outcome": "rejected",
@@ -269,6 +659,42 @@
    "verdict": "reject",
    "when": "2026-12-18 01:35 UTC",
    "why": "RudderStack is a customer data pipeline product, not a stream processing system."
+  }
+ ],
+ "RxJS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "RxJS is a reactive streams library for JavaScript."
+  }
+ ],
+ "RxJava": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "RxJava is a reactive streams library."
+  }
+ ],
+ "SAP ESP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "SAP Event Stream Processor is a real CEP/stream processing product."
+  }
+ ],
+ "SAP Event Stream Processor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "SAP ESP is a CEP/stream processing product."
   }
  ],
  "SEEP": [
@@ -290,6 +716,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:35 UTC",
    "why": "Scramjet's platform for running stream processing sequences"
+  }
+ ],
+ "SmallRye Mutiny": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Mutiny is a reactive streams library for Java."
+  }
+ ],
+ "Spring Cloud Data Flow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Spring Cloud Data Flow orchestrates streaming data pipelines."
   }
  ],
  "Storm Trident": [
@@ -322,6 +766,15 @@
    "why": "StreamBase was a real commercial CEP and stream processing system, derived from Aurora."
   }
  ],
+ "StreamBox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "StreamBox is a research stream engine for multicore from a paper."
+  }
+ ],
  "StreamSets Data Collector": [
   {
    "first_why": "StreamSets Data Collector is a data pipeline tool with streaming; borderline.",
@@ -346,6 +799,15 @@
    "why": "Hortonworks Streamline streaming analytics platform"
   }
  ],
+ "Stylus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Stylus is Facebook's stream processing framework from a paper."
+  }
+ ],
  "Suro": [
   {
    "first_why": "Netflix Suro is a data pipeline collector; ingestion rather than processing.",
@@ -358,6 +820,36 @@
    "why": "Netflix event collector and dispatcher; ingestion, not processing"
   }
  ],
+ "TIBCO BusinessEvents": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "TIBCO BusinessEvents is a CEP product."
+  }
+ ],
+ "TIBCO BusinessEvents & StreamBase": [
+  {
+   "first_why": "Combined entry of two products; StreamBase is valid alone, TIBCO BusinessEvents is CEP.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Combined entry naming two products; not a single answer."
+  }
+ ],
+ "Tencent Cloud Oceanus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Oceanus is Tencent's managed Flink stream computing service."
+  }
+ ],
  "TimeStream": [
   {
    "outcome": "accepted",
@@ -365,6 +857,36 @@
    "verdict": "accept",
    "when": "2026-12-22 06:01 UTC",
    "why": "TimeStream is a Microsoft research system for low-latency stream processing in the cloud."
+  }
+ ],
+ "Timeplus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Timeplus is a streaming database; Proton is its engine."
+  }
+ ],
+ "Timeplus Proton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Timeplus Proton is a real open-source streaming SQL database engine."
+  }
+ ],
+ "Tribeca": [
+  {
+   "first_why": "Tribeca is a Columbia-era network stream-processing research system, but I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Tribeca: Bellcore stream query processor for network traffic, USENIX 1998."
   }
  ],
  "Tributary": [
@@ -389,6 +911,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:35 UTC",
    "why": "Facebook's Turbine stream processing management platform"
+  }
+ ],
+ "Ververica Platform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Ververica Platform is a real managed Apache Flink stream processing platform."
+  }
+ ],
+ "WebSphere Business Events": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "IBM WebSphere Business Events is a real CEP product."
   }
  ],
  "ZIO Streams": [
@@ -419,6 +959,26 @@
    "run": "precision check 9/9",
    "verdict": "unsure",
    "when": "2026-12-22 06:01 UTC",
+   "why": "Cannot verify faucet-stream"
+  },
+  {
+   "first_why": "Obscure library; cannot verify as stream processing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:44 UTC",
+   "why": "Cannot verify faucet-stream"
+  },
+  {
+   "first_why": "Obscure library; cannot verify as stream processing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:48 UTC",
    "why": "Cannot verify faucet-stream"
   }
  ],
@@ -454,6 +1014,26 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:01 UTC",
    "why": "Kafka continuation library; stream processing role unclear"
+  },
+  {
+   "first_why": "Kafka continuation library, likely not a stream processor; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:44 UTC",
+   "why": "Kafka continuation library; stream processing role unclear"
+  },
+  {
+   "first_why": "Kafka continuation library, likely not a stream processor; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Kafka continuation library; stream processing role unclear"
   }
  ],
  "mq-bridge": [
@@ -476,6 +1056,47 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:01 UTC",
    "why": "Cannot verify whether it processes streams or only bridges brokers"
+  },
+  {
+   "first_why": "Message bridge, likely a broker connector rather than a processor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:44 UTC",
+   "why": "Cannot verify whether it processes streams or only bridges brokers"
+  },
+  {
+   "first_why": "Message bridge, likely a broker connector rather than a processor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Cannot verify whether it processes streams or only bridges brokers"
+  }
+ ],
+ "openPDC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "openPDC is a real open-source system processing streaming phasor measurement data."
+  }
+ ],
+ "psi": [
+  {
+   "first_why": "Psi (Platform for Situated Intelligence) is a streaming framework, but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Microsoft Platform for Situated Intelligence (psi), a multimodal stream processing framework."
   }
  ],
  "yasdb": [
@@ -497,6 +1118,26 @@
    "run": "precision check 9/9",
    "verdict": "unsure",
    "when": "2026-12-22 06:01 UTC",
+   "why": "Cannot verify yasdb"
+  },
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:44 UTC",
+   "why": "Cannot verify yasdb"
+  },
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:48 UTC",
    "why": "Cannot verify yasdb"
   }
  ]

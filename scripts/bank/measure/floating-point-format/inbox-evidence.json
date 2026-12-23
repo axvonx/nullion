@@ -5,6 +5,68 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Decimal format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "20e4 depth float": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 20e4, D24FS8, Xbox 360 24-bit float depth",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AMD Am9511 floating point": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Am9511 format, Intel 8231 floating point",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Applesoft BASIC floating point": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Applesoft 5-byte float, Applesoft float",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari BASIC BCD floating point": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Atari 6-byte BCD float, Atari FP package",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari BCD floating point": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Atari 6-byte BCD float, Atari 8-bit floating point",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BBC BASIC 40-bit float": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called BBC BASIC 5-byte float",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BBC BASIC floating point": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Acorn 5-byte float, BBC BASIC 5-byte float",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Binary Integer Decimal": [
@@ -13,6 +75,22 @@
    "text": "Binary integer decimal",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Commodore BASIC 40-bit float": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 40-bit MBF, Commodore 5-byte float",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Commodore BASIC floating point": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called C64 floating point, Commodore 64 5-byte float",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Double-extended": [
@@ -79,12 +157,28 @@
    "when": "2026-12-06"
   }
  ],
+ "FP6 E2M3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called E2M3, float6_e2m3fn",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FP6 E2M3 (HIP_R_6F_E2M3)": [
   {
    "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
    "text": "HIP_R_6F_E2M3",
    "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "FP6 E3M2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called E3M2, float6_e3m2fn",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FP6 E3M2 (HIP_R_6F_E3M2)": [
@@ -101,6 +195,14 @@
    "text": "HIP_R_64F",
    "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "FP8 E3M4": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called E3M4, float8_e3m4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FP8 E4M3": [
@@ -127,6 +229,14 @@
    "when": "2026-12-07"
   }
  ],
+ "FP8 E4M3FNUZ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called E4M3FNUZ, float8_e4m3fnuz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FP8 E5M2": [
   {
    "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
@@ -151,12 +261,68 @@
    "when": "2026-12-07"
   }
  ],
+ "FP8 E5M2FNUZ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called E5M2FNUZ, float8_e5m2fnuz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Flexpoint": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "HFP8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IBM hybrid 8-bit float, hybrid FP8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HP Saturn BCD float": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called HP-48 BCD real",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HP-41 BCD float": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called HP-41C number format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HiFloat8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called HiF8, Huawei HiFloat8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM 1620 floating point": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IBM 1620 variable-length decimal float",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM 704 floating point": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IBM 36-bit floating point, IBM 7090 floating point",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IEEE 754 binary32 (single precision)": [
@@ -191,6 +357,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Itanium 82-bit register format": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IA-64 82-bit float",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Java BigDecimal": [
   {
    "source": "model memory",
@@ -205,6 +379,38 @@
    "text": "Largenum",
    "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Locomotive BASIC 40-bit float": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Amstrad CPC float",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MIL-STD-1750A 48-bit extended": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 1750A 48-bit float, 1750A extended precision",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MSX BASIC BCD float": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MSX floating point",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Microsoft Binary Floating-Point (MSFP)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MSFP12, Microsoft floating point, ms-fp8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Minifloat": [
@@ -235,6 +441,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Motorola 68881 packed decimal real": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 68881 packed decimal, m68k packed decimal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PDP-11 FP11 floating-point format": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FP11 floating point",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PMBus Linear-11": [
   {
    "source": "https://en.wikipedia.org/wiki/Minifloat",
@@ -251,12 +473,136 @@
    "when": "2026-12-21"
   }
  ],
+ "R11G11B10F": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 10-bit float, float10",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 11-bit float, float11",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RGB9E5": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Radiance RGBE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called XYZE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SHARC 40-bit extended float": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ADSP-2106x 40-bit float",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sinclair ZX Spectrum 5-byte float": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ZX Spectrum floating point, ZX81 float",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TI-83 BCD float": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TI-83 9-byte real",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TI-89 SMAP II BCD float": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TI-89 float",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TI-99/4A radix-100 float": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TI-99 floating point",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TMS320C3x floating point": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TI C30 32-bit float, TI C3x float, TMS320C30 floating point, TMS320C4x floating point",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TMS320C4x 40-bit extended": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TI 40-bit extended precision",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Triple-double": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Quadruple-precision_floating-point_format",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called triple double",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Unsigned 10-bit float": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 10-bit float, UF10, float10",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Unsigned 11-bit float": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 11-bit float, UF11, float11",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wozniak 6502 floating point": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Apple II FP routines, Woz/Rankin floating point",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Xbox 360 7e3 float": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 7e3, 7e3 float, FP10 7e3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "bfloat16 (HIP_R_16BF)": [
@@ -363,6 +709,18 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "github:stillwater-sc/universal include/sw/universal/number",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called takum arithmetic, takum format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "x87 extended": [

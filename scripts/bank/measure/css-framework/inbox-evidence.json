@@ -1,4 +1,12 @@
 {
+ "320 and Up": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 320andup",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "7.css": [
   {
    "source": "https://github.com/troxler/awesome-css-frameworks",
@@ -15,6 +23,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AUI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Atlassian AUI, Atlassian User Interface",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Almond.CSS": [
   {
    "source": "https://github.com/dbohdan/classless-css",
@@ -29,6 +45,28 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Atomizer": [
+  {
+   "source": "url:https://github.com/topics/atomic-css",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ACSS, Atomic CSS, Yahoo Atomizer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Augmented UI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called augmented ui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Bahunya": [
@@ -63,6 +101,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Base": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "base",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Basecoat": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Basecoat CSS, Basecoat UI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Basic.css": [
   {
    "source": "https://github.com/dbohdan/classless-css",
@@ -85,6 +139,20 @@
    "text": "Blaze UI",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "BlueTrip": [
+  {
+   "source": "github:usablica/front-end-frameworks README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BlueTrip CSS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Blueprint": [
@@ -121,12 +189,132 @@
    "when": "2026-12-06"
   }
  ],
+ "Bolt": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "bolt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Bolt.css": [
   {
    "source": "https://github.com/dbohdan/classless-css",
    "text": "Bolt.css",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Bootstrap Italia": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bootstrap-italia",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bootswatch": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "bootswatch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bootswatch Cerulean": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "boot-cerulean",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bootswatch Cosmo": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "boot-cosmo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bootswatch Cyborg": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "boot-cyborg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bootswatch Darkly": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "boot-darkly",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bootswatch Flatly": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "boot-flatly",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bootswatch Journal": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "boot-journal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bootswatch Lumen": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "boot-lumen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bootswatch Paper": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "boot-paper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bootswatch Readable": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "boot-readable",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bootswatch Sandstone": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "boot-sandstone",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bootswatch Slate": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "boot-slate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CSS Bed": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "CSS Bed",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ChimeraCSS": [
@@ -137,12 +325,54 @@
    "when": "2026-12-06"
   }
  ],
+ "ChocolateChip-UI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ChocolateChip UI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cirrus CSS": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Clarity": [
+  {
+   "source": "github:alexpate/awesome-design-systems README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Clarity Design System, VMware Clarity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Clarity Design System": [
+  {
+   "source": "github:alexpate/awesome-design-systems README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://component.gallery/design-systems/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Clarity, Clarity UI, VMware Clarity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Concise CSS": [
@@ -153,12 +383,190 @@
    "when": "2026-12-06"
   }
  ],
+ "Cutestrap": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "cutestrap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DSFR": [
+  {
+   "source": "github:alexpate/awesome-design-systems README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called French State Design System, French government design system, Système de Design de l'État",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Downstyler": [
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "Downstyler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Emastic": [
+  {
+   "source": "github:usablica/front-end-frameworks README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Emastic CSS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FONG": [
   {
    "source": "https://github.com/gabrielizalo/Awesome-CSS-Frameworks-and-UI-Libraries",
    "text": "FONG",
    "via": "authority-finds.py (css-framework.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Fabric Core": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Office UI Fabric, Office UI Fabric Core",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Flat UI": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "flat-ui",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Flowbite": [
+  {
+   "source": "github:aniftyco/awesome-tailwindcss README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Flowbite CSS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FlyonUI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Flyon, Flyon UI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Framework7": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called F7",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Franken UI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Franken-UI, frankenui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fylgja": [
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "Fylgja",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GOV.UK Elements": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called govuk-elements",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gov.br Design System": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DS Gov, Padrão Digital de Governo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HyperUI": [
+  {
+   "source": "github:aniftyco/awesome-tailwindcss README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hyper UI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jeet": [
+  {
+   "source": "github:Famolus/awesome-sass README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Jeet Grid System, Jeet grid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LaTeX.css": [
+  {
+   "source": "github:dbohdan/classless-css README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:dohliam/dropin-minimal-css README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LaTeX CSS, latex css, latexcss",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Layui": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called layui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Magick.css": [
@@ -175,6 +583,24 @@
    "text": "Markdown CSS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "Markdown CSS — Air",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "Markdown CSS — Modest",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "Markdown CSS — Retro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Marx": [
@@ -183,6 +609,14 @@
    "text": "Marx",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Master CSS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MasterCSS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Matcha.css": [
@@ -217,12 +651,114 @@
    "when": "2026-12-06"
   }
  ],
+ "Meraki UI": [
+  {
+   "source": "github:aniftyco/awesome-tailwindcss README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Meraki",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MercuryCSS": [
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "MercuryCSS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Mi.css": [
   {
    "source": "https://github.com/dbohdan/classless-css",
    "text": "mi.css",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mozilla Protocol": [
+  {
+   "source": "github:alexpate/awesome-design-systems README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://component.gallery/design-systems/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Protocol, Protocol Design System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mu": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "mu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NHS.UK frontend": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NHS design system, nhsuk-frontend",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nimble.css": [
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "nimble.css",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Office UI Fabric Core": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Fabric Core, Fluent UI Core",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Onsen UI": [
+  {
+   "source": "wiki:Onsen UI",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OnsenUI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ontario Design System": [
+  {
+   "source": "github:alexpate/awesome-design-systems README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Open Props": [
@@ -233,12 +769,90 @@
    "when": "2026-12-06"
   }
  ],
+ "Paper": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "paper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PaperCSS": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Papier": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "papier",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pavilion": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "pavilion",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pollen": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called pollen-css",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Preface": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "preface",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Preline UI": [
+  {
+   "source": "url:https://github.com/topics/tailwindcss-plugin",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Preline",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Propeller": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "propeller",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ratchet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ratchet CSS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Roble": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "roble",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SASS-ZERO": [
@@ -257,12 +871,44 @@
    "when": "2026-12-07"
   }
  ],
+ "SUI Mobile": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SUI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Shoelace": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "shoelace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Singularity": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Singularity Grid System, SingularityGS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Stacks": [
   {
    "source": "https://github.com/troxler/awesome-css-frameworks",
    "text": "Stacks",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Stylize": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "stylize",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Stylize.css": [
@@ -279,6 +925,22 @@
    "text": "System.css",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tailwind Elements": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TW Elements",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Terminal CSS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Terminal CSS, terminal.css",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Tiny.css": [
@@ -319,6 +981,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Twind": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called twind.js",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "U.S. Web Design System": [
   {
    "source": "https://github.com/troxler/awesome-css-frameworks",
@@ -335,12 +1005,60 @@
    "when": "2026-12-21"
   }
  ],
+ "W3.CSS": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "w3c-chocolate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "W3C Core Styles": [
   {
    "source": "https://github.com/dbohdan/classless-css",
    "text": "W3C Core Styles",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WET-BOEW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WET, Web Experience Toolkit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WeUI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called weui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Web Experience Toolkit (WET)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called WET, WET-BOEW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WebTUI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called webtui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wing": [
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "Wing",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Writ": [
@@ -380,6 +1098,118 @@
    "when": "2026-12-07"
   }
  ],
+ "YoRHa": [
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "YoRHa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zen Grids": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called zen-grids",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "a11yana": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "a11yana",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ads-gazette": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "ads-gazette",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ads-medium": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "ads-medium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ads-notebook": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "ads-notebook",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ads-tufte": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "ads-tufte",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "almond": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "almond",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "attri": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "attri",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "attri-bright-light-green": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "attri-bright-light-green",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "attri-dark-fairy-pink": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "attri-dark-fairy-pink",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "attri-dark-forest-green": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "attri-dark-forest-green",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "attri-light-fairy-pink": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "attri-light-fairy-pink",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "attri-midnight-green": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "attri-midnight-green",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "attriCSS": [
   {
    "source": "https://github.com/dbohdan/classless-css",
@@ -394,6 +1224,118 @@
    "text": "awsm.css",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "awsm-default",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "awsm-gondola",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "awsm-mischka",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "awsm-pastelpink",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "awsm-pearllusta",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "awsm-tasman",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "awsm-white",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "awsm.css (Bigstone)": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "awsm-bigstone",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "awsm.css (Black)": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "awsm-black",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "axist": [
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "axist",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "axist",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bare": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "bare",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "basic": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "basic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bonsai": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "bonsai",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "brutalist": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "brutalist",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bullframe": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "bullframe",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "bullframe.css": [
@@ -404,12 +1346,100 @@
    "when": "2026-12-06"
   }
  ],
+ "caiuss": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "caiuss",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "caramel": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "caramel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cardinal": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "cardinal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "centurion": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "centurion",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cirrus": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "cirrus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cleanrmd": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "cleanrmd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "clmaterial": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "clmaterial",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "codify": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "codify",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "comet": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "comet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "concise": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "concise",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "daisyUI": [
   {
    "source": "https://github.com/gabrielizalo/Awesome-CSS-Frameworks-and-UI-Libraries",
    "text": "daisyUI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "dev.css": [
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "dev.css",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "dummy.css": [
@@ -420,12 +1450,318 @@
    "when": "2026-12-07"
   }
  ],
+ "fluidity": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "fluidity",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "furtive": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "furtive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "github-markdown-css": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "github-markdown",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gutenberg": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "gutenberg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hiq": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "hiq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "holiday.css": [
+  {
+   "source": "github:dbohdan/classless-css README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:dohliam/dropin-minimal-css README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Holiday CSS, holiday css",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "holiday.css",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hyp": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "hyp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "inuitcss": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called inuit css, inuit.css",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kathamo": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "kathamo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "koochak": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "koochak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kraken": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "kraken",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lemon": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "lemon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lissom": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "lissom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lotus": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "lotus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "md-air": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "md-air",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "md-modest": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "md-modest",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "md-retro": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "md-retro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "md-splendor": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "md-splendor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mercury": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "mercury",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "min": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "min",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "minimal": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "minimal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "minimal-stylesheet": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "minimal-stylesheet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "missing.css": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Missing CSS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "mobi": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "mobi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mono": [
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "mono",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "motherplate": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "motherplate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "no-class.css": [
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "no-class.css",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "oh-my-css": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "oh-my-css",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ridge.css": [
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "ridge.css",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "scooter": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "scooter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "shadcn-classless": [
   {
    "source": "https://github.com/dbohdan/classless-css",
    "text": "shadcn-classless",
    "via": "authority-finds.py (css-framework.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "skeleton-plus": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "skeleton-plus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "snack": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "snack",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tent": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "tent",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "thao": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "thao",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tty.css": [
+  {
+   "source": "https://github.com/dbohdan/classless-css/README.md",
+   "text": "tty.css",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "vital": [
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "vital",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

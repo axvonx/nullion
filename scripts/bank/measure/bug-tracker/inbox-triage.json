@@ -1,4 +1,13 @@
 {
+ "App::SD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "App::SD (Simple Defects) is a distributed bug tracker."
+  }
+ ],
  "Artemis": [
   {
    "outcome": "accepted",
@@ -6,6 +15,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:12 UTC",
    "why": "Artemis is a real open-source/Python-era bug tracker (Artemis distributed tracker for Mercurial/Git)."
+  }
+ ],
+ "Asana": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Asana is a generic task board, excluded."
   }
  ],
  "Azure DevOps Services": [
@@ -29,6 +47,48 @@
    "why": "Nulab Backlog is a real hosted issue and bug tracking product."
   }
  ],
+ "Bontq": [
+  {
+   "first_why": "Bontq is a distributed bug tracker, obscure; verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Real hosted bug-tracking tool with screen capture."
+  }
+ ],
+ "Branchable": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Branchable is a wiki hosting service, not a tracker."
+  }
+ ],
+ "BuGit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "BuGit is a distributed bug tracker built on git."
+  }
+ ],
+ "BugClipper": [
+  {
+   "first_why": "BugClipper is listed among distributed trackers; obscure, verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Bug tracking tool with screen capture, listed among bug trackers."
+  }
+ ],
  "BugTracker.NET": [
   {
    "outcome": "accepted",
@@ -36,6 +96,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:12 UTC",
    "why": "BugTracker.NET is a known open-source ASP.NET bug tracker."
+  }
+ ],
+ "Bugify": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Bugify is a real bug tracking application."
+  }
+ ],
+ "Bugster": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Sun's Bugster was Sun's internal bug tracking system."
+  }
+ ],
+ "CDETS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Cisco's Defect and Enhancement Tracking System, a real defect tracker."
   }
  ],
  "CMVC": [
@@ -59,6 +146,57 @@
    "why": "ClearDDTS is Rational/IBM's defect tracking system."
   }
  ],
+ "ClickUp": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "ClickUp is a generic task/project management tool."
+  }
+ ],
+ "Codeberg Issues": [
+  {
+   "first_why": "Forgejo-based forge issues; Gitea issues is listed, but Codeberg is a hosting instance.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Codeberg is one hosted Forgejo instance, not a distinct tracker system."
+  }
+ ],
+ "Countersoft Gemini": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Countersoft Gemini is a real issue and bug tracker."
+  }
+ ],
+ "DoneDone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "DoneDone is a real bug tracking service."
+  }
+ ],
+ "Feedbucket": [
+  {
+   "first_why": "Feedbucket is visual feedback capture tool; not clearly a tracker.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Website visual feedback capture tool, not a defect tracker."
+  }
+ ],
  "GLPI": [
   {
    "first_why": "ITSM/asset management with ticketing; helpdesk rather than bug tracker.",
@@ -69,6 +207,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:06 UTC",
    "why": "Wikipedia lists it under bug and issue tracking software and comparison."
+  }
+ ],
+ "Gleap": [
+  {
+   "first_why": "Gleap is feedback/bug reporting tool with issue tracking; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "In-app bug reporting and feedback SDK, not a defect-tracking system."
   }
  ],
  "Gnatsweb": [
@@ -115,6 +265,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:12 UTC",
    "why": "Quality Center was renamed HP ALM from version 11."
+  },
+  {
+   "first_why": "ALM suite with defect tracking; overlaps Quality Center, test management excluded.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HP Quality Center",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Quality Center was renamed HP ALM from version 11."
   }
  ],
  "HP Quality Center": [
@@ -137,6 +298,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:12 UTC",
    "why": "Widely used enterprise defect tracker; in bug-tracking category."
+  },
+  {
+   "first_why": "Quality Center is test/ALM suite with defect tracking; scope excludes test management.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Wikipedia categorises it as bug tracking software; widely used defect-tracking module (HP ALM)."
+  }
+ ],
+ "Huly": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Huly is an open-source project management platform with issue tracking, Linear-like."
   }
  ],
  "Issuezilla": [
@@ -148,6 +328,27 @@
    "why": "Issuezilla was the Bugzilla-derived tracker used by CollabNet/OpenOffice."
   }
  ],
+ "JTrac": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "JTrac is a real open-source Java issue tracker."
+  }
+ ],
+ "Jam": [
+  {
+   "first_why": "Jam is a bug reporting capture tool; not clearly a tracker.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Jam.dev captures bug reports and sends them to trackers; not a tracker itself."
+  }
+ ],
  "Jitterbug": [
   {
    "outcome": "accepted",
@@ -157,6 +358,45 @@
    "why": "Jitterbug was a classic web-based bug tracker by Samba's Andrew Tridgell."
   }
  ],
+ "Marker.io": [
+  {
+   "first_why": "Marker.io is bug reporting/visual feedback tool that feeds trackers.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Visual feedback capture tool that feeds external trackers."
+  }
+ ],
+ "Markup.io": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Markup.io is a website annotation tool, not a tracker."
+  }
+ ],
+ "Microsoft Connect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Microsoft Connect was a real feedback and bug tracking system."
+  }
+ ],
+ "Monday.com": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Monday.com is a generic work management board."
+  }
+ ],
  "Networked Help Desk": [
   {
    "outcome": "rejected",
@@ -164,6 +404,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:06 UTC",
    "why": "Helpdesk software, not a defect tracker."
+  }
+ ],
+ "Notion": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Notion is a generic workspace/notes tool."
   }
  ],
  "OTOBO": [
@@ -199,6 +448,15 @@
    "why": "Ticketing and issue-tracking system with its own article."
   }
  ],
+ "OneDev": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "OneDev is a self-hosted git server with issue tracking, forge-integrated."
+  }
+ ],
  "OpenText Quality Center": [
   {
    "first_why": "Test management suite with defect module; same as HP Quality Center.",
@@ -220,6 +478,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 05:12 UTC",
+   "why": "Same product, renamed after the OpenText acquisition."
+  },
+  {
+   "first_why": "Test management suite with defect module; same as HP Quality Center.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HP Quality Center",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:34 UTC",
    "why": "Same product, renamed after the OpenText acquisition."
   }
  ],
@@ -256,6 +525,18 @@
    "why": "Forge-integrated tracker of the Pagure forge, used by Fedora."
   }
  ],
+ "PingCode": [
+  {
+   "first_why": "PingCode is R&D project management with bug tracking; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Chinese R&D platform with dedicated defect tracking, Jira-like."
+  }
+ ],
  "Pitz": [
   {
    "outcome": "accepted",
@@ -265,6 +546,51 @@
    "why": "Pitz is a distributed, file-based bug tracker in Python."
   }
  ],
+ "Plane": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Plane is an open-source Jira/Linear alternative issue tracker."
+  }
+ ],
+ "Product Studio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Product Studio was Microsoft's internal bug tracking system."
+  }
+ ],
+ "Prophet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Prophet is a real distributed database/bug tracking system (SD built on it)."
+  }
+ ],
+ "PyDitz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "PyDitz is a real Python port of ditz, a distributed bug tracker."
+  }
+ ],
+ "Radar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Apple's Radar is its internal bug tracker."
+  }
+ ],
  "SD": [
   {
    "outcome": "accepted",
@@ -272,6 +598,27 @@
    "verdict": "accept",
    "when": "2026-12-22 05:12 UTC",
    "why": "SD (Simple Defects) is a peer-to-peer distributed bug tracker by Jesse Vincent."
+  }
+ ],
+ "Sifter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Sifter is a real hosted bug tracker."
+  }
+ ],
+ "Simple Defects": [
+  {
+   "first_why": "Listed as distributed bug tracker, but little known; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "SD, the Prophet-based distributed bug tracker."
   }
  ],
  "StarTeam": [
@@ -284,6 +631,30 @@
    "verdict": "accept",
    "when": "2026-12-18 02:06 UTC",
    "why": "Integrated change request tracking; listed in issue-tracker comparison."
+  }
+ ],
+ "TAPD": [
+  {
+   "first_why": "Tencent TAPD is agile project platform with defect management; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Tencent's agile platform with defect-tracking module, named as a tracker."
+  }
+ ],
+ "Taiga": [
+  {
+   "first_why": "Taiga is agile project management tool with issues; borderline kanban board.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Open-source agile tool with an issues module tracking bugs by severity and priority."
   }
  ],
  "Targetprocess": [
@@ -305,6 +676,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 05:12 UTC",
+   "why": "Commercial agile tool with dedicated bug entities and tracking."
+  },
+  {
+   "first_why": "Agile project management tool with bug tracking; borderline task board versus defect tracker.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
    "why": "Commercial agile tool with dedicated bug entities and tracking."
   }
  ],
@@ -347,6 +728,49 @@
    "why": "The Bug Genie is an open-source PHP bug tracker."
   }
  ],
+ "TicGit-ng": [
+  {
+   "of": "TicGit",
+   "outcome": "left: proposed as an alias of TicGit (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "TicGit-ng is a fork/continuation of TicGit."
+  }
+ ],
+ "Trello": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Trello is a kanban board, explicitly out of scope."
+  }
+ ],
+ "Userback": [
+  {
+   "first_why": "Userback is visual feedback tool; not clearly a tracker.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Visual feedback and bug capture tool, not a tracking system."
+  }
+ ],
+ "Usersnap": [
+  {
+   "first_why": "Usersnap is feedback/bug capture tool; not clearly a tracker.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Feedback and bug capture widget feeding other trackers."
+  }
+ ],
  "Visual Intercept": [
   {
    "outcome": "accepted",
@@ -354,6 +778,45 @@
    "verdict": "accept",
    "when": "2026-12-22 05:12 UTC",
    "why": "Visual Intercept is a commercial defect tracking system by Elsinore."
+  }
+ ],
+ "WebIssues": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "WebIssues is a real issue tracking system."
+  }
+ ],
+ "Wrike": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Wrike is a generic project/task management tool, not a bug tracker."
+  }
+ ],
+ "Yandex Tracker": [
+  {
+   "first_why": "Yandex Tracker is issue tracker but more general task management.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Yandex's named issue-tracking system."
+  }
+ ],
+ "Yodiz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Yodiz is a real agile and bug tracking tool; name is typeable."
   }
  ],
  "Zammad": [
@@ -365,6 +828,24 @@
    "why": "Customer support ticketing system, not a bug tracker."
   }
  ],
+ "ZenTao": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "ZenTao is a real open-source project and bug tracking system."
+  }
+ ],
+ "dist-bugs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "dist-bugs is a real distributed bug tracker project name."
+  }
+ ],
  "eTraxis": [
   {
    "outcome": "accepted",
@@ -372,6 +853,45 @@
    "verdict": "accept",
    "when": "2026-12-22 05:12 UTC",
    "why": "eTraxis is an open-source bug tracking system."
+  }
+ ],
+ "git-case": [
+  {
+   "first_why": "git-case is a git-based issue tracker, but obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Git-based distributed issue tracker."
+  }
+ ],
+ "git-dit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "git-dit is a distributed file-based issue tracker in git."
+  }
+ ],
+ "git-issue": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "git-issue is a distributed git-based issue tracker."
+  }
+ ],
+ "git-ssb-web / git-ssb / ssb-issues": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Combined slash-separated entry of several tools, not a single answer."
   }
  ],
  "iTracker": [
@@ -384,6 +904,27 @@
    "verdict": "accept",
    "when": "2026-12-22 05:12 UTC",
    "why": "Real open-source Java issue tracker hosted on SourceForge."
+  }
+ ],
+ "phpBugTracker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "phpBugTracker is a real open-source bug tracker."
+  }
+ ],
+ "ssb-issues": [
+  {
+   "first_why": "ssb-issues is a Secure Scuttlebutt issue tracker; obscure, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:34 UTC",
+   "why": "Issue tracker on Secure Scuttlebutt, used with git-ssb."
   }
  ]
 }

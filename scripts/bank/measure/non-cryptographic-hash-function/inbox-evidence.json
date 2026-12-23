@@ -1,4 +1,18 @@
 {
+ "AP hash": [
+  {
+   "source": "url:https://www.partow.net/programming/hashfunctions/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called APHash, Arash Partow hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BKDR hash": [
   {
    "source": "model memory",
@@ -7,12 +21,110 @@
    "when": "2026-12-21"
   }
  ],
+ "CRC-15/CAN": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CAN CRC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CRC-16-CCITT": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "CRC-16/ARC": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ARC CRC-16, CRC-16-IBM, CRC-16/ANSI, CRC-16/IBM, CRC-16/LHA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-16/KERMIT": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CRC-16/CCITT-TRUE, Kermit CRC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-16/MODBUS": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CRC-16 Modbus, Modbus CRC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-16/XMODEM": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CRC-16/ACORN, XMODEM CRC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-32/BZIP2": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CRC-32/AAL5, bzip2 CRC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-32/MPEG-2": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CRC-32 MPEG-2, MPEG-2 CRC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CRC-32K": [
@@ -29,6 +141,64 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "CRC-64/ISO": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CRC-64/GO-ISO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-64/XZ": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CRC-64/GO-ECMA, xz CRC-64",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-8/MAXIM-DOW": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 1-Wire CRC, CRC-8/MAXIM, Dallas CRC-8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-T10DIF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CRC-16/T10-DIF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ChibiHash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called chibihash64",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CityHash128": [
@@ -75,6 +245,20 @@
    "text": "Crap8",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "DEK hash": [
+  {
+   "source": "url:https://www.partow.net/programming/hashfunctions/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DEKHash, Knuth string hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FNV-1a": [
@@ -139,12 +323,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Fletcher-2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fletcher-2, ZFS fletcher2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Fletcher-64": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "GNU hash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DT_GNU_HASH, dl_new_hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gear hash": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Rolling_hash",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FastCDC gear, GearHash, gear",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GoodOAAT": [
@@ -191,6 +405,14 @@
    "text": "Lookup2_x86",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LowLevelHash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called absl LowLevelHash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MUM/mir": [
@@ -348,6 +570,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MuseAir": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MuseAir hash, museair",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Nilsimsa": [
   {
    "source": "https://en.wikipedia.org/wiki/Nilsimsa",
@@ -378,6 +608,44 @@
    "text": "PMPML_64",
    "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "QuickXorHash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OneDrive hash, quickxor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RS hash": [
+  {
+   "source": "url:https://www.partow.net/programming/hashfunctions/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RSHash, Robert Sedgewick hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rollsum": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called bup rollsum, bupsplit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rupasov hash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called rupasov, yura hash, yura_hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "T1HA0 (32-bit big-endian)": [
@@ -460,6 +728,34 @@
    "when": "2026-12-06"
   }
  ],
+ "TEA hash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ReiserFS tea hash, ext3 tea hash, keyed_hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TLSH": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Fuzzy_hashing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Locality-sensitive_hashing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Trend Micro Locality Sensitive Hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "UUHash": [
   {
    "source": "https://en.wikipedia.org/wiki/UUHash",
@@ -484,12 +780,70 @@
    "when": "2026-12-06"
   }
  ],
+ "aeshash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Go aeshash, memhash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "djb2": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DJB2a hash, djb2 xor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "dx_hack_hash": [
+  {
+   "source": "local:kernel/linux-src/fs/ext4/hash.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ext3 legacy hash, ext4 legacy hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "foldhash": [
+  {
+   "source": "github:orlp/foldhash README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FoldHash, fold hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "half-MD4": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ext4 directory hash, half_md4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "jhash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Linux jhash, jhash2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "loselose": [
@@ -516,12 +870,70 @@
    "when": "2026-12-06"
   }
  ],
+ "ntHash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nthash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "pair multiply-shift": [
   {
    "source": "https://github.com/Cyan4973/smhasher",
    "text": "pair_multiply_shift",
    "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "r5 hash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ReiserFS r5, r5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "rsync rolling checksum": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called rollsum, rsync weak checksum",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ssdeep": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Fuzzy_hashing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Locality-sensitive_hashing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Ssdeep",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CTPH, context triggered piecewise hashing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "xfs_da_hashname": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called XFS directory hash, XFS name hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "xxHash32": [

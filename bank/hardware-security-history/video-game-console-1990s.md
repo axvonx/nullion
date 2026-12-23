@@ -7,7 +7,7 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Super Nintendo Entertainment System | SNES | Super NES | Super Famicom | Super Nintendo | SFC | Super Famicom/Super NES | Nintendo SNES | Super Comboy | Super Family Computer | Nintendo Super Family Computer | Nintendo Super Famicom | スーパーファミコン | Super Nintendo Entertainment System/Super Famicom | 슈퍼 컴보이 | Sūpā Famikon | Syupeo Keomboi (auto)
 - PlayStation | PS1 | PSX | Sony PlayStation | Sony PlayStation 1 | PS one | PlayStation One | Original PlayStation | Sony PS1 | Pureisutēshon 1 (auto)
 - Game Boy | GB | DMG (auto)
-- Sega Genesis | Genesis | Mega Drive | Sega Mega Drive | Super Gam*Boy | Super Aladdin Boy | Sega Megadrive/Sega Genesis | Sega Genesis/Sega Megadrive | Sega Mega Drive/Genesis | Mega Drive/Genesis | Sega Genesis or Mega Drive | Sega Genesis and Sega Mega Drive | Sega Genesis or Sega Mega Drive | Sega Genesis and Mega Drive | Sega Genesis/Megadrive | Sega Mega Drive and Genesis | メガドライブ | 수퍼알라딘보이 | Sega MD | Genesis console | Sega Mark V | Sega Mega Jet (auto)
+- Sega Genesis | Genesis | Mega Drive | Sega Mega Drive | Super Gam*Boy | Super Aladdin Boy | Sega Megadrive/Sega Genesis | Sega Genesis/Sega Megadrive | Sega Mega Drive/Genesis | Mega Drive/Genesis | Sega Genesis or Mega Drive | Sega Genesis and Sega Mega Drive | Sega Genesis or Sega Mega Drive | Sega Genesis and Mega Drive | Sega Genesis/Megadrive | Sega Mega Drive and Genesis | メガドライブ | 수퍼알라딘보이 | Sega MD | Genesis console | Sega Mark V | Sega Mega Jet | Sega Multi-Mega | Wondermega (auto)
 
 ## Works on my machine
 - Philips CD-i | CD-i
@@ -30,7 +30,7 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 ## Race condition
 - FM Towns Marty | Marty | FM Towns | Fujitsu FM Towns Marty | Fujitsu FM Towns (auto)
 - Tiger Game.com | Game.com | Tiger Games. com (auto)
-- Sega Pico | Pico | Kids Computer Pico (auto)
+- Sega Pico | Pico | Kids Computer Pico | Yamaha Copera (auto)
 - Neo Geo Pocket | Neo Geo Pocket Color | NGPC | NGP | SNK Neo Geo Pocket | Neo Geo Pocket Colour (auto)
 - PC-FX | NEC PC-FX (auto)
 - Amiga CD32 | CD32 | Commodore CD32 | Commodore Amiga CD32 (auto)
@@ -40,6 +40,9 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Tandy Video Information System | Video Information System | Tandy VIS | VIS (auto)
 - Barcode Battler (auto)
 - PC Engine GT | PC Engine GT TurboExpress PC Engine LT (auto)
+- Dendy (auto)
+- Pegasus (auto)
+- CPS Changer (auto)
 
 ## Heisenbug
 - Bandai Playdia | Playdia | プレイディア (auto)
@@ -54,9 +57,10 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Commodore CDTV | CDTV | Commodore Dynamic Total Vision (auto)
 - Commodore 64 Games System | C64GS | C64 Games System | Commodore C64 Games System | Commodore 64 GS (auto)
 - Super A'Can | Funtech Super A'Can | A'Can (auto)
-- Design Master Denshi Mangajuku (auto)
+- Design Master Denshi Mangajuku | Denshi Mangajuku (auto)
 - Game Axe (auto)
 - Game Master | Hartung Game Master (auto)
+- Koei PasoGo (auto)
 
 ## Bit Flip
 - Casio Loopy | Loopy
@@ -64,15 +68,5 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 
 ## Inbox
 - PocketStation (suggested: race)
-- Dendy (suggested: race)
-- Pegasus (suggested: race)
-- CPS Changer (suggested: race)
 - Capcom Power System Changer (suggested: race)
-- Golden China (suggested: heisenbug)
-- Koei PasoGo (suggested: heisenbug)
-- Konami Picno (suggested: race)
 - PolyStation (suggested: race)
-- Sega Multi-Mega (suggested: leak)
-- Subor (suggested: leak)
-- Wondermega (suggested: race)
-- Yamaha Copera (suggested: race)

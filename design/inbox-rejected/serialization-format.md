@@ -1560,3 +1560,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Dhall (suggested: leak) — Programmable configuration language that compiles to JSON/YAML, not a serialization format.
 - JSON-RPC (suggested: leak) — Remote procedure call protocol carried over JSON, not a format itself.
 - SOAP (suggested: npe) — Messaging protocol using an XML envelope, not a serialization format.
+
+## 2026-12-23
+
+- HCL (suggested: leak) — HCL is a configuration language, not primarily a serialization format.
+- ISO 20022 (suggested: heisenbug) — Financial messaging standard and data dictionary, not an encoding format itself.
+- RDFa (suggested: race) — RDFa embeds RDF in HTML attributes; a markup syntax, not clearly a serialization format.
+- StrictYAML (suggested: race) — Primarily a Python parser library for a YAML subset.
+- cXML (suggested: race) — XML vocabulary and protocol for commerce, not a serialization format.

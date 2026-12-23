@@ -443,3 +443,94 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - DRG | Digital raster graphic (suggested: heisenbug) — USGS scanned-map data product stored as GeoTIFF, not a distinct file format.
+
+## 2026-12-23
+
+- ASTC (suggested: race) — Texture compression codec; codecs on their own are out
+- Basis Universal (suggested: heisenbug) — Supercompressed texture codec, not primarily an image file format
+- XPR (suggested: race) — Xbox resource package bundling assets, not an image format
+- AAIGrid (suggested: leak) — Esri ASCII numeric data grid, not a picture format
+- ACE2 (suggested: heisenbug) — Elevation data grid, not an image format
+- AFCP (suggested: heisenbug) — AFCP is a metadata trailer protocol, not an image format
+- AIG (suggested: race) — Arc/Info binary numeric data grid, not a picture format
+- AIRSAR (suggested: heisenbug) — Radar instrument data format, not an image file format
+- Anime 4ever slideshow (suggested: heisenbug) — Slideshow, not a single image format.
+- BAG (suggested: race) — Bathymetric data grid format, not a picture file format.
+- BYN (suggested: heisenbug) — Geoid height grid data, not a picture format
+- CCITT Group 3 (suggested: race) — CCITT Group 3 is a compression scheme, not a file format.
+- CCITT Group 4 (suggested: race) — CCITT Group 4 is a compression method, out of scope.
+- CEEMAC (suggested: heisenbug) — Apple II visual composition language, not an image format
+- CTG (suggested: race) — USGS land-use category grid data, not a picture format
+- USGS Composite Theme Grid | CTG -- USGS LULC Composite Theme Grid (suggested: race) — USGS land-use category grid data, not a picture format
+- EEDAI (suggested: heisenbug) — Earth Engine Data API access driver, not a file format.
+- ESRI File Geodatabase raster (suggested: leak) — Raster storage inside a geodatabase, not a picture file format.
+- Esri Compact Cache | ESRIC (suggested: leak) — Map tile cache bundle, not a single-picture format.
+- Foto-Mosaic-Edda Database (suggested: heisenbug) — Mosaic program database, not an image format.
+- Freelance Smartmaster Graphics (suggested: heisenbug) — Lotus Freelance presentation template, a document format, not an image format
+- GIFEXE (suggested: heisenbug) — Self-displaying executable wrapping a GIF, not an image format
+- GeoPackage | GPKG (suggested: race) — Geospatial database container, not a single picture.
+- GRASS raster | GRASS Raster Format (suggested: race) — GIS raster data store, not a picture format
+- GRASS ASCII Grid (suggested: heisenbug) — GIS numeric ASCII grid data, not an image format
+- Surfer 7 Binary Grid | GS7BG (suggested: heisenbug) — Surfer numeric grid data, not an image format
+- Surfer ASCII Grid | GSAG (suggested: heisenbug) — Surfer numeric grid data, not an image format
+- Surfer Binary Grid | GSBG (suggested: heisenbug) — Surfer numeric grid data, not an image format
+- GSC Geogrid | GSC (suggested: heisenbug) — Geographic numeric grid data, not an image format
+- GTI (suggested: race) — GDAL tile index, not a picture format.
+- GTI -- GDAL Raster Tile Index (suggested: race) — GDAL tile index, not a picture format.
+- GTX (suggested: heisenbug) — Geoid or vertical datum grid data, not an image format
+- Genus Graphics Library (suggested: heisenbug) — A library archive of many graphics, not a single-picture format.
+- GeoRaster (suggested: heisenbug) — Oracle database raster storage, not a file format.
+- Giga Cad (suggested: heisenbug) — Giga-CAD is a C64 3D CAD program; CAD formats are out.
+- ISCE (suggested: heisenbug) — InSAR processing software's data raster, not a picture file format.
+- ISG (suggested: heisenbug) — Geoid numeric grid data format, not an image format.
+- JP2ECW (suggested: leak) — GDAL driver name for JPEG 2000 via ECW SDK, not a format
+- JP2Grok (suggested: heisenbug) — GDAL driver name using Grok library, not a format
+- JP2KAK (suggested: race) — GDAL driver name using Kakadu library, not a format
+- JP2MrSID (suggested: race) — GDAL driver name using MrSID SDK, not a format
+- JP2OpenJPEG (suggested: race) — GDAL driver name using OpenJPEG library, not a format
+- FARSITE LCP | LCP (suggested: heisenbug) — GIS landscape data grid for fire modelling, not a picture
+- LERC (suggested: race) — Esri raster compression method, a codec rather than image format
+- LIBERTIFF (suggested: heisenbug) — GDAL driver name for TIFF reading, not a format
+- LX3 (suggested: heisenbug) — Camera model, not a format
+- Leaf (suggested: race) — Leaf is a camera raw (Leaf MOS) vendor; raw formats not clearly a single format, namesake.
+- MBTiles (suggested: heisenbug) — SQLite tile container, not a single-picture format
+- MEM (suggested: heisenbug) — GDAL in-memory driver, not a file format.
+- Marco Pixel Editor (suggested: heisenbug) — Program name, not a format.
+- Mayura Draw (suggested: heisenbug) — Drawing program name, not a format.
+- Micro Illustrator (suggested: heisenbug) — Program name, not a format.
+- Micrografx Draw (suggested: heisenbug) — Program name, not a format.
+- Microsoft Image Composer (suggested: race) — Program name, not a format.
+- Mixed Raster Content (suggested: race) — Imaging model/compression technique, not a file format.
+- MonkeyCard (suggested: heisenbug) — Program name, not a format.
+- MonkeyLogo (suggested: heisenbug) — Program name, not a format.
+- MyDraw (suggested: heisenbug) — Program name, not a format.
+- NIFF (suggested: race) — NIFF is music notation format, not image.
+- Nextstart theme (suggested: heisenbug) — Theme file, not an image format.
+- OmniForm (suggested: heisenbug) — OmniForm is a forms application format, not an image.
+- Open RAW (suggested: race) — Advocacy initiative for open camera raw, not a file format.
+- Oracle Spatial GeoRaster (suggested: heisenbug) — Oracle Spatial GeoRaster is a database storage type, not a file format.
+- PS (suggested: npe) — PS is PostScript, a page description language, out of scope.
+- Picture Catalog (suggested: heisenbug) — Picture Catalog is a catalog/thumbnail database, not a single picture.
+- PixFolio catalog (suggested: heisenbug) — PixFolio catalog is a catalog, not a single picture.
+- RCM (suggested: heisenbug) — RADARSAT Constellation product bundle, not an image file format.
+- RS2 (suggested: heisenbug) — RADARSAT-2 multi-file satellite product, not an image file format.
+- RadarSat 2 XML Product | RS2 -- RadarSat 2 XML Product (suggested: heisenbug) — RADARSAT-2 XML product bundle, not an image file format.
+- RasterLite2 (suggested: race) — SQLite raster coverage database, not a single-picture file format
+- Rawzor (suggested: race) — Compression software for raw camera files, not an image format
+- SPI LUT (suggested: heisenbug) — Colour lookup table, not an image
+- STACIT (suggested: heisenbug) — STAC catalog driver, not an image file format
+- STACTA (suggested: heisenbug) — STAC tiled-assets driver, not an image file format
+- SWF (suggested: npe) — Flash animation container, out of scope
+- SXD (suggested: heisenbug) — OpenOffice Draw document, not an image format
+- Stardock Tiles Skin (suggested: heisenbug) — UI skin bundle, not a single-picture image format.
+- SuperJPG thumbnail cache (suggested: heisenbug) — Thumbnail cache database, not a picture format.
+- TIL (suggested: heisenbug) — EarthWatch tile index metadata file, not a picture format.
+- TerraSAR-X Product | TSX -- TerraSAR-X Product (suggested: heisenbug) — Satellite product package, not an image file format.
+- TheDraw COM | TheDraw COM File (suggested: leak) — Self-displaying executable program, not an image file format.
+- ThumbsPlus database (suggested: race) — Thumbnail database, not a picture format.
+- UFO/UFP (suggested: heisenbug) — UFO/UFP is a raw-image processing tool/format family, not a picture format.
+- USGSDEM (suggested: leak) — Elevation data, not a picture format.
+- Ugoira (suggested: race) — Pixiv animation container, a zip of frames; animation is out of scope.
+- VRT (suggested: leak) — VRT is a GDAL virtual XML descriptor, not a picture file.
+- packJPG (suggested: heisenbug) — JPEG recompression tool; out of scope as a compressor.
+- packPNM (suggested: heisenbug) — PNM recompression tool; out of scope as a compressor.

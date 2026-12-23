@@ -247,3 +247,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/black-computing-pioneer.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:00 UTC (Sonnet; its 22 unsure to Opus, which answered 22; precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Xalavier Nelson Jr. (Game designer/writer (Hypnospace Outlaw producer, Strangeland) known for narrative and design, not technical computing work; weak fit for computing pioneer.); Shakir Mohamed (DeepMind researcher, but no article or source line evidence; not sure he is Black or notable per Wikipedia; unsure, so false.); John Stanley Ford (Memory-only, no article or source line; unsure he exists as a notable Black computing figure.))
+
+- Accepted into their suggested tiers as (auto), no source names them (29): Abdigani Diriye, Abeba Birhane, Arthur Zang, Bevil Wooding, Bryan Liles, Bryant York, Catt Small, Clarisse Iribagiza, Deborah Raji, Ed Smith, Erica Baker, Ethel Cofie, Gordon Bellamy, Ire Aderinokun, Joseph Saulter, Juliana Rotich, Kathryn Peddrew, Kinnis Gosha, Kunle Olukotun, Miriam Mann, Moustapha Cissé, Muriel Tramis, Nira Chamberlain, Omar Wasow, Prosper Otemuyiwa, Regina Honu, Saron Yitbarek, Shikoh Gitau, Vérone Mankou.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/black-computing-pioneer.md: 6.
+- Left for you in the Inbox: 8 (8 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

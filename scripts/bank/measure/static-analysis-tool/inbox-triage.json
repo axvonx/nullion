@@ -1,4 +1,97 @@
 {
+ "2LS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "2LS is a real static analyser/verifier for C from CPROVER."
+  }
+ ],
+ "AI Guard": [
+  {
+   "first_why": "Generic name; unclear which tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Generic name; cannot identify the tool or what it does"
+  }
+ ],
+ "ALE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Asynchronous Lint Engine, a linting plugin for Vim."
+  }
+ ],
+ "AST Metrics": [
+  {
+   "first_why": "Metrics tool; may not find bugs or vulnerabilities.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Static code metrics analyser that flags complexity and maintainability risks"
+  }
+ ],
+ "Aderyn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Aderyn is a Rust-based Solidity static analyser by Cyfrin."
+  }
+ ],
+ "Amandroid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Amandroid is a static analyser for Android apps."
+  }
+ ],
+ "Anchore": [
+  {
+   "first_why": "Container image scanner; analyses images, not source code.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Scans container image packages; does not analyse code."
+  }
+ ],
+ "AndroBugs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "AndroBugs is a static Android vulnerability scanner."
+  }
+ ],
+ "Androguard": [
+  {
+   "first_why": "Androguard is a reverse-engineering toolkit with static analysis; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Static analysis framework for Android APKs and bytecode"
+  }
+ ],
  "AppChecker ©️": [
   {
    "outcome": "left: the precision guard flagged it (The name carries a stray © emoji from the source listing. It is a spelling variant of AppChecker, which would be the proper entry, so this exact string is not a clean answer.)",
@@ -13,6 +106,31 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "AppChecker is a real static analyser; strip the © symbol."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "AppChecker is a commercial static code analyzer for security."
+  }
+ ],
+ "AzSK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Azure Secure DevOps Kit; static analysis of Azure/IaC configs, real tool"
+  }
+ ],
+ "Betterscan CE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Betterscan CE is a real code scanning tool combining static analyzers"
   }
  ],
  "Binary Ninja": [
@@ -27,6 +145,15 @@
    "why": "Disassembler and reverse-engineering platform, not a bug finder"
   }
  ],
+ "Black": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Black is a formatter; out of scope"
+  }
+ ],
  "Black Duck": [
   {
    "outcome": "accepted",
@@ -34,6 +161,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Black Duck is a software composition/static analysis product (Synopsys/Coverity lineage)."
+  }
+ ],
+ "BlockWatch": [
+  {
+   "first_why": "Obscure; unclear it analyses for bugs versus checking comment-block rules",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Linter enforcing rules on annotated code blocks"
   }
  ],
  "Boogie": [
@@ -46,6 +185,27 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "Microsoft Research Boogie static program verifier; verifiers are in scope."
+  }
+ ],
+ "BugProve": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "BugProve is a binary static analysis tool for firmware"
+  }
+ ],
+ "Bytebase": [
+  {
+   "first_why": "Database schema change tool with SQL review; not mainly static analyser",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Database DevOps platform; SQL review is only one feature"
   }
  ],
  "CAST": [
@@ -69,6 +229,24 @@
    "why": "CAST Highlight analyses source code for portfolio and cloud readiness."
   }
  ],
+ "CCC (CPG Contract Checker)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:46 UTC",
+   "why": ""
+  }
+ ],
+ "CK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Java static metrics tool for CK metrics."
+  }
+ ],
  "CMetrics ⚠️": [
   {
    "first_why": "CMetrics computes C code metrics; not bug finding.",
@@ -81,6 +259,60 @@
    "why": "Code metrics only, no bug finding"
   }
  ],
+ "CSS Stats": [
+  {
+   "first_why": "CSS statistics visualiser; not clearly bug finding",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "CSS statistics visualiser, not a bug or style checker"
+  }
+ ],
+ "CSharpEssentials": [
+  {
+   "first_why": "Roslyn analyzer package; obscure, unclear if a tool vs rule set",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Roslyn analyzer package for C# with diagnostics and fixes"
+  }
+ ],
+ "Cane": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Python code quality checker for Ruby, reports complexity."
+  }
+ ],
+ "ChkTeX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "ChkTeX is a LaTeX linter"
+  }
+ ],
+ "Clayton": [
+  {
+   "first_why": "Obscure name; unclear which tool it is",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Static security analyser for Salesforce Apex code"
+  }
+ ],
  "Closure Compiler": [
   {
    "first_why": "Closure Compiler is a compiler/optimiser with type checking; scope excludes compilers.",
@@ -91,6 +323,60 @@
    "verdict": "reject",
    "when": "2026-12-18 02:55 UTC",
    "why": "JavaScript compiler/optimiser; compilers are out of scope"
+  }
+ ],
+ "Closure Linter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Google Closure Linter is a JavaScript linter"
+  }
+ ],
+ "Cloud (IaC) Security for JetBrains IDEs": [
+  {
+   "first_why": "JetBrains plugin product title; IaC scanning but not a clear tool name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "IDE plugin title; IDE inspections are out of scope"
+  }
+ ],
+ "Code Cracker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Roslyn analyzers for C# and VB."
+  }
+ ],
+ "Code-Graph-RAG": [
+  {
+   "first_why": "Code graph RAG tool; not clearly a bug-finding static analyser",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "RAG code-graph query tool, not a bug-finding analyser"
+  }
+ ],
+ "CodeDepends": [
+  {
+   "first_why": "R package for code dependency analysis; not clearly bug finding",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "R code dependency analyser; does not find bugs, style or security issues"
   }
  ],
  "CodeFlow": [
@@ -113,6 +399,97 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:00 UTC",
    "why": "Ambiguous name; cannot tell which listed tool or its function"
+  },
+  {
+   "first_why": "CodeFlow name ambiguous; may be a Microsoft review tool.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Cannot confirm what CodeFlow analyses or whether it finds bugs"
+  }
+ ],
+ "CodeQue": [
+  {
+   "first_why": "Obscure code query tool; unclear scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Structural code search with ESLint plugin that flags code patterns"
+  }
+ ],
+ "CodeRabbit": [
+  {
+   "first_why": "AI code review service, not clearly static analysis",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "AI code review service that flags bugs without running code"
+  }
+ ],
+ "Codeac": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Codeac is an automated code review/static analysis service"
+  }
+ ],
+ "Codelyzer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Codelyzer is a static analysis tool for Angular TypeScript"
+  }
+ ],
+ "Codemodder": [
+  {
+   "first_why": "Codemod framework for fixes, not clearly an analyser",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Codemod framework applying fixes, not an analyser itself"
+  }
+ ],
+ "Codety": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Codety is a static code analysis platform"
+  }
+ ],
+ "CogniCrypt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "CogniCrypt is a static analysis tool for crypto API misuse"
+  }
+ ],
+ "Conkas": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Conkas is a static analysis tool for Ethereum smart contracts"
   }
  ],
  "CyberTest": [
@@ -127,6 +504,15 @@
    "why": "Named tool on NIST's source code security analyzer list"
   }
  ],
+ "DBCritic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Perl database schema critic, static analysis of schemas."
+  }
+ ],
  "Dafny": [
   {
    "first_why": "Dafny is a verification language with a static verifier; borderline.",
@@ -137,6 +523,66 @@
    "verdict": "reject",
    "when": "2026-12-22 06:00 UTC",
    "why": "Verification-aware programming language, not a tool that analyses existing code."
+  }
+ ],
+ "Dagda": [
+  {
+   "first_why": "Docker vulnerability scanner; analyses images, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Docker image vulnerability and malware scanner; does not analyse code."
+  }
+ ],
+ "Dart Code Metrics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Dart Code Metrics is a static analysis tool for Dart"
+  }
+ ],
+ "Dart linter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Dart linter is a static analyser for Dart style and errors."
+  }
+ ],
+ "Datree": [
+  {
+   "first_why": "Kubernetes manifest policy checker; borderline static analysis",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Policy linter for Kubernetes manifests, finds misconfigurations statically"
+  }
+ ],
+ "Dawn Scanner": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Ruby security static scanner for web frameworks."
+  }
+ ],
+ "DeepCode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "DeepCode was an AI static analysis tool, later Snyk Code"
   }
  ],
  "DepWarden": [
@@ -159,6 +605,133 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:00 UTC",
    "why": "Unknown; might be a dependency scanner rather than a code analyser"
+  },
+  {
+   "first_why": "Dependency tool; unclear if code analysis.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Unknown tool; unclear whether it analyses code"
+  }
+ ],
+ "DesignPatternDetector": [
+  {
+   "first_why": "Obscure design-pattern detector; not clearly bug finding",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Detects design patterns, not bugs, style or security problems"
+  }
+ ],
+ "Diffblue": [
+  {
+   "first_why": "Diffblue generates unit tests; not primarily static analysis",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Unit test generation tool; test tools are out of scope"
+  }
+ ],
+ "Dingo Hunter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Static deadlock analyser for Go using session types."
+  }
+ ],
+ "Docker Label Inspector": [
+  {
+   "first_why": "Dockerfile label checker; borderline linter",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Lints Dockerfile labels against a schema"
+  }
+ ],
+ "Dodgy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Dodgy is a Python linter for dodgy code like secrets"
+  }
+ ],
+ "DroidSafe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "DroidSafe is a static information-flow analyser for Android."
+  }
+ ],
+ "ENRE-cpp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "ENRE-cpp is a static entity relationship extractor for C++"
+  }
+ ],
+ "ENRE-java": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "ENRE-java is a static analyser for Java entity relationships"
+  }
+ ],
+ "ENRE-py": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "ENRE-py is a static analyser for Python entity relationships"
+  }
+ ],
+ "ENRE-ts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "ENRE-ts is a static analyser for TypeScript entity relationships"
+  }
+ ],
+ "ERB::Formatter": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "ERB formatter; formatters are out of scope"
+  }
+ ],
+ "EVMLiSA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "EVMLiSA is a static analyser for EVM bytecode"
   }
  ],
  "EasyCodingStandard": [
@@ -182,6 +755,75 @@
    "why": "Code structure visualiser and metrics, not a bug finder"
   }
  ],
+ "Enforster AI": [
+  {
+   "first_why": "AI security product; unclear if static analysis",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Unknown AI security product; cannot confirm static analysis"
+  }
+ ],
+ "Ethainter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Ethainter is a static analyser for Ethereum smart contract vulnerabilities"
+  }
+ ],
+ "Ethlint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Ethlint (Solium) is a Solidity linter."
+  }
+ ],
+ "Ezno": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Ezno is a JavaScript type checker and compiler, type checker counts."
+  }
+ ],
+ "Fallow": [
+  {
+   "first_why": "Fallow is obscure; unclear which tool and its function",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "JS/TS analyser finding unused code and circular dependencies"
+  }
+ ],
+ "Fixinator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Fixinator is a static security scanner for CFML"
+  }
+ ],
+ "Foodcritic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Foodcritic is a Chef cookbook linter."
+  }
+ ],
  "Foundeo": [
   {
    "first_why": "Foundeo is a vendor (ColdFusion security tools); the tool name is unclear.",
@@ -192,6 +834,45 @@
    "verdict": "reject",
    "when": "2026-12-18 02:55 UTC",
    "why": "Vendor name; its ColdFusion scanner product is Fixinator"
+  }
+ ],
+ "Freeplane Code Explorer": [
+  {
+   "first_why": "Code visualisation/exploration tool; not clearly bug finding",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Code visualisation and exploration tool, not a bug finder"
+  }
+ ],
+ "Fukuzatsu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Fukuzatsu is a Ruby code complexity analyser; static analysis tool."
+  }
+ ],
+ "GPTScan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "GPTScan is an LLM-assisted static smart contract vulnerability detector."
+  }
+ ],
+ "Gendarme": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Gendarme is a Mono rule-based static analyser for .NET assemblies."
   }
  ],
  "GitGalaxy": [
@@ -214,6 +895,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:00 UTC",
    "why": "Unknown repo tool; cannot confirm it finds bugs statically"
+  },
+  {
+   "first_why": "Obscure; unclear what it analyses.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Unknown tool; unclear whether it finds bugs or only visualises"
   }
  ],
  "GitGuardian": [
@@ -236,6 +927,46 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "Statically scans source code for hardcoded secrets, a security scanner"
+  },
+  {
+   "first_why": "GitGuardian is a secrets-detection platform; mostly scans repos, not classic static analysis.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Statically scans source code for hardcoded secrets, a security scanner"
+  }
+ ],
+ "Gixy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Gixy is an nginx configuration static analyser for security."
+  }
+ ],
+ "GoReporter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "GoReporter is a Go static analysis and quality report tool."
+  }
+ ],
+ "GuardLink": [
+  {
+   "first_why": "GuardLink is obscure; unsure it is a static analysis tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Unknown tool; cannot confirm what it does"
   }
  ],
  "HCL AppScan": [
@@ -247,6 +978,45 @@
    "why": "HCL AppScan includes the AppScan Source static analysis product."
   }
  ],
+ "HTML Inspector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "HTML Inspector is a code quality linter for HTML."
+  }
+ ],
+ "HTML Tidy": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "HTML Tidy is mainly a markup cleaner/formatter, not a bug finder."
+  }
+ ],
+ "HasMySecretLeaked": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "HasMySecretLeaked checks leaked secrets via a service, not code analysis."
+  }
+ ],
+ "Herbie": [
+  {
+   "first_why": "Herbie improves floating-point accuracy; not clearly a static analyser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Herbie tool finds floating-point accuracy bugs in expressions; Wikipedia hit is namesake"
+  }
+ ],
  "Hound CI": [
   {
    "outcome": "accepted",
@@ -256,6 +1026,15 @@
    "why": "Hound CI is an automated linting review service for pull requests."
   }
  ],
+ "HuntBugs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "HuntBugs is a Java bytecode static bug finder."
+  }
+ ],
  "ITS4": [
   {
    "outcome": "accepted",
@@ -263,6 +1042,33 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "ITS4 is a static security scanner for C/C++ source."
+  }
+ ],
+ "IccTA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "IccTA is a static taint analyser for Android inter-component leaks."
+  }
+ ],
+ "Imhotep": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Imhotep reviews pull requests running linters; borderline but a named tool."
+  }
+ ],
+ "Infer#": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Infer# is a static analyser for .NET CIL, distinct from Infer."
   }
  ],
  "Inkog": [
@@ -277,6 +1083,66 @@
    "why": "Statically scans AI agent code for security vulnerabilities"
   }
  ],
+ "InspectorTiger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "InspectorTiger is a Python static analysis tool for code inspection."
+  }
+ ],
+ "JEB Decompiler": [
+  {
+   "first_why": "JEB is mainly a decompiler/reverse-engineering tool; borderline static analysis.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Decompiler and reverse-engineering tool, not a bug finder"
+  }
+ ],
+ "JLiSA": [
+  {
+   "first_why": "JLiSA obscure; likely Java static analyser but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Java frontend for the LiSA abstract-interpretation static analyser"
+  }
+ ],
+ "JSONLint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "JSONLint is a JSON validator/linter."
+  }
+ ],
+ "JSPrime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "JSPrime is a static analysis tool for JavaScript security."
+  }
+ ],
+ "Jakstab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Jakstab is a static analysis platform for binaries."
+  }
+ ],
  "Jedi": [
   {
    "first_why": "Jedi is a Python static analysis library for autocompletion.",
@@ -289,6 +1155,36 @@
    "why": "Python autocompletion library for IDEs"
   }
  ],
+ "KLEE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "KLEE is symbolic execution, explicitly excluded as dynamic."
+  }
+ ],
+ "Kimün": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Kimün is a static code metrics analysis tool."
+  }
+ ],
+ "Kin": [
+  {
+   "first_why": "Kin is an obscure name; unclear which tool and whether static analyser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Ambiguous name; cannot identify the tool"
+  }
+ ],
  "Kubeval": [
   {
    "first_why": "Kubeval validates Kubernetes config files, not code; borderline.",
@@ -299,6 +1195,30 @@
    "verdict": "reject",
    "when": "2026-12-18 02:55 UTC",
    "why": "Validates Kubernetes config manifests, not code"
+  }
+ ],
+ "LLMSmartAudit": [
+  {
+   "first_why": "LLMSmartAudit is an LLM-based smart contract auditor; unclear if static.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "LLM-based smart contract vulnerability auditor; does not execute code"
+  }
+ ],
+ "LangLint": [
+  {
+   "first_why": "LangLint is obscure; may be a linter for i18n or code.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Unknown linter; cannot confirm it checks code"
   }
  ],
  "LintLang": [
@@ -321,6 +1241,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:00 UTC",
    "why": "Unknown; may lint prompts or configs rather than code"
+  },
+  {
+   "first_why": "Obscure; possibly a linter for LLM prompts or languages.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "May lint AI agent prompts rather than code; unverified"
   }
  ],
  "Linux Driver Verification": [
@@ -335,6 +1265,18 @@
    "why": "LDV project statically verifies Linux drivers with model checkers like CPAchecker."
   }
  ],
+ "MATE": [
+  {
+   "first_why": "MATE is ambiguous; possibly a binary analysis tool, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Galois MATE finds C/C++ vulnerabilities using code property graphs"
+  }
+ ],
  "MIRAI": [
   {
    "outcome": "accepted",
@@ -342,6 +1284,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "MIRAI is a Rust MIR abstract interpreter static analyser."
+  }
+ ],
+ "MISS_HIT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "MISS_HIT is a static analysis and style checker for MATLAB/Simulink."
   }
  ],
  "MSVC Code Analysis": [
@@ -354,6 +1305,24 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "MSVC /analyze (PREfast-based) compiler-integrated analyser, like GCC -fanalyzer."
+  }
+ ],
+ "MadMax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "MadMax is a static analyser for gas-related Ethereum vulnerabilities."
+  }
+ ],
+ "Maian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Maian is a smart contract static/symbolic analysis tool."
   }
  ],
  "Malcat": [
@@ -380,6 +1349,57 @@
    "why": "PE malware triage, not code bug or vulnerability analysis"
   }
  ],
+ "Mando": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Mando is a smart contract vulnerability detector using static analysis."
+  }
+ ],
+ "Mando HGT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Mando-HGT is a heterogeneous graph transformer smart contract static detector."
+  }
+ ],
+ "Manticore": [
+  {
+   "first_why": "Manticore is symbolic execution, dynamic-ish; borderline under scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Symbolic execution engine, like KLEE, which is out of scope"
+  }
+ ],
+ "Mariana Trench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Mariana Trench is Meta's static taint analyser for Android and Java."
+  }
+ ],
+ "McSema": [
+  {
+   "first_why": "McSema lifts binaries to LLVM IR; not itself an analyser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Binary-to-LLVM lifter, not an analyser itself"
+  }
+ ],
  "MemBrowse": [
   {
    "first_why": "Memory footprint analysis tool; unclear if it analyses code statically.",
@@ -392,6 +1412,27 @@
    "why": "Firmware memory-footprint reporting, not bug or style finding"
   }
  ],
+ "MetricFu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "MetricFu is a Ruby static code metrics tool."
+  }
+ ],
+ "MobSF": [
+  {
+   "first_why": "MobSF combines static and dynamic analysis; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Mobile Security Framework performs static analysis of app binaries"
+  }
+ ],
  "Mobb": [
   {
    "first_why": "Mobb auto-fixes vulnerabilities; not clearly an analyser itself.",
@@ -402,6 +1443,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:55 UTC",
    "why": "Auto-fixes other scanners' findings; not an analyser itself"
+  }
+ ],
+ "Mondrian": [
+  {
+   "first_why": "Mondrian is a code review tool by Google; static analysis unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Ambiguous: Google's code review tool, or another Mondrian"
   }
  ],
  "Moose": [
@@ -430,6 +1483,18 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "Volanschi's GCC-based tool for user-defined static checks, published 2006."
+  }
+ ],
+ "Mythril": [
+  {
+   "first_why": "Mythril uses symbolic execution; static-ish but borderline.",
+   "found_n": 6,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "EVM bytecode security analyser, widely cited as a static analysis tool"
   }
  ],
  "NET Security Guard": [
@@ -465,6 +1530,15 @@
    "why": "Linter listed in analysis-tools-dev static analysis list"
   }
  ],
+ "NilAway": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "NilAway is Uber's static nil-panic analyser for Go."
+  }
+ ],
  "OSV-Scanner": [
   {
    "first_why": "OSV-Scanner checks dependencies for known vulnerabilities; composition analysis.",
@@ -475,6 +1549,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:55 UTC",
    "why": "Dependency vulnerability lookup from lockfiles, not code analysis"
+  }
+ ],
+ "OWASP Dependency-Check": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "OWASP Dependency-Check is a software composition analysis scanner of dependencies."
   }
  ],
  "OWASP Noir": [
@@ -498,6 +1581,15 @@
    "why": "C/C++ development environment with runtime error checking"
   }
  ],
+ "Offensive360": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Offensive 360 is a static application security testing tool."
+  }
+ ],
  "OpenJML": [
   {
    "outcome": "accepted",
@@ -519,6 +1611,45 @@
    "why": "Listed taint-analysis static security tool"
   }
  ],
+ "Osiris": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Osiris is a smart contract static analysis tool for integer bugs and reentrancy."
+  }
+ ],
+ "Oyente": [
+  {
+   "first_why": "Oyente uses symbolic execution on EVM bytecode; borderline static.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Symbolic analyser of EVM bytecode, cited as a static analyser"
+  }
+ ],
+ "PHP Assumptions": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "PHP Assumptions is a static analyser detecting risky assumptions in PHP."
+  }
+ ],
+ "PHP Inspections (EA Extended)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:46 UTC",
+   "why": ""
+  }
+ ],
  "PREfix and PREfast": [
   {
    "first_why": "Two Microsoft tools combined in one line; PREfix and PREfast are separate.",
@@ -529,6 +1660,27 @@
    "verdict": "reject",
    "when": "2026-12-18 02:55 UTC",
    "why": "Two separate tools combined; each counts on its own"
+  }
+ ],
+ "PT.PM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "PT.PM is Positive Technologies pattern-matching static analysis engine."
+  }
+ ],
+ "Pakala": [
+  {
+   "first_why": "Pakala is symbolic execution for smart contracts; borderline static.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "EVM symbolic execution that confirms exploits by running them"
   }
  ],
  "Parasoft": [
@@ -552,6 +1704,192 @@
    "why": "Parasoft Test is a static analysis and testing suite for C/C++, Java and .NET."
   }
  ],
+ "Parker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Parker is a stylesheet CSS analysis tool."
+  }
+ ],
+ "Pascal Expert": [
+  {
+   "first_why": "Pascal Expert is obscure; unclear it is a static analyser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Peganza's static code analyser for Delphi and Pascal"
+  }
+ ],
+ "Perfloop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Perfloop is a static performance analysis tool for loops."
+  }
+ ],
+ "Periphery": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Periphery is a static analyser finding unused Swift code."
+  }
+ ],
+ "Perl::Analyzer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Perl::Analyzer is a Perl source code static analysis tool."
+  }
+ ],
+ "PhpDependencyAnalysis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "PhpDependencyAnalysis is a static dependency analyser for PHP."
+  }
+ ],
+ "PhpDeprecationDetector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "PhpDeprecationDetector is a static PHP deprecation checker."
+  }
+ ],
+ "Pixee": [
+  {
+   "first_why": "Pixee is an automated code-fix service; static-analysis status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Automated code-fix service that consumes other scanners' results"
+  }
+ ],
+ "Precaution": [
+  {
+   "first_why": "Precaution is a Ruby/Rails static security scanner? Unsure, obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "GitHub app that scans code statically for security issues"
+  }
+ ],
+ "Primitive Erlang Security Tool (PEST)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "PEST is a static security analyser for Erlang."
+  }
+ ],
+ "PullRequest": [
+  {
+   "first_why": "PullRequest is a code review service, not clearly a tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Human code review service, not an analysis program"
+  }
+ ],
+ "PyT (Python Taint)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:46 UTC",
+   "why": ""
+  }
+ ],
+ "Pyra": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Pyra is a Python static analyser based on abstract interpretation."
+  }
+ ],
+ "QARK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "QARK is a static Android app vulnerability scanner."
+  }
+ ],
+ "Qafoo Quality Analyzer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Qafoo Quality Analyzer is a PHP static code metrics/analysis tool."
+  }
+ ],
+ "Qualys Container Security": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Container security product; scans images, not source static analysis."
+  }
+ ],
+ "QuantifiedCode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "QuantifiedCode was a Python static analysis service."
+  }
+ ],
+ "Querly": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Querly is a Ruby code pattern-matching static checker."
+  }
+ ],
+ "REA": [
+  {
+   "first_why": "REA is ambiguous; possibly Ruby/Rust analyser, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Unknown tool; the name is ambiguous and there is no source."
+  }
+ ],
  "RELAY": [
   {
    "outcome": "accepted",
@@ -561,6 +1899,15 @@
    "why": "RELAY is a static data race detector for C research tool."
   }
  ],
+ "RSLint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "RSLint is a JavaScript linter written in Rust."
+  }
+ ],
  "RacerX": [
   {
    "outcome": "accepted",
@@ -568,6 +1915,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "RacerX is a static race and deadlock checker from Engler's group."
+  }
+ ],
+ "Railroader": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Railroader is a Rails static security scanner (Brakeman fork)."
   }
  ],
  "ReSharper": [
@@ -598,6 +1954,129 @@
    "why": "Automated PHP refactoring and upgrade tool"
   }
  ],
+ "RefactorFirst": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "RefactorFirst is a Java code analysis tool for refactoring priorities."
+  }
+ ],
+ "Refactoring Essentials": [
+  {
+   "first_why": "Refactoring Essentials is a Roslyn-based extension; analyser status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Visual Studio extension that ships Roslyn analyzers for C# and VB."
+  }
+ ],
+ "Repowise": [
+  {
+   "first_why": "Repowise is obscure; analysis nature unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Unknown tool with no evidence of what it does."
+  }
+ ],
+ "Rev-dep": [
+  {
+   "first_why": "Rev-dep is a dependency analysis tool; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "JS/TS tool that finds circular imports and unused files statically."
+  }
+ ],
+ "Roodi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Roodi is a Ruby static code checker."
+  }
+ ],
+ "Rubrowser": [
+  {
+   "first_why": "Rubrowser visualises Ruby dependencies; not clearly bug-finding.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Visualises Ruby dependencies; does not find problems."
+  }
+ ],
+ "Rust Language Server": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Language server; IDE support, not a static analyser per se."
+  }
+ ],
+ "RustViz": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "RustViz is a visualisation tool for ownership, not an analyser."
+  }
+ ],
+ "SAST Online": [
+  {
+   "first_why": "SAST Online is a web service; name generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Named online SAST service that scans mobile app code for vulnerabilities."
+  }
+ ],
+ "SMACK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "SMACK is a software verifier based on LLVM, static verification."
+  }
+ ],
+ "Safety": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Safety scans Python dependencies for known vulnerabilities statically."
+  }
+ ],
+ "SandiMeter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "SandiMeter checks Ruby code against Sandi Metz rules statically."
+  }
+ ],
  "Scorecard": [
   {
    "first_why": "OpenSSF Scorecard assesses repository security practices, not code.",
@@ -608,6 +2087,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:55 UTC",
    "why": "Rates repository security practices, not code"
+  }
+ ],
+ "Scrutinizer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Scrutinizer is a static code analysis service."
   }
  ],
  "SeaHorn": [
@@ -631,6 +2119,34 @@
    "why": "Named Cigital plugin that statically checks code for security flaws"
   }
  ],
+ "Securify": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Securify is a static analyser for Ethereum smart contracts."
+  }
+ ],
+ "Securify2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Securify2 is a static analyser for Solidity smart contracts."
+  }
+ ],
+ "Semgrep Supply Chain": [
+  {
+   "of": "Semgrep",
+   "outcome": "aliased to Semgrep",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Semgrep product module; same project."
+  }
+ ],
  "Sentar": [
   {
    "first_why": "Sentar is a vendor; the tool is unclear.",
@@ -643,6 +2159,15 @@
    "why": "Vendor name, not a tool name"
   }
  ],
+ "ShipShape": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Shipshape is Google's static analysis platform."
+  }
+ ],
  "Sigrid": [
   {
    "outcome": "accepted",
@@ -652,6 +2177,60 @@
    "why": "Sigrid is Software Improvement Group's static code quality analysis platform."
   }
  ],
+ "Similarity Tester": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Similarity Tester (sim) detects code similarity statically."
+  }
+ ],
+ "Skunk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Skunk is a Ruby code quality tool combining complexity and coverage."
+  }
+ ],
+ "SmartCheck": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "SmartCheck is a static analyser for Solidity."
+  }
+ ],
+ "Sobelow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Sobelow is a security static analyser for Phoenix/Elixir."
+  }
+ ],
+ "SolAST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "SolAST is a Solidity static analysis tool."
+  }
+ ],
+ "Solium": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Solium (Ethlint) is a Solidity linter."
+  }
+ ],
  "SonarLint": [
   {
    "outcome": "accepted",
@@ -659,6 +2238,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "SonarLint is a linting IDE extension using Sonar's static analysis."
+  }
+ ],
+ "SonarQube Server": [
+  {
+   "of": "SonarQube",
+   "outcome": "aliased to SonarQube",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Edition name of SonarQube."
   }
  ],
  "SonarQube for IDE": [
@@ -677,6 +2266,30 @@
    "verdict": "alias",
    "when": "2026-12-22 06:00 UTC",
    "why": "IDE plugin variant of SonarLint/SonarQube; same project family."
+  }
+ ],
+ "Soto Platform": [
+  {
+   "first_why": "Soto Platform is obscure; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Unknown platform with no evidence of what it does."
+  }
+ ],
+ "SpyGlass": [
+  {
+   "first_why": "SpyGlass is a hardware RTL static analysis tool; scope is software.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Synopsys RTL lint and static analysis of HDL code"
   }
  ],
  "Squore": [
@@ -709,6 +2322,69 @@
    "why": "StaticLint.jl, a Julia static analysis linter"
   }
  ],
+ "StaticReviewer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "StaticReviewer is a static analysis tool for Android security."
+  }
+ ],
+ "SwiftFormat": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "SwiftFormat is a formatter; out of scope."
+  }
+ ],
+ "TSqlRules": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "TSqlRules is a static analysis rule set for T-SQL."
+  }
+ ],
+ "Tailor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Tailor is a static analyser and linter for Swift."
+  }
+ ],
+ "TeXLab": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "TeXLab is a LaTeX language server."
+  }
+ ],
+ "Tencent Code Analysis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Tencent Code Analysis is a static analysis platform."
+  }
+ ],
+ "Terrascan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Terrascan is a static analyser for infrastructure-as-code."
+  }
+ ],
  "Trunk": [
   {
    "first_why": "Trunk is a meta-linter tool runner; borderline.",
@@ -729,6 +2405,25 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "Trunk Check meta-linter, like golangci-lint"
+  },
+  {
+   "first_why": "Trunk Check is a meta-linter runner; name ambiguous.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Trunk Check meta-linter, a static analysis product known as Trunk"
+  }
+ ],
+ "TscanCode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "TscanCode is a C/C++ static analyser by Tencent."
   }
  ],
  "Tuli": [
@@ -751,6 +2446,37 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:00 UTC",
    "why": "Unknown name; cannot verify"
+  },
+  {
+   "first_why": "Obscure, marked warning on list; unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Deprecated listing; cannot identify the tool"
+  }
+ ],
+ "TypL": [
+  {
+   "first_why": "TypL is obscure; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Kyle Simpson's type linter for JavaScript."
+  }
+ ],
+ "TypeScript Call Graph": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Call graph visualiser, not bug-finding analyser."
   }
  ],
  "Ultimate Automizer": [
@@ -762,6 +2488,88 @@
    "why": "Ultimate Automizer is a software model checker/verifier."
   }
  ],
+ "Undebt": [
+  {
+   "first_why": "Python refactoring tool; not clearly an analyser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Yelp's pattern-based refactoring tool; not an analyser."
+  }
+ ],
+ "Unibeautify": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Code formatter/beautifier, out of scope."
+  }
+ ],
+ "Upsource": [
+  {
+   "first_why": "JetBrains code review tool with some analysis; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Code review platform; its analysis is IDE inspections."
+  }
+ ],
+ "VSDiagnostics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Roslyn-based C# analyzers for Visual Studio."
+  }
+ ],
+ "Vandal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Vandal is a static analysis framework for EVM bytecode."
+  }
+ ],
+ "Vera++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Vera++ is a programmable C++ style checker."
+  }
+ ],
+ "Verible": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Verible is a SystemVerilog linter and parser suite."
+  }
+ ],
+ "Verible linter action": [
+  {
+   "first_why": "GitHub action wrapper for Verible linter, not itself the tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Verible",
+   "outcome": "left: alias of 'Verible', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "GitHub Action wrapper that runs Verible's SystemVerilog linter."
+  }
+ ],
  "Verilator": [
   {
    "outcome": "accepted",
@@ -769,6 +2577,33 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "Verilator lints Verilog/SystemVerilog, though mainly a simulator."
+  }
+ ],
+ "Vetur": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Vue language tooling extension, not a static analyser."
+  }
+ ],
+ "Vint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Vint is a Vim script linter."
+  }
+ ],
+ "VulHunter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Smart contract vulnerability static analysis tool in SmartBugs."
   }
  ],
  "Warlock": [
@@ -803,6 +2638,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "WhiteHat platform included the Sentinel Source static analyser"
+  },
+  {
+   "first_why": "Commercial AppSec platform mixing static and dynamic scanning.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "WhiteHat Sentinel Source provides static application security testing"
   }
  ],
  "Why3": [
@@ -814,6 +2659,54 @@
    "why": "Why3 is a deductive program verification platform."
   }
  ],
+ "Wintellect.Analyzers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Roslyn analyzer package for .NET."
+  }
+ ],
+ "XO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "XO is a JavaScript/TypeScript linter wrapping ESLint."
+  }
+ ],
+ "ZPA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Zeppelin PL/SQL Analyzer, static code analysis tool."
+  }
+ ],
+ "Zydis": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Zydis is an x86 disassembler library, not an analyser of bugs."
+  }
+ ],
+ "aether": [
+  {
+   "first_why": "Go linter-ish tool, uncertain identity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Identity unclear; the name has many namesakes."
+  }
+ ],
  "aiT": [
   {
    "outcome": "accepted",
@@ -821,6 +2714,39 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "aiT is AbsInt's static WCET analyser working on binaries."
+  }
+ ],
+ "android-lint-summary": [
+  {
+   "first_why": "Android Lint report summariser, not itself an analyser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Summarises Android Lint reports; not an analyser."
+  }
+ ],
+ "bellybutton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Python AST-based custom linter."
+  }
+ ],
+ "binbloom": [
+  {
+   "first_why": "Firmware binary analysis tool; unclear whether it is a bug finder.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Finds firmware base addresses; not a bug finder."
   }
  ],
  "buf": [
@@ -839,6 +2765,24 @@
    "why": "buf lints Protobuf files; a real linter."
   }
  ],
+ "cargo-breaking": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Detects breaking API changes in Rust crates by static comparison."
+  }
+ ],
+ "cargo-call-stack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Static call-stack analysis for Rust programs."
+  }
+ ],
  "cargo-deny": [
   {
    "first_why": "cargo-deny checks dependency licences and advisories; not code analysis.",
@@ -849,6 +2793,27 @@
    "verdict": "reject",
    "when": "2026-12-18 02:55 UTC",
    "why": "Checks dependency licences and advisories, not code"
+  }
+ ],
+ "cargo-inspect": [
+  {
+   "first_why": "Shows Rust expansion/HIR; inspection aid, not a checker.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Shows Rust macro expansion; inspection aid, not a checker."
+  }
+ ],
+ "cargo-unused-features": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Finds unused Cargo features by static analysis."
   }
  ],
  "chart-testing": [
@@ -872,6 +2837,54 @@
    "why": "checkpatch.pl is the Linux kernel's style and error checker script."
   }
  ],
+ "churn-php": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "PHP tool detecting high-churn complex files."
+  }
+ ],
+ "ciocheck": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Python tool running linters and checks together."
+  }
+ ],
+ "ckjm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Java bytecode static metrics tool."
+  }
+ ],
+ "clusterlint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Kubernetes cluster linter by Digital Ocean."
+  }
+ ],
+ "codeburner": [
+  {
+   "first_why": "Wrapper aggregating security scanners; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Manages and aggregates other security scanners."
+  }
+ ],
  "codespell": [
   {
    "first_why": "codespell checks spelling in code; style-only, borderline.",
@@ -892,6 +2905,43 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "Checker that flags misspellings in source code"
+  },
+  {
+   "first_why": "Spell checker for source code; style-ish, borderline linter.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Source-code misspelling checker, a linter-style static tool"
+  }
+ ],
+ "cohesion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Python cohesion measurement tool."
+  }
+ ],
+ "complexity-report": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "JavaScript complexity analysis tool."
+  }
+ ],
+ "compose-lint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Linter for Docker Compose files."
   }
  ],
  "cpp-linter-action": [
@@ -904,6 +2954,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:55 UTC",
    "why": "GitHub Action wrapping clang-tidy and clang-format; not an analyser"
+  }
+ ],
+ "cqc": [
+  {
+   "first_why": "Code quality checker; identity unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Code quality checker; the tool's identity is unconfirmed."
   }
  ],
  "cqmetrics ⚠️": [
@@ -926,6 +2988,166 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "Spinellis's static C code quality and style metrics tool"
+  },
+  {
+   "first_why": "Code quality metrics tool; unmaintained; metrics may not count as analysis.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Spinellis's static C code quality and style metrics tool"
+  }
+ ],
+ "cyclocomp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "R package computing cyclomatic complexity statically."
+  }
+ ],
+ "deal": [
+  {
+   "first_why": "Python design-by-contract library with some static checks.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Python contracts library with its own linter and static verifier."
+  }
+ ],
+ "deprecation-detector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "PHP tool finding deprecated code usage statically."
+  }
+ ],
+ "diKTat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Kotlin linter and code style checker."
+  }
+ ],
+ "dogsled": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Go linter checking excessive blank identifiers."
+  }
+ ],
+ "dotnet-format": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Code formatter, out of scope."
+  }
+ ],
+ "eThor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "eThor is a static analyser for Ethereum smart contracts, in SmartBugs."
+  }
+ ],
+ "effective_dart": [
+  {
+   "first_why": "Dart lint ruleset package, not clearly a tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Dart lint ruleset package, which is a config, not a tool."
+  }
+ ],
+ "elm-analyse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "elm-analyse is a static analysis tool for Elm code."
+  }
+ ],
+ "errwrap": [
+  {
+   "first_why": "Go linter for error wrapping; small tool, maybe a single check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Named Go linter for error wrapping."
+  }
+ ],
+ "escomplex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "escomplex analyses JavaScript complexity statically; named tool."
+  }
+ ],
+ "flakeheaven": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "flakeheaven is a flake8-based linter wrapper."
+  }
+ ],
+ "flen": [
+  {
+   "first_why": "flen is a Go function length tool; metrics, not clear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Go function-length checker; a named static style tool."
+  }
+ ],
+ "flint++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "flint++ is a C++ linter."
+  }
+ ],
+ "fta": [
+  {
+   "first_why": "fta is a JS/TS complexity analyser; metrics, not bug finding.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Fast TypeScript Analyzer scores code quality statically."
   }
  ],
  "ggshield": [
@@ -950,6 +3172,83 @@
    "verdict": "alias",
    "when": "2026-12-22 06:00 UTC",
    "why": "GitGuardian's CLI scanner"
+  },
+  {
+   "first_why": "Secrets scanner; static-ish but not clearly bug/vuln code analysis.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "GitGuardian CLI scanning source code for hardcoded secrets without running it"
+  }
+ ],
+ "gherkin-lint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "gherkin-lint is a linter for Gherkin feature files."
+  }
+ ],
+ "glsec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "glsec is a Go security static analysis tool."
+  }
+ ],
+ "go tool vet": [
+  {
+   "of": "go vet",
+   "outcome": "aliased to go vet",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Variant invocation of go vet with shadow check."
+  }
+ ],
+ "go-consistent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "go-consistent is a Go source consistency analyser."
+  }
+ ],
+ "goast": [
+  {
+   "first_why": "goast is a vague Go AST tool; unclear function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Go AST tool; unclear whether it checks anything."
+  }
+ ],
+ "gokart": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "gokart is a Go security static analyser by Praetorian."
+  }
+ ],
+ "goone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "goone is a Go static analyser for security issues."
   }
  ],
  "gotype": [
@@ -959,6 +3258,101 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "gotype type-checks Go source without running it."
+  }
+ ],
+ "grunt-bootlint": [
+  {
+   "first_why": "Grunt plugin wrapper for bootlint; wrapper of another tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Bootlint",
+   "outcome": "aliased to Bootlint",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Grunt plugin wrapper for Bootlint, the same linter"
+  }
+ ],
+ "gulp-bootlint": [
+  {
+   "first_why": "Gulp plugin wrapper for bootlint; wrapper of another tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Bootlint",
+   "outcome": "aliased to Bootlint",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Gulp plugin wrapper for Bootlint, the same linter"
+  }
+ ],
+ "hegel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Hegel is a static type checker for JavaScript."
+  }
+ ],
+ "holistic": [
+  {
+   "first_why": "holistic is a vague code analysis tool; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Cannot identify which tool holistic is or what it checks"
+  }
+ ],
+ "i-Code CNES for Fortran": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "i-Code CNES for Fortran is a static analysis tool for Fortran."
+  }
+ ],
+ "i-Code CNES for Shell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "i-Code CNES for Shell is a static analysis tool for shell scripts."
+  }
+ ],
+ "iblessing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "iblessing is an iOS static analysis and security tool."
+  }
+ ],
+ "include-gardener": [
+  {
+   "first_why": "include-gardener analyses C++ includes; style tool, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Include dependency graph generator, not a bug or style finder"
+  }
+ ],
+ "interfacer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "interfacer is a Go linter suggesting interface types."
   }
  ],
  "klint": [
@@ -971,6 +3365,27 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "Rust-for-Linux klint: static lints for kernel Rust, like atomic context checks."
+  }
+ ],
+ "kmdr": [
+  {
+   "first_why": "kmdr is a command explainer, probably not static analysis.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Shell command explainer, not a code analyser"
+  }
+ ],
+ "krane": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "krane is a Kubernetes RBAC static analysis tool."
   }
  ],
  "kubeconform": [
@@ -1005,6 +3420,46 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:00 UTC",
    "why": "Ambiguous name; cannot verify which tool this is"
+  },
+  {
+   "first_why": "Obscure tool name; unclear what it analyses.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Laser, a historical Ruby static analysis and style linter"
+  }
+ ],
+ "linter-rust": [
+  {
+   "first_why": "linter-rust is an Atom plugin wrapper, not a standalone analyser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Atom editor plugin wrapping rustc/clippy; IDE integration"
+  }
+ ],
+ "lualint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "lualint is a Lua linter."
+  }
+ ],
+ "maligned": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "maligned is a Go tool detecting struct alignment inefficiency."
   }
  ],
  "mbake": [
@@ -1017,6 +3472,205 @@
    "verdict": "reject",
    "when": "2026-12-18 02:55 UTC",
    "why": "Primarily a Makefile formatter"
+  }
+ ],
+ "mdsf": [
+  {
+   "first_why": "mdsf formats and lints code in markdown; mostly formatter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Primarily a formatter for code blocks in markdown"
+  }
+ ],
+ "misspell-fixer": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "misspell-fixer fixes typos; not static analysis of bugs."
+  }
+ ],
+ "multilint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Multilint runs multiple Python linters together; a linter wrapper tool."
+  }
+ ],
+ "nestjs-doctor": [
+  {
+   "first_why": "Obscure NestJS diagnostic tool; unclear if static analyser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Static checker of NestJS codebases for anti-patterns"
+  }
+ ],
+ "paprika": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Paprika is a static analysis tool detecting Android code smells."
+  }
+ ],
+ "pelusa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Pelusa is a Ruby static analysis tool for OO design."
+  }
+ ],
+ "php7mar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "PHP 7 Migration Assistant Report scans PHP code for incompatibilities."
+  }
+ ],
+ "phpdoc-to-typehint": [
+  {
+   "first_why": "Converts PHPDoc to type hints; refactoring tool more than analyser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Refactoring/conversion tool, not an analyser"
+  }
+ ],
+ "phploc": [
+  {
+   "first_why": "phploc measures code size metrics; borderline analyser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Code size metrics tool, not bug, style or security finding"
+  }
+ ],
+ "pip-audit": [
+  {
+   "first_why": "Audits dependencies for known vulnerabilities; not code analysis exactly.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Dependency vulnerability audit, does not analyse source code"
+  }
+ ],
+ "prae": [
+  {
+   "first_why": "Obscure; unclear what prae is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Unknown tool; Wikipedia hit is a namesake"
+  }
+ ],
+ "promformat": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Formatter for Prometheus files; style-only formatting."
+  }
+ ],
+ "promval": [
+  {
+   "first_why": "Prometheus validation tool; borderline static check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Statically validates PromQL expressions in Prometheus rules"
+  }
+ ],
+ "pure": [
+  {
+   "first_why": "Ambiguous name; possibly a Python purity checker.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Ambiguous name; cannot confirm what tool this is"
+  }
+ ],
+ "py-find-injection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "py-find-injection statically finds SQL injection in Python."
+  }
+ ],
+ "pydocstyle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "pydocstyle statically checks Python docstring conventions; a linter."
+  }
+ ],
+ "pylama": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Pylama is a Python code audit tool wrapping linters."
+  }
+ ],
+ "pylyzers": [
+  {
+   "first_why": "Obscure; likely Pyright-related or Python analyser, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "pylyzer",
+   "outcome": "left: alias of 'pylyzer', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Misspelling of pylyzer, the Python static type checker"
+  }
+ ],
+ "pyroma": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Pyroma statically checks Python package packaging quality."
   }
  ],
  "pyupgrade": [
@@ -1048,6 +3702,109 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:00 UTC",
    "why": "Unknown name; cannot verify"
+  },
+  {
+   "first_why": "Obscure, flagged with warning; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Unknown name; cannot verify"
+  }
+ ],
+ "relint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "relint is a regex-based linter."
+  }
+ ],
+ "reviewdog": [
+  {
+   "first_why": "reviewdog runs linters and posts results; it is not an analyser itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Posts other linters' results to code review; not an analyser."
+  }
+ ],
+ "rhabdomancer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Rhabdomancer is a static vulnerability-audit locator for binaries."
+  }
+ ],
+ "rustfix": [
+  {
+   "first_why": "Applies compiler suggested fixes; not itself an analyser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Applies compiler suggestions; a fixer, not an analyser"
+  }
+ ],
+ "safesql": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "safesql statically checks Go code for SQL injection."
+  }
+ ],
+ "scythe": [
+  {
+   "first_why": "Obscure; unclear which scythe tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Cannot tell which scythe tool is listed; Wikipedia hit is a namesake"
+  }
+ ],
+ "shisho": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Shisho is a static analyzer for security/IaC code."
+  }
+ ],
+ "skillsaw": [
+  {
+   "first_why": "Obscure; likely a linter for agent skills.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Obscure; cannot confirm it analyses code"
+  }
+ ],
+ "sqlcheck": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "sqlcheck detects SQL antipatterns by static analysis."
   }
  ],
  "stc ⚠️": [
@@ -1070,6 +3827,163 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "Speedy TypeScript type checker; type checkers count as analysers"
+  },
+  {
+   "first_why": "Obscure, flagged with warning; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Speedy TypeScript type checker; type checkers count as analysers"
+  }
+ ],
+ "steady": [
+  {
+   "first_why": "Steady analyses Java dependencies for vulnerabilities; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Eclipse Steady: code-level reachability analysis of vulnerable dependencies"
+  }
+ ],
+ "structcheck": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "structcheck finds unused struct fields in Go statically."
+  }
+ ],
+ "styler": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "styler is an R code formatter."
+  }
+ ],
+ "svlint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "svlint is a SystemVerilog linter."
+  }
+ ],
+ "tclchecker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Tclchecker is a Tcl static code checker."
+  }
+ ],
+ "teEther": [
+  {
+   "first_why": "teEther exploit generator for smart contracts uses symbolic execution; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Symbolically analyses EVM bytecode to find exploitable contracts"
+  }
+ ],
+ "thai-lint": [
+  {
+   "first_why": "Obscure linter; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Named linter on the curated static-analysis list"
+  }
+ ],
+ "todocheck": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "todocheck statically checks TODO comments against issue trackers."
+  }
+ ],
+ "tslint-clean-code": [
+  {
+   "first_why": "TSLint rule set, not a standalone tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "TSLint rule set, not a standalone tool"
+  }
+ ],
+ "tslint-microsoft-contrib": [
+  {
+   "first_why": "TSLint rule set, not a standalone tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "TSLint rule set, not a standalone tool"
+  }
+ ],
+ "vestige": [
+  {
+   "first_why": "Obscure; unclear which tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Listed by exact name on a curated static analysis tools list."
+  }
+ ],
+ "warnalyzer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Warnalyzer detects unused code across multiple Go/Rust/etc. projects; static analysis tool."
+  }
+ ],
+ "weave": [
+  {
+   "first_why": "Weave on that list is unclear to me; could be a static analyser, not confident.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Generic word; cannot confirm which listed tool or what it analyses."
+  }
+ ],
+ "weggli": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Weggli is a semantic code search tool for C/C++ vulnerability hunting, by Google Project Zero."
   }
  ],
  "yardstick": [
@@ -1092,6 +4006,34 @@
    "verdict": "accept",
    "when": "2026-12-22 06:00 UTC",
    "why": "Ruby tool that statically checks YARD documentation coverage and quality"
+  },
+  {
+   "first_why": "Obscure; likely a static analysis tool but unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Ruby YARD documentation-quality checker, statically analyses source"
+  }
+ ],
+ "zanadir": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Zanadir is a static analyser/linter for finding duplicate or unused declarations in Go code? Listed on analysis list."
+  }
+ ],
+ "zarn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:46 UTC",
+   "why": "Zarn is a static analysis tool for Rust unsafe/CVE-style checking, listed on the analysis-tools list."
   }
  ]
 }

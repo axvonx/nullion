@@ -352,6 +352,20 @@
   }
  },
  "names": {
+  "Accelerated SGD": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Adam8bit": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Adapting stepsizes by the belief in observed gradients": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -383,6 +397,13 @@
   "Adaptive parameter-wise diagonal quasi-Newton": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Aggregated Momentum": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -436,9 +457,37 @@
    "redirect": false,
    "to": null
   },
+  "EASGD": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Eigenvalue-corrected K-FAC": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Error Feedback SGD": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fast Iterative Shrinkage-Thresholding Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Federated Adam": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -481,6 +530,13 @@
   "HF optimization": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Improved Variational Online Newton": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -562,6 +618,13 @@
    "redirect": false,
    "to": null
   },
+  "Low-Memory Optimization": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Marquardt-Levenberg algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -627,6 +690,13 @@
    "redirect": true,
    "to": "Gauss–Newton algorithm"
   },
+  "OAdam": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "OGD": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -640,6 +710,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Limited-memory BFGS"
+  },
+  "One-bit LAMB": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OneBitAdam": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Online mirror descent": {
    "disambiguation": false,
@@ -655,9 +739,23 @@
    "redirect": true,
    "to": "Limited-memory BFGS"
   },
+  "PGD": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "PGD"
+  },
   "PSGD Kron": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Partially Adaptive Momentum Estimation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -683,9 +781,30 @@
    "redirect": false,
    "to": null
   },
+  "Preconditioned Stochastic Gradient Descent": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Quantized SGD": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Quasi-Hyperbolic Adam": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Quasi-Hyperbolic Momentum": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -697,12 +816,26 @@
    "redirect": false,
    "to": null
   },
+  "RDA": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "RDA"
+  },
   "Resilient propagation": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Rprop"
+  },
+  "Semi-Stochastic Gradient Descent": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Shampoo with Adam in the Preconditioner's eigenbasis": {
    "disambiguation": false,
@@ -732,6 +865,27 @@
    "redirect": false,
    "to": null
   },
+  "Stochastic Path-Integrated Differential Estimator": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Stochastic Recursive Gradient Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Stochastic Recursive Momentum": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Stochastic Variance Reduced Gradient": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -747,6 +901,27 @@
    "rcats": [],
    "redirect": true,
    "to": "Stochastic gradient descent"
+  },
+  "Super Self-Adaptive Backpropagation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Variational Online Gauss-Newton": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ZeroOneAdam": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "convex combination algorithm": {
    "disambiguation": false,

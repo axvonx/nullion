@@ -1,0 +1,24 @@
+--- opus call, 68s, exit 0, prompt 9350 chars, stdout 6253 chars
+story of Encounters and Transitivity"]},
+{"name": "Spray and Wait", "aliases": ["Spray-and-Wait"]},
+{"name": "MaxProp", "aliases": []},
+{"name": "RAPID", "aliases": []},
+{"name": "ExOR", "aliases": ["Extremely Opportunistic Routing"]},
+{"name": "BUBBLE Rap", "aliases": ["Bubble Rap"]}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Routing_in_delay-tolerant_networking", "path": "", "why": "enumerates DTN routing protocols"},
+{"kind": "local", "ref": "refs/rfc-index.xml", "path": "", "why": "PRoPHET RFC 6693"}]},
+{"kind": "Community mesh and link-layer mesh routing", "why": "Community-mesh and layer-2 mesh protocols ship as standalone projects or IEEE amendments, not as BIRD modules or in the wiki categories.", "answers": [
+{"name": "HWMP", "aliases": ["Hybrid Wireless Mesh Protocol", "802.11s HWMP"]},
+{"name": "BMX6", "aliases": ["BatMan-eXperimental 6"]},
+{"name": "BMX7", "aliases": []},
+{"name": "batman-adv", "aliases": ["B.A.T.M.A.N. Advanced", "BATMAN V"]},
+{"name": "OSPF-MDR", "aliases": ["OSPF MANET Designated Routers"]},
+{"name": "Netsukuku", "aliases": ["QSPN"]},
+{"name": "Yggdrasil", "aliases": []}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols", "path": "", "why": "mesh and proactive sections"},
+{"kind": "local", "ref": "kernel/linux", "path": "net/batman-adv", "why": "batman-adv routing algorithms"},
+{"kind": "local", "ref": "refs/rfc-index.xml", "path": "", "why": "OSPF-MDR RFC 5614"}]}
+]}
+stderr: usage: 6974 in, 6935 out

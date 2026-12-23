@@ -27,3 +27,21 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - DoJa (suggested: heisenbug) — Java profile/API platform for i-mode phones, not a named VM.
 - Java Optimized Processor (suggested: heisenbug) — A hardware Java processor, not a software VM; hardware is out of scope.
 - RiscLua (suggested: heisenbug) — A Lua port to RISC OS; it is the Lua VM and not a separate VM.
+
+## 2026-12-23
+
+- CosmWasm (suggested: heisenbug) — CosmWasm is a smart-contract framework, not a VM itself.
+- Extism (suggested: race) — Extism is a plugin framework built on Wasm runtimes.
+- JSSS (suggested: heisenbug) — JSSS is JavaScript Style Sheets, a language.
+- Kinoma (suggested: heisenbug) — Company and platform; its VM is named XS
+- NEAR Protocol (suggested: race) — NEAR Protocol is a blockchain platform, not a VM.
+- Node.js | Node (suggested: npe) — Runtime that embeds V8, not a VM itself
+- Oasis ETH ParaTime (suggested: heisenbug) — Blockchain ParaTime using the EVM, not a distinct VM
+- SuperEdge (suggested: heisenbug) — SuperEdge is an edge Kubernetes project, not a VM.
+- WowCube (suggested: heisenbug) — Gaming device or platform, not a named VM
+- aWsm (suggested: heisenbug) — AOT compiler from Wasm to native; never executes bytecode
+- inNative (suggested: heisenbug) — AOT compiler from Wasm to native code
+- txiki.js (suggested: race) — Runtime built on QuickJS, not a VM itself
+- wapc-go (suggested: heisenbug) — Go host library for waPC, not a VM
+- WebAssembly C API | wasm-c-api (suggested: heisenbug) — It is an API for embedding Wasm engines, not a VM.
+- wasmCloud (suggested: leak) — wasmCloud is an orchestration platform, not a bytecode VM.

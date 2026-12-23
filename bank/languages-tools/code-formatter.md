@@ -53,6 +53,8 @@ id: code-formatter · domain: languages-tools · status: approved
 - xmllint (auto)
 - BSD indent (auto)
 - Rome (auto)
+- CodeMaid (auto)
+- SQL Prompt (auto)
 
 ## Race condition
 - pg_format | pgFormatter (auto)
@@ -102,6 +104,20 @@ id: code-formatter · domain: languages-tools · status: approved
 - toml-sort (auto)
 - Pretty Diff (auto)
 - pgindent (auto)
+- @prettier/plugin-ruby (auto)
+- @prettier/plugin-xml (auto)
+- ApexSQL Refactor (auto)
+- GreatCode (auto)
+- Instant SQL Formatter (auto)
+- Polystyle (auto)
+- Smart Indenter (auto)
+- XAML Styler (auto)
+- esformatter (auto)
+- formatter-maven-plugin (auto)
+- jsfmt (auto)
+- prettier-plugin-java (auto)
+- prettier-plugin-svelte (auto)
+- spring-javaformat (auto)
 
 ## Heisenbug
 - cabal-fmt (auto)
@@ -248,6 +264,22 @@ id: code-formatter · domain: languages-tools · status: approved
 - md-padding (auto)
 - shed (auto)
 - cb (auto)
+- ABAP Pretty Printer (auto)
+- ABAP cleaner (auto)
+- DelForEx (auto)
+- GNATformat (auto)
+- GRINDEF (auto)
+- JEDI Code Format (auto)
+- MBeautifier (auto)
+- NEATER2 (auto)
+- PythonTidy (auto)
+- SPAG (auto)
+- SQLinForm (auto)
+- phptidy (auto)
+- prettier-plugin-apex (auto)
+- prettier-plugin-sh (auto)
+- prettier-plugin-toml (auto)
+- pxp (auto)
 
 ## Bit Flip
 - fourmolu
@@ -256,3 +288,7 @@ id: code-formatter · domain: languages-tools · status: approved
 ## Inbox
 - rumdl (suggested: heisenbug)
 - XML Indent (suggested: heisenbug)
+- @prettier/plugin-php (suggested: leak)
+- dotnet format (suggested: leak)
+- prettier-java (suggested: race)
+- prettier-plugin-solidity (suggested: heisenbug)

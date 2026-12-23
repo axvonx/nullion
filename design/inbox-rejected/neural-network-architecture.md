@@ -26,3 +26,29 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PVLV (suggested: heisenbug) — Neuroscience learning model of Pavlovian conditioning, not a network architecture.
 - TabPFN (suggested: heisenbug) — Individual pretrained foundation model; the architecture family is the PFN.
 - VALL-E (suggested: heisenbug) — Microsoft's trained speech synthesis model, so an individual model or software.
+
+## 2026-12-22
+
+- Jamba (suggested: heisenbug) — AI21's released model family; hybrid design is the model itself.
+- Artificial neural network | Artificial neural networks (suggested: off-by-one) — Generic term for the whole field, not a specific architecture.
+- CCA (suggested: heisenbug) — Ambiguous acronym (canonical correlation analysis), not a named architecture.
+- Chronos (suggested: race) — Amazon's pretrained T5-based forecasting models, trained checkpoints.
+- Chronos-2 (suggested: heisenbug) — Pretrained forecasting model release, trained model.
+- Fuzzy (suggested: race) — Fragment, not an architecture name.
+- Hierarchical (suggested: race) — Fragment, not an architecture name.
+- MambaSimple (suggested: race) — Code-level simplified Mamba variant, not a field-named design.
+- MambaSingleLayer (suggested: heisenbug) — Code-level single-layer Mamba config, not a named design.
+- Memtransistor (suggested: heisenbug) — Memtransistor is a hardware device, not an architecture.
+- Recurrent neural network (LSTM) (suggested: npe) — Phrase mixing generic RNN with LSTM; a duplicate phrase.
+- Sundial (suggested: heisenbug) — Pretrained time-series foundation model, trained checkpoints.
+- TiRex (suggested: heisenbug) — Pretrained xLSTM forecasting model, trained checkpoint.
+- Time-MoE (suggested: heisenbug) — Pretrained mixture-of-experts foundation model family, trained checkpoints.
+- TimesFM (suggested: heisenbug) — Google's pretrained forecasting foundation model, trained checkpoint.
+- BYOANet (suggested: heisenbug) — timm code framework for composing nets, not a named design.
+- BYOBNet (suggested: heisenbug) — timm bring-your-own-blocks code framework, not a named design.
+- DeepSeek-ViT (suggested: race) — Vision encoder of DeepSeek models, ViT variant tied to trained model.
+- DSDL (suggested: heisenbug) — Dataset description format, not a neural network architecture.
+- EVA (suggested: race) — BAAI pretrained ViT model family, trained checkpoints.
+- gemma4_vit (suggested: race) — Specific model component from a trained model release, not an architecture family.
+- PointRend (suggested: race) — Segmentation head module added to other networks, a block part.
+- Qwen3-ViT (suggested: heisenbug) — Vision encoder of the Qwen3 model, part of a trained model.

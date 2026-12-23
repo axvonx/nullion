@@ -1,4 +1,12 @@
 {
+ "AIDE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Android IDE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ASP.NET Web Matrix": [
   {
    "source": "https://en.wikipedia.org/wiki/ASP.NET_Web_Matrix",
@@ -335,6 +343,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Clarion": [
+  {
+   "source": "wiki:Clarion (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SoftVelocity Clarion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CoCalc": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_integrated_development_environments",
@@ -441,6 +463,28 @@
    "text": "Codeanywhere",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Codenvy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CrossWorks": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_ARM_Cortex-M_development_tools",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CrossStudio, Rowley CrossWorks",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cubic IDE": [
@@ -803,6 +847,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Glitch": [
+  {
+   "source": "github:ripienaar/free-for-dev README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Glitch",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Glitch.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Google Antigravity": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_integrated_development_environments",
@@ -949,12 +1013,48 @@
    "when": "2026-12-06"
   }
  ],
+ "JetBrains Fleet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Fleet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Keysight VEE": [
   {
    "source": "https://en.wikipedia.org/wiki/Keysight_VEE",
    "text": "Keysight VEE",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Kiro": [
+  {
+   "source": "github:jamesmurdza/awesome-ai-devtools README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:sourcegraph/awesome-code-ai README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AWS Kiro, Amazon Kiro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Koding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Kodu Game Lab": [
@@ -1043,6 +1143,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Lapce": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LiClipse": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments",
@@ -1113,6 +1221,14 @@
    "text": "MCU 8051 IDE",
    "via": "authority-finds.py (ide.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "MCUXpresso IDE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MCUXpresso",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MIT App Inventor": [
@@ -1191,6 +1307,12 @@
    "text": "Microsoft Visual C++",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Developer Studio, MSVC 6",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Microsoft WebMatrix": [
@@ -1217,6 +1339,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Momentics": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Momentics IDE, QNX Momentics",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MonoD": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments",
@@ -1231,6 +1361,14 @@
    "text": "Morfik",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mu Editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mule Studio": [
@@ -1455,6 +1593,14 @@
    "when": "2026-12-07"
   }
  ],
+ "PSoC Creator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cypress PSoC Creator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Padre": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_integrated_development_environments",
@@ -1481,6 +1627,14 @@
    "text": "PascalABC.NET",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PearAI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pear AI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Pelles C IDE": [
@@ -1611,6 +1765,26 @@
    "text": "QDevelop",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Quartus Prime": [
+  {
+   "source": "wiki:Category:Electronic design automation software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Quartus Prime",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Intel Quartus Prime, Quartus, Quartus II",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "QuickBASIC": [
@@ -1843,6 +2017,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Simplicity Studio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Silicon Labs Simplicity Studio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Simply Fortran": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_integrated_development_environments",
@@ -1883,6 +2065,14 @@
    "text": "SmallBASIC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Smalltalk/V": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Smile": [
@@ -1980,6 +2170,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Studio 5000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RSLogix 5000, Studio 5000 Logix Designer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sun Java Studio Creator": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_integrated_development_environments",
@@ -2028,6 +2226,14 @@
    "when": "2026-12-06"
   }
  ],
+ "TIA Portal": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Siemens TIA Portal, Totally Integrated Automation Portal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TeXnicCenter": [
   {
    "source": "https://en.wikipedia.org/wiki/TeXnicCenter",
@@ -2060,6 +2266,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Tizen Studio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Samsung Tizen Studio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Toad for Oracle": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Integrated_development_environments",
@@ -2074,6 +2288,28 @@
    "text": "ToonTalk",
    "via": "authority-finds.py (ide.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Trae": [
+  {
+   "source": "github:jamesmurdza/awesome-ai-devtools README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ByteDance Trae, Trae IDE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Turbo Basic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Borland Turbo Basic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Turbo C Sharp": [
@@ -2118,6 +2354,14 @@
    "text": "Turtlestitch",
    "via": "authority-finds.py (ide.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "TwinCAT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Beckhoff TwinCAT, TwinCAT 3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "U++ TheIDE": [
@@ -2278,6 +2522,32 @@
    "text": "Visual Eiffel",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Visual FoxPro": [
+  {
+   "source": "wiki:Category:Discontinued Microsoft software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Integrated development environments",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Visual FoxPro",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FoxPro, VFP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Visual InterDev": [
@@ -2480,6 +2750,14 @@
    "when": "2026-12-06"
   }
  ],
+ "VisualAge Smalltalk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called VA Smalltalk, VAST",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VisualFBEditor": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_integrated_development_environments",
@@ -2500,6 +2778,92 @@
    "text": "VisualFBEditor / WinFBE",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vivado": [
+  {
+   "source": "wiki:Category:Electronic design automation software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Vivado",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Vivado Design Suite, Xilinx Vivado",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Void": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Void Editor, Void editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WeChat DevTools": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WeChat Developer Tools",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WebSphere Studio Application Developer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WSAD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WinDev": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PC SOFT WinDev",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wind River Workbench": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VxWorks Workbench, Workbench",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Windsurf": [
+  {
+   "source": "github:jamesmurdza/awesome-ai-devtools README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:sourcegraph/awesome-code-ai README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Codeium Windsurf, Windsurf Editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Wing IDE": [
@@ -2627,6 +2991,14 @@
    "text": "ZeroBrane Studio",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "e² studio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Renesas e2 studio, e2 studio, e2studio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "jGRASP": [

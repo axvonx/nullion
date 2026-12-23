@@ -39,11 +39,27 @@
    "when": "2026-12-07"
   }
  ],
+ "Activation record": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called call frame, stack frame",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Always-go-left hashing": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Annoy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Annoy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Associative container": [
@@ -52,6 +68,14 @@
    "text": "Associative data types in the C++ standard library",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Augmented red-black tree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called augmented red-black tree, rb_augment",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BANG file": [
@@ -75,6 +99,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Banker's queue": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called banker's deque",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bidirectional map": [
   {
    "source": "https://en.wikipedia.org/wiki/Bidirectional_map",
@@ -89,6 +121,14 @@
    "text": "Binary tree representing a mathematical expression",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Binary fuse filter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called fuse filter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Binomial tree": [
@@ -161,6 +201,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Blocked Bloom filter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called block Bloom filter, split block Bloom filter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bottom-up skew heap": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_data_structures",
@@ -183,6 +231,14 @@
    "text": "Cell lists",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Chase-Lev deque": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Chase-Lev work-stealing deque, work-stealing deque",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Code property graph": [
@@ -248,11 +304,27 @@
    "when": "2026-12-07"
   }
  ],
+ "Constant pool": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called literal pool",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DAWG": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DDSketch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DD sketch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Data control block": [
@@ -347,6 +419,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Elias-Fano": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Elias-Fano encoded sequence, Elias-Fano list",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Enfilade (Xanadu)": [
   {
    "source": "batch-00.txt line 138",
@@ -361,6 +441,28 @@
    "under": "refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EnumMap": [
+  {
+   "source": "local:src/openjdk/src/java.base/share/classes/java/util",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called enum map",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Exception table": [
+  {
+   "source": "https://github.com/torvalds/linux/lib",
+   "text": "extable",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Extended binary tree": [
@@ -407,6 +509,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Flattened device tree": [
+  {
+   "source": "https://github.com/torvalds/linux/lib",
+   "text": "fdt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Forest": [
@@ -465,6 +575,20 @@
    "when": "2026-12-06"
   }
  ],
+ "G-Counter": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called grow-only counter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Generalized map": [
   {
    "source": "https://en.wikipedia.org/wiki/Generalized_map",
@@ -505,12 +629,28 @@
    "when": "2026-12-07"
   }
  ],
+ "HNSW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called hierarchical navigable small world graph",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HTree": [
   {
    "source": "https://en.wikipedia.org/wiki/HTree",
    "text": "Tree data structure for directory indexing",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Harris linked list": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Harris list, Harris's lock-free list, lock-free linked list",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hierarchical triangular mesh": [
@@ -528,6 +668,14 @@
    "when": "2026-12-06"
   }
  ],
+ "IVF index": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IVF, inverted file index",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Implicit data structure": [
   {
    "source": "https://en.wikipedia.org/wiki/Implicit_data_structure",
@@ -542,6 +690,14 @@
    "text": "Data structure in a Unix file system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Interference graph": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called register interference graph",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Interrupt vector table": [
@@ -566,6 +722,14 @@
    "text": "Matrix with a different number of elements in each row",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "KLL sketch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called KLL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Kinetic closest pair": [
@@ -676,6 +840,36 @@
    "when": "2026-12-07"
   }
  ],
+ "LMAX Disruptor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Disruptor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LRU cache": [
+  {
+   "source": "https://github.com/torvalds/linux/lib",
+   "text": "lru_cache",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LWW-Element-Set": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LWW set, last-write-wins set",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Labeled graph": [
   {
    "source": "https://xlinux.nist.gov/dads/termsType.html",
@@ -710,6 +904,36 @@
    "text": "Data structure used in image rendering",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "LinkedHashSet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Local descriptor table": [
+  {
+   "source": "local:refs/x86-sdm-index.tsv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LDT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Loop nesting forest": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called loop nest tree",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Luleå algorithm": [
@@ -748,6 +972,38 @@
    "when": "2026-12-07"
   }
  ],
+ "MPSC queue": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called multi-producer single-consumer queue",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Masstree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mass tree",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Memtable": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mem table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Michael-Scott queue": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MS queue, Michael and Scott queue",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Min/max k-d tree": [
   {
    "source": "batch-00.txt line 203",
@@ -764,6 +1020,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Morton filter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Navigating spreading-out graph": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NSG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Navigation mesh": [
   {
    "source": "https://en.wikipedia.org/wiki/Navigation_mesh",
@@ -778,6 +1050,20 @@
    "text": "Multidimensional data array organized for rapid analysis",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "OR-Set": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called observed-remove set",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Oblivious data structure": [
@@ -849,6 +1135,20 @@
    "when": "2026-12-06"
   }
  ],
+ "PN-Counter": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called positive-negative counter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PQ tree": [
   {
    "source": "batch-00.txt line 211",
@@ -887,6 +1187,14 @@
    "text": "Computer science data structure",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Persistent vector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called bitmapped vector trie",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Pile": [
@@ -945,6 +1253,14 @@
    "when": "2026-12-07"
   }
  ],
+ "RCU list": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RCU-protected list, rculist",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Random-access list": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_data_structures",
@@ -977,6 +1293,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Real-time queue": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Okasaki real-time queue",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Reduced Ordered Binary Decision Diagram": [
   {
    "source": "https://xlinux.nist.gov/dads/termsType.html",
@@ -1003,6 +1327,14 @@
    "text": "Retroactive data structure",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Ribbon filter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Right-threaded binary tree": [
@@ -1068,6 +1400,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SP-GiST": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called space-partitioned GiST",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SPQR tree": [
   {
    "source": "batch-00.txt line 242",
@@ -1091,6 +1431,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SPSC queue": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called single-producer single-consumer queue",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SSTable": [
   {
    "source": "unknown",
@@ -1111,6 +1459,26 @@
    "text": "Schreier vector",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Sea of nodes": [
+  {
+   "source": "wiki:Category:Compiler construction",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Sea of nodes",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called sea-of-nodes graph",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Separate chaining": [
@@ -1152,6 +1520,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Slotted page": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called slotted page layout",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sorted list": [
   {
    "source": "unknown",
@@ -1174,6 +1550,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Split-ordered list": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called split-ordered hash table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "String": [
   {
    "source": "batch-00.txt line 555",
@@ -1190,6 +1574,14 @@
    "under": "refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SuRF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called succinct range filter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Succinct data structure": [
@@ -1234,6 +1626,34 @@
    "text": "Instance of a thread control block within IBM OS/360 and successor systems",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Task state segment": [
+  {
+   "source": "wiki:Category:X86 architecture",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Task state segment",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TSS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Theta sketch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called theta-sketch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Thread control block": [
@@ -1349,6 +1769,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Vacuum filter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vamana graph": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DiskANN, Vamana",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Vantage-point tree": [
   {
    "source": "https://en.wikipedia.org/wiki/Vantage-point_tree",
@@ -1371,6 +1807,28 @@
    "text": "Mechanism for supporting dynamic dispatch",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Wavelet matrix": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WeakHashMap": [
+  {
+   "source": "local:src/openjdk/src/java.base/share/classes/java/util",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called weak hash map",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Weighted graph": [
@@ -1451,6 +1909,22 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "cpu_rmap": [
+  {
+   "source": "https://github.com/torvalds/linux/lib",
+   "text": "cpu_rmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cpumask": [
+  {
+   "source": "https://github.com/torvalds/linux/lib",
+   "text": "cpumask",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "d-ary heap": [
@@ -1584,6 +2058,14 @@
    "when": "2026-12-06"
   }
  ],
+ "k-nearest neighbor graph": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called kNN graph",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "k-way tree": [
   {
    "source": "https://xlinux.nist.gov/dads/termsType.html",
@@ -1598,6 +2080,26 @@
    "when": "2026-12-06"
   }
  ],
+ "klist": [
+  {
+   "source": "github:torvalds/linux lib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/torvalds/linux/lib",
+   "text": "klist",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "k²-tree": [
   {
    "source": "unknown",
@@ -1610,6 +2112,34 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "llist": [
+  {
+   "source": "github:torvalds/linux lib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called lock-less list, lockless list",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/torvalds/linux/lib",
+   "text": "llist",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lwq": [
+  {
+   "source": "https://github.com/torvalds/linux/lib",
+   "text": "lwq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "monotone priority queue": [
@@ -1638,6 +2168,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "objpool": [
+  {
+   "source": "https://github.com/torvalds/linux/lib",
+   "text": "objpool",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "oblivious binary decision diagram": [
@@ -1674,6 +2212,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "parman": [
+  {
+   "source": "https://github.com/torvalds/linux/lib",
+   "text": "parman",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "partially persistent data structure": [
@@ -1811,6 +2357,14 @@
    "when": "2026-12-06"
   }
  ],
+ "r-index": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called r index",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "record": [
   {
    "source": "https://en.wikipedia.org/wiki/Passive_data_structure",
@@ -1819,11 +2373,47 @@
    "when": "2026-12-07"
   }
  ],
+ "rhashtable": [
+  {
+   "source": "github:torvalds/linux lib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called relativistic hash table, resizable hash table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/torvalds/linux/lib",
+   "text": "rhashtable",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "self-balancing binary search tree": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "seq_buf": [
+  {
+   "source": "https://github.com/torvalds/linux/lib",
+   "text": "seq_buf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sorted vector map": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called flat map, flat_map, sorted_vector_map",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "stack": [
@@ -1834,12 +2424,28 @@
    "when": "2026-12-06"
   }
  ],
+ "stackdepot": [
+  {
+   "source": "https://github.com/torvalds/linux/lib",
+   "text": "stackdepot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "t-digest": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "timerqueue": [
+  {
+   "source": "https://github.com/torvalds/linux/lib",
+   "text": "timerqueue",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "treap": [

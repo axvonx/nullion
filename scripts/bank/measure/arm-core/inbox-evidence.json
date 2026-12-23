@@ -548,6 +548,40 @@
    "when": "2026-12-06"
   }
  ],
+ "Cortex-R4": [
+  {
+   "source": "github:gcc-mirror/gcc gcc/config/arm/arm-cpus.in",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/ARM_Cortex-R",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called R4F",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cortex-R5": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/ARM_Cortex-R",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called R5F",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cortex-R52+": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
@@ -562,6 +596,14 @@
    "text": "Cortex-R82",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cortex-R82AE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called R82AE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cortex-X1C": [
@@ -658,6 +700,14 @@
    "text": "FMP626TE",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FTC662": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Phytium FTC662",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Falkor": [
@@ -831,6 +881,20 @@
    "when": "2026-12-21"
   }
  ],
+ "PJ4B": [
+  {
+   "source": "github:util-linux/util-linux sys-utils/lscpu-arm.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Marvell PJ4B, Sheeva PJ4B",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Qualcomm Krait": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
@@ -859,6 +923,44 @@
    "text": "Qualcomm Scorpion",
    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "SC100": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_ARM_processors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SecurCore SC100",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SC110": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SecurCore SC110",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SC200": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SecurCore SC200",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SC210": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SecurCore SC210",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Samsung M1": [
@@ -904,6 +1006,26 @@
    "under": "Comparison of ARM processors; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "Saphira": [
+  {
+   "source": "github:gcc-mirror/gcc gcc/config/aarch64/aarch64-cores.def",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:util-linux/util-linux sys-utils/lscpu-arm.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Qualcomm Saphira",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Scorpion": [

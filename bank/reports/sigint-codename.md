@@ -297,3 +297,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/sigint-codename.md: 7.
 - Left for you in the Inbox: 10 (10 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 21:45 UTC (Sonnet; its 65 unsure to Opus, which answered 37; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (45): SPINALTAP, PATTERNTRACER, BANANAGLEE, BENIGNCERTAIN, BLATSTING, BUZZDIRECTION, CLEAN SWEEP, CONVEYANCE, DEWDROP, EARLYSHOVEL, EBBISLAND, ECHOWRECKER, ELIGIBLEBACHELOR, ELIGIBLECANDIDATE, ENVISIONCOLLISION, ESCALATEPLOWMAN, EXTREMEPARR, FALLOUT, GESTATOR, GHOSTHUNTER, GILGAMESH, HAVOK, MARBLED GECKO, MINIATURE HERO, NOPEN, PITCHIMPAIR, QUANTUMBOT, QUANTUMDNS, QUANTUMSMACKDOWN, RAMPART-I, RAMPART-M, RAMPART-T, SALVAGERABBIT, SLIPSTREAM, SOCIAL ANTHROPOID, SPRING BISHOP, STOICSURGEON, SWAMP DONKEY, TRANSIENT THURIBLE, UNDERPASS, VICTORYDANCE, WARPATH, Lustre, MONKEYROCKET, NYMROD.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/sigint-codename.md: 35.
+- Left for you in the Inbox: 32 (32 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

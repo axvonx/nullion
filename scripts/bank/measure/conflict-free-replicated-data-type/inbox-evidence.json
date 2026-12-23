@@ -22,6 +22,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Add-wins map": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AW-Map, AWMap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "C-Set": [
   {
    "source": "model memory",
@@ -30,12 +38,42 @@
    "when": "2026-12-21"
   }
  ],
+ "Causal CRDT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Causal CRDTs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Causal counter": [
+  {
+   "source": "github:CBaquero/delta-enabled-crdts README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CCounter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Causal length set": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Computational CRDT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called computational CRDTs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Continuous Sequence": [
@@ -54,6 +92,20 @@
    "when": "2026-12-21"
   }
  ],
+ "Eg-walker": [
+  {
+   "source": "github:alangibson/awesome-crdt README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Event Graph Walker, egwalker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Enable-wins flag": [
   {
    "source": "model memory",
@@ -62,11 +114,105 @@
    "when": "2026-12-21"
   }
  ],
+ "Flag": [
+  {
+   "source": "https://github.com/akka/akka/akka-distributed-data/src/main/scala/akka/cluster/ddata",
+   "text": "Flag",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FugueMax": [
+  {
+   "source": "github:josephg/reference-crdts crdts.ts",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://arxiv.org/abs/2305.00583",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Fugue Max",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "G-Flag": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Enable-once flag, GFlag, Grow-only flag",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "G-Graph": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called grow-only graph",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "G-Map": [
+  {
+   "source": "github:lasp-lang/types src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GMap, Grow-only map",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "G-Set": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Grow-only map": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called G-Map, map_go",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Handoff counter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Handoff counters",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LWW-Map": [
+  {
+   "source": "github:akka/akka akka-distributed-data/src/main/scala/akka/cluster/ddata",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://doc.akka.io/docs/akka/current/typed/distributed-data.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LWWMap, Last-writer-wins map",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LWW-Register": [
@@ -77,11 +223,63 @@
    "when": "2026-12-06"
   }
  ],
+ "Lexicographic counter": [
+  {
+   "source": "github:CBaquero/delta-enabled-crdts README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lex-Counter, LexCounter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MV-Map": [
+  {
+   "source": "github:lasp-lang/types src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MVMap, Multi-value map",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Max-register": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Merkle-CRDT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Merkle CRDT, Merkle-DAG CRDT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OD-Flag": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Observed-disable flag, riak_dt_od_flag",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OE-Flag": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Observed-enable flag, riak_dt_oe_flag",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OR-Map": [
@@ -105,6 +303,32 @@
    "when": "2026-12-21"
   }
  ],
+ "ORMultiMap": [
+  {
+   "source": "github:akka/akka akka-distributed-data/src/main/scala/akka/cluster/ddata",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://doc.akka.io/docs/akka/current/typed/distributed-data.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OR-MultiMap, ORMultiMap, Observed-remove multimap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/akka/akka/akka-distributed-data/src/main/scala/akka/cluster/ddata",
+   "text": "ORMultiMap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Op-based counter": [
   {
    "source": "unknown",
@@ -120,11 +344,59 @@
    "when": "2026-12-21"
   }
  ],
+ "PNCounterMap": [
+  {
+   "source": "github:akka/akka akka-distributed-data/src/main/scala/akka/cluster/ddata",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://doc.akka.io/docs/akka/current/typed/distributed-data.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PN-Counter map, PNCounterMap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/akka/akka/akka-distributed-data/src/main/scala/akka/cluster/ddata",
+   "text": "PNCounterMap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pure op-based CRDT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called pure operation-based CRDT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pure operation-based CRDT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pure op-based CRDT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RGA": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called timestamped insertion tree",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "RGASplit": [
@@ -133,6 +405,22 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Recursive resets map": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called map_rr, remove-resets map",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Remove-wins map": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RRMap, RWMap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Replayable Event Graph": [
@@ -151,6 +439,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Replicated tree with move": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Kleppmann tree, move-op tree CRDT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Resettable counter": [
   {
    "source": "model memory",
@@ -159,12 +455,34 @@
    "when": "2026-12-21"
   }
  ],
+ "Riak EMCNTR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EMCNTR, riak_dt_emcntr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Riak flag": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Sync9": [
+  {
+   "source": "github:josephg/reference-crdts crdts.ts",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Sync 9",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "U-Set": [

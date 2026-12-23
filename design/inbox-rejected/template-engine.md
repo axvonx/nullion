@@ -24,3 +24,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - Manifold | manifold-systems (suggested: race) — Manifold is a Java compiler-plugin framework; its template engine is ManTL
+
+## 2026-12-23
+
+- Tilt (suggested: race) — Tilt is a generic Ruby interface wrapping other template engines, not an engine.

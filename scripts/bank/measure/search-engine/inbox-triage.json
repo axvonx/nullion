@@ -1,4 +1,31 @@
 {
+ "13TABS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "13TABS is a small web search engine listed with its own index."
+  }
+ ],
+ "360 Search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "360 Search (Haosou) is a Chinese general web search engine."
+  }
+ ],
+ "Alexandria": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Alexandria.org is an independent open-source web search engine with its own index."
+  }
+ ],
  "All the Internet": [
   {
    "first_why": "Listed on awesome list but obscure; cannot confirm what it is.",
@@ -9,6 +36,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "allthe.internet, an independent web search engine on curated engine lists."
+  }
+ ],
+ "Amidalla": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Amidalla is a small web search engine with its own index."
+  }
+ ],
+ "Anoox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Anoox is a small web search engine with its own index."
   }
  ],
  "AppleSearch": [
@@ -23,6 +68,121 @@
    "why": "Desktop/server file search for AppleShare, out of scope."
   }
  ],
+ "ArtCyclopedia": [
+  {
+   "first_why": "ArtCyclopedia is an art search guide; unclear if it counts as an engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Art search service indexing artworks online; Wikipedia lists it under scholarly search"
+  }
+ ],
+ "Artado Search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Artado Search is a small web search engine with its own index."
+  }
+ ],
+ "BinaryEdge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "BinaryEdge is an internet-device scanning search engine, like Shodan."
+  }
+ ],
+ "Blog Surf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Blog Surf is a small blog search engine with its own index."
+  }
+ ],
+ "Blog- search.com": [
+  {
+   "first_why": "Blog- search.com has a garbled name, likely blog-search.com; verify the spelling.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Blog-search.com",
+   "outcome": "left: alias of 'Blog-search.com', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Garbled spelling of Blog-search.com, which seirdy lists as an engine with its own index"
+  }
+ ],
+ "Bonzamate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Australian engine with its own index."
+  }
+ ],
+ "Burf.co": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Small independent search engine with its own index."
+  }
+ ],
+ "CNKI": [
+  {
+   "first_why": "Scholarly database publisher; may not count as a web search engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Chinese scholarly search service"
+  }
+ ],
+ "CORE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "CORE is an academic open-access aggregator search engine, a vertical search."
+  }
+ ],
+ "CQVIP": [
+  {
+   "first_why": "Chinese scholarly database; unclear whether it counts as vertical search.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Chinese scholarly search service"
+  }
+ ],
+ "Candle": [
+  {
+   "first_why": "Candle was a search engine project, but I can't verify it well.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Wikipedia lookup is about candles; the search engine project is unverified"
+  }
+ ],
  "Censys": [
   {
    "outcome": "accepted",
@@ -30,6 +190,81 @@
    "verdict": "accept",
    "when": "2026-12-22 05:53 UTC",
    "why": "Censys is a search engine for internet-connected devices, like Shodan."
+  }
+ ],
+ "ChatNoir": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "ClueWeb/web-archive search engine from academia."
+  }
+ ],
+ "Clew": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Clew is a small independent web search engine with its own index."
+  }
+ ],
+ "Crawlson": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Independent search engine with its own index."
+  }
+ ],
+ "Criminal IP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Criminal IP is a cyber threat and device search engine like Shodan."
+  }
+ ],
+ "Cyberfind/find.tf": [
+  {
+   "first_why": "Combined name of two entries; unclear which is the typed name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Two names in one entry; unclear which name a player would type"
+  }
+ ],
+ "DSearch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Decentralized search engine with its own index."
+  }
+ ],
+ "DarkSearch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "DarkSearch is a real search engine for the dark web."
+  }
+ ],
+ "Daum and Naver": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Two engines in one phrase."
   }
  ],
  "Deepfish": [
@@ -44,6 +279,144 @@
    "why": "Mobile web browser experiment, not a search engine."
   }
  ],
+ "Dimensions": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Dimensions is a scholarly search database, a vertical search."
+  }
+ ],
+ "DuckDuckGo and Bing": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Two engines in one phrase."
+  }
+ ],
+ "Ekoru": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Eco-minded search engine."
+  }
+ ],
+ "Elicit": [
+  {
+   "first_why": "Elicit is an AI research assistant; whether it counts as a search engine is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "AI tool that searches indexed academic papers; scholarly vertical search"
+  }
+ ],
+ "Epic Search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Privacy search engine."
+  }
+ ],
+ "Europe PMC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Europe PMC is a life-science literature search engine, like PubMed."
+  }
+ ],
+ "Exa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Exa (formerly Metaphor) is a neural web search engine."
+  }
+ ],
+ "FOFA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "FOFA is a Chinese cyberspace asset search engine like Shodan."
+  }
+ ],
+ "Finc": [
+  {
+   "first_why": "Library discovery project; unclear fit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Library consortium, not a search engine"
+  }
+ ],
+ "Findx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Danish engine with its own index."
+  }
+ ],
+ "Flandrica": [
+  {
+   "first_why": "Heritage portal search; unclear fit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Search inside one digital heritage library site"
+  }
+ ],
+ "Fynd": [
+  {
+   "first_why": "Ambiguous name; unclear which product is meant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Seirdy lists it as an engine with its own index"
+  }
+ ],
+ "GMX Search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "GMX's web search engine."
+  }
+ ],
+ "Gabanza": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Independent web search engine."
+  }
+ ],
  "Galaxy": [
   {
    "first_why": "Galaxy was an early directory/search (EINet Galaxy), but evidence is a namesake; unclear.",
@@ -56,6 +429,24 @@
    "why": "EINet Galaxy, 1994 searchable web directory and early web search engine."
   }
  ],
+ "Givero": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Charity-donating Danish search engine."
+  }
+ ],
+ "Gnomit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Independent web search engine."
+  }
+ ],
  "GoTo": [
   {
    "outcome": "accepted",
@@ -63,6 +454,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "GoTo.com was a real pay-per-click web search engine, later Overture."
+  }
+ ],
+ "GoodSearch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Charity-donating web search engine."
   }
  ],
  "Google Squared": [
@@ -86,6 +486,212 @@
    "why": "Gooya is a Persian-language web search engine/portal."
   }
  ],
+ "Gowiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Independent web search engine."
+  }
+ ],
+ "GreyNoise": [
+  {
+   "outcome": "left: the precision guard flagged it (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "GreyNoise is a search service for internet scanner traffic, a Shodan-like vertical."
+  }
+ ],
+ "Haystak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Haystak is a real dark web search engine."
+  }
+ ],
+ "High Browse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Independent search engine listed with its own index."
+  }
+ ],
+ "Ichido": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Independent web search engine."
+  }
+ ],
+ "Infinity Decentralized": [
+  {
+   "first_why": "Decentralized search engine, but obscure and the name is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Seirdy lists it as a decentralized engine with its own index"
+  }
+ ],
+ "Infotiger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Independent search engine."
+  }
+ ],
+ "Jambo": [
+  {
+   "first_why": "Ambiguous name; unclear which product is meant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Seirdy lists it as an engine with its own index"
+  }
+ ],
+ "Keybot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Independent search engine."
+  }
+ ],
+ "Kilos": [
+  {
+   "first_why": "Kilos is a dark web market search engine, but I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Real Tor search engine indexing darknet markets"
+  }
+ ],
+ "Komo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Komo is an AI-powered search engine."
+  }
+ ],
+ "Kozmonavt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Russian independent search engine."
+  }
+ ],
+ "Kukei.eu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Independent European search engine."
+  }
+ ],
+ "LeakIX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "LeakIX is a search engine for exposed services and leaks."
+  }
+ ],
+ "Lens.org": [
+  {
+   "of": "The Lens",
+   "outcome": "left: alias of 'The Lens', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Lens.org is the web address of The Lens."
+  }
+ ],
+ "LetSearch.ru": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Russian search engine."
+  }
+ ],
+ "Live Search Books": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Microsoft's defunct book search, a vertical engine."
+  }
+ ],
+ "Lixia Labs Search": [
+  {
+   "first_why": "Obscure; unclear whether it is a real engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Seirdy lists it as an engine with its own index"
+  }
+ ],
+ "Mail.ru Search": [
+  {
+   "of": "Mail.ru Search",
+   "outcome": "left: alias of 'Mail.ru Search', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "go.mail.ru is the Mail.ru search site."
+  }
+ ],
+ "Marlo": [
+  {
+   "first_why": "Ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Seirdy lists it as an engine with its own index"
+  }
+ ],
+ "Meorca": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Independent search engine."
+  }
+ ],
  "MonsterCrawler": [
   {
    "outcome": "accepted",
@@ -93,6 +699,84 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "MonsterCrawler was a real metasearch/web search engine, listed on awesome-search-engines."
+  }
+ ],
+ "Moose.at": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Austrian independent search engine."
+  }
+ ],
+ "Netlas": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Netlas is an internet-device search engine, like Shodan."
+  }
+ ],
+ "Netzzappen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "German independent search engine."
+  }
+ ],
+ "Ninfex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Independent search engine."
+  }
+ ],
+ "Not Evil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Not Evil is a real dark web search engine for Tor."
+  }
+ ],
+ "Onyphe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Onyphe is a cyber-defense search engine like Shodan."
+  }
+ ],
+ "Paperity": [
+  {
+   "first_why": "Open-access journal aggregator; vertical search is borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Search engine over open-access scholarly papers"
+  }
+ ],
+ "Plumb": [
+  {
+   "first_why": "Ambiguous name; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Seirdy lists it as an engine with its own index"
   }
  ],
  "Plumbe.one": [
@@ -125,6 +809,55 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:23 UTC",
    "why": "Unknown name; the listing alone doesn't show what it searches."
+  },
+  {
+   "first_why": "Obscure listed engine; can't confirm it is a real web search engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Unknown name; the listing alone doesn't show what it searches."
+  }
+ ],
+ "PriEco": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "PriEco is a real privacy-focused search engine with its own index."
+  }
+ ],
+ "PrivacyWall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "PrivacyWall is a real search engine."
+  }
+ ],
+ "Privado": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Privado is a real private search engine."
+  }
+ ],
+ "Private.sh": [
+  {
+   "first_why": "Private.sh is a real search engine, but I am unsure of its name form.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Real privacy search engine; Private.sh is its own name"
   }
  ],
  "Priyo": [
@@ -136,6 +869,15 @@
    "why": "Priyo is a Bangladeshi web portal/search engine listed on Wikipedia's list."
   }
  ],
+ "PublicWWW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "PublicWWW is a source-code search engine for the web."
+  }
+ ],
  "RankDex": [
   {
    "outcome": "accepted",
@@ -145,6 +887,36 @@
    "why": "RankDex was Robin Li's early search engine, a real web search engine."
   }
  ],
+ "RefSeek": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "RefSeek is a real academic web search engine."
+  }
+ ],
+ "Right Dao": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Right Dao is a small independent web search engine with its own index."
+  }
+ ],
+ "SOLOFIELD": [
+  {
+   "first_why": "SOLOFIELD is a small engine; I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Seirdy lists it as an engine with its own index"
+  }
+ ],
  "SavvySearch": [
   {
    "outcome": "accepted",
@@ -152,6 +924,27 @@
    "verdict": "accept",
    "when": "2026-12-22 05:53 UTC",
    "why": "SavvySearch was a real 1995 metasearch engine front end from Colorado State University."
+  }
+ ],
+ "Scientific Information Database": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "SID is an Iranian scholarly search service; vertical search."
+  }
+ ],
+ "Scopus": [
+  {
+   "first_why": "Scopus is an abstract and citation database; a vertical search is plausible.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Searchable citation index, a scholarly vertical like PubMed"
   }
  ],
  "Scout": [
@@ -166,6 +959,27 @@
    "why": "Travel fare booking search, not a web index."
   }
  ],
+ "SeSe Engine": [
+  {
+   "first_why": "SeSe Engine is a Chinese torrent/file search engine; the web-index fit is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Seirdy lists it as a Chinese web engine with its own index"
+  }
+ ],
+ "SearchScene": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "SearchScene is a real search engine with its own index."
+  }
+ ],
  "Secret Search Engine Labs": [
   {
    "first_why": "Obscure listing; unclear whether a real search engine.",
@@ -178,6 +992,90 @@
    "why": "Independent hobby web search engine indexing less-visited sites."
   }
  ],
+ "Seekport": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Seekport is a real German search engine."
+  }
+ ],
+ "Siik": [
+  {
+   "first_why": "Siik is obscure; I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Seirdy lists it as an engine with its own index"
+  }
+ ],
+ "SimplyHired": [
+  {
+   "first_why": "SimplyHired is a job search engine, but it is a site search vertical.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Job search engine that aggregates listings across the web"
+  }
+ ],
+ "Slzii.com": [
+  {
+   "first_why": "Slzii.com is obscure; I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Seirdy lists it as an engine with its own index"
+  }
+ ],
+ "Sparrho": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Sparrho was a scholarly search and recommendation service."
+  }
+ ],
+ "Spyda": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Spyda is a real search engine."
+  }
+ ],
+ "StarFinder": [
+  {
+   "first_why": "StarFinder is obscure; I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Named on Seirdy's curated list of engines with their own index."
+  }
+ ],
+ "Stract": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Stract is an open-source web search engine with its own index."
+  }
+ ],
  "Taganode Local Search Engine": [
   {
    "outcome": "accepted",
@@ -187,6 +1085,108 @@
    "why": "Taganode Local Search Engine is a real named search engine software/service."
   }
  ],
+ "Teclis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Teclis is Kagi's small-web search index."
+  }
+ ],
+ "The Lens": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "The Lens is a scholarly and patent search engine."
+  }
+ ],
+ "Thunderstone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Thunderstone's Texis webinator was a web search engine; the name is real."
+  }
+ ],
+ "TinyGem": [
+  {
+   "first_why": "TinyGem is obscure; I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Named on Seirdy's curated list of engines with their own index."
+  }
+ ],
+ "Torch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Torch is a long-running Tor search engine."
+  }
+ ],
+ "Vuhuv": [
+  {
+   "first_why": "Vuhuv is obscure; I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Turkish web search engine with its own index; on Seirdy's list."
+  }
+ ],
+ "Walla!": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Walla! is an Israeli web portal and search engine."
+  }
+ ],
+ "Wanfang Data": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Wanfang Data is a Chinese scholarly search service."
+  }
+ ],
+ "Web of Science": [
+  {
+   "first_why": "Web of Science is a citation index; a vertical search is plausible.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Searchable citation index, a scholarly vertical like PubMed"
+  }
+ ],
+ "Weblog DataBase": [
+  {
+   "first_why": "Weblog DataBase is a blog search engine, but the name may be descriptive.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Blog search engine with its own index; listed under this proper name."
+  }
+ ],
  "Whole Travel": [
   {
    "outcome": "accepted",
@@ -194,6 +1194,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Whole Travel is a travel search engine, a vertical search service."
+  }
+ ],
+ "Wikilala": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Wikilala is a Wikipedia-oriented search engine."
   }
  ],
  "Yahoo! Directory": [
@@ -206,6 +1215,36 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Searchable early web index; on the search-engine timeline."
+  }
+ ],
+ "Yessle": [
+  {
+   "first_why": "Yessle is obscure; I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Named on Seirdy's curated list of engines with their own index."
+  }
+ ],
+ "Yisou": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Yisou was a Yahoo China search engine."
+  }
+ ],
+ "Zarebin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Zarebin is an Iranian search engine."
   }
  ],
  "ZoomEye": [
@@ -227,6 +1266,111 @@
    "verdict": "accept",
    "when": "2026-12-18 01:45 UTC",
    "why": "Vertical literature search engine over MEDLINE, like PubMed."
+  }
+ ],
+ "eTools.ch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "eTools.ch is a Swiss metasearch engine used by people."
+  }
+ ],
+ "fastbot": [
+  {
+   "first_why": "fastbot is obscure; I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Named on Seirdy's curated list of engines with their own index."
+  }
+ ],
+ "greppr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "greppr is a real independent search engine."
+  }
+ ],
+ "iAsk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "iAsk is an AI-powered search engine."
+  }
+ ],
+ "kaz.kz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Kaz.kz is a Kazakhstan search engine."
+  }
+ ],
+ "kilroy": [
+  {
+   "first_why": "kilroy is an obscure engine; I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Listed as an independent engine; the Wikipedia disambiguation page is a namesake."
+  }
+ ],
+ "search.dxhub.de": [
+  {
+   "first_why": "search.dxhub.de is a domain; I can't confirm the name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Independent-index engine whose domain is its name; on Seirdy's list."
+  }
+ ],
+ "search.tl": [
+  {
+   "first_why": "search.tl is a domain; I can't confirm the name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Independent-index engine whose domain is its name; on Seirdy's list."
+  }
+ ],
+ "sengine.info": [
+  {
+   "first_why": "sengine.info is a domain; I can't confirm the name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "Independent-index engine whose domain is its name; on Seirdy's list."
+  }
+ ],
+ "wbsrch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:02 UTC",
+   "why": "wbsrch is a real small search engine."
   }
  ]
 }

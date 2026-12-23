@@ -1,4 +1,59 @@
 {
+ "ABNDM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Approximate BNDM, Navarro-Raffinot bit-parallel approximate search."
+  }
+ ],
+ "Abrahamson's algorithm": [
+  {
+   "first_why": "Real k-mismatch matching algorithm, but unclear if commonly named so.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Abrahamson's 1987 generalized/k-mismatch matching algorithm, named so in literature."
+  }
+ ],
+ "Alphabet-Friendly FM-index": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Real FM-index variant by Ferragina et al.; index-based search."
+  }
+ ],
+ "Backward search": [
+  {
+   "first_why": "FM-index search step; may duplicate FM-index rather than be separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "FM-index",
+   "outcome": "aliased to FM-index",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Backward search is the FM-index's search procedure."
+  }
+ ],
+ "Baeza-Yates-Navarro": [
+  {
+   "first_why": "Authors of several algorithms; ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "BYN bit-parallel approximate matching algorithm, named so in Navarro's survey."
+  }
+ ],
  "Baeza-Yates-Perleberg": [
   {
    "outcome": "accepted",
@@ -6,6 +61,48 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "Baeza-Yates–Perleberg is a named approximate k-mismatch pattern search algorithm."
+  }
+ ],
+ "Bidirectional FM-index": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Named bidirectional index search variant of FM-index."
+  }
+ ],
+ "Breslauer-Galil": [
+  {
+   "first_why": "Author pair; ambiguous which algorithm, parallel/real-time matching.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Breslauer-Galil optimal parallel/real-time string matching algorithm."
+  }
+ ],
+ "Chang-Marr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Chang-Marr approximate matching filter algorithm, in Navarro's survey."
+  }
+ ],
+ "Clifford-Clifford": [
+  {
+   "first_why": "Author pair name; the algorithm is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Clifford-Clifford FFT wildcard pattern matching algorithm (2007)."
   }
  ],
  "Cole-Gottlieb-Lewenstein": [
@@ -28,6 +125,68 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "Real indexed dictionary matching with errors method (k-errata tree), named after its authors"
+  },
+  {
+   "first_why": "Cole-Gottlieb-Lewenstein is a dictionary matching with k errors paper; named method unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Real indexed dictionary matching with errors method (k-errata tree), named after its authors"
+  }
+ ],
+ "DFC": [
+  {
+   "first_why": "DFC multi-pattern matcher is real but name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "DFC multi-pattern matcher, Choi et al. NSDI 2016."
+  }
+ ],
+ "EPSM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "EPSM, Faro-Külekci SIMD packed exact string matching."
+  }
+ ],
+ "Exact Packed String Matching": [
+  {
+   "of": "EPSM",
+   "outcome": "left: alias of 'EPSM', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Expansion of EPSM."
+  }
+ ],
+ "Extended Backward Oracle Matching": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "EBOM, Faro-Lecroq extended backward oracle matching."
+  }
+ ],
+ "FDR": [
+  {
+   "first_why": "Hyperscan FDR multi-pattern matcher; acronym ambiguous and tool-internal.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Hyperscan's FDR multi-literal matching algorithm, named in its paper and source."
   }
  ],
  "Factor oracle": [
@@ -42,6 +201,24 @@
    "why": "Automaton structure named alone; the search method is Backward Oracle Matching"
   }
  ],
+ "Fast Average Optimal Shift-Or": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Fast Average Optimal Shift-Or, Fredriksson-Grabowski."
+  }
+ ],
+ "Fast Search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Fast Search, Cantone-Faro single-pattern algorithm."
+  }
+ ],
  "Fischer–Paterson": [
   {
    "first_why": "Fischer-Paterson string matching with don't-cares via FFT is real, but listing is just 'Fischer'.",
@@ -54,6 +231,27 @@
    "why": "Fischer-Paterson 1974 FFT string matching with don't-cares; a named method"
   }
  ],
+ "Forward SBNDM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Forward SBNDM, Faro-Lecroq bit-parallel algorithm."
+  }
+ ],
+ "Generic SIMD": [
+  {
+   "first_why": "Muła's SIMD algorithm; name is generic, not typeable as such.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Muła's Generic SIMD substring search, named so in memchr crate."
+  }
+ ],
  "Karp-Miller-Rosenberg": [
   {
    "first_why": "KMR labels substrings; used for matching but not clearly a pattern search method.",
@@ -64,6 +262,97 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "Named doubling method; Crochemore-Rytter apply it to pattern matching."
+  },
+  {
+   "first_why": "KMR is a substring-naming technique; use as a search method unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "KMR naming technique is a textbook pattern-matching method (Crochemore-Rytter)."
+  }
+ ],
+ "LZ-index": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Navarro's LZ-index, compressed index for pattern search."
+  }
+ ],
+ "MultiBDM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Multiple BDM, multi-pattern backward DAWG matching."
+  }
+ ],
+ "Porat-Porat": [
+  {
+   "first_why": "Streaming matching by Porat and Porat; obscure, naming uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Porat-Porat streaming pattern matching algorithm (FOCS 2009)."
+  }
+ ],
+ "RLFM-index": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Run-length FM-index, real index-based search structure."
+  }
+ ],
+ "Rabin-Karp q-gram": [
+  {
+   "first_why": "Rabin-Karp-based q-gram filter; unclear if own name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Descriptive combination, not an established algorithm name."
+  }
+ ],
+ "SSABS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "SSABS, Simplified Boyer-Moore-type algorithm in Faro-Lecroq compilation."
+  }
+ ],
+ "SSEF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "SSEF, Külekci's SSE filtering exact matching algorithm."
+  }
+ ],
+ "Sadakane's compressed suffix array": [
+  {
+   "first_why": "Compressed suffix array is a data structure; search method unnamed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Compressed suffix array is a data structure, out of scope."
   }
  ],
  "Sellers algorithm": [
@@ -73,6 +362,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "Sellers' DP finds approximate pattern occurrences in text; named in the literature."
+  }
+ ],
+ "Setwise Boyer-Moore-Horspool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Set-wise Boyer-Moore-Horspool multi-pattern algorithm."
   }
  ],
  "Simon algorithm": [
@@ -96,6 +394,24 @@
    "why": "Data structure named alone; scope excludes bare index structures"
   }
  ],
+ "TVSBS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "TVSBS, Thathoo et al. Boyer-Moore variant."
+  }
+ ],
+ "Tarhio-Ukkonen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Tarhio-Ukkonen approximate Boyer-Moore-style search."
+  }
+ ],
  "Teddy": [
   {
    "outcome": "accepted",
@@ -103,6 +419,40 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "Teddy is Hyperscan's SIMD multi-pattern matcher, also in Rust aho-corasick."
+  }
+ ],
+ "Two-Way Nondeterministic DAWG Matching": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Two-Way Nondeterministic DAWG Matching, TNDM, Navarro-Raffinot family."
+  }
+ ],
+ "Ukkonen cut-off": [
+  {
+   "first_why": "Ukkonen cut-off is a DP edit-distance technique; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Ukkonen's cut-off for k-differences approximate pattern search."
+  }
+ ],
+ "Ukkonen's cut-off algorithm": [
+  {
+   "first_why": "Same as Ukkonen cut-off; DP edit-distance technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Ukkonen cut-off",
+   "outcome": "left: alias of 'Ukkonen cut-off', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Same Ukkonen cut-off method."
   }
  ],
  "Ukkonen's cutoff": [
@@ -115,6 +465,46 @@
    "verdict": "accept",
    "when": "2026-12-22 06:02 UTC",
    "why": "Named approximate pattern search speedup (Ukkonen 1985 k-differences cutoff heuristic)."
+  },
+  {
+   "first_why": "Ukkonen's cutoff is a DP optimization for edit distance, not clearly a search.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Named approximate pattern search speedup (Ukkonen 1985 k-differences cutoff heuristic)."
+  }
+ ],
+ "Vishkin's algorithm": [
+  {
+   "first_why": "Vishkin has several parallel algorithms; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Vishkin's parallel string matching (duels/deterministic sampling)."
+  }
+ ],
+ "Vishkin's dueling algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Vishkin's dueling, named parallel string matching technique."
+  }
+ ],
+ "Weak Factor Recognition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:48 UTC",
+   "why": "Weak Factor Recognition, Faro-Lecroq family algorithm."
   }
  ],
  "r-index": [

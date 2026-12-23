@@ -1,4 +1,13 @@
 {
+ "05AB1E": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "05AB1E is a real golfing language"
+  }
+ ],
  "AEGIS (SIEM platform)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -12,6 +21,13 @@
    "run": "precision check 2/2",
    "verdict": "not asked",
    "when": "2026-12-22 05:48 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:48 UTC",
    "why": ""
   }
  ],
@@ -28,6 +44,13 @@
    "run": "precision check 2/2",
    "verdict": "not asked",
    "when": "2026-12-22 05:48 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:48 UTC",
    "why": ""
   }
  ],
@@ -50,6 +73,24 @@
    "why": "ASSIST is an IBM 370 assembler/interpreter program for students, not a language."
   }
  ],
+ "Ante": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Ante is a real low-level functional language"
+  }
+ ],
+ "ArnoldC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "ArnoldC is a real esoteric language"
+  }
+ ],
  "Bigloo": [
   {
    "outcome": "accepted",
@@ -57,6 +98,24 @@
    "verdict": "accept",
    "when": "2026-12-18 02:49 UTC",
    "why": "Bigloo is a Scheme implementation, counts as Scheme dialect"
+  }
+ ],
+ "Borgo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Borgo is a real language compiling to Go"
+  }
+ ],
+ "Brachylog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Brachylog is a real logic golfing language"
   }
  ],
  "Business Rules!": [
@@ -71,6 +130,15 @@
    "why": "BASIC-derived business programming language, listed on language catalogue"
   }
  ],
+ "CJam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "CJam is a real golfing language"
+  }
+ ],
  "CORN": [
   {
    "outcome": "accepted",
@@ -78,6 +146,43 @@
    "verdict": "accept",
    "when": "2026-12-18 02:49 UTC",
    "why": "CORN is a listed programming language"
+  }
+ ],
+ "Cadence": [
+  {
+   "of": "SKILL",
+   "outcome": "aliased to Cadence SKILL",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Cadence SKILL is the scripting language; Cadence is the vendor"
+  }
+ ],
+ "Cairo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Cairo is a real smart contract language by StarkWare"
+  }
+ ],
+ "Clarity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Clarity is a real smart contract language for Stacks"
+  }
+ ],
+ "Cogent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Cogent is a real language for verified systems code"
   }
  ],
  "Concise Command Language": [
@@ -104,6 +209,15 @@
    "why": "IBM time-sharing system offering PL/I subset and BASIC; implementation"
   }
  ],
+ "DYSTAL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "DYSTAL is a real historical language"
+  }
+ ],
  "FOR TRANSIT": [
   {
    "of": "Fortran",
@@ -119,6 +233,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:48 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of Fortran (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:48 UTC",
+   "why": ""
   }
  ],
  "Gen": [
@@ -128,6 +249,33 @@
    "verdict": "reject",
    "when": "2026-12-18 02:49 UTC",
    "why": "Gen is an application development environment, not a language"
+  }
+ ],
+ "Grain": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Grain is a real language compiling to WebAssembly"
+  }
+ ],
+ "Hexagony": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Hexagony is a real esoteric language"
+  }
+ ],
+ "Husk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Husk is a real golfing functional language"
   }
  ],
  "IBM 1401 Symbolic Programming System": [
@@ -153,6 +301,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:48 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:48 UTC",
+   "why": ""
+  }
+ ],
+ "Inko": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Inko is a real programming language"
   }
  ],
  "JANUS (AI control threshold)": [
@@ -169,6 +333,40 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:48 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:48 UTC",
+   "why": ""
+  }
+ ],
+ "Jakt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Jakt is a real language from SerenityOS"
+  }
+ ],
+ "Japt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Japt is a real golfing language"
+  }
+ ],
+ "Jelly": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Jelly is a real golfing language"
   }
  ],
  "Ket": [
@@ -181,6 +379,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:49 UTC",
    "why": "Ket is a quantum programming language"
+  }
+ ],
+ "Koto": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Koto is a real scripting language"
   }
  ],
  "LETA (AI assistant)": [
@@ -197,6 +404,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:48 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:48 UTC",
+   "why": ""
+  }
+ ],
+ "LIGO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "LIGO is a real Tezos smart contract language"
   }
  ],
  "LIL": [
@@ -230,6 +453,33 @@
    "why": "LispMe is a Scheme implementation for Palm OS"
   }
  ],
+ "Lobster": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Lobster is a real game programming language"
+  }
+ ],
+ "MADCAP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "MADCAP is a real historical language"
+  }
+ ],
+ "MIRFAC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "MIRFAC is a real historical language"
+  }
+ ],
  "ML/I": [
   {
    "first_why": "ML/I is a macro processor; may count as a language",
@@ -240,6 +490,24 @@
    "verdict": "accept",
    "when": "2026-12-18 02:49 UTC",
    "why": "General-purpose macro programming language, categorized as macro programming language"
+  }
+ ],
+ "Michelson": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Michelson is Tezos's stack-based smart contract language"
+  }
+ ],
+ "MoonBit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "MoonBit is a real language"
   }
  ],
  "Namespace Routing Language": [
@@ -263,6 +531,15 @@
    "why": "NeoBook is a real multimedia authoring tool with its own scripting language"
   }
  ],
+ "Noir": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Noir is a real zero-knowledge DSL language"
+  }
+ ],
  "Notify Hub (messaging gateway)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -277,6 +554,25 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:48 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:48 UTC",
+   "why": ""
+  }
+ ],
+ "OMNITAB": [
+  {
+   "first_why": "OMNITAB is a spreadsheet-like system; language status unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "NBS statistical computing system with its own interpreted command language; listed among programming languages"
   }
  ],
  "ObjectVision": [
@@ -286,6 +582,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:49 UTC",
    "why": "ObjectVision was a Borland forms-based programming environment, listed as a language"
+  }
+ ],
+ "Oils": [
+  {
+   "first_why": "Oils is the shell project; its languages are OSH and YSH",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Oils (Oil shell) project's shell languages OSH/YSH; shell languages count"
   }
  ],
  "PEBL": [
@@ -308,6 +616,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:48 UTC",
    "why": "Psychology Experiment Building Language, an interpreted programming language"
+  },
+  {
+   "first_why": "PEBL is a software program with a scripting language; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Psychology Experiment Building Language, an interpreted programming language"
+  }
+ ],
+ "Papyrus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Papyrus is a real Bethesda scripting language"
   }
  ],
  "Perfect Developer": [
@@ -355,6 +682,33 @@
    "why": "Picat is a real logic-based multi-paradigm programming language."
   }
  ],
+ "Pine Script": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Pine Script is TradingView's real scripting language"
+  }
+ ],
+ "Produire": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Produire is a real Japanese programming language"
+  }
+ ],
+ "Pyth": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Pyth is a real golfing language"
+  }
+ ],
  "SPL": [
   {
    "first_why": "SPL (Share Programming Language, Shakespeare PL) ambiguous; no clear single subject",
@@ -375,6 +729,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:48 UTC",
    "why": "Names real languages: HP SPL, Shakespeare Programming Language"
+  },
+  {
+   "first_why": "SPL (Share Programming Language, Shakespeare PL) ambiguous; no clear single subject",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Names real languages: HP SPL, Shakespeare Programming Language"
+  }
+ ],
+ "Scilla": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Scilla is a real smart contract language"
   }
  ],
  "Sola Access Information Language": [
@@ -387,6 +760,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:49 UTC",
    "why": "Financial trading protocol, not a programming language"
+  }
+ ],
+ "SourcePawn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "SourcePawn is a real scripting language"
   }
  ],
  "Southampton BASIC System": [
@@ -417,6 +799,15 @@
    "why": "Standard Interchange Language is a data interchange format"
   }
  ],
+ "Stax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Stax is a real golfing language"
+  }
+ ],
  "SuperWaba": [
   {
    "outcome": "accepted",
@@ -424,6 +815,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:49 UTC",
    "why": "SuperWaba is a Java-like language and platform for handhelds"
+  }
+ ],
+ "Sway": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Sway is a real Fuel blockchain language"
   }
  ],
  "System/34 BASIC": [
@@ -434,6 +834,96 @@
    "verdict": "alias",
    "when": "2026-12-18 02:49 UTC",
    "why": "System/34 BASIC is a BASIC implementation"
+  }
+ ],
+ "Taxi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Taxi is a real natural-language-like language"
+  }
+ ],
+ "TidalCycles": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "TidalCycles is a live coding language"
+  }
+ ],
+ "Underload": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Underload is a real esoteric language"
+  }
+ ],
+ "Unison": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Unison is a real functional language"
+  }
+ ],
+ "Vale": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Vale is a real programming language (Vale, memory-safe systems language with generational references)."
+  }
+ ],
+ "Velato": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Velato is an esoteric language encoding programs in MIDI files."
+  }
+ ],
+ "Vyper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Vyper is a Pythonic smart-contract language for the Ethereum VM."
+  }
+ ],
+ "Vyxal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Vyxal is a stack-based golfing language."
+  }
+ ],
+ "Xonsh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Xonsh is a Python-powered shell language; shell languages are in scope."
+  }
+ ],
+ "Yul": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "Yul is an intermediate language for Ethereum with defined syntax and compiled by solc."
   }
  ],
  "elastiC World": [
@@ -450,6 +940,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:48 UTC",
    "why": "elastiC is a real scripting language; 'elastiC World' likely its site/name, listed on a language list."
+  }
+ ],
+ "fish": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:48 UTC",
+   "why": "fish shell language counts under the scope's shell rule."
   }
  ]
 }

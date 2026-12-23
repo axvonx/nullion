@@ -73,20 +73,6 @@
    "when": "2026-12-07"
   }
  ],
- "Golden China": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Famiclone",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Golden China TV Game",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Koei PasoGo": [
   {
    "source": "github:mamedev/mame src/mame/mame.lst",
@@ -97,14 +83,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called PasoGo",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Konami Picno": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Picno",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -231,12 +209,16 @@
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Sega Multi-Mega": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Genesis CDX, Multi-Mega, Sega CDX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JVC X'Eye, Victor Wondermega, X'Eye",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -261,22 +243,10 @@
    "when": "2026-12-06"
   }
  ],
- "Subor": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Famiclone",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Unlicensed Nintendo hardware",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
+ "Sega Pico": [
   {
    "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Little Tyrant, Xiaobawang",
+   "under": "named by claude-opus-5-6-r1; also called Copera, Mixt Book Player Copera",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -313,22 +283,6 @@
    "text": "Video Information System",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Wondermega": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called JVC X'Eye, Victor Wondermega, X'Eye",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Yamaha Copera": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Copera, Mixt Book Player Copera",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ]
 }

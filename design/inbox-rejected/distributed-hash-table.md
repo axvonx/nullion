@@ -31,3 +31,19 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Scribe (suggested: leak) — Application-level multicast built on Pastry, not a DHT itself.
 - SplitStream (suggested: heisenbug) — Streaming multicast built on Scribe/Pastry, not a DHT.
 - Squirrel (suggested: heisenbug) — Web cache application built on Pastry, not a DHT.
+
+## 2026-12-22
+
+- Amazon DynamoDB (suggested: npe) — Managed database service, not the Dynamo ring design; partition-leader architecture
+- Overlay Weaver (suggested: heisenbug) — Toolkit hosting several DHT algorithms, not a single DHT
+- RetroShare DHT (suggested: heisenbug) — RetroShare's bitdht joins Mainline DHT; application-specific name, not own design
+- Aquiles (suggested: heisenbug) — Cassandra client library, out of scope.
+- Hector (suggested: heisenbug) — Cassandra client library, out of scope.
+- I2P-Bote (suggested: heisenbug) — Email application that uses a Kademlia DHT, not a DHT itself
+- LokiTorrent (suggested: heisenbug) — Defunct BitTorrent tracker website, not a DHT
+- PeerTracker (suggested: heisenbug) — BitTorrent tracker software, not a DHT design
+- Perfect Dark (suggested: heisenbug) — File-sharing application using a DHT, not a DHT itself
+- Rainberry (suggested: heisenbug) — Company, not a DHT.
+- RetroShare (suggested: race) — Communication application that uses a DHT, not a DHT itself
+- Tox | Tox instant messenger (suggested: race) — Instant messenger that uses a DHT for discovery, not a DHT itself
+- Twister (suggested: heisenbug) — Microblogging application built on a DHT, not a DHT itself

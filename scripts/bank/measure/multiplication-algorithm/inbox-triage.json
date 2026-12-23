@@ -1,4 +1,64 @@
 {
+ "4:2 compressor tree": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "4:2 compressor tree is a named hardware multiplier reduction design."
+  }
+ ],
+ "Additive FFT multiplication": [
+  {
+   "first_why": "Additive FFT is real, used for polynomial multiplication, but naming as multiplication unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Gao–Mateer additive FFT multiplies polynomials over binary fields; a named transform method."
+  }
+ ],
+ "Balanced delay tree": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Balanced delay tree is a named multiplier reduction tree (Zuras–McAllister)."
+  }
+ ],
+ "Berlekamp multiplier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Berlekamp bit-serial dual basis multiplier is a real GF multiplier."
+  }
+ ],
+ "Bernstein's algorithm": [
+  {
+   "first_why": "Bernstein's constant multiplication is real but about multiplying by constants; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Bernstein's 1986 shift-and-add constant multiplication algorithm; a named multiplication method."
+  }
+ ],
+ "Bipartite modular multiplication": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Bipartite modular multiplication is a real named modular method."
+  }
+ ],
  "Blakley's algorithm": [
   {
    "outcome": "accepted",
@@ -17,6 +77,18 @@
    "why": "Braun multiplier is a real hardware array multiplier design."
   }
  ],
+ "Bull-Horrocks algorithm": [
+  {
+   "first_why": "Bull-Horrocks is a real modular reduction/multiplication algorithm, rare; verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Bull–Horrocks is a named multiple-constant multiplication algorithm for adder graphs."
+  }
+ ],
  "Cantor–Kaltofen algorithm": [
   {
    "outcome": "accepted",
@@ -26,6 +98,54 @@
    "why": "Real fast multiplication algorithm for polynomials over arbitrary algebras (1991)."
   }
  ],
+ "Carry-less multiplication": [
+  {
+   "first_why": "Carry-less multiplication is a real operation; may be instruction-like rather than algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Names the GF(2) product operation itself, not a method; CLMUL instruction is out."
+  }
+ ],
+ "Chinese rod multiplication": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Chinese counting-rod multiplication is a historical hand method."
+  }
+ ],
+ "Coarsely Integrated Hybrid Scanning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "CIHS is a named Montgomery multiplication variant (Koç et al.)."
+  }
+ ],
+ "Coarsely Integrated Operand Scanning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "CIOS is a named Montgomery multiplication variant (Koç et al.)."
+  }
+ ],
+ "Comb method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Comb method (López–Dahab) is a named GF(2^m) multiplication method."
+  }
+ ],
  "De–Kurur–Saha–Saptharishi algorithm": [
   {
    "outcome": "accepted",
@@ -33,6 +153,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:42 UTC",
    "why": "Real 2008 Fürer-style integer multiplication using p-adic arithmetic."
+  }
+ ],
+ "Digit-serial multiplier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Digit-serial multiplier is a named hardware multiplier design."
+  }
+ ],
+ "Finely Integrated Operand Scanning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "FIOS is a named Montgomery multiplication variant."
+  }
+ ],
+ "Finely Integrated Product Scanning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "FIPS is a named Montgomery multiplication variant."
+  }
+ ],
+ "Finger multiplication": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Finger multiplication is a named folk hand method."
   }
  ],
  "Harvey–Hoeven algorithm": [
@@ -59,6 +215,14 @@
    "verdict": "alias",
    "when": "2026-12-22 19:15 UTC",
    "why": "Same algorithm as Harvey–van der Hoeven, a shortened spelling of the authors' names."
+  },
+  {
+   "of": "Harvey–van der Hoeven",
+   "outcome": "left: alias of 'Harvey–van der Hoeven', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Same algorithm, shortened name."
   }
  ],
  "Harvey–van der Hoeven–Lecerf algorithm": [
@@ -68,6 +232,100 @@
    "verdict": "accept",
    "when": "2026-12-22 05:42 UTC",
    "why": "Real 2014 'Even faster integer multiplication' algorithm, a named variant."
+  }
+ ],
+ "Hcub": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Hcub is a multiple constant multiplication heuristic, not a general multiplication algorithm."
+  }
+ ],
+ "Irrational base discrete weighted transform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "IBDWT is a real Crandall–Fagin multiplication technique for Mersenne moduli."
+  }
+ ],
+ "Japanese stick multiplication": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Japanese stick multiplication is a named folk method."
+  }
+ ],
+ "Karatsuba–Ofman multiplication over GF(2)": [
+  {
+   "of": "Karatsuba",
+   "outcome": "aliased to Karatsuba",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Binary-field variant of Karatsuba, not counted separately."
+  }
+ ],
+ "Line multiplication": [
+  {
+   "of": "Japanese stick multiplication",
+   "outcome": "left: alias of 'Japanese stick multiplication', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Same stick/line method under another name."
+  }
+ ],
+ "Log-antilog table multiplication": [
+  {
+   "first_why": "Log table method is real historical multiplication; borderline versus logarithm multiplication.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Logarithm multiplication",
+   "outcome": "left: alias of 'Logarithm multiplication', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Same historical method: multiplying with log and antilog tables."
+  }
+ ],
+ "Logarithm multiplication": [
+  {
+   "first_why": "Multiplication by logarithms is real historical method; duplicate of line 23 possible.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Multiplying with logarithm tables is a named historical multiplication method."
+  }
+ ],
+ "López-Dahab multiplication": [
+  {
+   "of": "Comb method",
+   "outcome": "left: alias of 'Comb method', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "López–Dahab multiplication is the comb method."
+  }
+ ],
+ "Middle product": [
+  {
+   "first_why": "Middle product is a real operation, but not clearly a multiplication algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Middle product is a partial-product operation, not a named multiplication method."
   }
  ],
  "Mixed-level Toom–Cook": [
@@ -103,6 +361,41 @@
    "verdict": "accept",
    "when": "2026-12-22 19:15 UTC",
    "why": "Real named truncated-multiplication algorithm (Mulders 2000), used in MPFR; computes a partial product."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Mulders' short product is a real named method in Brent–Zimmermann."
+  }
+ ],
+ "Multiple constant multiplication": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Constant-multiplication optimisation problem, not a general multiplication algorithm; source line is None."
+  }
+ ],
+ "Nikhilam method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Nikhilam method is a named Vedic multiplication technique."
+  }
+ ],
+ "Nikhilam sutra": [
+  {
+   "of": "Nikhilam method",
+   "outcome": "left: alias of 'Nikhilam method', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Same Vedic technique, Sutra naming."
   }
  ],
  "Number-theoretic transform": [
@@ -115,6 +408,102 @@
    "verdict": "reject",
    "when": "2026-12-18 01:31 UTC",
    "why": "A transform used inside multiplication, not itself a multiplication algorithm."
+  }
+ ],
+ "Overturned-stairs tree": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Overturned-stairs tree is a named multiplier reduction tree (Mou–Jutand)."
+  }
+ ],
+ "RAG-n": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "RAG-n is a constant multiplication adder graph algorithm, not general multiplication."
+  }
+ ],
+ "Schönhage's triadic algorithm": [
+  {
+   "first_why": "Schönhage's triadic variant is real (ternary SSA) but naming uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Schönhage's 1977 triadic FFT algorithm multiplies polynomials over characteristic two."
+  }
+ ],
+ "Separated Operand Scanning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "SOS is a named Montgomery multiplication variant."
+  }
+ ],
+ "Three-prime NTT multiplication": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Three-prime NTT multiplication is a well-known bignum technique."
+  }
+ ],
+ "Toom-6.5": [
+  {
+   "first_why": "Toom-6.5 is real (Bodrato/GMP) but may be a Toom–Cook variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Toom-Cook",
+   "outcome": "aliased to Toom–Cook multiplication",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Toom-6.5 is a GMP Toom–Cook variant."
+  }
+ ],
+ "Toom-8.5": [
+  {
+   "first_why": "Toom-8.5 is real (GMP) but may be a Toom–Cook variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Toom-Cook",
+   "outcome": "aliased to Toom–Cook multiplication",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Toom-8.5 is a GMP Toom–Cook variant."
+  }
+ ],
+ "Unbalanced Toom-Cook": [
+  {
+   "first_why": "Unbalanced Toom-Cook is a real variant; may count as Toom–Cook.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Toom-Cook",
+   "outcome": "aliased to Toom–Cook multiplication",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Unbalanced Toom-Cook, such as Toom-42, is a Toom–Cook variant."
+  }
+ ],
+ "Vedic multiplier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:10 UTC",
+   "why": "Vedic multiplier (Urdhva Tiryagbhyam) is a named hardware multiplier design."
   }
  ]
 }

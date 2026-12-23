@@ -27,3 +27,15 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - Wrapping (suggested: race) — Bare fragment; the real answer would be word wrap (Knuth–Plass).
+
+## 2026-12-22
+
+- Chart parsing (suggested: npe) — A family of parsing techniques (CYK, Earley), not one named problem.
+- Connectionist temporal classification (suggested: heisenbug) — A loss or labelling scheme that uses forward-backward; not a DP problem itself.
+- Policy iteration (suggested: leak) — Policy iteration is an MDP solution method, not a DP problem.
+- Secretary problem (suggested: race) — Secretary problem's optimal solution is a stopping rule, not a standard DP table.
+- All distinct subset (suggested: race) — Fragmentary name; not a recognizable problem name a player would type.
+- Digit DP (suggested: race) — A technique, not a named problem.
+- Max Height of Tree when any Node can be Root (suggested: heisenbug) — Rerooting tree technique, not a standard named DP problem.
+- Maximum Segments (suggested: leak) — Too generic a name to identify the cut-segments problem.
+- Nation Skill Up (suggested: race) — Obscure contest-style title, not a standard named problem.

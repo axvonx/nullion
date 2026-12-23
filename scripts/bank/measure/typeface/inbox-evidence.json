@@ -23,10 +23,10 @@
    "when": "2026-12-22"
   }
  ],
- "AMS Fonts": [
+ "AMS Euler": [
   {
    "source": "https://ctan.org/topic/font",
-   "text": "AMS fonts",
+   "text": "Euler-VM",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -91,38 +91,6 @@
   {
    "source": "https://ctan.org/topic/font",
    "text": "Adforn",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Adfsymbols": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Adfsymbols",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Aecc": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Aecc",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Aeguill": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Aeguill",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Aesupp": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Aesupp",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -521,10 +489,16 @@
    "when": "2026-12-07"
   }
  ],
- "Aptos Display": [
+ "Aptos": [
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Aptos Display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
+   "text": "Aptos Narrow",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -533,14 +507,6 @@
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Aptos Mono",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Aptos Narrow": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "Aptos Narrow",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -565,14 +531,6 @@
   {
    "source": "https://ctan.org/topic/font",
    "text": "Arab T e X Granada",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Arabi": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Arabi",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -605,22 +563,6 @@
    "when": "2026-12-06"
   }
  ],
- "Aramaic": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Aramaic",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Aramaic-serto": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Aramaic-serto",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Arev": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
@@ -631,6 +573,14 @@
   {
    "source": "https://ctan.org/topic/font",
    "text": "Arev",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arial": [
+  {
+   "source": "https://ctan.org/topic/font",
+   "text": "URW Arial",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -657,14 +607,6 @@
    "text": "Arial Narrow Bold Italic Version 2.38.1x",
    "via": "authority-finds.py (typeface.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Arial Narrow Special": [
-  {
-   "source": "https://learn.microsoft.com/en-us/typography/font-list/",
-   "text": "Arial Narrow Special",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Arial Nova": [
@@ -705,14 +647,6 @@
    "when": "2026-12-07"
   }
  ],
- "Arial Special": [
-  {
-   "source": "https://learn.microsoft.com/en-us/typography/font-list/",
-   "text": "Arial Special",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Arima Koshi": [
   {
    "source": "https://support.apple.com/122869",
@@ -727,22 +661,6 @@
    "text": "Arima Madurai 20.0d1e3",
    "via": "authority-finds.py (typeface.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "ArmTeX": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Arm T e X",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Arphic": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Arphic",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Arsenal Math": [
@@ -775,14 +693,6 @@
    "text": "Artificial Uncial",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Asphalt Medium 13.1d1e1": [
-  {
-   "source": "https://support.apple.com/122869",
-   "text": "Asphalt Medium 13.1d1e1",
-   "via": "authority-finds.py (typeface.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Astro": [
@@ -883,7 +793,7 @@
    "when": "2026-12-22"
   }
  ],
- "Awami": [
+ "Awami Nastaliq": [
   {
    "source": "https://ctan.org/topic/font",
    "text": "Awami",
@@ -979,14 +889,6 @@
    "when": "2026-12-07"
   }
  ],
- "BaKoMa Fonts": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "BaKoMa Fonts",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Baby Teeth": [
   {
    "source": "model memory",
@@ -1029,14 +931,6 @@
    "text": "Baloo Bhaijaan Regular 20.0d1e2",
    "via": "authority-finds.py (typeface.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Bangla": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Bangla",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Bangla MN": [
@@ -1232,14 +1126,6 @@
    "when": "2026-12-22"
   }
  ],
- "Bengali Omega": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Bengali Omega",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Benguiat Gothic": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_typefaces",
@@ -1326,22 +1212,6 @@
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Beuron [OTF or TTF available]",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Bgreek": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Bgreek",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Bguq": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Bguq",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1686,14 +1556,6 @@
    "when": "2026-12-06"
   }
  ],
- "Browse": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Browse",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "CBcoptic": [
   {
    "source": "https://ctan.org/topic/font",
@@ -1726,14 +1588,6 @@
    "when": "2026-12-22"
   }
  ],
- "CM Pica": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "CM Pica",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "CM Unicode": [
   {
    "source": "https://ctan.org/topic/font",
@@ -1762,14 +1616,6 @@
   {
    "source": "https://ctan.org/topic/font",
    "text": "Cmcyr",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CSfonts": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Csfonts",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1956,14 +1802,6 @@
    "when": "2026-12-22"
   }
  ],
- "Ccicons": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Ccicons",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Century Schoolbook": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_typefaces_included_with_macOS",
@@ -2044,14 +1882,6 @@
    "when": "2026-12-21"
   }
  ],
- "China2e": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "China2e",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Chirp": [
   {
    "source": "wiki:Chirp",
@@ -2071,14 +1901,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Circ": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Circ",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -2147,78 +1969,6 @@
    "when": "2026-12-22"
   }
  ],
- "Cmcyralt-fonts": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Cmcyralt-fonts",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Cmgraded": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Cmgraded",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Cmll": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Cmll",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Cmoefont": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Cmoefont",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Cmolddig": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Cmolddig",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Cmoutlines": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Cmoutlines",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Cmslup": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Cmslup",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Cmsrb": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Cmsrb",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Cmtiup": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Cmtiup",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Cochocib Script Latin Pro": [
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
@@ -2257,7 +2007,7 @@
    "when": "2026-12-22"
   }
  ],
- "Comic Neue Angular": [
+ "Comic Neue": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Comic Neue Angular",
@@ -2265,26 +2015,88 @@
    "when": "2026-12-22"
   }
  ],
- "Committee-font": [
+ "Computer Modern": [
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "CM Pica",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
   {
    "source": "https://ctan.org/topic/font",
-   "text": "Committee-font",
+   "text": "Cmgraded",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Computer Concrete with Concrete Math": [
+  },
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Computer Concrete with Concrete Math",
+   "text": "Computer Modern Dunhill Roman",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Computer Concrete with Euler Math": [
+  },
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Computer Concrete with Euler Math",
+   "text": "Computer Modern Funny Roman",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "Computer Modern Gray",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "Computer Modern Outline",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "Computer Modern Roman Fibonacci",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "Computer Modern Sans Serif",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "Computer Modern Sans Serif Outline",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "Computer Modern Sans Serif Quotation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "Computer Modern Teletype",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "Computer Modern Teletype Quotation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "Computer Modern Typewriter Proportional",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://ctan.org/topic/font",
+   "text": "LH",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2297,108 +2109,12 @@
    "when": "2026-12-22"
   }
  ],
- "Computer Modern Dunhill Roman": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Computer Modern Dunhill Roman",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Computer Modern Funny Roman": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Computer Modern Funny Roman",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Computer Modern Gray": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Computer Modern Gray",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Computer Modern Outline": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Computer Modern Outline",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Computer Modern Roman Fibonacci": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Computer Modern Roman Fibonacci",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Computer Modern Sans Serif": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Computer Modern Sans Serif",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Computer Modern Sans Serif Outline": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Computer Modern Sans Serif Outline",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Computer Modern Sans Serif Quotation": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Computer Modern Sans Serif Quotation",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Computer Modern Sans Serif with Sansmathfonts": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Computer Modern Sans Serif with Sansmathfonts",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Computer Modern Teletype": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Computer Modern Teletype",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Computer Modern Teletype Quotation": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Computer Modern Teletype Quotation",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Computer Modern Typewriter": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_monospaced_typefaces",
    "text": "Computer Modern Mono/Typewriter [ 4 ]",
    "via": "authority-finds.py (typeface.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Computer Modern Typewriter Proportional": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Computer Modern Typewriter Proportional",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Concrete": [
@@ -2409,26 +2125,10 @@
    "when": "2026-12-22"
   }
  ],
- "Concrete-vec": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Concrete-vec",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Contemporary Brush": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
    "text": "Contemporary Brush",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Cookingsymbols": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Cookingsymbols",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2537,14 +2237,6 @@
    "when": "2026-12-22"
   }
  ],
- "Cryst": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Cryst",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Cun": [
   {
    "source": "https://ctan.org/topic/font",
@@ -2569,14 +2261,6 @@
    "when": "2026-12-22"
   }
  ],
- "DANTElogo": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "DANTElogo",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "DFKai-SB": [
   {
    "source": "https://learn.microsoft.com/typography/fonts/windows_10_font_list",
@@ -2597,14 +2281,6 @@
    "text": "DIN",
    "via": "authority-finds.py (typeface.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "DM-fonts": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "DM-fonts",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "DSSerif": [
@@ -2721,7 +2397,7 @@
    "when": "2026-12-06"
   }
  ],
- "DejaVu Sans Condensed": [
+ "DejaVu Sans": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "DejaVu Sans Condensed [OTF or TTF available]",
@@ -2735,9 +2411,7 @@
    "text": "DejaVu Serif",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "DejaVu Serif Condensed": [
+  },
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "DejaVu Serif Condensed [OTF or TTF available]",
@@ -2901,15 +2575,7 @@
    "when": "2026-12-22"
   }
  ],
- "Dos-dc": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Dos-dc",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Dotum & DotumChe": [
+ "Dotum": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
    "text": "Dotum & DotumChe",
@@ -2997,15 +2663,13 @@
    "when": "2026-12-22"
   }
  ],
- "EB Garamond Decorative Initials": [
+ "EB Garamond": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "EB Garamond Decorative Initials",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "EB Garamond Maths": [
+  },
   {
    "source": "https://ctan.org/topic/font",
    "text": "Ebgaramond-maths",
@@ -3053,14 +2717,6 @@
    "when": "2026-12-22"
   }
  ],
- "Eco": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Eco",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Edda": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
@@ -3087,14 +2743,6 @@
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Edwardian Script ITC",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Ega2mf": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Ega2mf",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3183,14 +2831,6 @@
    "when": "2026-12-22"
   }
  ],
- "English": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "English",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Engravers MT": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
@@ -3275,14 +2915,6 @@
    "when": "2026-12-06"
   }
  ],
- "Eth T e X": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Eth T e X",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Ethiop": [
   {
    "source": "https://ctan.org/topic/font",
@@ -3313,44 +2945,12 @@
    "when": "2026-12-06"
   }
  ],
- "Euler VM": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Euler-VM",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Euphemia UCAS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_typefaces_included_with_macOS",
    "text": "Euphemia UCAS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Euro-ce": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Euro-ce",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "European Computer Concrete with Concrete Math": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "European Computer Concrete with Concrete Math",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "European Computer Concrete with Euler Math": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "European Computer Concrete with Euler Math",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "European Computer Modern": [
@@ -3413,14 +3013,6 @@
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "European Computer Modern Typewriter Proportional",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Eurosym": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Eurosym",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3547,14 +3139,6 @@
    "when": "2026-12-22"
   }
  ],
- "Feyn": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Feyn",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Fine Hand": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
@@ -3625,14 +3209,6 @@
    "when": "2026-12-22"
   }
  ],
- "Folarrow": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Folarrow",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Fonetika": [
   {
    "source": "https://ctan.org/topic/font",
@@ -3641,7 +3217,7 @@
    "when": "2026-12-22"
   }
  ],
- "Footlight MT Light": [
+ "Footlight": [
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Footlight MT Light",
@@ -3871,22 +3447,6 @@
    "when": "2026-12-22"
   }
  ],
- "Futhark": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Futhark",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Futhorc": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Futhorc",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "GB18030 Bitmap": [
   {
    "source": "https://support.apple.com/122869",
@@ -3895,7 +3455,7 @@
    "when": "2026-12-07"
   }
  ],
- "GFS Artemisia with Euler math": [
+ "GFS Artemisia": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "GFS Artemisia with Euler math",
@@ -4055,18 +3615,10 @@
    "when": "2026-12-06"
   }
  ],
- "Gelasiomath": [
+ "Gelasio": [
   {
    "source": "https://ctan.org/topic/font",
    "text": "Gelasiomath",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Genealogy": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Genealogy",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -4079,23 +3631,19 @@
    "when": "2026-12-07"
   }
  ],
- "Gentium SIL": [
+ "Gentium Book Plus": [
   {
    "source": "https://ctan.org/topic/font",
    "text": "Gentium-sil",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Gentium-original": [
+  },
   {
    "source": "https://ctan.org/topic/font",
    "text": "Gentium-original",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Gentium-tug": [
+  },
   {
    "source": "https://ctan.org/topic/font",
    "text": "Gentium-tug",
@@ -4135,7 +3683,7 @@
    "when": "2026-12-22"
   }
  ],
- "Gill Sans MT Condensed": [
+ "Gill Sans": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
    "text": "Gill Sans MT Condensed",
@@ -4161,9 +3709,7 @@
    "text": "Gill Sans Nova",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Gill Sans Nova Cond": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Gill Sans Nova Cond",
@@ -4245,14 +3791,6 @@
   {
    "source": "https://ctan.org/topic/font",
    "text": "Goblin",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Gothic": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Gothic",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -4387,14 +3925,6 @@
    "when": "2026-12-22"
   }
  ],
- "GreekTeX": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Greek T e X",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Green Point": [
   {
    "source": "https://ctan.org/topic/font",
@@ -4457,30 +3987,6 @@
    "text": "Gurmukhi Sangam MN 20.0d1e3",
    "via": "authority-finds.py (typeface.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Gurmukhi-singh": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Gurmukhi-singh",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "HEP-font": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "HEP-font",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "HEP-math-font": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "HEP-math-font",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "HG Gothic E": [
@@ -4581,26 +4087,10 @@
    "when": "2026-12-22"
   }
  ],
- "HLaTeX": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "H L a T e X fonts",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "HV-Math fonts": [
   {
    "source": "https://ctan.org/topic/font",
    "text": "HV-Math fonts",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Hacm": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Hacm",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -4623,14 +4113,6 @@
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Half Uncial",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Hangulmath": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Hangulmath",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -4675,14 +4157,6 @@
    "when": "2026-12-22"
   }
  ],
- "Haranoaji-extra": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Haranoaji-extra",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Harrington": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
@@ -4703,30 +4177,6 @@
    "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called Harry Potter font",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "HeadLineA Regular 13.0d3e1": [
-  {
-   "source": "https://support.apple.com/122869",
-   "text": "HeadLineA Regular 13.0d3e1",
-   "via": "authority-finds.py (typeface.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Heb T e X": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Heb T e X",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Hei Regular 13.0d1e4": [
-  {
-   "source": "https://support.apple.com/122869",
-   "text": "Hei Regular 13.0d1e4",
-   "via": "authority-finds.py (typeface.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Heiti SC": [
@@ -4793,34 +4243,10 @@
    "when": "2026-12-22"
   }
  ],
- "Hfbright": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Hfbright",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Hfoldsty": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Hfoldsty",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Hge": [
   {
    "source": "https://ctan.org/topic/font",
    "text": "Hge",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Hieroglyph": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Hieroglyph",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -4945,14 +4371,6 @@
    "when": "2026-12-07"
   }
  ],
- "IBM VGA": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r2; also called IBM VGA 8x16, VGA 8x16",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "IM Fell Flowers": [
   {
    "source": "https://ctan.org/topic/font",
@@ -4993,14 +4411,6 @@
    "when": "2026-12-22"
   }
  ],
- "Igo": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Igo",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Imprint MT Shadow": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
@@ -5023,18 +4433,10 @@
    "when": "2026-12-06"
   }
  ],
- "Inconsolata Nerd Font": [
+ "Inconsolata": [
   {
    "source": "https://ctan.org/topic/font",
    "text": "Inconsolata Nerd Font",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IndicType1": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "IndicType1",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -5073,14 +4475,6 @@
    "text": "Ink Free",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Inriafonts": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Inriafonts",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Insular Majuscule": [
@@ -5321,14 +4715,6 @@
    "text": "KP Serif [OTF or TTF available]",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Kai Regular 13.0d1e2": [
-  {
-   "source": "https://support.apple.com/122869",
-   "text": "Kai Regular 13.0d1e2",
-   "via": "authority-finds.py (typeface.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "KaiTi": [
@@ -5727,14 +5113,6 @@
    "when": "2026-12-22"
   }
  ],
- "LH": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "LH",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "LX Fonts": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
@@ -5941,14 +5319,6 @@
    "when": "2026-12-06"
   }
  ],
- "LibertineGC": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "LibertineGC",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Libre Caslon": [
   {
    "source": "https://ctan.org/topic/font",
@@ -5979,14 +5349,6 @@
    "when": "2026-12-06"
   }
  ],
- "Lilyglyphs": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Lilyglyphs",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "LingWai SC": [
   {
    "source": "https://support.apple.com/122869",
@@ -6007,6 +5369,14 @@
   {
    "source": "https://ctan.org/topic/font",
    "text": "LinguisticsPro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Linux Libertine": [
+  {
+   "source": "https://ctan.org/topic/font",
+   "text": "LibertineGC",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -6355,7 +5725,7 @@
    "when": "2026-12-06"
   }
  ],
- "Magra [OTF or TTF available]": [
+ "Magra": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Magra [OTF or TTF available]",
@@ -6475,14 +5845,6 @@
    "text": "Marker Felt",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Math Design": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Math Design",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "MathTime": [
@@ -6743,6 +6105,18 @@
    "text": "MingLiU",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
+   "text": "MingLiU_MSCS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
+   "text": "MingLiU_MSCS-ExtB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MingLiU-ExtB": [
@@ -6787,34 +6161,10 @@
    "when": "2026-12-07"
   }
  ],
- "MingLiU_MSCS": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "MingLiU_MSCS",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "MingLiU_MSCS-ExtB": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "MingLiU_MSCS-ExtB",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Minion Web": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
    "text": "Minion Web",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Minion2newtx": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Minion2newtx",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -6931,14 +6281,6 @@
    "when": "2026-12-22"
   }
  ],
- "Mon T e X": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Mon T e X",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Mona Lisa Solid ITC TT": [
   {
    "source": "https://support.apple.com/122869",
@@ -7023,14 +6365,6 @@
    "when": "2026-12-06"
   }
  ],
- "Moonphase": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Moonphase",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Morris Initialen": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
@@ -7039,26 +6373,10 @@
    "when": "2026-12-22"
   }
  ],
- "Morse": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Morse",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Movieola": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Movieola",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Mpfonts": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Mpfonts",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -7077,38 +6395,6 @@
    "text": "Mshtakan",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Msx2msa": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Msx2msa",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Msym": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Msym",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "MusiXTeX fonts": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "MusiX T e X fonts",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Mxedruli": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Mxedruli",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Myanmar MN": [
@@ -7195,28 +6481,12 @@
    "when": "2026-12-06"
   }
  ],
- "Nabatean": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Nabatean",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Nadeem": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_typefaces_included_with_macOS",
    "text": "Nadeem",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Nanumtype1": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Nanumtype1",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Narkisim": [
@@ -7425,14 +6695,6 @@
    "when": "2026-12-22"
   }
  ],
- "Nimbus15": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Nimbus15",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Nirmala Text": [
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
@@ -7481,7 +6743,7 @@
    "when": "2026-12-06"
   }
  ],
- "Noto Sans South Arabian": [
+ "Noto Sans Old South Arabian": [
   {
    "source": "https://ctan.org/topic/font",
    "text": "SouthArabian",
@@ -7505,26 +6767,10 @@
    "when": "2026-12-07"
   }
  ],
- "Notocondensed": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Notocondensed",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Nouveau Drop Caps": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Nouveau Drop Caps",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Nycbullets": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Nycbullets",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -7547,14 +6793,6 @@
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
    "text": "OCR-B-Digits",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "OandS": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "OandS",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -7599,74 +6837,10 @@
    "when": "2026-12-07"
   }
  ],
- "October Compressed Odia Hairline 18.0d1e3": [
-  {
-   "source": "https://support.apple.com/122869",
-   "text": "October Compressed Odia Hairline 18.0d1e3",
-   "via": "authority-finds.py (typeface.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "October Compressed Odia Heavy 18.0d1e3": [
-  {
-   "source": "https://support.apple.com/122869",
-   "text": "October Compressed Odia Heavy 18.0d1e3",
-   "via": "authority-finds.py (typeface.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "October Compressed Odia Light 18.0d1e3": [
-  {
-   "source": "https://support.apple.com/122869",
-   "text": "October Compressed Odia Light 18.0d1e3",
-   "via": "authority-finds.py (typeface.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "October Compressed Odia Medium 18.0d1e3": [
-  {
-   "source": "https://support.apple.com/122869",
-   "text": "October Compressed Odia Medium 18.0d1e3",
-   "via": "authority-finds.py (typeface.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "October Compressed Odia Regular 18.0d1e3": [
-  {
-   "source": "https://support.apple.com/122869",
-   "text": "October Compressed Odia Regular 18.0d1e3",
-   "via": "authority-finds.py (typeface.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "October Compressed Odia Thin 18.0d1e3": [
-  {
-   "source": "https://support.apple.com/122869",
-   "text": "October Compressed Odia Thin 18.0d1e3",
-   "via": "authority-finds.py (typeface.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "October Compressed Ol Chiki Black 18.0d1e3": [
-  {
-   "source": "https://support.apple.com/122869",
-   "text": "October Compressed Ol Chiki Black 18.0d1e3",
-   "via": "authority-finds.py (typeface.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Oesch": [
   {
    "source": "https://ctan.org/topic/font",
    "text": "Oesch",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Ogham": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Ogham",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -7693,7 +6867,7 @@
    "when": "2026-12-22"
   }
  ],
- "OldStandardT1": [
+ "Old Standard": [
   {
    "source": "https://ctan.org/topic/font",
    "text": "OldStandardT1",
@@ -7771,14 +6945,6 @@
    "when": "2026-12-06"
   }
  ],
- "PL46 fonts": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "PL46 fonts",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "PMingLiU": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
@@ -7841,14 +7007,6 @@
   {
    "source": "https://ctan.org/topic/font",
    "text": "Pacioli",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Pagella": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Pagella-otf",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -7975,7 +7133,7 @@
    "when": "2026-12-07"
   }
  ],
- "Pennstander-otf": [
+ "Pennstander": [
   {
    "source": "https://ctan.org/topic/font",
    "text": "Pennstander-otf",
@@ -8019,14 +7177,6 @@
   {
    "source": "https://ctan.org/topic/font",
    "text": "Phaistos",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Phoenician": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Phoenician",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -8119,14 +7269,6 @@
    "when": "2026-12-22"
   }
  ],
- "Pl-mf": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Pl-mf",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Placard Condensed": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
@@ -8169,23 +7311,7 @@
    "when": "2026-12-22"
   }
  ],
- "Plimsoll": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Plimsoll",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Plpsfont": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Plpsfont",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Poltawski": [
+ "Poltawski Nowy": [
   {
    "source": "https://ctan.org/topic/font",
    "text": "Poltawski",
@@ -8985,22 +8111,6 @@
    "when": "2026-12-22"
   }
  ],
- "Qfonts": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Qfonts",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "QualiType": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "QualiType",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Quire Sans": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
@@ -9137,14 +8247,6 @@
    "when": "2026-12-07"
   }
  ],
- "Recycle": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Recycle",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "RefSpecialty": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
@@ -9161,15 +8263,7 @@
    "when": "2026-12-22"
   }
  ],
- "Rit-fonts": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Rit-fonts",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Rockwell Condensed": [
+ "Rockwell": [
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Rockwell Condensed",
@@ -9791,14 +8885,6 @@
    "when": "2026-12-06"
   }
  ],
- "Sanskrit-t1": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Sanskrit-t1",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Santa Fe LET": [
   {
    "source": "https://support.apple.com/122869",
@@ -9855,10 +8941,10 @@
    "when": "2026-12-06"
   }
  ],
- "Schola-otf": [
+ "Schola Math": [
   {
    "source": "https://ctan.org/topic/font",
-   "text": "Schola-otf",
+   "text": "T e X Gyre Math Schola",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -10155,14 +9241,6 @@
    "when": "2026-12-22"
   }
  ],
- "Shavian": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Shavian",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Shin Myungjo Neue": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_typefaces_included_with_macOS",
@@ -10335,7 +9413,7 @@
    "when": "2026-12-22"
   }
  ],
- "Simplified Arabic Fixed": [
+ "Simplified Arabic": [
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
    "text": "Simplified Arabic Fixed",
@@ -10377,49 +9455,37 @@
    "text": "Sitka",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Sitka Banner": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Sitka Banner",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Sitka Display": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Sitka Display",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Sitka Heading": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Sitka Heading",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Sitka Small": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Sitka Small",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Sitka Subheading": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Sitka Subheading",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Sitka Text": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Sitka Text",
@@ -10637,14 +9703,6 @@
    "when": "2026-12-06"
   }
  ],
- "Srbtiks": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Srbtiks",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Srune": [
   {
    "source": "https://ctan.org/topic/font",
@@ -10755,14 +9813,6 @@
    "when": "2026-12-22"
   }
  ],
- "T1-fraktur": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "T1-fraktur",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "TH SarabunPSK": [
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
@@ -10851,14 +9901,6 @@
    "when": "2026-12-07"
   }
  ],
- "Tamil-omega": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Tamil-omega",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Tapir": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
@@ -10869,14 +9911,6 @@
   {
    "source": "https://ctan.org/topic/font",
    "text": "Tapir",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "TeX Gyre": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "T e X Gyre",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -10897,26 +9931,10 @@
    "when": "2026-12-22"
   }
  ],
- "TeX Gyre Math": [
+ "TeX Gyre Pagella": [
   {
    "source": "https://ctan.org/topic/font",
-   "text": "T e X Gyre Math",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "TeX Gyre Math Schola": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "T e X Gyre Math Schola",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "TeX Gyre Math Termes": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "T e X Gyre Math Termes",
+   "text": "Pagella-otf",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -10943,14 +9961,6 @@
    "text": "Telugu Sangam MN 20.0d1e2",
    "via": "authority-finds.py (typeface.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Temp Installer Font": [
-  {
-   "source": "https://learn.microsoft.com/en-us/typography/font-list/",
-   "text": "Temp Installer Font",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Tempo Grunge": [
@@ -11002,6 +10012,14 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Termes Math": [
+  {
+   "source": "https://ctan.org/topic/font",
+   "text": "T e X Gyre Math Termes",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -11195,22 +10213,6 @@
    "when": "2026-12-21"
   }
  ],
- "Trade Gothic Inline Bold": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "Trade Gothic Inline Bold",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Trade Gothic Inline Regular": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "Trade Gothic Inline Regular",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Trade Gothic Next": [
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
@@ -11243,22 +10245,6 @@
    "when": "2026-12-06"
   }
  ],
- "Trsym": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Trsym",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Tt2001": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Tt2001",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Tunga": [
   {
    "source": "https://learn.microsoft.com/typography/fonts/windows_10_font_list",
@@ -11279,9 +10265,7 @@
    "text": "Tw Cen MT 13.0d1e2",
    "via": "authority-finds.py (typeface.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Tw Cen MT Condensed": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Tw Cen MT Condensed",
@@ -11347,14 +10331,6 @@
   {
    "source": "https://ctan.org/topic/font",
    "text": "URW Antiqua",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "URW Arial": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "URW Arial",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -11431,22 +10407,6 @@
    "when": "2026-12-22"
   }
  ],
- "Ulsy": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Ulsy",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Ulsy-ps": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Ulsy-ps",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Uncial": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
@@ -11469,14 +10429,6 @@
    "when": "2026-12-22"
   }
  ],
- "Uppunctlm": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Uppunctlm",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Urdu Typesetting": [
   {
    "source": "https://learn.microsoft.com/typography/fonts/windows_10_font_list",
@@ -11491,14 +10443,6 @@
    "when": "2026-12-06"
   }
  ],
- "Util-half": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Util-half",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Utsaah": [
   {
    "source": "https://learn.microsoft.com/typography/fonts/windows_10_font_list",
@@ -11511,6 +10455,14 @@
    "text": "Utsaah",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VGA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r2; also called IBM VGA 8x16, VGA 8x16",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Vacation MT": [
@@ -11731,22 +10683,6 @@
    "when": "2026-12-22"
   }
  ],
- "Vn T e X -nonfree": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Vn T e X -nonfree",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "VnTeX": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Vn T e X",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Vrinda": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_typefaces_included_with_Microsoft_Windows",
@@ -11913,14 +10849,6 @@
   {
    "source": "https://ctan.org/topic/font",
    "text": "XCharter",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "XCharter-Math": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "XCharter-Math",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -12103,30 +11031,6 @@
    "when": "2026-12-06"
   }
  ],
- "esint": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Esint",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "esrelation": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Esrelation",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "esvect": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Esvect",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "ifsym": [
   {
    "source": "https://ctan.org/topic/font",
@@ -12145,30 +11049,6 @@
   {
    "source": "https://ctan.org/topic/font",
    "text": "Kpfonts",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "mathpazo": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Mathpazo",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "mathptmx": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Mathptmx",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "newtxsf": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Newtxsf",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

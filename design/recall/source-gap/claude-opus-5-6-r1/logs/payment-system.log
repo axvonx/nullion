@@ -1,0 +1,24 @@
+--- opus call, 36s, exit 0, prompt 10571 chars, stdout 7629 chars
+e": "Agent Payments Protocol", "aliases": ["AP2"]},
+{"name": "Agentic Commerce Protocol", "aliases": ["ACP"]},
+{"name": "L402", "aliases": ["LSAT"]},
+{"name": "Visa Intelligent Commerce", "aliases": []},
+{"name": "Mastercard Agent Pay", "aliases": ["Agent Pay"]}],
+"sources": [
+{"kind": "github", "ref": "google-agentic-commerce/AP2", "path": "README.md", "why": "AP2 specification repo"},
+{"kind": "github", "ref": "coinbase/x402", "path": "README.md", "why": "x402 specification repo"},
+{"kind": "github", "ref": "agentic-commerce-protocol/agentic-commerce-protocol", "path": "README.md", "why": "ACP specification repo"}]},
+{"kind": "Central bank digital currency systems and pilots", "why": "They are recent public projects categorised as digital currencies, and no merchant gateway repo covers them as a group.", "answers": [
+{"name": "e-CNY", "aliases": ["Digital yuan", "Digital renminbi", "DCEP"]},
+{"name": "Sand Dollar", "aliases": ["Bahamian Sand Dollar"]},
+{"name": "eNaira", "aliases": ["e-Naira"]},
+{"name": "JAM-DEX", "aliases": ["JamDex"]},
+{"name": "DCash", "aliases": ["D-Cash"]},
+{"name": "mBridge", "aliases": ["Project mBridge"]},
+{"name": "Bakong", "aliases": []},
+{"name": "Drex", "aliases": ["Digital real"]}],
+"sources": [
+{"kind": "wiki", "ref": "Category:Central bank digital currencies", "path": "", "why": "members are CBDC projects"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Central_bank_digital_currency", "path": "", "why": "names CBDCs by country"}]}
+]}
+stderr: usage: 7118 in, 4855 out

@@ -235,6 +235,20 @@
    "when": "2026-12-21"
   }
  ],
+ "AlphaStation 200": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/AlphaStation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Mustang",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AlphaStation 200 4/100": [
   {
    "source": "https://en.wikipedia.org/wiki/AlphaStation",
@@ -480,6 +494,14 @@
    "when": "2026-12-07"
   }
  ],
+ "DEC EduSystem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DEC EduSystem, Edusystem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DEC Firefly": [
   {
    "source": "https://en.wikipedia.org/wiki/DEC_Firefly",
@@ -508,6 +530,22 @@
    "under": "AlphaStation; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "DEC Personal Workstation 600au": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PWS 600au, Personal Workstation 600au",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DEC Prioris": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DEC Prioris, Prioris, Prioris HX, Prioris ZX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DEC Professional": [
@@ -544,6 +582,30 @@
    "when": "2026-12-07"
   }
  ],
+ "DEC Venturis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DEC Venturis, Venturis, Venturis FX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DECLAB-11": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DECLAB, DEClab 11/03",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DECSYSTEM-20": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DECSYSTEM-20",
+   "text": "DECSYSTEM-20 KL-10",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DECSYSTEM-2020": [
   {
    "source": "https://en.wikipedia.org/wiki/PDP-10",
@@ -553,12 +615,48 @@
    "when": "2026-12-21"
   }
  ],
+ "DECSYSTEM-2040": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/DECSYSTEM-20",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DEC 2040, DECSYSTEM 2040",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DECSYSTEM-2050": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/DECSYSTEM-20",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DEC 2050, DECSYSTEM 2050",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DECSYSTEM-2060": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "DECdatasystem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DEC Datasystem, Datasystem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DECmate II": [
@@ -612,6 +710,14 @@
    "under": "DECstation; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "DECpc 325SLC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DECpc 325 SLC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DECpc 325c": [
@@ -695,6 +801,22 @@
    "text": "DECpc AXP 150",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DECpc LPv": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DECpc LPv 433dx, DECpc LPv+",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DECpc LPx": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DECstation 210": [
@@ -876,6 +998,34 @@
    "when": "2026-12-21"
   }
  ],
+ "DECsystem 5100": [
+  {
+   "source": "github:torvalds/linux arch/mips/dec/prom/identify.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DECsystem-5100",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DECsystem 5400": [
+  {
+   "source": "github:torvalds/linux arch/mips/dec/prom/identify.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DECsystem-5400",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DECsystem 5500": [
   {
    "source": "https://en.wikipedia.org/wiki/DECsystem",
@@ -939,6 +1089,54 @@
    "when": "2026-12-21"
   }
  ],
+ "DECsystem-1040": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DECsystem 1040",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DECsystem-1050": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DEC 1050, DECsystem 1050",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DECsystem-1070": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DEC 1070, DECsystem 1070",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DECsystem-1080": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DEC 1080, DECsystem 1080",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DECsystem-1090": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DEC 1090, DECsystem 1090, KL10 1090",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DECsystem-1091": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DECsystem 1091",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DS10": [
   {
    "source": "https://en.wikipedia.org/wiki/AlphaServer",
@@ -963,12 +1161,66 @@
    "when": "2026-12-06"
   }
  ],
+ "Digital Celebris": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Celebris, Celebris GL, Celebris XL, DEC Celebris",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Digital HiNote": [
   {
    "source": "https://en.wikipedia.org/wiki/Digital_HiNote",
    "text": "Laptops by Digital Equipment Corporation",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Digital HiNote Ultra": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/DEC_HiNote",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DEC HiNote Ultra, HiNote Ultra",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Digital HiNote Ultra 2000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DEC HiNote Ultra 2000, HiNote Ultra 2000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Digital HiNote Ultra II": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HiNote Ultra 2, HiNote Ultra II",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Digital HiNote VP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DEC HiNote VP, HiNote VP, HiNote VP 500",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Digital Network Appliance Reference Design": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DNARD, Digital Shark, Shark",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Digital Personal Workstation": [
@@ -995,6 +1247,22 @@
    "text": "Digital Personal Workstation",
    "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Digital Personal Workstation 433au": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PWS 433au, Personal Workstation 433au",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Digital Personal Workstation 500au": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PWS 500au, Personal Workstation 500au",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Digital Server 3300": [
@@ -1084,6 +1352,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Digital Starion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DEC Starion, Starion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Firefly": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:DEC_hardware",
@@ -1169,6 +1445,22 @@
    "when": "2026-12-07"
   }
  ],
+ "LAB-8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LAB 8, LAB-8/E",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LAB-8/E": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called LAB-8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LINC": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:DEC_hardware",
@@ -1232,6 +1524,14 @@
    "under": "PDP-11; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  }
+ ],
+ "Lectrice": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DEC Lectrice",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MINC-11": [
@@ -1526,6 +1826,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MultiTitan": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DEC MultiTitan, WRL MultiTitan",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PDP-11/03": [
   {
    "source": "https://en.wikipedia.org/wiki/PDP-11",
@@ -1739,6 +2047,46 @@
    "when": "2026-12-21"
   }
  ],
+ "PDP-8/F": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/PDP-8",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PDP 8/F",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PDP-8",
+   "text": "PDP-8/F",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PDP-8/M": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/PDP-8",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PDP 8/M",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PDP-8",
+   "text": "PDP-8/M",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PDT-11/110": [
   {
    "source": "https://en.wikipedia.org/wiki/PDP-11",
@@ -1777,6 +2125,14 @@
    "text": "PRO-380",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Personal DECstation 5000/25": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DECstation 5000/25, MAXine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Professional 325": [
@@ -3484,12 +3840,28 @@
    "when": "2026-12-21"
   }
  ],
+ "VT78": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PDP-8",
+   "text": "VT78",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "VXT 2000": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_VAX_computers",
    "text": "VXT 2000",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "rtVAX 1000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rtVAX1000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "rtVAX 3800": [

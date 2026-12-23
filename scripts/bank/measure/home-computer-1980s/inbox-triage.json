@@ -119,6 +119,19 @@
    "why": "Distinct 1985 CPC model, separately sold, not a minor revision"
   }
  ],
+ "Amstrad PC1640": [
+  {
+   "first_why": "Real 1987 Amstrad PC1512 successor; home-marketed status and separate-entry status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Amstrad PC1512",
+   "outcome": "aliased to Amstrad PC1512",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "1986 PC1512 successor sharing its article; a variant of that line."
+  }
+ ],
  "Atari 1200XL": [
   {
    "outcome": "accepted",
@@ -388,6 +401,17 @@
    "verdict": "alias",
    "when": "2026-12-22 19:09 UTC",
    "why": "Later model in the Dismac D-8000 line."
+  },
+  {
+   "first_why": "Related Dismac model named only in passing.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Dismac D-8000",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Later model in the Dismac D-8000 line."
   }
  ],
  "Dismac D-8002": [
@@ -422,6 +446,17 @@
    "run": "nothing accepted",
    "verdict": "alias",
    "when": "2026-12-22 19:09 UTC",
+   "why": "Later model in the Dismac D-8000 line."
+  },
+  {
+   "first_why": "Related Dismac model named only in passing.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Dismac D-8000",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-23 02:07 UTC",
    "why": "Later model in the Dismac D-8000 line."
   }
  ],
@@ -499,6 +534,16 @@
    "verdict": "accept",
    "when": "2026-12-22 19:09 UTC",
    "why": "Real 1980s home computer on Wikipedia's home computer list; the pair are rebadges."
+  },
+  {
+   "first_why": "Slash-joined obscure listing; unclear single machine name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Real 1980s home computer on Wikipedia's home computer list; the pair are rebadges."
   }
  ],
  "Gorenje Dialog": [
@@ -543,6 +588,15 @@
    "verdict": "reject",
    "when": "2026-12-22 03:35 UTC",
    "why": "Costly 1985 Unix technical workstation, not marketed for home use."
+  }
+ ],
+ "Hitachi Basic Master Level 3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Real 1980 Japanese home micro, Hitachi MB-6890 Basic Master Level 3."
   }
  ],
  "Imagination Machine": [
@@ -805,6 +859,18 @@
    "why": "Italian rebadge of the BBC Master Compact."
   }
  ],
+ "Olivetti Prodest PC1": [
+  {
+   "first_why": "Real 1987 XT-class machine; home-computer status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "1987 Olivetti Prodest home line PC, sold to Italian households."
+  }
+ ],
  "Oric Telestrat": [
   {
    "outcome": "accepted",
@@ -854,6 +920,25 @@
    "verdict": "accept",
    "when": "2026-12-22 19:09 UTC",
    "why": "Amstrad PCW, 1985 home and office machine, on the home computers list"
+  },
+  {
+   "first_why": "Amstrad PCW is real, but the bare 'PCW' is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Amstrad PCW, 1985 home and office machine, on the home computers list"
+  }
+ ],
+ "Panasonic FS-A1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Real 1986 Panasonic MSX2 home computer."
   }
  ],
  "Panasonic JR-800": [
@@ -935,6 +1020,15 @@
    "why": "1983 portable personal computer; portables like Osborne 1 count"
   }
  ],
+ "Primo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Real Hungarian Microkey Primo home computer, 1984."
+  }
+ ],
  "Prológica CP 400 Color": [
   {
    "outcome": "accepted",
@@ -976,6 +1070,17 @@
    "run": "nothing accepted",
    "verdict": "alias",
    "when": "2026-12-22 19:09 UTC",
+   "why": "Revision of the CP 400 Color."
+  },
+  {
+   "first_why": "Revision of CP 400 Color; unclear if counted separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Prológica CP 400 Color",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-23 02:07 UTC",
    "why": "Revision of the CP 400 Color."
   }
  ],
@@ -1039,6 +1144,16 @@
    "run": "nothing accepted",
    "verdict": "unsure",
    "when": "2026-12-22 19:09 UTC",
+   "why": "Source calls it an 8088 laptop; home marketing and release year unclear"
+  },
+  {
+   "first_why": "MZ-100 is a real 1986 Sharp 8-bit home micro, but listing text is garbled.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/7",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:07 UTC",
    "why": "Source calls it an 8088 laptop; home marketing and release year unclear"
   }
  ],
@@ -1178,6 +1293,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:57 UTC",
    "why": "1986 Prológica Brazilian all-in-one personal computer"
+  }
+ ],
+ "Sony HitBit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Sony's HitBit MSX home computer line, 1980s."
+  }
+ ],
+ "Sony HitBit HB-75": [
+  {
+   "of": "Sony HitBit",
+   "outcome": "left: alias of 'Sony HitBit', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "HB-75 is a model in the HitBit line."
   }
  ],
  "Sord IS-11": [
@@ -1333,6 +1467,18 @@
    "why": "Later revision of original Tandy 1000."
   }
  ],
+ "Tandy Model 100": [
+  {
+   "first_why": "Real 1983 portable notebook; home-computer status doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "1983 Radio Shack portable sold to consumers; portables like Osborne 1 count."
+  }
+ ],
  "Technosys": [
   {
    "of": "Aamber Pegasus",
@@ -1384,6 +1530,15 @@
    "verdict": "alias",
    "when": "2026-12-18 01:57 UTC",
    "why": "2048 is a misnaming of the 2068 listed."
+  }
+ ],
+ "Toshiba HX-10": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Real 1983 Toshiba MSX home computer."
   }
  ],
  "Unipolbrit Komputer 2086": [

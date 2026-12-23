@@ -1,4 +1,12 @@
 {
+ "9term": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AbsoluteTelnet": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
@@ -45,12 +53,56 @@
    "when": "2026-12-06"
   }
  ],
+ "Android Terminal Emulator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Jack Palevich Terminal Emulator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Anyterm": [
   {
    "source": "https://awesome.ecosyste.ms/lists/dakotac1994%2Fawesome-terminal",
    "text": "anyterm 1",
    "via": "authority-finds.py (terminal-emulator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Attachmate EXTRA!": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IBM_3270",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EXTRA!, Extra! X-treme",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Attachmate Reflection": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Reflection, WRQ Reflection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bitvise SSH Client": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_SSH_clients",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bitvise, Tunnelier",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Blink Shell": [
@@ -61,6 +113,22 @@
    "when": "2026-12-06"
   }
  ],
+ "BlueZone": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rocket BlueZone",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Butterfly": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CBterm": [
   {
    "source": "https://en.wikipedia.org/wiki/CBterm",
@@ -69,12 +137,48 @@
    "when": "2026-12-07"
   }
  ],
+ "CBterm/C64": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+   "text": "CBterm/C64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Cathode": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Commo": [
+  {
+   "source": "wiki:Category:Terminal emulators",
+   "text": "Commo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ConnectBot": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_SSH_clients",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:ConnectBot",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ConsoleZ": [
@@ -130,6 +234,14 @@
    "text": "cutefish-terminal",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DECterm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dxterm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Darktile": [
@@ -198,12 +310,64 @@
    "when": "2026-12-06"
   }
  ],
+ "GNUstep Terminal": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Terminal.app (GNUstep)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gate One": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Gate One",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HostExplorer": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IBM_3270",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hummingbird HostExplorer, OpenText HostExplorer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IBM Personal Communications": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
    "text": "IBM Personal Communications",
    "via": "authority-finds.py (terminal-emulator.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "JediTerm": [
+  {
+   "source": "github:JetBrains/jediterm README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called jediterm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JuiceSSH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Juice SSH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Kaku": [
@@ -244,6 +408,14 @@
    "when": "2026-12-21"
   }
  ],
+ "LilyTerm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Liri Terminal": [
   {
    "source": "https://wiki.archlinux.org/title/List_of_applications/Utilities#Terminal_emulators",
@@ -282,6 +454,20 @@
    "when": "2026-12-06"
   }
  ],
+ "MacWise": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+   "text": "MacWise",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Terminal emulators",
+   "text": "MacWise",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Maui Station": [
   {
    "source": "https://wiki.archlinux.org/title/List_of_applications/Utilities#Terminal_emulators",
@@ -296,6 +482,66 @@
    "text": "Terminal emulator",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Mocha TN3270": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mocha TN5250",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NCSA Telnet": [
+  {
+   "source": "wiki:Category:Terminal emulators",
+   "text": "NCSA Telnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NComm": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Communication software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Terminal emulators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:NComm",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+   "text": "NComm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Terminal emulators",
+   "text": "NComm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Odytty": [
@@ -322,6 +568,28 @@
    "when": "2026-12-06"
   }
  ],
+ "ProComm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ProComm Plus, Procomm Plus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ProComm Plus": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ProComm, Procomm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ProTERM": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
@@ -344,6 +612,66 @@
    "when": "2026-12-06"
   }
  ],
+ "QModem": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Communication software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Terminal emulators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Qmodem",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called QModem Pro, QmodemPro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+   "text": "Qmodem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Terminal emulators",
+   "text": "Qmodem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QModem Pro": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+   "text": "Qmodem Pro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QWS3270": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QWS3270 Secure",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Red Ryder": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
@@ -358,6 +686,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Reflection": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Attachmate Reflection, Reflection for Windows",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Relay Gold": [
   {
    "source": "https://en.wikipedia.org/wiki/Relay_Gold",
@@ -366,12 +702,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Seyon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Shell In A Box": [
   {
    "source": "https://wiki.archlinux.org/title/List_of_applications/Utilities#Terminal_emulators",
    "text": "shellinabox",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SmarTTY": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SwiftTerm": [
@@ -396,6 +748,72 @@
    "text": "TN3270 Plus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Telemate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Telix": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Communication software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Terminal emulators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Telix",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
+   "text": "Telix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Terminal emulators",
+   "text": "Telix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Terminal Emulator for Android": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Android Terminal Emulator, Jack Palevich's Terminal Emulator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Terminal.app": [
@@ -510,6 +928,14 @@
    "when": "2026-12-07"
   }
  ],
+ "WindTerm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "a-Shell": [
   {
    "source": "https://github.com/cdleon/awesome-terminals",
@@ -518,12 +944,36 @@
    "when": "2026-12-06"
   }
  ],
+ "aixterm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cmdtool": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called shelltool",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "cool-retro-term": [
   {
    "source": "https://github.com/cdleon/awesome-terminals",
    "text": "https://crt.no/",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "dtterm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CDE Terminal, CDE terminal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "eDEX-UI": [
@@ -540,6 +990,14 @@
    "text": "evilvte",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "hpterm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "https://vanitty.dev": [
@@ -582,6 +1040,14 @@
    "when": "2026-12-06"
   }
  ],
+ "pterm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PuTTY pterm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "st": [
   {
    "source": "https://wiki.archlinux.org/title/List_of_applications/Utilities#Terminal_emulators",
@@ -594,6 +1060,14 @@
    "text": "st-rs-git",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "term.js": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called tty.js",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "tn3270": [
@@ -610,6 +1084,14 @@
    "text": "tn5250",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "winterm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IRIX winterm, xwsh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "wsltty": [

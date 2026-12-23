@@ -18,6 +18,61 @@
    "verdict": "accept",
    "when": "2026-12-22 05:29 UTC",
    "why": "git(1) and git help -a list gitk among main porcelain commands."
+  },
+  {
+   "first_why": "gitk is documented in git(1) but is a separate GUI program, not a git subcommand.",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (gitk is a Tcl/Tk history browser listed in git's Documentation (gitk(1)) but it is not a git subcommand; it is a separate program, not shown in git help -a command lists as a subcommand. Out of scope as a helper/third-party-style program. Tier would be plausible (npe) if accepted.)",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): gitk (gitk is a Tcl/Tk history browser listed in git's Documentation (gitk(1)) but it is not a git subcommand; it is a separate program, not shown in git help -a command lists as a subcommand. Out of scope as a helper/third-party-style program. Tier would be plausible (npe) if accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "git(1) and git help -a list gitk among ancillary interrogator commands"
+  }
+ ],
+ "merge-octopus": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): gitk (gitk is a Tcl/Tk history browser listed in git's Documentation (gitk(1)) but it is not a git subcommand; it is a separate program, not shown in git help -a command lists as a subcommand. Out of scope as a helper/third-party-style program. Tier would be plausible (npe) if accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Internal merge-strategy script, not a documented command in git(1) or git help -a."
+  }
+ ],
+ "merge-ours": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): gitk (gitk is a Tcl/Tk history browser listed in git's Documentation (gitk(1)) but it is not a git subcommand; it is a separate program, not shown in git help -a command lists as a subcommand. Out of scope as a helper/third-party-style program. Tier would be plausible (npe) if accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Merge strategy name, not a documented command in the git(1) command lists."
+  }
+ ],
+ "merge-recursive": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): gitk (gitk is a Tcl/Tk history browser listed in git's Documentation (gitk(1)) but it is not a git subcommand; it is a separate program, not shown in git help -a command lists as a subcommand. Out of scope as a helper/third-party-style program. Tier would be plausible (npe) if accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Merge strategy name, not a documented command in the git(1) command lists."
+  }
+ ],
+ "merge-resolve": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): gitk (gitk is a Tcl/Tk history browser listed in git's Documentation (gitk(1)) but it is not a git subcommand; it is a separate program, not shown in git help -a command lists as a subcommand. Out of scope as a helper/third-party-style program. Tier would be plausible (npe) if accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Merge strategy name, not a documented command in the git(1) command lists."
+  }
+ ],
+ "merge-subtree": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): gitk (gitk is a Tcl/Tk history browser listed in git's Documentation (gitk(1)) but it is not a git subcommand; it is a separate program, not shown in git help -a command lists as a subcommand. Out of scope as a helper/third-party-style program. Tier would be plausible (npe) if accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Merge strategy name, not a documented command in the git(1) command lists."
   }
  ],
  "remote-http": [
@@ -27,6 +82,15 @@
    "verdict": "reject",
    "when": "2026-12-22 05:29 UTC",
    "why": "Remote helper program (git-remote-http), explicitly out of scope."
+  }
+ ],
+ "submodule--helper": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): gitk (gitk is a Tcl/Tk history browser listed in git's Documentation (gitk(1)) but it is not a git subcommand; it is a separate program, not shown in git help -a command lists as a subcommand. Out of scope as a helper/third-party-style program. Tier would be plausible (npe) if accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Undocumented internal helper behind submodule, not in git(1) or git help -a."
   }
  ]
 }

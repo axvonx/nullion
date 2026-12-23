@@ -1,4 +1,25 @@
 {
+ "ABA routing number check digit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "ABA routing number check digit is a named check-digit scheme."
+  }
+ ],
+ "BASE-R FEC": [
+  {
+   "first_why": "BASE-R FEC is a standard's FEC based on Fire code; naming unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "IEEE 802.3 Clause 74 Fire-code FEC, a named code scheme"
+  }
+ ],
  "Bose-Lin code": [
   {
    "outcome": "accepted",
@@ -6,6 +27,97 @@
    "verdict": "accept",
    "when": "2026-12-22 05:25 UTC",
    "why": "Bose-Lin code is a real named unidirectional error-detecting code."
+  }
+ ],
+ "CRC-15-CAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "CRC-15-CAN is the named CRC of the CAN bus standard."
+  }
+ ],
+ "CRC-16/ARC": [
+  {
+   "first_why": "Catalogue name for a CRC-16 variant; may be alias of CRC-16.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "CRC-16",
+   "outcome": "aliased to CRC-16",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "CRC-16/ARC is the classic CRC-16 (CRC-16-IBM/ANSI)"
+  }
+ ],
+ "CRC-16/DNP": [
+  {
+   "first_why": "Catalogue name for a CRC-16 variant; may be alias of CRC-16.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Named CRC-16 variant used in DNP3, catalogued by RevEng"
+  }
+ ],
+ "CRC-16/MODBUS": [
+  {
+   "first_why": "Catalogue name for a CRC-16 variant; may be alias of CRC-16.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Named Modbus CRC-16 variant, widely cited"
+  }
+ ],
+ "CRC-16/XMODEM": [
+  {
+   "first_why": "Catalogue name for a CRC-16 variant; may be alias of CRC-16.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Named CRC-16 variant used by XMODEM, catalogued by RevEng"
+  }
+ ],
+ "CRC-32/BZIP2": [
+  {
+   "first_why": "Catalogue name for a CRC-32 variant; may be alias of CRC-32.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Named CRC-32 variant used by bzip2, distinct parameters"
+  }
+ ],
+ "CRC-32/MPEG-2": [
+  {
+   "first_why": "Catalogue name for a CRC-32 variant; may be alias of CRC-32.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Named CRC-32 variant used in MPEG-2 transport streams"
+  }
+ ],
+ "CRC-32Q": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "CRC-32Q is a distinctly named CRC-32 variant (AIXM)."
   }
  ],
  "CRC-64/ECMA-182": [
@@ -16,6 +128,42 @@
    "verdict": "alias",
    "when": "2026-12-22 05:25 UTC",
    "why": "Specific CRC-64 variant; scope counts CRC-64 variants under one family."
+  }
+ ],
+ "CRC-64/XZ": [
+  {
+   "first_why": "Catalogue name for a CRC-64 variant; scope counts CRC-64 variants.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Named CRC-64 variant used by xz; scope counts CRC-64 variants"
+  }
+ ],
+ "CRC-8/AUTOSAR": [
+  {
+   "first_why": "Catalogue name for a CRC-8 variant; may be alias of CRC-8.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Named CRC-8 variant specified by AUTOSAR"
+  }
+ ],
+ "CRC-8/MAXIM-DOW": [
+  {
+   "first_why": "Catalogue name for a CRC-8 variant; may be alias of CRC-8.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Dallas/Maxim 1-Wire CRC-8, a well-known named variant"
   }
  ],
  "CUSIP check digit": [
@@ -66,6 +214,22 @@
    "verdict": "accept",
    "when": "2026-12-22 19:07 UTC",
    "why": "Named symbol-based memory ECC scheme; experts say 'chipkill ECC' generically."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Chipkill is a named memory ECC scheme (SDDC), listed in coding theory topics."
+  }
+ ],
+ "Clay code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Clay codes are a named MDS erasure code family."
   }
  ],
  "Concatenated code": [
@@ -75,6 +239,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:25 UTC",
    "why": "Concatenated codes are a named code family in coding theory."
+  }
+ ],
+ "DNA Fountain": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "DNA Fountain is a named fountain-code scheme for DNA storage."
   }
  ],
  "Duo-binary turbo code": [
@@ -104,6 +277,15 @@
    "why": "Generic abbreviation for error-correcting code; scope excludes generic words with no named scheme."
   }
  ],
+ "EVENODD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "EVENODD is a named RAID-6 erasure/parity code."
+  }
+ ],
  "Extended Golay code": [
   {
    "of": "Golay code",
@@ -112,6 +294,36 @@
    "verdict": "alias",
    "when": "2026-12-22 05:25 UTC",
    "why": "Extended binary Golay code is a variant of Golay code."
+  }
+ ],
+ "G.709 FEC": [
+  {
+   "first_why": "Standard's FEC using RS(255,239); a standard carrying a code.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "G.709 GFEC RS(255,239), a named FEC code in OTN"
+  }
+ ],
+ "HEDGES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "HEDGES is a named error-correcting code for DNA storage."
+  }
+ ],
+ "Helberg code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Helberg codes are named deletion/insertion-correcting codes."
   }
  ],
  "IBAN check digits": [
@@ -123,6 +335,93 @@
    "why": "IBAN check digits use mod-97 scheme, a named identifier check."
   }
  ],
+ "ISIN check digit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "ISIN check digit is a named check-digit scheme (Luhn-based)."
+  }
+ ],
+ "ISO 6346 check digit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "ISO 6346 check digit is a named container check-digit scheme."
+  }
+ ],
+ "ISO 7064 MOD 11-10": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "ISO 7064 MOD 11-10 is a named check-character system."
+  }
+ ],
+ "ISO 7064 MOD 11-2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "ISO 7064 MOD 11-2 is a named check-character system."
+  }
+ ],
+ "ISO 7064 MOD 37,36": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "ISO 7064 MOD 37,36 is a named check-character system."
+  }
+ ],
+ "ISO 7064 MOD 97-10": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "ISO 7064 MOD 97-10 is a named check-character system (IBAN)."
+  }
+ ],
+ "ISSN check digit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "ISSN check digit is a named check-digit scheme."
+  }
+ ],
+ "KP4 FEC": [
+  {
+   "first_why": "KP4 FEC is a standard's Reed-Solomon FEC; naming unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "RS(544,514) Ethernet FEC, known by this name"
+  }
+ ],
+ "KR4 FEC": [
+  {
+   "first_why": "KR4 FEC is a standard's Reed-Solomon FEC; naming unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "RS(528,514) Ethernet FEC, known by this name"
+  }
+ ],
  "Knuth balanced code": [
   {
    "outcome": "accepted",
@@ -130,6 +429,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:25 UTC",
    "why": "Knuth's balanced code is a named constant-weight code."
+  }
+ ],
+ "LDPC-Staircase": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "LDPC-Staircase is a named LDPC variant (RFC 5170)."
+  }
+ ],
+ "LDPC-Triangle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "LDPC-Triangle is a named LDPC variant (RFC 5170)."
+  }
+ ],
+ "Liberation code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Liberation codes are named RAID-6 erasure codes."
   }
  ],
  "Memory ProteXion": [
@@ -151,6 +477,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:54 UTC",
    "why": "Modulo-N code is a distributed source compression scheme, not error detection."
+  }
+ ],
+ "Moore code": [
+  {
+   "first_why": "Moore/van Duuren 3-of-7 ARQ code; name is obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Moore 3-of-7 constant-weight ARQ code (van Duuren), real"
   }
  ],
  "Product code": [
@@ -205,6 +543,15 @@
    "why": "Named convolutional code variant (RSC), standard term in turbo-code literature."
   }
  ],
+ "Row-Diagonal Parity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Row-Diagonal Parity is a named double-parity erasure code."
+  }
+ ],
  "SFV (Simple File Verification)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -226,6 +573,34 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:07 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:05 UTC",
+   "why": ""
+  }
+ ],
+ "STAR code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "STAR code is a named triple-erasure parity code."
+  }
+ ],
+ "Sliding Window RLC": [
+  {
+   "first_why": "Sliding window RLC is a named FEC scheme; borderline as code name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "RFC 8681 Sliding Window RLC FEC scheme"
   }
  ],
  "Snake-in-the-box code": [
@@ -258,6 +633,16 @@
    "verdict": "accept",
    "when": "2026-12-22 19:07 UTC",
    "why": "Snake-in-the-box codes (Kautz) are named single-error-detecting codes."
+  },
+  {
+   "first_why": "Snake-in-the-box codes detect single errors, but it is chiefly a graph problem.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Snake-in-the-box codes (Kautz) are named single-error-detecting codes."
   }
  ],
  "Summation check": [
@@ -284,6 +669,15 @@
    "why": "Named variant (TBCC) specified in LTE and WiMAX standards."
   }
  ],
+ "Tenengolts code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Tenengolts codes are named q-ary deletion-correcting codes."
+  }
+ ],
  "Triple modular redundancy": [
   {
    "first_why": "Fault-tolerance redundancy akin to a repetition code; hardware technique, borderline.",
@@ -305,6 +699,15 @@
    "why": "Two-rail code is a named self-checking code."
   }
  ],
+ "UPC check digit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "UPC check digit is a named check-digit scheme."
+  }
+ ],
  "VIN check digit": [
   {
    "outcome": "accepted",
@@ -312,6 +715,159 @@
    "verdict": "accept",
    "when": "2026-12-22 05:25 UTC",
    "why": "VIN check digit is a named identifier check digit scheme."
+  }
+ ],
+ "Varshamov-Tenengolts code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "VT codes are real single-deletion-correcting codes, named after Varshamov and Tenengolts."
+  }
+ ],
+ "X-Code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "X-Code is a real RAID array code for double-disk failures."
+  }
+ ],
+ "Zipper code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Zipper codes are real error-correcting codes (Yang, Ma, Tan et al.)."
+  }
+ ],
+ "biquinary coded decimal": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Number representation with self-checking property, not a named error code; encoding."
+  }
+ ],
+ "bivariate bicycle code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Bivariate bicycle codes are real quantum LDPC error-correcting codes (IBM)."
+  }
+ ],
+ "cFEC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "cFEC is the named concatenated FEC in the 400ZR standard."
+  }
+ ],
+ "cat code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Cat codes are real bosonic quantum error-correcting codes."
+  }
+ ],
+ "color code": [
+  {
+   "first_why": "Quantum color code is real, but the Wikipedia 'Color code' article is a namesake.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Topological quantum color code (Bombin), a named error-correcting code"
+  }
+ ],
+ "marker code": [
+  {
+   "first_why": "Marker codes are a family for synchronization errors; generic name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Sellers' marker codes correct insertion and deletion errors"
+  }
+ ],
+ "oFEC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "oFEC is the open FEC standardized in OpenROADM and 400G optics."
+  }
+ ],
+ "random linear network coding": [
+  {
+   "first_why": "RLNC is network coding with erasure-correcting use; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Random linear codes correct erasures; RLNC is used as an erasure code"
+  }
+ ],
+ "regenerating code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Regenerating codes are a named family of erasure codes."
+  }
+ ],
+ "residue code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Residue codes are real arithmetic error-detecting codes."
+  }
+ ],
+ "spinal codes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Spinal codes are real rateless error-correcting codes (Perry, Balakrishnan)."
+  }
+ ],
+ "toric code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Kitaev's toric code is a real quantum error-correcting code."
+  }
+ ],
+ "watermark code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:05 UTC",
+   "why": "Davey-MacKay watermark codes are real deletion/insertion-correcting codes."
   }
  ]
 }

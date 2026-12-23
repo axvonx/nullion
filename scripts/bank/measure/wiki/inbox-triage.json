@@ -1,4 +1,118 @@
 {
+ "AFFiNE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "AFFiNE is an open-source workspace/knowledge base with wiki-style linked docs."
+  }
+ ],
+ "AgentsKB": [
+  {
+   "first_why": "AgentsKB is obscure; unclear it is a wiki.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool; cannot tell if wiki-model"
+  }
+ ],
+ "AmuseWiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "AmuseWiki is a real Perl wiki engine."
+  }
+ ],
+ "Anytype": [
+  {
+   "first_why": "Local-first knowledge base; wiki model is weak, not described as wiki.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Local-first linked-object knowledge base, Notion/Obsidian class; sub-kind in scope"
+  }
+ ],
+ "Archivy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Archivy is a self-hosted knowledge base wiki-style tool."
+  }
+ ],
+ "Artificial Brain Networked notebook": [
+  {
+   "first_why": "Obscure notebook tool; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Artificial Brain, a Roam-style networked notebook; personal knowledge base"
+  }
+ ],
+ "AtWiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "@wiki is a real Japanese wiki hosting service."
+  }
+ ],
+ "Athens": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Athens Research is a Roam-like networked knowledge base."
+  }
+ ],
+ "Burn 451": [
+  {
+   "first_why": "Burn 451 is a read-later/notes tool; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Read-later bookmark app, not a wiki"
+  }
+ ],
+ "Capacities": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Capacities is a linked-object personal knowledge base."
+  }
+ ],
+ "ChatCrystal": [
+  {
+   "first_why": "ChatCrystal is obscure; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool; wiki status unknown"
+  }
+ ],
  "Coda": [
   {
    "first_why": "Coda is a collaborative doc tool, but not clearly wiki-described.",
@@ -11,6 +125,51 @@
    "why": "Coda is a hosted team docs tool widely used and pitched for team wikis"
   }
  ],
+ "Cog": [
+  {
+   "first_why": "Cog is a vague name; unclear which tool and whether wiki.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Ambiguous name; cannot identify the tool"
+  }
+ ],
+ "Cotoami": [
+  {
+   "first_why": "Cotoami is an obscure knowledge-graph tool; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Chat-style idea-linking tool; wiki model unclear"
+  }
+ ],
+ "DMX - The Context Machine": [
+  {
+   "first_why": "DMX is a knowledge-graph platform; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "DeepaMehta successor, semantic-network platform, not a wiki"
+  }
+ ],
+ "Debian Wiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Debian Wiki is a famous, MoinMoin-based project wiki known by name."
+  }
+ ],
  "Document360": [
   {
    "outcome": "accepted",
@@ -20,6 +179,27 @@
    "why": "Document360 is a knowledge base/docs tool, similar to hosted docs tools like GitBook."
   }
  ],
+ "Documize": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Documize is a self-hosted wiki/docs tool listed under wikis."
+  }
+ ],
+ "El Grapho": [
+  {
+   "first_why": "Obscure knowledge graph tool; unclear if wiki-like.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Graph visualization library, not a wiki"
+  }
+ ],
  "Enlace Hacktivista": [
   {
    "outcome": "accepted",
@@ -27,6 +207,27 @@
    "verdict": "accept",
    "when": "2026-12-18 01:49 UTC",
    "why": "Enlace Hacktivista is a wiki-based platform, in Wikipedia's Category:Wikis."
+  }
+ ],
+ "Esolang Wiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Esolang Wiki is a well-known wiki site about esoteric languages."
+  }
+ ],
+ "Falconer": [
+  {
+   "first_why": "Falconer is a knowledge tool; unclear wiki status.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Possibly an AI team docs tool; cannot confirm"
   }
  ],
  "Family History Research Wiki": [
@@ -39,6 +240,15 @@
    "why": "Same wiki under its former name; FamilySearch Research Wiki is the current title."
   }
  ],
+ "Feather Wiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Feather Wiki is a real single-file wiki engine, listed on awesome-selfhosted wikis."
+  }
+ ],
  "GNOWSYS": [
   {
    "first_why": "GNOWSYS is a semantic knowledge network platform, not clearly a wiki.",
@@ -49,6 +259,27 @@
    "verdict": "reject",
    "when": "2026-12-18 01:49 UTC",
    "why": "Semantic web knowledge platform, not a wiki engine or wiki site"
+  }
+ ],
+ "Gentoo Wiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Gentoo Wiki is a famous distro wiki."
+  }
+ ],
+ "Gramax": [
+  {
+   "first_why": "Gramax is a docs platform; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Open-source docs-as-code knowledge base, GitBook-like team wiki"
   }
  ],
  "Guru": [
@@ -75,6 +306,150 @@
    "why": "Hackpad billed itself as a web-based realtime wiki built on EtherPad"
   }
  ],
+ "HaskellWiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "HaskellWiki is a well-known MediaWiki site for Haskell."
+  }
+ ],
+ "Helpjuice": [
+  {
+   "first_why": "Knowledge base SaaS; unclear if wiki-described.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Hosted knowledge base marketed as internal wiki; team docs tool"
+  }
+ ],
+ "Hiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Hiki is a real Ruby wiki engine."
+  }
+ ],
+ "Hode": [
+  {
+   "first_why": "Hode is a knowledge graph tool, not clearly wiki.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Hypergraph database, not a wiki"
+  }
+ ],
+ "Hypernote": [
+  {
+   "first_why": "Obscure note tool; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Several namesakes; wiki status unknown"
+  }
+ ],
+ "IWE": [
+  {
+   "first_why": "IWE is a markdown knowledge tool; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Linked-markdown knowledge base tool, Foam-like"
+  }
+ ],
+ "IdeaFlow": [
+  {
+   "first_why": "IdeaFlow is an outliner/knowledge tool, not clearly a wiki.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Note app; linked-page model unclear"
+  }
+ ],
+ "KeepRule": [
+  {
+   "first_why": "Obscure; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool"
+  }
+ ],
+ "Knovigator": [
+  {
+   "first_why": "Obscure knowledge tool; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool"
+  }
+ ],
+ "Kuku": [
+  {
+   "first_why": "Obscure knowledge tool; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool; name ambiguous"
+  }
+ ],
+ "LeafWiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "LeafWiki is a self-hosted wiki listed under wikis."
+  }
+ ],
+ "LinkedDataHub": [
+  {
+   "first_why": "LinkedDataHub is a knowledge graph platform, not clearly wiki.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "RDF linked-data application platform, not a wiki"
+  }
+ ],
+ "Loopy": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Loopy is a systems-thinking simulation tool, not a wiki."
+  }
+ ],
  "Mangapedia": [
   {
    "first_why": "Mangapedia is an encyclopedia; unclear whether it is wiki-based.",
@@ -85,6 +460,132 @@
    "verdict": "reject",
    "when": "2026-12-18 01:49 UTC",
    "why": "Publisher-edited Shogakukan encyclopedia, not user-edited"
+  }
+ ],
+ "Memotron": [
+  {
+   "first_why": "Memotron is an obscure knowledge tool; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool; Wikipedia article is a keyboard instrument"
+  }
+ ],
+ "MindBase": [
+  {
+   "first_why": "Obscure knowledge base; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool"
+  }
+ ],
+ "Mindwork": [
+  {
+   "first_why": "Obscure knowledge tool; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool"
+  }
+ ],
+ "Mycorrhiza Wiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Mycorrhiza Wiki is a real Go filesystem-based wiki engine."
+  }
+ ],
+ "Nico Nico Pedia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Nico Nico Pedia is a famous Japanese online encyclopedia wiki."
+  }
+ ],
+ "NixOS Wiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "NixOS Wiki is a well-known distro wiki."
+  }
+ ],
+ "Nodus": [
+  {
+   "first_why": "Nodus is an obscure knowledge tool; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool"
+  }
+ ],
+ "Notejoy": [
+  {
+   "first_why": "Notejoy is a team notes tool; wiki status borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Collaborative team notes/knowledge base used as team wiki"
+  }
+ ],
+ "OATS": [
+  {
+   "first_why": "OATS is obscure; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Article is an assistive-tech site; the knowledge tool is unidentified."
+  }
+ ],
+ "OSDev Wiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "OSDev Wiki is a famous hobby OS development wiki."
+  }
+ ],
+ "OpenStreetMap Wiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "OpenStreetMap Wiki is a well-known project wiki."
+  }
+ ],
+ "Pixiv Encyclopedia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Pixiv Encyclopedia is a real wiki-style site by Pixiv."
   }
  ],
  "PlanetPhysics": [
@@ -105,6 +606,45 @@
    "why": "Portland Pattern Repository hosts WikiWikiWeb, the first wiki; famous site c2.com."
   }
  ],
+ "ProWiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "ProWiki is a real wiki hosting service."
+  }
+ ],
+ "Raneto": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Raneto is a real Markdown knowledge base, listed under wikis."
+  }
+ ],
+ "Relanote": [
+  {
+   "first_why": "Obscure note tool; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Linked-note app; unclear whether it follows the wiki model."
+  }
+ ],
+ "Rumin (Beta)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:08 UTC",
+   "why": ""
+  }
+ ],
  "Scandalpedia": [
   {
    "first_why": "Scandalpedia is a political wiki-style site; fame and wiki status unclear.",
@@ -115,6 +655,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:49 UTC",
    "why": "Party-run political attack site, not collaboratively edited"
+  }
+ ],
+ "Scrapbox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Scrapbox (Cosense) is a well-known wiki-like linked-page tool."
   }
  ],
  "ScuttlePad": [
@@ -129,6 +678,45 @@
    "why": "Children's social networking site, not a wiki"
   }
  ],
+ "SiYuan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "SiYuan is a personal knowledge base with bidirectional links."
+  }
+ ],
+ "Sigma": [
+  {
+   "first_why": "Sigma is a knowledge tool; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool; the article is the Greek letter."
+  }
+ ],
+ "SilverBullet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "SilverBullet is a self-hosted markdown wiki-like notes tool."
+  }
+ ],
+ "Simple English Wikipedia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Simple English Wikipedia is a distinct, famous Wikipedia edition."
+  }
+ ],
  "SlideWiki": [
   {
    "outcome": "accepted",
@@ -136,6 +724,42 @@
    "verdict": "accept",
    "when": "2026-12-18 01:49 UTC",
    "why": "SlideWiki is a wiki-style collaborative slide-deck platform with a wiki name."
+  }
+ ],
+ "Stemic": [
+  {
+   "first_why": "Obscure; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool, no source for its wiki status."
+  }
+ ],
+ "Stroll": [
+  {
+   "first_why": "Stroll is an obscure knowledge tool; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool, no source for its wiki status."
+  }
+ ],
+ "SwarmVault": [
+  {
+   "first_why": "SwarmVault is obscure; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool, no source for its wiki status."
   }
  ],
  "Taiwan.md": [
@@ -148,6 +772,137 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:49 UTC",
    "why": "2026 open knowledge base; wiki model and fame unverifiable"
+  },
+  {
+   "first_why": "Taiwan.md is an open knowledge base; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "2026 open knowledge base; wiki model and fame unverifiable"
+  }
+ ],
+ "The Graph OS": [
+  {
+   "first_why": "Obscure graph tool; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown graph tool, no source for its wiki status."
+  }
+ ],
+ "ThoughtDAG": [
+  {
+   "first_why": "Obscure thought tool; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool, no source for its wiki status."
+  }
+ ],
+ "TiddlyRoam": [
+  {
+   "first_why": "TiddlyRoam is a TiddlyWiki-based Roam-like edition; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "TiddlyWiki",
+   "outcome": "aliased to TiddlyWiki",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Roam-style edition of TiddlyWiki."
+  }
+ ],
+ "TideMind": [
+  {
+   "first_why": "Obscure; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool, no source for its wiki status."
+  }
+ ],
+ "TopicDB": [
+  {
+   "first_why": "TopicDB is a topic map tool, not clearly wiki.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Python topic-maps library, not a wiki."
+  }
+ ],
+ "TopicSplit": [
+  {
+   "first_why": "Obscure; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool, no source for its wiki status."
+  }
+ ],
+ "Topincs": [
+  {
+   "first_why": "Topincs is a topic map wiki-like tool; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Topic-map web database builder, categorized as a framework, not a wiki."
+  }
+ ],
+ "VeryQuickWiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "VeryQuickWiki is a real Java wiki engine."
+  }
+ ],
+ "VimWiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "VimWiki is a personal wiki plugin for Vim, widely called a wiki."
+  }
+ ],
+ "WakkaWiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "WakkaWiki is a real PHP wiki engine, ancestor of WikkaWiki."
+  }
+ ],
+ "WiKiss": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "WiKiss is a PHP flat-file wiki engine."
   }
  ],
  "WikID": [
@@ -157,6 +912,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:49 UTC",
    "why": "WikID is a named industrial design wiki in Category:Wikis."
+  }
+ ],
+ "Wiki-Go": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Wiki-Go is a Go-based wiki engine listed under wikis."
+  }
+ ],
+ "WikiDocs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "WikiDocs is a wiki engine listed under wikis."
   }
  ],
  "WikiPilipinas": [
@@ -195,6 +968,15 @@
    "why": "WikiTribune is a named wiki-style news site in Category:Wikis."
   }
  ],
+ "WikiZnanie": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "WikiZnanie is a real Russian wiki-based encyclopedia."
+  }
+ ],
  "Wikifavelas": [
   {
    "outcome": "accepted",
@@ -204,6 +986,33 @@
    "why": "Wikifavelas is a named wiki about Brazilian favelas, notable in its own right."
   }
  ],
+ "Wikimedia Incubator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Wikimedia Incubator is a Wikimedia project site, a wiki."
+  }
+ ],
+ "Wikitech": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Wikitech is Wikimedia's technical documentation wiki."
+  }
+ ],
+ "Wikmd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Wikmd is a real file-based Markdown wiki engine."
+  }
+ ],
  "Yellowikis": [
   {
    "outcome": "accepted",
@@ -211,6 +1020,132 @@
    "verdict": "accept",
    "when": "2026-12-18 01:49 UTC",
    "why": "Yellowikis was a named wiki on businesses, in Category:Wikis."
+  }
+ ],
+ "Znote": [
+  {
+   "first_why": "Znote is a note app; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Markdown code notebook app, no wiki model."
+  }
+ ],
+ "cppreference": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "cppreference is a famous MediaWiki-based C++ reference wiki."
+  }
+ ],
+ "django-wiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "django-wiki is a real Django wiki engine, listed on awesome-selfhosted."
+  }
+ ],
+ "exegesis": [
+  {
+   "first_why": "Exegesis is an obscure knowledge tool; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool; the article is the religious term."
+  }
+ ],
+ "hecat": [
+  {
+   "first_why": "hecat is a listing automation tool, not clearly a wiki.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Tool that generates awesome-lists, not a wiki."
+  }
+ ],
+ "lifeos-cli": [
+  {
+   "first_why": "Unknown tool; can't confirm it is a wiki-style knowledge base.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown CLI tool, no source for its wiki status."
+  }
+ ],
+ "mindlib": [
+  {
+   "first_why": "Unknown knowledge-management tool; unclear whether wiki-like.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool, no source for its wiki status."
+  }
+ ],
+ "notegraph": [
+  {
+   "first_why": "Unknown note-graph tool; wiki model unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool, no source for its wiki status."
+  }
+ ],
+ "samarbeid": [
+  {
+   "first_why": "Samarbeid is a collaboration tool; unclear whether it is wiki-like.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Collaborative workflow and process tool, not a wiki."
+  }
+ ],
+ "tela": [
+  {
+   "first_why": "Tela is ambiguous; the knowledge-management tool is unverified as a wiki.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool; the article is a Honduran town."
+  }
+ ],
+ "wreeto": [
+  {
+   "first_why": "Wreeto is a knowledge management/note tool; wiki status unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:08 UTC",
+   "why": "Open-source note-taking and personal wiki system."
   }
  ]
 }

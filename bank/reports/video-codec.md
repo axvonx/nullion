@@ -232,3 +232,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/video-codec.md: 20.
 - Left for you in the Inbox: 12 (12 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 00:50 UTC (Sonnet; its 47 unsure to Opus, which answered 43; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (56): APNG, GIF, PNG, Game Boy Advance Video, 3D-HEVC, 3ivx, ARRIRAW, Blackmagic RAW, Canon Cinema RAW Light, DCVC, DNxHR, DVC, DVCPRO HD, Daniel2, Digital Betacam, Enhanced Compression Model, HDCAM, HDV, HDX4, MPEG Immersive Video, MV-HEVC, NeRV, Nikon N-RAW, REDCODE, SHVC, SVT-HEVC, Tarkin, Turing codec, VDOWave, VP10, XDCAM, ZRAW, AVIzlib LCL, Apple Animation, Blackbird, CAI Format, CU-SeeMe, Cell-B, Digital Subband Video 2, FFavs, FastCodec, HEVC (H.265), IVC, IgCodec, Intel Quick Sync Video, MPEG-4 SStP, Motion JPEG XR, MovieCD, STANAG 4198, NVENC, NewTek NT25, ORBX, SVT, Schrödinger, Toponoky, Video Coding Engine.
+- Folded into an existing answer as an alias (16): HTJ2K -> JPEG 2000, SVT-VP9 -> VP9, uvg266 -> VVC, x262 -> MPEG-2, AVC1 -> H.264, Cinema Craft Encoder -> MPEG-2, H.262/MPEG-2 -> MPEG-2, H.262/MPEG-2 Video -> MPEG-2, H.266/MPEG-I VVC -> VVC, Indeo 3, Indeo 4, Indeo 5 -> Indeo, MPEG-4 ASP -> MPEG-4 Part 2, VVC (H.266) -> VVC, Apple ProRes 422 / ProRes 4444 -> ProRes, Apple ProRes 4444 -> ProRes, T.802 -> Motion JPEG 2000, V-Nova LCEVC -> LCEVC.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/video-codec.md: 53.
+- Left for you in the Inbox: 22 (20 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

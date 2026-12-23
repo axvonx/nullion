@@ -241,3 +241,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/supercomputer-pre-2000.md: 1.
 - Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:17 UTC (Sonnet; its 14 unsure to Opus, which answered 14; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (30): ACPMAPS, BBN TC2000, CDC Cyber 203, CPlant, Caltech Mark III, Chiba City, Cm*, Convex C3, Convex C4, Convex Exemplar, Dawning 1000, Deep Blue, Digital Orrery, Elektronika SS BIS, FACOM 230-75 APU, Flosolver, GRAPE-1, GRAPE-5, Goodyear STARAN, MVS-100, MVS-1000, Manna, PACE, PARAM 10000, PASM, PS-3000, QCDSP, Shenwei I, Yinhe-I, Yinhe-II.
+- Folded into an existing answer as an alias (1): Intel iPSC/2 -> Intel iPSC.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/supercomputer-pre-2000.md: 7.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

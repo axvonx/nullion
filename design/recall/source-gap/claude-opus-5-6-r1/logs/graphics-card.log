@@ -1,0 +1,23 @@
+--- opus call, 45s, exit 0, prompt 10647 chars, stdout 8740 chars
+24 GC", "Display Card 8-24 GC", "8.24 GC"]}
+], "sources": [
+{"kind": "url", "ref": "https://amiga.resource.cx/", "path": "", "why": "Amiga hardware database with a graphics card section"},
+{"kind": "local", "ref": "src/mame", "path": "src/devices/bus/nubus", "why": "NuBus video card devices"},
+{"kind": "local", "ref": "kernel/linux", "path": "drivers/video/fbdev", "why": "cirrusfb and other drivers name Zorro cards"}
+]},
+{"kind": "server management and hypervisor display adapters", "why": "Driver directory names such as ast, mgag200 and vboxvideo hide the product names, and hypervisor device models live outside the kernel.", "answers": [
+{"name": "ASPEED AST2500", "aliases": ["AST2500"]},
+{"name": "ASPEED AST2400", "aliases": ["AST2400"]},
+{"name": "Matrox G200eW", "aliases": ["G200eW", "MGA G200eW"]},
+{"name": "XGI Volari Z7", "aliases": ["Volari Z7", "XGI Z7"]},
+{"name": "VBoxVGA", "aliases": ["VirtualBox Graphics Adapter"]},
+{"name": "VBoxSVGA", "aliases": ["VirtualBox SVGA"]},
+{"name": "ramfb", "aliases": ["QEMU ramfb"]},
+{"name": "NVIDIA GRID K1", "aliases": ["GRID K1"]}
+], "sources": [
+{"kind": "github", "ref": "qemu/qemu", "path": "hw/display", "why": "one file per emulated display device"},
+{"kind": "url", "ref": "https://pci-ids.ucw.cz/v2.2/pci.ids", "path": "", "why": "names Matrox G200 server variants, ASPEED and XGI devices"},
+{"kind": "url", "ref": "https://www.virtualbox.org/manual/ch03.html", "path": "", "why": "lists the VirtualBox graphics controllers"}
+]}
+]}
+stderr: usage: 7659 in, 6011 out

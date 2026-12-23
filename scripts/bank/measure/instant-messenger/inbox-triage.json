@@ -8,6 +8,24 @@
    "why": "IRC client for Amiga, not in scope"
   }
  ],
+ "BITNET Relay": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "BITNET Relay was a real-time chat network; historical IM."
+  }
+ ],
+ "BeeBEEP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "BeeBEEP is a real LAN peer-to-peer messenger."
+  }
+ ],
  "Bersirc": [
   {
    "outcome": "rejected",
@@ -26,6 +44,15 @@
    "why": "IRC client, not a messenger by itself; IRC clients are not in scope list"
   }
  ],
+ "Bloomberg Messaging": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Bloomberg Messaging is a real enterprise messenger."
+  }
+ ],
  "Boogie Chat": [
   {
    "outcome": "accepted",
@@ -33,6 +60,45 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "XMPP chat client listed on xmpp.org"
+  }
+ ],
+ "CB Simulator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "CB Simulator was CompuServe's real-time chat service."
+  }
+ ],
+ "Campfire": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "37signals Campfire is a group chat app, like Slack."
+  }
+ ],
+ "Code Shikara": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Code Shikara is malware spreading via IM, not a messenger."
+  }
+ ],
+ "DDP": [
+  {
+   "first_why": "DDP likely Datagram Delivery Protocol or unclear; not clearly a messenger.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Cannot identify which messenger or protocol DDP refers to."
   }
  ],
  "Dtella": [
@@ -68,6 +134,36 @@
    "why": "Encrypted messaging network and phones; messaging was its core use"
   }
  ],
+ "Escribitionist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Escribitionist was a real web-based chat/IM program."
+  }
+ ],
+ "Excite": [
+  {
+   "first_why": "Excite portal had Excite Messenger; name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Web portal name; its messenger was Excite PAL."
+  }
+ ],
+ "FaceTime": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "FaceTime is voice/video calling, out of scope."
+  }
+ ],
  "Ferdium": [
   {
    "first_why": "Ferdium aggregates messaging services; a client wrapper, not clearly a messenger itself",
@@ -88,6 +184,58 @@
    "verdict": "accept",
    "when": "2026-12-22 05:33 UTC",
    "why": "Multi-service messaging client (Franz fork); multi-network clients are in scope"
+  },
+  {
+   "first_why": "Ferdium aggregates messaging services; a client wrapper, not clearly a messenger itself",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Multi-service messaging client (Franz fork); multi-network clients are in scope"
+  }
+ ],
+ "Fire": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Fire is a real multi-protocol Mac IM client."
+  }
+ ],
+ "FirstClass": [
+  {
+   "first_why": "FirstClass is a groupware/BBS system with messaging; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Groupware/BBS system centred on email and conferencing, not primarily IM."
+  }
+ ],
+ "Flip": [
+  {
+   "first_why": "Flip is ambiguous; possibly a messenger, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Ambiguous name; no source identifies a messenger called Flip."
+  }
+ ],
+ "Flowdock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Flowdock is a team chat app."
   }
  ],
  "Fluux": [
@@ -110,6 +258,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:33 UTC",
    "why": "Fluux may be ProcessOne's ejabberd hosting (server) or its newer client"
+  },
+  {
+   "first_why": "Fluux is XMPP server/platform tooling; likely out of scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Fluux may be ProcessOne's ejabberd hosting (server) or its newer client"
   }
  ],
  "Fluxer": [
@@ -128,6 +286,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:42 UTC",
    "why": "IRC network, not a messenger service or client"
+  }
+ ],
+ "Fuze Box": [
+  {
+   "first_why": "Fuze Box is a conferencing/collaboration product; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Conferencing and collaboration product; conferencing is out of scope."
   }
  ],
  "GameSurge": [
@@ -166,6 +336,16 @@
    "why": "XMPP client listed on xmpp.org"
   }
  ],
+ "IBM Lotus Sametime": [
+  {
+   "of": "IBM Sametime",
+   "outcome": "aliased to IBM Sametime",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "IBM Lotus Sametime is the earlier name of Sametime."
+  }
+ ],
  "IMPP": [
   {
    "outcome": "accepted",
@@ -173,6 +353,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "Instant Messaging and Presence Protocol, an IM protocol family"
+  }
+ ],
+ "IP Messenger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "IP Messenger is a real LAN messenger."
   }
  ],
  "IRCnet": [
@@ -219,6 +408,15 @@
    "verdict": "reject",
    "when": "2026-12-22 05:33 UTC",
    "why": "KakaoGroup is a corporate conglomerate; its messenger is KakaoTalk, a separate answer."
+  }
+ ],
+ "LAN Messenger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "LAN Messenger is a real LAN chat client."
   }
  ],
  "LeafChat": [
@@ -269,6 +467,15 @@
    "why": "Microsoft's web chat service, real chat service"
   }
  ],
+ "Mail.Ru Agent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Mail.Ru Agent is a real IM client/service."
+  }
+ ],
  "Marco Polo": [
   {
    "outcome": "accepted",
@@ -276,6 +483,40 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "Video messaging app, real messenger service"
+  }
+ ],
+ "Microsoft Live Communications Server 2005": [
+  {
+   "of": "Microsoft Live Communications Server",
+   "outcome": "left: alias of 'Microsoft Live Communications Server', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "LCS 2005 is a version of Live Communications Server."
+  }
+ ],
+ "Microsoft Office Communications Server": [
+  {
+   "first_why": "Enterprise IM server product; scope excludes servers but includes Lync.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "IM server software; servers are out of scope."
+  }
+ ],
+ "Microsoft Office Live Communications Server": [
+  {
+   "first_why": "Enterprise IM server; scope excludes servers but includes Lync.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "IM server software; servers are out of scope."
   }
  ],
  "Migme": [
@@ -290,6 +531,18 @@
    "why": "Formerly mig33, a mobile chat and IM community"
   }
  ],
+ "Mobilecast": [
+  {
+   "first_why": "Mobilecast obscure; unclear if messenger.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Obscure name; the lookup points to Podcast, a namesake."
+  }
+ ],
  "MySMS": [
   {
    "first_why": "SMS sync service; SMS-based, borderline",
@@ -300,6 +553,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "Cross-platform texting app; SMS standards are out, not apps"
+  }
+ ],
+ "NateOn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "NateOn is a real Korean instant messenger."
+  }
+ ],
+ "NetMeeting": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "NetMeeting is conferencing software, out of scope as primarily voice/video."
   }
  ],
  "Nokia Mail and Nokia Chat": [
@@ -328,6 +599,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:33 UTC",
    "why": "TOC is a real AOL OSCAR-era IM protocol (Talk to OSCAR), listed in protocol comparisons."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "TOC is the AOL Instant Messenger text protocol; listed on protocol comparison."
+  }
+ ],
+ "Office Communications Server": [
+  {
+   "first_why": "Enterprise IM server product; scope excludes servers but includes Lync.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "IM server software; servers are out of scope."
   }
  ],
  "Omegle": [
@@ -337,6 +627,42 @@
    "verdict": "reject",
    "when": "2026-12-18 01:42 UTC",
    "why": "Random stranger chat website, not a messenger in the IM sense."
+  }
+ ],
+ "Oracle Beehive": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Oracle Beehive is a collaboration suite, not primarily a messenger."
+  }
+ ],
+ "Proteus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Proteus was a real multi-protocol Mac IM client, later Adium-related."
+  }
+ ],
+ "Quantum Link": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Quantum Link was an online service, not primarily messenger."
+  }
+ ],
+ "Reuters Messaging": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Reuters Messaging is a real financial-industry messenger."
   }
  ],
  "Romeo": [
@@ -369,6 +695,27 @@
    "why": "IRC network, not a messenger service or client"
   }
  ],
+ "SIP": [
+  {
+   "first_why": "SIP is a signalling protocol; SIMPLE messaging, borderline for scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "General VoIP signalling protocol; SIMPLE is the IM extension."
+  }
+ ],
+ "SMS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "SMS as a standard is explicitly out of scope."
+  }
+ ],
  "Serval Project": [
   {
    "first_why": "Mesh telephony project with messaging; borderline",
@@ -381,6 +728,15 @@
    "why": "Serval Mesh offers MeshMS text messaging; listed among IM protocols"
   }
  ],
+ "Session Initiation Protocol": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "SIP is a VoIP signaling protocol, not an IM protocol in scope; voice-focused."
+  }
+ ],
  "Siemens OpenScape": [
   {
    "first_why": "Enterprise unified communications; messenger status borderline",
@@ -391,6 +747,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "Enterprise UC with IM, like Lync, which the scope includes"
+  }
+ ],
+ "Signal Protocol": [
+  {
+   "first_why": "Encryption protocol used by messengers, not itself a messenger; owner should rule on protocols.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Encryption protocol used inside messengers, not a messaging service or protocol."
   }
  ],
  "Skype protocol": [
@@ -431,6 +799,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:33 UTC",
    "why": "Primarily a messaging app; listed in IM comparisons"
+  },
+  {
+   "first_why": "Primarily social/ephemeral messaging app; listed on IM comparison pages; scope borderline.",
+   "found_n": 8,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Messaging-first mobile app; Wikipedia categorizes it under Instant messaging."
   }
  ],
  "Snow": [
@@ -443,6 +821,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "Listed messenger on three IM comparison pages; the article is a namesake"
+  }
+ ],
+ "Steam Chat": [
+  {
+   "first_why": "Steam Chat is real messaging but part of a gaming platform.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Steam's built-in chat client (Steam Friends) used for real-time messaging."
   }
  ],
  "Stravaganza": [
@@ -466,6 +856,69 @@
    "why": "Symphony is a real secure workplace messaging platform for finance."
   }
  ],
+ "TERM-talk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "TERM-talk was PLATO's real-time chat; historical messenger."
+  }
+ ],
+ "Talker": [
+  {
+   "first_why": "Talker is a chat-server type, not clearly an IM; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Generic type of chat server, not a named messenger."
+  }
+ ],
+ "Tango Live": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Tango is a real messaging and video-calling app; name typeable, though 'Tango Live' is a variant."
+  }
+ ],
+ "Teamnote": [
+  {
+   "first_why": "TeamNote is obscure; unclear whether it is an IM or a team notes tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Business messaging app; Wikipedia categorizes it under Instant messaging."
+  }
+ ],
+ "Text messaging": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Text messaging is the generic SMS standard concept, out of scope."
+  }
+ ],
+ "The Palace": [
+  {
+   "first_why": "The Palace is a graphical chat environment; borderline IM versus virtual world.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "The Palace graphical chat program people chatted through; lookup is a TV namesake."
+  }
+ ],
  "Unmute": [
   {
    "first_why": "Mobile voice messaging app; voice-message chat borderline, obscure.",
@@ -485,6 +938,27 @@
    "verdict": "accept",
    "when": "2026-12-18 01:42 UTC",
    "why": "XMPP messenger listed on xmpp.org"
+  }
+ ],
+ "WOLF": [
+  {
+   "first_why": "WOLF (Palringo-rebranded chat app) is plausible, but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "WOLF, the rebranded Palringo group chat messaging service."
+  }
+ ],
+ "WinPopup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "WinPopup was a real LAN messaging utility."
   }
  ],
  "Yo": [
@@ -507,6 +981,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:33 UTC",
    "why": "Yo app: a messaging app people used to message each other"
+  },
+  {
+   "first_why": "Yo sent only 'Yo' messages; messaging app but minimal, ambiguous with disambiguation.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Yo app: a messaging app people used to message each other"
+  }
+ ],
+ "Zephyr Notification Service": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Zephyr is a real MIT instant messaging/notification system."
   }
  ],
  "Zipit Wireless Messenger": [
@@ -561,6 +1054,28 @@
    "why": "Web3 messaging protocol listed among IM protocols"
   }
  ],
+ "net send": [
+  {
+   "first_why": "net send is a command for Messenger service; borderline messenger.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Windows Messenger service LAN messaging, commonly called by its command name."
+  }
+ ],
+ "ntalk": [
+  {
+   "of": "talk",
+   "outcome": "aliased to talk",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "ntalk is the new version of the Unix talk protocol."
+  }
+ ],
  "rcirc": [
   {
    "outcome": "rejected",
@@ -577,6 +1092,27 @@
    "verdict": "accept",
    "when": "2026-12-22 05:33 UTC",
    "why": "Unix talk is a real early real-time text chat program/protocol, typeable as 'talk'."
+  }
+ ],
+ "write": [
+  {
+   "first_why": "Unix write is real user-to-user messaging command; name is generic.",
+   "found_n": 6,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "Unix write: real-time user-to-user terminal messaging command."
+  }
+ ],
+ "ytalk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:54 UTC",
+   "why": "ytalk is a real multi-user talk chat client."
   }
  ]
 }

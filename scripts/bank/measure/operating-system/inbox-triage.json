@@ -140,6 +140,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:16 UTC",
    "why": "No source; I cannot confirm a 4.3BSD-Alpha snapshot was ever named."
+  },
+  {
+   "first_why": "Pre-release snapshot of 4.3BSD; it may not count as its own name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "No source; I cannot confirm a 4.3BSD-Alpha snapshot was ever named."
   }
  ],
  "4BSD": [
@@ -283,6 +293,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:16 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:43 UTC",
+   "why": ""
   }
  ],
  "AOS Lite": [
@@ -363,6 +380,17 @@
    "verdict": "alias",
    "when": "2026-12-22 19:16 UTC",
    "why": "Later name of Atari Unix (Atari System V)."
+  },
+  {
+   "first_why": "Ambiguous short name; it's a later name of Atari Unix.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Atari Unix",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Later name of Atari Unix (Atari System V)."
   }
  ],
  "ATOS": [
@@ -418,6 +446,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
    "verdict": "alias",
    "when": "2026-12-22 19:16 UTC",
+   "why": "Later name of AVM/EF per the source."
+  },
+  {
+   "first_why": "Later name of AVM/EF; unclear if it counts as a separate answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AVM/EF",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:43 UTC",
    "why": "Later name of AVM/EF per the source."
   }
  ],
@@ -967,6 +1006,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:16 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:43 UTC",
+   "why": ""
   }
  ],
  "BRL Unix": [
@@ -1078,6 +1124,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:16 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:43 UTC",
+   "why": ""
   }
  ],
  "Baget RTOS": [
@@ -1152,6 +1205,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
    "verdict": "not asked",
    "when": "2026-12-22 19:16 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:43 UTC",
    "why": ""
   }
  ],
@@ -1528,6 +1588,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
    "verdict": "not asked",
    "when": "2026-12-22 19:16 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:43 UTC",
    "why": ""
   }
  ],
@@ -1931,6 +1998,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:16 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:43 UTC",
+   "why": ""
   }
  ],
  "Cougar": [
@@ -2131,6 +2205,18 @@
    "why": "Nixdorf DIPOS, historical operating system."
   }
  ],
+ "DIPS": [
+  {
+   "first_why": "DIPS appears in the OS family tree, but its identity is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Probably NTT's DIPS mainframe operating system; listed in Eylenburg's OS family tree."
+  }
+ ],
  "DISPAK": [
   {
    "outcome": "accepted",
@@ -2196,6 +2282,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
    "verdict": "not asked",
    "when": "2026-12-22 19:16 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:43 UTC",
    "why": ""
   }
  ],
@@ -2613,6 +2706,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:16 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:43 UTC",
+   "why": ""
   }
  ],
  "EIEX": [
@@ -2674,6 +2774,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
    "verdict": "alias",
    "when": "2026-12-22 19:16 UTC",
+   "why": "Later name of the CCI Unix TC/IX"
+  },
+  {
+   "first_why": "Later name of TC/IX; unclear if TC/IX is in the category.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "TC/IX",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:43 UTC",
    "why": "Later name of the CCI Unix TC/IX"
   }
  ],
@@ -2818,6 +2929,13 @@
    "verdict": "alias",
    "when": "2026-12-22 19:16 UTC",
    "why": "ErlangOnXen is the project; LING is its unikernel, same thing."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "ErlangOnXen (LING) is a real Erlang unikernel OS running on Xen; the name is valid, not the URL."
   }
  ],
  "Esix Unix": [
@@ -3014,6 +3132,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
    "verdict": "alias",
    "when": "2026-12-22 19:16 UTC",
+   "why": "Fiasco.OC kernel with its L4Re runtime; a variant of Fiasco"
+  },
+  {
+   "first_why": "Fiasco.OC with L4Re; may be a variant of Fiasco.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Fiasco",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:43 UTC",
    "why": "Fiasco.OC kernel with its L4Re runtime; a variant of Fiasco"
   }
  ],
@@ -3430,6 +3559,13 @@
    "verdict": "alias",
    "when": "2026-12-22 19:16 UTC",
    "why": "HermitCore is the earlier name of Hermit unikernel"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "HermitCore is a real unikernel operating system, also RustyHermit."
   }
  ],
  "Hitachi OSF/1-MJ": [
@@ -3592,6 +3728,16 @@
    "verdict": "accept",
    "when": "2026-12-22 19:16 UTC",
    "why": "IBM time-sharing mainframe operating system (RAX)"
+  },
+  {
+   "first_why": "IBM Remote Access Computing is a time-sharing service, unclear OS",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "IBM time-sharing mainframe operating system (RAX)"
   }
  ],
  "IBM System/3 DMS": [
@@ -3633,6 +3779,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:16 UTC",
+   "why": "Cannot confirm a System/3 DMS operating system; SCP was the System/3 OS"
+  },
+  {
+   "first_why": "IBM System/3 DMS: obscure disk management system; unclear if standalone OS",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:43 UTC",
    "why": "Cannot confirm a System/3 DMS operating system; SCP was the System/3 OS"
   }
  ],
@@ -4097,6 +4253,16 @@
    "verdict": "accept",
    "when": "2026-12-22 19:16 UTC",
    "why": "Single-system-image cluster operating system"
+  },
+  {
+   "first_why": "Kerrighed is a Linux-based single-system-image clustering OS; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Single-system-image cluster operating system"
   }
  ],
  "KiddieOS": [
@@ -4507,6 +4673,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
    "verdict": "not asked",
    "when": "2026-12-22 19:16 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of TempleOS (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:43 UTC",
    "why": ""
   }
  ],
@@ -5632,6 +5805,17 @@
    "verdict": "alias",
    "when": "2026-12-22 19:16 UTC",
    "why": "Source says it is a later name of XDOS."
+  },
+  {
+   "first_why": "Later name of XDOS; unclear if XDOS is in category.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "XDOS",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Source says it is a later name of XDOS."
   }
  ],
  "NanOS": [
@@ -5803,6 +5987,17 @@
    "verdict": "alias",
    "when": "2026-12-22 19:16 UTC",
    "why": "Source lists it as a later name of WPS."
+  },
+  {
+   "first_why": "Later name of WPS; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "WPS",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Source lists it as a later name of WPS."
   }
  ],
  "OKL4": [
@@ -5833,6 +6028,16 @@
    "verdict": "accept",
    "when": "2026-12-22 19:16 UTC",
    "why": "OP-TEE is a real trusted execution environment OS"
+  },
+  {
+   "first_why": "OP-TEE is a trusted execution environment OS for TrustZone; borderline firmware/secure OS.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Open-source trusted OS for the Arm TrustZone secure world; a complete OS."
   }
  ],
  "OPUS5": [
@@ -5934,6 +6139,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
    "verdict": "alias",
    "when": "2026-12-22 19:16 UTC",
+   "why": "Source lists it as a later name of PS/8."
+  },
+  {
+   "first_why": "Later name of PS/8; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PS/8",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:43 UTC",
    "why": "Source lists it as a later name of PS/8."
   }
  ],
@@ -6370,6 +6586,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:16 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of Haiku (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:43 UTC",
+   "why": ""
   }
  ],
  "OpenCatamount": [
@@ -6532,6 +6755,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:16 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:43 UTC",
+   "why": ""
   }
  ],
  "PC-BLIS": [
@@ -6623,6 +6853,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
    "verdict": "not asked",
    "when": "2026-12-22 19:16 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:43 UTC",
    "why": ""
   }
  ],
@@ -7205,6 +7442,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:16 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:43 UTC",
+   "why": ""
   }
  ],
  "RC 4000 Monitor System": [
@@ -7297,6 +7541,17 @@
    "verdict": "alias",
    "when": "2026-12-22 19:16 UTC",
    "why": "This combined line names RISC OS 5, maintained by RISC OS Open."
+  },
+  {
+   "first_why": "Combined name; RISC OS 5 and RISC OS Open merged",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RISC OS 5",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "This combined line names RISC OS 5, maintained by RISC OS Open."
   }
  ],
  "RISC OS 6": [
@@ -7338,6 +7593,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:16 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:43 UTC",
+   "why": ""
   }
  ],
  "RSX-11D": [
@@ -7365,6 +7627,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:42 UTC",
    "why": "RSX-11M-PLUS is a real DEC OS"
+  }
+ ],
+ "RSX-11S": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "RSX-11S is a real DEC operating system variant of RSX-11."
   }
  ],
  "RSX-15": [
@@ -7849,6 +8120,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
    "verdict": "alias",
    "when": "2026-12-22 19:16 UTC",
+   "why": "SEPP is the program product name of IBM VM/SE"
+  },
+  {
+   "first_why": "SEPP is an IBM VM/SE variant; unclear whether it counts separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VM/SE",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:43 UTC",
    "why": "SEPP is the program product name of IBM VM/SE"
   }
  ],
@@ -8853,6 +9135,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:16 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of TempleOS (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:43 UTC",
+   "why": ""
   }
  ],
  "TomOS": [
@@ -9156,6 +9445,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
    "verdict": "not asked",
    "when": "2026-12-22 19:16 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:43 UTC",
    "why": ""
   }
  ],
@@ -9768,6 +10064,17 @@
    "verdict": "alias",
    "when": "2026-12-22 19:16 UTC",
    "why": "Workbench 2 is AmigaOS 2.x"
+  },
+  {
+   "first_why": "Amiga Workbench version; ambiguous as an OS.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AmigaOS 2",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Workbench 2 is AmigaOS 2.x"
   }
  ],
  "Workbench 3": [
@@ -9802,6 +10109,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): OP-TEE (OP-TEE is a trusted execution environment OS for Arm TrustZone, closer to secure-world firmware/TEE than a general OS. Only a memory suggestion, no source; unsure it counts, so rejected.)",
    "verdict": "alias",
    "when": "2026-12-22 19:16 UTC",
+   "why": "Workbench 3 is AmigaOS 3.x"
+  },
+  {
+   "first_why": "Amiga Workbench version; ambiguous as an OS.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AmigaOS 3",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:43 UTC",
    "why": "Workbench 3 is AmigaOS 3.x"
   }
  ],
@@ -10048,6 +10366,13 @@
    "verdict": "alias",
    "when": "2026-12-22 19:16 UTC",
    "why": "ZeppOS is the rename of Amazfit OS; same system"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "ZeppOS is Huawei/Zepp's real wearable OS; Amazfit OS is its alias."
   }
  ],
  "Zeus": [

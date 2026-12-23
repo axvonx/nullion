@@ -11,3 +11,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Open Build Service (suggested: heisenbug) — Hosted package-build service, like CI services; out of scope
 - Incredibuild (suggested: race) — Distributed compile accelerator like distcc; doesn't drive builds from descriptions
+
+## 2026-12-23
+
+- west (suggested: heisenbug) — Zephyr meta-tool for repo management; build command just wraps CMake/Ninja.

@@ -220,3 +220,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/bootloader.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:00 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.))
+
+- Accepted into their suggested tiers as (auto), no source names them (51): 9boot, 9load, ABL, APB, Air-Boot, Amiboot, BOOTBOOT, BootIt Next Generation, BootMii, CBoot, Caterina, Chimera, CoLo, EFIDroid, EMILE, Easyboot, Enoch, FSBL, HBOOT, Hekate, Hyper, Katapult, LLB, Lanzaboote, Micronucleus, MINIX boot monitor, OS2LDR, OpenBLT, Optiboot, PMON, Pure64, S-Boot, Simpleboot, Sprout, TILO, tboot, TinyUF2, TomatBoot, USBaspLoader, VMB, XBL, XPC Bootloader, XeLL, fusée, haiku_loader, hpux.efi, iBEC, iBSS, kboot, lk2nd, nvtboot.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/bootloader.md: 4.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

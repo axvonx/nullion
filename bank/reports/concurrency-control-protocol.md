@@ -193,3 +193,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/concurrency-control-protocol.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 23:01 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.))
+
+- Accepted into their suggested tiers as (auto), no source names them (32): ARIES/IM, 2PL-HP, Backward-oriented optimistic concurrency control, Bamboo, Caracal, Clock-SI, Detock, DrTM, Forward-oriented optimistic concurrency control, Granola, IC3, InvalSTM, JVSTM, Janus, MDCC, Multiversion optimistic concurrency control, OLFIT, OPT-WAIT, PWV, Percolator, Plor, Precisely Serializable Snapshot Isolation, Primary copy locking, Rococo, RSTM, Read/write priority ceiling protocol, SLOG, Speculative concurrency control, TAPIR, Very Lightweight Locking, WAIT-50, Escrow locking.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/concurrency-control-protocol.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

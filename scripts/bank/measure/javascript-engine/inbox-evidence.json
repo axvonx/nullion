@@ -15,12 +15,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Brimstone": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Continuum": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DMDScript": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Digital Mars DMDScript",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DynJS": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "ESMeta": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Echo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+   "text": "Echo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Ejscript": [
@@ -39,12 +79,28 @@
    "when": "2026-12-06"
   }
  ],
+ "FESI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Free EcmaScript Interpreter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Flathead": [
   {
    "source": "https://github.com/linusg/ecmascript-wiki",
    "text": "https://github.com/ndreynolds/flathead",
    "via": "authority-finds.py (javascript-engine.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Hermes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Higgs": [
@@ -55,12 +111,50 @@
    "when": "2026-12-07"
   }
  ],
+ "Hop.js": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Hopc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "InScript": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called iCab InScript",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IronJS": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "JE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JE Perl, JavaScript::Engine JE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JSRef": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JSCert JSRef",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Jinter": [
@@ -95,6 +189,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Microvium": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PerryTS": [
   {
    "source": "https://gist.github.com/guest271314/bd292fc33e1b30dede0643a283fadc6a",
@@ -103,12 +205,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Photon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Photon JS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Porffor": [
   {
    "source": "https://gist.github.com/guest271314/bd292fc33e1b30dede0643a283fadc6a",
    "text": "porffor",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PrimJS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Lynx PrimJS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "QuickJS": [
@@ -127,12 +245,52 @@
    "when": "2026-12-07"
   }
  ],
+ "SEE": [
+  {
+   "source": "github:ivankra/javascript-zoo README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_ECMAScript_engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Presto_(browser_engine)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Simple ECMAScript Engine, libsee",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sable": [
   {
    "source": "https://gist.github.com/guest271314/bd292fc33e1b30dede0643a283fadc6a",
    "text": "Sable",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "SableJS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sable.js",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ScriptC": [
@@ -151,6 +309,36 @@
    "when": "2026-12-21"
   }
  ],
+ "Sobek": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Grafana Sobek",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sval": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tachyon": [
+  {
+   "source": "wiki:Tachyon (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tachyon JS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "YantraJS": [
   {
    "source": "model memory",
@@ -165,6 +353,28 @@
    "text": "https://github.com/Sharktheone/yavashark",
    "via": "authority-finds.py (javascript-engine.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "es6draft": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ES6 Draft",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "eval5": [
+  {
+   "source": "url:https://github.com/topics/javascript-interpreter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "iv": [

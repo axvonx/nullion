@@ -1,0 +1,20 @@
+--- opus call, 30s, exit 0, prompt 9796 chars, stdout 8767 chars
+ "aliases": ["Google Alioth"]}],
+"sources": [
+{"kind": "url", "ref": "https://api.github.com/search/repositories?q=topic:kvm&sort=stars&per_page=100", "path": "", "why": "KVM-based VMM projects"},
+{"kind": "url", "ref": "https://api.github.com/search/repositories?q=topic:microvm&per_page=100", "path": "", "why": "microVM monitors"},
+{"kind": "github", "ref": "kata-containers/kata-containers", "path": "docs/hypervisors.md", "why": "lists supported VMMs"}]},
+{"kind": "enterprise and national-vendor virtualization platforms", "why": "They are sold as appliances or whole installable platforms, often by regional vendors, rather than as packages.", "answers": [
+{"name": "Nutanix AHV", "aliases": ["AHV", "Acropolis Hypervisor"]},
+{"name": "XenServer", "aliases": ["Citrix Hypervisor", "Citrix XenServer"]},
+{"name": "XCP-ng", "aliases": ["XCP", "Xen Cloud Platform"]},
+{"name": "Oracle VM Server", "aliases": ["Oracle VM", "OVM"]},
+{"name": "Huawei FusionCompute", "aliases": ["FusionCompute", "FusionSphere"]},
+{"name": "Proxmox VE", "aliases": ["Proxmox", "Proxmox Virtual Environment"]},
+{"name": "H3C CAS", "aliases": ["H3C CVK"]},
+{"name": "Sangfor aSV", "aliases": ["aSV"]}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software", "path": "", "why": "covers enterprise platforms"},
+{"kind": "url", "ref": "https://docs.cloudstack.apache.org/en/latest/releasenotes/compat.html", "path": "", "why": "supported hypervisor list"}]}
+]}
+stderr: usage: 7172 in, 4219 out

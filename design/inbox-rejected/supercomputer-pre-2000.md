@@ -43,3 +43,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - C.mmp (suggested: race) — PDP-11 multiprocessor built for OS research, not called a supercomputer
+
+## 2026-12-23
+
+- NEC SX-5 (suggested: race) — NEC SX-5 first delivered 1998? Actually SX-5 shipped 1998; but unsure of listing; accept as vector supercomputer
+- Alliant FX/2800 (suggested: race) — Minisupercomputer class, not called a supercomputer by experts
+- Alliant FX/8 (suggested: race) — Minisupercomputer, a scaled-down class outside supercomputer scope
+- Convex C1 (suggested: race) — Convex's original minisupercomputer, not a supercomputer
+- Convex C2 (suggested: race) — Minisupercomputer line, not called a supercomputer
+- Multiflow TRACE (suggested: race) — VLIW minisupercomputer, outside supercomputer scope
+- SCS-40 (suggested: heisenbug) — Cray-compatible minisupercomputer, not a supercomputer

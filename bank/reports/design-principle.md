@@ -259,3 +259,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/design-principle.md: 3.
 - Left for you in the Inbox: 3 (2 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 03:40 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (24): AHA programming, Amplification principle, Fate-sharing, Locality of behaviour, Make illegal states unrepresentable, Parse, don't validate, Privacy by default, Recognition rather than recall, Rule of Extensibility, Rule of Generation, Rule of Transparency, Secure by default, Simplicity principle, Single choice principle, Visibility of system status, Zero trust, Doherty Threshold, Fitts's Law, Kernighan's Law, Law of Common Region, Lehman's laws of software evolution, Mooers's law, Paradox of the Active User, Separation of Privilege.
+- Folded into an existing answer as an alias (1): Tesler's Law of Conservation of Complexity -> Tesler's law.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/design-principle.md: 18.
+- Left for you in the Inbox: 4 (2 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

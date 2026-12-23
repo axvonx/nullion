@@ -1,0 +1,22 @@
+--- opus call, 57s, exit 0, prompt 9861 chars, stdout 9459 chars
+
+{"kind": "url", "ref": "https://cran.r-project.org/web/views/Cluster.html", "path": "", "why": "task view with fuzzy clustering packages"}
+]},
+{"kind": "Accelerated and named k-means variants", "why": "The sources name k-means as one entry, while its published speedups and extensions appear as solver options or only in papers and other toolkits.", "answers": [
+{"name": "Elkan's algorithm", "aliases": ["Elkan k-means", "Elkan"]},
+{"name": "Hamerly's algorithm", "aliases": ["Hamerly k-means", "Hamerly"]},
+{"name": "Yinyang k-means", "aliases": ["Yin-Yang k-means"]},
+{"name": "Hartigan-Wong", "aliases": ["Hartigan-Wong algorithm", "Hartigan-Wong k-means"]},
+{"name": "X-means", "aliases": ["xmeans"]},
+{"name": "G-means", "aliases": ["Gaussian-means", "gmeans"]},
+{"name": "Spherical k-means", "aliases": ["skmeans"]},
+{"name": "Kernel k-means", "aliases": ["kernel kmeans"]},
+{"name": "ISODATA", "aliases": ["Iterative Self-Organizing Data Analysis Technique"]},
+{"name": "k-means||", "aliases": ["scalable k-means++", "k-means parallel"]}
+], "sources": [
+{"kind": "github", "ref": "elki-project/elki", "path": "elki-clustering/src/main/java/elki/clustering/kmeans", "why": "one class per k-means variant"},
+{"kind": "github", "ref": "annoviko/pyclustering", "path": "pyclustering/cluster", "why": "one module per algorithm, including x-means and g-means"},
+{"kind": "github", "ref": "mlpack/mlpack", "path": "src/mlpack/methods/kmeans", "why": "Elkan, Hamerly and other Lloyd variants"}
+]}
+]}
+stderr: usage: 7084 in, 4378 out

@@ -113,3 +113,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - KSS (suggested: heisenbug) — Family label (Kachisa-Schaefer-Scott), not a specific named curve.
 - MNT (suggested: leak) — Family label (Miyaji-Nakabayashi-Takano), not a specific curve; MNT4-753 is.
 - NUMS (suggested: race) — Category of curves (NUMS) on catalogues, not a specific curve name.
+
+## 2026-12-23
+
+- decaf448 (suggested: race) — Prime-order group encoding over Curve448 (RFC 9496), not a separate curve
+- Ed25519 (suggested: npe) — Ed25519 is a signature scheme; the curve is Curve25519 (or edwards25519).
+- ristretto255 (suggested: race) — ristretto255 is a prime-order group abstraction over Curve25519, not a curve itself.

@@ -38,3 +38,59 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - FCoE (suggested: leak) — Network storage protocol over Ethernet, not a bus or peripheral interface
+
+## 2026-12-23
+
+- Avatar Systems (suggested: heisenbug) — A company, not a bus or interface standard.
+- BACnet (suggested: race) — Building automation protocol, not a computer bus.
+- BSAP (suggested: heisenbug) — Industrial automation protocol.
+- BatiBUS (suggested: heisenbug) — Building automation bus, not a computer bus.
+- CANopen (suggested: heisenbug) — Industrial automation protocol layered on CAN.
+- CCD+SUB (suggested: heisenbug) — Not a bus or peripheral interface standard.
+- Disc Description Protocol (suggested: heisenbug) — Disc mastering data format, not an interface.
+- DDR | Double data rate (suggested: npe) — Signalling technique, not a bus or interface standard
+- DyNet (suggested: heisenbug) — Lighting control protocol.
+- EHS (suggested: heisenbug) — Home automation protocol.
+- EIB (suggested: leak) — Building automation bus.
+- EtherNet/IP (suggested: race) — Industrial Ethernet protocol.
+- Ethernet Global Data (suggested: heisenbug) — Industrial automation protocol.
+- Ethernet Powerlink (suggested: heisenbug) — Industrial Ethernet protocol.
+- European Home Systems Protocol (suggested: race) — Home automation protocol.
+- European Installation Bus (suggested: race) — Building automation bus.
+- FINS (suggested: heisenbug) — PLC automation protocol.
+- FIP (suggested: heisenbug) — Fieldbus automation protocol.
+- FMS (suggested: heisenbug) — Fieldbus automation protocol.
+- FVD (suggested: heisenbug) — Virtual disk image format.
+- Factory Instrumentation Protocol (suggested: heisenbug) — Fieldbus automation protocol.
+- GS Magicstor (suggested: heisenbug) — A disk product, not a standard.
+- H1 (suggested: heisenbug) — Fieldbus automation protocol.
+- HART Protocol (suggested: race) — Industrial instrumentation protocol.
+- HSE (suggested: heisenbug) — Industrial Ethernet protocol.
+- HostLink (suggested: heisenbug) — PLC communication protocol.
+- HostLink Protocol (suggested: heisenbug) — PLC communication protocol.
+- IMG (suggested: heisenbug) — Disk image format.
+- ISZ (suggested: heisenbug) — Disk image format.
+- Kalok (suggested: heisenbug) — A disk drive maker, not a standard.
+- Kennedy (suggested: heisenbug) — A disk drive maker, not a standard.
+- LocalTalk (suggested: leak) — Apple network protocol, not a bus or peripheral interface.
+- LonTalk (suggested: heisenbug) — Building automation network protocol.
+- LonWorks (suggested: race) — Building automation network protocol, not a computer bus or peripheral interface.
+- MADI (suggested: heisenbug) — Pro audio link protocol, not a computer bus
+- MTConnect (suggested: heisenbug) — Manufacturing data protocol, not a bus or peripheral interface.
+- McASP (suggested: race) — A TI audio serial port peripheral, not a named standard.
+- MelsecNet (suggested: heisenbug) — Mitsubishi PLC network, industrial automation.
+- Modbus Plus (suggested: race) — Industrial automation network protocol.
+- Multi-Point Interface (suggested: race) — Siemens PLC interface, industrial automation.
+- NDIF (suggested: heisenbug) — Apple disk image format, not an interface.
+- Optomux (suggested: heisenbug) — Industrial I/O protocol, automation.
+- PROFINET (suggested: race) — Industrial Ethernet automation protocol.
+- RAPIEnet (suggested: heisenbug) — Industrial Ethernet automation protocol.
+- SDI (suggested: race) — Video signal interface or ambiguous acronym, not a computer bus.
+- SERCOS III (suggested: heisenbug) — Motion-control industrial Ethernet protocol.
+- SINEC H1 (suggested: heisenbug) — Siemens industrial Ethernet protocol.
+- SynqNet (suggested: heisenbug) — Motion-control network, industrial automation.
+- Twistor (suggested: heisenbug) — Magnetic memory technology, not an interface.
+- UIF (suggested: heisenbug) — Disambiguation page; no clear interface standard.
+- UPB (suggested: heisenbug) — Powerline home automation protocol.
+- VAN (suggested: race) — Vehicle automotive network, ambiguous name.
+- VSCP (suggested: heisenbug) — Home automation control protocol.

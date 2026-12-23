@@ -1,10 +1,54 @@
 {
+ "AcceptXMR": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "acceptxmr-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Borsh": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Druid": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dynoxide": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "dynoxide-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fyrox": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called rg3d",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Glommio": [
@@ -15,12 +59,162 @@
    "when": "2026-12-21"
   }
  ],
+ "Gotham": [
+  {
+   "source": "github:flosse/rust-web-framework-comparison README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "gotham",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Iced": [
+  {
+   "source": "github:flosse/rust-web-framework-comparison README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "Iced",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Iron": [
+  {
+   "source": "github:flosse/rust-web-framework-comparison README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:rustsec/advisory-db crates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "iron",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "iron",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kobold": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "Kobold",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Legion": [
+  {
+   "source": "wiki:Legion (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Leptos": [
+  {
+   "source": "github:flosse/rust-web-framework-comparison README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "Leptos",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Monoio": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "MoonZoon": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "MoonZoon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ohkami": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "Ohkami",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OrbTK": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "orbtk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Poem": [
@@ -39,12 +233,202 @@
    "when": "2026-12-07"
   }
  ],
+ "PyO3": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pyo3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quinn": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "quinn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SeaORM": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sea_orm, seaorm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Seed": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "Seed",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Silkenweb": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "Silkenweb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Slint": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called sixtyfps",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SurrealDB": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "surrealdb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sycamore": [
+  {
+   "source": "github:flosse/rust-web-framework-comparison README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "Sycamore",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tauri": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tauri",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tera": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "tera",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Thruster": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "Thruster",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tiberius": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tiberius",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Tide": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "UIBeam": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "UIBeam",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Viz": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "Viz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vizia": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "Vizia",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Xilem Web": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "Xilem Web",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yew": [
+  {
+   "source": "github:flosse/rust-web-framework-comparison README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "yew",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "a0": [
@@ -127,12 +511,84 @@
    "when": "2026-12-07"
   }
  ],
+ "abi_stable": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "abi_stable",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "abomonation": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "abomonation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "abox": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "abox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ac": [
   {
    "source": "https://github.com/rust-lang/crates.io-index",
    "text": "ac",
    "via": "authority-finds.py (rust-crate.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "acc_reader": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "acc_reader",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "accessor": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "accessor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "actix-codec": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "actix-codec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "actix-service": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "actix-service",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "actix-utils": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "actix-utils",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "actix-ws": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "actix-ws",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ad": [
@@ -143,12 +599,52 @@
    "when": "2026-12-07"
   }
  ],
+ "adler": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "adler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "adtensor": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "adtensor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ae": [
   {
    "source": "https://github.com/rust-lang/crates.io-index",
    "text": "ae",
    "via": "authority-finds.py (rust-crate.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "aes-ctr": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "aes-ctr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "aes-soft": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "aes-soft",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "aesni": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "aesni",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "af": [
@@ -165,6 +661,14 @@
    "text": "ag",
    "via": "authority-finds.py (rust-crate.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "age": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "age",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ah": [
@@ -207,12 +711,118 @@
    "when": "2026-12-07"
   }
  ],
+ "alg_ds": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "alg_ds",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "algorithmica": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "algorithmica",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "aligned_box": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "aligned_box",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "aliyun-oss-client": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "aliyun-oss-client",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "alloc-cortex-m": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "alloc-cortex-m",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "alloy": [
+  {
+   "source": "github:alloy-rs/alloy crates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "alloy-dyn-abi": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "alloy-dyn-abi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "alloy-json-abi": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "alloy-json-abi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "alloy-primitives": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "alpm-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "alpm-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "am": [
   {
    "source": "https://github.com/rust-lang/crates.io-index",
    "text": "am",
    "via": "authority-finds.py (rust-crate.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "amethyst": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "an": [
@@ -223,6 +833,68 @@
    "when": "2026-12-07"
   }
  ],
+ "anchor-lang": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called anchor, anchor_lang",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "anchor-lang",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "anon-vec": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "anon-vec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ansi_term": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ansi_term",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "anstream": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "anstream",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ant-releases": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ant-releases",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "anymap": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "anymap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "anymap2": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "anymap2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ao": [
   {
    "source": "https://github.com/rust-lang/crates.io-index",
@@ -231,12 +903,52 @@
    "when": "2026-12-07"
   }
  ],
+ "aovec": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "aovec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ap": [
   {
    "source": "https://github.com/rust-lang/crates.io-index",
    "text": "ap",
    "via": "authority-finds.py (rust-crate.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "apimock": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "apimock",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "apimock-server": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "apimock-server",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "append-only-vec": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "append-only-vec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "appendix": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "appendix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "aq": [
@@ -255,6 +967,542 @@
    "when": "2026-12-07"
   }
  ],
+ "arenavec": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "arenavec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ark-crypto-primitives": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ark-crypto-primitives",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ark-r1cs-std": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ark-r1cs-std",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arone": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "arone",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arr": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "arr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "array-init-cursor": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "array-init-cursor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "array-macro": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "array-macro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "array-queue": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "array-queue",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "array-tools": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "array-tools",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arrayfire": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "arrayfire",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arrayref": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "arrayref",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arrow": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "arrow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arrow-data": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "arrow-data",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "arrow2": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "arrow2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ascii": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ascii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ash": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ash",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "asn1_der": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "asn1_der",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "astral-tl": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "astral-tl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "astral-tokio-tar": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "astral-tokio-tar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "async-coap": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "async-coap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "async-graphql": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "async-graphql",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "async-h1": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "async-h1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "async-nats": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "async-nats",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "async-stripe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called async_stripe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "atk": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "atk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "atk-sys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "atk-sys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "atom": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "atom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "atomic-option": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "atomic-option",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "atty": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "atty",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "audiopus_sys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "audiopus_sys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "auto_vec": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "auto_vec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "autorand": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "autorand",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "av-data": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "av-data",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "awc": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "awc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "aws-config": [
+  {
+   "source": "github:awslabs/aws-sdk-rust sdk",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called aws_config",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "aws-lc-fips-sys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "aws-lc-fips-sys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "aws-sdk-dynamodb": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "aws-sdk-lambda": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "aws-sdk-s3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called aws_sdk_s3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "aws-sigv4": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "aws-sigv4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "aws-smithy-json": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "aws-smithy-json",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "aws_lambda_events": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called aws-lambda-events",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "axum-core": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "axum-core",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "azure_core": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "azure_core",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "azure_security_keyvault_certificates": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "azure_security_keyvault_certificates",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "azure_security_keyvault_keys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "azure_security_keyvault_keys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "azure_security_keyvault_secrets": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "azure_security_keyvault_secrets",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "azure_storage_blobs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "backoff": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "backoff",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "badge": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "badge",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bam": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bam",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bare-metal": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bare-metal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "basek": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "basek",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "basic-toml": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "basic-toml",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "basic_dsp_matrix": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "basic_dsp_matrix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bat": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bcc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bcc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bcder": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bcder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bcrypt": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bcrypt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "beef": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "beef",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "below": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "below",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "better-macro": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "better-macro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bevy_ecs": [
+  {
+   "source": "github:bevyengine/bevy crates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "bevy_render": [
+  {
+   "source": "github:bevyengine/bevy crates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "bh": [
   {
    "source": "https://github.com/rust-lang/crates.io-index",
@@ -269,6 +1517,82 @@
    "text": "bi",
    "via": "authority-finds.py (rust-crate.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "bigint": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bigint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "binary_vec_io": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "binary_vec_io",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "binjs_io": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "binjs_io",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bip322": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bip322",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bitchomp": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bitchomp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bitcoin": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Bitcoin protocol",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rust-bitcoin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "bite": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bitmaps": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bitmaps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "bj": [
@@ -295,6 +1619,30 @@
    "when": "2026-12-07"
   }
  ],
+ "block-cipher": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "block-cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "block-cipher-trait": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "block-cipher-trait",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "blurhash": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "blurhash",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "bm": [
   {
    "source": "https://github.com/rust-lang/crates.io-index",
@@ -317,6 +1665,30 @@
    "text": "bo",
    "via": "authority-finds.py (rust-crate.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "boa_engine": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "boa_engine",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "boxfnonce": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "boxfnonce",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "boxlite": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "boxlite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "bp": [
@@ -343,12 +1715,60 @@
    "when": "2026-12-07"
   }
  ],
+ "bra": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bra",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "branca": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "branca",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bronzedb-protocol": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bronzedb-protocol",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "brotli-sys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "brotli-sys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "bs": [
   {
    "source": "https://github.com/rust-lang/crates.io-index",
    "text": "bs",
    "via": "authority-finds.py (rust-crate.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "bsr58": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bsr58",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bsv-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bsv-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "bt": [
@@ -365,6 +1785,76 @@
    "text": "bu",
    "via": "authority-finds.py (rust-crate.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "buf_redux": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "buf_redux",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "buffered-reader": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "buffered-reader",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "buffoon": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "buffoon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "build_dep": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "build_dep",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bun_collections": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bun_collections",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bunch": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bunch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "burn": [
+  {
+   "source": "github:tracel-ai/burn crates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "buttplug": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "buttplug",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "bv": [
@@ -399,12 +1889,28 @@
    "when": "2026-12-07"
   }
  ],
+ "byte_struct": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "byte_struct",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "bz": [
   {
    "source": "https://github.com/rust-lang/crates.io-index",
    "text": "bz",
    "via": "authority-finds.py (rust-crate.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "bzip2": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "bzip2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "c0": [
@@ -447,12 +1953,330 @@
    "when": "2026-12-07"
   }
  ],
+ "cache": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cache",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "caja": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "caja",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "candid": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "candid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "candle-core": [
+  {
+   "source": "github:huggingface/candle",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called candle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cap-async-std": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cap-async-std",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cap-primitives": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cap-primitives",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cargonaouts": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "cargonaouts",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cassandra": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cassandra",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cassandra-cpp": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cassandra-cpp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cbox": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cbox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cdr": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cdr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cdshealpix": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cdshealpix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cell-project": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cell-project",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cgc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cgc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cggmp21": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cggmp21",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cggmp21-keygen": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cggmp21-keygen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cggmp24": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cggmp24",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "chan": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "chan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "chart": [
   {
    "source": "https://github.com/dtolnay/db-dump",
    "text": "chart",
    "via": "authority-finds.py (rust-crate.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "chrono-english": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "chrono-english",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "chrono-tz-build": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "chrono-tz-build",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "chrono_anchor": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "chrono_anchor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "chttp": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "chttp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "chunky": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "chunky",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "circular-buffer": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "circular-buffer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "civet": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "civet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ckb": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ckb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "claim": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "claim",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "claxon": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "claxon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "clear_on_drop": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "clear_on_drop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "clipboard": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "clipboard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "clob-sdk": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "clob-sdk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cmov": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cmov",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cocoa": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cocoon": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cocoon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "codeq": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "codeq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "columnar": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "columnar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "compact_arena": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "compact_arena",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "compress-tools": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "compress-tools",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "compu-brotli-sys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "compu-brotli-sys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "concat": [
@@ -463,11 +2287,373 @@
    "when": "2026-12-07"
   }
  ],
+ "concread": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "concread",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "conduit": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "conduit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "conduit-hyper": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "conduit-hyper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "connectrpc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "connectrpc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "conquer-once": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "conquer-once",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "conqueue": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "conqueue",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "conrod": [
+  {
+   "source": "github:rustsec/advisory-db crates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called conrod_core",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "conrod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "conrod_core": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "conrod_core",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "const-cstr": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "const-cstr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "containers": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "containers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "convec": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "convec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cookie": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cookie",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "core2": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "core2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "coreos-installer": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "coreos-installer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "cortex-m": [
   {
    "source": "model memory",
    "under": "a simulated player's guess, called a bank gap: A real crates.io package (embedded Cortex-M support crate); scope includes any crate on crates.io, so the bank is just missing it.",
    "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
+ "cortex-m-rt": [
+  {
+   "source": "github:rust-embedded/awesome-embedded-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called cortex_m_rt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cortex-m-rt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cortex-m-rtic": [
+  {
+   "source": "github:rust-embedded/awesome-embedded-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called rtic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cosmian_kyber": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cosmian_kyber",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cosmwasm": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cosmwasm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cosmwasm-std": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cosmwasm-std",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cosmwasm-vm": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cosmwasm-vm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cot": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "cot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cpuid-bool": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cpuid-bool",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cpython": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cpython",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cranelift-codegen": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cranelift-codegen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "crate-seal": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "crate-seal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "crayon": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "crayon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "crust": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "crust",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "crypto-hash": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "crypto-hash",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "crypto2": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "crypto2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cryptoki": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cryptoki",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "csv-sniffer": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "csv-sniffer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ctutils": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ctutils",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "custom_derive": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "custom_derive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cve-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cve-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cw0": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cw0",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "cyfs-base": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "cyfs-base",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "daemonize": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "daemonize",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dahl-salso": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "dahl-salso",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "datadog-opentelemetry": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "datadog-opentelemetry",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "datafusion": [
+  {
+   "source": "github:vaaaaanquish/Awesome-Rust-MachineLearning README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called apache datafusion",
+   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -479,11 +2665,463 @@
    "when": "2026-12-07"
   }
  ],
+ "dbn": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "dbn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dces": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "dces",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dcrypt-algorithms": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "dcrypt-algorithms",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dcrypt-api": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "dcrypt-api",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dcrypt-sign": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "dcrypt-sign",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dcrypt-symmetric": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "dcrypt-symmetric",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "decompress": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "decompress",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "defmt": [
+  {
+   "source": "github:rust-embedded/awesome-embedded-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "deno": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "deno",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "derive-com-impl": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "derive-com-impl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "diesel-async": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "diesel-async",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "difference": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "difference",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dioxus": [
+  {
+   "source": "github:DioxusLabs/dioxus packages",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:flosse/rust-web-framework-comparison README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "Dioxus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "direct_ring_buffer": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "direct_ring_buffer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "disrustor": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "disrustor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dlopen_derive": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "dlopen_derive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dodrio": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "dodrio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "domain": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "domain",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dominator": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "dominator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dotenv": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "dotenv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dotenv_codegen": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "dotenv_codegen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "double-checked-cell": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "double-checked-cell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "draco": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "draco",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dryoc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "dryoc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dumle": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "dumle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dyn-future": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "dyn-future",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dync": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "dync",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ease": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "ease",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "eazip": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "eazip",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "eframe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "egui": [
+  {
+   "source": "github:flosse/rust-web-framework-comparison README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called eframe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "egui",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "electrumd": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "electrumd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "elf_rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "elf_rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "emap": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "emap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "embassy-executor": [
+  {
+   "source": "github:embassy-rs/embassy",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called embassy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "embedded-hal": [
   {
    "source": "model memory",
    "under": "a simulated player's guess, called a bank gap: A real, very well-known crates.io crate; in scope, bank is missing it.",
    "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
+ "encoding": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "encoding",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "endian_trait": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "endian_trait",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "enum-map": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "enum-map",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "env-test-guard": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "env-test-guard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "error-stack": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "error-stack",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "esp-hal": [
+  {
+   "source": "github:rust-embedded/awesome-embedded-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called esp_hal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "etherparse": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "etherparse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ethers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ethers-rs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "eventio": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "eventio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "evm": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "evm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "evm-core": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "evm-core",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "evm-units": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "evm-units",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "evtx": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "evtx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "exploration": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "exploration",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -495,6 +3133,206 @@
    "when": "2026-12-21"
   }
  ],
+ "fake-static": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "fake-static",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fake_clock": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "fake_clock",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fast-able": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "fast-able",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fast-float": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "fast-float",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fast-float2": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "fast-float2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fast_id_map": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "fast_id_map",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "faster-hex": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "faster-hex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fehler": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "fehler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ferris-says": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ferris-says",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ffi_utils": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ffi_utils",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fil-ocl": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "fil-ocl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "filesystem": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "filesystem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "finch-rust": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "finch-rust",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fips204": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "fips204",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "flatbuffers": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "flatbuffers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fltk": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "fltk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "flumedb": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "flumedb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "frame-support": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "frender": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "frender",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fruity": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "fruity",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ftd2xx-embedded-hal": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ftd2xx-embedded-hal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ftp": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ftp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fulgur": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "fulgur",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "fuser": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "fuser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "futures-task": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "futures-task",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "fxhash": [
   {
    "source": "model memory",
@@ -503,11 +3341,163 @@
    "when": "2026-12-21"
   }
  ],
+ "fyrox-core": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "fyrox-core",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gabby-types-sec": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gabby-types-sec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gcc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gcc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gdk": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gdk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gdk-sys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gdk-sys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gdkwayland": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gdkwayland",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gdkwayland-sys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gdkwayland-sys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gdkx11": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gdkx11",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gdkx11-sys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gdkx11-sys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "generational-arena": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "generational-arena",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "generator": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "generator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "get-size": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "get-size",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "get-size-derive": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "get-size-derive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gettext-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gettext-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gfwx": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gfwx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gfx-auxil": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gfx-auxil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ggez": [
   {
    "source": "model memory",
    "under": "a simulated player's guess, called a bank gap: A real crates.io 2D game framework; in scope, bank is missing it.",
    "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
+ "git-delta": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "git-delta",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "git-hash": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "git-hash",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "git-path": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "git-path",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -519,12 +3509,2434 @@
    "when": "2026-12-07"
   }
  ],
+ "gitoxide-core": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gitoxide-core",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gix-attributes": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gix-attributes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gix-date": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gix-date",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gix-features": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gix-features",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gix-fs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gix-fs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gix-index": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gix-index",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gix-path": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gix-path",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gix-ref": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gix-ref",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gix-transport": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gix-transport",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gix-worktree": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gix-worktree",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gix-worktree-state": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gix-worktree-state",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gloo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "glsl-layout": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "glsl-layout",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "google-apis-common": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "google-apis-common",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "google-cloud-storage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "gotatun": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gotatun",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "graphul": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "graphul",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "grcov": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "grcov",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "greentic-setup": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "greentic-setup",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "greentic-setup-dev": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "greentic-setup-dev",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "grep-cli": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "grep-cli",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gtk": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gtk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gtk-layer-shell": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gtk-layer-shell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gtk-layer-shell-sys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gtk-layer-shell-sys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gtk-sys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gtk-sys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "gtk3-macros": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "gtk3-macros",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "halo2_proofs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called halo2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "hann-rs-service": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "hann-rs-service",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hashconsing": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "hashconsing",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hecs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "heifer-hevc-dec": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "heifer-hevc-dec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "heifer-isobmff": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "heifer-isobmff",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hesk": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "hesk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hickory-proto": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "hickory-proto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hickory-recursor": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "hickory-recursor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hipstr": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "hipstr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hivex": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "hivex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "horrorshow": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "horrorshow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hpack": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "hpack",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hpke-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "hpke-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hpke-rs-rust-crypto": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "hpke-rs-rust-crypto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "http-types": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "http-types",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hugepage-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "hugepage-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hwloc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "hwloc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hydrogen": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "hydrogen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hyper-staticfile": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "hyper-staticfile",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "i_tree": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "i_tree",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "i_triangle": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "i_triangle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "iana-time-zone": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "iana-time-zone",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ic-cdk": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ic-cdk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ic-cipher": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ic-cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ic-stable-structures": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ic-stable-structures",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "iced-x86": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "iced-x86",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "iceoryx2-bb-container": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "iceoryx2-bb-container",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "id-map": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "id-map",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "idna": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "idna",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "if-cfg": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "if-cfg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "im": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "im-rc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "im-rc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "imageproc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "imageproc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "imbl-sized-chunks": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "imbl-sized-chunks",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "inconceivable": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "inconceivable",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ink!": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ink!",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "insert_many": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "insert_many",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "instant": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "instant",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "intaglio": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "intaglio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "interfaces2": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "interfaces2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "interledger-packet": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "interledger-packet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "internment": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "internment",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "inventory": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "inventory",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "js-sandbox": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "js-sandbox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "json": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "json",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "jsonrpc": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "jsonrpc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "jsonrpc-quic": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "jsonrpc-quic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "juniper_hyper": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "juniper_hyper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "juniper_warp": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "juniper_warp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "jwt": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "jwt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "jxl-grid": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "jxl-grid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kamadak-exif": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "kamadak-exif",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "keccak": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "keccak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kekbit": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "kekbit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kinglet": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "kinglet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kube": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called kube-rs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kube-client": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "kube-client",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kuchiki": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "kuchiki",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "kuva": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "kuva",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lambda_runtime": [
+  {
+   "source": "github:awslabs/aws-lambda-rust-runtime",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called lambda-runtime",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "lapin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "latex-rust": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "latex-rust",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lazy-init": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "lazy-init",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lettre": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "lettre",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lever": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "lever",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lexer": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "lexer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lfest-main": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "lfest-main",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libafl": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libafl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libcrux-aesgcm": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libcrux-aesgcm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libcrux-chacha20poly1305": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libcrux-chacha20poly1305",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libcrux-ecdh": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libcrux-ecdh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libcrux-ecdsa": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libcrux-ecdsa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libcrux-ed25519": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libcrux-ed25519",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libcrux-hmac-drbg": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libcrux-hmac-drbg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libcrux-intrinsics": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libcrux-intrinsics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libcrux-kem": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libcrux-kem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libcrux-ml-dsa": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libcrux-ml-dsa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libcrux-poly1305": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libcrux-poly1305",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libcrux-psq": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libcrux-psq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libcrux-secrets": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libcrux-secrets",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libcrux-sha3": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libcrux-sha3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libdav1d-sys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libdav1d-sys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libflate": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libflate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libp2p": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Libp2p",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rust-libp2p",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libp2p",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libp2p-core": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libp2p-core",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libp2p-deflate": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libp2p-deflate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libp2p-gossipsub": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libp2p-gossipsub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libp2p-quic": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libp2p-quic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libp2p-rendezvous": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libp2p-rendezvous",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libp2p-tokio-socks5": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libp2p-tokio-socks5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libpulse-binding": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libpulse-binding",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "librsvg": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "librsvg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libsbc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libsbc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libsecp256k1": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libsecp256k1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libsecp256k1-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libsecp256k1-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libsqlite3-sys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libsqlite3-sys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libusb": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libusb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libwebp-sys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libwebp-sys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libwebp-sys2": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libwebp-sys2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "libyml": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "libyml",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "linea": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "linea",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "linfa": [
+  {
+   "source": "github:vaaaaanquish/Awesome-Rust-MachineLearning README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "linked_list_allocator": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "linked_list_allocator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "liquid": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "liquid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "littest": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "littest",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lmdb": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "lmdb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lmdb-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "lmdb-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lockfree": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "lockfree",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "loco": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "loco",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "loco-rs": [
+  {
+   "source": "github:flosse/rust-web-framework-comparison README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called loco",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "logflux": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "logflux",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "logprinter": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "logprinter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "logtrace": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "logtrace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "loopdev": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "loopdev",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lopdf": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "lopdf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lucet-runtime": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "lucet-runtime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lucet-runtime-internals": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "lucet-runtime-internals",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lwd-uri-util": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "lwd-uri-util",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lz4-compress": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "lz4-compress",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lz4-sys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "lz4-sys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lzf": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "lzf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "lzw": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "lzw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mach": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "mach",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "macroquad": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "macroquad",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "magic-crypt": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "magic-crypt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "magnetic": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "magnetic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mail-internals": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "mail-internals",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "maligned": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "maligned",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "manzana": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "manzana",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mapr": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "mapr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "marc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "marc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "markdown": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "markdown",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "markup": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "markup",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "martin-mbtiles": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "martin-mbtiles",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "matrix-sdk": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "matrix-sdk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "matrix-sdk-base": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "matrix-sdk-base",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "matrix-sdk-crypto": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "matrix-sdk-crypto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "matrix-sdk-sqlite": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "matrix-sdk-sqlite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "matrix-sdk-ui": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "matrix-sdk-ui",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "max7301": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "max7301",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "may_queue": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "may_queue",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "memoffset": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "memoffset",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "messagepack-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "messagepack-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "metacall": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "metacall",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "metal": [
+  {
+   "source": "github:madsmtm/objc2 framework-crates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called metal-rs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "metrics-util": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "metrics-util",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mews": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "mews",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mika": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "mika",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "miniquad": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "minitrace": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "minitrace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "miow": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "miow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "miscreant": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "miscreant",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ml-dsa": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ml-dsa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mmap": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "mmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mnl": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "mnl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mod3d-base": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "mod3d-base",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "model": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "model",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mogwai": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "mogwai",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "molecule": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "molecule",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "monero-api": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "monero-api",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "monero-rpc-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "monero-rpc-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mongodb": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:MongoDB",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "mopa": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "mopa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mozjpeg": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "mozjpeg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mozwire": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "mozwire",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mp3-metadata": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "mp3-metadata",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ms3d": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ms3d",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "multi_mut": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "multi_mut",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "multihash": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "multihash",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "multipart": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "multipart",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "multiqueue": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "multiqueue",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "multiqueue2": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "multiqueue2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mustache": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "mustache",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mutringbuf": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "mutringbuf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mykey": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "mykey",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mysten-metrics": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "mysten-metrics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "mz-avro": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "mz-avro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nano-id": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "nano-id",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nano_arena": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "nano_arena",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "natrix": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "natrix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nats": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "nats",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nb-connect": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "nb-connect",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ncollide2d": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ncollide2d",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ncollide3d": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ncollide3d",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ncurses": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ncurses",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "near-sdk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "negentropy": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "negentropy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "neon": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "neon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "net2": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "net2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nftnl": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "nftnl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nickel": [
+  {
+   "source": "github:flosse/rust-web-framework-comparison README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nickel.rs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "nickel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nix-nar": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "nix-nar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "noise_search": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "noise_search",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nostr": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "nostr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nostr-keyring": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "nostr-keyring",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nostr-relay-builder": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "nostr-relay-builder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nostr-relay-pool": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "nostr-relay-pool",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "noyalib": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "noyalib",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nphysics2d": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "nphysics2d",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nphysics3d": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "nphysics3d",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nrf52840-hal": [
+  {
+   "source": "github:rust-embedded/awesome-embedded-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ntex": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "ntex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ntru": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ntru",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "number_prefix": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "number_prefix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "numkeys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "numkeys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "numkeys-cli": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "numkeys-cli",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "numkeys-client": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "numkeys-client",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "numkeys-core": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "numkeys-core",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "numkeys-crypto": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "numkeys-crypto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "numkeys-node": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "numkeys-node",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "numkeys-types": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "numkeys-types",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "objc2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "obstack": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "obstack",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ocipkg": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ocipkg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "odbc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "odbc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "odoh-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "odoh-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "office": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "office",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "olm-sys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "olm-sys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "onering": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "onering",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "oneringbuf": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "oneringbuf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "oneshot": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "oneshot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "openh264-sys2": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "openh264-sys2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "openpgp-card-sequoia": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "openpgp-card-sequoia",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "openpgp-cert-d": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "openpgp-cert-d",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "openslide": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "openslide",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "openssl-src": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "openssl-src",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "opentelemetry-jaeger": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "opentelemetry-jaeger",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "openvpn-plugin-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "openvpn-plugin-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "oqs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "oqs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ordered-hash-map": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ordered_hash_map",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ordnung": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ordnung",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "orion": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "orion",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "orx-pinned-vec": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "orx-pinned-vec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "orx-split-vec": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "orx-split-vec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "os_socketaddr": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "os_socketaddr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "os_str_bytes": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "os_str_bytes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ouch": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ouch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ouroboros": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ouroboros",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "out-reference": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "out-reference",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "outer_cgi": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "outer_cgi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "owned-alloc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "owned-alloc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "owning_ref": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "owning_ref",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "oxml": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "oxml",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ozone": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ozone",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "p521": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "p521",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "paillier-zk": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "paillier-zk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pam-bindings": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pam-bindings",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pancurses": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pancurses",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "panic-halt": [
+  {
+   "source": "github:rust-embedded/awesome-embedded-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called panic_halt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "parc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "parc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pared": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pared",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "parity-scale-codec": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called scale-codec",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "parity-util-mem": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "parity-util-mem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "parity-wasm": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "parity-wasm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "parquet": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "parquet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "parse_duration": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "parse_duration",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "partial_sort": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "partial_sort",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pathfold": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pathfold",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "percy": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "percy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "personnummer": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "personnummer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pest_grammars": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pest_grammars",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pgp": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pgp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "phonenumber": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "phonenumber",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "pico-args": [
@@ -535,6 +5947,598 @@
    "when": "2026-12-21"
   }
  ],
+ "pin-utils": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pin-utils",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pingora-cache": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pingora-cache",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pingora-core": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pingora-core",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pingora-proxy": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pingora-proxy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "piston": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called piston_window",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "pkcs11": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pkcs11",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pleaser": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pleaser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "plutonium": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "plutonium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pnet": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pnet_packet": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pnet_packet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "polymarkets-rs-clob-client": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "polymarkets-rs-clob-client",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "portaudio": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "portaudio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "portaudio-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "portaudio-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "postgres-protocol": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "postgres-protocol",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "postscript": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "postscript",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pprof": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pprof",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pqc_kyber": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pqc_kyber",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pqcrypto": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pqcrypto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pqcrypto-classicmceliece": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pqcrypto-classicmceliece",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pqcrypto-dilithium": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pqcrypto-dilithium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pqcrypto-falcon": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pqcrypto-falcon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pqcrypto-hqc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pqcrypto-hqc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pqcrypto-internals": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pqcrypto-internals",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pqcrypto-kyber": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pqcrypto-kyber",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pqcrypto-mldsa": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pqcrypto-mldsa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pqcrypto-mlkem": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pqcrypto-mlkem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pqcrypto-sphincsplus": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pqcrypto-sphincsplus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pqcrypto-traits": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pqcrypto-traits",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pretty-changelog-logger": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pretty-changelog-logger",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "prettytable-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "prettytable-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "probe-rs": [
+  {
+   "source": "github:rust-embedded/awesome-embedded-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "proc-macro-en": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "proc-macro-en",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "proc-macro-error2": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "proc-macro-error2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "prost-types": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "prost-types",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "protobuf": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "protobuf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pty": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pty",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "puccinier": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "puccinier",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "pulldown-cmark": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "pulldown-cmark",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "qcell": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "qcell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "quic-p2p": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "quic-p2p",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "quick-error": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called quick_error",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "quickersort": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "quickersort",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "quinn-proto": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "quinn-proto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "quinn-udp": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "quinn-udp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "qwutils": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "qwutils",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "r2d2_odbc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "r2d2_odbc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rage": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rage",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rand_os": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rand_os",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rapier3d": [
+  {
+   "source": "github:dimforge/rapier crates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called rapier, rapier2d",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "raw-cpuid": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "raw-cpuid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rcu_cell": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rcu_cell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rdiff": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rdiff",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rdkafka": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rust-rdkafka",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "redox_uefi_std": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "redox_uefi_std",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ref-swap": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ref-swap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "reffers": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "reffers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "registry": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "registry",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "registry-win": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "registry-win",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "remove_dir_all": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "remove_dir_all",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "renderdoc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "renderdoc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rental": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rental",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "reorder": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "reorder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "replit_ruspty": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "replit_ruspty",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "resolve": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "resolve",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "revm": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "rgb": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rgb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rig-core": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called rig",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "rio": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rio-vt": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rio-vt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rkyv": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rkyv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rmcp": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rmcp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "rmp-serde": [
   {
    "source": "model memory",
@@ -543,12 +6547,2260 @@
    "when": "2026-12-21"
   }
  ],
+ "rmpv": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rmpv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rojo": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rojo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rosenpass": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rosenpass",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "routing": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "routing",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rp2040-hal": [
+  {
+   "source": "github:rust-embedded/awesome-embedded-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called rp2040_hal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "rpc-check": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rpc-check",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rquickjs-sys": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rquickjs-sys",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rsa-export": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rsa-export",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rshtml": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "rshtml",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rssn": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rssn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rtic": [
+  {
+   "source": "github:rust-embedded/awesome-embedded-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cortex-m-rtic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "rtrb": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rtrb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rtvm-interpreter": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rtvm-interpreter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ructe": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "ructe",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ruint": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ruint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rulex": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rulex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rulinalg": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rulinalg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ruma-identifiers-validation": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ruma-identifiers-validation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rusb": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rusb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rusoto_core": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rusoto",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "rusoto_credential": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rusoto_credential",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ruspiro-singleton": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ruspiro-singleton",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "russh-cryptovec": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "russh-cryptovec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rust-crypto": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rust-crypto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rust-embed": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rust-embed",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rust-i18n-support": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rust-i18n-support",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rust_sodium": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rust_sodium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rustc-serialize": [
+  {
+   "source": "github:rustsec/advisory-db crates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rustc_serialize",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rustc-serialize",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rustdecimal": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rustdecimal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rustdx": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rustdx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rustful": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "rustful",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rustless": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "rustless",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rustls-ffi": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rustls-ffi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rustpython-vm": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rustpython-vm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rustsec": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rustsec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rustsec-example-crate": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rustsec-example-crate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rusttype": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rusttype",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rusty_paseto": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rusty_paseto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rustybuzz": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rustybuzz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rustyscript": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rustyscript",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rutie": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "rutie",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ruukh": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "ruukh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "s2n-quic": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "s2n-quic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sad-rsa": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sad-rsa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "safe-agent-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "safe-agent-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "safe-api": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "safe-api",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "safe-nd": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "safe-nd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "safe_app": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "safe_app",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "safe_authenticator": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "safe_authenticator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "safe_bindgen": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "safe_bindgen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "safe_core": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "safe_core",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "safe_vault": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "safe_vault",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "safemem": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "safemem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "safetensors": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "sailfish": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "sailfish",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "salsa": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "salsa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "salvo": [
+  {
+   "source": "github:flosse/rust-web-framework-comparison README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "salvo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sappers": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "sappers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sass-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sass-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sauron": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "sauron",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "scaly": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "scaly",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "scanner": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "scanner",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "scottqueue": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "scottqueue",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "scratchpad": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "scratchpad",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sec-gemini": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sec-gemini",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "secmem-proc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "secmem-proc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "secure-gate": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "secure-gate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "security-framework": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "security-framework",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sequoia-git": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sequoia-git",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sequoia-net": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sequoia-net",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "serd": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "serd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "serde-json-wasm": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "serde-json-wasm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "serde_bencode": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "serde_bencode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "serde_yml": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "serde_yml",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "serenity": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "serial": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "serial",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "servo-fontconfig": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "servo-fontconfig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sevenz-rust": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sevenz-rust",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sevenz-rust2": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sevenz-rust2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sha-rst": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sha-rst",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sha-rust": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sha-rust",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "shaman": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "shaman",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "shamir": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "shamir",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sharks": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sharks",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sheets-diff": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sheets-diff",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "shinchina": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "shinchina",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "shinchina-test": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "shinchina-test",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "shio": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "shio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "signal-simple": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "signal-simple",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "simd-json-derive": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "simd-json-derive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "simple-slab": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "simple-slab",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "simple_asn1": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "simple_asn1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "skiplist": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "skiplist",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "slack-morphism": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "slack-morphism",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "slice-deque": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "slice-deque",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "slice-ring-buffer": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "slice-ring-buffer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "slock": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "slock",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "smallstr": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "smallstr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "smartcore": [
+  {
+   "source": "github:vaaaaanquish/Awesome-Rust-MachineLearning README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "smithy": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "smithy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sn-releases": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sn-releases",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "snow": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "snow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sodiumoxide": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sodiumoxide",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "solana-program": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called solana_program",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "solana-sdk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called solana_sdk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "solana_rbpf": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "solana_rbpf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "solicit": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "solicit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sp-core": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "sp-sized-chunks": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sp-sized-chunks",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "spair": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "spair",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "specs": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "spirv_headers": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "spirv_headers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "spl-token-swap": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "spl-token-swap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sqlcipher-src": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sqlcipher-src",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "squark": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "squark",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sqz": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sqz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "srtemplate": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "srtemplate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ssdeep": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ssdeep",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stable_vec": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "stable-vec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stack": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "stack",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stack-graphs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "stack-graphs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stack_collections": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "stack_collections",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stack_dst": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "stack_dst",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stackvector": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "stackvector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stainless_ffmpeg": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "stainless_ffmpeg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "static-alloc": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "static-alloc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "static_cell": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "static_cell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "static_type_map": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "static_type_map",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "statsrelay-protobuf": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "statsrelay-protobuf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stb_image": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "stb_image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stb_truetype": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "stb_truetype",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stderr": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "stderr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stdweb": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "stdweb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "stdweb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "steamworks": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "steamworks",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stm32f4xx-hal": [
+  {
+   "source": "github:rust-embedded/awesome-embedded-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called stm32f4xx_hal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "stpl": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "stpl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "strason": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "strason",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "stream-cipher": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "stream-cipher",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "streebog": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "streebog",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sudo-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sudo-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sui-execution-cut": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "sui-execution-cut",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "suppaftp": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "suppaftp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "surf": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "surf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "surrealdb-core": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "surrealdb-core",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "surrealkv": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "surrealkv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "svix": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "svix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "syncpool": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "syncpool",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tako": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "tako",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tandem": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tandem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tandem_garble_interop": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tandem_garble_interop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tandem_http_client": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tandem_http_client",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tandem_http_server": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tandem_http_server",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tanton_engine": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tanton_engine",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tauri-winrt-notifications": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tauri-winrt-notifications",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tch": [
+  {
+   "source": "github:vaaaaanquish/Awesome-Rust-MachineLearning README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called tch-rs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "tdx-guest": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tdx-guest",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tdx_workload_attestation": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tdx_workload_attestation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tectonic_xdv": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tectonic_xdv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "telemetry": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "telemetry",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "teloxide": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "tempdir": [
+  {
+   "source": "github:rustsec/advisory-db crates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tempdir",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "temporary": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "temporary",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tessera-tool": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tessera-tool",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "thex": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "thex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "threadalone": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "threadalone",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "thrift": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "thrift",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ticketed_lock": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "ticketed_lock",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "time-sync": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "time-sync",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "time_calibrator": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "time_calibrator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "time_calibrators": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "time_calibrators",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tiny-server": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tiny-server",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tiny_future": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tiny_future",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tinymember": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tinymember",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tk-http": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "tk-http",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tls-listener": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tls-listener",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokenizers": [
+  {
+   "source": "github:vaaaaanquish/Awesome-Rust-MachineLearning README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-codec": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-codec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-compat": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-compat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-core": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tokio_core",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-current-thread": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-current-thread",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-executor": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-executor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-fs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-fs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-io": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-io",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-process": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-process",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-proto": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-proto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-rate-limit": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-rate-limit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-reactor": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-reactor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-signal": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-signal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-sync": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-sync",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-tar": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-tar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-tcp": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-tcp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-threadpool": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-threadpool",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-timer": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-timer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-tls": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-tls",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-udp": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-udp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tokio-uds": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tokio-uds",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "toodee": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "toodee",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "toolshed": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "toolshed",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tor-circmgr": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tor-circmgr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "totally-safe-transmute": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "totally-safe-transmute",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "totp-rs": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "totp-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tough": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tough",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tower-web": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "tower-web",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "toxid": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "toxid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tracing-check": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tracing-check",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tracing-ethers": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tracing-ethers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tracing_checks": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tracing_checks",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tract-nnef": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tract-nnef",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "trailer": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "trailer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "traitobject": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "traitobject",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "transpose": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "transpose",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tree-sitter-perl-next": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tree-sitter-perl-next",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tree-sitter-pkl": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tree-sitter-pkl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tree_magic": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tree_magic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tremor-script": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tremor-script",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "trillium": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "trillium",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "trillium-client": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "trillium-client",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "trillium-http": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "trillium-http",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "triton-vm": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "triton-vm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "truetype": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "truetype",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "trust-dns-proto": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "trust-dns-proto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "trust-dns-server": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "trust-dns-server",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "try-mutex": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "try-mutex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tsify-next": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tsify-next",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "tui": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "tui",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "twoway": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "twoway",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "typed-html": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "typed-html",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "typemap": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "typemap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "uncbv": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "uncbv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-bidi": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-bidi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-char": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-char",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-char-basics": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-char-basics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-char-property": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-char-property",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-char-range": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-char-range",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-cli": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-cli",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-common": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-common",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-emoji": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-emoji",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-emoji-char": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-emoji-char",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-idna": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-idna",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-idna-mapping": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-idna-mapping",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-idna-punycode": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-idna-punycode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-normal": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-normal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-segment": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-segment",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-ucd": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-ucd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-ucd-age": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-ucd-age",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-ucd-bidi": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-ucd-bidi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-ucd-block": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-ucd-block",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-ucd-case": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-ucd-case",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-ucd-category": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-ucd-category",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-ucd-common": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-ucd-common",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-ucd-core": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-ucd-core",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-ucd-hangul": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-ucd-hangul",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-ucd-ident": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-ucd-ident",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-ucd-name": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-ucd-name",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-ucd-name_aliases": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-ucd-name_aliases",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-ucd-normal": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-ucd-normal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-ucd-segment": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-ucd-segment",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-ucd-version": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-ucd-version",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "unic-utils": [
+  {
+   "source": "https://github.com/rustsec/advisory-db/crates",
+   "text": "unic-utils",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ureq": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "websocket": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "websocket",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "willow": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "willow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "windows": [
+  {
+   "source": "github:microsoft/windows-rs crates/libs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called windows-rs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "windows-core": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "windows-service": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "wmi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ws-rs": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "ws-rs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "wtx": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "wtx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xitca-web": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "xitca-web",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zino": [
+  {
+   "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
+   "text": "zino",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

@@ -7,12 +7,36 @@
    "when": "2026-12-06"
   }
  ],
+ "APE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ActionScript Physics Engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ARCSim": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Aether.Physics2D": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Arcade Physics": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Phaser Arcade Physics",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Avian": [
@@ -23,12 +47,42 @@
    "when": "2026-12-21"
   }
  ],
+ "Bounce": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bounce physics engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Box2D": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Box2DFlash": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Box2D",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Box2D Flash, Box2DAS3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Box2DWeb": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called box2dweb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CryPhysics": [
@@ -61,6 +115,56 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "github:jslee02/awesome-robotics-libraries README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Drake robotics toolbox",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Edyn": [
+  {
+   "source": "url:https://github.com/topics/physics-engine?l=c%2B%2B",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fisix": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Fisix Engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fisix Engine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fisix",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Goblin Physics": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GoblinPhysics, goblin.js",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Ipion Virtual Physics": [
@@ -69,6 +173,44 @@
    "text": "Ipion Virtual Physics",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "JBox2D": [
+  {
+   "source": "github:akullpp/awesome-java README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called jbox2d",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JaxSim": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JigLibFlash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called JigLib Flash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JigLibJS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JigLibJS2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MSC Adams": [
@@ -87,12 +229,72 @@
    "when": "2026-12-06"
   }
  ],
+ "Moby": [
+  {
+   "source": "github:jslee02/awesome-robotics-libraries README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Moby rigid body simulator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Motor2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Motor Physics, motor2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MuJoCo": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "MuJoCo Warp": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MJWarp, mujoco_warp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NVIDIA APEX": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/PhysX",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called APEX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NVIDIA Blast": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Blast",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NVIDIA Flow": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Flow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "NVIDIA Warp": [
@@ -150,6 +352,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Phys2D": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called phys2d",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Physaxe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called physaxe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rubikon": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Physics_engine",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Source 2 physics, Valve Rubikon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SOFA": [
   {
    "source": "https://en.wikipedia.org/wiki/Physics_engine",
@@ -166,6 +398,14 @@
    "when": "2026-12-06"
   }
  ],
+ "True Axis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called True Axis Physics SDK",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VPhysics": [
   {
    "source": "model memory",
@@ -174,12 +414,74 @@
    "when": "2026-12-21"
   }
  ],
+ "Vega FEM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Vega, VegaFEM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Velcro Physics": [
+  {
+   "source": "url:https://github.com/topics/physics-engine?l=c%23",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Velcro, Velcro Physics",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WOW-Engine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called WOW Engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "bevy_xpbd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bevy XPBD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "gradSim": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called grad sim",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "nphysics": [
   {
    "source": "https://github.com/wbierbower/awesome-physics",
    "text": "nphysics",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "qu3e": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "verlet-js": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called verlet.js",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

@@ -11,6 +11,24 @@
    "why": "Java platform that ships its own DI library, ActiveJ Inject"
   }
  ],
+ "Apache Aries Blueprint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Real OSGi Blueprint container DI implementation under Apache Aries."
+  }
+ ],
+ "Apache Excalibur": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Apache Excalibur is a real Java IoC framework (Fortress container)."
+  }
+ ],
  "Apache Felix iPOJO": [
   {
    "first_why": "iPOJO is an OSGi component framework with injection; borderline DI container.",
@@ -21,6 +39,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:21 UTC",
    "why": "Real OSGi component container that injects service dependencies into POJOs via IoC."
+  }
+ ],
+ "Beam::Wire": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Beam::Wire is a real Perl DI container."
   }
  ],
  "Bootique": [
@@ -35,6 +62,27 @@
    "why": "Java app platform built on its own DI container, bootique-di"
   }
  ],
+ "Bread::Board": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Bread::Board is a real Perl DI container."
+  }
+ ],
+ "Butterfly DI Container": [
+  {
+   "first_why": "Butterfly Container exists (Java) but obscure; uncertain of exact name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Jakob Jenkov's Butterfly DI Container, a real Java DI container."
+  }
+ ],
  "CDI": [
   {
    "first_why": "CDI is a spec (Contexts and Dependency Injection), not a container; scope names Weld for it.",
@@ -45,6 +93,25 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Jakarta CDI; scope admits standards-based containers named by their spec."
+  },
+  {
+   "first_why": "CDI is a spec (Contexts and Dependency Injection), not a container; scope names Weld for it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Jakarta CDI; scope admits standards-based containers named by their spec."
+  }
+ ],
+ "CanDI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "CanDI is Resin's CDI-based Java injection implementation."
   }
  ],
  "Deepkit": [
@@ -76,6 +143,16 @@
    "run": "precision check 0/1; flagged (stayed in the Inbox): CDI (CDI (Contexts and Dependency Injection for Java) is a specification, not a named framework or container; the scope accepts standards-based containers by their implementation (Weld for CDI), and the bank already has Weld. It is also an abbreviation or alias of the standard that Weld implements. Evidence is only model memory plus a disambiguation page. If it were kept, the leak tier would be too deep, since many Java developers know CDI.)",
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
+   "why": "TypeScript framework built around its own named injector, @deepkit/injector"
+  },
+  {
+   "first_why": "TypeScript framework with its own injector; general framework, owner decides",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
    "why": "TypeScript framework built around its own named injector, @deepkit/injector"
   }
  ],
@@ -112,6 +189,26 @@
    "verdict": "alias",
    "when": "2026-12-22 19:05 UTC",
    "why": "Same project as Deepkit"
+  },
+  {
+   "first_why": "Same project as Deepkit; pending ruling on line 0",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Deepkit",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Same project as Deepkit"
+  }
+ ],
+ "Dip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Dip is a real Swift DI container (AliSoftware)."
   }
  ],
  "DroidParts": [
@@ -126,6 +223,33 @@
    "why": "Android library whose core feature is dependency injection"
   }
  ],
+ "Dynamo.IoC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Dynamo.IoC is a real .NET IoC container."
+  }
+ ],
+ "Eclipse Gemini Blueprint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Eclipse Gemini Blueprint is a real Blueprint container (formerly Spring DM)."
+  }
+ ],
+ "Eclipse Sisu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Eclipse Sisu is a real Guice-based JSR-330 container."
+  }
+ ],
  "Effect": [
   {
    "first_why": "TypeScript library with Layer-based DI; not primarily a DI framework",
@@ -136,6 +260,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:11 UTC",
    "why": "Effect-system library; its DI is one secondary feature"
+  }
+ ],
+ "Emballo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Emballo is a real Delphi dependency injection framework."
   }
  ],
  "FoalTS": [
@@ -167,6 +300,16 @@
    "run": "precision check 0/1; flagged (stayed in the Inbox): CDI (CDI (Contexts and Dependency Injection for Java) is a specification, not a named framework or container; the scope accepts standards-based containers by their implementation (Weld for CDI), and the bank already has Weld. It is also an abbreviation or alias of the standard that Weld implements. Evidence is only model memory plus a disambiguation page. If it were kept, the leak tier would be too deep, since many Java developers know CDI.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:05 UTC",
+   "why": "Node web framework with a built-in service manager; NestJS precedent unclear here"
+  },
+  {
+   "first_why": "Node web framework with built-in DI; scope borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:40 UTC",
    "why": "Node web framework with a built-in service manager; NestJS precedent unclear here"
   }
  ],
@@ -200,6 +343,16 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Modular JavaScript framework built on its own DI container"
+  },
+  {
+   "first_why": "Modular JS framework with DI; obscure, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Modular JavaScript framework built on its own DI container"
   }
  ],
  "Fruit": [
@@ -210,6 +363,15 @@
    "verdict": "alias",
    "when": "2026-12-22 19:05 UTC",
    "why": "Short form of Google Fruit, the C++ DI library."
+  }
+ ],
+ "Funq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Funq is a real .NET DI container."
   }
  ],
  "GetX": [
@@ -236,6 +398,24 @@
    "why": "GraphQL toolkit that ships its own dependency injector"
   }
  ],
+ "Griffin.Container": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Griffin.Container is a real .NET IoC container."
+  }
+ ],
+ "Hiro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Hiro is a real .NET IoC container by Philip Laureano."
+  }
+ ],
  "Hyperf": [
   {
    "first_why": "PHP coroutine framework with DI container; borderline",
@@ -246,6 +426,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:11 UTC",
    "why": "PHP framework centred on its hyperf/di container, like NestJS"
+  }
+ ],
+ "Integrant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Integrant is a real Clojure data-driven DI/system wiring framework."
   }
  ],
  "Iris": [
@@ -260,6 +449,27 @@
    "why": "Go web framework; its DI is a built-in handler feature"
   }
  ],
+ "JBoss Microcontainer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "JBoss Microcontainer is a real Java IoC container."
+  }
+ ],
+ "Jam": [
+  {
+   "first_why": "Jam (yakivy) is a Kotlin DI lib but obscure.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "yakivy/jam is a real small DI library, a Scala macro DI."
+  }
+ ],
  "Laravel": [
   {
    "first_why": "Web framework with service container; scope excludes built-in web DI",
@@ -270,6 +480,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:11 UTC",
    "why": "Web framework; its service container is a built-in feature"
+  }
+ ],
+ "Laravel Service Container": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Laravel's service container is a named DI container (Illuminate Container)."
   }
  ],
  "LoopBack": [
@@ -284,6 +503,15 @@
    "why": "LoopBack 4 is built around its own IoC context container"
   }
  ],
+ "Munq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Munq is a real .NET IoC container."
+  }
+ ],
  "NanoContainer": [
   {
    "outcome": "accepted",
@@ -291,6 +519,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:21 UTC",
    "why": "NanoContainer is a real JVM DI container built on PicoContainer."
+  }
+ ],
+ "Needle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Uber Needle is a real Swift compile-time DI framework."
+  }
+ ],
+ "Objection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Objection is a real Node.js... actually Objection (Atomic Object) is a real Objective-C DI framework."
+  }
+ ],
+ "Parsley": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Parsley is a real ActionScript IoC/DI framework."
   }
  ],
  "PicoContainer.NET": [
@@ -309,6 +564,15 @@
    "why": "PicoContainer's .NET port, a real DI container listed by Hanselman."
   }
  ],
+ "Plexus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Plexus is a real Codehaus IoC container used by Maven."
+  }
+ ],
  "Provider": [
   {
    "first_why": "Generic term; Flutter Provider package is DI-like, ambiguous",
@@ -321,6 +585,52 @@
    "why": "Generic term; Flutter Provider is mainly a state-management wrapper"
   }
  ],
+ "Resolver": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Resolver is a real Swift DI library by hmlongco."
+  }
+ ],
+ "RoboGuice": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "RoboGuice is a real Guice-based Android DI framework."
+  }
+ ],
+ "Robotlegs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Robotlegs is a real ActionScript MVC framework with DI via SwiftSuspenders."
+  }
+ ],
+ "Sisu": [
+  {
+   "of": "Eclipse Sisu",
+   "outcome": "left: alias of 'Eclipse Sisu', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Sisu is the short name of Eclipse Sisu."
+  }
+ ],
+ "Spring ActionScript": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Spring ActionScript is a real IoC/DI framework for Flex."
+  }
+ ],
  "Spring Boot": [
   {
    "of": "Spring Framework",
@@ -329,6 +639,60 @@
    "verdict": "alias",
    "when": "2026-12-18 02:11 UTC",
    "why": "Spring Boot is built on Spring Framework's container"
+  }
+ ],
+ "Spring4D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Spring4D is a real Delphi DI framework."
+  }
+ ],
+ "StrangeIoC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "StrangeIoC is a real Unity/C# IoC framework."
+  }
+ ],
+ "SubCut": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "SubCut is a real Scala DI library."
+  }
+ ],
+ "SwiftSuspenders": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "SwiftSuspenders is a real ActionScript DI library."
+  }
+ ],
+ "Swiz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Swiz is a real ActionScript/Flex DI framework."
+  }
+ ],
+ "Tapestry IoC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Tapestry IoC is a real Apache Java IoC container."
   }
  ],
  "TinyIoC": [
@@ -352,6 +716,45 @@
    "why": "TypeScript framework built around its own @tsed/di container"
   }
  ],
+ "Weaver": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Weaver (Scribd) is a real Swift DI framework."
+  }
+ ],
+ "Yan": [
+  {
+   "first_why": "Yan container is obscure; cannot confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Yan Container, a historical Java IoC container on Codehaus by Ben Yu."
+  }
+ ],
+ "Yii DI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "yiisoft/di is the Yii DI container package."
+  }
+ ],
+ "distage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "distage is a real Scala DI framework from Izumi."
+  }
+ ],
  "dry-system": [
   {
    "outcome": "accepted",
@@ -359,6 +762,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:21 UTC",
    "why": "dry-system is a Ruby dry-rb framework with container-based auto-injection."
+  }
+ ],
+ "get_it": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "get_it is a real Dart/Flutter service locator/DI package."
   }
  ],
  "https://github.com/cellbang/cell": [
@@ -385,6 +797,18 @@
    "why": "URL only; a Go framework built on Uber fx"
   }
  ],
+ "ioc_container": [
+  {
+   "first_why": "ioc_container Dart package exists but is a lesser-known generic name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "ioc_container is a real Dart DI package on pub.dev."
+  }
+ ],
  "python-inject": [
   {
    "outcome": "accepted",
@@ -401,6 +825,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:21 UTC",
    "why": "sarulabs/di is a real Go dependency injection container."
+  }
+ ],
+ "shaku": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "shaku is a real Rust dependency injection crate."
+  }
+ ],
+ "teloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:40 UTC",
+   "why": "Teloc is a real Rust DI framework, inspired by .NET containers."
   }
  ]
 }

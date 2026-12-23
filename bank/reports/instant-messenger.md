@@ -198,6 +198,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/instant-messenger.md: 1.
 - Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-23 00:54 UTC (Sonnet; its 19 unsure to Opus, which answered 16; precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.))
+
+- Accepted into their suggested tiers as (auto), no source names them (26): OSCAR TOC, BITNET Relay, BeeBEEP, Campfire, Fire, Flowdock, IP Messenger, LAN Messenger, Mail.Ru Agent, NateOn, Proteus, Steam Chat, TERM-talk, WinPopup, net send, write, ytalk, Bloomberg Messaging, CB Simulator, Escribitionist, Reuters Messaging, Tango Live, Teamnote, The Palace, WOLF, Zephyr Notification Service.
+- Folded into an existing answer as an alias (2): ntalk -> talk, IBM Lotus Sametime -> IBM Sametime.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/instant-messenger.md: 17.
+- Left for you in the Inbox: 8 (8 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## instant-messenger
 _Name an instant messenger_
 

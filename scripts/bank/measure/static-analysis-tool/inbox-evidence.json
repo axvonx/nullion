@@ -109,14 +109,6 @@
    "when": "2026-12-06"
   }
  ],
- "Anchore": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "anchore",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "AndroBugs": [
   {
    "source": "github:ashishb/android-security-awesome README.md",
@@ -287,14 +279,6 @@
    "when": "2026-12-06"
   }
  ],
- "Black": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "Black",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Black Duck": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -339,20 +323,24 @@
    "text": "bootlint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "grunt-bootlint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "gulp-bootlint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "BugProve": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
    "text": "BugProve",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Bytebase": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "Bytebase",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -411,14 +399,6 @@
    "text": "CQual",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "CSS Stats": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "CSS Stats",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "CSSLint": [
@@ -509,14 +489,6 @@
    "when": "2026-12-22"
   }
  ],
- "Cloud (IaC) Security for JetBrains IDEs": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "Cloud (IaC) Security for JetBrains IDEs",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Codacy": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -563,14 +535,6 @@
    "when": "2026-12-06"
   }
  ],
- "Code-Graph-RAG": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "Code-Graph-RAG",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "CodeCenter": [
   {
    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
@@ -585,14 +549,6 @@
    "text": "codechecker",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "CodeDepends": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "CodeDepends",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "CodeFactor": [
@@ -685,14 +641,6 @@
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
    "text": "Codelyzer",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Codemodder": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "Codemodder",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -827,14 +775,6 @@
    "when": "2026-12-22"
   }
  ],
- "Dagda": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "dagda",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Dart Code Metrics": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
@@ -957,14 +897,6 @@
    "when": "2026-12-06"
   }
  ],
- "DesignPatternDetector": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "DesignPatternDetector",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Designite": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -995,14 +927,6 @@
    "text": "dialyxir",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Diffblue": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "Diffblue",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Dingo Hunter": [
@@ -1121,14 +1045,6 @@
    "text": "ERB Lint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "ERB::Formatter": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "ERB::Formatter",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "ESBMC": [
@@ -1373,14 +1289,6 @@
    "when": "2026-12-06"
   }
  ],
- "Freeplane Code Explorer": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "Freeplane Code Explorer",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Fukuzatsu": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
@@ -1564,14 +1472,6 @@
    "when": "2026-12-22"
   }
  ],
- "HTML Tidy": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "HTML Tidy",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "HTML-Validate": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -1598,14 +1498,6 @@
    "text": "htmlhint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "HasMySecretLeaked": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "HasMySecretLeaked",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Haxe Checkstyle": [
@@ -1732,14 +1624,6 @@
    "when": "2026-12-06"
   }
  ],
- "JEB Decompiler": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "JEB Decompiler",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "JET.jl": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -1810,14 +1694,6 @@
    "text": "kics",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "KLEE": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "KLEE",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Kimün": [
@@ -2084,14 +1960,6 @@
    "when": "2026-12-22"
   }
  ],
- "Manticore": [
-  {
-   "source": "https://github.com/smartbugs/smartbugs/README.md",
-   "text": "Manticore",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Mariana Trench": [
   {
    "source": "model memory",
@@ -2102,14 +1970,6 @@
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
    "text": "Mariana Trench",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "McSema": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "mcsema",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2564,14 +2424,6 @@
    "when": "2026-12-06"
   }
  ],
- "Pakala": [
-  {
-   "source": "https://github.com/smartbugs/smartbugs/README.md",
-   "text": "Pakala",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Parasoft": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
@@ -2696,14 +2548,6 @@
    "when": "2026-12-06"
   }
  ],
- "Pixee": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "Pixee",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Plato": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -2820,14 +2664,6 @@
    "when": "2026-12-06"
   }
  ],
- "PullRequest": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "PullRequest",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Puma Scan": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -2920,14 +2756,6 @@
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
    "text": "Qafoo Quality Analyzer",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Qualys Container Security": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "Qualys Container Security",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3114,14 +2942,6 @@
    "when": "2026-12-06"
   }
  ],
- "Rubrowser": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "Rubrowser",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "RubyCritic": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -3150,22 +2970,6 @@
    "text": "ruff",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Rust Language Server": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "Rust Language Server",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "RustViz": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "RustViz",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "SAST Online": [
@@ -3342,7 +3146,7 @@
    "when": "2026-12-22"
   }
  ],
- "Semgrep Supply Chain": [
+ "Semgrep": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
    "text": "Semgrep Supply Chain",
@@ -3526,9 +3330,7 @@
    "text": "SonarQube for IDE",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "SonarQube Server": [
+  },
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
    "text": "SonarQube Server",
@@ -3736,14 +3538,6 @@
    "when": "2026-12-06"
   }
  ],
- "SwiftFormat": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "SwiftFormat",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "SwiftLint": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -3832,14 +3626,6 @@
    "text": "TangleGuard",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "TeXLab": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "TeXLab",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Teamscale": [
@@ -3987,28 +3773,12 @@
    "when": "2026-12-22"
   }
  ],
- "TypeScript Call Graph": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "TypeScript Call Graph",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Ultimate Automizer": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Undebt": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "Undebt",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Understand": [
@@ -4037,22 +3807,6 @@
    "under": "Wikipedia Category:Static program analysis (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Unibeautify": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "Unibeautify",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Upsource": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "Upsource",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "VSDiagnostics": [
@@ -4141,14 +3895,6 @@
    "text": "Verilator",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Vetur": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "Vetur",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Vint": [
@@ -4371,14 +4117,6 @@
    "when": "2026-12-22"
   }
  ],
- "Zydis": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "zydis",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "abapOpenChecks": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -4425,14 +4163,6 @@
    "text": "aligncheck",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "android-lint-summary": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "android-lint-summary",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "angr": [
@@ -4485,14 +4215,6 @@
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
    "text": "bellybutton",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "binbloom": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "binbloom",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -4551,14 +4273,6 @@
    "text": "cargo-geiger",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "cargo-inspect": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "cargo-inspect",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "cargo-semver-checks": [
@@ -4637,14 +4351,6 @@
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
    "text": "clusterlint",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "codeburner": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "codeburner",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -4867,14 +4573,6 @@
    "when": "2026-12-06"
   }
  ],
- "dotnet-format": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "dotnet-format",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "dupl": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -4887,14 +4585,6 @@
   {
    "source": "https://github.com/smartbugs/smartbugs/README.md",
    "text": "eThor",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "effective_dart": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "effective_dart",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -5055,20 +4745,18 @@
    "when": "2026-12-22"
   }
  ],
- "go tool vet": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "go tool vet --shadow",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "go vet": [
   {
    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
    "text": "Vet",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
+   "text": "go tool vet --shadow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "go-consistent": [
@@ -5181,22 +4869,6 @@
    "when": "2026-12-07"
   }
  ],
- "grunt-bootlint": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "grunt-bootlint",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "gulp-bootlint": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "gulp-bootlint",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "haml-lint": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -5241,14 +4913,6 @@
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
    "text": "iblessing",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "include-gardener": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "include-gardener",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -5301,14 +4965,6 @@
    "when": "2026-12-21"
   }
  ],
- "kmdr": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "kmdr",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "krane": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
@@ -5357,14 +5013,6 @@
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
    "text": "laser",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "linter-rust": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "linter-rust",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -5473,28 +5121,12 @@
    "when": "2026-12-06"
   }
  ],
- "mdsf": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "mdsf",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "metadata-json-lint": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "metadata-json-lint",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "misspell-fixer": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "misspell-fixer",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "mlint": [
@@ -5649,28 +5281,12 @@
    "when": "2026-12-07"
   }
  ],
- "phpdoc-to-typehint": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "phpdoc-to-typehint",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "phplint": [
   {
    "source": "https://github.com/caramelomartins/awesome-linters",
    "text": "phplint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "phploc": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "phploc",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "phpmnd": [
@@ -5687,14 +5303,6 @@
    "text": "phpsa ⚠️",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "pip-audit": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "pip-audit",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "polylint": [
@@ -5735,14 +5343,6 @@
    "text": "prealloc",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "promformat": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "promformat",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "promval": [
@@ -5903,14 +5503,6 @@
    "when": "2026-12-06"
   }
  ],
- "reviewdog": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "Reviewdog",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "revive": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -5947,14 +5539,6 @@
    "text": "ruby-lint ⚠️",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "rustfix": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "rustfix",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "safesql": [
@@ -6113,14 +5697,6 @@
    "when": "2026-12-22"
   }
  ],
- "styler": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "styler",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "svlint": [
   {
    "source": "model memory",
@@ -6181,22 +5757,6 @@
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
    "text": "todocheck",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "tslint-clean-code": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "tslint-clean-code",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "tslint-microsoft-contrib": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
-   "text": "tslint-microsoft-contrib",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

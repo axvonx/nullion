@@ -1,4 +1,13 @@
 {
+ "ACRONYM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Brooks's ACRONYM, 1981 model-based vision system from Stanford."
+  }
+ ],
  "ART (Automated Reasoning Tool)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -6,6 +15,67 @@
    "verdict": "not asked",
    "when": "2026-12-18 01:52 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:01 UTC",
+   "why": ""
+  }
+ ],
+ "Absity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Absity, Hirst's semantic interpreter for NLP, 1980s."
+  }
+ ],
+ "BACON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "BACON, Langley's 1970s scientific discovery system."
+  }
+ ],
+ "BlackBox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Blackbox SAT-based planner, Kautz and Selman, 1998."
+  }
+ ],
+ "Boss": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Boss, CMU's 2007 DARPA Urban Challenge winning autonomous vehicle software."
+  }
+ ],
+ "CARMEN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "CARMEN robot navigation toolkit, CMU, early 2000s."
+  }
+ ],
+ "CHORAL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "CHORAL, Ebcioglu's expert system harmonizing Bach chorales, 1980s."
   }
  ],
  "Caïssa": [
@@ -15,6 +85,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Caïssa is a chess program (1970s-era), game player."
+  }
+ ],
+ "Chaff": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Chaff, 2001 SAT solver, named system."
   }
  ],
  "Chess Informant Expert": [
@@ -39,6 +118,16 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:52 UTC",
    "why": "Android chess app; release date relative to 2012 unknown."
+  },
+  {
+   "first_why": "Chessdroid is an Android chess app; date likely 2010+, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Android chess app; release date relative to 2012 unknown."
   }
  ],
  "Coupled pattern learner": [
@@ -53,6 +142,15 @@
    "why": "Algorithm component inside NELL, not a standalone named system."
   }
  ],
+ "CuneiForm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "CuneiForm OCR system, Cognitive Technologies, 1990s."
+  }
+ ],
  "Cyber Chess": [
   {
    "outcome": "accepted",
@@ -60,6 +158,124 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Cyber Chess is a 1980s chess program."
+  }
+ ],
+ "DLV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "DLV, disjunctive logic programming system, 1990s."
+  }
+ ],
+ "Emily Howell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Emily Howell, David Cope's music composition program, 2000s."
+  }
+ ],
+ "Eurotra": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Eurotra, EU machine translation project from 1978."
+  }
+ ],
+ "Experiments in Musical Intelligence": [
+  {
+   "of": "EMI",
+   "outcome": "left: alias of 'EMI', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Full name of Cope's EMI, a.k.a. Emmy."
+  }
+ ],
+ "Freddy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Freddy, Edinburgh robot with vision and assembly software, 1970s."
+  }
+ ],
+ "FreeLing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "FreeLing, NLP library released 2000s."
+  }
+ ],
+ "Fuego": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Fuego, Go program and framework, 2008-2009."
+  }
+ ],
+ "GIZA++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "GIZA++, statistical alignment toolkit, 2000."
+  }
+ ],
+ "GNU Backgammon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "GNU Backgammon, neural-network backgammon player, 1999."
+  }
+ ],
+ "GOCR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "GOCR, open-source OCR program, 2000."
+  }
+ ],
+ "GRASP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "GRASP, SAT solver from 1996."
+  }
+ ],
+ "Gecode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Gecode, constraint solving toolkit, 2005."
+  }
+ ],
+ "Glaurung": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Glaurung, open-source chess engine from 2004."
   }
  ],
  "Grandmaster Chess": [
@@ -71,6 +287,45 @@
    "why": "Grandmaster Chess is a 1980s chess program for home computers."
   }
  ],
+ "Handtalk": [
+  {
+   "first_why": "Handtalk is obscure; unclear it is a distinct AI program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Handtalk: Chen Zhixing's strong 1990s computer Go program."
+  }
+ ],
+ "IBM alignment models": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "IBM alignment models are a family of techniques, not a named program."
+  }
+ ],
+ "KODIAK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "KODIAK, knowledge representation language from Berkeley's UC project, 1980s."
+  }
+ ],
+ "Kismet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Kismet, MIT social robot software, late 1990s."
+  }
+ ],
  "Knowledge-Based Software Assistant": [
   {
    "outcome": "accepted",
@@ -78,6 +333,33 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Knowledge-Based Software Assistant was a DARPA/Rome Lab 1980s AI program."
+  }
+ ],
+ "LAMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "LAMA, planner that won IPC 2008."
+  }
+ ],
+ "LUNAR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "LUNAR, Woods's 1970s natural language question-answering system."
+  }
+ ],
+ "LingPipe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "LingPipe, NLP toolkit by Alias-i, 2003."
   }
  ],
  "MAD-SLIP": [
@@ -89,6 +371,15 @@
    "why": "MAD-SLIP is Weizenbaum's 1960s language in which ELIZA was written; named system."
   }
  ],
+ "MARGIE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "MARGIE, Schank's 1970s language understanding system."
+  }
+ ],
  "MASON": [
   {
    "outcome": "accepted",
@@ -96,6 +387,99 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "MASON is a Common Lisp-based theorem proving/rewriting system, pre-2012."
+  }
+ ],
+ "METEO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "METEO, machine translation system for weather reports, 1970s."
+  }
+ ],
+ "MEXICA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "MEXICA, Pérez y Pérez's story generation program, 1999."
+  }
+ ],
+ "MINSTREL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "MINSTREL, Turner's story-generation program, 1993."
+  }
+ ],
+ "MOOS": [
+  {
+   "first_why": "MOOS is robotics middleware; AI-purpose borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "MOOS (2001): marine robot autonomy software; robot control software is in scope."
+  }
+ ],
+ "MOPTRANS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "MOPTRANS, Lytinen's 1980s machine translation system."
+  }
+ ],
+ "MUMBLE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "MUMBLE, McDonald's natural language generation system, 1980s."
+  }
+ ],
+ "MiniSat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "MiniSat, SAT solver from 2003."
+  }
+ ],
+ "NLTK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "NLTK, NLP toolkit released 2001."
+  }
+ ],
+ "NONLIN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "NONLIN, Tate's 1970s hierarchical planner."
+  }
+ ],
+ "O-Plan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "O-Plan, Edinburgh planning system from the 1990s."
   }
  ],
  "OBJ": [
@@ -107,6 +491,36 @@
    "why": "OBJ is an algebraic specification language with theorem proving, 1970s-80s."
   }
  ],
+ "Orocos": [
+  {
+   "first_why": "Orocos is robot control framework; AI purpose borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Open Robot Control Software, about 2001; named robot control framework."
+  }
+ ],
+ "PAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "PAM, Wilensky's 1978 story understanding program."
+  }
+ ],
+ "POLITICS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "POLITICS, Carbonell's 1970s ideology simulation program."
+  }
+ ],
  "POP-2": [
   {
    "outcome": "accepted",
@@ -114,6 +528,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "POP-2 is an AI programming language from Edinburgh (1960s), used for AI research."
+  }
+ ],
+ "PROMT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "PROMT, machine translation system from 1990."
   }
  ],
  "PROPHET": [
@@ -126,6 +549,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "1970s NIH/BBN PROPHET system; Wikipedia categorizes it under expert systems."
+  }
+ ],
+ "QUALM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "QUALM, Lehnert's question answering system, 1970s."
+  }
+ ],
+ "Quackle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Quackle, Scrabble-playing program, 2006."
   }
  ],
  "Ringo": [
@@ -146,6 +587,61 @@
    "why": "Rules extraction system family is a category of methods, not one named system."
   }
  ],
+ "SAINT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "SAINT, Slagle's 1961 symbolic integration program."
+  }
+ ],
+ "SAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "SAM, Schank's 1970s script-based story understanding program."
+  }
+ ],
+ "SATPLAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "SATPLAN, SAT-based planner (Kautz & Selman, 1992), a named planning system."
+  }
+ ],
+ "SETHEO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "SETHEO, automated theorem prover from TU Munich, early 1990s."
+  }
+ ],
+ "SHOP2": [
+  {
+   "of": "SHOP",
+   "outcome": "aliased to SHOP",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "SHOP2 is the successor version of SHOP planner (2002); scope lists SHOP."
+  }
+ ],
+ "SIPE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "SIPE, SRI's hierarchical planning system from 1980s."
+  }
+ ],
  "Silver Star Chess": [
   {
    "first_why": "Silver Star Chess is a 1980s chess program; scope fit unclear.",
@@ -158,6 +654,36 @@
    "why": "2008 Wii chess game with computer opponent; pre-2012 chess player."
   }
  ],
+ "Simplify": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Simplify, theorem prover for program checking (Detlefs, Nelson, Saxe), 1990s-2000s."
+  }
+ ],
+ "Smodels": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Smodels, answer set programming solver from Helsinki, 1990s."
+  }
+ ],
+ "Stanford CoreNLP": [
+  {
+   "first_why": "CoreNLP released 2010 as a toolkit; NLP toolkit, borderline AI program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Named NLP toolkit released 2010; language systems are in scope."
+  }
+ ],
  "Strategy fortress": [
   {
    "first_why": "Strategy Fortress listing unclear; may be a game rather than an AI.",
@@ -168,6 +694,25 @@
    "verdict": "unsure",
    "when": "2026-12-18 01:52 UTC",
    "why": "Unknown listing; cannot tell if it is a chess-playing program."
+  },
+  {
+   "first_why": "Strategy Fortress listing unclear; may be a game rather than an AI.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Unknown listing; cannot tell if it is a chess-playing program."
+  }
+ ],
+ "TALE-SPIN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "TALE-SPIN, 1976 story generation program by Meehan."
   }
  ],
  "TBS MMOTBS": [
@@ -182,6 +727,24 @@
    "why": "Genre abbreviation fragment, not a named AI program."
   }
  ],
+ "TLPlan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "TLPlan, temporal logic-based planner by Bacchus and Kabanza, 1990s."
+  }
+ ],
+ "Tesseract": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Tesseract OCR engine from HP in 1980s-90s; vision system."
+  }
+ ],
  "The Eureka": [
   {
    "outcome": "accepted",
@@ -189,6 +752,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "The Eureka (1845) was a Latin verse-generating machine; named, but pre-computer."
+  }
+ ],
+ "The Many Faces of Go": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Many Faces of Go, Go program from 1980s."
+  }
+ ],
+ "The Painting Fool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "The Painting Fool, Colton's creative AI painter, developed from 2000s."
   }
  ],
  "Theorem Proving System": [
@@ -203,6 +784,84 @@
    "why": "Peter Andrews' TPS theorem prover, from the 1980s, under its actual name."
   }
  ],
+ "UCPOP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "UCPOP, partial-order planner from 1992."
+  }
+ ],
+ "VISIONS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "VISIONS, Hanson and Riseman's image understanding system, 1970s."
+  }
+ ],
+ "VLFeat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "VLFeat, open computer vision library released 2007."
+  }
+ ],
+ "VXL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "VXL, computer vision libraries, released around 2000."
+  }
+ ],
+ "Viola-Jones face detector": [
+  {
+   "first_why": "Viola-Jones is a named detection algorithm; technique versus system unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Detection algorithm/framework known as a technique, not a named system."
+  }
+ ],
+ "WISARD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "WISARD, 1980s weightless neural network pattern recognition system."
+  }
+ ],
+ "Waldmeister": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Waldmeister, equational theorem prover from 1990s."
+  }
+ ],
+ "WalkSAT": [
+  {
+   "first_why": "WalkSAT is a named algorithm and implementation; technique versus program.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Named SAT solver program by Selman and Kautz, 1990s."
+  }
+ ],
  "YAGO": [
   {
    "outcome": "accepted",
@@ -210,6 +869,42 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "YAGO knowledge base, Max Planck, 2007; named knowledge system."
+  }
+ ],
+ "Yices": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Yices, SMT solver from SRI, released 2006."
+  }
+ ],
+ "Zen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "Zen, Go engine first released 2009 (Yamato)."
+  }
+ ],
+ "clasp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "clasp, ASP solver from Potsdam, released 2006-2007."
+  }
+ ],
+ "zChaff": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:01 UTC",
+   "why": "zChaff, SAT solver from Princeton, 2001."
   }
  ]
 }

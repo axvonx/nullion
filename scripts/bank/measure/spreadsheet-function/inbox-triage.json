@@ -1,4 +1,13 @@
 {
+ "ARRAYFORMULA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Google Sheets built-in function."
+  }
+ ],
  "CONVERT_ADD": [
   {
    "outcome": "accepted",
@@ -15,6 +24,69 @@
    "verdict": "accept",
    "when": "2026-12-18 01:46 UTC",
    "why": "Documented LibreOffice Calc function (OOo-unit CONVERT), typable in cell formulas."
+  }
+ ],
+ "COPILOT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Excel's COPILOT function is documented as built in."
+  }
+ ],
+ "GOOGLETRANSLATE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Google Sheets built-in translation function."
+  }
+ ],
+ "IMPORTDATA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Google Sheets built-in import function."
+  }
+ ],
+ "IMPORTFEED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Google Sheets built-in import function."
+  }
+ ],
+ "IMPORTHTML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Google Sheets built-in import function."
+  }
+ ],
+ "IMPORTXML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Google Sheets built-in import function."
+  }
+ ],
+ "ISEMAIL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Google Sheets built-in information function."
   }
  ],
  "NETWORKDAYS_EXCEL2003": [
@@ -37,6 +109,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:58 UTC",
    "why": "QUERY() is a built-in Google Sheets function; the scope bars only the query language inside its arguments."
+  }
+ ],
+ "REGEXMATCH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Google Sheets built-in regex function."
+  }
+ ],
+ "SORTN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Google Sheets built-in sort function."
+  }
+ ],
+ "SPARKLINE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Google Sheets built-in function."
+  }
+ ],
+ "SPLIT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:04 UTC",
+   "why": "Google Sheets built-in text function."
   }
  ],
  "WEEKNUM_EXCEL2003": [

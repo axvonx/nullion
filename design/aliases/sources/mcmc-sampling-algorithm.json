@@ -266,6 +266,13 @@
   }
  },
  "names": {
+  "AFSS": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "AFSS"
+  },
   "ARMS": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -283,6 +290,27 @@
    "redirect": false,
    "to": null
   },
+  "Approximate Bayesian computation MCMC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CPM": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "CPM"
+  },
+  "CRP Gibbs sampler": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Collapsed Gibbs sampler": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -296,6 +324,27 @@
    "rcats": [],
    "redirect": true,
    "to": "Gibbs sampling"
+  },
+  "DA-MCMC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DE-MCz": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DMALA": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Differential Evolution Adaptive Metropolis": {
    "disambiguation": false,
@@ -319,6 +368,34 @@
    "rcats": [],
    "redirect": false,
    "to": "EMC"
+  },
+  "ERPT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GDMLT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GIMH": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GWG": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "GWG"
   },
   "Gibbs point process": {
    "disambiguation": false,
@@ -355,12 +432,28 @@
    "redirect": false,
    "to": "LMC"
   },
+  "MCWM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "MLT": {
    "disambiguation": true,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "MLT"
+  },
+  "MMLT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from airport codes"
+   ],
+   "redirect": true,
+   "to": "Loreto International Airport"
   },
   "Metropolis-coupled Markov chain Monte Carlo": {
    "disambiguation": false,
@@ -369,6 +462,22 @@
    "redirect": false,
    "to": null
   },
+  "OHSS": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from abbreviations"
+   ],
+   "redirect": true,
+   "to": "Ovarian hyperstimulation syndrome"
+  },
+  "PAS": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "PAS"
+  },
   "PGAS": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -376,9 +485,39 @@
    "redirect": false,
    "to": "PGAS"
   },
+  "PHMC": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "PHMC"
+  },
+  "PIMC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Path integral Monte Carlo"
+  },
+  "PIMH": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "PMCMC": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PSSMLT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -393,6 +532,13 @@
   "Preconditioned NUTS": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Primary sample space Metropolis light transport": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -425,6 +571,13 @@
    "redirect": true,
    "to": "Parallel tempering"
   },
+  "RHMC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Riemannian manifold HMC": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -439,9 +592,37 @@
    "redirect": false,
    "to": null
   },
+  "SGFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SGLD-CV": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "SGMCMC": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SSE": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SSE"
+  },
+  "SSVS": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -554,6 +735,13 @@
    "redirect": false,
    "to": null
   },
+  "pSGLD": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "parallel tempering Monte Carlo": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -564,6 +752,13 @@
   "pivot MC": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "reSGLD": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

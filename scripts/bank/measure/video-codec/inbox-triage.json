@@ -8,6 +8,42 @@
    "why": "2D-plus-depth is a stereoscopic 3D representation format, not a compression codec."
   }
  ],
+ "3D-HEVC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "3D-HEVC is a real HEVC extension standard for 3D video."
+  }
+ ],
+ "3ivx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "3ivx is a real MPEG-4 video codec."
+  }
+ ],
+ "AITISA standards": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Collective of standards, not a single codec."
+  }
+ ],
+ "ANIM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Page-scrape fragment; not a known video codec."
+  }
+ ],
  "ANSI/SCTE 24-22 2013": [
   {
    "outcome": "rejected",
@@ -27,6 +63,77 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Animated PNG; FFmpeg implements it as a video codec"
+  },
+  {
+   "first_why": "Image format, though FFmpeg lists it as a codec; animated PNG is not really video.",
+   "found_n": 7,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "FFmpeg classifies APNG as a video codec; animated lossless frames."
+  }
+ ],
+ "ARRIRAW": [
+  {
+   "first_why": "Camera raw format, compressed video recording; borderline codec.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "ARRI camera raw video codec, listed on Wikipedia's list of codecs."
+  }
+ ],
+ "ART": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Fragment from HEVC page; not a codec."
+  }
+ ],
+ "AV1 (libaom)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:50 UTC",
+   "why": ""
+  }
+ ],
+ "AVC1": [
+  {
+   "of": "H.264",
+   "outcome": "aliased to H.264",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "AVC1 is the fourcc for H.264/AVC."
+  }
+ ],
+ "AVCHD": [
+  {
+   "first_why": "Recording format container/spec using H.264, not strictly a codec.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Recording format specification; the video codec inside is H.264."
+  }
+ ],
+ "AVIzlib LCL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "AVIzlib LCL is a real lossless video codec."
   }
  ],
  "AVS1-P10": [
@@ -115,6 +222,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Gryphon's Anim Compressor, a real FFmpeg video codec"
+  },
+  {
+   "first_why": "FFmpeg ID for Gryphon's Anim Compressor; real but name is identifier",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Gryphon's Anim Compressor, a real FFmpeg video codec"
   }
  ],
  "AV_CODEC_ID_ARGO": [
@@ -127,6 +244,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Argonaut Games video codec, decoded by FFmpeg"
+  },
+  {
+   "first_why": "FFmpeg ID for Argonaut Games video codec; name is identifier",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Argonaut Games video codec, decoded by FFmpeg"
   }
  ],
  "AV_CODEC_ID_FMVC": [
@@ -138,6 +265,16 @@
    "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
+   "why": "FM Screen Capture Codec, a real video codec"
+  },
+  {
+   "first_why": "FM Screen Capture Codec; real but ID given as name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
    "why": "FM Screen Capture Codec, a real video codec"
   }
  ],
@@ -163,6 +300,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "MS Expression Encoder Screen codec, a real video codec"
+  },
+  {
+   "first_why": "MS Expression Encoder Screen codec; ID given as name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "MS Expression Encoder Screen codec, a real video codec"
   }
  ],
  "AV_CODEC_ID_MV30": [
@@ -174,6 +321,16 @@
    "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
+   "why": "MidiVid 3.0, a real video codec; FFmpeg codec ID"
+  },
+  {
+   "first_why": "MidiVid 3.0 codec; ID given as name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
    "why": "MidiVid 3.0, a real video codec; FFmpeg codec ID"
   }
  ],
@@ -187,6 +344,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "MidiVid VQ, a real video codec; FFmpeg codec ID"
+  },
+  {
+   "first_why": "MidiVid VQ codec; ID given as name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "MidiVid VQ, a real video codec; FFmpeg codec ID"
   }
  ],
  "AV_CODEC_ID_MVHA": [
@@ -199,6 +366,63 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "MidiVid Archive, a real lossless video codec; FFmpeg codec ID"
+  },
+  {
+   "first_why": "MidiVid Archive codec; ID given as name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "MidiVid Archive, a real lossless video codec; FFmpeg codec ID"
+  }
+ ],
+ "Apple Animation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Apple Animation is a real QuickTime video codec."
+  }
+ ],
+ "Apple ProRes 422 / ProRes 4444": [
+  {
+   "of": "Apple ProRes",
+   "outcome": "aliased to ProRes",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "ProRes 422/4444 are variants of Apple ProRes"
+  }
+ ],
+ "Apple ProRes 4444": [
+  {
+   "of": "Apple ProRes",
+   "outcome": "aliased to ProRes",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "ProRes 4444 is a variant of Apple ProRes"
+  }
+ ],
+ "Arc": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Not a codec; AV1 page fragment."
+  }
+ ],
+ "Arc [ 154 ]": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Citation-marked fragment, not a codec."
   }
  ],
  "BRender PIX": [
@@ -213,6 +437,79 @@
    "why": "BRender PIX is a still image format, not video compression"
   }
  ],
+ "BiM": [
+  {
+   "first_why": "BiM is MPEG-7 binary format for metadata, not video codec.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "MPEG-7 binary metadata format, not video."
+  }
+ ],
+ "Blackbird": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Blackbird is a real video codec by Forbidden Technologies."
+  }
+ ],
+ "Blackbird FORscene": [
+  {
+   "of": "Blackbird",
+   "outcome": "left: alias of 'Blackbird', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "FORscene codec is the Blackbird codec family."
+  }
+ ],
+ "Blackmagic RAW": [
+  {
+   "first_why": "Raw video recording format with compression; borderline codec.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Blackmagic's proprietary compressed raw video codec."
+  }
+ ],
+ "Blu-code": [
+  {
+   "first_why": "Blu-code is an uncertain obscure codec name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Obscure listed name; can't confirm codec versus encoder product."
+  }
+ ],
+ "CAI Format": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "CAI Format is a real historical video codec."
+  }
+ ],
+ "CAL": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Fragment from HEVC page; not a codec."
+  }
+ ],
  "CD+G": [
   {
    "first_why": "Karaoke graphics format, not clearly a video codec",
@@ -223,6 +520,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:36 UTC",
    "why": "CD+G is a karaoke subcode graphics format, not video compression"
+  }
+ ],
+ "CDF": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Fragment from HEVC page; not a codec."
+  }
+ ],
+ "CIN": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Fragment from HEVC page; not a codec."
   }
  ],
  "CRI": [
@@ -237,6 +552,123 @@
    "why": "Cintel RAW is a scanner still-image format"
   }
  ],
+ "CTW": [
+  {
+   "first_why": "CTW could be a codec; ambiguous.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Ambiguous acronym; can't confirm which codec is meant."
+  }
+ ],
+ "CU-SeeMe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "CU-SeeMe has its own video codec."
+  }
+ ],
+ "CU-SeeMe video codec": [
+  {
+   "of": "CU-SeeMe",
+   "outcome": "left: alias of 'CU-SeeMe', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Same codec, longer name."
+  }
+ ],
+ "Canon Cinema RAW Light": [
+  {
+   "first_why": "Canon compressed raw video format; borderline codec.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Canon's proprietary compressed raw video codec."
+  }
+ ],
+ "Cell-B": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Cell-B is a real Sun video codec."
+  }
+ ],
+ "Cinema Craft Encoder": [
+  {
+   "first_why": "Cinema Craft Encoder is an MPEG-2 encoder product, not codec.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MPEG-2",
+   "outcome": "aliased to MPEG-2",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Commercial MPEG-2 encoder implementation."
+  }
+ ],
+ "Cinema Craft Encoder SP2": [
+  {
+   "of": "Cinema Craft Encoder",
+   "outcome": "left: alias of 'Cinema Craft Encoder', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "SP2 is a version of the same product."
+  }
+ ],
+ "DCVC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Real neural video codec series from Microsoft."
+  }
+ ],
+ "DM": [
+  {
+   "first_why": "DM ambiguous; possibly Digital Media codec.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Delta modulation, a compression method listed in a navbox, not a video codec"
+  }
+ ],
+ "DMC": [
+  {
+   "first_why": "DMC ambiguous; possibly Dirac-related.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Dynamic Markov compression, a general lossless method, not a video codec"
+  }
+ ],
+ "DNxHR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "DNxHR is a real Avid video codec."
+  }
+ ],
  "DPX": [
   {
    "first_why": "Image/frame sequence format; mostly uncompressed",
@@ -249,6 +681,148 @@
    "why": "DPX is a still frame format, mostly uncompressed"
   }
  ],
+ "DST": [
+  {
+   "first_why": "DST likely Digital Subband Video 2 abbreviation; ambiguous.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Direct Stream Transfer, a lossless audio codec for SACD"
+  }
+ ],
+ "DVC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "DVC (Deep Video Compression) is a real neural video codec paper."
+  }
+ ],
+ "DVCPRO HD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "DVCPRO HD is a real Panasonic video codec."
+  }
+ ],
+ "DXD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "DXD is an audio format, not video codec."
+  }
+ ],
+ "Daniel2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Daniel2 is a real Cinegy video codec."
+  }
+ ],
+ "Digital Betacam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Digital Betacam is listed in List of codecs; real video format."
+  }
+ ],
+ "Digital Subband Video 2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Digital Subband Video 2 is a real codec by Duck/On2."
+  }
+ ],
+ "Enhanced Compression Model": [
+  {
+   "first_why": "ECM is an exploratory beyond-VVC software model, not a released codec.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Named beyond-VVC exploratory video compression scheme from JVET."
+  }
+ ],
+ "FFavs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "FFavs is a real lossless video codec."
+  }
+ ],
+ "FS-1023": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "FS-1023 is a speech codec, not video."
+  }
+ ],
+ "FastCodec": [
+  {
+   "first_why": "FastCodec is a lesser-known codec name; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Named lossless video codec on the List of codecs"
+  }
+ ],
+ "Firebird": [
+  {
+   "of": "Blackbird",
+   "outcome": "left: alias of 'Blackbird', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Firebird is the original FORscene codec, predecessor of Blackbird."
+  }
+ ],
+ "Flash Video": [
+  {
+   "first_why": "Flash Video is a container format; codecs are Sorenson/VP6.",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Container format; its codecs are Sorenson Spark and VP6"
+  }
+ ],
+ "Fractal": [
+  {
+   "first_why": "Fractal compression is a technique, not a named codec.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Compression technique, not a named codec"
+  }
+ ],
  "GIF": [
   {
    "first_why": "Image format with animation; borderline video codec",
@@ -259,6 +833,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Animated GIF; FFmpeg implements it as a video codec"
+  },
+  {
+   "first_why": "Image format, though FFmpeg lists it as a codec ID; borderline video codec.",
+   "found_n": 7,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "FFmpeg video codec ID; GIF is used to encode animated frames."
+  }
+ ],
+ "GPMI": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "GPMI is an interface, not a video codec."
   }
  ],
  "Game Boy Advance Video": [
@@ -268,6 +861,33 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Game Boy Advance Video is a real video format with its own compression for GBA."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Real video format for Game Boy Advance, named Wikipedia article."
+  }
+ ],
+ "H.262/MPEG-2": [
+  {
+   "of": "MPEG-2",
+   "outcome": "aliased to MPEG-2",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "H.262 is MPEG-2 Video."
+  }
+ ],
+ "H.262/MPEG-2 Video": [
+  {
+   "of": "MPEG-2",
+   "outcome": "aliased to MPEG-2",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "H.262/MPEG-2 Video is MPEG-2."
   }
  ],
  "H.264/SVC": [
@@ -278,6 +898,163 @@
    "verdict": "alias",
    "when": "2026-12-18 01:36 UTC",
    "why": "SVC is an Annex G extension of H.264/AVC; variant of H.264."
+  }
+ ],
+ "H.266/MPEG-I VVC": [
+  {
+   "of": "VVC",
+   "outcome": "aliased to VVC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "H.266 is VVC."
+  }
+ ],
+ "HD VMD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "HD VMD is a disc format, not a codec"
+  }
+ ],
+ "HDCAM": [
+  {
+   "first_why": "HDCAM is a tape format with its own compression; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Sony HDCAM has its own DCT-based video compression."
+  }
+ ],
+ "HDCAM SR": [
+  {
+   "first_why": "HDCAM SR is a tape format using MPEG-4 Studio Profile; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HDCAM",
+   "outcome": "left: alias of 'HDCAM', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Higher-grade variant of HDCAM."
+  }
+ ],
+ "HDV": [
+  {
+   "first_why": "HDV is a recording format using MPEG-2; borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Exposed as a named codec in QuickTime and editing software."
+  }
+ ],
+ "HDX4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "HDX4 is a real video codec in Wikipedia's Video codecs category."
+  }
+ ],
+ "HEVC (H.265)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "HEVC/H.265 is a real video codec"
+  }
+ ],
+ "HTJ2K": [
+  {
+   "first_why": "HTJ2K is a JPEG 2000 part usable for video; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "JPEG 2000",
+   "outcome": "aliased to JPEG 2000",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "High Throughput JPEG 2000 is Part 15 of JPEG 2000."
+  }
+ ],
+ "Hybrid Digital Coding": [
+  {
+   "first_why": "Hybrid Digital Coding is obscure; unclear if a video codec",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "HD Radio audio codec, not video"
+  }
+ ],
+ "IVC": [
+  {
+   "first_why": "IVC (Internet Video Coding, MPEG) exists, but listing context on AV1 page unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Internet Video Coding, MPEG video coding standard ISO/IEC 14496-33"
+  }
+ ],
+ "IgCodec": [
+  {
+   "first_why": "IgCodec unknown to me; listed in codec list",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Named lossless video codec on the List of codecs"
+  }
+ ],
+ "Indeo 3, Indeo 4, Indeo 5": [
+  {
+   "first_why": "Indeo 3/4/5 are real codecs but line is a mashed string with versions",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Indeo",
+   "outcome": "aliased to Indeo",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Version list of Indeo video codecs"
+  }
+ ],
+ "Infobridge Pte. Ltd.": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "A company name, not a codec"
+  }
+ ],
+ "Intel Quick Sync Video": [
+  {
+   "first_why": "Hardware encoder/decoder technology, not strictly a codec",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Intel hardware video codec, in Wikipedia's Category:Video codecs"
   }
  ],
  "JPEG 2000": [
@@ -302,6 +1079,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Animated JPEG XL, implemented as a video codec in FFmpeg"
+  },
+  {
+   "first_why": "Animated JPEG XL; image format variant",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Animated JPEG XL, implemented as a video codec in FFmpeg"
   }
  ],
  "LJPEG": [
@@ -316,6 +1103,154 @@
    "why": "Lossless JPEG is a still-image codec"
   }
  ],
+ "LPEC": [
+  {
+   "first_why": "LPEC is an audio codec likely; not clearly video",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Lossless audio compression, not video"
+  }
+ ],
+ "M3": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "M3 is a chip/vendor ambiguity, not a codec"
+  }
+ ],
+ "MOVIE Index": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "MOVIE Index is a quality metric, not a codec"
+  }
+ ],
+ "MPEG": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "MPEG is a standards group, not a codec"
+  }
+ ],
+ "MPEG Immersive Video": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "MPEG Immersive Video is a real standardized video compression standard."
+  }
+ ],
+ "MPEG-4 ASP": [
+  {
+   "of": "MPEG-4 Part 2",
+   "outcome": "aliased to MPEG-4 Part 2",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "MPEG-4 ASP is the Advanced Simple Profile of Part 2"
+  }
+ ],
+ "MPEG-4 Part 2 (MPEG-4 Visual)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:50 UTC",
+   "why": ""
+  }
+ ],
+ "MPEG-4 SStP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "MPEG-4 SStP is a real video profile/codec (Simple Studio Profile)"
+  }
+ ],
+ "MPEG-H": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "MPEG-H is a standards suite, not a single codec"
+  }
+ ],
+ "MT9": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "MT9 is a chip family, not a codec"
+  }
+ ],
+ "MT96XX": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "MT96XX is a chip series, not a codec"
+  }
+ ],
+ "MT9950": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "MT9950 is a chip, not a codec"
+  }
+ ],
+ "MUSE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "MUSE is an analog HDTV system/namesake, not a codec here"
+  }
+ ],
+ "MV-HEVC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "MV-HEVC is a real HEVC multiview extension."
+  }
+ ],
+ "Motion JPEG XR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Motion JPEG XR is a real video codec"
+  }
+ ],
+ "MovieCD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "MovieCD is a real historical video codec"
+  }
+ ],
  "NETVC": [
   {
    "first_why": "IETF working group/effort, not clearly a released codec",
@@ -328,6 +1263,81 @@
    "why": "IETF video codec effort; Wikipedia files it under free video codecs"
   }
  ],
+ "NVENC": [
+  {
+   "first_why": "NVENC is a hardware encoder, not a codec per se",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Nvidia hardware video encoder, in Wikipedia's Category:Video codecs"
+  }
+ ],
+ "NeRV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "NeRV is a real implicit neural video representation/compression method."
+  }
+ ],
+ "NewTek NT25": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "NewTek NT25 is a real video codec"
+  }
+ ],
+ "Nikon N-RAW": [
+  {
+   "first_why": "Nikon raw video format; borderline codec.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Nikon's proprietary compressed raw video codec."
+  }
+ ],
+ "ORBX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "ORBX is a real video codec"
+  }
+ ],
+ "OSQ": [
+  {
+   "first_why": "OSQ is an audio codec; not video",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Original Sound Quality, a lossless audio codec"
+  }
+ ],
+ "PICtor": [
+  {
+   "first_why": "PICtor is a real historic image/video format; uncertain",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "PC Paint image file format, not a video codec"
+  }
+ ],
  "PNG": [
   {
    "first_why": "Still image format; borderline video codec",
@@ -338,6 +1348,34 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "PNG is a QuickTime/AVI video compressor, common for alpha video"
+  },
+  {
+   "first_why": "Image format, though FFmpeg lists it as a codec ID; borderline video codec.",
+   "found_n": 7,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Real QuickTime/FFmpeg video codec for lossless frames."
+  }
+ ],
+ "Pentonic": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Pentonic is a chip family, not a codec"
+  }
+ ],
+ "ProCoder": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "ProCoder is transcoding software, not a codec"
   }
  ],
  "ProRes RAW": [
@@ -365,6 +1403,68 @@
    "why": "Still image format, not used as a video codec"
   }
  ],
+ "Quadra T2": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Quadra T2 is a hardware card, not a codec"
+  }
+ ],
+ "Quadra T4": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Quadra T4 is a hardware card, not a codec"
+  }
+ ],
+ "Quick Sync Video": [
+  {
+   "first_why": "Hardware encoder tech, not strictly a codec",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel Quick Sync Video",
+   "outcome": "left: alias of 'Intel Quick Sync Video', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Short name for Intel Quick Sync Video"
+  }
+ ],
+ "RAI": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "RAI is a broadcaster, not a codec"
+  }
+ ],
+ "REDCODE": [
+  {
+   "first_why": "REDCODE is a real compressed raw video codec; decide on raw-format policy.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "RED's proprietary compressed raw video codec."
+  }
+ ],
+ "REDCODE RAW": [
+  {
+   "of": "REDCODE",
+   "outcome": "left: alias of 'REDCODE', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "REDCODE RAW is the same codec as REDCODE."
+  }
+ ],
  "RLE": [
   {
    "first_why": "Run-length encoding; generic, though MS RLE video codec exists",
@@ -375,6 +1475,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "RLE video codecs exist (Microsoft RLE, QuickTime 'rle ')"
+  }
+ ],
+ "RatDVD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "RatDVD is a DVD-ripping/encoding tool, not a codec"
   }
  ],
  "SANM": [
@@ -389,6 +1498,24 @@
    "why": "LucasArts SMUSH v2 (SANM) game video codec"
   }
  ],
+ "SD2": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "SD2 is an audio file format/namesake, not a video codec"
+  }
+ ],
+ "SES": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "SES is a satellite company, not a codec"
+  }
+ ],
  "SGA video": [
   {
    "first_why": "Real FFmpeg codec (Sega SGA game video); naming unclear",
@@ -399,6 +1526,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "Digital Pictures SGA game video codec, decoded by FFmpeg"
+  }
+ ],
+ "SHVC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "SHVC is the real scalable extension of HEVC."
   }
  ],
  "SMV": [
@@ -413,6 +1549,112 @@
    "why": "AV_CODEC_ID_SMV is Selectable Mode Vocoder, an audio codec"
   }
  ],
+ "STANAG 4198": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "STANAG 4198 is a real NATO speech codec standard, not video"
+  }
+ ],
+ "SVOPC": [
+  {
+   "first_why": "SVOPC is a speech codec; not video",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Skype speech codec"
+  }
+ ],
+ "SVT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "SVT (Scalable Video Technology) encoders for HEVC/AV1; real, though an encoder implementation."
+  }
+ ],
+ "SVT-HEVC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "SVT-HEVC is a real Intel HEVC encoder implementation."
+  }
+ ],
+ "SVT-VP9": [
+  {
+   "first_why": "SVT-VP9 is an encoder implementation, not a distinct codec.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VP9",
+   "outcome": "aliased to VP9",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Intel's encoder implementation of VP9."
+  }
+ ],
+ "Satin": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Satin is a fabric; the codec-list entry is likely an audio codec or unclear."
+  }
+ ],
+ "Schrödinger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Schrödinger is a real Dirac video codec implementation (libschroedinger)."
+  }
+ ],
+ "Skyphone MPLP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Skyphone MPLP is a speech/audio codec, not video."
+  }
+ ],
+ "Sony LPEC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Sony LPEC is an audio codec, not video."
+  }
+ ],
+ "Spirit DSP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Spirit DSP is a speech codec vendor, not video."
+  }
+ ],
+ "Spirit DSP RALCWI": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "RALCWI is a speech codec, not video."
+  }
+ ],
  "Sunplus JPEG Codecs": [
   {
    "first_why": "Sunplus JPEG codecs are a family of MJPEG-like camera codecs; not a single clear name.",
@@ -423,6 +1665,28 @@
    "verdict": "reject",
    "when": "2026-12-18 01:36 UTC",
    "why": "Family description, not a single named codec"
+  }
+ ],
+ "T.802": [
+  {
+   "of": "Motion JPEG 2000",
+   "outcome": "aliased to Motion JPEG 2000",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "T.802 is the ITU designation for Motion JPEG 2000."
+  }
+ ],
+ "Tagivan II": [
+  {
+   "first_why": "Tagivan II is an HEVC decoder implementation; not clearly a codec.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "HEVC patent licensor entity, not a codec"
   }
  ],
  "Targa Y216": [
@@ -437,6 +1701,15 @@
    "why": "Uncompressed Pinnacle TARGA YUV format, not compression"
   }
  ],
+ "Tarkin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Tarkin is a real Xiph experimental wavelet video codec."
+  }
+ ],
  "TechSmith Screen Capture Codec": [
   {
    "outcome": "accepted",
@@ -444,6 +1717,110 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "TechSmith Screen Capture Codec is a real screen-recording video codec"
+  }
+ ],
+ "Toponoky": [
+  {
+   "first_why": "Toponoky is a little-known codec in the list; type unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Named lossless video codec on the List of codecs"
+  }
+ ],
+ "Turing codec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "BBC Turing codec is a real open-source video codec."
+  }
+ ],
+ "UHDcode": [
+  {
+   "first_why": "UHDcode is Sony's UHD codec/decoder name; unclear if a codec standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Likely a commercial HEVC decoder product; cannot confirm"
+  }
+ ],
+ "V-Nova LCEVC": [
+  {
+   "of": "LCEVC",
+   "outcome": "aliased to LCEVC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "V-Nova LCEVC SDK is the vendor implementation of LCEVC."
+  }
+ ],
+ "VDOWave": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "VDOWave is a real VDOnet wavelet video codec."
+  }
+ ],
+ "VP10": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "VP10 was Google's real, though abandoned, codec merged into AV1."
+  }
+ ],
+ "VQuad HD": [
+  {
+   "first_why": "VQuad HD is a video quality assessment model, probably not a codec.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "ITU-T video quality measurement model, not a codec"
+  }
+ ],
+ "VVC (H.266)": [
+  {
+   "of": "Versatile Video Coding",
+   "outcome": "aliased to VVC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "VVC/H.266 is the same codec; MPEG-I Part 3 is its part number"
+  }
+ ],
+ "Video Coding Engine": [
+  {
+   "first_why": "AMD VCE hardware encoder block; hardware engine rather than a codec format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "AMD hardware video encoder, in Wikipedia's Category:Video codecs"
+  }
+ ],
+ "WLPC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "WLPC is a speech/audio coding term, not video."
   }
  ],
  "WMV HD": [
@@ -495,6 +1872,73 @@
    "why": "FourCC for WMV Image v2, a Windows Media Video variant"
   }
  ],
+ "X-H264UC": [
+  {
+   "first_why": "X-H264UC is Sony's H.264 variant naming; unclear as distinct codec.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Unverified Sony naming with no source behind it."
+  }
+ ],
+ "XDCAM": [
+  {
+   "first_why": "XDCAM is a recording format family using MPEG-2/AVC; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "XDCAM HD/HD422 is exposed as a named codec in editors."
+  }
+ ],
+ "XDCAM HD422": [
+  {
+   "of": "XDCAM",
+   "outcome": "left: alias of 'XDCAM', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "XDCAM HD422 is a profile variant of XDCAM."
+  }
+ ],
+ "XEB": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "XEB is an audio/other format listing, not a video codec."
+  }
+ ],
+ "XF-AVC": [
+  {
+   "first_why": "Canon XF-AVC is a recording format built on H.264; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Canon recording format: H.264 inside an MXF wrapper."
+  }
+ ],
+ "XF-HEVC": [
+  {
+   "first_why": "Canon XF-HEVC is a recording format built on HEVC; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Canon recording format: HEVC inside an MXF wrapper."
+  }
+ ],
  "YUV4": [
   {
    "first_why": "YUV4 is an FFmpeg-listed raw/uncompressed format; unclear if it counts as a codec.",
@@ -514,6 +1958,37 @@
    "verdict": "accept",
    "when": "2026-12-18 01:36 UTC",
    "why": "ZPEG is a real proprietary motion video compression technology."
+  }
+ ],
+ "ZRAW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Z CAM's ZRAW is a real raw video codec."
+  }
+ ],
+ "libcgss": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "libcgss is a CRI audio library (HCA), not video."
+  }
+ ],
+ "uvg266": [
+  {
+   "first_why": "uvg266 is a VVC encoder implementation, not a codec standard; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "H.266",
+   "outcome": "aliased to VVC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Open-source encoder implementation of VVC."
   }
  ],
  "v210": [
@@ -574,6 +2049,19 @@
    "verdict": "reject",
    "when": "2026-12-18 01:36 UTC",
    "why": "Uncompressed packed 10-bit 4:4:4 format"
+  }
+ ],
+ "x262": [
+  {
+   "first_why": "x262 is an MPEG-2 encoder implementation, not a codec itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MPEG-2",
+   "outcome": "aliased to MPEG-2",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:50 UTC",
+   "why": "Encoder implementation of MPEG-2 Video."
   }
  ]
 }

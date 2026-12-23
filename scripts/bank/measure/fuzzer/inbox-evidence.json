@@ -154,6 +154,34 @@
    "when": "2026-12-06"
   }
  ],
+ "APIFuzzer": [
+  {
+   "source": "github:arainho/awesome-api-security README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called API Fuzzer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AxMan": [
+  {
+   "source": "github:secfigo/Awesome-Fuzzing README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AxMan ActiveX Fuzzer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BFF": [
   {
    "source": "model memory",
@@ -192,6 +220,22 @@
    "when": "2026-12-06"
   }
  ],
+ "CLsmith": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "COMRaider": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ChatAFL": [
   {
    "source": "https://github.com/cpuu/awesome-fuzzing",
@@ -224,6 +268,42 @@
    "when": "2026-12-06"
   }
  ],
+ "ConFuzzius": [
+  {
+   "source": "github:wcventure/FuzzingPaper README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ContractFuzzer": [
+  {
+   "source": "github:wcventure/FuzzingPaper README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Contract Fuzzer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Crowbar": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OCaml Crowbar",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DARWIN": [
   {
    "source": "https://github.com/cpuu/awesome-fuzzing",
@@ -243,6 +323,20 @@
    "under": "google/fuzzbench/fuzzers (dir names)",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "DIE": [
+  {
+   "source": "github:wcventure/FuzzingPaper README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DIE fuzzer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DIFUZE": [
@@ -323,6 +417,14 @@
    "when": "2026-12-06"
   }
  ],
+ "EvoMaster": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Evo Master",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FANS": [
   {
    "source": "https://github.com/cpuu/awesome-fuzzing",
@@ -377,6 +479,20 @@
    "text": "Fluffy",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Fuzz4All": [
+  {
+   "source": "github:wcventure/FuzzingPaper README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FuzzFactory": [
@@ -491,6 +607,14 @@
    "when": "2026-12-06"
   }
  ],
+ "GraphicsFuzz": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called glsl-fuzz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GreyOne": [
   {
    "source": "https://github.com/cpuu/awesome-fuzzing",
@@ -515,6 +639,60 @@
    "when": "2026-12-21"
   }
  ],
+ "HEALER": [
+  {
+   "source": "github:wcventure/FuzzingPaper README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:xairy/linux-kernel-exploitation README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Healer fuzzer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HFL": [
+  {
+   "source": "github:wcventure/FuzzingPaper README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:xairy/linux-kernel-exploitation README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hybrid Fuzzing on the Linux Kernel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Harvey": [
+  {
+   "source": "wiki:Harvey (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Harvey fuzzer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hawkeye": [
   {
    "source": "https://github.com/cpuu/awesome-fuzzing",
@@ -529,6 +707,20 @@
    "text": "Hoedur",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HyperCube": [
+  {
+   "source": "github:wcventure/FuzzingPaper README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Hyper-Cube, HyperCube",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HyperPill": [
@@ -547,6 +739,20 @@
    "when": "2026-12-06"
   }
  ],
+ "ILF": [
+  {
+   "source": "github:wcventure/FuzzingPaper README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IMF": [
   {
    "source": "https://github.com/cpuu/awesome-fuzzing",
@@ -555,12 +761,56 @@
    "when": "2026-12-06"
   }
  ],
+ "IOCTL Fuzzer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ioctlfuzzer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ISIC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IP Stack Integrity Checker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "InsTrim": [
   {
    "source": "https://github.com/cpuu/awesome-fuzzing",
    "text": "InsTrim",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IoTFuzzer": [
+  {
+   "source": "github:wcventure/FuzzingPaper README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IoT Fuzzer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ItyFuzz": [
+  {
+   "source": "github:wcventure/FuzzingPaper README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Ity Fuzz, ityfuzz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IvySyn": [
@@ -585,6 +835,14 @@
    "text": "Janus",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Jazzer.js": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JazzerJS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "KRACE": [
@@ -699,6 +957,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Mayhem": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Fuzzing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ForAllSecure Mayhem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Medusa": [
+  {
+   "source": "github:wcventure/FuzzingPaper README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Medusa fuzzer, medusa",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MiniFuzz": [
   {
    "source": "https://github.com/secfigo/Awesome-Fuzzing",
@@ -739,6 +1025,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PHP-Fuzzer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called php fuzzer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ParmeSan": [
   {
    "source": "https://github.com/cpuu/awesome-fuzzing",
@@ -751,6 +1045,14 @@
    "text": "Parmesan",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ProcessorFuzz": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Pythia": [
@@ -775,6 +1077,20 @@
    "text": "REST-ler",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RFUZZ": [
+  {
+   "source": "github:wcventure/FuzzingPaper README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "RGFuzz": [
@@ -817,6 +1133,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Revizor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RustSmith": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SAVIOR": [
   {
    "source": "https://github.com/s4n7h0/Awesome-AFL",
@@ -849,6 +1181,28 @@
    "when": "2026-12-06"
   }
  ],
+ "SQLancer": [
+  {
+   "source": "github:zhangysh1995/awesome-database-testing README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Synthesized Query Lancer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sharefuzz": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SharpFuzz": [
   {
    "source": "https://github.com/s4n7h0/Awesome-AFL",
@@ -865,12 +1219,34 @@
    "when": "2026-12-07"
   }
  ],
+ "SiliFuzz": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Skyfire": [
   {
    "source": "https://github.com/cpuu/awesome-fuzzing",
    "text": "Skyfire",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Smartian": [
+  {
+   "source": "github:wcventure/FuzzingPaper README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Snowboard": [
@@ -927,6 +1303,34 @@
    "when": "2026-12-06"
   }
  ],
+ "TheHuzz": [
+  {
+   "source": "github:wcventure/FuzzingPaper README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called The Huzz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TnT-Fuzzer": [
+  {
+   "source": "github:arainho/awesome-api-security README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tntfuzzer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Transynther": [
   {
    "source": "https://github.com/cpuu/awesome-fuzzing",
@@ -941,6 +1345,14 @@
    "text": "Unicorefuzz",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Verismith": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "WINNIE": [
@@ -991,12 +1403,104 @@
    "when": "2026-12-07"
   }
  ],
+ "afl.rs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cargo-afl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "autofz": [
   {
    "source": "https://github.com/cpuu/awesome-fuzzing",
    "text": "autofz",
    "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "beSTORM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Beyond Security beSTORM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "crashme": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Fuzzing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cross_fuzz": [
+  {
+   "source": "github:wcventure/FuzzingPaper README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called cross-fuzz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "mangleme": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "python-afl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called py-afl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ref_fuzz": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "spirv-fuzz": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "wasm-smith": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "wtf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called what the fuzz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

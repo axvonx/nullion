@@ -27,6 +27,8 @@ id: template-engine · domain: languages-tools · status: approved
 - Lustache (auto)
 - Smarty (auto)
 - Haml | HTML Abstraction Markup Language (auto)
+- Ace (auto)
+- HEEx (auto)
 
 ## Memory leak
 - FreeMarker | FTL | Apache FreeMarker (auto)
@@ -44,6 +46,7 @@ id: template-engine · domain: languages-tools · status: approved
 - PHP Text Template (auto)
 - Antlers (auto)
 - Underscore.js templates | Underscore templates (auto)
+- Amber (auto)
 
 ## Race condition
 - MiniJinja (auto)
@@ -85,6 +88,18 @@ id: template-engine · domain: languages-tools · status: approved
 - Mojo::Template (auto)
 - templ (auto)
 - Text::Xslate | Xslate (auto)
+- Airspeed (auto)
+- Cosmo (auto)
+- Enlive (auto)
+- ErlyDTL (auto)
+- Jamon (auto)
+- Jtwig (auto)
+- NHaml (auto)
+- NVelocity (auto)
+- Qute (auto)
+- Spark View Engine (auto)
+- Yarte (auto)
+- fasttemplate (auto)
 
 ## Heisenbug
 - Open Power Template | OPT (auto)
@@ -151,6 +166,17 @@ id: template-engine · domain: languages-tools · status: approved
 - Rythm (auto)
 - Sailfish (auto)
 - Shpaml (auto)
+- Heist (auto)
+- CL-EMB (auto)
+- Horrorshow (auto)
+- Nustache (auto)
+- Rinja (auto)
+- Ructe (auto)
+- Template::Alloy (auto)
+- Template::Tiny (auto)
+- Text::MicroTemplate (auto)
+- bbmustache (auto)
+- upon (auto)
 
 ## Bit Flip
 - WebMacro
@@ -158,4 +184,5 @@ id: template-engine · domain: languages-tools · status: approved
 
 ## Inbox
 - ECR (suggested: race)
-- Heist (suggested: heisenbug)
+- Calliope (suggested: heisenbug)
+- Spark (suggested: npe)

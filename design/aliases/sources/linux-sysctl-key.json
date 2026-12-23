@@ -232,6 +232,20 @@
   }
  },
  "names": {
+  "ECN": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "ECN"
+  },
+  "IPv6 privacy extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Kernel panic of death": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -246,6 +260,43 @@
    "redirect": true,
    "to": "Kernel panic"
   },
+  "MPTCP": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "Multipath TCP"
+  },
+  "Multipath TCP": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Multipath TCP"
+  },
+  "SACK": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Transmission Control Protocol"
+  },
+  "TCP ECN": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TCP SACK": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Transmission Control Protocol"
+  },
   "aio-max-nr": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -259,6 +310,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "dnotify": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Dnotify"
   },
   "exception-trace": {
    "disambiguation": false,

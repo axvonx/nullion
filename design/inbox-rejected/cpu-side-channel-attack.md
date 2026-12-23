@@ -160,3 +160,29 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Osvik-Shamir-Tromer attack | Osvik et al (suggested: leak) — Author-list label covering two attacks (Prime+Probe, Evict+Time), not one named attack
 - Streamline (suggested: race) — Covert channel between colluding processes; recovers no victim's secret data
+
+## 2026-12-23
+
+- AMD Prefetch Attacks (suggested: leak) — Descriptive paper title; its attacks carry other names such as Prefetch+Reload.
+- Brumley-Boneh attack (suggested: race) — Algorithmic RSA timing over the network, not a microarchitectural channel.
+- Clangover (suggested: heisenbug) — Compiler-introduced secret-dependent branch: software timing, not a microarchitectural channel.
+- Minerva (suggested: leak) — Algorithmic nonce-length timing on smartcards and libraries, not microarchitectural.
+- Prefetch side-channel attack (suggested: leak) — Generic phrase for a class, not a specific named attack.
+- TPM-Fail (suggested: race) — Algorithmic nonce-length timing in TPM ECDSA, not a microarchitectural channel.
+- A Dirty Little History (suggested: heisenbug) — Paper/talk title about history, not an attack name.
+- Beating the L1 cache with value speculation (suggested: heisenbug) — Paper title on value speculation, not a named attack.
+- CPU Introspection: Intel Load Port Snooping (suggested: race) — Descriptive blog or talk title, not a named attack.
+- JackHammer (suggested: heisenbug) — JackHammer is a Rowhammer-style attack on Intel FPGA/cache; fault/DRAM based, though leaks cache. Out of scope.
+- SGX Fail: How Stuff Gets eXposed (suggested: race) — SGX.Fail is a site/disclosure collection of SGX attacks, not one attack.
+- Speculator (suggested: heisenbug) — Speculator is an analysis tool for speculative execution, not an attack.
+- __[CVE-2015-0565 (suggested: heisenbug) — CVE identifier only.
+- __[CVE-2016-6728 (suggested: heisenbug) — CVE identifier only.
+- __[CVE-2018-9442 (suggested: heisenbug) — CVE identifier only.
+- __[CVE-2019-0162 (suggested: heisenbug) — CVE identifier only.
+- __[CVE-2019-0174 (suggested: heisenbug) — CVE identifier only.
+- __[CVE-2021-26341 (suggested: heisenbug) — CVE identifier only.
+- __[CVE-2021-30747 (suggested: heisenbug) — CVE identifier only.
+- __[CVE-2021-42114 (suggested: heisenbug) — CVE identifier only.
+- __[CVE-2022-21233 (suggested: heisenbug) — CVE identifier only.
+- __[CVE-2023-20583 (suggested: heisenbug) — CVE identifier only.
+- __[CVE-2024-2193 (suggested: heisenbug) — CVE identifier only.

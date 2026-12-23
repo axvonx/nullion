@@ -16,6 +16,8 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - Godot Physics (auto)
 - Unity Physics | DOTS Physics (auto)
 - MuJoCo | MuJoCo Physics | Multi-Joint dynamics with Contact | MuJoCo MJX (auto)
+- Arcade Physics | Phaser Arcade Physics (auto)
+- JBox2D (auto)
 
 ## Memory leak
 - Cannon.js | cannon-es (auto)
@@ -24,6 +26,8 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - LiquidFun (auto)
 - Ammo.js (auto)
 - PhysicsJS (auto)
+- APE | ActionScript Physics Engine (auto)
+- bevy_xpbd (auto)
 
 ## Race condition
 - Euphoria | NaturalMotion Euphoria (auto)
@@ -44,10 +48,25 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - Aether.Physics2D (auto)
 - Avian (auto)
 - VPhysics (auto)
+- NVIDIA Warp (auto)
+- ARCSim (auto)
+- Bounce (auto)
+- Box2DFlash (auto)
+- Fisix (auto)
+- Goblin Physics (auto)
+- Moby (auto)
+- Motor2 (auto)
+- NVIDIA APEX (auto)
+- NVIDIA Blast (auto)
+- NVIDIA Flow (auto)
+- Vega FEM (auto)
+- Velcro Physics (auto)
+- qu3e (auto)
+- verlet-js (auto)
 
 ## Heisenbug
 - Meqon | Meqon Game Dynamics (auto)
-- Phyz (auto)
+- Phyz | Dax Phyz (auto)
 - OE-Cake! (auto)
 - p2.js (auto)
 - OimoPhysics | Oimo.js (auto)
@@ -91,11 +110,23 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - Nimble Physics (auto)
 - NvCloth (auto)
 - OpenTissue (auto)
+- Drake (auto)
+- Edyn (auto)
+- JaxSim (auto)
+- JigLibFlash (auto)
+- JigLibJS (auto)
+- MuJoCo Warp (auto)
+- Phys2D (auto)
+- Physaxe (auto)
+- Rubikon (auto)
+- True Axis (auto)
+- WOW-Engine (auto)
+- gradSim (auto)
 
 ## Bit Flip
 - Digital Molecular Matter
   note: Pixelux's finite-element engine made wood splinter, glass shatter and metal bend in real time for Star Wars: The Force Unleashed in 2008.
 
 ## Inbox
-- Drake (suggested: heisenbug)
-- NVIDIA Warp (suggested: race)
+- Box2DWeb (suggested: leak)
+- Fisix Engine (suggested: race)

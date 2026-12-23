@@ -1,4 +1,52 @@
 {
+ "4:2 compressor tree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called (4;2) compressor tree, 4-2 compressor tree",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Additive FFT multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cantor additive FFT, Gao-Mateer, additive FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Balanced delay tree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called balanced delay tree multiplier",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Berlekamp multiplier": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Berlekamp bit-serial multiplier, dual basis multiplier",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bernstein's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bernstein constant multiplication, Bernstein's multiplication by constants",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bipartite modular multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bipartite multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Blakley's algorithm": [
   {
    "source": "model memory",
@@ -15,6 +63,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Bull-Horrocks algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BHA, BHM, Bull–Horrocks",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cantor–Kaltofen algorithm": [
   {
    "source": "model memory",
@@ -23,12 +79,76 @@
    "when": "2026-12-21"
   }
  ],
+ "Chinese rod multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called counting-rod multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Coarsely Integrated Hybrid Scanning": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CIHS, CIHS Montgomery multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Coarsely Integrated Operand Scanning": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CIOS, CIOS Montgomery multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Comb method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called López–Dahab comb, comb multiplication, left-to-right comb method, left-to-right comb multiplication, right-to-left comb method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "De–Kurur–Saha–Saptharishi algorithm": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Digit-serial multiplier": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called digit-serial multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Finely Integrated Operand Scanning": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FIOS, FIOS Montgomery multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Finely Integrated Product Scanning": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FIPS Montgomery multiplication, FIPS method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Finger multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called finger math multiplication, finger multiplication method, multiplying on fingers",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Harvey–Hoeven algorithm": [
@@ -55,6 +175,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Irrational base discrete weighted transform": [
+  {
+   "source": "wiki:Irrational base discrete weighted transform",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DWT multiplication, IBDWT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Japanese stick multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Japanese multiplication, line multiplication, stick multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Karatsuba": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called binary Karatsuba",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Kochanski multiplication": [
   {
    "source": "https://en.wikipedia.org/wiki/Kochanski_multiplication",
@@ -63,12 +213,74 @@
    "when": "2026-12-07"
   }
  ],
+ "Line multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Chinese stick method, Japanese multiplication, stick multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Log-antilog table multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called exp-log tables, log table multiplication, logarithm table method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Logarithm multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called log tables, multiplication by logarithms",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "López-Dahab multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lopez-Dahab comb method, López–Dahab multiplier",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Mulders' short product": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mulders multiplication, Mulders' algorithm, short product",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nikhilam method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nikhilam Sutra, Nikhilam multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nikhilam sutra": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Nikhilam multiplication, all from 9 and the last from 10",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Overturned-stairs tree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OS tree, overturned stairs multiplier",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Preparata–Sarwate algorithm": [
@@ -87,6 +299,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Schönhage's triadic algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Schönhage ternary multiplication, triadic Schönhage-Strassen",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Schönhage–Strassen": [
   {
    "source": "https://en.wikipedia.org/wiki/Multiplication_algorithm",
@@ -101,6 +321,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Separated Operand Scanning": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SOS, SOS Montgomery multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Shift-and-add algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_arithmetic_algorithms",
@@ -109,12 +337,38 @@
    "when": "2026-12-06"
   }
  ],
+ "Three-prime NTT multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called multi-modular NTT, three primes FFT, three-prime FFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Toom–Cook multiplication": [
   {
    "source": "https://en.wikipedia.org/wiki/Computational_complexity_of_mathematical_operations",
    "text": "Mixed-level Toom–Cook",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Toom-6'n'half, Toom-6h",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Toom-8'n'half, Toom-8h",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Toom-42, unbalanced multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Trachtenberg system": [
@@ -123,6 +377,14 @@
    "text": "Trachtenberg system",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vedic multiplier": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Urdhva Tiryagbhyam multiplier",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "grid method": [

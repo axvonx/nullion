@@ -124,3 +124,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/garbage-collection-algorithm.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 03:43 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (33): ART Concurrent Copying, Age-oriented collection, Brooks's collector, CPython cycle collector, Dijkstra's on-the-fly collector, GHC nonmoving collector, Generational Immix, Haddon-Waite, Hughes's algorithm, Indirect reference counting, Jonkers's compaction, Ladin-Liskov collector, Lazy reference counting, Lease-based garbage collection, Lermen-Maurer, Lua incremental collector, MC², Minsky's copying collector, Mostly parallel garbage collection, Pauseless, Perceus, RGenGC, Reference listing, RincGC, Riptide, SGen, Scavenger, Schism, Staccato, Stopless, Balanced, optavgpause, optthruput.
+- Folded into an existing answer as an alias (2): Deutsch-Bobrow -> deferred reference counting, iCMS -> Concurrent Mark Sweep.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/garbage-collection-algorithm.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

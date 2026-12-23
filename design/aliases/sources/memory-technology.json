@@ -3070,6 +3070,13 @@
    "redirect": true,
    "to": "3D XPoint"
   },
+  "3D flash": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "3D vertical NAND": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3428,6 +3435,13 @@
    "redirect": true,
    "to": "CD-ROM"
   },
+  "CDRAM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "CF-I": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3550,6 +3564,15 @@
    "rcats": [],
    "redirect": true,
    "to": "Random-access memory"
+  },
+  "Conductive-bridging RAM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Programmable metallization cell"
   },
   "Copy-back": {
    "disambiguation": false,
@@ -3921,6 +3944,15 @@
    "redirect": false,
    "to": null
   },
+  "Execution trace cache": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "NetBurst"
+  },
   "External HDD": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3990,6 +4022,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Dynamic random-access memory"
+  },
+  "FTJ": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "FTJ"
   },
   "Fast Page Mode DRAM": {
    "disambiguation": false,
@@ -4202,6 +4241,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Floppy disk"
+  },
+  "Floating-gate avalanche MOS": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Floopy disk": {
    "disambiguation": false,
@@ -4494,6 +4540,13 @@
    "redirect": true,
    "to": "Floppy disk"
   },
+  "Load-reduced DIMM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Low Power SDRAM": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4733,6 +4786,13 @@
    "redirect": true,
    "to": "CPU cache"
   },
+  "Multi-Channel DRAM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Multi-ported Cache": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4753,6 +4813,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Dynamic random-access memory"
+  },
+  "Multiplexed rank DIMM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "NAND flash drive": {
    "disambiguation": false,
@@ -4809,6 +4876,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Programmable ROM"
+  },
+  "One-transistor SRAM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Optane DC": {
    "disambiguation": false,
@@ -5119,6 +5193,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Read-only memory"
+  },
+  "Pseudo SRAM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Quad speed CD-ROM": {
    "disambiguation": false,
@@ -5486,6 +5567,15 @@
    "redirect": true,
    "to": "Synchronous dynamic random-access memory"
   },
+  "Small outline DIMM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "DIMM"
+  },
   "SmartCache": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5520,6 +5610,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Solid-state drive"
+  },
+  "Spin-orbit torque MRAM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Spin-transfer torque magnetoresistive random access memory": {
    "disambiguation": false,
@@ -5579,6 +5676,13 @@
    "redirect": true,
    "to": "Synchronous dynamic random-access memory"
   },
+  "SyncLink DRAM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Synchronous Dynamic Random Access": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5592,6 +5696,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Synchronous dynamic random-access memory"
+  },
+  "TROM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TROS": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "TROS"
   },
   "Terabytes written": {
    "disambiguation": false,
@@ -5614,6 +5732,15 @@
    "redirect": true,
    "to": "USB flash drive"
   },
+  "Thyristor RAM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "T-RAM"
+  },
   "U drive": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5629,6 +5756,13 @@
    ],
    "redirect": true,
    "to": "SD card"
+  },
+  "URAM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "USB Flash": {
    "disambiguation": false,
@@ -5909,6 +6043,20 @@
    "rcats": [],
    "redirect": false,
    "to": "Yellow Book"
+  },
+  "Zero bus turnaround SRAM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Zero-capacitor RAM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Zipstick": {
    "disambiguation": false,

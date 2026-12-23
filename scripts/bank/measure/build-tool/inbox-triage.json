@@ -1,4 +1,50 @@
 {
+ "Amper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Amper is JetBrains' build tool for Kotlin projects."
+  }
+ ],
+ "Bach": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Bach is a Java build tool by Christian Stein (sormuras/bach)."
+  }
+ ],
+ "Blaze": [
+  {
+   "of": "Bazel",
+   "outcome": "aliased to Bazel",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Blaze is Google's internal predecessor of Bazel."
+  }
+ ],
+ "Bloop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Bloop is a Scala build server/compile tool."
+  }
+ ],
+ "Broccoli": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Broccoli.js is a JavaScript asset build tool."
+  }
+ ],
  "Browserify": [
   {
    "first_why": "Bundler for Node; builds browser bundles, but scope lists webpack/Rollup; likely in, owner should confirm.",
@@ -11,6 +57,27 @@
    "why": "JavaScript bundler that builds browser bundles from source; bundlers are in scope."
   }
  ],
+ "Brunch": [
+  {
+   "first_why": "Brunch is a JS build tool, but obscure; owner check.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Brunch (brunch.io) is a real JavaScript front-end build tool; Wikipedia hit is a namesake."
+  }
+ ],
+ "BuildXL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "BuildXL is Microsoft's large-scale build engine."
+  }
+ ],
  "Cake": [
   {
    "outcome": "accepted",
@@ -20,6 +87,43 @@
    "why": "Cake (C# Make) is a real .NET build automation system."
   }
  ],
+ "Cook": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Cook is Peter Miller's make-like build tool."
+  }
+ ],
+ "Earthly": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Earthly is a containerized build automation tool with Earthfiles."
+  }
+ ],
+ "Electric Make": [
+  {
+   "of": "ElectricAccelerator",
+   "outcome": "left: alias of 'ElectricAccelerator', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "emake is ElectricAccelerator's make implementation; same product."
+  }
+ ],
+ "ElectricAccelerator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "ElectricAccelerator is a distributed make-compatible build accelerator."
+  }
+ ],
  "FAKE": [
   {
    "outcome": "accepted",
@@ -27,6 +131,60 @@
    "verdict": "accept",
    "when": "2026-12-22 05:12 UTC",
    "why": "FAKE is a real F# Make build system."
+  }
+ ],
+ "FTJam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "FTJam is FreeType's Jam variant, a Jam descendant."
+  }
+ ],
+ "FinalBuilder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "FinalBuilder is a Windows build automation tool."
+  }
+ ],
+ "FlubuCore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "FlubuCore is a .NET build automation tool."
+  }
+ ],
+ "Fortran Package Manager (fpm)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:35 UTC",
+   "why": ""
+  }
+ ],
+ "GPRbuild": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "GPRbuild is AdaCore's build tool for Ada and multi-language projects."
+  }
+ ],
+ "Genie": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "GENie is a project generator, Premake derivative."
   }
  ],
  "Incredibuild": [
@@ -39,6 +197,87 @@
    "verdict": "reject",
    "when": "2026-12-18 02:07 UTC",
    "why": "Distributed compile accelerator like distcc; doesn't drive builds from descriptions"
+  }
+ ],
+ "Invoke": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Invoke (pyinvoke) is a Python task execution tool."
+  }
+ ],
+ "Invoke-Build": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Invoke-Build is a PowerShell build automation tool."
+  }
+ ],
+ "Jake": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Jake is a JavaScript build tool like Make/Rake."
+  }
+ ],
+ "Kati": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Kati is Google's GNU make clone used in Android."
+  }
+ ],
+ "Kobalt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Kobalt is a Kotlin-based build system."
+  }
+ ],
+ "Lage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Lage is a JS monorepo task runner from Microsoft."
+  }
+ ],
+ "MMK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "MMK is a make-like build tool for OpenVMS."
+  }
+ ],
+ "MMS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "MMS is DEC's Module Management System, a VMS build tool."
+  }
+ ],
+ "NUKE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "NUKE is a .NET build automation system."
   }
  ],
  "Open Build Service": [
@@ -66,6 +305,184 @@
    "why": "OpenWrt's fork/variant of the make-based Buildroot build system"
   }
  ],
+ "Opus Make": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Opus Make is a make implementation for DOS/Windows."
+  }
+ ],
+ "Paver": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Paver is a Python build and task scripting tool."
+  }
+ ],
+ "PlatformIO": [
+  {
+   "first_why": "PlatformIO is an embedded dev ecosystem; build via SCons, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "PlatformIO Core builds embedded projects from platformio.ini; build-driving program."
+  }
+ ],
+ "Pynt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Pynt is a Python build tool."
+  }
+ ],
+ "Rspack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Rspack is a Rust-based JS bundler like webpack."
+  }
+ ],
+ "Rush": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Rush is Microsoft's monorepo build orchestrator."
+  }
+ ],
+ "Sharpmake": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Sharpmake is Ubisoft's C# build file generator."
+  }
+ ],
+ "Siso": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Siso is Chromium's Ninja-compatible build tool."
+  }
+ ],
+ "Snowpack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Snowpack is a JS build tool/bundler."
+  }
+ ],
+ "Soong": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Soong is Android's build system."
+  }
+ ],
+ "Swift Package Manager": [
+  {
+   "first_why": "Package manager by name, but also builds; scope excludes package managers.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "SwiftPM is Swift's native build system, like Cargo, which scope includes."
+  }
+ ],
+ "Task": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Task (go-task) is a Go task runner/build tool."
+  }
+ ],
+ "Tuist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Tuist generates and manages Xcode projects."
+  }
+ ],
+ "Tundra": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Tundra is a fast code build system."
+  }
+ ],
+ "Turbopack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Turbopack is Vercel's Rust bundler."
+  }
+ ],
+ "Unreal Build Tool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Unreal Build Tool (UBT) is Unreal Engine's build system."
+  }
+ ],
+ "Vesta": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Vesta is a real software configuration and build system from DEC/Compaq."
+  }
+ ],
+ "Visual Build": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Visual Build by Kinook is a real build automation tool."
+  }
+ ],
+ "Visual Build Professional": [
+  {
+   "of": "Visual Build",
+   "outcome": "left: alias of 'Visual Build', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Visual Build Professional is the pro edition of Visual Build."
+  }
+ ],
  "Yocto Project": [
   {
    "first_why": "Yocto builds embedded Linux distros via BitBake; a build framework, borderline scope.",
@@ -86,6 +503,127 @@
    "verdict": "accept",
    "when": "2026-12-22 05:12 UTC",
    "why": "Embedded Linux build system that runs recipe-driven builds via BitBake/Poky"
+  },
+  {
+   "first_why": "Yocto builds embedded Linux distros via BitBake; a build framework, borderline scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Embedded Linux build system that runs recipe-driven builds via BitBake/Poky"
+  }
+ ],
+ "catkin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "catkin is the ROS build system, built on CMake."
+  }
+ ],
+ "clearmake": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "clearmake is IBM ClearCase's make-compatible build tool."
+  }
+ ],
+ "colcon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "colcon is the ROS 2 build tool."
+  }
+ ],
+ "doit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "doit (pydoit) is a Python build and task automation tool."
+  }
+ ],
+ "erlang.mk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "erlang.mk is a make-based build system for Erlang projects."
+  }
+ ],
+ "jom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "jom is Qt's parallel nmake clone."
+  }
+ ],
+ "makepp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "makepp is a real make replacement with dependency scanning."
+  }
+ ],
+ "moon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "moon (moonrepo) is a monorepo build and task system."
+  }
+ ],
+ "ndk-build": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "ndk-build is Android NDK's make-based build script driver."
+  }
+ ],
+ "ocamlbuild": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "ocamlbuild is a real OCaml build tool."
+  }
+ ],
+ "psake": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "psake is a PowerShell build automation tool."
+  }
+ ],
+ "west": [
+  {
+   "first_why": "Zephyr's west is a meta-tool, manages repos and wraps builds; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:35 UTC",
+   "why": "Zephyr meta-tool for repo management; build command just wraps CMake/Ninja."
   }
  ],
  "xmkmf": [

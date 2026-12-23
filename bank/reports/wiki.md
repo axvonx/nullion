@@ -385,3 +385,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/wiki.md: 4.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 01:08 UTC (Sonnet; its 47 unsure to Opus, which answered 18; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (45): AFFiNE, Anytype, AtWiki, Debian Wiki, Esolang Wiki, Feather Wiki, Gentoo Wiki, HaskellWiki, Helpjuice, Hiki, Mycorrhiza Wiki, Nico Nico Pedia, NixOS Wiki, OSDev Wiki, OpenStreetMap Wiki, Pixiv Encyclopedia, ProWiki, Raneto, SiYuan, SilverBullet, Simple English Wikipedia, VeryQuickWiki, WakkaWiki, WikiZnanie, Wikimedia Incubator, Wikitech, Wikmd, cppreference, django-wiki, AmuseWiki, Archivy, Artificial Brain Networked notebook, Athens, Capacities, Documize, Gramax, IWE, LeafWiki, Notejoy, Scrapbox, VimWiki, WiKiss, Wiki-Go, WikiDocs, wreeto.
+- Folded into an existing answer as an alias (1): TiddlyRoam -> TiddlyWiki.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/wiki.md: 11.
+- Left for you in the Inbox: 31 (30 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

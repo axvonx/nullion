@@ -64,3 +64,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Robyn McCutcheon (suggested: heisenbug) — Astronomer and diplomat; not notable in computing.
 - Rochelle Diamond (suggested: heisenbug) — Biologist; not computing.
 - Andrew Hodges (suggested: race) — Mathematician and Turing biographer; not himself notable in computing.
+
+## 2026-12-23
+
+- Chelsea Manning (suggested: leak) — Whistleblower and intelligence analyst, not notable in computing.
+- Alanah Pearce (suggested: race) — Journalist and game writer, not computing work.
+- David Gaider (suggested: race) — Game writer, not computing work.
+- Em Essex (suggested: race) — Musician with a fictional persona, not notable in computing.
+- Lena Raine (suggested: race) — Game composer, not computing work.

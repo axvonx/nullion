@@ -1,4 +1,68 @@
 {
+ "All-reduce combining": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called all-reduce combiner, collective combining",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Allocation sinking": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called allocation elimination, allocation removal, partial escape analysis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AoS to SoA conversion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AoS-to-SoA, array of structures to structure of arrays",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Array contraction": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called array shrinking",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Array padding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called inter-array padding, intra-array padding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Array regrouping": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called array interleaving, array merging",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Autobox elimination": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called box elimination, unboxing optimization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Batch normalization folding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called batchnorm folding, conv-bn fusion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Block Placement": [
   {
    "source": "https://www.llvm.org/docs/Passes.html",
@@ -13,6 +77,62 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Bufferization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called one-shot bufferization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Call-pattern specialization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SpecConstr, constructor specialization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Case of known constructor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called case-of-known-constructor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Case-of-case": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called case of case transformation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Constructor specialization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SpecConstr, call-pattern specialisation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Contification": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dead stripping": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called gc-sections, section garbage collection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Defunctionalization": [
@@ -31,12 +151,36 @@
    "when": "2026-12-21"
   }
  ],
+ "Destination propagation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Diamond tiling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called diamond-tiling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Dominator-based value numbering": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Empty base optimization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EBCO, EBO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Enabling transformation": [
@@ -47,6 +191,42 @@
    "when": "2026-12-07"
   }
  ],
+ "Eta expansion": [
+  {
+   "source": "url:https://downloads.haskell.org/ghc/latest/docs/users_guide/using-optimisation.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called arity raising, eta-expansion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Field reordering": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called struct field reordering, structure field reordering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Function reordering": [
+  {
+   "source": "url:https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pettis-Hansen function ordering, function layout, hot function ordering, procedure reordering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Global code motion": [
   {
    "source": "model memory",
@@ -55,12 +235,58 @@
    "when": "2026-12-21"
   }
  ],
+ "Guarded devirtualization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called guarded inlining, speculative devirtualization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hyperblock formation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hyperblock scheduling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Identical code folding": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "If-combining": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ifcombine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Implicit null check": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called null check elimination",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Indirect call promotion": [
+  {
+   "source": "github:llvm/llvm-project bolt/lib/Passes",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ICP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Induction variable recognition and elimination": [
@@ -101,6 +327,80 @@
    "when": "2026-12-21"
   }
  ],
+ "Lambda lifting": [
+  {
+   "source": "url:https://downloads.haskell.org/ghc/latest/docs/users_guide/using-optimisation.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Lambda lifting",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called lambda-lifting",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Let floating": [
+  {
+   "source": "url:https://downloads.haskell.org/ghc/latest/docs/users_guide/using-optimisation.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called float in, float out, full laziness, full-laziness transformation, let floating",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "List scheduling": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Instruction_scheduling",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:List scheduling",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called list instruction scheduling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Instruction_scheduling",
+   "text": "list scheduling",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Live range splitting": [
+  {
+   "source": "url:https://gcc.gnu.org/onlinedocs/gccint/RTL-passes.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called live-range splitting",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Lock elision": [
   {
    "source": "model memory",
@@ -133,12 +433,132 @@
    "when": "2026-12-07"
   }
  ],
+ "Machine outlining": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called machine outliner",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Macro-fusion scheduling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called instruction fusion, macro fusion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MemCpyOpt": [
   {
    "source": "https://www.llvm.org/docs/Passes.html",
    "text": "memcpyopt",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Modulo scheduling": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Instruction_scheduling",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iterative modulo scheduling, swing modulo scheduling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Modulo variable expansion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MVE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Multi-output fusion": [
+  {
+   "source": "github:openxla/xla xla/hlo/transforms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sibling fusion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Null check elimination": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called implicit null checks, null-check elimination",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Operator fusion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called kernel fusion, layer fusion, op fusion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Percolation scheduling": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Instruction_scheduling",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called percolation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pettis-Hansen code positioning": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Pettis and Hansen, profile-guided code positioning",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Reverse if-conversion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called reverse if conversion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Scalar expansion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called scalar renaming and expansion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Static argument transformation": [
+  {
+   "source": "url:https://downloads.haskell.org/ghc/latest/docs/users_guide/using-optimisation.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SAT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Store-to-load forwarding": [
@@ -149,12 +569,28 @@
    "when": "2026-12-21"
   }
  ],
+ "Structure splitting": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hot/cold structure splitting, struct splitting, structure peeling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Superblock formation": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Supercompilation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called supercompiling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Tail merging": [
@@ -165,6 +601,22 @@
    "when": "2026-12-21"
   }
  ],
+ "Transpose folding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called transpose elimination, transpose sinking",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Treegion scheduling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called treegion formation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Value range propagation": [
   {
    "source": "model memory",
@@ -173,11 +625,253 @@
    "when": "2026-12-21"
   }
  ],
+ "Write barrier elimination": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called barrier elision, write barrier elision",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "constant folding": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "instruction scheduling": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instruction_scheduling",
+   "text": "Global Instruction Scheduling for Superscalar Machines",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "load elimination": [
+  {
+   "source": "github:v8/v8 src/compiler",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called redundant load elimination",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "lock coarsening": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called lock merging",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "loop coalescing": [
+  {
+   "source": "github:llvm/llvm-project mlir/lib/Dialect/Affine/Transforms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called loop collapse, loop collapsing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "loop normalization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "loop reversal": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called loop inversion of direction",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "loop skewing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called skewing, wavefront transformation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "machine code outlining": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called function outlining, machine outliner, outlining",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "named return value optimization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NRVO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "niche optimization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called niche filling, null pointer optimization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "on-stack replacement": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OSR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "phi optimization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called phiopt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "predictive commoning": [
+  {
+   "source": "url:https://gcc.gnu.org/onlinedocs/gccint/Tree-SSA-passes.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "register coalescing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called coalescing, copy coalescing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "return value optimization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RVO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "shortcut fusion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called foldr/build fusion, stream fusion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "stack slot coloring": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/CodeGen",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called stack coloring, stack slot sharing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "store merging": [
+  {
+   "source": "github:gcc-mirror/gcc gcc/passes.def",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "strip mining": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Loop_optimization",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called loop sectioning, loop strip mining, sectioning, strip-mining",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "swing modulo scheduling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SMS, modulo scheduling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "switch conversion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called switch to lookup table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "type specialization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called type feedback specialization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "wavefront parallelization": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called wavefronting",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "worker/wrapper transformation": [
+  {
+   "source": "url:https://downloads.haskell.org/ghc/latest/docs/users_guide/using-optimisation.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called worker wrapper, worker-wrapper, worker-wrapper transformation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

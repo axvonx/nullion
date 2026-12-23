@@ -21,3 +21,16 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Upsource (suggested: heisenbug) — JetBrains code review/browsing tool; it did not host repositories itself.
 - gitweb.freedesktop.org (suggested: heisenbug) — Hostname of a gitweb viewer instance, not a named hosting service.
+
+## 2026-12-23
+
+- Apache (suggested: race) — Fragment; the answer is Apache Allura.
+- Code Co-op (suggested: heisenbug) — Peer-to-peer version control tool, not a git host.
+- Forge (suggested: race) — Generic term, not a specific service.
+- Microsoft (suggested: npe) — Company name, not a hosting service.
+- Microsoft Visual Studio (suggested: race) — IDE/product name, not a hosting service.
+- Mozilla (suggested: race) — An organisation, not a git hosting service
+- Plastic SCM (suggested: race) — Plastic SCM is a separate VCS, not a git host.
+- QVCS (suggested: heisenbug) — QVCS is a proprietary non-git version control system.
+- QVCS Enterprise (suggested: heisenbug) — QVCS Enterprise is a non-git version control system.
+- The Librarian (suggested: heisenbug) — The Librarian is a legacy VCS for VMS, not git hosting.

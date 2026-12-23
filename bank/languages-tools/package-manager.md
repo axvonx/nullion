@@ -72,6 +72,10 @@ id: package-manager · domain: languages-tools · status: approved
 - Conary (auto)
 - EasyBuild (auto)
 - opkg | Itsy Package Management System (auto)
+- nala (auto)
+- pipx (auto)
+- yaourt (auto)
+- yay (auto)
 
 ## Race condition
 - XBPS | X Binary Package System (auto)
@@ -127,6 +131,21 @@ id: package-manager · domain: languages-tools · status: approved
 - dports (auto)
 - pixi (auto)
 - portmaster (auto)
+- Ansible Galaxy (auto)
+- Berkshelf (auto)
+- Devbox (auto)
+- Flox (auto)
+- Krew (auto)
+- Octopi (auto)
+- PDM (auto)
+- Rye (auto)
+- Sileo (auto)
+- Wally (auto)
+- Aqua (auto)
+- Aura (auto)
+- pacaur (auto)
+- paru (auto)
+- pikaur (auto)
 
 ## Heisenbug
 - eepm | Easy Package Manager (auto)
@@ -201,6 +220,22 @@ id: package-manager · domain: languages-tools · status: approved
 - prt-get (auto)
 - sbopkg (auto)
 - tdnf | Tiny DNF (auto)
+- Entware (auto)
+- FDNPKG (auto)
+- HaikuDepot (auto)
+- IRIX inst (auto)
+- KISS (auto)
+- PCSI | POLYCENTER Software Installation (auto)
+- RiscPkg (auto)
+- Software Distributor | SD-UX (auto)
+- VMSINSTAL (auto)
+- ipkg (auto)
+- Librarian-puppet (auto)
+- pkgman (auto)
+- pkgutils (auto)
+- pkgx (auto)
+- setld (auto)
+- vlt (auto)
 
 ## Bit Flip
 - Cabal
@@ -208,3 +243,5 @@ id: package-manager · domain: languages-tools · status: approved
 
 ## Inbox
 - progsbase (suggested: heisenbug)
+- Zebra (suggested: race)
+- inst (suggested: race)

@@ -149,6 +149,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AdvanSys": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Advanced Digital Corporation": [
   {
    "source": "https://en.wikipedia.org/wiki/Advanced_Digital_Corporation",
@@ -411,6 +419,14 @@
    "text": "Averatec",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Beehive International": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Beehive",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Bendix Computer Corporation": [
@@ -976,6 +992,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Dansk Data Elektronik": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DDE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Daqri": [
   {
    "source": "https://en.wikipedia.org/wiki/Daqri",
@@ -1018,6 +1042,28 @@
    "under": "Wikipedia Category:Defunct computer hardware companies (article titles)",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Data Domain": [
+  {
+   "source": "wiki:Data domain",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Data Domain Corporation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Data Technology Corporation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DTC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Datacopy": [
@@ -1131,6 +1177,26 @@
    "text": "American computer graphics company (1969–1999)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Didaktik": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_computer_hardware_in_Eastern_Bloc_countries",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Didaktik",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Didaktik Skalica",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Dietz Computer Systems": [
@@ -1328,6 +1394,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Elwro": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Energy Micro": [
   {
    "source": "https://en.wikipedia.org/wiki/Energy_Micro",
@@ -1358,6 +1432,20 @@
    "text": "Vendor of computer terminal products",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Essential Products": [
+  {
+   "source": "wiki:Essential Products",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Essential",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Evergreen Technologies": [
@@ -2094,6 +2182,14 @@
    "when": "2026-12-07"
   }
  ],
+ "LEO Computers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LEO Computers Ltd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LSI Corporation": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_hardware_manufacturers",
@@ -2461,6 +2557,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Momenta": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Momenta Corporation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Monorail Inc": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_manufacturers",
@@ -2631,6 +2735,14 @@
    "text": "Swiss semiconductor company",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Nuvia": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nuvia Inc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Octagon Systems": [
@@ -3206,6 +3318,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Soft Machines": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Soft Machines Inc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Solectron": [
   {
    "source": "https://en.wikipedia.org/wiki/Solectron",
@@ -3470,6 +3590,14 @@
    "when": "2026-12-06"
   }
  ],
+ "UltraStor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Umtech": [
   {
    "source": "https://en.wikipedia.org/wiki/Umtech",
@@ -3585,6 +3713,14 @@
    "text": "Xebec",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Zuse KG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Zuse",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

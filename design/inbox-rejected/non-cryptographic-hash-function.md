@@ -87,3 +87,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Edon-R (suggested: heisenbug) — Edon-R is a cryptographic hash (SHA-3 candidate), out of scope.
 - Chaskey (suggested: heisenbug) — Chaskey is a MAC, keyed, out of scope.
 - VMAC (suggested: heisenbug) — VMAC is a MAC, out of scope.
+
+## 2026-12-22
+
+- MinHash (suggested: race) — Set-similarity sketching technique, not a byte-input fixed-size hash function
+- Multilinear hashing (suggested: heisenbug) — Keyed universal hash family, a technique rather than a named function
+- NH (suggested: heisenbug) — Keyed universal hash inside the UMAC MAC; keyed MACs are out
+- VHASH (suggested: heisenbug) — Keyed universal hash for the VMAC MAC; keyed MACs are out
+- full_name_hash (suggested: heisenbug) — Linux kernel API function name, not a separately named hash
+- hash_32 (suggested: heisenbug) — Generic kernel API name for golden-ratio multiplicative hashing
+- sdhash (suggested: heisenbug) — Similarity digest whose size grows with input; not fixed-size

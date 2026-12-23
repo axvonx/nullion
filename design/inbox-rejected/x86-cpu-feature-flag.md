@@ -15,3 +15,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - AMD64 Technology Indirect Branch Control Extension (suggested: heisenbug) — AMD whitepaper title describing IBRS/IBPB/STIBP, not a flag name
 - IFS | 31. In-Field Scan (suggested: heisenbug) — In-Field Scan is enumerated via MSR, no CPUID or cpuinfo flag
+
+## 2026-12-23
+
+- FCMOV (suggested: race) — Instruction covered by the cmov/fpu bits; it has no CPUID bit of its own.

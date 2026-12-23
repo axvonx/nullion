@@ -1,0 +1,19 @@
+--- opus call, 47s, exit 0, prompt 9167 chars, stdout 7089 chars
+hard M Stallman License", "aliases": ["ABRMS", "Anyone But Stallman license"]}],
+"sources": [
+{"kind": "github", "ref": "ErikMcClure/bad-licenses", "path": "", "why": "collection of joke and absurd licenses"},
+{"kind": "github", "ref": "aboutcode-org/scancode-toolkit", "path": "src/licensedcode/data/licenses", "why": "includes novelty licenses found in real code"}]},
+{"kind": "Open content, game and media licenses", "why": "SPDX is driven by software packages and the Wikipedia page compares software licenses, so many licenses written for books, music, art and games are missed.", "answers": [
+{"name": "Open Game License", "aliases": ["OGL", "OGL 1.0a"]},
+{"name": "ORC License", "aliases": ["Open RPG Creative License", "ORC"]},
+{"name": "Open Content License", "aliases": ["OpenContent License"]},
+{"name": "Design Science License", "aliases": ["DSL"]},
+{"name": "EFF Open Audio License", "aliases": ["Open Audio License", "OAL"]},
+{"name": "Against DRM License", "aliases": ["Against DRM", "Against DRM 2.0"]},
+{"name": "OGA-BY", "aliases": ["OpenGameArt Attribution License", "OGA-BY 3.0"]}],
+"sources": [
+{"kind": "wiki", "ref": "Category:Open content licenses", "path": "", "why": "groups content license articles"},
+{"kind": "url", "ref": "https://www.gnu.org/licenses/license-list.html", "path": "", "why": "has sections for documentation and other works"},
+{"kind": "url", "ref": "https://opengameart.org/content/faq", "path": "", "why": "lists licenses accepted for game assets"}]}
+]}
+stderr: usage: 6856 in, 5741 out

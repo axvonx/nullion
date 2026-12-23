@@ -1,4 +1,52 @@
 {
+ "A Dirty Little History": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Paper/talk title about history, not an attack name."
+  }
+ ],
+ "AEPIC Leak": [
+  {
+   "outcome": "left: the precision guard flagged it (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "ÆPIC Leak: real Intel CPU leak, listed among transient-execution vulnerabilities."
+  }
+ ],
+ "AMD Prefetch Attacks": [
+  {
+   "first_why": "Real USENIX paper, but the title is descriptive rather than an attack name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Descriptive paper title; its attacks carry other names such as Prefetch+Reload."
+  }
+ ],
+ "ARMageddon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "ARMageddon: real cache attacks on ARM, listed in attack lists."
+  }
+ ],
+ "AfterImage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "AfterImage: real ASPLOS paper on prefetcher leakage."
+  }
+ ],
  "AnC": [
   {
    "outcome": "accepted",
@@ -6,6 +54,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "AnC: ASLR-breaking cache attack on MMU page walks (VUSec)"
+  }
+ ],
+ "Beating the L1 cache with value speculation": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Paper title on value speculation, not a named attack."
   }
  ],
  "Bernstein's AES cache-timing attack": [
@@ -17,6 +74,24 @@
    "why": "Listed explicitly in scope sub-kinds"
   }
  ],
+ "Binoculars": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Binoculars: real page-walker contention attack, USENIX Security 2022."
+  }
+ ],
+ "BlindSide": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "BlindSide: real speculative probing attack, CCS 2020."
+  }
+ ],
  "Branch Shadowing": [
   {
    "outcome": "accepted",
@@ -24,6 +99,51 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "Branch Shadowing: SGX branch predictor leak (USENIX Security 2017)"
+  }
+ ],
+ "Brumley-Boneh attack": [
+  {
+   "first_why": "Remote timing attack on OpenSSL; mostly software timing, CPU-level fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Algorithmic RSA timing over the network, not a microarchitectural channel."
+  }
+ ],
+ "CIPHERLEAKS": [
+  {
+   "first_why": "AMD SEV ciphertext side channel; not clearly microarchitectural timing or cache.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Named AMD SEV ciphertext side channel on the CPU, USENIX Security 2021."
+  }
+ ],
+ "CPU Introspection: Intel Load Port Snooping": [
+  {
+   "first_why": "Talk on Intel load port snooping; it is a technique, not clearly a named attack.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Descriptive blog or talk title, not a named attack."
+  }
+ ],
+ "Cache Games": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Cache Games: real access-based cache attack on AES."
   }
  ],
  "Cache Template Attacks": [
@@ -44,6 +164,36 @@
    "why": "CacheBleed: Intel L1 cache-bank conflict timing attack on OpenSSL"
   }
  ],
+ "CacheZoom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CacheZoom: real cache attack on SGX enclaves."
+  }
+ ],
+ "Cascade": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Cascade: 2023 paper on speculative attacks via return-address/branch prediction on RISC-V/BOOM fuzzing."
+  }
+ ],
+ "Clangover": [
+  {
+   "first_why": "Compiler-induced timing leak in Kyber; software timing, borderline scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Compiler-introduced secret-dependent branch: software timing, not a microarchitectural channel."
+  }
+ ],
  "Collide+Probe": [
   {
    "outcome": "accepted",
@@ -51,6 +201,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "Collide+Probe: Lipp et al., cache attack via L1 collisions"
+  }
+ ],
+ "Controlled-channel attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Controlled-channel attack: well-known page-fault side channel against SGX enclaves."
+  }
+ ],
+ "CopyCat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CopyCat: real SGX instruction-level attack from interrupt-based stepping."
   }
  ],
  "Correlation power analysis": [
@@ -83,6 +251,66 @@
    "why": "Dedup Est Machina is a real memory deduplication side-channel attack (Bosman et al, 2016)."
   }
  ],
+ "EntryBleed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "EntryBleed: real KASLR break via prefetch timing."
+  }
+ ],
+ "FLOP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "FLOP: real 2025 Apple CPU load value predictor attack."
+  }
+ ],
+ "Flush+Prefetch": [
+  {
+   "first_why": "Cache attack variant name, real but origin and standalone status uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Cannot confirm a paper naming Flush+Prefetch as distinct from Prefetch+Reload."
+  }
+ ],
+ "Flushgeist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Flushgeist is a named cache leak attack from a paper."
+  }
+ ],
+ "Frontal attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Frontal attack: real SGX CPU-frontend leak, USENIX Security 2023."
+  }
+ ],
+ "Hacky Racers": [
+  {
+   "first_why": "Real paper on timer gadgets; an enabler rather than clearly an attack.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Named ASPLOS 2023 work using ILP race timers in side-channel attacks."
+  }
+ ],
  "Half&Half": [
   {
    "outcome": "accepted",
@@ -90,6 +318,28 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "Half&Half: 2023 branch predictor attack paper"
+  }
+ ],
+ "Haruspex": [
+  {
+   "first_why": "Haruspex is a 2023 tool/technique for finding Spectre gadgets; may be a tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Cannot tell whether Haruspex is a named attack or an analysis tool."
+  }
+ ],
+ "High-order differential power analysis": [
+  {
+   "of": "differential power analysis",
+   "outcome": "aliased to power analysis",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Higher-order variant of DPA."
   }
  ],
  "Hot Pixels": [
@@ -104,6 +354,24 @@
    "why": "Real 2023 attack leaking pixels via CPU/GPU frequency, power and temperature"
   }
  ],
+ "I See Dead µops": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "I See Dead µops: real micro-op cache attack."
+  }
+ ],
+ "JackHammer": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "JackHammer is a Rowhammer-style attack on Intel FPGA/cache; fault/DRAM based, though leaks cache. Out of scope."
+  }
+ ],
  "Jump Over ASLR": [
   {
    "outcome": "accepted",
@@ -111,6 +379,51 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "Jump Over ASLR listed in scope sub-kinds"
+  }
+ ],
+ "KyberSlash": [
+  {
+   "first_why": "Timing attack on Kyber division; software timing, borderline scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Exploits variable-latency CPU division instructions to leak Kyber secrets."
+  }
+ ],
+ "LadderLeak": [
+  {
+   "first_why": "Real ECDSA attack using cache leakage; crypto-library focused, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Named ECDSA nonce attack using Flush+Reload cache leakage."
+  }
+ ],
+ "Leaky Frontends": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Leaky Frontends: real CPU frontend side-channel paper."
+  }
+ ],
+ "Leaky Way": [
+  {
+   "first_why": "Possibly a real way-predictor paper, but I cannot confirm details.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Named conflict-based cache channel paper, Leaky Way, MICRO 2022."
   }
  ],
  "Load+Reload": [
@@ -142,6 +455,25 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:18 UTC",
    "why": "Unknown name with no source or lookup to verify"
+  },
+  {
+   "first_why": "Unknown name; possibly a LoongArch attack, can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Unknown name with no source or lookup to verify"
+  }
+ ],
+ "Lord of the Ring(s)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Lord of the Ring(s): real Intel ring interconnect side channel."
   }
  ],
  "MDS attacks": [
@@ -154,6 +486,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Microarchitectural Data Sampling: family name from Intel disclosure, scope allows"
+  }
+ ],
+ "Medusa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Medusa: real MDS variant leaking via write-combining buffer."
   }
  ],
  "Meltdown-PK and Meltdown-BND": [
@@ -175,6 +516,36 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "MemJam: false dependency attack on SGX/Intel L1 cache"
+  }
+ ],
+ "Minerva": [
+  {
+   "first_why": "Minerva: ECDSA timing on smartcards and libraries, not clearly CPU.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Algorithmic nonce-length timing on smartcards and libraries, not microarchitectural."
+  }
+ ],
+ "Nemesis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Nemesis: real interrupt latency attack on enclaves."
+  }
+ ],
+ "NetCAT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "NetCAT: real remote cache attack via Intel DDIO."
   }
  ],
  "Osvik-Shamir-Tromer attack": [
@@ -203,6 +574,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "Pathfinder: 2024 Intel branch predictor history attacks"
+  }
+ ],
+ "Prefetch side-channel attack": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Generic phrase for a class, not a specific named attack."
   }
  ],
  "Prime+Scope": [
@@ -234,6 +614,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:18 UTC",
    "why": "Possibly a benchmark target label in the paper, not an attack"
+  },
+  {
+   "first_why": "RSA-PAD unclear; possibly a padding oracle attack, which is out of scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Possibly a benchmark target label in the paper, not an attack"
   }
  ],
  "Reload+Refresh": [
@@ -243,6 +633,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "Reload+Refresh: cache attack exploiting replacement policy"
+  }
+ ],
+ "SGX Fail: How Stuff Gets eXposed": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SGX.Fail is a site/disclosure collection of SGX attacks, not one attack."
+  }
+ ],
+ "SLAP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SLAP: real 2025 Apple load address predictor speculation attack."
+  }
+ ],
+ "SgxPectre": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "SgxPectre: real Spectre variant against SGX enclaves."
   }
  ],
  "Spectre (CVE-2017-5715, variant 2)": [
@@ -261,6 +678,16 @@
    "verdict": "alias",
    "when": "2026-12-22 05:18 UTC",
    "why": "Spectre v2 is a variant of Spectre; CVE id alias"
+  }
+ ],
+ "Spectre v3a": [
+  {
+   "of": "Spectre v3a",
+   "outcome": "left: alias of 'Spectre v3a', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CVE-2018-3640 is Rogue System Register Read, Spectre v3a."
   }
  ],
  "Spectre variant 2": [
@@ -306,6 +733,18 @@
    "why": "Canella et al. taxonomy variant of Spectre-PHT"
   }
  ],
+ "Spectre-STC": [
+  {
+   "first_why": "Name not confidently recognised as an established attack.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Spectre with single-threaded port contention, from 'Port Contention Goes Portable'."
+  }
+ ],
  "SpectreRewind": [
   {
    "outcome": "accepted",
@@ -315,6 +754,15 @@
    "why": "SpectreRewind: transient-execution covert channel using contention"
   }
  ],
+ "Speculative Probing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Speculative Probing: Spectre-era blind probing of kernel addresses, named attack."
+  }
+ ],
  "Speculative buffer overflows": [
   {
    "outcome": "accepted",
@@ -322,6 +770,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Speculative buffer overflows is a real Kiriansky-Waldspurger transient-execution attack."
+  }
+ ],
+ "Speculator": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Speculator is an analysis tool for speculative execution, not an attack."
+  }
+ ],
+ "Spook.js": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Spook.js: real Spectre-based attack from JavaScript."
   }
  ],
  "Streamline": [
@@ -336,6 +802,27 @@
    "why": "Covert channel between colluding processes; recovers no victim's secret data"
   }
  ],
+ "TDXdown": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "TDXdown: real 2024 attack on Intel TDX."
+  }
+ ],
+ "TPM-Fail": [
+  {
+   "first_why": "TPM timing attacks; partly on CPU-firmware TPM, scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Algorithmic nonce-length timing in TPM ECDSA, not a microarchitectural channel."
+  }
+ ],
  "TagBleed": [
   {
    "outcome": "accepted",
@@ -343,6 +830,36 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "TagBleed: TLB tag leak attack on Intel SMT"
+  }
+ ],
+ "Take A Way": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Take A Way: real AMD cache way predictor attacks."
+  }
+ ],
+ "Template attack": [
+  {
+   "first_why": "Generic power-analysis technique, not a specific named CPU attack.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Named power-analysis attack class, like DPA, which the scope lists."
+  }
+ ],
+ "The Spy in the Sandbox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "The Spy in the Sandbox: real JavaScript cache attack paper."
   }
  ],
  "Timer-Free L3 Cache": [
@@ -355,6 +872,144 @@
    "verdict": "reject",
    "when": "2026-12-18 01:52 UTC",
    "why": "Paper-title fragment describing a technique, not a named attack"
+  }
+ ],
+ "TruSpy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "TruSpy: real cache side channel against ARM TrustZone."
+  }
+ ],
+ "Xlate": [
+  {
+   "first_why": "XLATE attack exists (Apple/translation-related?) but I cannot confirm; owner should check.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "Named MMU page-table cache attack family (XLATE+PROBE), USENIX Security 2018."
+  }
+ ],
+ "__[CVE-2015-0565": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CVE identifier only."
+  }
+ ],
+ "__[CVE-2016-6728": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CVE identifier only."
+  }
+ ],
+ "__[CVE-2018-9442": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CVE identifier only."
+  }
+ ],
+ "__[CVE-2019-0162": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CVE identifier only."
+  }
+ ],
+ "__[CVE-2019-0174": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CVE identifier only."
+  }
+ ],
+ "__[CVE-2021-26341": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CVE identifier only."
+  }
+ ],
+ "__[CVE-2021-30747": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CVE identifier only."
+  }
+ ],
+ "__[CVE-2021-42114": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CVE identifier only."
+  }
+ ],
+ "__[CVE-2022-21233": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CVE identifier only."
+  }
+ ],
+ "__[CVE-2023-20583": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CVE identifier only."
+  }
+ ],
+ "__[CVE-2024-2193": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "CVE identifier only."
+  }
+ ],
+ "iLeakage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "iLeakage: Spectre-style Safari attack on Apple silicon, 2023 paper."
+  }
+ ],
+ "ÆPIC Leak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:02 UTC",
+   "why": "ÆPIC Leak: architectural CPU bug leaking stale data from APIC, Intel."
   }
  ]
 }

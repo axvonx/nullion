@@ -92,6 +92,8 @@
  "Samsung M4": "Samsung Exynos M4 CPU core",
  "Samsung M5": "Samsung Exynos M5 CPU core",
  "ARM1156": "ARM1156 processor core ARM11",
+ "PJ4B": "Marvell PJ4B ARM core",
+ "Saphira": "Qualcomm Saphira CPU core",
  "C1-Nano": "Arm C1-Nano CPU core",
  "C2-Ultra": "Arm C2-Ultra CPU core",
  "ARM920T": "ARM920T processor core",
@@ -170,5 +172,11 @@
  "Exynos M3": "Samsung Exynos M3 CPU core",
  "Applied Micro Helix": "Applied Micro Helix ARM processor",
  "Cortex-X1C": "Arm Cortex-X1C CPU core",
+ "Cortex-R82AE": "Arm Cortex-R82AE real-time CPU core",
+ "FTC662": "FTC662 processor core",
+ "SC100": "SC100 ARM CPU core",
+ "SC110": "SC110 ARM CPU core",
+ "SC200": "SC200 ARM CPU core",
+ "SC210": "SC210 ARM CPU core",
  "ARM1": "ARM1 Acorn RISC Machine processor"
 }

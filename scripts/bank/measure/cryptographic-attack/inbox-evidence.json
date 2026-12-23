@@ -1,4 +1,12 @@
 {
+ "ALPACA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Adaptive chosen-ciphertext attack": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Cryptographic_attacks",
@@ -30,6 +38,54 @@
    "when": "2026-12-07"
   }
  ],
+ "BHT algorithm": [
+  {
+   "source": "local:refs/wikipedia-lists/Post-quantum_cryptography.links.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Quantum algorithms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:BHT algorithm",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BHT, Brassard-Høyer-Tapp algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BIAS": [
+  {
+   "source": "wiki:BIAS",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BIAS attack, Bluetooth Impersonation AttackS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BLUFFS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BLUFFS attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bernstein's cache-timing attack": [
   {
    "source": "model memory",
@@ -42,6 +98,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Beullens' attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Rainbow break",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Bicycle attack": [
@@ -58,6 +122,14 @@
    "text": "Class of cybersecurity attacks",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Castryck-Decru attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Castryck-Decru, SIDH attack, SIDH key recovery attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Coppersmith's method": [
@@ -100,6 +172,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Evict+Reload": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Evict and Reload",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Fluhrer-Mantin-Shamir attack": [
   {
    "source": "https://www.rfc-editor.org/rfc/rfc7457.html",
@@ -124,12 +204,94 @@
    "when": "2026-12-21"
   }
  ],
+ "Friedman test": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called index of coincidence, kappa test",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "General number field sieve": [
+  {
+   "source": "local:refs/wikipedia-lists/List_of_algorithms.links.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Integer factorization algorithms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:General number field sieve",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GNFS, number field sieve",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GoFetch": [
   {
    "source": "https://en.wikipedia.org/wiki/GoFetch",
    "text": "Cryptographic attacks on Apple Silicon CPUs",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Grill method": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Cryptanalysis_of_the_Enigma",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called grille method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Grover's algorithm": [
+  {
+   "source": "local:refs/wikipedia-lists/Post-quantum_cryptography.links.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Quantum algorithms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Grover's algorithm",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Grover, Grover search",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Guess-and-determine attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HEIST": [
@@ -148,6 +310,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Herivel tip": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hill climbing cryptanalysis": [
   {
    "source": "model memory",
@@ -164,12 +334,44 @@
    "when": "2026-12-21"
   }
  ],
+ "Ineffective fault attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IFA, ineffective fault analysis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Information set decoding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ISD, information-set decoding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Invisible salamanders": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called invisible salamander attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Joux's multicollision attack": [
   {
    "source": "model memory",
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "KNOB attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KNOB, Key Negotiation of Bluetooth",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "KRACK": [
@@ -196,12 +398,36 @@
    "when": "2026-12-06"
   }
  ],
+ "KyberSlash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KyberSlash attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LadderLeak": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LadderLeak attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Lattice attack": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Long message second preimage attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Kelsey-Schneier attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lucky Microseconds": [
@@ -234,6 +460,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Minerva": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Side-channel_attack",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Minerva attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Multicollision attack": [
   {
    "source": "model memory",
@@ -258,12 +498,28 @@
    "when": "2026-12-21"
   }
  ],
+ "Partitioning oracle attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called partitioning oracle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Paul-Preneel attack": [
   {
    "source": "https://www.rfc-editor.org/rfc/rfc7457.html",
    "text": "RC4-Attack-Pau",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Persistent fault analysis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PFA, persistent fault attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Pohlig–Hellman algorithm": [
@@ -282,12 +538,28 @@
    "when": "2026-12-21"
   }
  ],
+ "PortSmash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Power analysis attack": [
   {
    "source": "https://en.wikipedia.org/wiki/Side-channel_attack",
    "text": "Power Analysis Attacks",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Primal attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called primal lattice attack, primal uSVP attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ROCA": [
@@ -327,6 +599,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Rodding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SLOTH": [
   {
    "source": "model memory",
@@ -343,12 +623,60 @@
    "when": "2026-12-06"
   }
  ],
+ "Safe-error attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called safe error attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Shor's algorithm": [
+  {
+   "source": "local:refs/wikipedia-lists/Post-quantum_cryptography.links.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Quantum algorithms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Shor's algorithm",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Shor, Shor's attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Smart's attack": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Smart attack, anomalous curve attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Statistical ineffective fault attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SIFA, statistical ineffective fault analysis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "TIME": [
@@ -365,6 +693,14 @@
    "text": "Cryptographic side-channel attack on processors using simultaneous multithreading",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "TPM-Fail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Template attack": [
@@ -459,6 +795,20 @@
    "when": "2026-12-06"
   }
  ],
+ "clock method": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Cryptanalysis_of_the_Enigma",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rozycki's clock method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "compression oracle attack": [
   {
    "source": "model memory",
@@ -483,12 +833,36 @@
    "when": "2026-12-21"
   }
  ],
+ "dual attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dual lattice attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "expandable message attack": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "fast correlation attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fault sensitivity analysis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FSA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "forbidden attack": [
@@ -505,6 +879,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "glitch attack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called clock glitching, voltage glitching",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "invalid curve attack": [

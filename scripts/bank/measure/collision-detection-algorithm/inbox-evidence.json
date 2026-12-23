@@ -1,10 +1,64 @@
 {
+ "AABB tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bounding_volume_hierarchy",
+   "text": "Dynamic BVH in C#",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Additive CCD": [
+  {
+   "source": "github:ipc-sim/ipc-toolkit src/ipc/ccd",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ACCD, additive continuous collision detection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Automatic box pruning": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ABP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BVTT front tracking": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called bounding volume test tree",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bernstein sign classification": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BSC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Box pruning": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "BoxTree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called box tree, box-tree",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Bridson continuous collision detection": [
@@ -15,12 +69,70 @@
    "when": "2026-12-21"
   }
  ],
+ "C2A": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Controlled conservative advancement, controlled conservative advancement",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CInDeR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cinder, Collision and Interference Detection in Real-time",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DCOL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called differentiable collision detection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DEFORMCD": [
+  {
+   "source": "https://gamma.cs.unc.edu/research/collision/",
+   "text": "DEFORMCD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://gamma.cs.unc.edu/research/collision/packages.html",
+   "text": "DEFORMCD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://gamma.cs.unc.edu/research/collision/",
+   "text": "DEFORMCD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Devillers–Guigue triangle test": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Discrete Voronoi Diagrams (DVD)": [
+  {
+   "source": "https://gamma.cs.unc.edu/research/collision/",
+   "text": "Fast Proximity Computation Using Discrete Voronoi Diagrams",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://gamma.cs.unc.edu/research/collision/",
+   "text": "Fast Proximity Computation Using Discrete Voronoi Diagrams",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Dynamic Plane Shifting BSP Traversal": [
@@ -37,6 +149,18 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Gilbert%E2%80%93Johnson%E2%80%93Keerthi_distance_algorithm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cameron's GJK, EGJK",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Gilbert–Johnson–Keerthi distance algorithm": [
@@ -51,6 +175,128 @@
    "text": "Gilbert–Johnson–Keerthi distance algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Growth distance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ong-Gilbert growth distance, growth distances",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Guigue-Devillers triangle-triangle test": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Devillers-Guigue, Guigue-Devillers",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "H-COLLIDE": [
+  {
+   "source": "url:http://gamma.cs.unc.edu/research/collision/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:http://gamma.cs.unc.edu/research/collision/packages.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://gamma.cs.unc.edu/research/collision/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called H Collide, HCOLLIDE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://gamma.cs.unc.edu/research/collision/",
+   "text": "H-COLLIDE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://gamma.cs.unc.edu/research/collision/",
+   "text": "H-COLLIDE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "H-Walk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called hierarchical walk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HPCCD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hybrid parallel continuous collision detection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IMMPACT": [
+  {
+   "source": "https://gamma.cs.unc.edu/research/collision/",
+   "text": "IMMPACT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://gamma.cs.unc.edu/research/collision/",
+   "text": "IMMPACT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Image-space collision detection": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called image-based collision",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Inner sphere tree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IST, inner sphere trees",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Interval root finder": [
+  {
+   "source": "github:Continuous-Collision-Detection/Tight-Inclusion README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IRF, interval root finding CCD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Interval root finder CCD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called interval root finding, multivariate interval root finder, univariate interval root finder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lin–Canny": [
@@ -69,6 +315,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Multi box pruning": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MBP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Multi-SAP": [
   {
    "source": "model memory",
@@ -77,12 +331,34 @@
    "when": "2026-12-21"
   }
  ],
+ "NBS contact detection": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Munjiza NBS, NBS, no binary search",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Nesterov-accelerated GJK": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GJK++, Nesterov GJK, accelerated GJK",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Normal cone culling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called normal cones",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "O'Rourke convex polygon intersection": [
@@ -91,6 +367,196 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called O'Rourke-Chien-Olson-Naddor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OPCODE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Optimized Collision Detection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PIVOT": [
+  {
+   "source": "url:http://gamma.cs.unc.edu/research/collision/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:http://gamma.cs.unc.edu/research/collision/packages.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Proximity Information from Voronoi Techniques",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://gamma.cs.unc.edu/research/collision/",
+   "text": "PIVOT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://gamma.cs.unc.edu/research/collision/packages.html",
+   "text": "PIVOT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://gamma.cs.unc.edu/research/collision/",
+   "text": "PIVOT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Provot's cubic CCD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called cubic coplanarity test",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Q-Collide": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called QCOLLIDE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quick-CULLIDE": [
+  {
+   "source": "url:http://gamma.cs.unc.edu/research/collision/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Q-CULLIDE, Quick Cullide",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "QuickCD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Quick CD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RECODE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rendered collision detection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RSS tree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called rectangle swept sphere hierarchy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Representative triangles": [
+  {
+   "source": "url:https://gamma.cs.unc.edu/research/collision/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called R-Triangles",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SOLID": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Collision_detection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://gamma.cs.unc.edu/research/collision/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:SOLID",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Software Library for Interference Detection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SWIFT++": [
+  {
+   "source": "https://gamma.cs.unc.edu/research/collision/",
+   "text": "SWIFT++",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://gamma.cs.unc.edu/research/collision/",
+   "text": "SWIFT++",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Self-CCD": [
+  {
+   "source": "https://gamma.cs.unc.edu/research/collision/",
+   "text": "SELF-CCD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://gamma.cs.unc.edu/research/collision/",
+   "text": "SELF-CCD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Signed distance field collision": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SDF collision, distance field collision, signed distance field",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Signed volumes method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called signed volumes, signed volumes GJK",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Speculative contacts": [
@@ -101,12 +567,56 @@
    "when": "2026-12-21"
   }
  ],
+ "TightCCD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tight CCD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Voxmap-PointShell": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "gProximity": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called g-Proximity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "k-d tree": [
+  {
+   "source": "wiki:Category:Geometric data structures",
+   "text": "Adaptive k d tree",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Geometric data structures",
+   "text": "Implicit k d tree",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "openGJK": [
+  {
+   "source": "github:MattiaMontanari/openGJK README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called open GJK",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "separating axis theorem": [
@@ -123,6 +633,28 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "sweep and prune": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called incremental SAP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GPU sweep and prune, parallel sweep and prune",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "uniform grid": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called hgrid, hierarchical spatial hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

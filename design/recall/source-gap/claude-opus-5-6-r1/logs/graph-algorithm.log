@@ -1,0 +1,20 @@
+--- opus call, 43s, exit 0, prompt 10051 chars, stdout 10493 chars
+"names subgraph matching algorithms"},
+{"kind": "github", "ref": "RapidsAtHKUST/SubgraphMatching", "path": "README.md", "why": "compares named subgraph matching algorithms"},
+{"kind": "github", "ref": "igraph/igraph", "path": "src/isomorphism", "why": "isomorphism algorithm implementations"}
+]},
+{"kind": "network-science community detection algorithms", "why": "They come from physics and bioinformatics, are often named after a tool or paper, and reach NetworkX only in part or under generic function names.", "answers": [
+{"name": "Leiden algorithm", "aliases": ["Leiden", "Leiden method"]},
+{"name": "Infomap", "aliases": ["map equation algorithm", "Infomap algorithm"]},
+{"name": "Walktrap", "aliases": ["Walktrap algorithm", "Pons-Latapy algorithm"]},
+{"name": "Markov Cluster Algorithm", "aliases": ["MCL", "Markov clustering"]},
+{"name": "Clauset-Newman-Moore algorithm", "aliases": ["CNM algorithm", "fast greedy modularity"]},
+{"name": "Speaker-listener Label Propagation Algorithm", "aliases": ["SLPA"]},
+{"name": "Clique percolation method", "aliases": ["CPM", "CFinder algorithm"]}
+], "sources": [
+{"kind": "github", "ref": "igraph/igraph", "path": "src/community", "why": "one file per community algorithm"},
+{"kind": "github", "ref": "GiulioRossetti/cdlib", "path": "cdlib/algorithms", "why": "large catalogue of community detection methods"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Community_structure", "path": "", "why": "surveys community-finding algorithms"}
+]}
+]}
+stderr: usage: 7146 in, 5995 out

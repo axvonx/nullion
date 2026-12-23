@@ -1,0 +1,18 @@
+--- opus call, 49s, exit 0, prompt 8276 chars, stdout 8442 chars
+sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Keyboard_layout", "path": "", "why": "overview article covering less common layouts"},
+{"kind": "url", "ref": "https://www.yorku.ca/mack/hci3.html", "path": "", "why": "MacKenzie and Soukoreff survey of mobile text entry"}]},
+{"kind": "Multilingual and vendor-named Latin variants", "why": "Operating system vendors name these in their settings lists, while kernel keymaps use short file codes and Wikipedia folds them into the QWERTY article.", "answers": [
+{"name": "US International", "aliases": ["US-International", "United States-International"]},
+{"name": "EurKEY", "aliases": ["EurKey"]},
+{"name": "Canadian Multilingual Standard", "aliases": ["Canadian Multilingual", "CSA keyboard"]},
+{"name": "United Kingdom Extended", "aliases": ["UK Extended"]},
+{"name": "Polish Programmers", "aliases": ["Polish (Programmers)"]},
+{"name": "ABC Extended", "aliases": ["US Extended"]},
+{"name": "Brazilian ABNT2", "aliases": ["ABNT2", "Portuguese (Brazil ABNT2)"]},
+{"name": "Programmer Dvorak", "aliases": ["Dvorak Programmer"]}],
+"sources": [
+{"kind": "url", "ref": "https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/windows-language-pack-default-values", "path": "", "why": "table of Windows keyboard layout names"},
+{"kind": "url", "ref": "https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/raw/master/rules/base.xml", "path": "", "why": "names EurKEY, international and programmer variants"}]}
+]}
+stderr: usage: 6466 in, 6037 out

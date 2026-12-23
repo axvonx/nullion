@@ -68,3 +68,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - Voice Typing (suggested: npe) — General dictation feature, not a disability-specific assistive technology
+
+## 2026-12-23
+
+- Accessibility Scanner (suggested: race) — Accessibility Scanner is a testing tool, out of scope.
+- Android Accessibility (suggested: npe) — Generic umbrella for Android's accessibility settings, not a named product.
+- CPqD (suggested: heisenbug) — A Brazilian research institute, not the name of a screen reader.
+- Captions (suggested: npe) — Generic word; Live Caption is the specific named feature.
+- Skip to main content link | Skip to main content (suggested: npe) — Web markup link pattern, out of scope

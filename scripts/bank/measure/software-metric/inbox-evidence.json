@@ -123,14 +123,6 @@
    "when": "2026-12-21"
   }
  ],
- "COCOMO II": [
-  {
-   "source": "model memory",
-   "under": "claude-haiku-5-5",
-   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "CPU usage": [
   {
    "source": "model memory",
@@ -605,7 +597,7 @@
    "when": "2026-12-06"
   }
  ],
- "Halstead complexity": [
+ "Halstead complexity measures": [
   {
    "source": "model memory",
    "under": "a simulated player's guess, called a bank gap: Bank has 'Halstead complexity measures' and Halstead volume/difficulty/effort; this is a near-identical name the matcher failed to catch.",
@@ -831,28 +823,12 @@
    "when": "2026-12-22"
   }
  ],
- "Memory usage": [
-  {
-   "source": "model memory",
-   "under": "a simulated player's guess, called a bank gap: A quantitative runtime measure of software; plausibly in scope under performance, though not a classic named metric, so borderline. Missing from the bank.",
-   "via": "gap-finds.py vet",
-   "when": "2026-12-22"
-  }
- ],
  "Method Inheritance Factor (MIF)": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Misra and Bhavsar": [
-  {
-   "source": "https://www.aivosto.com/project/help/pm-oo-mood.html",
-   "text": "Misra and Bhavsar",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Multiple condition coverage": [
@@ -1366,14 +1342,6 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "includeProcessedEventEntries": [
-  {
-   "source": "https://github.com/GoogleChrome/web-vitals/README.md",
-   "text": "includeProcessedEventEntries",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "lines of code": [

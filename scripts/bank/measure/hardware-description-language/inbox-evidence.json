@@ -5,6 +5,26 @@
    "text": "act",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "github:asyncvlsi/act",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ACT language, Asynchronous Circuit Toolkit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AMAZE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Signetics AMAZE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Amaranth": [
@@ -23,6 +43,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Bach C": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bach, BachC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Blarney": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Blarney HDL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bluespec": [
   {
    "source": "https://en.wikipedia.org/wiki/Hardware_description_language",
@@ -37,6 +73,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Caisson": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Caisson HDL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Calyx": [
@@ -95,6 +139,14 @@
    "when": "2026-12-07"
   }
  ],
+ "DIME-C": [
+  {
+   "source": "https://en.wikipedia.org/wiki/C_to_HDL",
+   "text": "DIME-C",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DSLX": [
   {
    "source": "https://en.wikipedia.org/wiki/Hardware_description_language",
@@ -116,6 +168,14 @@
    "under": "Wikipedia Category:Hardware description languages (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Flow to HDL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/C_to_HDL",
+   "text": "Flow to HDL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HDCaml": [
@@ -166,6 +226,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Instant-SoC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/C_to_HDL",
+   "text": "Instant-SoC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Julia-Verilog": [
   {
    "source": "https://github.com/drom/awesome-hdl",
@@ -190,6 +258,42 @@
    "when": "2026-12-06"
   }
  ],
+ "LARD": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Asynchronous_circuit",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Language for Asynchronous Research and Development",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LOG/iC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Isdata LOG/iC, LOGiC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lava": [
+  {
+   "source": "url:https://hackage.haskell.org/packages/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KansasLava",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Lucid": [
   {
    "source": "model memory",
@@ -198,12 +302,48 @@
    "when": "2026-12-21"
   }
  ],
+ "Mitrion-C": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/C_to_HDL",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mitrion C",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/C_to_HDL",
+   "text": "Mitrion-C",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PDL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PipeDL, Pipeline Description Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PHDL": [
   {
    "source": "https://github.com/emanueledelsozzo/awesome-fpga-programming",
    "text": "https://github.com/wnew/phdl",
    "via": "authority-finds.py (hardware-description-language.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "PLPL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Programmable Logic Programming Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PSHDL": [
@@ -226,6 +366,14 @@
    "text": "PipelineC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PyGears": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PyHDI": [
@@ -290,6 +438,32 @@
    "when": "2026-12-06"
   }
  ],
+ "SA-C": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/C_to_HDL",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/High-level_synthesis",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:SA-C (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SAC, Single Assignment C",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SAFL": [
   {
    "source": "model memory",
@@ -314,6 +488,22 @@
    "when": "2026-12-21"
   }
  ],
+ "Sapper": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sapper HDL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SecVerilog": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sec Verilog",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Spatial": [
   {
    "source": "https://github.com/emanueledelsozzo/awesome-fpga-programming",
@@ -328,6 +518,30 @@
    "text": "SpectreHDL",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Streams-C": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Streams C",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TI-HDL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TIHDL, Texas Instruments HDL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Transmogrifier C": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TMCC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Verik": [
@@ -394,6 +608,14 @@
    "text": "autopiper",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "muFP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called mu-FP, µFP, μFP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

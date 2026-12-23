@@ -1,0 +1,23 @@
+--- opus call, 43s, exit 0, prompt 9271 chars, stdout 8636 chars
+EEE 802.11bi", "Enhanced Data Privacy"]},
+{"name": "802.11bh", "aliases": ["IEEE 802.11bh"]},
+{"name": "802.11bk", "aliases": ["IEEE 802.11bk"]},
+{"name": "802.11bf", "aliases": ["IEEE 802.11bf", "WLAN Sensing"]},
+{"name": "802.11bc", "aliases": ["IEEE 802.11bc", "Enhanced Broadcast Service"]},
+{"name": "802.11bb", "aliases": ["IEEE 802.11bb", "Light Communications"]}],
+"sources": [
+{"kind": "url", "ref": "https://www.ieee802.org/11/Reports/802.11_Timelines.htm", "path": "", "why": "official timeline of every 802.11 project"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/IEEE_802.11", "path": "", "why": "list of standards and amendments"}]},
+{"kind": "Early 802.3 supplements (coax, StarLAN, first twisted pair and fibre)", "why": "Sources name these media by PHY name such as 10BASE2, not by the supplement letter that defined them.", "answers": [
+{"name": "802.3a", "aliases": ["IEEE 802.3a", "10BASE2", "Thinnet"]},
+{"name": "802.3b", "aliases": ["IEEE 802.3b", "10BROAD36"]},
+{"name": "802.3c", "aliases": ["IEEE 802.3c"]},
+{"name": "802.3d", "aliases": ["IEEE 802.3d", "FOIRL"]},
+{"name": "802.3e", "aliases": ["IEEE 802.3e", "1BASE5", "StarLAN"]},
+{"name": "802.3i", "aliases": ["IEEE 802.3i", "10BASE-T"]},
+{"name": "802.3j", "aliases": ["IEEE 802.3j", "10BASE-F"]},
+{"name": "802.3y", "aliases": ["IEEE 802.3y", "100BASE-T2"]}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/IEEE_802.3", "path": "", "why": "table starts with the 1980s supplements"}]}
+]}
+stderr: usage: 7090 in, 5885 out

@@ -14,3 +14,367 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - i386 (suggested: npe) — Predates the i486-era start that the scope sets
 - RapidCAD (suggested: heisenbug) — i486-derived packaged product, not a distinct core design
 - Core 2 (suggested: npe) — Brand name; the microarchitecture is Core
+
+## 2026-12-23
+
+- 12th gen (suggested: npe) — Generation label, not a microarchitecture name.
+- 13th gen (suggested: off-by-one) — Generation label, not a microarchitecture name
+- A100/A110 (suggested: heisenbug) — Product/SKU designation, not a core design
+- Acacia (suggested: heisenbug) — Not a known Intel core design; likely a board or platform codename
+- Agate (suggested: heisenbug) — Not a known Intel core design; likely a non-CPU codename
+- Aitkens (suggested: heisenbug) — Not a known Intel core design; likely a non-CPU codename
+- Aladdin (suggested: heisenbug) — Not a known Intel core design; likely a non-CPU codename
+- Alberta (suggested: heisenbug) — Not a known Intel core design; likely a non-CPU codename
+- Alcolu (suggested: heisenbug) — Not a known Intel core design; likely a non-CPU codename
+- Alder Poca (suggested: heisenbug) — Not a core design; likely an Alder Lake platform variant
+- Alderwood (suggested: heisenbug) — Chipset codename (915P), out of scope
+- Alderwood-XE (suggested: heisenbug) — Chipset codename variant, out of scope
+- Alfredo (suggested: heisenbug) — Not a known Intel core design; likely a non-CPU codename
+- Aliceton (suggested: heisenbug) — Not a known Intel core design; likely a non-CPU codename
+- Almador (suggested: heisenbug) — Mobile chipset codename (830M), out of scope
+- Anchor Creek (suggested: heisenbug) — Not a known Intel core design; likely a platform codename
+- Aurora (suggested: heisenbug) — Aurora is an Intel-built supercomputer, not a core design
+- Averill (suggested: heisenbug) — Averill was a business platform (vPro), not a core design
+- Avoton (suggested: heisenbug) — Atom SoC/product line built on Silvermont, not a core design
+- Bad Axe (suggested: heisenbug) — Motherboard/platform codename, not a core
+- Bad Axe 2 (suggested: heisenbug) — Motherboard/platform codename, not a core
+- Bali (suggested: heisenbug) — Not an Intel core codename; not among documented Intel microarchitectures
+- Bandera (suggested: heisenbug) — Not an Intel core codename; not among documented Intel microarchitectures
+- Bangor (suggested: heisenbug) — Not an Intel core codename; likely a component or platform
+- Banister (suggested: heisenbug) — Mobile Pentium II platform codename, not a core design
+- Bar Harbor (suggested: heisenbug) — Platform or controller codename, not a CPU core design
+- Barnroof Point (suggested: heisenbug) — Not an Intel core codename; likely a board or platform
+- Barton Hills (suggested: heisenbug) — Controller or platform codename, not a CPU core design
+- Bartonville (suggested: heisenbug) — Platform codename, not a CPU core microarchitecture
+- Baton Rouge (suggested: heisenbug) — Not an Intel core codename; not among documented microarchitectures
+- Battle Lake (suggested: heisenbug) — Lake-style board or platform codename, not a known core design
+- Baxter Peak (suggested: race) — Thunderbolt controller codename, not a core
+- Bay Lake (suggested: race) — Mobile platform codename, not a core
+- Bay Trail (suggested: race) — Silvermont-based SoC platform, not the core itself
+- Bayfield (suggested: heisenbug) — Platform codename, not a CPU core microarchitecture
+- Baytown (suggested: heisenbug) — Xeon platform codename, not a core
+- Bear Lake (suggested: race) — Chipset/platform codename, not a core
+- Bear Point (suggested: heisenbug) — Not an Intel core codename; likely a board or platform
+- Bear Ridge (suggested: heisenbug) — Not an Intel core codename; likely a board or platform
+- Beartooth Pass (suggested: heisenbug) — Thunderbolt controller codename, not a core
+- Bearup Lake (suggested: heisenbug) — Server board or platform codename, not a core design
+- Bellefontaine (suggested: heisenbug) — Not an Intel core codename; not among documented microarchitectures
+- Berg Lake (suggested: heisenbug) — Not an Intel core codename; likely a board or platform
+- Berryville (suggested: heisenbug) — Xeon platform codename, not a core
+- Big Lake (suggested: heisenbug) — Not an Intel core codename; likely a board or platform
+- Big Laurel (suggested: heisenbug) — Not an Intel core codename; likely a board or platform
+- Bighorn Peak (suggested: heisenbug) — Thunderbolt controller codename, not a core
+- Billings (suggested: heisenbug) — Not an Intel core codename; not among documented microarchitectures
+- Bimini (suggested: heisenbug) — Not an Intel core codename; not among documented microarchitectures
+- Birchwood (suggested: heisenbug) — Not an Intel core codename; likely a board or platform
+- Bisbee (suggested: heisenbug) — Not an Intel core codename; likely a component or platform
+- Black Canyon (suggested: heisenbug) — Not an Intel core codename; likely a board or platform
+- Black Canyon-2 (suggested: heisenbug) — Revision of a non-core codename, not a microarchitecture
+- Black Creek (suggested: heisenbug) — Not an Intel core codename; likely a board or platform
+- Black Pine (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Black Rapids (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Blue Hills (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Blue Mountain (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Bluff Creek (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Boazman (suggested: heisenbug) — Intel codename (board or platform), not a core design
+- Bobcat Peak (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Boiler Bay (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Bolton (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Bonanza (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Bonetrail (suggested: heisenbug) — Bonetrail is a platform, not a core design
+- Bonham (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Bonita (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Bordenville (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Boulder Creek (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Braiden Creek (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Braidwood (suggested: heisenbug) — Braidwood is a platform/memory technology, not a core
+- Brakefield Bend (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Braswell (suggested: race) — Atom SoC platform built on Airmont cores; not the core
+- Bretona (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Brickland (suggested: heisenbug) — Brickland is a server platform, not a core
+- Bridge Creek (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Briertown (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Bromolow (suggested: heisenbug) — Bromolow is a Xeon platform, not a core
+- Brownsville (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Brownsville-2 (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Bryson (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Buckeye (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Buckner (suggested: heisenbug) — Intel codename, but not a known core microarchitecture
+- Buffalo Creek (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames; non-core list entry.
+- Buffalo Flat (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames; non-core list entry.
+- Bull Mountain (suggested: heisenbug) — Bull Mountain is the RDRAND digital RNG feature, not a core
+- Bulverde (suggested: heisenbug) — PXA27x SoC product codename; the core is XScale.
+- Burrage (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Byfield (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Byfield Lite (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Byrd (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Byrd II (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Cabot (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Caldwell (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Calexico (suggested: heisenbug) — Calexico is a wireless networking codename, not a CPU core.
+- Calexico 2 (suggested: heisenbug) — Calexico 2 is a wireless networking codename, not a CPU core.
+- California (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Callahan (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Camino (suggested: heisenbug) — Camino is the i820 chipset, not a core.
+- Canmore (suggested: heisenbug) — Canmore is the CE3100 media SoC, a product rather than a core.
+- Cannonville (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Canoe Creek (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Canoe Lake (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Canoe Pass (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Canyon Peak (suggested: heisenbug) — Canyon Peak is a Thunderbolt controller, not a core.
+- Cape Cod (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Cascade Range (suggested: heisenbug) — Not a core; Cascade Lake is the microarchitecture, not Cascade Range.
+- Castle Point (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Cedar Trail (suggested: heisenbug) — Cedar Trail is an Atom platform; the core is Saltwell.
+- Chattanooga (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Cherry Creek (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Cherry Trail (suggested: race) — Cherry Trail is an Atom SoC platform; the core is Airmont.
+- Cherrypeak (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Cherryvale (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Cherryville (suggested: heisenbug) — Cherryville is an SSD codename, not a core.
+- Chevelon (suggested: heisenbug) — Not among Intel's documented core microarchitecture codenames.
+- Chief River (suggested: heisenbug) — Chief River is a mobile platform, not a core.
+- Chilito (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Chilito 2 (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Chisholm Trail (suggested: heisenbug) — Platform-style codename; not a known Intel core design
+- Chivano (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Cibolo (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Clackamas (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Clackamas River (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Clanton (suggested: heisenbug) — Quark X1000 SoC codename; its core is Lakemont
+- Clarkville (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Clear Bay (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Clear Fork (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Clems Cove (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Clover Trail (suggested: leak) — Clover Trail is an Atom SoC platform; the core is Saltwell.
+- Coconut Creek (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Cold Lake (suggested: heisenbug) — Product codename; not a known Intel core microarchitecture
+- Colleyville (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Colusa (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Comanche Creek (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Condor Peak (suggested: heisenbug) — Wireless adapter codename, not a core design.
+- Cooper River (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Coos Bay (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Copper Pass (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Copper Pond (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Copper River (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Cordova (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Core Series 2 Plus (suggested: race) — Product branding, not a microarchitecture.
+- Cortez (suggested: heisenbug) — Intel codename list entry; not a known Intel core design
+- Cougar Canyon (suggested: race) — Canyon codenames are Intel boards and NUC systems, not cores.
+- Crown Beach (suggested: race) — Intel embedded reference platform for Atom, not a core.
+- Crown Pass (suggested: race) — Intel server board/system codename, not a core.
+- Crystal Cove (suggested: race) — Power management IC for Bay Trail platforms, not a core.
+- Crystal Forest (suggested: race) — Communications platform codename, not a core design.
+- Danbury (suggested: heisenbug) — Danbury Technology is a vPro disk-encryption feature.
+- Deerfield 1 GHz (suggested: heisenbug) — SKU-level entry with a clock speed, not a core design.
+- Denali (suggested: heisenbug) — Intel codename list entry, not a known Intel core design
+- Denverton (suggested: heisenbug) — Atom C3000 SoC/platform, built on Goldmont; not a core design.
+- Dermot (suggested: heisenbug) — Intel codename list entry, not a known Intel core design
+- Dimona (suggested: heisenbug) — Intel codename list entry, not a known Intel core design
+- Dowling-T (suggested: race) — Suffixed board or platform codename, not a core design
+- Downey (suggested: race) — Intel codename list entry, not a known Intel core design
+- Driskill-T (suggested: race) — Suffixed board or platform codename, not a core design
+- Dry Fork (suggested: race) — Intel codename list entry, not a known Intel core design
+- Dublin (suggested: race) — Intel codename list entry, not a known Intel core design
+- Dunellen (suggested: race) — Intel codename list entry, not a known Intel core design
+- Eagle Ridge (suggested: heisenbug) — Thunderbolt controller codename, not a core design.
+- Eb Lake (suggested: heisenbug) — Platform-style codename, not a known Intel core design
+- Echo Peak (suggested: heisenbug) — Intel wireless adapter codename, not a CPU core
+- Eklo (suggested: heisenbug) — Intel codename list entry, not a known Intel core design
+- Elmcrest (suggested: heisenbug) — Intel codename list entry, not a known Intel core design
+- Emerald Lake (suggested: heisenbug) — Platform codename, not a core design.
+- Emerald Lake 2 (suggested: heisenbug) — Platform codename variant, not a core design.
+- Endeavor (suggested: heisenbug) — Intel motherboard codename, not a core design
+- Entrada (suggested: heisenbug) — Intel codename list entry, not a known Intel core design
+- Ephraim (suggested: heisenbug) — Intel codename list entry, not a known Intel core design
+- Eva Cove (suggested: heisenbug) — Not among Intel's documented Cove core designs
+- Evans Peak (suggested: heisenbug) — Intel wireless adapter codename, not a CPU core
+- Fair Oaks (suggested: race) — Intel codename list entry, not a known Intel core design
+- Fairbanks (suggested: race) — Intel codename list entry, not a known Intel core design
+- Falcon 8 (suggested: heisenbug) — Intel Falcon 8 is a drone, not a core design.
+- Falcon Mountain (suggested: race) — Intel codename list entry, not a known Intel core design
+- Fayetteville (suggested: heisenbug) — Intel codename list entry, not a known Intel core design
+- Flaxton (suggested: heisenbug) — Intel codename list entry, not a known Intel core design
+- Fly Creek (suggested: heisenbug) — Atom platform codename, not a core design.
+- Forest Lake (suggested: heisenbug) — Intel codename list entry, not a known Intel core design
+- Foxhollow (suggested: heisenbug) — Platform codename (Xeon 3400 server platform), not a core design
+- Frostburg (suggested: heisenbug) — Storage/SSD codename, not a core design.
+- Golden Cove, Raptor Cove (suggested: npe) — Two core names combined in one line; not a single typeable answer.
+- Gracemont, Crestmont (suggested: race) — Two core names combined in one line; not a single typeable answer.
+- Granite Bay (suggested: heisenbug) — Chipset codename, not a core design.
+- Grizzly Pass (suggested: heisenbug) — Intel server board codename, not a core design
+- Hanksville (suggested: heisenbug) — Ethernet PHY (82579) codename, not a CPU core
+- Hanlan Creek (suggested: heisenbug) — Server or workstation board codename, not a core design
+- Hartwell (suggested: heisenbug) — Ethernet controller (82574) codename, not a CPU core
+- Havendale (suggested: race) — Cancelled processor die codename; its microarchitecture is Nehalem
+- Hondo (suggested: heisenbug) — HP dual-Itanium module, not an Intel core design
+- Hondo 1.4 GHz (suggested: heisenbug) — SKU with clock speed, not a core design
+- Huron River (suggested: heisenbug) — Mobile platform codename, not a core
+- IA-64 (suggested: leak) — Instruction set architecture, not a microarchitecture
+- IA-32 (suggested: npe) — Instruction set architecture, not a microarchitecture
+- iAPX (suggested: race) — Architecture family, not a named core codename
+- Intel 4004 (suggested: leak) — Product from the pre-i486 era, out of scope
+- Intel 4040 (suggested: heisenbug) — Product from the pre-i486 era, out of scope
+- Intel 8008 (suggested: race) — Product from the pre-i486 era, out of scope
+- Intel 80151 (suggested: heisenbug) — Microcontroller product, not a core codename
+- Intel 80186 (suggested: race) — Product from the pre-i486 era, out of scope
+- Intel 80251 (suggested: heisenbug) — Microcontroller product, not a core codename
+- Intel 80286 (suggested: leak) — Product from the pre-i486 era, out of scope
+- Intel 80386EX (suggested: race) — Embedded product SKU, not a core codename
+- Intel 8048 (suggested: race) — Microcontroller product, not a core codename
+- Intel 8051 (suggested: leak) — Microcontroller product, not a core codename
+- Intel 8080 (suggested: leak) — Product from the pre-i486 era, out of scope
+- Intel 8085 (suggested: race) — Product from the pre-i486 era, out of scope
+- Intel 8086 (suggested: npe) — Product from the pre-i486 era, out of scope
+- Intel 8088 (suggested: leak) — Product from the pre-i486 era, out of scope
+- Intel AZ210 (suggested: heisenbug) — Product SKU, not a core design
+- Intel Atom (suggested: npe) — Brand name, excluded by scope
+- Intel Core 2 (suggested: npe) — Brand name, excluded by scope
+- Intel Penryn codename decoder (suggested: leak) — Wikipedia page title, not a codename
+- Intel Quark (suggested: race) — Brand and SoC line; its core is Lakemont
+- Intel Sandy Bridge based Xeon microprocessors (suggested: npe) — Wikipedia list article of Xeon products, not a core design
+- Intel Timna (suggested: race) — Cancelled SoC product built on a P6 core
+- Intel iAPX 432 (suggested: race) — 1981 design, before the i486-era scope
+- Intel386 DX (suggested: npe) — i386 product variant (SKU line), not a core codename
+- Intel386 SX (suggested: npe) — i386 product variant (SKU line), not a core codename
+- Intel486 DX (suggested: npe) — i486 product variant, scope excludes SKUs and product names
+- Intel486 DX2 (suggested: npe) — Clock-doubled i486 product variant, not a distinct core design
+- Intel486 DX4 (suggested: npe) — Clock-tripled i486 product variant, not a distinct core design
+- Intel486 SX (suggested: npe) — i486 product variant without FPU, not a core codename
+- Ivytown (suggested: race) — Ivy Bridge-EP server platform codename, not a core
+- Jaketown (suggested: race) — Sandy Bridge-EP server platform codename, not a core
+- Light Ridge (suggested: heisenbug) — Thunderbolt controller codename, not a CPU core microarchitecture
+- Lyndonville (suggested: heisenbug) — Lyndonville is an SSD product, not a core
+- MIC (suggested: race) — MIC is an architecture brand (Many Integrated Core), not a core codename
+- Maho Bay (suggested: heisenbug) — Maho Bay is a platform codename, not a core
+- Maple Crest (suggested: heisenbug) — Maple Crest is a platform codename, not a core
+- Medfield (suggested: leak) — Medfield is an Atom SoC product; its core is Saltwell
+- Menlow (suggested: heisenbug) — Menlow is an Atom platform, not a core
+- Merrifield (suggested: race) — Merrifield is an Atom SoC product, not a core design
+- Millbrook (suggested: heisenbug) — Millbrook is a memory buffer or chipset part, not a core
+- Monahans (suggested: heisenbug) — XScale PXA3xx SoC product; its core is XScale, not this name
+- Montara (suggested: heisenbug) — Montara is a chipset codename
+- Mount Tabor (suggested: heisenbug) — Intel non-core codename, not a CPU microarchitecture
+- Mount Tehama (suggested: heisenbug) — Intel non-core codename, not a CPU microarchitecture
+- Mount Union DVI (suggested: heisenbug) — Mount Union is a DVI transmitter chip, not a core
+- Mount Washington (suggested: heisenbug) — Intel platform/board codename, not a core design
+- Mukilteo (suggested: heisenbug) — Intel non-core codename, not a CPU microarchitecture
+- Newberry Lake (suggested: heisenbug) — Intel non-core codename, not a CPU microarchitecture
+- Odem (suggested: heisenbug) — Intel chipset codename, not a core
+- Ophir (suggested: heisenbug) — Intel Ethernet controller codename, not a core
+- Oplin (suggested: heisenbug) — Intel 10GbE controller codename, not a core
+- Orion (suggested: heisenbug) — Orion is a chipset, not a core.
+- PAC418 (suggested: heisenbug) — Itanium 2 bus/socket designation, not a core design.
+- PAC611 (suggested: heisenbug) — Itanium 2 bus/socket designation, not a core design.
+- Paint Creek (suggested: heisenbug) — Intel non-core codename, not a CPU microarchitecture
+- Palm Canyon (suggested: heisenbug) — Intel platform codename, not a core
+- Pellston (suggested: heisenbug) — Pellston is a cache-disable feature, not a core.
+- Pendleton (suggested: heisenbug) — Intel non-core codename (platform/peripheral)
+- Pentium 4 (suggested: npe) — Brand name, excluded by scope.
+- Pentium D (suggested: leak) — Brand name, excluded by scope.
+- Pentium II (suggested: npe) — Brand name, excluded by scope.
+- Pentium III (suggested: npe) — Brand name, excluded by scope.
+- Pentium M (suggested: leak) — Brand name, excluded by scope.
+- Pentium MMX (suggested: race) — Brand name, excluded by scope.
+- Petrof Bay (suggested: heisenbug) — Intel platform codename, not a core
+- Petrof Bay-T (suggested: heisenbug) — Platform codename variant, not a core
+- Pilot Point (suggested: heisenbug) — Intel non-core codename
+- Pilot Point-T (suggested: heisenbug) — Intel non-core codename variant
+- Placer (suggested: heisenbug) — Intel chipset codename, not a core
+- Plato (suggested: heisenbug) — Intel non-core codename
+- Polar (suggested: heisenbug) — Intel non-core codename
+- Portland (suggested: heisenbug) — Intel non-core codename
+- Postville Refresh (suggested: heisenbug) — Postville is an SSD codename, not a core.
+- Atom | Processors Atom (suggested: npe) — Brand name, excluded by scope.
+- Providence (suggested: heisenbug) — Intel non-core codename
+- Queens Bay (suggested: heisenbug) — Queens Bay is an Atom platform, not a core.
+- RM Nimbus (suggested: heisenbug) — RM Nimbus is a non-Intel computer.
+- Radio Springs (suggested: heisenbug) — Intel non-core codename
+- Ralston Peak (suggested: heisenbug) — Wireless adapter codename, not a core design.
+- Rangeley (suggested: race) — Atom C2000 SoC platform, not a core design.
+- Rapid City (suggested: heisenbug) — Thunderbolt controller codename.
+- Rapid Execution Engine (suggested: race) — NetBurst feature, not a microarchitecture.
+- Red Ridge (suggested: heisenbug) — Thunderbolt controller codename.
+- Red Rock Canyon (suggested: heisenbug) — Ethernet switch silicon, not a CPU core.
+- River Trail (suggested: race) — Parallel JavaScript research project, not a core.
+- Rock Creek (suggested: heisenbug) — Single-chip Cloud Computer research chip built from P54C cores, not a core
+- Rosepoint (suggested: heisenbug) — Atom SoC with integrated radio research chip, not a core design.
+- SL (suggested: heisenbug) — Stepping or sSpec marker, not a microarchitecture.
+- Seaburg (suggested: heisenbug) — Chipset/platform codename, not a core.
+- Seacliff Trail (suggested: heisenbug) — Wireless adapter codename, not a core.
+- Shady Cove (suggested: race) — Platform codename, not a core.
+- Shark Bay (suggested: race) — Haswell ultrabook platform, not a core design.
+- Shelton (suggested: heisenbug) — Banias-based Celeron M product variant without L2, not a core design
+- Shirley Peak (suggested: heisenbug) — Wireless adapter codename, not a core.
+- Shooting Star (suggested: heisenbug) — Not a documented Intel core design.
+- Silvermont / Airmont (suggested: leak) — Two separate answers combined in one line; not a single typed answer.
+- Silvervale (suggested: heisenbug) — Intel platform or board codename, not a CPU core microarchitecture
+- Skylake / Cannon Lake (suggested: npe) — Two separate answers combined in one line.
+- Smackover (suggested: heisenbug) — Intel DX58SO desktop motherboard codename, not a core
+- Smackover 2 (suggested: heisenbug) — Intel DX58SO2 motherboard codename, not a core
+- Snow Hill (suggested: heisenbug) — Intel platform or board codename, not a CPU core design
+- Soda Creek (suggested: race) — Intel non-CPU product codename, not a core microarchitecture
+- Sodaville (suggested: race) — Atom CE4100 SoC product, not a core design.
+- Solano (suggested: heisenbug) — Chipset codename, not a core.
+- Sonoma (suggested: race) — Centrino platform codename, not a core.
+- Sorrento (suggested: heisenbug) — Intel platform or product codename, not a known core design
+- Sossaman (suggested: race) — Yonah-based Xeon product, not its own core.
+- South Bend (suggested: heisenbug) — Intel board or platform codename, not a core
+- South Lake (suggested: heisenbug) — Intel board or platform codename, not a core
+- Spring Fountain (suggested: heisenbug) — Intel platform or board codename, not a core microarchitecture
+- Spring Meadow (suggested: heisenbug) — Intel platform or board codename, not a core microarchitecture
+- Stealey (suggested: race) — A100/A110 product brand, not a core design.
+- Stebbins 2 (suggested: heisenbug) — Numbered board revision codename, not a core design
+- Stellarton (suggested: heisenbug) — Atom E6x5C product, not a core design.
+- Stoneville (suggested: heisenbug) — Intel motherboard or platform codename, not a core
+- Stonylake (suggested: heisenbug) — Intel platform codename, not a CPU core design
+- Stormville (suggested: heisenbug) — Intel board or platform codename, not a core
+- Stoutland (suggested: heisenbug) — Intel desktop motherboard codename, not a core
+- Strawberry Mountain (suggested: heisenbug) — Intel platform or board codename, not a core
+- StrongARM (suggested: leak) — DEC-designed ARM core Intel acquired; non-Intel design, XScale is Intel's
+- Sugar Bay (suggested: heisenbug) — Sandy Bridge desktop platform codename, not a core
+- Sunnymead (suggested: heisenbug) — Intel board or platform codename, not a core
+- Sunrise Lake (suggested: heisenbug) — Intel platform codename, not a CPU core design
+- Sunset Highway (suggested: heisenbug) — Intel platform codename, not a CPU core design
+- Tabor (suggested: heisenbug) — Intel board or platform codename with numbered revisions, not a core
+- Tabor 3 (suggested: heisenbug) — Numbered board revision codename, not a core design
+- Tabor II (suggested: heisenbug) — Numbered board revision codename, not a core design
+- Tanner Creek (suggested: heisenbug) — Intel board or platform codename, not a core
+- Tehama (suggested: heisenbug) — Tehama is the Intel 850 chipset, not a core
+- Tekoa (suggested: heisenbug) — Tekoa is the 82573 gigabit Ethernet controller
+- Thurley (suggested: heisenbug) — Nehalem-EP server platform, not a core design.
+- Tigerton (suggested: leak) — Xeon 7300 multi-die product built on Core cores, not a design
+- Tigerton-DC (suggested: race) — Dual-core variant of the Tigerton Xeon product
+- Tolapai (suggested: race) — EP80579 SoC product using Pentium M cores
+- Truland (suggested: heisenbug) — Xeon MP platform, not a core.
+- Trumbull (suggested: heisenbug) — Platform codename, not a core design.
+- Tunnel Creek (suggested: race) — Atom E6xx SoC platform; the core is Bonnell
+- Twin Castle (suggested: race) — Xeon MP chipset platform.
+- Twin Lake-N (suggested: race) — Segment-suffixed product refresh of Alder Lake-N, like Skylake-SP
+- Twinville (suggested: heisenbug) — Ethernet controller codename.
+- Tyax (suggested: heisenbug) — Server board codename.
+- Union County (suggested: heisenbug) — Platform codename, not a core.
+- Union Peak (suggested: heisenbug) — Platform or peripheral codename, not a core.
+- Urbanna (suggested: heisenbug) — Platform codename, not a core.
+- Val Vista (suggested: heisenbug) — Chipset or platform codename.
+- Valley Island (suggested: heisenbug) — Platform codename, not a core.
+- Valley View (suggested: race) — Bay Trail platform or graphics codename.
+- Vancouver (suggested: heisenbug) — Platform or network controller codename.
+- Vanguard (suggested: heisenbug) — Platform codename, not a core.
+- Venus (suggested: heisenbug) — Not a core design.
+- Victor Island (suggested: heisenbug) — Platform codename, not a core.
+- Vidalia (suggested: heisenbug) — Platform codename, not a core.
+- Virgin Islands (suggested: heisenbug) — Platform codename, not a core.
+- Waimea Bay (suggested: heisenbug) — Nehalem workstation platform.
+- Walnut Grove (suggested: heisenbug) — Platform codename, not a core.
+- Warm River (suggested: heisenbug) — Platform codename, not a core.
+- Warm Springs (suggested: heisenbug) — Platform codename, not a core.
+- Washington Pass (suggested: heisenbug) — Platform codename, not a core.
+- Whitney (suggested: heisenbug) — Platform codename, not a core.
+- Willow Springs (suggested: race) — Platform codename, not a core.
+- Willow Springs 2 (suggested: race) — Platform codename, not a core.
+- Yamhill (suggested: heisenbug) — Yamhill is Intel's x86-64 (Intel 64) extension, an instruction-set feature.
+- i386SX (suggested: npe) — A product SKU of the i386, which predates the i486-onward scope.
+- i486SX (suggested: npe) — i486SX is a product SKU of the i486, which scope excludes.
+- Valley (suggested: race) — Fragment of a longer codename, not an answer

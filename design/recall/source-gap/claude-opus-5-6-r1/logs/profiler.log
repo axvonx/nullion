@@ -1,0 +1,26 @@
+--- opus call, 28s, exit 0, prompt 9677 chars, stdout 8413 chars
+{"name": "SpeedShop", "aliases": ["SGI SpeedShop", "ssrun"]},
+{"name": "pixie", "aliases": ["MIPS pixie"]},
+{"name": "DCPI", "aliases": ["Digital Continuous Profiling Infrastructure"]},
+{"name": "HP Caliper", "aliases": ["Caliper"]},
+{"name": "Oracle Developer Studio Performance Analyzer", "aliases": ["Sun Studio Performance Analyzer", "Performance Analyzer"]},
+{"name": "AMD CodeAnalyst", "aliases": ["CodeAnalyst"]}
+], "sources": [
+{"kind": "wiki", "ref": "List of performance analysis tools", "path": "", "why": "includes proprietary and discontinued tools"},
+{"kind": "local", "ref": "src/illumos-gate", "path": "usr/src/man", "why": "man pages for inherited Unix profilers"}
+]},
+{"kind": "Research-literature profilers", "why": "The plan has no paper source, so systems named only in PLDI, OSDI, SOSP or ASPLOS papers are not harvested.", "answers": [
+{"name": "Coz", "aliases": ["coz-profiler", "causal profiler Coz"]},
+{"name": "ATOM", "aliases": ["Analysis Tools with OM"]},
+{"name": "QPT", "aliases": ["Quick Profiler and Tracer"]},
+{"name": "Paradyn", "aliases": []},
+{"name": "Cachegrind", "aliases": []},
+{"name": "DJXPerf", "aliases": []},
+{"name": "Whodunit", "aliases": []},
+{"name": "AlgoProf", "aliases": ["algorithmic profiler"]}
+], "sources": [
+{"kind": "url", "ref": "https://dblp.org/search?q=profiler", "path": "", "why": "paper titles naming profilers"},
+{"kind": "url", "ref": "https://github.com/plasma-umass", "path": "", "why": "lab that publishes Coz and Scalene"}
+]}
+]}
+stderr: usage: 6757 in, 4036 out

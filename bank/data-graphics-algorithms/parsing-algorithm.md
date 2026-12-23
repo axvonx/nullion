@@ -14,8 +14,8 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 ## Null pointer exception
 - LR parser | LR parsing (auto)
 - PEG parsing | PEG parser | Parsing expression grammar (auto)
-- CYK algorithm | cyk | Cocke-Younger-Kasami | CYK parser | CKY | CKY parser | CYK parsing | CKY parsing | Cocke-Kasami-Younger algorithm | Cocke-Kasami-Younger (auto)
-- simple LR parser | SLR(1) | SLR parser | Simple LR | SLR | SLR parsing | SLR(1) parsing (auto)
+- CYK algorithm | cyk | Cocke-Younger-Kasami | CYK parser | CKY | CKY parser | CYK parsing | CKY parsing | Cocke-Kasami-Younger algorithm | Cocke-Kasami-Younger | Viterbi parsing (auto)
+- simple LR parser | SLR(1) | SLR parser | Simple LR | SLR | SLR parsing | SLR(1) parsing | SLR(k) | Simple LR (SLR) | LR Simple (auto)
 - LALR parser | LALR(1) | LALR(1) parser | LALR parsing | LALR | LookAhead LR | LALR(1) parsing | look-ahead, left-to-right, rightmost derivation parser | Lookahead LR parser | DeRemer–Pennello algorithm (auto)
 - operator-precedence parser | operator precedence parsing | Operator precedence (auto)
 - LL(*) parsing | LL(*) parser | LL star (auto)
@@ -28,6 +28,8 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Memory leak
 - Simple precedence parser | Precedence Simple | Wirth-Weber precedence parser (auto)
+- Eisner's algorithm | Eisner parsing (auto)
+- Parser combinators (auto)
 
 ## Race condition
 - Marpa | Marpa parser | Marpa algorithm (auto)
@@ -42,9 +44,15 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - Aycock–Horspool algorithm | Aycock–Horspool (auto)
 - Graham–Harrison–Ruzzo algorithm (auto)
 - LALR(k) (auto)
-- Samelson–Bauer algorithm (auto)
+- Samelson–Bauer algorithm | Bauer-Samelson algorithm (auto)
 - head-corner parsing (auto)
 - probabilistic CYK | probabilistic CKY (auto)
+- A* parsing (auto)
+- Chu-Liu/Edmonds algorithm (auto)
+- Covington's algorithm (auto)
+- SRNGLR | Scannerless right-nulled generalized LR (auto)
+- arc-eager parsing (auto)
+- arc-standard parsing (auto)
 
 ## Heisenbug
 - tail recursive parser (auto)
@@ -61,7 +69,7 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - canonical LR(1) parsing | CLR parser | CLR parsing (auto)
 - simple precedence parsing | Wirth-Weber precedence parsing (auto)
 - GLR parser | GLR | Generalized LR | Tomita parser | Masaru Tomita | Scannerless GLR | Generalized LR parsing | Generalised LR parsing algorithms | SGLR | SDF /SGLR | Scannerless generalized LR parsing | GLR parsing | Generalized LR parser | generalized left-to-right rightmost derivation parser (auto)
-- chart parser | chart parsing (auto)
+- chart parser | chart parsing | Best-first chart parsing (auto)
 - recursive ascent parser | recursive ascent parsing | Recursive ascent (auto)
 - ALL(*) parsing | ALL(*) parser | Adaptive LL(*) parsing (auto)
 - precedence climbing (auto)
@@ -83,6 +91,15 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - mixed strategy precedence parsing | mixed strategy precedence (auto)
 - recursive ascent-descent parsing | recursive ascent-descent (auto)
 - weak precedence parsing (auto)
+- Bounded right context parsing | BRC parsing (auto)
+- Floyd-Evans productions (auto)
+- Lane tracing (auto)
+- NQLALR | Not quite LALR (auto)
+- Parsing with zippers (auto)
+- RIGLR | Right-inside generalized LR (auto)
+- Stolcke's algorithm (auto)
+- arc-hybrid parsing (auto)
+- easy-first parsing (auto)
 
 ## Bit Flip
 - parsing with derivatives | Derivative parsing | Brzozowski derivative parsing
@@ -91,3 +108,6 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 ## Inbox
 - PEG (parsing expression grammar) | PEG (suggested: leak)
 - Data-oriented parsing (suggested: heisenbug)
+- Monadic parsing (suggested: leak)
+- Parser combinator | Combinator (suggested: race)
+- LALR (look-ahead LR) | Look-ahead (suggested: leak)

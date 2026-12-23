@@ -15,3 +15,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - https://dakpan.houf.io/usage.html (suggested: heisenbug) — A URL, not a typeable library name.
 - linkstate | linkstate Bind events to state. Works with Preact and React (suggested: race) — linkstate binds events to state; it is a helper, not a store.
 - vue-entity-adapter (suggested: heisenbug) — Entity collection helper, not a state store library
+
+## 2026-12-23
+
+- Knockback.js (suggested: race) — Glue binding Knockout to Backbone models, not a state store itself.
+- Normy (suggested: heisenbug) — Normalization add-on for query libraries; a helper, not a store.
+- The Composable Architecture (suggested: race) — Swift/iOS architecture, not front-end web framework state library per scope.
+- Workflow (suggested: race) — Square Workflow is a mobile (Android/iOS) library; the name is generic and out of scope.

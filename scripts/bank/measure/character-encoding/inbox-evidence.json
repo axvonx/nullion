@@ -1055,12 +1055,52 @@
    "when": "2026-12-07"
   }
  ],
+ "Apple II character set": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "Apple II",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BSCII": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "BSCII",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Barents Cyrillic": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "Barents Cyrillic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Baudot-Murray code": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CEA-608 character set": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EIA-608 character set, Line 21 caption character set",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CER-GS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "CER-GS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CP1008": [
@@ -1542,6 +1582,22 @@
    "when": "2026-12-07"
   }
  ],
+ "CSX Indic": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "CSX Indic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CSX+ Indic": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "CSX+ Indic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Code page 1058": [
   {
    "source": "https://en.wikipedia.org/wiki/Code_page_1058",
@@ -1588,6 +1644,36 @@
    "when": "2026-12-07"
   }
  ],
+ "DEC Multinational Character Set": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "Multinational",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DEC RADIX 50": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "DEC RADIX 50 / MOD40",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DEC SIXBIT": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DEC six-bit code, SIXBIT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DOS-720": [
   {
    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
@@ -1600,6 +1686,28 @@
    "text": "720",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
+  }
+ ],
+ "EACC": [
+  {
+   "source": "url:https://www.loc.gov/marc/specifications/speccharmarc8.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ANSI/NISO Z39.64, East Asian Character Code, REACC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ECMA-1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "ECMA Standard for a 6 Bit Input/Output Character Code",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ECMA-Cyrillic": [
@@ -1656,6 +1764,28 @@
    "text": "Korean-language character set in China",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "GEM character set": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "GEM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Greek (ISO 8859-7)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "Greek",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Unicode_encodings",
+   "text": "Greek",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Hollerith code": [
@@ -2140,6 +2270,14 @@
    "when": "2026-12-07"
   }
  ],
+ "IBM Transcode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "IBM Transcode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "IBM code page 29": [
   {
    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
@@ -2288,6 +2426,14 @@
    "text": "20003",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
+  }
+ ],
+ "INIS 7-bit": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "INIS 7-bit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ISO 8859-1": [
@@ -2491,6 +2637,28 @@
    "when": "2026-12-06"
   }
  ],
+ "ITA2 (International Telegraph Alphabet No. 2)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "International Telegraph Alphabet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ITA3": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Baudot_code",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called International Telegraph Alphabet No. 3, Van Duuren code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Iran System": [
   {
    "source": "https://en.wikipedia.org/wiki/Iran_System_encoding",
@@ -2513,6 +2681,12 @@
    "text": "Character encodings for Japanese on EBCDIC mainframes",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "Japanese language in EBCDIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "KOI7-switched": [
@@ -2602,6 +2776,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MOD40": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "MOD40",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Mac Central European": [
   {
    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
@@ -2628,6 +2810,30 @@
    "text": "10079",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
+  }
+ ],
+ "Mac OS Roman": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "Roman",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mac OS Sami": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "Sámi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MacExpertEncoding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mac Expert encoding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Main code page": [
@@ -2684,6 +2890,14 @@
    "when": "2026-12-07"
   }
  ],
+ "NeXTSTEP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "NeXT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "OML encoding": [
   {
    "source": "batch-01.txt line 312",
@@ -2732,6 +2946,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PDFDocEncoding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PDF Doc Encoding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RACE encoding": [
   {
    "source": "https://en.wikipedia.org/wiki/RACE_encoding",
@@ -2748,12 +2970,96 @@
    "when": "2026-12-07"
   }
  ],
+ "SEASCII": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "SEASCII",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SKATS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Korean Morse equivalents, Standard Korean Alphabet Transliteration System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SQUOZE": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Squoze",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "SQUOZE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Six-bit BCD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "Six-bit BCD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Six-bit Transcode": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SBT, Transcode",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stanford/ITS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "Stanford/ITS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "T.61": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "Teletex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "T2A": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called T2A encoding, TeX Cyrillic encoding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TCA Taiwan": [
   {
    "source": "https://en.wikipedia.org/wiki/Code_page",
    "text": "20001",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
+  }
+ ],
+ "TS1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TS1 encoding, Text Companion encoding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "TeleText Taiwan": [
@@ -2764,6 +3070,50 @@
    "when": "2026-12-07"
   }
  ],
+ "Teletext": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "Teletext",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Teletypesetter code": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "Telegraph code § TeleTypeSetter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "US TTY": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called USTTY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "UTF-18": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_Unicode_encodings",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called UTF18",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "UTF-32": [
   {
    "source": "model memory",
@@ -2772,12 +3122,76 @@
    "when": "2026-12-06"
   }
  ],
+ "UTF-5": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_Unicode_encodings",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called UTF5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "UTF-6": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_Unicode_encodings",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called UTF6",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "UTF-9": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_Unicode_encodings",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called UTF9",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Unicode": [
   {
    "source": "https://en.wikipedia.org/wiki/Universal_Character_Set_characters",
    "text": "Complete list of the characters available on most computers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Videotex": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Six-bit_character_code",
+   "text": "Videotex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WTF-8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Wobbly Transformation Format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Wang Taiwan": [
@@ -2802,6 +3216,14 @@
    "text": "1362",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
+  }
+ ],
+ "Zawgyi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Zawgyi encoding, Zawgyi-One encoding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "code page 1107": [

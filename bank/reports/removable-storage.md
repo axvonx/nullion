@@ -271,3 +271,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/removable-storage.md: 3.
 - Left for you in the Inbox: 1 (0 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 01:01 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (34): 2-inch floppy disk, China Video Disc, Compact Floppy, Digital Multilayer Disk, Famicom Disk System disk card, Fluorescent Multilayer Disc, GameCube game disc, IBM 1316 disk pack, IBM 2315 cartridge, IBM 2316 disk pack, IBM 3336 disk pack, IBM 3348 data module, IBM 5440, IBM DemiDiskette, Iomega Peerless, LD-ROM, Mini Blu-ray Disc, PlayStation CD, RL02K, SyQuest EZFlyer, SyQuest SQ400, SyQuest, VHD, Wii optical disc, Wii U optical disc, XGD3, CDV, DVD card, High-Definition Versatile Multilayer Disc, IBM 2310 disk cartridge, IBM 2311 disk pack, IBM 2314 disk pack, Personal Video Disc, Removable disk pack.
+- Folded into an existing answer as an alias (3): Iomega Zip 100 -> Zip, BD-R / BD-RE -> Blu-ray, Blu-ray 3D -> Blu-ray.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/removable-storage.md: 69.
+- Left for you in the Inbox: 4 (2 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

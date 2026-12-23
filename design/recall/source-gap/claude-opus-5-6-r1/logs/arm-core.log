@@ -1,0 +1,23 @@
+--- opus call, 31s, exit 0, prompt 9635 chars, stdout 8204 chars
+n"]},
+{"name": "Mohawk", "aliases": ["Marvell Mohawk", "PJ1"]},
+{"name": "Sheeva PJ4", "aliases": ["PJ4", "Marvell PJ4"]},
+{"name": "PJ4B", "aliases": ["Sheeva PJ4B", "Marvell PJ4B"]}],
+"sources": [
+{"kind": "local", "ref": "src/linux", "path": "arch/arm/mm/Kconfig", "why": "CPU options with vendor names"},
+{"kind": "github", "ref": "gcc-mirror/gcc", "path": "gcc/config/arm/arm-cpus.in", "why": "Faraday and Marvell -mcpu names"},
+{"kind": "github", "ref": "util-linux/util-linux", "path": "sys-utils/lscpu-arm.c", "why": "Faraday and Marvell part names"}]},
+{"kind": "Secure and soft-core FPGA ARM cores", "why": "SecurCore and FPGA cores ship under NDA or as vendor IP, with no Linux, U-Boot or Trusted Firmware port to name them.", "answers": [
+{"name": "SC000", "aliases": ["SecurCore SC000"]},
+{"name": "SC100", "aliases": ["SecurCore SC100"]},
+{"name": "SC110", "aliases": ["SecurCore SC110"]},
+{"name": "SC200", "aliases": ["SecurCore SC200"]},
+{"name": "SC210", "aliases": ["SecurCore SC210"]},
+{"name": "SC300", "aliases": ["SecurCore SC300"]},
+{"name": "Cortex-M1", "aliases": ["M1", "ARM Cortex-M1"]}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_ARM_processors", "path": "", "why": "has SecurCore rows"},
+{"kind": "github", "ref": "ARM-software/CMSIS_5", "path": "Device/ARM", "why": "device folders for SC000, SC300 and M1"},
+{"kind": "local", "ref": "src/llvm", "path": "llvm/lib/Target/ARM/ARMProcessors.td", "why": "sc000 and sc300 definitions"}]}
+]}
+stderr: usage: 7203 in, 4292 out

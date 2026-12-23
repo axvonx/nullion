@@ -29,3 +29,18 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Neon | Neon storage (suggested: race) — Serverless Postgres service and storage layer, not a named engine.
 - Riak LevelDB backend (suggested: race) — Description of a backend, not a named engine.
 - VictoriaMetrics (suggested: leak) — Time-series database server product, not a separately named engine.
+
+## 2026-12-23
+
+- NitroEDB (suggested: heisenbug) — Couchbase's engine is called Nitro; 'NitroEDB' is not a real name.
+- Advantage Database Server (suggested: leak) — A whole client-server database product, out of scope.
+- BDAM (suggested: race) — IBM access method, not a named storage engine product.
+- BPAM (suggested: race) — IBM mainframe access method, not a named storage engine.
+- BSAM (suggested: race) — IBM mainframe access method, not a named storage engine.
+- DataFlex (suggested: race) — A programming language and development product, not an engine.
+- Files-11 (suggested: heisenbug) — Files-11 is a file system, excluded.
+- FoxPro (suggested: leak) — A whole Xbase DBMS and language product.
+- OAM (suggested: heisenbug) — IBM access method, not a named storage engine.
+- QSAM (suggested: leak) — IBM sequential access method, not a named storage engine.
+- XDAP (suggested: heisenbug) — Mainframe access method, not a storage engine.
+- sdbm.bun (suggested: heisenbug) — An archive filename for sdbm, not a name players use.

@@ -31,3 +31,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - iOS 8.0.1 update (suggested: race) — Bad update broke cellular but not an outage; version string.
+
+## 2026-12-23
+
+- Steam Christmas caching incident (2015) (suggested: race) — Remembered for exposing other users' account pages, not for downtime.
+- Zune 30 leap year freeze (2008) (suggested: leak) — Device freeze from a software bug, not a service outage.

@@ -154,6 +154,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/procedural-noise-function.md: 2.
 - Left for you in the Inbox: 4 (2 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-22 23:16 UTC (Sonnet; its 22 unsure to Opus, which answered 14; precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Jordan turbulence, Alligator noise, Anisotropic noise, Better gradient noise, Bitangent noise, Cyclostationary Gabor noise, Lattice convolution noise, Uber noise.
+- Folded into an existing answer as an alias (9): Chebyshev cellular noise -> Worley noise, Derivative fBm -> fBm, Fractional Brownian surface -> fBm, Inverted Worley noise -> Worley noise, Manhattan cellular noise -> Worley noise, Simplex flow noise -> flow noise, Tileable Perlin noise -> Perlin noise, Tileable Worley noise -> Worley noise, Worley fBm -> Worley noise.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (2): Divergence-free noise -> curl noise, Simplex curl noise -> curl noise.
+- Rejected to design/inbox-rejected/procedural-noise-function.md: 4.
+- Left for you in the Inbox: 21 (17 unsure, 2 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 12/20 also have an acceptable tier. Not members: none.

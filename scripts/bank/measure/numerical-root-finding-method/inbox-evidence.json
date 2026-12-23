@@ -1,10 +1,26 @@
 {
+ "ASPIN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called additive Schwarz preconditioned inexact Newton",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Agarwal S-iteration": [
   {
    "source": "model memory",
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Anderson–Björck–King method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Anderson-Bjorck-King",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Bailey's method": [
@@ -23,12 +39,40 @@
    "when": "2026-12-06"
   }
  ],
- "Broyden's bad method": [
+ "Broyden's method": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "github:scipy/scipy scipy/optimize/_nonlin.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Broyden's bad method, bad Broyden method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Börsch-Supan method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Borsch-Supan, Borsch-Supan method, Börsch-Supan's method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chord method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called parallel chord method, simplified Newton method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Chun's method": [
@@ -47,12 +91,44 @@
    "when": "2026-12-21"
   }
  ],
+ "DF-SANE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DFSANE, derivative-free spectral algorithm for nonlinear equations",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Dandelin–Gräffe method": [
   {
    "source": "https://en.wikipedia.org/wiki/Polynomial_root-finding_algorithms",
    "text": "Dandelin–Gräffe method",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Davidenko's method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Davidenko method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Delves–Lyness method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Delves-Lyness, Delves–Lyness algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Esser's method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Esser method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Graeffe's method": [
@@ -71,12 +147,46 @@
    "when": "2026-12-21"
   }
  ],
+ "Halley's irrational formula": [
+  {
+   "source": "https://mathworld.wolfram.com/topics/Root-Finding.html",
+   "text": "Halley's Irrational Formula",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Halley's irrational method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Halley's irrational formula",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Homotopy continuation": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Numerical_algebraic_geometry",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Numerical_continuation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called homotopy continuation method, homotopy method, numerical continuation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Householder's methods": [
@@ -87,12 +197,54 @@
    "when": "2026-12-06"
   }
  ],
+ "Hutton's method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hutton method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Inexact Newton method": [
+  {
+   "source": "github:scipy/scipy scipy/optimize/_nonlin.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://petsc.org/release/manual/snes/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called inexact Newton, truncated Newton for systems",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Ishikawa iteration": [
   {
    "source": "model memory",
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ishikawa's iteration",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Klement's method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Klement, Klement method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Krasnosel'skii iteration": [
@@ -103,12 +255,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Lambert's method": [
+  {
+   "source": "url:https://mathworld.wolfram.com/topics/Root-Finding.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lambert method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://mathworld.wolfram.com/topics/Root-Finding.html",
+   "text": "Lambert's Method",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Lin's method": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Lin method, Lin–Bairstow method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://mathworld.wolfram.com/topics/Root-Finding.html",
+   "text": "Lin's Method",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Lindsey–Fox algorithm": [
@@ -117,6 +301,14 @@
    "text": "Lindsey–Fox algorithm",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Lith–Boonkkamp–IJzerman method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called LithBoonkkampIJzerman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MPSolve": [
@@ -133,6 +325,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Madsen's method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Madsen's algorithm, Madsen-Reid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Maehly's procedure": [
+  {
+   "source": "https://mathworld.wolfram.com/topics/Root-Finding.html",
+   "text": "Maehly's Procedure",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Maheshwari's method": [
   {
    "source": "model memory",
@@ -147,6 +355,34 @@
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mann's iteration",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Natural parameter continuation": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Numerical_continuation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called natural continuation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Newton homotopy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called global Newton",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Newton–Fourier method": [
@@ -157,12 +393,64 @@
    "when": "2026-12-21"
   }
  ],
+ "Nonlinear GMRES": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NGMRES",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Noor iteration": [
   {
    "source": "model memory",
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Nourein's method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Polyhedral homotopy": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Numerical_algebraic_geometry",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Huber–Sturmfels homotopy, polyhedral homotopy continuation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Predictor–corrector continuation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pseudo-arclength continuation": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Numerical_continuation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Keller's method, Keller's pseudo-arclength, pseudo-arclength method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Quasi-Newton methods": [
@@ -173,12 +461,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Quotient-difference algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called QD algorithm, Rutishauser's QD, Rutishauser's QD algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Schubert's method": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called sparse Broyden method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Shamanskii method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Shamanskii's method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Steffensen's method": [
@@ -187,6 +497,82 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Thukral's method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Thukral method, Thukral16, Thukral8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vincent–Akritas–Strzeboński method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VAS, VAS method, continued fractions method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vincent–Alesina–Galuzzi method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VAG, VAG method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vincent–Collins–Akritas method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Collins–Akritas method, VCA, VCA method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Weerakoon–Fernando method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Weerakoon-Fernando, trapezoidal Newton method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Whittaker's method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Whittaker method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zhang's method": [
+  {
+   "source": "github:jacobwilliams/roots-fortran README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Zhang method, Zhang's improvement of Brent's method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fixed-point iteration": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Fixed-point_iteration",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Picard method, Picard's method, successive substitution",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "rtsafe": [

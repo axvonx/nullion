@@ -1,4 +1,22 @@
 {
+ "ActDiag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "actdiag: diagram description language for activity diagrams, with documentation."
+  }
+ ],
+ "Action Code Script": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "ZDoom scripting language for Doom engine games"
+  }
+ ],
  "ActionScript": [
   {
    "first_why": "ActionScript is a scripting language for Flash; Wikipedia lists it as DSL, but arguably general-purpose",
@@ -40,6 +58,24 @@
    "why": "General-purpose prototype-based research language"
   }
  ],
+ "Alda": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Music-notation programming language, domain-specific"
+  }
+ ],
+ "Antimony": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Human-readable language for biochemical models"
+  }
+ ],
  "BPEL": [
   {
    "outcome": "accepted",
@@ -63,6 +99,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:23 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:42 UTC",
+   "why": ""
+  }
+ ],
+ "Bicep": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Azure infrastructure-as-code DSL"
   }
  ],
  "Binary Modular Dataflow Machine": [
@@ -77,6 +129,15 @@
    "why": "Parallel runtime system, not a domain language"
   }
  ],
+ "BioNetGen Language": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Rule-based biochemical modeling language"
+  }
+ ],
  "Biological Dynamics Markup Language": [
   {
    "outcome": "accepted",
@@ -84,6 +145,24 @@
    "verdict": "accept",
    "when": "2026-12-18 02:13 UTC",
    "why": "BDML is a named XML-based markup language for biological dynamics"
+  }
+ ],
+ "Bitcoin Script": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Bitcoin's stack-based transaction scripting language"
+  }
+ ],
+ "BlockDiag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Block diagram description DSL"
   }
  ],
  "BracketLang": [
@@ -106,6 +185,28 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:23 UTC",
    "why": "Unknown name; no source identifies it or its domain"
+  },
+  {
+   "first_why": "BracketLang is obscure; documentation and domain unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Unknown name; no source identifies it or its domain"
+  }
+ ],
+ "Bytefield": [
+  {
+   "first_why": "Bytefield is a LaTeX package/Clojure tool for packet diagrams; language status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "bytefield-svg is a documented DSL for byte-field diagrams"
   }
  ],
  "CA-IDEAL": [
@@ -134,6 +235,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:23 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:42 UTC",
+   "why": ""
   }
  ],
  "CLEO": [
@@ -148,6 +256,75 @@
    "why": "General business programming language, COBOL-like; not domain-limited"
   }
  ],
+ "CSSL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Continuous System Simulation Language, a simulation DSL"
+  }
+ ],
+ "Caddyfile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Caddy server configuration language, like NGINX config"
+  }
+ ],
+ "Cadence": [
+  {
+   "first_why": "Ambiguous: Flow Cadence is a smart contract language but name is generic",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Flow blockchain's resource-oriented smart contract language, like Solidity"
+  }
+ ],
+ "Cairo": [
+  {
+   "first_why": "Provable-computation language; may be near general-purpose",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "StarkWare's language for provable programs and StarkNet contracts"
+  }
+ ],
+ "Cedar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "AWS authorization policy language"
+  }
+ ],
+ "ChoiceScript": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Interactive fiction scripting language"
+  }
+ ],
+ "Circom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Zero-knowledge circuit description DSL"
+  }
+ ],
  "Clarion": [
   {
    "first_why": "Clarion is a 4GL for database apps; borderline general-purpose",
@@ -160,6 +337,15 @@
    "why": "Database business-application 4GL; Wikipedia lists it as domain-specific"
   }
  ],
+ "Clarity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Stacks smart contract language, like Solidity and Vyper"
+  }
+ ],
  "Collaborative human interpreter": [
   {
    "first_why": "Collaborative human interpreter is a crowdsourcing concept; unclear whether a language",
@@ -170,6 +356,33 @@
    "verdict": "accept",
    "when": "2026-12-18 02:13 UTC",
    "why": "Proposed language for human-based computation; Wikipedia lists it as domain-specific"
+  }
+ ],
+ "D2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Declarative diagramming language"
+  }
+ ],
+ "DBML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Database schema definition language"
+  }
+ ],
+ "DMIS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Dimensional Measuring Interface Standard, CMM programming language"
   }
  ],
  "DQL (Doctrine Query Language)": [
@@ -185,6 +398,13 @@
    "run": "precision check 7/8; flagged (stayed in the Inbox): Justfile (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
    "verdict": "not asked",
    "when": "2026-12-22 05:23 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:42 UTC",
    "why": ""
   }
  ],
@@ -212,6 +432,27 @@
    "why": "A dialog-system IDE/tool, not a named language"
   }
  ],
+ "Ditaa": [
+  {
+   "first_why": "Ditaa converts ASCII art to diagrams; a tool more than a language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Converter tool for ASCII art, not a named language"
+  }
+ ],
+ "Dynatrace Query Language": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Dynatrace's query language, DQL"
+  }
+ ],
  "EEL": [
   {
    "first_why": "EEL is ambiguous; could be Extensible Embeddable Language or audio effect language",
@@ -232,6 +473,47 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:23 UTC",
    "why": "Ambiguous: general embeddable EEL or Cockos audio EEL2"
+  },
+  {
+   "first_why": "EEL is ambiguous; could be Extensible Embeddable Language or audio effect language",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Ambiguous: general embeddable EEL or Cockos audio EEL2"
+  }
+ ],
+ "EQL": [
+  {
+   "of": "Event Query Language",
+   "outcome": "left: alias of 'Event Query Language', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "EQL is the abbreviation of Event Query Language"
+  }
+ ],
+ "ESQL": [
+  {
+   "first_why": "Ambiguous: Embedded SQL, Broker ESQL, or Elasticsearch ES|QL",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Elasticsearch ES|QL is a named query language"
+  }
+ ],
+ "Earthfile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Earthly build notation, like Dockerfile"
   }
  ],
  "Energy Systems Language": [
@@ -241,6 +523,33 @@
    "verdict": "accept",
    "when": "2026-12-18 02:13 UTC",
    "why": "Energy Systems Language is Odum's named diagram modeling notation"
+  }
+ ],
+ "Erd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "erd: text-based entity-relationship diagram description language with documentation."
+  }
+ ],
+ "Event Query Language": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Elastic's event query language"
+  }
+ ],
+ "FEEL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "DMN expression language, domain-specific"
   }
  ],
  "FML (Fuzzy Markup Language)": [
@@ -257,6 +566,40 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:23 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:42 UTC",
+   "why": ""
+  }
+ ],
+ "Fe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Ethereum smart contract language, like Vyper"
+  }
+ ],
+ "FetchXML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Dynamics query language in XML"
+  }
+ ],
+ "Flux": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "InfluxData time-series query and scripting language"
   }
  ],
  "GAUSS": [
@@ -283,6 +626,18 @@
    "why": "IDL-compatible numerical array language; general-purpose like MATLAB"
   }
  ],
+ "GoAT": [
+  {
+   "first_why": "GoAT is an ASCII diagram renderer tool; not clearly a language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "ASCII-art diagram renderer tool, not a language"
+  }
+ ],
  "Gradle": [
   {
    "of": "Gradle's Groovy DSL",
@@ -291,6 +646,14 @@
    "verdict": "alias",
    "when": "2026-12-22 05:23 UTC",
    "why": "Gradle build notation; scope lists Gradle's Groovy DSL under build."
+  },
+  {
+   "of": "Gradle's Groovy DSL",
+   "outcome": "left: alias of \"Gradle's Groovy DSL\", which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Gradle is the build tool; its DSL is the listed language"
   }
  ],
  "Gradle Groovy DSL": [
@@ -302,6 +665,16 @@
    "why": "Named in scope as Gradle's Groovy DSL, a build DSL."
   }
  ],
+ "Graphviz": [
+  {
+   "of": "DOT",
+   "outcome": "aliased to DOT",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Graphviz is the toolkit; its language is DOT."
+  }
+ ],
  "Grasshopper": [
   {
    "outcome": "accepted",
@@ -309,6 +682,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:13 UTC",
    "why": "Grasshopper is a visual language for parametric design in Rhino"
+  }
+ ],
+ "Harlowe": [
+  {
+   "first_why": "Twine story format; macro language status unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Twine story format with its own documented markup and macro language"
   }
  ],
  "HiveQL": [
@@ -320,6 +705,42 @@
    "why": "Hive QL named in scope; SQL-like query language for Hive."
   }
  ],
+ "Huff": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Low-level EVM assembly language for smart contracts"
+  }
+ ],
+ "InfluxQL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "InfluxDB SQL-like query language"
+  }
+ ],
+ "Ink": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Narrative scripting language for interactive fiction"
+  }
+ ],
+ "JQL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Jira Query Language"
+  }
+ ],
  "Justfile": [
   {
    "outcome": "left: the precision guard flagged it (A just command runner's recipe file; the name denotes a file (like Makefile instance/Dockerfile), though the notation is 'just' syntax. Unsure it counts as a named language; treated as an instance/file name.)",
@@ -327,6 +748,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:23 UTC",
    "why": "Just's command-runner file notation, Make-like build/task language with documentation."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Named command-runner notation like Makefile and Dockerfile"
   }
  ],
  "KCL": [
@@ -338,6 +766,15 @@
    "why": "KCL is a constraint-based configuration language, like Dhall, CUE."
   }
  ],
+ "Kappa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Rule-based modeling language for biochemical systems"
+  }
+ ],
  "Kodu": [
   {
    "outcome": "accepted",
@@ -345,6 +782,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:13 UTC",
    "why": "Kodu is a visual language for game creation"
+  }
+ ],
+ "LIGO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Tezos smart contract language"
   }
  ],
  "LINC-8": [
@@ -371,6 +817,45 @@
    "why": "C-like general-purpose language merely used for MUDs"
   }
  ],
+ "Lini": [
+  {
+   "first_why": "Lini diagram language obscure; unclear it's a named, documented language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Cannot confirm Lini as a documented diagram language"
+  }
+ ],
+ "LogQL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Grafana Loki log query language"
+  }
+ ],
+ "LogsQL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "VictoriaLogs query language"
+  }
+ ],
+ "LookML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Looker data modeling language"
+  }
+ ],
  "M#": [
   {
    "first_why": "M# is a Microsoft-related DSL for modeling; uncertain identification",
@@ -391,6 +876,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:23 UTC",
    "why": "M# identity unclear; evidence points elsewhere"
+  },
+  {
+   "first_why": "M# is a Microsoft-related DSL for modeling; uncertain identification",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "M# identity unclear; evidence points elsewhere"
   }
  ],
  "MUMPS": [
@@ -405,6 +900,60 @@
    "why": "General-purpose language with built-in database; used for arbitrary programs"
   }
  ],
+ "Marlowe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Cardano financial contract DSL"
+  }
+ ],
+ "MetricsQL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "VictoriaMetrics query language, PromQL-like; real query DSL."
+  }
+ ],
+ "Michelson": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Tezos smart contract stack language; domain-specific."
+  }
+ ],
+ "Move": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Smart contract language for Diem/Aptos/Sui; fits like Solidity, Vyper."
+  }
+ ],
+ "NRQL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "New Relic query language; real query DSL."
+  }
+ ],
+ "Nextflow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Workflow DSL for bioinformatics pipelines, built on Groovy."
+  }
+ ],
  "Nickel": [
   {
    "outcome": "accepted",
@@ -412,6 +961,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:23 UTC",
    "why": "Nickel is a configuration language like Dhall, Jsonnet, with documentation."
+  }
+ ],
+ "Noir": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Aztec's DSL for zero-knowledge circuits."
+  }
+ ],
+ "Nomnoml": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "UML diagram markup language; listed on Kroki."
   }
  ],
  "Object Description Language": [
@@ -438,6 +1005,24 @@
    "why": "Data-centric business 4GL; Wikipedia lists it as domain-specific"
   }
  ],
+ "PDL2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Comau robot programming language; domain-specific."
+  }
+ ],
+ "Papyrus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Bethesda's scripting language for Creation Engine games; domain-specific."
+  }
+ ],
  "Pascal Script": [
   {
    "first_why": "Pascal Script is an embedded scripting language; domain unclear",
@@ -448,6 +1033,42 @@
    "verdict": "reject",
    "when": "2026-12-18 02:13 UTC",
    "why": "General embeddable Pascal scripting, no specific domain"
+  }
+ ],
+ "Pikchr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "PIC-like diagram markup language; listed on Kroki."
+  }
+ ],
+ "Polar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Oso's authorization policy language."
+  }
+ ],
+ "Power Fx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Microsoft low-code formula language for Power Platform."
+  }
+ ],
+ "Power Query M": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Data transformation language of Power Query."
   }
  ],
  "Processing": [
@@ -494,6 +1115,15 @@
    "why": "OpenEdge ABL is a full object-oriented business application language, effectively general-purpose."
   }
  ],
+ "PuzzleScript": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Puzzle game description language/engine; domain-specific."
+  }
+ ],
  "RDF": [
   {
    "outcome": "rejected",
@@ -501,6 +1131,73 @@
    "verdict": "reject",
    "when": "2026-12-18 02:13 UTC",
    "why": "RDF is a data model, not a language for instructions"
+  }
+ ],
+ "Ren'Py": [
+  {
+   "first_why": "Ren'Py is an engine; its script language is DSL-like but ambiguous.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Ren'Py script is a documented visual-novel scripting DSL"
+  }
+ ],
+ "SCUMM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Adventure game scripting language, LucasArts."
+  }
+ ],
+ "SIMAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Discrete-event simulation language."
+  }
+ ],
+ "SLAM II": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Simulation language for alternative modeling."
+  }
+ ],
+ "SOQL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Salesforce object query language; SQL-like DSL."
+  }
+ ],
+ "SOSL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Salesforce object search language; real DSL."
+  }
+ ],
+ "SPL": [
+  {
+   "of": "Splunk Search Processing Language",
+   "outcome": "left: alias of 'Splunk Search Processing Language', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "SPL is the abbreviation of Splunk's language."
   }
  ],
  "STELLA": [
@@ -524,6 +1221,54 @@
    "why": "Scene description language is a generic category label, not a named language"
   }
  ],
+ "Scilla": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Zilliqa smart contract language, intermediate-level."
+  }
+ ],
+ "Sentinel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "HashiCorp policy-as-code language."
+  }
+ ],
+ "Sigma": [
+  {
+   "first_why": "Sigma is a rule format (YAML); could be data format, not language.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Sigma is a named detection-rule language for SIEM queries"
+  }
+ ],
+ "Snakemake": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Workflow DSL based on Python for pipelines."
+  }
+ ],
+ "Snort rules language": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Intrusion detection rule language; named DSL."
+  }
+ ],
  "Speakeasy": [
   {
    "first_why": "Speakeasy is a numerical computing environment; borderline like MATLAB",
@@ -534,6 +1279,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:13 UTC",
    "why": "Numerical computing environment like MATLAB; Out rule"
+  }
+ ],
+ "Splunk Search Processing Language": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Splunk's query language; real DSL."
   }
  ],
  "Sterling/Informatics": [
@@ -556,6 +1310,25 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:23 UTC",
    "why": "Looks like a vendor name; specific language unclear"
+  },
+  {
+   "first_why": "Sterling/Informatics is obscure; domain unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Looks like a vendor name; specific language unclear"
+  }
+ ],
+ "Strudel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Live-coding music pattern language, Tidal port."
   }
  ],
  "Substation Configuration Language": [
@@ -565,6 +1338,51 @@
    "verdict": "accept",
    "when": "2026-12-18 02:13 UTC",
    "why": "SCL is the IEC 61850 XML configuration language for substations"
+  }
+ ],
+ "Suricata rules": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Suricata IDS rule language; domain-specific."
+  }
+ ],
+ "Svgbob": [
+  {
+   "first_why": "Svgbob converts ASCII art to SVG; a tool, not clearly a language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "ASCII-art to SVG converter tool, not a language"
+  }
+ ],
+ "Sway": [
+  {
+   "first_why": "Sway is Fuel's smart contract language, but the name is ambiguous.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Fuel's smart contract language, sibling of Solidity and Vyper"
+  }
+ ],
+ "Symbolator": [
+  {
+   "first_why": "Symbolator renders HDL components as symbols; a tool, not a language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Tool that renders HDL component symbols; input is VHDL/Verilog"
   }
  ],
  "SysML": [
@@ -588,6 +1406,27 @@
    "why": "Textile is a lightweight markup language, like Markdown."
   }
  ],
+ "TraceQL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Grafana Tempo trace query language."
+  }
+ ],
+ "Twee": [
+  {
+   "first_why": "Twee is a Twine text notation, closer to a format; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Twee is a specified source notation for Twine interactive fiction"
+  }
+ ],
  "UML-RSDS": [
   {
    "first_why": "UML-RSDS is a model-transformation language; plausible but obscure",
@@ -598,6 +1437,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:13 UTC",
    "why": "Named model-transformation and specification language"
+  }
+ ],
+ "URScript": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Universal Robots programming language; domain-specific."
   }
  ],
  "Ubercode": [
@@ -632,6 +1480,25 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:23 UTC",
    "why": "Unknown component-integration language; cannot confirm it is a language"
+  },
+  {
+   "first_why": "Unclear whether this is a computing DSL or a constructed human language; the article is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Unknown component-integration language; cannot confirm it is a language"
+  }
+ ],
+ "VAL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Unimation robot programming language; domain-specific."
   }
  ],
  "VDM": [
@@ -652,6 +1519,63 @@
    "why": "OMG-standardized modeling language for value delivery, with a published specification; a domain-specific modeling language."
   }
  ],
+ "Vega": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Vega is a declarative JSON visualization grammar with specification."
+  }
+ ],
+ "Vega-Lite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Declarative visualization grammar; listed on Kroki."
+  }
+ ],
+ "WaveDrom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "WaveDrom: digital timing diagram description language with documentation."
+  }
+ ],
+ "WireViz": [
+  {
+   "first_why": "WireViz is a YAML-based wiring harness tool; data format versus language unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Tool whose input is YAML data, a file format"
+  }
+ ],
+ "Workflow Description Language": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Workflow language for bioinformatics pipelines."
+  }
+ ],
+ "YARA-L": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Google Chronicle detection rule language."
+  }
+ ],
  "YASS": [
   {
    "first_why": "YASS is obscure; identity and domain unclear",
@@ -664,6 +1588,51 @@
    "why": "Bioinformatics software tool, not a language"
   }
  ],
+ "Yul": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Intermediate language for Ethereum/Solidity."
+  }
+ ],
+ "ZIL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Infocom's language for text adventures."
+  }
+ ],
+ "Zeek scripting language": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "Zeek's network monitoring scripting language."
+  }
+ ],
+ "nwdiag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "nwdiag: network diagram description language, documented."
+  }
+ ],
+ "packetdiag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "packetdiag: packet header diagram description language, documented."
+  }
+ ],
  "qmake": [
   {
    "first_why": "qmake is a Qt build tool; its project file notation is borderline as a language.",
@@ -674,6 +1643,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:23 UTC",
    "why": "qmake project-file language is documented by Qt; build DSL like CMake language."
+  }
+ ],
+ "rackdiag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "rackdiag: rack diagram description language, documented."
+  }
+ ],
+ "seqdiag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:42 UTC",
+   "why": "seqdiag: sequence diagram description language, documented."
   }
  ],
  "webMethods Flow": [

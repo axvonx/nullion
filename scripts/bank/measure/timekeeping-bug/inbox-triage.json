@@ -8,6 +8,55 @@
    "why": "Real Y2K bug: years rendered as 19100 from printing 19 + 100."
   }
  ],
+ "1989 32,768-day hospital bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real 1989 date overflow bug at hospitals (32,768 days); named date-counter rollover."
+  }
+ ],
+ "2004 Los Angeles air traffic control outage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real 2004 LAX outage from 32-bit millisecond countdown timer rolling over at 49.7 days."
+  }
+ ],
+ "2016 GPS 13-microsecond anomaly": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real January 2016 GPS time offset bug from decommissioning SVN 23; time computation error."
+  }
+ ],
+ "2016 leap second": [
+  {
+   "of": "2012 leap second",
+   "outcome": "aliased to 2012 leap second",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Leap second occurrence; the family is the same, though a distinct event."
+  }
+ ],
+ "2024 leap day bug": [
+  {
+   "first_why": "Real leap-day failures in 2024, but one occurrence; family is leap-year bugs.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Named event of leap-day failures, like the 2012 leap second"
+  }
+ ],
  "9/9/99 problem": [
   {
    "outcome": "accepted",
@@ -24,6 +73,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:05 UTC",
    "why": "Real: A350 needed reboot every 149 hours due to counter overflow (FAA AD)."
+  }
+ ],
+ "Android 4.2 missing December bug": [
+  {
+   "outcome": "left: the precision guard flagged it (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real Android 4.2 December calendar/date bug, widely reported."
   }
  ],
  "Azure leap day outage": [
@@ -47,6 +105,27 @@
    "why": "Aircraft name, not a bug; the 248-day overflow bug is separate."
   }
  ],
+ "Boeing 787 51-day bug": [
+  {
+   "first_why": "Real 787 248-day bug; 51-day name doubtful, likely confused.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real FAA-reported 787 runtime counter bug requiring a reboot every 51 days"
+  }
+ ],
+ "COS-310": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Operating system name, not a bug name."
+  }
+ ],
  "Cassandra TTL 2038 problem": [
   {
    "first_why": "Cassandra TTL 2038 limit is real but may be a feature limit; unsure naming.",
@@ -58,6 +137,57 @@
    "verdict": "alias",
    "when": "2026-12-22 06:05 UTC",
    "why": "Real Cassandra 32-bit expiry overflow (CASSANDRA-14092), a product instance of Y2038"
+  }
+ ],
+ "Crucial M4 5184-hour bug": [
+  {
+   "outcome": "left: the precision guard flagged it (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real Crucial M4 SSD 5184-hour firmware time counter bug."
+  }
+ ],
+ "Deep Impact time overflow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real Deep Impact loss from time counter overflow in 2013."
+  }
+ ],
+ "Domain/OS 1997 date bug": [
+  {
+   "first_why": "Apollo Domain/OS date bug plausible but name unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real Apollo Domain/OS clock rollover on 2 November 1997"
+  }
+ ],
+ "EA Sports WRC leap day bug": [
+  {
+   "outcome": "left: the precision guard flagged it (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real EA Sports WRC leap day crash on 2024-02-29."
+  }
+ ],
+ "Gran Turismo 7 leap day bug": [
+  {
+   "first_why": "GT7 had a leap-day issue? Not confident; GT Sport/GT7 unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Cannot verify that Gran Turismo 7 had a leap-day bug"
   }
  ],
  "HFS 2040 problem": [
@@ -84,6 +214,33 @@
    "why": "Computer product name, not a named date bug."
   }
  ],
+ "HPE SSD 32,768-hour bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real HPE SAS SSD 32,768-hour failure bug."
+  }
+ ],
+ "HPE SSD 40,000-hour bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real HPE SSD 40,000-hour failure bug."
+  }
+ ],
+ "Honda Y2K22 clock bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real Honda/Acura clock bug from 2022 date rollover."
+  }
+ ],
  "Honda clock 2022 bug": [
   {
    "outcome": "accepted",
@@ -102,6 +259,25 @@
    "why": "Real named bug family: ISO week-year YYYY vs yyyy errors at year boundaries."
   }
  ],
+ "Linux 2012 leap second livelock": [
+  {
+   "of": "2012 leap second",
+   "outcome": "aliased to 2012 leap second",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Linux livelock is a manifestation of the 2012 leap second."
+  }
+ ],
+ "Linux 208-day bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real Linux sched_clock 208.5-day overflow bug."
+  }
+ ],
  "Lotus 1-2-3": [
   {
    "first_why": "Lotus 1-2-3 has the 1900 leap-year bug, but the line names only the product.",
@@ -114,6 +290,69 @@
    "why": "Spreadsheet product; its 1900 leap-year bug needs a bug name."
   }
  ],
+ "Macintosh epoch": [
+  {
+   "first_why": "Macintosh epoch rollover (2040) is a real issue but epoch itself not a bug.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "An epoch, not a bug name"
+  }
+ ],
+ "Microsoft Excel": [
+  {
+   "first_why": "Excel 1900 leap year bug is real, but entry name is only the product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Product name only, not the bug"
+  }
+ ],
+ "Microsoft Exchange": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Product name, not a named time bug."
+  }
+ ],
+ "Microsoft Outlook": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Product name, not a named time bug."
+  }
+ ],
+ "Microsoft Schedule+": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Product name, not a named time bug."
+  }
+ ],
+ "Motorola Oncore leap second bug": [
+  {
+   "first_why": "Real Motorola Oncore GPS bug in 2003, but leap second naming doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real 2003 Oncore leap-second week-field wrap bug"
+  }
+ ],
  "MySQL TIMESTAMP 2038 limit": [
   {
    "of": "Y2038",
@@ -124,6 +363,52 @@
    "why": "MySQL TIMESTAMP limit is an instance of the 2038 32-bit overflow."
   }
  ],
+ "NYCWiN GPS rollover outage": [
+  {
+   "first_why": "Real NYCWiN outage from 2019 GPS rollover; one occurrence of GPS week rollover.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "One outage caused by the 2019 GPS week rollover, not a bug"
+  }
+ ],
+ "New Zealand fuel pump leap day bug": [
+  {
+   "first_why": "Real 2024 NZ fuel pump leap day outage; single occurrence.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Named product leap-day bug, comparable to the Zune freeze"
+  }
+ ],
+ "PlayStation 3": [
+  {
+   "first_why": "Product alone; the 2010 PS3 leap-year bug is real but the name isn't the bug.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Product name only, not the bug"
+  }
+ ],
+ "Qantas 2012 leap second outage": [
+  {
+   "of": "2012 leap second",
+   "outcome": "aliased to 2012 leap second",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Qantas outage was a 2012 leap second effect."
+  }
+ ],
  "Qantas Amadeus leap second outage": [
   {
    "outcome": "accepted",
@@ -131,6 +416,137 @@
    "verdict": "accept",
    "when": "2026-12-22 06:05 UTC",
    "why": "Real: Qantas Amadeus check-in outage on 30 June 2012 leap second."
+  }
+ ],
+ "Reddit 2012 leap second outage": [
+  {
+   "of": "2012 leap second",
+   "outcome": "aliased to 2012 leap second",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Reddit outage was a 2012 leap second effect."
+  }
+ ],
+ "Showa 100 problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real Showa 100 problem for Japanese era year rollover in 2025."
+  }
+ ],
+ "SpamAssassin 2010 bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real SpamAssassin 2010 date rule bug, called Y2K10."
+  }
+ ],
+ "Splunk 2020 timestamp bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real Splunk 2020 timestamp parsing bug."
+  }
+ ],
+ "TOPS-10": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Operating system name, not a named time bug."
+  }
+ ],
+ "Theatrhythm Final Bar Line leap day bug": [
+  {
+   "first_why": "Leap day bug plausible but not confidently verified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Plausible 2024 leap-day bug; cannot confirm"
+  }
+ ],
+ "Tiwai Point smelter leap year bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real 1996 Tiwai Point smelter leap year computer failure."
+  }
+ ],
+ "TomTom leap year bug": [
+  {
+   "outcome": "left: the precision guard flagged it (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real TomTom GPS date rollover bug of 2012 (week rollover)."
+  }
+ ],
+ "Unix billennium": [
+  {
+   "first_why": "Billennium was a milestone, not clearly a bug; some software failed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Rollover of time_t to one billion seconds broke software"
+  }
+ ],
+ "Unix billennium bug": [
+  {
+   "first_why": "Billennium bug existed minorly; likely duplicate of line 28.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Unix billennium",
+   "outcome": "left: alias of 'Unix billennium', which is no tiered answer",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Same 2001 billionth-second event"
+  }
+ ],
+ "WWE 2K20 New Year bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real WWE 2K20 crash upon 2020 new year."
+  }
+ ],
+ "Windows 95 49.7-day bug": [
+  {
+   "outcome": "left: the precision guard flagged it (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real Windows 95/98 49.7-day GetTickCount rollover hang."
+  }
+ ],
+ "Windows Mobile 2016 SMS bug": [
+  {
+   "first_why": "Real Windows Mobile 2010 SMS bug; title says 2016, wrong year.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Wrong year; the real bug was the 2010 Windows Mobile SMS bug"
   }
  ],
  "Year 2000 leap year problem": [
@@ -151,6 +567,24 @@
    "why": "Concerns 2007 daylight-saving rule changes, which are out of scope."
   }
  ],
+ "Year 2042 problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Named rollover problem: the 2042 mainframe TOD clock overflow."
+  }
+ ],
+ "Year 2108 problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Named rollover problem: the FAT/DOS year field limit in 2108."
+  }
+ ],
  "Year 2262 problem": [
   {
    "outcome": "accepted",
@@ -160,6 +594,42 @@
    "why": "Real: 64-bit nanosecond timestamps (pandas, NumPy) overflow in 2262."
   }
  ],
+ "gpsd 2021 rollover bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real gpsd 2021 GPS week rollover bug."
+  }
+ ],
+ "iOS 11 December 2 crash bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real iOS 11.1.2 December 2 2017 date-triggered crash bug."
+  }
+ ],
+ "iOS 6 Do Not Disturb New Year bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real iOS 6 Do Not Disturb January 2013 bug."
+  }
+ ],
+ "iOS New Year's alarm bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Real iOS New Year alarm bug of 2011."
+  }
+ ],
  "jiffies wraparound": [
   {
    "outcome": "accepted",
@@ -167,6 +637,18 @@
    "verdict": "accept",
    "when": "2026-12-22 06:05 UTC",
    "why": "Real Linux kernel jiffies counter wraparound bug class, time-counter overflow."
+  }
+ ],
+ "leap year bug": [
+  {
+   "first_why": "Generic family name for mishandled leap years; scope names the Zune event, not the family; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:47 UTC",
+   "why": "Named bug family (Wikipedia: Leap year problem); scope allows families"
   }
  ],
  "leap years": [
@@ -185,6 +667,15 @@
    "verdict": "reject",
    "when": "2026-12-22 06:05 UTC",
    "why": "Generic phenomenon, not a named date/time bug; often hardware or virtualization related."
+  }
+ ],
+ "macOS X Snow Leopard": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (10 more, 4 more flagged); flagged (stayed in the Inbox): Crucial M4 5184-hour bug (Real firmware bug at 5184 power-on hours, but it is a hardware/SSD firmware uptime counter fault; borderline and not clearly a software date/time bug; excluded as clock-hardware-adjacent.); Windows 95 49.7-day bug (Same as Windows NT 49.7-day rollover family (GetTickCount 32-bit ms counter); alias/variant of the example entry.); 2024 leap day bug (Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.); TomTom leap year bug (TomTom did have a GPS week rollover issue in 2011 (and a 2012 leap-year reported issue), but I cannot confirm a distinct named leap-year bug; unsure, so false.); Android 4.2 missing December bug (Not sure it exists as a time bug under this name; it is unclear whether a December-skipping bug in Android 4.2 was real. Judged from memory, so false.); EA Sports WRC leap day bug (Cannot confirm a named leap-day bug in EA Sports WRC; not sure it exists, so false.); Domain/OS 1997 date bug (I can't confirm a Domain/OS 1997 date bug exists; it may be confused with another incident. Unsure, so false.); Unix billennium (The billennium is a milestone (1,000,000,000 seconds of Unix time, 2001), not a bug. Some systems misbehaved but it is not a named bug.); Boeing 787 51-day bug (The real 787 bug is a 248-day counter overflow in the generator control units (2015 FAA directive). A separate 51-day bug (2020 FAA AD about GCU power) is not a standard name. Not sure it exists under this name.); Motorola Oncore leap second bug (The Oncore GPS receiver week/leap-second issues are not clearly documented under this name. Unsure it exists as named, so false.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:05 UTC",
+   "why": "Operating system name, not a named time bug."
   }
  ]
 }

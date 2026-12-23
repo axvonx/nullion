@@ -957,6 +957,13 @@
    "redirect": false,
    "to": null
   },
+  "Alert Standard Format": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Alert Standard Format"
+  },
   "Arm Error Source Table": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1089,6 +1096,13 @@
    "redirect": true,
    "to": "UEFI"
   },
+  "RISC-V Hart Capabilities Table": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Restricted boot": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1152,6 +1166,13 @@
   "Windows Platform Binary Table": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "iSCSI Boot Firmware Table": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

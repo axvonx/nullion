@@ -1,0 +1,22 @@
+--- opus call, 46s, exit 0, prompt 9237 chars, stdout 8600 chars
+"hip_fatbin"]},
+{"name": ".hipFatBinSegment", "aliases": ["hipFatBinSegment"]},
+{"name": ".AMDGPU.config", "aliases": ["AMDGPU.config"]}],
+"sources": [
+{"kind": "url", "ref": "https://docs.nvidia.com/cuda/cuda-binary-utilities/index.html", "path": "", "why": "cuobjdump and nvdisasm output shows .nv.* sections"},
+{"kind": "local", "ref": "src/llvm", "path": "clang/lib/CodeGen/CGCUDANV.cpp", "why": "CUDA and HIP fat binary section names"}]},
+{"kind": "OS identity, packaging and app-bundle metadata sections", "why": "They are defined by other operating systems, distribution specs and AppImage, several of them recent, not by the kernels and compilers harvested.", "answers": [
+{"name": ".note.package", "aliases": ["note.package"]},
+{"name": ".note.dlopen", "aliases": ["note.dlopen"]},
+{"name": ".note.android.ident", "aliases": ["note.android.ident"]},
+{"name": ".note.netbsd.ident", "aliases": ["note.netbsd.ident"]},
+{"name": ".note.openbsd.ident", "aliases": ["note.openbsd.ident"]},
+{"name": ".upd_info", "aliases": ["upd_info"]},
+{"name": ".sha256_sig", "aliases": ["sha256_sig"]},
+{"name": ".sig_key", "aliases": ["sig_key"]}],
+"sources": [
+{"kind": "url", "ref": "https://uapi-group.org/specifications/specs/elf_dlopen_metadata/", "path": "", "why": "defines .note.dlopen"},
+{"kind": "github", "ref": "AppImage/AppImageSpec", "path": "draft.md", "why": "AppImage ELF sections"},
+{"kind": "github", "ref": "NetBSD/src", "path": "sys/sys/exec_elf.h", "why": "NetBSD note definitions"}]}
+]}
+stderr: usage: 6879 in, 6155 out

@@ -1,0 +1,26 @@
+--- opus call, 42s, exit 0, prompt 9727 chars, stdout 7872 chars
+,
+{"name": "Smultron", "aliases": ["Smultron editor"]},
+{"name": "Fraise", "aliases": ["Fraise editor"]},
+{"name": "Tincta", "aliases": ["Tincta Pro"]},
+{"name": "skEdit", "aliases": ["sk Edit"]},
+{"name": "Espresso", "aliases": ["Espresso editor", "MacRabbit Espresso"]},
+{"name": "SimpleText", "aliases": ["Simple Text"]}
+], "sources": [
+{"kind": "github", "ref": "jaywcjlove/awesome-mac", "path": "README.md", "why": "Mac apps by type, with a text editors section"},
+{"kind": "github", "ref": "serhii-londar/open-source-mac-os-apps", "path": "README.md", "why": "Open-source Mac apps with an editors section"},
+{"kind": "wiki", "ref": "Category:MacOS text editors", "path": "", "why": "Mac editor category"}
+]},
+{"kind": "Editors of hobby and alternative operating systems", "why": "They live in each system's own source tree or ports collection, not in FreeBSD, Nix or general Wikipedia lists.", "answers": [
+{"name": "StyledEdit", "aliases": ["Styled Edit", "Haiku StyledEdit"]},
+{"name": "Pe", "aliases": ["Programmer's Editor", "Pe editor"]},
+{"name": "Koder", "aliases": ["Koder for Haiku"]},
+{"name": "bim", "aliases": ["ToaruOS bim"]},
+{"name": "Sodium", "aliases": ["Redox Sodium"]},
+{"name": "Tinypad", "aliases": ["KolibriOS Tinypad"]}
+], "sources": [
+{"kind": "github", "ref": "haikuports/haikuports", "path": "app-editors", "why": "Haiku's editor ports directory"},
+{"kind": "github", "ref": "haiku/haiku", "path": "src/apps", "why": "Haiku's bundled apps, including StyledEdit"}
+]}
+]}
+stderr: usage: 7187 in, 5388 out

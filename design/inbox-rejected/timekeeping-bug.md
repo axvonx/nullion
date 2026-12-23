@@ -56,3 +56,17 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - lost timer ticks (suggested: race) — Generic phenomenon, not a named date/time bug; often hardware or virtualization related.
+
+## 2026-12-23
+
+- NYCWiN GPS rollover outage (suggested: heisenbug) — One outage caused by the 2019 GPS week rollover, not a bug
+- Windows Mobile 2016 SMS bug (suggested: heisenbug) — Wrong year; the real bug was the 2010 Windows Mobile SMS bug
+- COS-310 (suggested: heisenbug) — Operating system name, not a bug name.
+- Macintosh epoch (suggested: race) — An epoch, not a bug name
+- Microsoft Excel (suggested: leak) — Product name only, not the bug
+- Microsoft Exchange (suggested: race) — Product name, not a named time bug.
+- Microsoft Outlook (suggested: race) — Product name, not a named time bug.
+- Microsoft Schedule+ (suggested: race) — Product name, not a named time bug.
+- PlayStation 3 (suggested: heisenbug) — Product name only, not the bug
+- TOPS-10 (suggested: heisenbug) — Operating system name, not a named time bug.
+- macOS X Snow Leopard (suggested: heisenbug) — Operating system name, not a named time bug.

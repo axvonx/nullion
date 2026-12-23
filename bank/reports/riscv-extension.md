@@ -125,3 +125,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/riscv-extension.md: 1.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:16 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (45): Shgatpa, Shtvala, Shvstvala, Shvstvecd, Sm1p11, Sm1p12, Sm1p13, Smcdeleg, Smmpm, Ss1p11, Ss1p12, Ss1p13, Ssccfg, Sscounterenw, Ssqosid, Ssstrict, Supm, Svbare, Svrsw60t59b, Za128rs, Za64rs, Zalasr, Zam, Zama16b, Zclsd, Zfbfmin, Zibi, Zic64b, Ziccamoa, Ziccamoc, Ziccif, Zicclsm, Ziccrse, Zilsd, Zvfbfa, Zvfbfmin, Zvfbfwma, Zvfofp8min, Zvl16384b, Zvl2048b, Zvl32768b, Zvl4096b, Zvl65536b, Zvl8192b, Zvqdotq.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/riscv-extension.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

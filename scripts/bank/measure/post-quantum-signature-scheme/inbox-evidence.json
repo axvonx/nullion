@@ -15,6 +15,44 @@
    "when": "2026-12-07"
   }
  ],
+ "Aigis-sig": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Aigis, Aigis signature",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Antrag": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BBQ": [
+  {
+   "source": "url:https://eprint.iacr.org/search?q=MPC-in-the-head+signature",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BLISS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Banquet": [
   {
    "source": "model memory",
@@ -23,12 +61,46 @@
    "when": "2026-12-21"
   }
  ],
+ "BiBa": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Hash-based_cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bins and Balls signature",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CFS": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Parallel CFS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CMSS": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Hash-based_cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CSI-FiSh": [
@@ -37,6 +109,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "CSI-SharK": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CSI-Shark",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DRS": [
@@ -70,6 +150,28 @@
    "when": "2026-12-07"
   }
  ],
+ "FIBS": [
+  {
+   "source": "url:https://kpqc.or.kr/competition.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FLASH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FORS": [
   {
    "source": "model memory",
@@ -78,11 +180,61 @@
    "when": "2026-12-21"
   }
  ],
+ "GCKSign": [
+  {
+   "source": "url:https://kpqc.or.kr/competition.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.kpqc.or.kr/competition.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GCK-Sign",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GMSS": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Hash-based_cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Generalized Merkle Signature Scheme",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GPV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GPV signature, Gentry-Peikert-Vaikuntanathan",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HFE": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HFEv-": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HFEv minus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HORS": [
@@ -117,12 +269,34 @@
    "when": "2026-12-07"
   }
  ],
+ "KKS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kabatianskii-Krouk-Smeets",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LMS (Leighton-Micali Signature)": [
   {
    "source": "https://github.com/open-quantum-safe/liboqs",
    "text": "cisco/hash-sigs",
    "via": "authority-finds.py (post-quantum-signature-scheme.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "LegRoast": [
+  {
+   "source": "url:https://eprint.iacr.org/search?q=MPC-in-the-head+signature",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Limbo": [
@@ -133,12 +307,112 @@
    "when": "2026-12-06"
   }
  ],
+ "Loquat": [
+  {
+   "source": "url:https://eprint.iacr.org/search?q=MPC-in-the-head+signature",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MIRITH": [
   {
    "source": "https://en.wikipedia.com/wiki/Post-Quantum_Cryptography_Standardization",
    "text": "MiRitH [ 85 ]",
    "via": "authority-finds.py (post-quantum-signature-scheme.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "MQ-Sign": [
+  {
+   "source": "url:https://kpqc.or.kr/competition.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.kpqc.or.kr/competition.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MQSign",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MQQ-SIG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MQQSIG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mitaka": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Lattice-based_cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ModFalcon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NCC-Sign": [
+  {
+   "source": "url:https://kpqc.or.kr/competition.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.kpqc.or.kr/competition.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NCCSign",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PASSSign": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PASS-Sign",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PKP-DSS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PKPDSS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PORS": [
@@ -155,6 +429,24 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://sqisign.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:PRISM",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PROV": [
@@ -173,12 +465,50 @@
    "when": "2026-12-21"
   }
  ],
+ "QUARTZ": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Multivariate_cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rainier": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ring-TESLA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Ring TESLA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SFLASH": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "SLH-DSA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SPHINCS+-C",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SOLMAE": [
@@ -189,12 +519,62 @@
    "when": "2026-12-21"
   }
  ],
+ "SQIPrime": [
+  {
+   "source": "url:https://eprint.iacr.org/search?q=isogeny+signature",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://sqisign.org",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://sqisign.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SQIsign2D-East": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "url:https://eprint.iacr.org/search?q=isogeny+signature",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://sqisign.org",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://sqisign.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SQIsign2D East",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SQIsign2D-West": [
@@ -203,6 +583,30 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "url:https://eprint.iacr.org/search?q=isogeny+signature",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://sqisign.org",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://sqisign.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SQIsign2D, SQIsign2D West",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SQIsignHD": [
@@ -229,12 +633,46 @@
    "when": "2026-12-21"
   }
  ],
+ "TESLA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TTS": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Multivariate_cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tame Transformation Signature",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "UOV": [
   {
    "source": "https://github.com/open-quantum-safe/liboqs",
    "text": "pqov/pqov@fac2ec1",
    "via": "authority-finds.py (post-quantum-signature-scheme.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Multivariate_cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Balanced Oil and Vinegar, OV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "VOX": [
@@ -260,6 +698,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Winternitz": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hash-based_cryptography",
+   "text": "Winternitz scheme",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Xifrat1-Sign.I": [
   {
    "source": "unknown",
@@ -273,6 +719,14 @@
    "text": "eMLE-Sig 2.0",
    "via": "authority-finds.py (post-quantum-signature-scheme.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "enTTS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Enhanced TTS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "pqNTRUSign": [

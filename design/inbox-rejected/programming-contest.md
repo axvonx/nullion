@@ -38,3 +38,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Ideone (suggested: npe) — Online compiler and paste tool, not a judge or contest
 - TestMyCode (suggested: heisenbug) — Course assessment tool for MOOCs, not a contest or judge
 - The Code Room (suggested: heisenbug) — TV show judged by a panel, not automatic scoring
+
+## 2026-12-23
+
+- https://ac.2333.moe/ (suggested: race) — A URL, not a name a player would type
+- VerifyThis (suggested: heisenbug) — On-site verification challenges judged by a jury, not scored automatically

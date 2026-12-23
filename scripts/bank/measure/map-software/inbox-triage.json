@@ -1,4 +1,22 @@
 {
+ "ASComplete": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "ASComplete is an OSM editor plugin/tool listed among editors."
+  }
+ ],
+ "AccessMap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "AccessMap is a pedestrian accessibility routing web map."
+  }
+ ],
  "Altair Guide": [
   {
    "first_why": "Obscure online map service; unclear what it is.",
@@ -11,6 +29,66 @@
    "why": "Listed as a named online map service"
   }
  ],
+ "Analytic OSM Tracker": [
+  {
+   "first_why": "OSM analytics tool; borderline whether it is mapping software.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Named OSM analytics tool; analysis of geodata."
+  }
+ ],
+ "AnyFinder": [
+  {
+   "first_why": "Obscure OSM editor; real but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSM editor listed on the OSM wiki comparison."
+  }
+ ],
+ "Arnis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Arnis generates Minecraft worlds from OSM data; geodata tool, real project."
+  }
+ ],
+ "Atlas GIS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Atlas GIS, a real desktop GIS (Strategic Mapping/Atlas*GIS)."
+  }
+ ],
+ "Awesome Spectral Indices": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Catalog of spectral indices, not mapping software."
+  }
+ ],
+ "BBBike": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "BBBike is a cycle route planner and OSM extract service."
+  }
+ ],
  "BGS Groundhog Desktop": [
   {
    "outcome": "accepted",
@@ -18,6 +96,30 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "BGS Groundhog Desktop is geomodelling software, a geoscience GIS-like tool."
+  }
+ ],
+ "Baato Before-After Maps": [
+  {
+   "first_why": "Baato before-after map comparison tool; minor web tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Named web map comparison tool from Baato."
+  }
+ ],
+ "Bellingcat OpenStreetMap search": [
+  {
+   "first_why": "OSM search tool; descriptive name, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Bellingcat's named OSM geographic search tool."
   }
  ],
  "BenMAP": [
@@ -32,6 +134,84 @@
    "why": "Health impact estimation tool; mapping is not its main purpose"
   }
  ],
+ "Bentley Map": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Bentley Map is a real GIS product."
+  }
+ ],
+ "Bunting Labs OSM Extract API": [
+  {
+   "first_why": "OSM extract API service; borderline named project.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Named geodata extraction service for OSM data."
+  }
+ ],
+ "CAST": [
+  {
+   "first_why": "CAST is an R package for spatial machine learning; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for spatial machine learning; geodata analysis."
+  }
+ ],
+ "CFtime": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R time library for climate calendars, not geographic."
+  }
+ ],
+ "CShapes": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Dataset of historical country borders, not software"
+  }
+ ],
+ "CalTopo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "CalTopo is a real web mapping and planning app."
+  }
+ ],
+ "Caliper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Caliper makes Maptitude/TransCAD GIS; company name used for its GIS."
+  }
+ ],
+ "Cartes.app": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Cartes.app is a French OSM-based map app and editor."
+  }
+ ],
  "Chandigarh Landstack": [
   {
    "first_why": "GIS-based land records platform; a government platform, borderline.",
@@ -44,6 +224,36 @@
    "why": "Named GIS-based land records platform"
   }
  ],
+ "Changeset Text Search": [
+  {
+   "first_why": "OSM changeset search tool; descriptive name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Named OSM changeset search tool."
+  }
+ ],
+ "CityStrides": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "CityStrides is an OSM-based street running map web app."
+  }
+ ],
+ "Conform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Conform is OpenAddresses geodata conversion tool in GIS list."
+  }
+ ],
  "Conservation Geoportal": [
   {
    "outcome": "accepted",
@@ -51,6 +261,60 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "Online geoportal of GIS data, a named web mapping project."
+  }
+ ],
+ "Copernicus Data Space Ecosystem (CDSE)": [
+  {
+   "first_why": "Copernicus data platform; geodata service, not clearly software.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Copernicus geodata platform with browser and processing tools."
+  }
+ ],
+ "Cycle.Travel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Cycle.Travel is an OSM-based cycle routing app."
+  }
+ ],
+ "DCluster": [
+  {
+   "first_why": "R package for disease cluster detection; spatial statistics.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R spatial cluster detection package."
+  }
+ ],
+ "DClusterm": [
+  {
+   "first_why": "R package for disease clusters; spatial statistics.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R spatial disease cluster modelling package."
+  }
+ ],
+ "DeLorme Topo USA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "DeLorme Topo USA was real mapping software."
   }
  ],
  "DeepMap": [
@@ -63,6 +327,48 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "HD mapping software for self-driving vehicles, route planning category"
+  }
+ ],
+ "Defikarte.ch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Defikarte.ch is an OSM-based defibrillator map app."
+  }
+ ],
+ "DuckDB Spatial": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "DuckDB spatial extension is a named spatial database engine project."
+  }
+ ],
+ "DuckSpatial": [
+  {
+   "first_why": "R interface to DuckDB spatial; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R interface to DuckDB spatial; spatial database library."
+  }
+ ],
+ "Encarta Virtual Globe": [
+  {
+   "first_why": "Real Encarta product, but a general encyclopedia globe; main purpose borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Standalone Microsoft atlas and virtual globe program; mainly geographic."
   }
  ],
  "Epi Map": [
@@ -98,6 +404,84 @@
    "why": "Named web-based atlas, a web mapping project."
   }
  ],
+ "Every Door": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Every Door is a real OSM editor app."
+  }
+ ],
+ "ExceedanceTools": [
+  {
+   "first_why": "R package for spatial exceedance regions; borderline analysis.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R spatial exceedance region analysis package."
+  }
+ ],
+ "F4map": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "F4map is a 3D OSM map viewer."
+  }
+ ],
+ "FATMAP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "FATMAP was a real 3D outdoor mapping app."
+  }
+ ],
+ "FRK": [
+  {
+   "first_why": "R package Fixed Rank Kriging; spatial statistics, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R spatial statistics package for fixed rank kriging."
+  }
+ ],
+ "FacilMap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "FacilMap is an OSM-based web map app."
+  }
+ ],
+ "FairwayMapper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "FairwayMapper is an OSM editor for waterways."
+  }
+ ],
+ "Felt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Felt is a real collaborative web GIS/mapping product."
+  }
+ ],
  "Ferret": [
   {
    "outcome": "accepted",
@@ -105,6 +489,45 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "Ferret is earth science visualization software for gridded geodata."
+  }
+ ],
+ "Field Papers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Field Papers is a real OSM field mapping tool."
+  }
+ ],
+ "FireYak-Hydrants": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "FireYak-Hydrants is an OSM hydrant mapping app."
+  }
+ ],
+ "ForeFlight": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "ForeFlight is aviation navigation and chart app."
+  }
+ ],
+ "GEOmap": [
+  {
+   "first_why": "R package for geological mapping; plausible but obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for geological mapping."
   }
  ],
  "GIS Live DVD": [
@@ -129,6 +552,27 @@
    "verdict": "reject",
    "when": "2026-12-18 01:44 UTC",
    "why": "Groundwater modeling software, not primarily mapping; ambiguous acronym"
+  }
+ ],
+ "GNOME Maps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "GNOME Maps is a desktop map application."
+  }
+ ],
+ "GWmodel": [
+  {
+   "first_why": "R package for geographically weighted models; spatial statistics.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for geographically weighted models."
   }
  ],
  "GenGIS": [
@@ -194,6 +638,18 @@
    "why": "Named GIS toolset with its own article"
   }
  ],
+ "Global Forest Watch": [
+  {
+   "first_why": "Forest monitoring web platform with maps; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Web map platform for monitoring forests."
+  }
+ ],
  "GlobeXplorer": [
   {
    "first_why": "Imagery distribution company/service; borderline.",
@@ -206,6 +662,45 @@
    "why": "Online aerial imagery web map service"
   }
  ],
+ "Go Map!!": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Go Map!! is an iOS OSM editor."
+  }
+ ],
+ "HAFAS": [
+  {
+   "first_why": "HAFAS is transit routing software; geographic scope borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "HaCon transit journey planner and routing engine; routing engines are in scope."
+  }
+ ],
+ "HOT Tasking Manager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "HOT Tasking Manager is a named OSM mapping project."
+  }
+ ],
+ "Healthsites.io": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Healthsites.io is an OSM-based health facilities map platform."
+  }
+ ],
  "ICEBlock": [
   {
    "first_why": "Crowdsourced ICE sighting app; mapping app but contested and unclear.",
@@ -216,6 +711,27 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "Map app for reporting sightings; categorized as GIS and web mapping"
+  }
+ ],
+ "Imposm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Imposm is a real OSM import tool for PostGIS."
+  }
+ ],
+ "JumpToOSMChangesetAnalyzer": [
+  {
+   "first_why": "OSM changeset analysis tool; obscure, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Minor browser add-on linking to OSMCha, not its own project."
   }
  ],
  "LandView": [
@@ -239,6 +755,99 @@
    "why": "Spatial data download service, which is data rather than software"
   }
  ],
+ "MBHdesign": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for survey design, not mapping software."
+  }
+ ],
+ "MODISTools": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for MODIS data retrieval; not mapping software per se, minor R package"
+  }
+ ],
+ "MapAtlas": [
+  {
+   "first_why": "MapAtlas is a map platform/API likely, but unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Map platform and API built on OSM."
+  }
+ ],
+ "MapComplete": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "MapComplete is an OSM editing web app and project"
+  }
+ ],
+ "MapLibre GL JS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "MapLibre GL JS is a web map client library"
+  }
+ ],
+ "MapPoster Online": [
+  {
+   "first_why": "Online map poster generator; marginal tool",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Online map-making tool for posters."
+  }
+ ],
+ "MapRoulette": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "MapRoulette is a real OSM microtasking project."
+  }
+ ],
+ "Mapache": [
+  {
+   "first_why": "OSM editor listed on wiki; obscure, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSM editor listed on the OSM wiki."
+  }
+ ],
+ "Maprizon Mobile": [
+  {
+   "first_why": "Mobile OSM editor listed on wiki; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Mobile OSM editor listed on the OSM wiki."
+  }
+ ],
  "MarineTraffic": [
   {
    "outcome": "accepted",
@@ -246,6 +855,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "MarineTraffic is a named online ship tracking map service."
+  }
+ ],
+ "Merkaartor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Merkaartor is a real OSM desktop editor."
   }
  ],
  "Microsoft Research Maps": [
@@ -281,6 +899,39 @@
    "why": "MAGIC is a named GIS web mapping service for the countryside."
   }
  ],
+ "MyOSMatic": [
+  {
+   "first_why": "MyOSMatic is a map poster generator; marginal",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Printable OSM map generator."
+  }
+ ],
+ "NAVITIME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "NAVITIME is a real navigation app and service."
+  }
+ ],
+ "NLMaps": [
+  {
+   "first_why": "NLMaps is a natural language OSM query tool; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Natural-language OSM query tool."
+  }
+ ],
  "Namaa": [
   {
    "first_why": "Obscure online map service; unclear.",
@@ -291,6 +942,33 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "Listed as a named online map service"
+  }
+ ],
+ "Navionics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Navionics is real marine navigation chart software."
+  }
+ ],
+ "Navitel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Navitel is real navigation software."
+  }
+ ],
+ "Navitia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Navitia is a real open-source journey planning engine."
   }
  ],
  "Navizon": [
@@ -317,6 +995,266 @@
    "why": "Aerial imagery web map platform known by this name"
   }
  ],
+ "Nominatim QA": [
+  {
+   "first_why": "Nominatim QA is a quality-check tool for geocoder data",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Nominatim's own data quality checking tool for OSM geodata"
+  }
+ ],
+ "NotesReview": [
+  {
+   "first_why": "OSM notes review tool; minor",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Web tool for browsing and resolving OSM notes on a map"
+  }
+ ],
+ "ODYSSEY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "ODYSSEY is a real Harvard early GIS."
+  }
+ ],
+ "OSM Go!": [
+  {
+   "first_why": "OSM Go! is an OSM-based app; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Mobile OpenStreetMap editor app"
+  }
+ ],
+ "OSM History Viewer": [
+  {
+   "first_why": "OSM history viewer tool; minor",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Viewer for the edit history of OSM objects"
+  }
+ ],
+ "OSM In Realtime": [
+  {
+   "first_why": "Realtime OSM edit viewer; minor",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Live map showing OpenStreetMap edits as they happen"
+  }
+ ],
+ "OSM Inspector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSM Inspector is a known OSM QA map tool"
+  }
+ ],
+ "OSM Landuse": [
+  {
+   "first_why": "OSM landuse map viewer; minor",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Web map viewer for OSM land use data"
+  }
+ ],
+ "OSM Monitor": [
+  {
+   "first_why": "OSM Monitor is an OSM changes monitor; minor",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Tool that watches map areas for OSM changes"
+  }
+ ],
+ "OSM Statistics": [
+  {
+   "first_why": "Statistics viewer; borderline mapping software",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Named OSM geodata analysis and statistics project"
+  }
+ ],
+ "OSM Streak": [
+  {
+   "first_why": "Mapping streak tracker; gamified, marginal",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Habit and streak tracker for mappers, not mapping software itself"
+  }
+ ],
+ "OSM ↔ Wikidata": [
+  {
+   "first_why": "Wikidata linking editor; odd name with arrow symbol",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Real editor linking OSM objects with Wikidata; listed as an editor"
+  }
+ ],
+ "OSM2Go": [
+  {
+   "first_why": "OSM2Go is an OSM editor; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Mobile OpenStreetMap editor, originally written for Maemo"
+  }
+ ],
+ "OSM2World": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSM2World is a known 3D OSM renderer"
+  }
+ ],
+ "OSMCha": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSMCha is an OSM changeset analyzer."
+  }
+ ],
+ "OSMCha API": [
+  {
+   "of": "OSMCha",
+   "outcome": "left: alias of 'OSMCha', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "API of OSMCha changeset analyser"
+  }
+ ],
+ "OSMNames": [
+  {
+   "first_why": "OSMNames is a geocoding names dataset/tool; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSM-derived gazetteer project for geocoding"
+  }
+ ],
+ "OSMTracker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSMTracker is an Android GPS track collection app for OSM"
+  }
+ ],
+ "OSMyBiz": [
+  {
+   "first_why": "OSMyBiz is an OSM business editor; obscure",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSM editor for adding and updating business data"
+  }
+ ],
+ "OTBsegm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for segmentation; not primarily a mapping program"
+  }
+ ],
+ "OasisR": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for segregation indices; not mapping software"
+  }
+ ],
+ "Odyssey GIS": [
+  {
+   "of": "ODYSSEY",
+   "outcome": "left: alias of 'ODYSSEY', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Same Harvard Odyssey GIS under another name."
+  }
+ ],
+ "OnOSM": [
+  {
+   "first_why": "OnOSM is a lookup tool by coordinates; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Web tool for adding businesses to OpenStreetMap"
+  }
+ ],
+ "OneBusAway": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OneBusAway is a real transit information and mapping project."
+  }
+ ],
  "OneGeology": [
   {
    "first_why": "Geological map web portal project; borderline data project.",
@@ -327,6 +1265,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "Collaborative geological web mapping project"
+  }
+ ],
+ "OpenBeerMap": [
+  {
+   "first_why": "OpenBeerMap is an OSM-based map of beer venues; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSM-based web map of pubs and beers"
   }
  ],
  "OpenCelliD": [
@@ -341,6 +1291,349 @@
    "why": "Collaborative geodata collection project for cell tower locations"
   }
  ],
+ "OpenDogMap": [
+  {
+   "first_why": "OpenDogMap is a dog-related OSM map; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSM-based map for dog-related places"
+  }
+ ],
+ "OpenGeofiction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OpenGeofiction is an OSM-based mapping platform, though fictional maps"
+  }
+ ],
+ "OpenLevelUp!": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OpenLevelUp! is an indoor map viewer for OSM"
+  }
+ ],
+ "OpenStop": [
+  {
+   "first_why": "OpenStop is an OSM bus stop editing app; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "App for collecting OSM public transport stop data"
+  }
+ ],
+ "OpenStreetMap Tags Editor": [
+  {
+   "first_why": "Tags editor; descriptive name, minor tool",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Named Android app for editing OSM tags"
+  }
+ ],
+ "OpenSwitchMaps": [
+  {
+   "first_why": "Browser add-on switching between map services; minor",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Browser extension for switching between map services; its own project"
+  }
+ ],
+ "OruxMaps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OruxMaps is a real Android offline map app."
+  }
+ ],
+ "Osm Change Tiles": [
+  {
+   "first_why": "OSM change visualisation tool; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Tool that renders OSM changes as map tiles"
+  }
+ ],
+ "Osm Change Viz": [
+  {
+   "first_why": "OSM change visualisation tool; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Tool that visualises OSM changesets on a map"
+  }
+ ],
+ "OsmAPP": [
+  {
+   "first_why": "OsmAPP is an OSM-based app; obscure",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Universal web map app built on OSM data"
+  }
+ ],
+ "OsmInEdit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OsmInEdit is an indoor mapping OSM editor"
+  }
+ ],
+ "Osmose": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Osmose is an OSM quality-assurance issue-detection tool/project."
+  }
+ ],
+ "Outdooractive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Outdooractive is a real outdoor mapping and navigation platform."
+  }
+ ],
+ "PAMAP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "PAMAP is a real GIS from Spatial Data Sciences/PA."
+  }
+ ],
+ "PBSmapping": [
+  {
+   "first_why": "R package for mapping; library but minor, owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Dedicated R mapping package"
+  }
+ ],
+ "PanoGuessr": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Geoguessr-style game, not a mapping program."
+  }
+ ],
+ "PanoramaxGuessr": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Geoguessr-style game using Panoramax imagery, not mapping software."
+  }
+ ],
+ "Pic4Review": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Pic4Review is an OSM editing/verification tool listed among editors."
+  }
+ ],
+ "Pix4Dmapper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Pix4Dmapper is real photogrammetry mapping software."
+  }
+ ],
+ "Postpass": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Postpass is an OSM spatial query service built on PostGIS."
+  }
+ ],
+ "Potlatch 3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Potlatch 3 is an OpenStreetMap editor."
+  }
+ ],
+ "PraxisMapper": [
+  {
+   "first_why": "Location-based game server using OSM data; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Server that processes OSM geodata into maps for location games"
+  }
+ ],
+ "ProbitSpatial": [
+  {
+   "first_why": "R statistics package for spatial probit; not clearly mapping software.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Statistical estimation package, not mapping or GIS software"
+  }
+ ],
+ "Protomaps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Protomaps is a real map tile project."
+  }
+ ],
+ "Python-Mapnik": [
+  {
+   "of": "Mapnik",
+   "outcome": "aliased to Mapnik",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Python bindings for Mapnik"
+  }
+ ],
+ "QuackOSM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "QuackOSM is a Python tool for reading OSM PBF files with DuckDB."
+  }
+ ],
+ "RCzechia": [
+  {
+   "first_why": "R package of Czech spatial objects; mostly data.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Mostly ships Czech boundary data; data package, not mapping software."
+  }
+ ],
+ "RPyGeo": [
+  {
+   "first_why": "R bridge to ArcGIS geoprocessing; minor add-on library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Standalone R package for ArcGIS geoprocessing; geographic library."
+  }
+ ],
+ "RQGIS": [
+  {
+   "first_why": "R interface to QGIS; minor add-on package.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Standalone R package interfacing QGIS geoprocessing; geodata toolkit."
+  }
+ ],
+ "RSAGA": [
+  {
+   "first_why": "R interface to SAGA GIS; minor add-on package.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Standalone R package for SAGA GIS geoprocessing."
+  }
+ ],
+ "RStoolbox": [
+  {
+   "first_why": "R remote sensing toolbox package; borderline library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R remote sensing analysis toolbox; geographic library."
+  }
+ ],
+ "Rand McNally TripMaker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Rand McNally TripMaker was real trip routing and map software."
+  }
+ ],
+ "RapiD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Rapid is a real OSM editor from Meta."
+  }
+ ],
  "Relate": [
   {
    "first_why": "Listed web map service but obscure; namesake ambiguity.",
@@ -351,6 +1644,39 @@
    "verdict": "reject",
    "when": "2026-12-18 01:44 UTC",
    "why": "Lowercase table fragment; the article is a counselling charity"
+  }
+ ],
+ "RgoogleMaps": [
+  {
+   "first_why": "R package for Google Maps tiles; minor library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for fetching and plotting Google Maps tiles."
+  }
+ ],
+ "Rsagacmd": [
+  {
+   "first_why": "R wrapper for SAGA GIS; minor add-on.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package wrapping SAGA GIS command line; geoprocessing library."
+  }
+ ],
+ "SCEE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "SCEE is StreetComplete Easy Edition, an OSM editor for Android."
   }
  ],
  "SITPA-IDEAS": [
@@ -374,6 +1700,66 @@
    "why": "SOTA Mapping Project is a web mapping tool site."
   }
  ],
+ "SPANS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "SPANS is a real historical GIS from Tydac."
+  }
+ ],
+ "SSN2": [
+  {
+   "first_why": "R spatial stream network statistics package; not clearly mapping.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R spatial stream network modeling; geographic analysis library."
+  }
+ ],
+ "SYMVU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "SYMVU is a real historical SYMAP-related viewer from Harvard."
+  }
+ ],
+ "SafeStreets": [
+  {
+   "first_why": "OSM-based safe street project; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSM-list entry of unknown nature; cannot confirm it is mapping software."
+  }
+ ],
+ "SensorUp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "SensorUp is a geospatial IoT platform listed in Wikipedia's GIS software list."
+  }
+ ],
+ "Sentinel Hub": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Satellite imagery processing platform and API"
+  }
+ ],
  "Sightsmap": [
   {
    "outcome": "accepted",
@@ -381,6 +1767,48 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "Sightsmap is a named web map overlay tool on Google Maps."
+  }
+ ],
+ "Sophox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Sophox is an OSM SPARQL query service/project."
+  }
+ ],
+ "SpatialPosition": [
+  {
+   "first_why": "R package for spatial potential models; borderline library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for spatial potential and accessibility models."
+  }
+ ],
+ "SpatialTools": [
+  {
+   "first_why": "R geostatistics tools package; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R geostatistics prediction package; spatial analysis library."
+  }
+ ],
+ "SpatioTemporal Asset Catalogs": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "STAC is a specification, not a program."
   }
  ],
  "Spyglass": [
@@ -392,6 +1820,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
+   "why": "Mobile navigation and augmented reality app"
+  },
+  {
+   "first_why": "Navigation and AR app; Spyglass name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
    "why": "Mobile navigation and augmented reality app"
   }
  ],
@@ -407,6 +1845,64 @@
    "why": "Rand McNally Street Finder, 1995 Windows digital mapping software"
   }
  ],
+ "StreetComplete EE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "StreetComplete EE is a named fork of the OSM editor StreetComplete."
+  }
+ ],
+ "Streets GL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Streets GL is a WebGL OpenStreetMap 3D renderer."
+  }
+ ],
+ "Taginfo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OpenStreetMap tag statistics tool"
+  }
+ ],
+ "Tasking Manager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Tasking Manager is the HOT OSM mapping coordination tool."
+  }
+ ],
+ "TeachOSM": [
+  {
+   "first_why": "Education project for OSM; not clearly software.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSM teaching materials project, not software."
+  }
+ ],
+ "TeachOSM Tasking Manager": [
+  {
+   "of": "Tasking Manager",
+   "outcome": "left: alias of 'Tasking Manager', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "A TeachOSM-hosted instance of the Tasking Manager."
+  }
+ ],
  "TerraGo": [
   {
    "first_why": "TerraGo is a geospatial PDF software company; borderline.",
@@ -417,6 +1913,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "TerraGo GeoPDF mapping software line (Toolbar, Publisher, Edge), named by brand"
+  }
+ ],
+ "Terrain Classic": [
+  {
+   "first_why": "OSM map style/layer; a single map, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "A single tile map style or layer."
   }
  ],
  "Territorial Environmental Information System of the Colombian Amazon": [
@@ -431,6 +1939,27 @@
    "why": "SIAT-AC: named environmental GIS and geoportal platform for Colombian Amazon"
   }
  ],
+ "Tracesmap": [
+  {
+   "first_why": "GPS traces map visualisation site; may be a single map.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Single map of GPS traces, like a heatmap layer."
+  }
+ ],
+ "TransCAD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "TransCAD is a real transportation GIS."
+  }
+ ],
  "VMDS": [
   {
    "outcome": "accepted",
@@ -438,6 +1967,48 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "VMDS is a GIS software package (Wikipedia GIS software category)."
+  }
+ ],
+ "VSI": [
+  {
+   "first_why": "Vague name; likely R package for GDAL virtual file systems.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Cannot confirm a spatial R package by this name."
+  }
+ ],
+ "Vespucci": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Vespucci is a real Android OSM editor."
+  }
+ ],
+ "ViewRanger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "ViewRanger was a real outdoor navigation app."
+  }
+ ],
+ "Visit Sights": [
+  {
+   "first_why": "Sightseeing app using OSM; possibly a general app.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Sightseeing app using OSM; unclear whether mapping is its main job."
   }
  ],
  "WeoGeo": [
@@ -452,6 +2023,237 @@
    "why": "WeoGeo geodata marketplace and map-data platform, later Trimble"
   }
  ],
+ "Wherobots": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Wherobots is a real spatial analytics platform on Apache Sedona."
+  }
+ ],
+ "WorldClim": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Climate dataset, not software."
+  }
+ ],
+ "YoHours": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "YoHours is an OSM opening hours editor web tool."
+  }
+ ],
+ "achavi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "achavi is an OSM changeset viewer tool."
+  }
+ ],
+ "ads": [
+  {
+   "first_why": "R spatial point pattern analysis package; generic name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R spatial point pattern analysis package."
+  }
+ ],
+ "better-osm-org": [
+  {
+   "first_why": "OSM userscript/extension; may be a minor add-on",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Userscript add-on to the OSM website; minor extension."
+  }
+ ],
+ "changeset-map": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSM changeset viewer web tool by osmlab"
+  }
+ ],
+ "chilemapas": [
+  {
+   "first_why": "R package mostly shipping Chile map data",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Ships Chile map data; a data package."
+  }
+ ],
+ "classInt": [
+  {
+   "first_why": "R classification-interval package; not clearly geographic",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "General class-interval tool, not primarily geographic software."
+  }
+ ],
+ "constrainedKriging": [
+  {
+   "first_why": "R kriging package; niche geostatistics",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R kriging geostatistics package; spatial analysis."
+  }
+ ],
+ "dggridR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for discrete global grids via DGGRID"
+  }
+ ],
+ "dismo": [
+  {
+   "first_why": "Species distribution modeling R package; borderline geographic",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R species distribution modeling over spatial rasters."
+  }
+ ],
+ "divseg": [
+  {
+   "first_why": "Segregation measures R package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Segregation and diversity indices; not primarily geographic software."
+  }
+ ],
+ "elevatr": [
+  {
+   "first_why": "R elevation data access package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package fetching elevation geodata; a geographic data library"
+  }
+ ],
+ "exactextractr": [
+  {
+   "first_why": "R raster extraction package; geospatial but minor",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R zonal raster extraction library; geographic analysis"
+  }
+ ],
+ "gdalUtilities": [
+  {
+   "first_why": "R wrapper for GDAL utilities; minor add-on",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Standalone R package wrapping GDAL utilities; geodata toolkit"
+  }
+ ],
+ "gdalUtils": [
+  {
+   "first_why": "R wrapper for GDAL utilities; minor add-on",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Well-known standalone R GDAL wrapper package"
+  }
+ ],
+ "gdalcubes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Known GDAL-based data cube library for Earth observation"
+  }
+ ],
+ "gdalraster": [
+  {
+   "first_why": "R bindings to GDAL; possibly minor",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R bindings to GDAL; geodata library"
+  }
+ ],
+ "gdistance": [
+  {
+   "first_why": "R geographic distance package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for geographic distance and routes on grids"
+  }
+ ],
+ "gdverse": [
+  {
+   "first_why": "R geographical detector package; niche",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R geographical detector analysis package"
+  }
+ ],
  "geo.be": [
   {
    "first_why": "Belgian geoportal; a portal rather than clearly a program.",
@@ -462,6 +2264,1198 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "Belgian national geoportal, a web map service"
+  }
+ ],
+ "geoR": [
+  {
+   "first_why": "R geostatistics package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Classic R geostatistics package"
+  }
+ ],
+ "geobr": [
+  {
+   "first_why": "R package downloading Brazilian spatial datasets",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package delivering Brazilian geodata; geographic software"
+  }
+ ],
+ "geodata": [
+  {
+   "first_why": "R package fetching geographic data; generic name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "rspatial R package for downloading geographic data"
+  }
+ ],
+ "geogrid": [
+  {
+   "first_why": "R package for hexagon grids; niche",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package turning maps into hexagonal and square grids"
+  }
+ ],
+ "geomapdata": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package of datasets, not software"
+  }
+ ],
+ "geometa": [
+  {
+   "first_why": "R geographic metadata package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R library for ISO/OGC geographic metadata"
+  }
+ ],
+ "geonapi": [
+  {
+   "first_why": "R client for GeoNetwork API; minor",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R client package for GeoNetwork geodata catalogues"
+  }
+ ],
+ "georob": [
+  {
+   "first_why": "Robust geostatistics R package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R robust geostatistics package"
+  }
+ ],
+ "geosapi": [
+  {
+   "first_why": "R client for GeoServer REST API; minor",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R client package for managing GeoServer"
+  }
+ ],
+ "geosphere": [
+  {
+   "first_why": "R geodesic computation package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for geodesic and spherical geography computations"
+  }
+ ],
+ "geospt": [
+  {
+   "first_why": "R spatial interpolation package; niche",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R geostatistical interpolation package"
+  }
+ ],
+ "geostan": [
+  {
+   "first_why": "R spatial statistics package; niche",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R Bayesian spatial statistics package for geographic data"
+  }
+ ],
+ "geouy": [
+  {
+   "first_why": "R package for Uruguayan geodata; niche",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for Uruguayan geographic data"
+  }
+ ],
+ "ggmap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "ggmap is a real R mapping package."
+  }
+ ],
+ "ggspatial": [
+  {
+   "first_why": "ggplot2 spatial extension; minor add-on",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Named R mapping package for spatial data in ggplot2"
+  }
+ ],
+ "giscoR": [
+  {
+   "first_why": "R package for GISCO boundary data",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for Eurostat GISCO geographic boundaries"
+  }
+ ],
+ "gstat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Well-known spatial geostatistics software package"
+  }
+ ],
+ "gwrr": [
+  {
+   "first_why": "R geographically weighted ridge regression package; niche",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R geographically weighted regression package"
+  }
+ ],
+ "hdyc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSM contributor profile tool (How Did You Contribute)"
+  }
+ ],
+ "hspm": [
+  {
+   "first_why": "R hedonic spatial modeling package; niche",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R hierarchical spatial modelling package for geographic data"
+  }
+ ],
+ "iD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "iD editor is a named OSM editor listed in scope"
+  }
+ ],
+ "intamap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for automated spatial interpolation, geostatistics."
+  }
+ ],
+ "ipdw": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for inverse path distance weighted spatial interpolation."
+  }
+ ],
+ "landscapemetrics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package computing landscape metrics from raster maps."
+  }
+ ],
+ "lctools": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R spatial analysis package, local correlation and geographically weighted tools."
+  }
+ ],
+ "lidR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Well-known R package for airborne lidar point-cloud processing."
+  }
+ ],
+ "link2GI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package linking R to GIS software such as QGIS and GRASS."
+  }
+ ],
+ "luna": [
+  {
+   "first_why": "R remote-sensing package; name ambiguous and obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "rspatial R package for remote sensing data"
+  }
+ ],
+ "lwgeom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "lwgeom is a real R geometry library built on liblwgeom."
+  }
+ ],
+ "mapSpain": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for Spanish administrative boundary maps."
+  }
+ ],
+ "mapdeck": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for deck.gl mapping."
+  }
+ ],
+ "mapedit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for interactive editing of spatial features."
+  }
+ ],
+ "mapgl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R interface to Mapbox GL and MapLibre GL maps."
+  }
+ ],
+ "mapme.biodiversity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for geospatial biodiversity data analysis."
+  }
+ ],
+ "mapmisc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package with map utilities for spatial data."
+  }
+ ],
+ "mapproj": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for map projections."
+  }
+ ],
+ "maps": [
+  {
+   "first_why": "R maps package; name too generic, ambiguous with other maps.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R maps package draws geographic maps; real named mapping library."
+  }
+ ],
+ "mapsf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for thematic cartography."
+  }
+ ],
+ "mapview": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "mapview is a real R interactive mapping package."
+  }
+ ],
+ "marmap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for bathymetric maps and analysis."
+  }
+ ],
+ "mbg": [
+  {
+   "first_why": "Model-based geostatistics R package; obscure, geographic focus unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Model-based geostatistics package; spatial analysis of geographic data."
+  }
+ ],
+ "micromap": [
+  {
+   "first_why": "Linked micromap plots; statistical graphics with maps, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Linked micromap plotting package; a map-making library."
+  }
+ ],
+ "modisfast": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for downloading MODIS geospatial data."
+  }
+ ],
+ "ncf": [
+  {
+   "first_why": "Spatial covariance R package; geographic scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Spatial covariance analysis package in the CRAN spatial view."
+  }
+ ],
+ "ngspatial": [
+  {
+   "first_why": "Spatial regression R package; geographic scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Spatial regression for areal data; geodata analysis package."
+  }
+ ],
+ "node-mapnik": [
+  {
+   "first_why": "Node.js binding of Mapnik; possibly an alias or add-on.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Mapnik",
+   "outcome": "aliased to Mapnik",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Node.js binding of Mapnik, a variant of it."
+  }
+ ],
+ "node-osmium": [
+  {
+   "first_why": "Node binding for libosmium; minor binding.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Node library for processing OpenStreetMap data via libosmium."
+  }
+ ],
+ "ohsome Dashboard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSM history analysis dashboard from HeiGIT."
+  }
+ ],
+ "onX Hunt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "onX Hunt is a real mapping app."
+  }
+ ],
+ "openEO": [
+  {
+   "first_why": "Earth observation processing API standard/project; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Named Earth observation processing project with clients and backends"
+  }
+ ],
+ "openclimbing.org": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSM-based climbing map site."
+  }
+ ],
+ "opening_hours.js": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "OSM opening_hours parsing library, a named project."
+  }
+ ],
+ "openstreetmap-tag-map": [
+  {
+   "first_why": "Obscure OSM tag map tool; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Real OSM tool visualizing tag hierarchy as a map."
+  }
+ ],
+ "osm-livechanges": [
+  {
+   "first_why": "Obscure OSM live changes tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Web map showing live OpenStreetMap edits."
+  }
+ ],
+ "osm-pbf-parser-node": [
+  {
+   "first_why": "PBF parser; file-format library, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Library parsing OSM PBF geodata; a geodata library."
+  }
+ ],
+ "osm.mazdermind": [
+  {
+   "first_why": "Obscure OSM project; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Hostname of a personal OSM tools site, not a program name."
+  }
+ ],
+ "osmapi": [
+  {
+   "first_why": "Python OSM API wrapper; borderline library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Python OpenStreetMap API library."
+  }
+ ],
+ "osmapiR": [
+  {
+   "first_why": "R wrapper for OSM API; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R OpenStreetMap API client package."
+  }
+ ],
+ "osmdata": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for downloading OSM data."
+  }
+ ],
+ "osmextract": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for matching and reading OSM extracts."
+  }
+ ],
+ "overpass-wrapper": [
+  {
+   "first_why": "Generic Overpass wrapper name; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Named Overpass API wrapper project listed among OSM tools."
+  }
+ ],
+ "overpassforge": [
+  {
+   "first_why": "Obscure Overpass query tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Overpass query building tool for OSM data."
+  }
+ ],
+ "overpy": [
+  {
+   "first_why": "Python Overpass API wrapper; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Python Overpass API wrapper; OSM geodata library."
+  }
+ ],
+ "ows4R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R client for OGC web services."
+  }
+ ],
+ "parzer": [
+  {
+   "first_why": "R package parsing coordinates; marginal geodata library",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package parsing geographic coordinates."
+  }
+ ],
+ "prettymapp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Python tool making maps from OpenStreetMap data"
+  }
+ ],
+ "qgisprocess": [
+  {
+   "first_why": "R bridge to QGIS; may be a minor add-on",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Standalone R package interfacing QGIS processing; own project."
+  }
+ ],
+ "r-bridge": [
+  {
+   "first_why": "Esri R-ArcGIS bridge project; unclear scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Esri R-ArcGIS bridge, a named GIS integration project."
+  }
+ ],
+ "r-spatial": [
+  {
+   "first_why": "R spatial community project, not clearly a program",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Community/organization of R spatial packages, not one program."
+  }
+ ],
+ "rakeR": [
+  {
+   "first_why": "R spatial microsimulation package, not mapping per se",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Survey reweighting microsimulation tool; not mainly geographic."
+  }
+ ],
+ "ramps": [
+  {
+   "first_why": "R geostatistics package; not clearly mapping software",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Bayesian geostatistical modeling package for spatial data."
+  }
+ ],
+ "raster": [
+  {
+   "first_why": "R raster package is a geodata library, but name is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Well-known R raster package by Hijmans; geodata library."
+  }
+ ],
+ "rasterVis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for raster visualization and mapping"
+  }
+ ],
+ "recmap": [
+  {
+   "first_why": "R cartogram package; borderline mapping library",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Rectangular cartogram package; a map-making library."
+  }
+ ],
+ "rgbif": [
+  {
+   "first_why": "Biodiversity data client; geographic focus questionable",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Biodiversity occurrence data client; not mainly mapping software."
+  }
+ ],
+ "rgdal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "rgdal is a real R GDAL binding package."
+  }
+ ],
+ "rgee": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R interface to Google Earth Engine"
+  }
+ ],
+ "rgeoda": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R library for GeoDa spatial analysis"
+  }
+ ],
+ "rgeos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for GEOS geometry bindings; geodata library, retired but real."
+  }
+ ],
+ "rgrass": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R interface to GRASS GIS"
+  }
+ ],
+ "rgugik": [
+  {
+   "first_why": "R client for Polish geodata; obscure, data access",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R client downloading Polish geodata (orthophotos, DEM)."
+  }
+ ],
+ "rmapshaper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R wrapper for mapshaper geometry simplification"
+  }
+ ],
+ "rnaturalearth": [
+  {
+   "first_why": "R access to Natural Earth data; mainly data client",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R geodata package for fetching and mapping Natural Earth data"
+  }
+ ],
+ "rpostgis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R interface to PostGIS"
+  }
+ ],
+ "rstac": [
+  {
+   "first_why": "STAC client for R; borderline geodata library",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R client for STAC geospatial imagery catalogs; geodata library"
+  }
+ ],
+ "rtop": [
+  {
+   "first_why": "R geostatistics package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R top-kriging package for geostatistical interpolation on river networks"
+  }
+ ],
+ "sardu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Listed OpenStreetMap editor"
+  }
+ ],
+ "sf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "sf: R simple features geodata library."
+  }
+ ],
+ "sfhotspot": [
+  {
+   "first_why": "R hotspot analysis package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for hotspot mapping of point data"
+  }
+ ],
+ "sfnetworks": [
+  {
+   "first_why": "R spatial networks package; borderline geodata library",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for geospatial network analysis and routing"
+  }
+ ],
+ "sgeostat": [
+  {
+   "first_why": "Old R geostatistics package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R geostatistics package; spatial analysis library"
+  }
+ ],
+ "siplab": [
+  {
+   "first_why": "R plant modelling package; not clearly geographic",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Plant competition modelling, not mainly geographic software"
+  }
+ ],
+ "smacpod": [
+  {
+   "first_why": "R spatial epidemiology package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R spatial epidemiology package for geographic case-control data"
+  }
+ ],
+ "smerc": [
+  {
+   "first_why": "R spatial cluster detection package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for spatial scan cluster detection over regions"
+  }
+ ],
+ "spacetime": [
+  {
+   "first_why": "R spatio-temporal classes package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R spatio-temporal geodata classes package"
+  }
+ ],
+ "spatgraphs": [
+  {
+   "first_why": "R spatial graphs package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Generic point-pattern graphs, not geographic software"
+  }
+ ],
+ "spaths": [
+  {
+   "first_why": "R spatial paths package; obscure, unclear scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for shortest paths on geographic grids"
+  }
+ ],
+ "spconform": [
+  {
+   "first_why": "R package; obscure, unclear scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R spatial conformal prediction package for geostatistics"
+  }
+ ],
+ "spdep": [
+  {
+   "first_why": "R spatial dependence statistics package; analysis, not clearly mapping software.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R spatial analysis library; geodata analysis counts."
+  }
+ ],
+ "spind": [
+  {
+   "first_why": "R spatial autocorrelation package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for spatial analysis of gridded geographic data"
+  }
+ ],
+ "statebins": [
+  {
+   "first_why": "R package for US state bin maps; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for making US state bin maps"
+  }
+ ],
+ "terrainr": [
+  {
+   "first_why": "R terrain and map package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for retrieving and visualizing terrain and map data"
+  }
+ ],
+ "tidycensus": [
+  {
+   "first_why": "Census data R client; mostly not mapping",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Census data API client; mapping is a minor feature"
+  }
+ ],
+ "tidyterra": [
+  {
+   "first_why": "R raster helper for tidyverse; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for mapping terra rasters and vectors in ggplot2"
+  }
+ ],
+ "tigris": [
+  {
+   "first_why": "R client for Census TIGER shapes; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R geodata client for Census TIGER boundary shapes"
+  }
+ ],
+ "trip": [
+  {
+   "first_why": "R animal track analysis package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package for geographic animal track analysis"
+  }
+ ],
+ "vapour": [
+  {
+   "first_why": "R low-level GDAL access package; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R low-level GDAL access library; geodata toolkit"
+  }
+ ],
+ "vardiag": [
+  {
+   "first_why": "R package for variogram diagnostics; geostatistics, obscure, borderline as a GIS program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R geostatistics package for variogram diagnostics"
+  }
+ ],
+ "wk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "R package wk handles well-known geometry; a geodata library like Shapely."
+  }
+ ],
+ "Öffi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:00 UTC",
+   "why": "Öffi is a real Android public transport navigation app."
   }
  ]
 }

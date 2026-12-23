@@ -1,0 +1,25 @@
+--- opus call, 37s, exit 0, prompt 8637 chars, stdout 8004 chars
+ ["Compass CSS"]},
+{"name": "inuitcss", "aliases": ["inuit.css", "inuit css"]},
+{"name": "Jeet", "aliases": ["Jeet Grid System", "Jeet grid"]},
+{"name": "Singularity", "aliases": ["SingularityGS", "Singularity Grid System"]},
+{"name": "Zen Grids", "aliases": ["zen-grids"]},
+{"name": "Gumby", "aliases": ["Gumby Framework"]}
+], "sources": [
+{"kind": "github", "ref": "Famolus/awesome-sass", "path": "README.md", "why": "lists Sass frameworks and grid systems"},
+{"kind": "url", "ref": "https://github.com/topics/grid-system", "path": "", "why": "repositories tagged grid-system"}
+]},
+{"kind": "On-demand atomic and utility engines", "why": "They generate CSS at build time or at runtime from npm packages, so there is often no fixed stylesheet for cdnjs to list.", "answers": [
+{"name": "UnoCSS", "aliases": ["Uno CSS", "Uno"]},
+{"name": "Windi CSS", "aliases": ["WindiCSS", "Windi"]},
+{"name": "Twind", "aliases": ["twind.js"]},
+{"name": "Master CSS", "aliases": ["MasterCSS"]},
+{"name": "Atomizer", "aliases": ["ACSS", "Atomic CSS", "Yahoo Atomizer"]},
+{"name": "Tailwind CSS", "aliases": ["Tailwind", "TailwindCSS"]}
+], "sources": [
+{"kind": "url", "ref": "https://github.com/topics/atomic-css", "path": "", "why": "repositories tagged atomic-css"},
+{"kind": "url", "ref": "https://github.com/topics/utility-first", "path": "", "why": "repositories tagged utility-first"},
+{"kind": "github", "ref": "troxler/awesome-css-frameworks", "path": "readme.md", "why": "has a utility-first section"}
+]}
+]}
+stderr: usage: 6594 in, 4950 out

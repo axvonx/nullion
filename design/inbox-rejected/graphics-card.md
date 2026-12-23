@@ -54,3 +54,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Radeon R9 390X2 (suggested: race) — Partner-only dual board (PowerColor Devil 13), not an AMD SKU
 - Radeon X700 XT (suggested: leak) — Never released per source
 - TITAN ADA (suggested: heisenbug) — Rumoured name only; NVIDIA never announced a product by this name.
+
+## 2026-12-23
+
+- AMD Fiji | Fiji (suggested: race) — Fiji is a GPU codename/microarchitecture die, not a product; products are Radeon R9 Fury.
+- HyperMemory (suggested: race) — HyperMemory is a memory technology feature, not a card.
+- S.Sparse (suggested: heisenbug) — S.Sparse is not a graphics product; a table fragment.
+- Vivante (suggested: heisenbug) — Vivante is a company; product cores like GC2000 are the answers.
+- Xe (suggested: race) — Xe is a microarchitecture, excluded; Intel Xe naming covers architecture.

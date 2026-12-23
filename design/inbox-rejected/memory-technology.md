@@ -156,3 +156,28 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - NoRMA (suggested: heisenbug) — Memory access architecture model like NUMA, not a technology
 - Linear Flash (suggested: race) — PC Card memory card format, which belongs to removable storage
 - ULLtraDIMM (suggested: race) — ULLtraDIMM is a single product, out per scope.
+
+## 2026-12-23
+
+- 214-pin (suggested: heisenbug) — A pin count, not a technology
+- 3D optical data storage | 3D optical data storage Optical disc (suggested: heisenbug) — Optical disc storage, out of scope
+- Early-stage NVRAM FeRAM ReRAM FeFET memory (suggested: leak) — List of several technologies, not one answer
+- Holographic data storage | Holographic data storage Electronic quantum holography (suggested: race) — Storage medium, out by default per scope
+- M.2 (suggested: leak) — SSD/expansion card form factor, not memory technology
+- Memory Stick | Memory card Memory Stick (suggested: leak) — Memory card, explicitly out
+- Mitsubishi MH8S64APHC-6 DIMM | Mitsubishi DIMM MH8S64APHC-6 (suggested: heisenbug) — Single product part number
+- MoSys (suggested: race) — A company, not a technology
+- NAS (suggested: npe) — Network storage, wrong kind of thing
+- Network-attached storage (suggested: npe) — Network storage, not memory technology
+- Nintendo optical discs (suggested: race) — Optical discs, out of scope
+- Single-instance storage (suggested: heisenbug) — Deduplication technique, not memory
+- TransFlash | TransFlash Memory Module (suggested: race) — Memory card format, out
+- UGR (suggested: heisenbug) — Disambiguation page, not an answer
+- Very Low Profile (suggested: heisenbug) — Form-factor descriptor, not a technology
+- Iomega ZIP | ZIP (suggested: leak) — Removable disk drive product, out
+- Zig-zag in-line package (suggested: heisenbug) — Chip package type, not memory technology
+- Floating body effect (suggested: heisenbug) — A physical effect in SOI transistors, not a memory technology.
+- Interleaved memory (suggested: race) — A memory access/organization technique, not a storage technology.
+- MOS memory | metal–oxide–semiconductor (suggested: race) — Broad family covering DRAM, SRAM, flash; not one technology
+- Parity memory | parity (suggested: race) — Error-detection scheme, not a memory technology; parity alone is ambiguous.
+- Semiconductor memory (suggested: npe) — Broad family, not a specific technology per scope subtitle.

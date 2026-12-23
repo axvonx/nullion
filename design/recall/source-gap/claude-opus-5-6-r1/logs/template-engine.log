@@ -1,0 +1,28 @@
+--- opus call, 30s, exit 0, prompt 9318 chars, stdout 7231 chars
+]},
+{"name": "ErlyDTL", "aliases": ["erlydtl"]},
+{"name": "Heist", "aliases": ["Snap Heist"]},
+{"name": "Hamlet", "aliases": ["Shakespeare", "Yesod Hamlet"]},
+{"name": "Ginger", "aliases": ["ginger haskell"]}
+], "sources": [
+{"kind": "github", "ref": "h4cc/awesome-elixir", "path": "README.md", "why": "Templating section"},
+{"kind": "github", "ref": "CodyReichert/awesome-cl", "path": "README.md", "why": "Common Lisp HTML and template libraries"},
+{"kind": "url", "ref": "https://www.clojure-toolbox.com/", "path": "", "why": "HTML templates category"}
+]},
+{"kind": "Small and older JavaScript engines", "why": "The awesome-javascript list keeps a short curated selection, so early 2010s npm and browser engines and company forks fall outside it.", "answers": [
+{"name": "Eta", "aliases": ["eta.js"]},
+{"name": "Swig", "aliases": ["swig templates"]},
+{"name": "Marko", "aliases": ["marko.js"]},
+{"name": "Dust", "aliases": ["dust.js", "dustjs"]},
+{"name": "art-template", "aliases": ["artTemplate"]},
+{"name": "Squirrelly", "aliases": ["squirrelly.js"]},
+{"name": "JsRender", "aliases": ["jsrender"]},
+{"name": "ECT", "aliases": ["ect.js"]},
+{"name": "Edge", "aliases": ["Edge.js", "AdonisJS Edge"]},
+{"name": "Velocity.js", "aliases": ["velocityjs"]}
+], "sources": [
+{"kind": "github", "ref": "tj/consolidate.js", "path": "Readme.md", "why": "lists the supported JavaScript engines"},
+{"kind": "github", "ref": "sindresorhus/awesome-nodejs", "path": "readme.md", "why": "Templating section"}
+]}
+]}
+stderr: usage: 6835 in, 3449 out

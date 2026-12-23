@@ -11,6 +11,36 @@
    "why": "Xbox gamer social network on Wikipedia's defunct list."
   }
  ],
+ "Airchat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Voice-based social app with profiles and follows."
+  }
+ ],
+ "Akkoma": [
+  {
+   "first_why": "Fediverse server software; unclear whether it counts as a network.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Federated microblogging service (Pleroma fork) with profiles and follows, like Mastodon."
+  }
+ ],
+ "Arto": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Danish social network, real."
+  }
+ ],
  "Baratikor": [
   {
    "first_why": "Obscure; Baratikor not verifiable.",
@@ -30,6 +60,30 @@
    "verdict": "accept",
    "when": "2026-12-18 01:46 UTC",
    "why": "Blink was a Norwegian online community, a social network."
+  }
+ ],
+ "Bonfire": [
+  {
+   "first_why": "Fediverse framework; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Federated social network with profiles and follows."
+  }
+ ],
+ "Bookwyrm": [
+  {
+   "first_why": "Federated book social network software; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Federated social reading network with profiles and follows."
   }
  ],
  "Bottlenotes": [
@@ -101,6 +155,27 @@
    "why": "Women's web portal and forums, not a profile graph."
   }
  ],
+ "CloutHub": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Real social network platform with profiles and follows."
+  }
+ ],
+ "Cobalt": [
+  {
+   "first_why": "Ambiguous name; fediverse software.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Ambiguous name; cannot identify this fediverse project."
+  }
+ ],
  "Coub": [
   {
    "first_why": "Coub is a video-sharing platform with profiles and follows; borderline.",
@@ -125,6 +200,18 @@
    "why": "Wikipedia describes it as a 3D printing marketplace and social network."
   }
  ],
+ "Damus": [
+  {
+   "first_why": "Nostr client app, not clearly a network itself.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Nostr social app with profiles, follows and a feed; players name it."
+  }
+ ],
  "DateMySchool": [
   {
    "first_why": "DateMySchool was a student dating and social site; unclear.",
@@ -135,6 +222,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:46 UTC",
    "why": "Dating service only; no social graph shown."
+  }
+ ],
+ "DeadJournal": [
+  {
+   "first_why": "LiveJournal-style blogging community with friend lists; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "LiveJournal-style community with profiles and friends lists."
   }
  ],
  "Digg": [
@@ -171,6 +270,28 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:55 UTC",
    "why": "No known social network named Echo; Echo (JS-Kit) was comment software"
+  },
+  {
+   "first_why": "Ambiguous: Echo could be a niche social app or a namesake; no source confirms.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "No known social network named Echo; Echo (JS-Kit) was comment software"
+  }
+ ],
+ "Epicyon": [
+  {
+   "first_why": "Minimal fediverse server software; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "ActivityPub social server with profiles and follows."
   }
  ],
  "FanCentro": [
@@ -185,6 +306,30 @@
    "why": "Creator platform with profiles and follows; Wikipedia calls it a social network"
   }
  ],
+ "Farcaster": [
+  {
+   "first_why": "Decentralized protocol with Warpcast client; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Decentralized social network with profiles and follows, known by this name."
+  }
+ ],
+ "Firefish": [
+  {
+   "first_why": "Fediverse server software (Calckey fork); borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Fediverse microblogging network (formerly Calckey) with profiles and follows."
+  }
+ ],
  "Firefly": [
   {
    "first_why": "Firefly (website) was a social network, but I cannot verify the details.",
@@ -195,6 +340,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:46 UTC",
    "why": "Firefly (website), a 1990s social networking service from MIT Media Lab"
+  }
+ ],
+ "Foundkey": [
+  {
+   "first_why": "Misskey fork server software; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Misskey-fork fediverse microblogging network."
   }
  ],
  "GameCrush": [
@@ -219,6 +376,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:46 UTC",
    "why": "Fan organization, not an online service"
+  }
+ ],
+ "GoToSocial": [
+  {
+   "first_why": "Fediverse server software; borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Fediverse microblogging server with profiles and follows."
   }
  ],
  "Google Lively": [
@@ -254,6 +423,19 @@
    "why": "HCL Connections is an enterprise social networking suite, listed in social network categories."
   }
  ],
+ "Hometown": [
+  {
+   "first_why": "Mastodon fork; may be a variant of Mastodon.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Mastodon",
+   "outcome": "aliased to Mastodon",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Fork and variant of Mastodon."
+  }
+ ],
  "Hot or Not": [
   {
    "first_why": "Hot or Not is a rating site that became a dating network; borderline.",
@@ -266,6 +448,18 @@
    "why": "Photo rating website, not a social graph"
   }
  ],
+ "Hubzilla": [
+  {
+   "first_why": "Federated social software; borderline software versus service.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Federated social network with profiles and connections."
+  }
+ ],
  "Ideapod": [
   {
    "first_why": "Ideapod is described as a social media platform; I cannot verify it.",
@@ -276,6 +470,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:46 UTC",
    "why": "Wikipedia categorizes it among American social networking websites"
+  }
+ ],
+ "InsaneJournal": [
+  {
+   "first_why": "LiveJournal-code blogging community; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "LiveJournal-style community with profiles and friends lists."
   }
  ],
  "Inspire": [
@@ -311,6 +517,18 @@
    "why": "UK writers' community site on Archive Team's social network list."
   }
  ],
+ "Kbin": [
+  {
+   "first_why": "Link aggregator, forum-like; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Link aggregator, forum-like; forum software is out."
+  }
+ ],
  "Kibu": [
   {
    "outcome": "accepted",
@@ -344,6 +562,39 @@
    "why": "Federated link aggregator and forum software; out of scope."
   }
  ],
+ "Lens": [
+  {
+   "first_why": "Lens Protocol is a protocol; scope excludes protocols.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Lens Protocol is a protocol; the scope excludes protocols."
+  }
+ ],
+ "LibraryThing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Social cataloging network, listed in Wikipedia social networking services."
+  }
+ ],
+ "Locals": [
+  {
+   "first_why": "Rumble's creator community platform; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Creator community platform with profiles, follows and feeds."
+  }
+ ],
  "Lulu": [
   {
    "first_why": "Lulu rating app tied to Facebook; borderline social network",
@@ -354,6 +605,19 @@
    "verdict": "reject",
    "when": "2026-12-18 01:46 UTC",
    "why": "App for rating men, not a social network"
+  }
+ ],
+ "Mastodon Glitch Edition": [
+  {
+   "first_why": "Mastodon fork; variant or separate, owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Mastodon",
+   "outcome": "aliased to Mastodon",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "glitch-soc is a fork and variant of Mastodon."
   }
  ],
  "MilSuite": [
@@ -467,6 +731,18 @@
    "why": "Bulletin board system network; BBS is out of scope"
   }
  ],
+ "Pinetta": [
+  {
+   "first_why": "Obscure fediverse software; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Unknown project with only a list mention."
+  }
+ ],
  "Pleroma": [
   {
    "outcome": "rejected",
@@ -474,6 +750,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:46 UTC",
    "why": "Pleroma is server software, not a service."
+  }
+ ],
+ "Plume": [
+  {
+   "first_why": "Federated blogging software; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Federated blogging network with profiles and follows."
   }
  ],
  "Plus+": [
@@ -495,6 +783,63 @@
    "verdict": "accept",
    "when": "2026-12-18 01:46 UTC",
    "why": "Polyvore was a user-profile social commerce/media-sharing network"
+  }
+ ],
+ "Post News": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Defunct social network by Noam Bardin."
+  }
+ ],
+ "Primal": [
+  {
+   "first_why": "Nostr client, not clearly its own network.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Nostr social app with profiles, follows and a feed."
+  }
+ ],
+ "Prismo": [
+  {
+   "first_why": "Link aggregator fediverse software; forum-like.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Federated link aggregator, forum-like; forum software is out."
+  }
+ ],
+ "Pubcast": [
+  {
+   "first_why": "Obscure fediverse software; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Unknown fediverse project; Wikipedia article is a namesake, kind unclear."
+  }
+ ],
+ "Pubgate": [
+  {
+   "first_why": "ActivityPub server software; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "ActivityPub federator/blog framework, server tooling rather than a social network."
   }
  ],
  "PureVolume": [
@@ -560,6 +905,18 @@
    "why": "PSP social networking service that was beta-tested in Japan, then cancelled"
   }
  ],
+ "Sharkey": [
+  {
+   "first_why": "Misskey fork server software; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Misskey-fork fediverse microblogging network."
+  }
+ ],
  "Snapette": [
   {
    "first_why": "Snapette was a social shopping app; borderline",
@@ -570,6 +927,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:46 UTC",
    "why": "Social shopping network; categorized as a social networking website"
+  }
+ ],
+ "Socialhome": [
+  {
+   "first_why": "Federated profile server software; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Federated social network with profiles and follows."
   }
  ],
  "Socialthing": [
@@ -584,6 +953,27 @@
    "why": "Aggregator of other networks, not a network itself"
   }
  ],
+ "Soundstorm": [
+  {
+   "first_why": "Federated audio sharing software; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Federated ActivityPub audio-sharing platform, a media-sharing network like Funkwhale."
+  }
+ ],
+ "Spill": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Social network app with profiles and follows."
+  }
+ ],
  "Spoon Radio": [
   {
    "first_why": "Live audio streaming app; borderline social network",
@@ -594,6 +984,27 @@
    "verdict": "reject",
    "when": "2026-12-18 01:46 UTC",
    "why": "Live audio streaming service, not a social network"
+  }
+ ],
+ "Strava": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Social network for athletes with follows and feed."
+  }
+ ],
+ "Takahē": [
+  {
+   "first_why": "ActivityPub server software; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Mastodon-compatible fediverse microblogging server by Andrew Godwin; same footing as Mastodon."
   }
  ],
  "Tea": [
@@ -707,6 +1118,15 @@
    "why": "WeChat has profiles, contacts and Moments feed; social network"
   }
  ],
+ "WeDistribute": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Fediverse news site, not a network."
+  }
+ ],
  "Wykop.pl": [
   {
    "first_why": "Wykop.pl is a Polish Digg-like aggregator with profiles; borderline.",
@@ -749,6 +1169,36 @@
    "why": "Zalo is a Vietnamese social media service in social-network categories"
   }
  ],
+ "Zing Me": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Vietnamese social network, real."
+  }
+ ],
+ "Zot": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Protocol, excluded by scope."
+  }
+ ],
+ "friend.tech": [
+  {
+   "first_why": "Social app built on keys; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Social app with profiles and a follow graph via keys."
+  }
+ ],
  "iFunny": [
   {
    "first_why": "iFunny is a meme platform with follows and profiles; borderline.",
@@ -783,6 +1233,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:46 UTC",
    "why": "Hungarian social networking site."
+  }
+ ],
+ "noplace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Social networking app with profiles and connections."
   }
  ]
 }

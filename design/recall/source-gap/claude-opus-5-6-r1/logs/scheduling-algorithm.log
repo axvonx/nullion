@@ -1,0 +1,24 @@
+--- opus call, 56s, exit 0, prompt 10169 chars, stdout 9898 chars
+
+{"name": "Gavel", "aliases": ["Gavel scheduler"]}
+], "sources": [
+{"kind": "github", "ref": "S-Lab-System-Group/Awesome-DL-Scheduling-Papers", "path": "README.md", "why": "list of deep-learning scheduling papers"},
+{"kind": "github", "ref": "xlite-dev/Awesome-LLM-Inference", "path": "README.md", "why": "list of LLM serving papers"}
+]},
+{"kind": "research and storage-array I/O schedulers", "why": "Linux's block directory and Wikipedia's disk category hold merged or textbook schedulers, not those from storage papers and distributed storage.", "answers": [
+{"name": "Shortest positioning time first", "aliases": ["SPTF", "shortest access time first", "SATF"]},
+{"name": "mClock", "aliases": ["mClock scheduler"]},
+{"name": "dmClock", "aliases": ["distributed mClock"]},
+{"name": "PARDA", "aliases": ["PARDA scheduler"]},
+{"name": "SCAN-EDF", "aliases": ["SCAN EDF"]},
+{"name": "YFQ", "aliases": ["Yet another Fair Queueing"]},
+{"name": "Cello", "aliases": ["Cello disk scheduler"]},
+{"name": "FlashFQ", "aliases": ["Flash FQ"]},
+{"name": "FIOS", "aliases": ["FIOS flash I/O scheduler"]}
+], "sources": [
+{"kind": "github", "ref": "ceph/dmclock", "path": "README.md", "why": "mClock and dmClock implementation"},
+{"kind": "url", "ref": "https://docs.ceph.com/en/latest/rados/configuration/mclock-config-ref/", "path": "", "why": "Ceph's mClock scheduler reference"},
+{"kind": "url", "ref": "https://www.pdl.cmu.edu/DiskSim/", "path": "", "why": "disk simulator with many scheduling policies"}
+]}
+]}
+stderr: usage: 7301 in, 7283 out

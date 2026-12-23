@@ -1,0 +1,21 @@
+--- opus call, 53s, exit 0, prompt 10128 chars, stdout 9363 chars
+EDMD"]}
+], "sources": [
+{"kind": "wiki", "ref": "Category:Molecular dynamics", "path": "", "why": "Contains cell lists and Verlet list"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Cell_lists", "path": "", "why": "Cell lists and related neighbour methods"}
+]},
+{"kind": "Computational-geometry intersection algorithms", "why": "Textbook plane-sweep and polygon algorithms are filed under geometry, not collision, and physics engines do not implement them by name.", "answers": [
+{"name": "Bentley-Ottmann algorithm", "aliases": ["Bentley-Ottmann", "Bentley Ottmann"]},
+{"name": "Shamos-Hoey algorithm", "aliases": ["Shamos-Hoey", "Shamos Hoey"]},
+{"name": "Rotating calipers", "aliases": ["rotating callipers"]},
+{"name": "Sweep line algorithm", "aliases": ["plane sweep", "line sweep", "sweepline"]},
+{"name": "Chazelle-Edelsbrunner algorithm", "aliases": ["Chazelle-Edelsbrunner"]},
+{"name": "Balaban's algorithm", "aliases": ["Balaban"]},
+{"name": "Guigue-Devillers triangle-triangle test", "aliases": ["Guigue-Devillers", "Devillers-Guigue"]}
+], "sources": [
+{"kind": "wiki", "ref": "Category:Geometric algorithms", "path": "", "why": "Lists sweep and intersection algorithms"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Multiple_line_segment_intersection", "path": "", "why": "Names segment-intersection algorithms"},
+{"kind": "url", "ref": "https://www.realtimerendering.com/intersections.html", "path": "", "why": "Table of object intersection tests with authors"}
+]}
+]}
+stderr: usage: 7164 in, 6063 out

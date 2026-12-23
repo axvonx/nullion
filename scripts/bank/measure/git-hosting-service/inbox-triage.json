@@ -1,4 +1,13 @@
 {
+ "0xacab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Real GitLab-based git hosting for activists."
+  }
+ ],
  "Alibaba Cloud Codeup": [
   {
    "outcome": "accepted",
@@ -8,6 +17,72 @@
    "why": "Alibaba Cloud Codeup is a real git hosting service for enterprises."
   }
  ],
+ "Amazon CodeCatalyst": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "AWS CodeCatalyst includes hosted git source repositories."
+  }
+ ],
+ "Apache": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Fragment; the answer is Apache Allura."
+  }
+ ],
+ "Backlog": [
+  {
+   "first_why": "Nulab Backlog offers git, but the bare name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Nulab Backlog hosts git repositories; it is the product's name"
+  }
+ ],
+ "Baseline": [
+  {
+   "first_why": "Vague name; unclear whether it hosts git.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Ambiguous name; cannot identify the host or its git support"
+  }
+ ],
+ "BerliOS": [
+  {
+   "first_why": "Real historical forge; git support not confirmed.",
+   "found_n": 7,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Defunct German forge that added Git hosting before closing"
+  }
+ ],
+ "Betavine": [
+  {
+   "first_why": "Vodafone developer forge; git hosting unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Real Vodafone forge; git support unconfirmed"
+  }
+ ],
  "Bonobo Git Server": [
   {
    "outcome": "accepted",
@@ -15,6 +90,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:28 UTC",
    "why": "Bonobo Git Server is real self-hosted git server software for IIS/ASP.NET."
+  }
+ ],
+ "Code Co-op": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Peer-to-peer version control tool, not a git host."
   }
  ],
  "Codehaus": [
@@ -41,6 +125,15 @@
    "why": "Runs a public git hosting service, like Codeberg; Wikibooks lists it as a host."
   }
  ],
+ "Forge": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Generic term, not a specific service."
+  }
+ ],
  "Framagit": [
   {
    "outcome": "accepted",
@@ -48,6 +141,63 @@
    "verdict": "accept",
    "when": "2026-12-22 05:28 UTC",
    "why": "Framagit is a real GitLab-based forge hosted by Framasoft."
+  }
+ ],
+ "GitCafe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Chinese git hosting service, historical."
+  }
+ ],
+ "GitCode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "CSDN's git hosting platform."
+  }
+ ],
+ "GitFlic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Russian git hosting platform."
+  }
+ ],
+ "GitPrep": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Self-hosted GitHub-like git server software."
+  }
+ ],
+ "GitTorrent": [
+  {
+   "first_why": "Decentralised git hosting prototype; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Peer-to-peer git hosting system pitched as decentralised GitHub"
+  }
+ ],
+ "GitVerse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Sber's git hosting platform."
   }
  ],
  "Gitano": [
@@ -59,6 +209,120 @@
    "why": "Gitano is a real git hosting daemon by Daniel Silverstone, Lua-based, like Gitolite."
   }
  ],
+ "Gitdab": [
+  {
+   "first_why": "Public Gitea instance; instance names may be out of scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Possible public Gitea host; cannot confirm it existed or its scope"
+  }
+ ],
+ "Gitopia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Decentralised git hosting platform."
+  }
+ ],
+ "Gna!": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Savannah-like forge hosting git among other VCSs."
+  }
+ ],
+ "Gna.org": [
+  {
+   "of": "Gna!",
+   "outcome": "left: alias of 'Gna!', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Same forge, alternate spelling."
+  }
+ ],
+ "Huawei Cloud CodeArts Repo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Huawei's hosted git repository service."
+  }
+ ],
+ "Huawei CodeArts Repo": [
+  {
+   "of": "Huawei Cloud CodeArts Repo",
+   "outcome": "left: alias of 'Huawei Cloud CodeArts Repo', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Same Huawei service, shorter name."
+  }
+ ],
+ "IBM Bluemix DevOps Services": [
+  {
+   "first_why": "Historical IBM DevOps git hosting; naming uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "IBM DevOps Services (JazzHub) hosted git repositories"
+  }
+ ],
+ "IBM Cloud Git Repos and Issue Tracking": [
+  {
+   "first_why": "IBM Cloud service name; uncertain whether it is a distinct answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "IBM Cloud's GitLab-based git hosting service"
+  }
+ ],
+ "JiHu GitLab": [
+  {
+   "of": "JihuLab",
+   "outcome": "left: alias of 'JihuLab', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "JiHu GitLab is the same China-hosted GitLab service."
+  }
+ ],
+ "JihuLab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "GitLab-based hosted forge in China."
+  }
+ ],
+ "Joinup": [
+  {
+   "first_why": "EU collaboration platform; git hosting role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "EU forge platform; git hosting unconfirmed"
+  }
+ ],
  "KDE Invent": [
   {
    "outcome": "accepted",
@@ -66,6 +330,36 @@
    "verdict": "accept",
    "when": "2026-12-22 05:28 UTC",
    "why": "KDE Invent is KDE's GitLab instance hosting git repositories."
+  }
+ ],
+ "Mango": [
+  {
+   "first_why": "Mango software; git hosting role unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Lookup is the fruit; no known Mango git host"
+  }
+ ],
+ "Microsoft": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Company name, not a hosting service."
+  }
+ ],
+ "Microsoft Visual Studio": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "IDE/product name, not a hosting service."
   }
  ],
  "Mozdev.org": [
@@ -88,6 +382,47 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:28 UTC",
    "why": "Real defunct project host, but unclear whether it ever offered git."
+  },
+  {
+   "first_why": "Mozilla-project host; unclear whether it serves git.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Defunct Mozilla project host; I recall Git alongside CVS, not certain"
+  }
+ ],
+ "Mozilla": [
+  {
+   "first_why": "Mozilla hosts Mercurial mainly; git role (mozilla-central mirrors, GitHub) unclear as a host.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "An organisation, not a git hosting service"
+  }
+ ],
+ "OCI DevOps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Oracle Cloud DevOps includes hosted git repositories."
+  }
+ ],
+ "OCI DevOps Code Repositories": [
+  {
+   "of": "OCI DevOps",
+   "outcome": "left: alias of 'OCI DevOps', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Code repositories are a part of OCI DevOps."
   }
  ],
  "OpenDev": [
@@ -100,6 +435,91 @@
    "verdict": "accept",
    "when": "2026-12-22 05:28 UTC",
    "why": "opendev.org hosts git repositories (Gitea plus Gerrit) for OpenStack and others, like Codeberg"
+  }
+ ],
+ "Oracle Visual Builder Studio": [
+  {
+   "first_why": "Oracle developer service with git hosting; product-level fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Oracle developer service that hosts git repositories"
+  }
+ ],
+ "Ourproject.org": [
+  {
+   "first_why": "Ourproject.org is a forge, but git support is unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "FusionForge-based forge; I believe it offers Git hosting"
+  }
+ ],
+ "Perforce": [
+  {
+   "first_why": "Perforce Helix offers git hosting (Helix4Git), but it is primarily a different VCS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Perforce Helix (Helix4Git, TeamHub) serves git repositories"
+  }
+ ],
+ "Perforce Software": [
+  {
+   "of": "Perforce",
+   "outcome": "left: alias of 'Perforce', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Company name for the same product as Perforce."
+  }
+ ],
+ "Planio": [
+  {
+   "first_why": "Hosted Redmine with git repositories; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Hosted Redmine service with built-in git repository hosting"
+  }
+ ],
+ "Plastic SCM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Plastic SCM is a separate VCS, not a git host."
+  }
+ ],
+ "QVCS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "QVCS is a proprietary non-git version control system."
+  }
+ ],
+ "QVCS Enterprise": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "QVCS Enterprise is a non-git version control system."
   }
  ],
  "SEUL": [
@@ -122,6 +542,47 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:28 UTC",
    "why": "Linux group project host, mainly CVS; no git role confirmed."
+  },
+  {
+   "first_why": "Linux community hosting site; git role unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Real Linux hosting site; cannot confirm it ever served git"
+  }
+ ],
+ "SEUL.org": [
+  {
+   "first_why": "SEUL.org is a Linux education hosting site; git hosting unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SEUL",
+   "outcome": "left: alias of 'SEUL', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Domain form of SEUL"
+  }
+ ],
+ "Savane": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Savane is forge software (Savannah's base) that supports git hosting."
+  }
+ ],
+ "SourceCraft": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Yandex's git hosting platform."
   }
  ],
  "Sourceware": [
@@ -133,6 +594,24 @@
    "why": "Sourceware hosts git repositories for GNU toolchain projects; a real community forge."
   }
  ],
+ "Tangled": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Real git hosting forge on AT Protocol."
+  }
+ ],
+ "The Librarian": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "The Librarian is a legacy VCS for VMS, not git hosting."
+  }
+ ],
  "Upsource": [
   {
    "outcome": "rejected",
@@ -140,6 +619,27 @@
    "verdict": "reject",
    "when": "2026-12-18 02:13 UTC",
    "why": "JetBrains code review/browsing tool; it did not host repositories itself."
+  }
+ ],
+ "Vervis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Federated forge software hosting git repositories."
+  }
+ ],
+ "git-ssb": [
+  {
+   "first_why": "Git hosting over Scuttlebutt; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Decentralised git hosting over Scuttlebutt, with a web UI"
   }
  ],
  "gitweb.freedesktop.org": [
@@ -152,6 +652,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:13 UTC",
    "why": "Hostname of a gitweb viewer instance, not a named hosting service."
+  }
+ ],
+ "tildegit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Community Gitea-based hosting service."
   }
  ]
 }

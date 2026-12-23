@@ -1,4 +1,13 @@
 {
+ "9term": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "9term is a real Plan 9-style terminal emulator for X11."
+  }
+ ],
  "AgentBox": [
   {
    "first_why": "Unknown name; possibly an AI agent terminal app; cannot confirm.",
@@ -19,6 +28,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:03 UTC",
    "why": "Unknown name; no source confirms it is a terminal emulator"
+  },
+  {
+   "first_why": "Unknown name; possibly an AI agent terminal app; cannot confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Unknown name; no source confirms it is a terminal emulator"
   }
  ],
  "AlphaCom": [
@@ -30,6 +49,66 @@
    "why": "AlphaCom is a terminal emulator program per Wikipedia."
   }
  ],
+ "Android Terminal Emulator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Android Terminal Emulator is a real, well-known terminal emulator app."
+  }
+ ],
+ "Attachmate EXTRA!": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Attachmate EXTRA! is a real Windows terminal emulator for mainframes."
+  }
+ ],
+ "Attachmate Reflection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Attachmate Reflection is a real terminal emulator suite."
+  }
+ ],
+ "Bitvise SSH Client": [
+  {
+   "first_why": "SSH client with terminal; not primarily named as an emulator.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Windows SSH client with built-in xterm/vt100 terminal emulation, like PuTTY."
+  }
+ ],
+ "BlueZone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "BlueZone is a real mainframe terminal emulator."
+  }
+ ],
+ "Butterfly": [
+  {
+   "first_why": "Butterfly (Python web terminal, term.js-like) is obscure; namesake ambiguity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Butterfly is a real Python web-based terminal emulator (tornado, xterm-compatible)."
+  }
+ ],
  "CBterm": [
   {
    "outcome": "accepted",
@@ -39,6 +118,15 @@
    "why": "CBterm is a terminal emulator for Commodore BBS hosts per Wikipedia."
   }
  ],
+ "CBterm/C64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "CBterm/C64 is listed on Wikipedia's terminal emulators list."
+  }
+ ],
  "Cathode": [
   {
    "outcome": "accepted",
@@ -46,6 +134,27 @@
    "verdict": "accept",
    "when": "2026-12-22 06:03 UTC",
    "why": "Cathode is a real macOS retro terminal emulator app"
+  }
+ ],
+ "Commo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Commo is in Wikipedia's Terminal emulators category."
+  }
+ ],
+ "ConnectBot": [
+  {
+   "first_why": "ConnectBot is an Android SSH client with terminal; borderline like PuTTY.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Android SSH client that renders an emulated terminal, analogous to PuTTY."
   }
  ],
  "Conterm": [
@@ -68,6 +177,37 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:03 UTC",
    "why": "Unknown name; no source confirms it is a terminal emulator"
+  },
+  {
+   "first_why": "Unknown; cannot confirm it is a terminal emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Unknown name; no source confirms it is a terminal emulator"
+  }
+ ],
+ "CoolTerm": [
+  {
+   "first_why": "CoolTerm is a serial terminal program; serial, not pty emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Serial-port data monitor, not a pty terminal emulator."
+  }
+ ],
+ "DECterm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "DECterm is DEC's VT-emulating terminal window for CDE/DECwindows."
   }
  ],
  "DomTerm": [
@@ -77,6 +217,54 @@
    "verdict": "accept",
    "when": "2026-12-22 06:03 UTC",
    "why": "DomTerm is a real web-based terminal emulator"
+  }
+ ],
+ "GNUstep Terminal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "GNUstep Terminal is a real terminal emulator application."
+  }
+ ],
+ "Gate One": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Gate One is a real web-based terminal emulator."
+  }
+ ],
+ "HostExplorer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "HostExplorer is a real Windows terminal emulator."
+  }
+ ],
+ "JediTerm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "JediTerm is a real Java terminal emulator library used by JetBrains."
+  }
+ ],
+ "JuiceSSH": [
+  {
+   "first_why": "JuiceSSH is an Android SSH client with terminal; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Android SSH client with its own terminal emulator, PuTTY-like."
   }
  ],
  "Kaku": [
@@ -100,6 +288,33 @@
    "why": "Kuake is a real KDE/Qt drop-down terminal emulator"
   }
  ],
+ "LilyTerm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "LilyTerm is a real libvte-based terminal emulator."
+  }
+ ],
+ "MacWise": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "MacWise is a real terminal emulator for Mac, in Wikipedia's category."
+  }
+ ],
+ "Mocha TN3270": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Mocha TN3270 is a real 3270 terminal emulator."
+  }
+ ],
  "Moro": [
   {
    "first_why": "Moro unclear; possibly a web terminal; unverified.",
@@ -110,6 +325,24 @@
    "verdict": "reject",
    "when": "2026-12-18 02:55 UTC",
    "why": "Moro is a command-line work-hours time tracker, not an emulator"
+  }
+ ],
+ "NCSA Telnet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "NCSA Telnet is a historical terminal emulator program, listed in Wikipedia's category."
+  }
+ ],
+ "NComm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "NComm is listed in Wikipedia's terminal emulators category."
   }
  ],
  "Odytty": [
@@ -131,6 +364,16 @@
    "run": "precision check 4/4",
    "verdict": "unsure",
    "when": "2026-12-22 06:03 UTC",
+   "why": "Unknown project; no source confirms it is a terminal emulator"
+  },
+  {
+   "first_why": "Odytty unknown; cannot confirm it is an emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:59 UTC",
    "why": "Unknown project; no source confirms it is a terminal emulator"
   }
  ],
@@ -154,6 +397,102 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:03 UTC",
    "why": "Server-management app; unclear whether it is a terminal emulator"
+  },
+  {
+   "first_why": "OnePilot is an iOS app for managing servers/agents; not clearly an emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Server-management app; unclear whether it is a terminal emulator"
+  }
+ ],
+ "ProComm": [
+  {
+   "of": "ProComm Plus",
+   "outcome": "left: alias of 'ProComm Plus', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "ProComm and ProComm Plus are the same product line."
+  }
+ ],
+ "ProComm Plus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "ProComm Plus is a real, classic terminal emulator program."
+  }
+ ],
+ "QModem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Qmodem is a Wikipedia-listed terminal emulator."
+  }
+ ],
+ "QModem Pro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Qmodem Pro is a DOS/Windows terminal emulator and communications program listed on Wikipedia."
+  }
+ ],
+ "QWS3270": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "QWS3270 is a real 3270 terminal emulator."
+  }
+ ],
+ "RealTerm": [
+  {
+   "first_why": "RealTerm is a serial terminal; emulation scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Serial/binary data capture tool, not a pty terminal emulator."
+  }
+ ],
+ "Reflection": [
+  {
+   "of": "Attachmate Reflection",
+   "outcome": "left: alias of 'Attachmate Reflection', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Reflection is the short name of Attachmate Reflection."
+  }
+ ],
+ "Seyon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Seyon is a real X11 terminal emulator and telecom program."
+  }
+ ],
+ "SmarTTY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "SmarTTY is a real SSH terminal client for Windows."
   }
  ],
  "SwiftTerm": [
@@ -163,6 +502,103 @@
    "verdict": "accept",
    "when": "2026-12-22 06:03 UTC",
    "why": "SwiftTerm is a real Swift terminal emulator library and app"
+  }
+ ],
+ "Telemate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Telemate is a real DOS/Windows terminal emulator."
+  }
+ ],
+ "Telix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Telix is a Wikipedia-listed terminal emulator."
+  }
+ ],
+ "Terminal Emulator for Android": [
+  {
+   "of": "Android Terminal Emulator",
+   "outcome": "left: alias of 'Android Terminal Emulator', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Same app as Android Terminal Emulator."
+  }
+ ],
+ "WindTerm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "WindTerm is a real cross-platform terminal emulator."
+  }
+ ],
+ "aixterm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "aixterm is IBM AIX's xterm variant terminal emulator."
+  }
+ ],
+ "cmdtool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "cmdtool is SunView's terminal emulator window."
+  }
+ ],
+ "dterm": [
+  {
+   "first_why": "dterm is a serial terminal program; unclear if it counts as an emulator in a window.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Command-line serial program run inside a terminal, not an emulator."
+  }
+ ],
+ "dtterm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "dtterm is the CDE terminal emulator."
+  }
+ ],
+ "fshell": [
+  {
+   "first_why": "fshell name suggests a shell; Wikipedia lists it, but it may be a Symbian shell.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Symbian command shell; shells are out of scope."
+  }
+ ],
+ "hpterm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "hpterm is HP-UX's terminal emulator for X11."
   }
  ],
  "https://apps.kde.org/kwi/": [
@@ -266,6 +702,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:03 UTC",
    "why": "Unknown project; no source confirms it is a terminal emulator"
+  },
+  {
+   "first_why": "Vanitty is a terminal-related project, but its nature is unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Unknown project; no source confirms it is a terminal emulator"
   }
  ],
  "https://wess.io/sinclair/": [
@@ -287,6 +733,16 @@
    "run": "precision check 4/4",
    "verdict": "unsure",
    "when": "2026-12-22 06:03 UTC",
+   "why": "Unknown project; no source confirms it is a terminal emulator"
+  },
+  {
+   "first_why": "Sinclair is a terminal-like project by wess; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:59 UTC",
    "why": "Unknown project; no source confirms it is a terminal emulator"
   }
  ],
@@ -338,6 +794,57 @@
    "verdict": "accept",
    "when": "2026-12-18 02:55 UTC",
    "why": "iOS app that provides a terminal emulator (hterm-based) to a local Linux shell"
+  }
+ ],
+ "moserial": [
+  {
+   "first_why": "moserial is a GNOME serial terminal; emulation scope borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "GNOME serial-port monitor, no pty terminal emulation."
+  }
+ ],
+ "pterm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "pterm is PuTTY's standalone X terminal emulator."
+  }
+ ],
+ "term.js": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "term.js is a real JavaScript terminal emulator library."
+  }
+ ],
+ "tinyserial": [
+  {
+   "first_why": "tinyserial is a minimal serial terminal; unclear whether it emulates a terminal.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "Minimal command-line serial program, not a terminal emulator."
+  }
+ ],
+ "winterm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:59 UTC",
+   "why": "winterm is IRIX's terminal emulator (xwsh)."
   }
  ],
  "xavionsfcronq": [

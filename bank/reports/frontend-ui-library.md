@@ -82,47 +82,6 @@ Bit Flip:
 
 20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
 
-## Pipeline report
-
-Generated 2026-11-28 20:16 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-Needs a human look:
-- scripts/bank/plans/frontend-ui-library.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-- Bit Flip / Works on my machine PINNED BY AN LLM (ChocolateChip-JS; Alpine.js, Backbone.Marionette, Atlaskit): the owner vets them
-- scripts/bank/obvious-draft/frontend-ui-library.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
-
-### Gates
-
-| gate | result | detail |
-|---|---|---|
-| filter kept | PASS | pass A kept 22, pass B kept 15 of 1001 harvested lines |
-| obvious coverage | PASS | 9/9 obvious answers accepted |
-| head recall | PASS | 60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/frontend-ui-library-probe.md) |
-| duplicates | PASS | 0 likely duplicate pairs |
-| link coverage | WARN | 23/78 answers have a verified link (29%); prompt link no |
-| precision | PASS | 20/20 sampled answers are members (100%), 18/20 with acceptable tier |
-| answer count | PASS | 78 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
-
-### Tiers
-
-| tier | answers | unconfirmed (auto) |
-|---|---|---|
-| Off-by-one | 4 | 4 |
-| Works on my machine | 3 | 0 |
-| Null pointer exception | 13 | 13 |
-| Memory leak | 12 | 12 |
-| Race condition | 21 | 21 |
-| Heisenbug | 24 | 24 |
-| Bit Flip | 1 | 0 |
-
-Inbox (never accepted in play): 0.
-
-### Bit Flip / Works on my machine shortlists
-
-Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
-
-```
 ## frontend-ui-library
 _Name a front-end UI library_
 
@@ -201,3 +160,84 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/frontend-ui-library.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 03:42 UTC (Sonnet; its 54 unsure to Opus, which answered 33; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (127): Ant Design Vue, Base Web, BootstrapVue, Buefy, Clarity, Datastar, Element UI, Evergreen, Fresh, GOV.UK Frontend, Grommet, Headless UI, NG-ZORRO, Naive UI, PatternFly, Polaris, PrimeNG, PrimeVue, Primer, React Spectrum, Rico, Skeleton, SolidStart, Stitches, Turbo, USWDS, Unpoly, VanJS, Vant, hyperscript, petite-vue, AWS Cloudscape Design System, Alpine AJAX, Amplify UI, Artsy Palette, Astro UXDS, Atlassian Design System, AutoGuru Overdrive, Backpack, Basis Design System, Bento DS, Bold, Bolt Design System, Braid Design System, Buildit Gravity, BuzzFeed Solid, Arco Design, Mineral UI, Cedar, Fleet, Kumo, Co-op Experience Library, Coinbase Design System, Forma 36, DHIS2 UI, Decentraland UI, Duet Design System, Fluid Design System, Elastic UI Framework, Flowbite, Système de design de l'État (DSFR), GOV.UK Design System, Grafana UI, Gympass Yoga, HashiCorp Helios, Heroku Purple3, Hotwire, Bootstrap Italia, Ring UI, Just Eat Takeaway.com PIE Design System, Kaizen, KoliBri, Kontur, Korea Design System, MUI Base UI, Marvel Styleguide, LeafyGreen UI, Morningstar Design System, NASA Web Design System, NVIDIA Elements Design System, NationBuilder Radius, Nomini, Nordhealth, Okta Odyssey Design System, Ontario Design System, Oracle Redwood, Pharos, Pinterest Gestalt, Pluralsight Design System, Porsche Design System, Priceline Design System, Pusher Chameleon, Rambler, Ray by WeWork, Reshaped, SAP Fundamental, UI5 Web Components, Sage, Salesforce Lightning Design System, Scania Digital Design System, Seeds, Semi Design, Semrush Intergalactic Design System, Shopify Polaris, Siemens iX, Singapore Government Design System, Stacks, Strapi Design System, Telefónica Mística, TDesign, Twilio Paste, TwinSpark, U.S. CMS.gov Design System, Vanilla Framework, Untitled UI, VTEX Styleguide, Vue Design System, Welcome UI, West Midlands Network Design System, Wix Style React, Workday Canvas Kit, Zendesk Garden, eBay Skin, fixi.js, htmz, intercooler.js, µJS.
+- Folded into an existing answer as an alias (1): Material Design -> Material UI.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/frontend-ui-library.md: 2.
+- Left for you in the Inbox: 29 (26 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+## Pipeline report
+
+Generated 2026-12-23 03:44 UTC by scripts/bank/pipeline.py (stages built by pipeline none). Status stays `approved`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage aliases failed: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion-wt-opus56/scripts/bank/alias-pass.py frontend-ui-library` exited 1: frontend-ui-library: FAILED: haiku failed after 2 attempts: ValueError: alias keys not entry names exactly as listed: ['UI5 Web Components', 'Vanilla Framework']**
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| link coverage | WARN | 26/137 answers have an article (0 found now) (19%); score.py looks up the rest itself |
+| answer count | PASS | 264 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | web-framework: 40/264 (15%) already score there, e.g. react, vue, bootstrap, angularjs, backbone; css-framework: 27/264 (10%) already score there, e.g. tailwind css, bootstrap, foundation, bulma, carbon |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
+| source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 5 | 5 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 22 | 22 |
+| Memory leak | 75 | 75 |
+| Race condition | 69 | 69 |
+| Heisenbug | 91 | 91 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 29.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## frontend-ui-library
+_Name a front-end UI library_
+
+Works on my machine:
+- [ ] Alpine.js
+- [ ] Backbone.Marionette
+- [ ] AngularStrap
+- [ ] Atlaskit
+- [ ] other: 
+
+Bit Flip:
+- [ ] ChocolateChip-JS
+- [ ] CHUI
+- [ ] App Framework
+- [ ] Backbone.LayoutManager
+- [ ] Backgrid
+- [ ] AngularStrap
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | pending |  |
+| harvest | pending |  |
+| filter | pending |  |
+| compare | pending |  |
+| escalate | pending |  |
+| merge | pending |  |
+| aliases | failed | 107 |
+| recall | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |

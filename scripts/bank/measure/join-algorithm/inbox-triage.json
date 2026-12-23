@@ -1,4 +1,61 @@
 {
+ "ASOF join": [
+  {
+   "first_why": "As-of join is more a semantics; DuckDB has a specific algorithm.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Join semantics and SQL keyword (ASOF JOIN), not an algorithm; DuckDB operator is plan-node"
+  }
+ ],
+ "AdaptJoin": [
+  {
+   "outcome": "left: the precision guard flagged it (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named set similarity join algorithm."
+  }
+ ],
+ "AllPairs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named similarity join algorithm (Bayardo et al.)."
+  }
+ ],
+ "BiGJoin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Worst-case-optimal distributed join (BigJoin, Ammar et al.)."
+  }
+ ],
+ "Cached Leapfrog Triejoin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named variant of Leapfrog Triejoin with caching."
+  }
+ ],
+ "CellJoin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named stream join on the Cell processor."
+  }
+ ],
  "Colocated join": [
   {
    "first_why": "Colocated join is a real distributed join strategy, but generic placement-based; no source, owner decides.",
@@ -21,6 +78,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "CHT join (Barber et al. 2014), benchmarked as CHTJ by Schuh et al."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "CHT join, named main-memory hash join variant."
   }
  ],
  "Cyclo-Join": [
@@ -30,6 +94,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "Cyclo-join: Frey et al., cyclic data-flow distributed join."
+  }
+ ],
+ "DINER (Double Index Nested-Loop Reactive join)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:07 UTC",
+   "why": ""
+  }
+ ],
+ "Disjoint Interval Partitioning (DIP) join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named interval join algorithm (Cafagna and Böhlen)."
   }
  ],
  "Early hash join": [
@@ -42,6 +124,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "Early Hash Join, Lawrence, VLDB 2005: a named algorithm."
+  }
+ ],
+ "Ed-Join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named edit-distance similarity join algorithm."
+  }
+ ],
+ "Endpoint-Based Interval Join (EBI)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named interval join (Bouros and Mamoulis)."
   }
  ],
  "Flow-Join": [
@@ -63,6 +163,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "Forward scan (FS) interval join algorithm by Bouros and Mamoulis."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Forward scan interval join (Bouros and Mamoulis)."
   }
  ],
  "Handshake join": [
@@ -83,6 +190,90 @@
    "why": "Hash teams: Graefe et al. multi-input hash operator technique (VLDB 1998)."
   }
  ],
+ "Hash trie join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Hash trie join (Umbra), named worst-case-optimal-style join."
+  }
+ ],
+ "Invisible join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Invisible join is a named C-Store column-store join (Abadi et al.)"
+  }
+ ],
+ "Jive join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named join algorithm using join indices (Li and Ross)."
+  }
+ ],
+ "Lazy Endpoint-Based Interval Join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named lazy EBI interval join variant."
+  }
+ ],
+ "Lookup join": [
+  {
+   "first_why": "Generic method name; may only be a plan-node or engine label.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named streaming enrichment join method in Flink docs, alongside interval and temporal joins"
+  }
+ ],
+ "MESHJOIN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named stream-relation join (Polyzotis et al.)."
+  }
+ ],
+ "MPJoin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named streaming similarity join algorithm."
+  }
+ ],
+ "MPMGJN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named XML containment join (Zhang et al.)."
+  }
+ ],
+ "Minesweeper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Minesweeper beyond-worst-case join algorithm (Ngo et al.)."
+  }
+ ],
  "Overlap interval partition join": [
   {
    "outcome": "accepted",
@@ -90,6 +281,45 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "Overlap interval partition join: Dignös et al. interval join (OIP)."
+  }
+ ],
+ "PANDA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "PANDA, submodular-width join algorithm (Abo Khamis et al.)."
+  }
+ ],
+ "PPJoin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named set similarity join algorithm (Xiao et al.)."
+  }
+ ],
+ "PPJoin+": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Separately named variant of PPJoin with suffix filtering."
+  }
+ ],
+ "PRPD": [
+  {
+   "first_why": "Real skew-handling join in Teradata, but obscure and unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Teradata's Partial Redistribution Partial Duplication, a named skew-handling join method"
   }
  ],
  "Parallel hash join": [
@@ -112,6 +342,31 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "Named variant with a shared hash table, documented in PostgreSQL 11+ and papers"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named parallel variant (PostgreSQL Parallel Hash Join)."
+  }
+ ],
+ "PartEnum": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named set similarity join signature scheme."
+  }
+ ],
+ "Partial merge join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named ClickHouse merge join variant."
   }
  ],
  "Partitioned hash join": [
@@ -126,6 +381,51 @@
    "why": "Generic class covering Grace and radix joins; scope excludes it."
   }
  ],
+ "Pass-Join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named edit-distance similarity join algorithm."
+  }
+ ],
+ "PathStack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named XML path join (Bruno et al.)."
+  }
+ ],
+ "Plane-sweep join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Plane-sweep join is a named spatial join algorithm"
+  }
+ ],
+ "Quickjoin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named metric-space similarity join algorithm."
+  }
+ ],
+ "R-tree join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named spatial join by synchronized R-tree traversal."
+  }
+ ],
  "Rank join": [
   {
    "outcome": "accepted",
@@ -133,6 +433,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "Rank join: Ilyas et al. top-k join algorithm."
+  }
+ ],
+ "Rate-based progressive join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named progressive join (Tao et al.)."
+  }
+ ],
+ "Scalable Sweeping-Based Spatial Join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named spatial join algorithm (Arge et al.)."
+  }
+ ],
+ "ScaleJoin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named scalable stream join algorithm."
+  }
+ ],
+ "Seeded tree join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named spatial join algorithm (Lo and Ravishankar)."
   }
  ],
  "Simple nested-loop join": [
@@ -143,6 +479,36 @@
    "verdict": "alias",
    "when": "2026-12-22 05:36 UTC",
    "why": "Simple nested-loop is the basic nested-loop join."
+  }
+ ],
+ "Size Separation Spatial Join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "S3J is a real spatial join (Koudas and Sevcik)"
+  }
+ ],
+ "Slam join": [
+  {
+   "first_why": "Not confident this is a distinct, established named join.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Unknown name with no source; cannot confirm it exists"
+  }
+ ],
+ "Slot index spatial join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named spatial join algorithm (Kitsuregawa et al.)."
   }
  ],
  "SplitJoin": [
@@ -163,6 +529,15 @@
    "why": "Stack-Tree join: Al-Khalifa et al. structural join for XML."
   }
  ],
+ "Stack-Tree-Anc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named XML structural join (Al-Khalifa et al.)."
+  }
+ ],
  "Staircase join": [
   {
    "outcome": "left: the precision guard flagged it (Staircase join (Grust et al.) is an XPath axis evaluation operator for XML trees, not a relational join. Out of scope.)",
@@ -170,6 +545,109 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "Staircase join: Grust et al. XPath join for XML."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Staircase join for XPath (Grust et al.)."
+  }
+ ],
+ "Star join": [
+  {
+   "first_why": "Star join/star transformation is a query optimization technique; fit uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Schema query pattern or optimizer transformation, not a join algorithm"
+  }
+ ],
+ "Structural join": [
+  {
+   "first_why": "Family name for XML joins, possibly too generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "XML containment join kind, not a relational join algorithm"
+  }
+ ],
+ "TJFast": [
+  {
+   "first_why": "TJFast is an XML twig join algorithm; relational scope doubtful",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "XML twig pattern matching algorithm, not a relational join"
+  }
+ ],
+ "TOUCH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "TOUCH is a real in-memory spatial join algorithm (Nobari et al., SIGMOD 2013)"
+  }
+ ],
+ "Tetris": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Tetris join is a real worst-case-optimal join (Tetris, Abo Khamis et al.)"
+  }
+ ],
+ "Timeline join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Timeline join is a real temporal join using Timeline Index (Kaufmann et al.)"
+  }
+ ],
+ "TreeTracker join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "TreeTracker Join is a real acyclic join algorithm (Zhou et al.)"
+  }
+ ],
+ "Trie-Join": [
+  {
+   "first_why": "Trie-Join is a string similarity join algorithm; fit uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Named string similarity join algorithm (Wang, Li, Feng 2010)"
+  }
+ ],
+ "Twig2Stack": [
+  {
+   "first_why": "Twig2Stack is an XML twig pattern matching algorithm, not clearly relational join",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "XML twig pattern matching algorithm, not a relational join"
   }
  ],
  "TwigStack": [
@@ -179,6 +657,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "TwigStack: Bruno et al. holistic twig join for XML."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Holistic twig join algorithm for XML (Bruno et al.)."
   }
  ],
  "Worst-case optimal join": [
@@ -191,6 +676,51 @@
    "verdict": "reject",
    "when": "2026-12-18 01:30 UTC",
    "why": "Names a class of algorithms, like the Hash family, not one algorithm"
+  }
+ ],
+ "diag-join": [
+  {
+   "first_why": "diag-join is a real Pig/DB-oriented merge variant? Not verifiable",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Diag-Join, Helmer, Westmann and Moerkotte, VLDB 1998 join algorithm"
+  }
+ ],
+ "exclusion merge join": [
+  {
+   "first_why": "Exclusion merge join appears in Oracle/DB internals; uncertain naming",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Teradata join method for NOT IN, a named merge join variant"
+  }
+ ],
+ "hybrid join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "DB2 hybrid join is a named join method using RID list prefetch"
+  }
+ ],
+ "merge-sparse join": [
+  {
+   "first_why": "Merge-sparse join is unverified; source line is empty",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AdaptJoin (No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.); Lookup join (Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:07 UTC",
+   "why": "Unknown name with no source; cannot confirm it exists"
   }
  ]
 }

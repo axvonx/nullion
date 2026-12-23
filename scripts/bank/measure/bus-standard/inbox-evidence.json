@@ -1,4 +1,12 @@
 {
+ "1 MHz bus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BBC Micro 1 MHz bus, One megahertz bus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AC'97": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
@@ -25,6 +33,14 @@
    "text": "ACCESS.bus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ACSI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Atari Computer System Interface",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ADAT Lightpipe": [
@@ -71,6 +87,46 @@
    "text": "AGP 8× 64-bit",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AHB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "text": "Advanced High-performance Bus Lite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AMBA ACE-Lite": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "text": "AXI Coherency Extensions Lite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AMBA AXI4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "text": "Advanced Extensible Interface 4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AMBA AXI5": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "text": "AXI5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AMBA Low Power Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "text": "AMBA Low Power Interfaces",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AMD Horus": [
@@ -179,6 +235,18 @@
    "text": "Ultra DMA ATA 66",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Hard_disk_drive_interface",
+   "text": "EIDE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Hard_disk_drive_interface",
+   "text": "UDMA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ATA over Ethernet": [
@@ -197,6 +265,20 @@
    "when": "2026-12-07"
   }
  ],
+ "AXI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "text": "Advanced Extensible Interface 4 Lite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "text": "Advanced Extensible Interface 4 Stream",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "AXIe": [
   {
    "source": "https://en.wikipedia.org/wiki/AXIe",
@@ -213,12 +295,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Acorn Tube": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Tube",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Advanced Communications Riser (ACR)": [
   {
    "source": "https://en.wikipedia.org/wiki/Advanced_Communications_Riser",
    "text": "PC motherboard expansion slot format",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Advanced Interface Bus": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/UCIe",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called AIB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Advanced Mezzanine Card (AMC)": [
@@ -229,12 +333,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Advanced System Bus (ASB)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "text": "Advanced System Bus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Advanced Telecommunications Computing Architecture (ATCA)": [
   {
    "source": "https://en.wikipedia.org/wiki/Advanced_Telecommunications_Computing_Architecture",
    "text": "Advanced Telecommunications Computing Architecture",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Advanced Trace Bus (ATB)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "text": "Advanced Trace Bus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Analog Expansion Bus": [
@@ -251,6 +371,22 @@
    "text": "Expansion data interface in Apple Macintosh computers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Apple II bus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple II expansion slot, Apple II slot bus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Apple II peripheral slot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Apple II bus, Apple II slot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "AppleBus": [
@@ -311,6 +447,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Avalon": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Avalon Memory-Mapped Interface, Avalon bus, Avalon-MM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "text": "Avalon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BBC 1 MHz bus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 1MHz bus, One Megahertz Bus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BiSS interface": [
   {
    "source": "https://en.wikipedia.org/wiki/BiSS_interface",
@@ -325,41 +489,31 @@
    "under": "a simulated player's guess, called a bank gap: Bluetooth is a standard peripheral interface for keyboards, mice and audio, and the Accepts line says 'peripheral interface'. The bank already takes HDMI, Lightning and CEC, and Linux drivers/ has a Bluetooth tree, so its absence looks like a gap.",
    "via": "gap-finds.py vet",
    "when": "2026-12-22"
-  }
- ],
- "Bluetooth 1.1": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "Bluetooth 1.1",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Bluetooth 2.0+EDR": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "Bluetooth 2.0+EDR",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Bluetooth 3.0": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "Bluetooth 3.0",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Bluetooth 4.0": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "Bluetooth 4.0",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Bluetooth 5.0": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "Bluetooth 5.0",
@@ -393,6 +547,20 @@
    "text": "Bus and Tag",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "C-bus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NEC C-bus, PC-98 C-bus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_automation_protocols",
+   "text": "C-Bus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CAMAC": [
@@ -437,6 +605,14 @@
    "text": "CC-Link Open Automation Networks",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "CCIX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cache Coherent Interconnect for Accelerators",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CE-ATA": [
@@ -549,6 +725,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Coherent Hub Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "text": "Coherent Hub Interface",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Commercial Standard Digital Bus": [
   {
    "source": "https://en.wikipedia.org/wiki/Commercial_Standard_Digital_Bus",
@@ -575,6 +759,14 @@
    "text": "Commodore bus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Commodore user port": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called user port",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Communications and Networking Riser (CNR)": [
@@ -837,6 +1029,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Distributed Translation Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "text": "Distributed Translation Interface",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DockPort": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -859,6 +1059,14 @@
    "text": "2-wire serial data and power interface",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ECB bus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Euro Card Bus, Kontron ECB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "EIA-530": [
@@ -1041,6 +1249,20 @@
    "when": "2026-12-06"
   }
  ],
+ "FICON": [
+  {
+   "source": "wiki:FICON",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fibre Connection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FMC": [
   {
    "source": "https://en.wikipedia.org/wiki/FPGA_Mezzanine_Card",
@@ -1111,6 +1333,12 @@
    "text": "Fibre Channel 8GFC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Hard_disk_drive_interface",
+   "text": "Fibre Channel Arbitrated Loop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Fibre Channel over Ethernet": [
@@ -1119,6 +1347,14 @@
    "text": "Fibre Channel over Ethernet",
    "via": "authority-finds.py (bus-standard.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "FireWire": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_automation_protocols",
+   "text": "IDB-1394",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Fireplane": [
@@ -1233,12 +1469,48 @@
    "when": "2026-12-06"
   }
  ],
+ "Game port": [
+  {
+   "source": "wiki:Game port",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gameport, Joystick port",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Hard_disk_drive_interface",
+   "text": "Game port",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gen-Z": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Gen-Z interconnect, GenZ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "General-Purpose Serial Interface": [
   {
    "source": "https://en.wikipedia.org/wiki/General-Purpose_Serial_Interface",
    "text": "7 wire communications interface, used as an interface between Ethernet MAC and PHY blocks",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Generic Flash Bus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "text": "Generic Flash Bus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "GeoPort": [
@@ -1525,6 +1797,14 @@
    "text": "Communication protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "IPBus by IDT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "text": "IPBus by IDT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "IPI": [
@@ -1935,6 +2215,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MSX cartridge slot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MSX bus, MSX slot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MVIP": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -2127,6 +2415,48 @@
    "text": "Slot-in computer standard",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Olivetti OPE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hard_disk_drive_interface",
+   "text": "Olivetti OPE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Omnibus": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PDP-8 Omnibus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Open Core Protocol": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OCP, OCP-IP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "text": "Open Core Protocol",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PC/104": [
@@ -2415,6 +2745,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Parallel Bus Interface": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Atari PBI, PBI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Parallel SCSI": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -2473,6 +2811,14 @@
    "text": "PDS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Processor Local Bus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PLB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "RDRAM": [
@@ -2655,6 +3001,38 @@
    "when": "2026-12-06"
   }
  ],
+ "SASI": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Hard_disk_drive_interface",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:SASI (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Shugart Associates System Interface",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Hard_disk_drive_interface",
+   "text": "SASI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SATA": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
@@ -2739,6 +3117,18 @@
    "text": "Ultra-320 SCSI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Hard_disk_drive_interface",
+   "text": "high-voltage differential",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Hard_disk_drive_interface",
+   "text": "low-voltage differential",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SCSI Parallel Interface": [
@@ -2895,6 +3285,12 @@
    "text": "ST-506",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Hard_disk_drive_interface",
+   "text": "ST-412",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ST-506/ST-412": [
@@ -2981,6 +3377,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Sequel": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hard_disk_drive_interface",
+   "text": "Sequel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Serial FPDP": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -3011,6 +3415,14 @@
    "text": "Switched fabric communications link",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Shugart bus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SA-400 interface, Shugart interface",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Simple Bus Architecture": [
@@ -3055,6 +3467,14 @@
    "text": "Expansion port for personal digital assistants",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Standard Disk Interconnect": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hard_disk_drive_interface",
+   "text": "Standard Disk Interconnect",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SuperMHL": [
@@ -3151,12 +3571,34 @@
    "when": "2026-12-06"
   }
  ],
+ "TileLink": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Train Communication Network": [
   {
    "source": "https://en.wikipedia.org/wiki/Train_communication_network",
    "text": "A hierarchical combination of two fieldbus for data transmission within trains",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Tube": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Acorn Tube, BBC Micro Tube, Tube interface",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "U.2": [
@@ -3461,6 +3903,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Wangco": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hard_disk_drive_interface",
+   "text": "Wangco",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Wiegand": [
   {
    "source": "https://en.wikipedia.org/wiki/Wiegand_interface",
@@ -3503,6 +3953,14 @@
    "text": "XIO",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "XMI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Extended Memory Interconnect",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Zoomed Video port": [
@@ -3596,6 +4054,20 @@
    "under": "freebsd/freebsd-src/sys/dev (dir names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "mSATA": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Hard_disk_drive_interface",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mini-SATA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "xHCI": [

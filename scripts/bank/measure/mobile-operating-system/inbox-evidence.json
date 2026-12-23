@@ -142,6 +142,14 @@
    "when": "2026-12-07"
   }
  ],
+ "China Operating System": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called COS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DebianN900": [
   {
    "source": "https://wiki.debian.org/Mobile/",
@@ -156,6 +164,24 @@
    "text": "EPOC32",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EPOC/16, SIBO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Symbian",
+   "text": "EPOC16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EPOC16, Psion SIBO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Fira OS": [
@@ -208,6 +234,28 @@
    "when": "2026-12-07"
   }
  ],
+ "GerdaOS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gerda, Gerda OS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "H5OS": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Firefox_OS",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Acadine H5OS, H5 OS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HarmonyOS NEXT": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_operating_system",
@@ -228,6 +276,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Indus OS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Firstouch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "JingOS": [
   {
    "source": "https://wiki.debian.org/Mobile/",
@@ -242,6 +298,22 @@
    "text": "Kin",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kupfer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kupfer Linux",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kylin Mobile": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called UbuntuKylin mobile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LeWa OS": [
@@ -260,6 +332,38 @@
    "when": "2026-12-06"
   }
  ],
+ "MOAP": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Symbian",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Symbian OS",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:MOAP",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MOAP(S), Mobile Oriented Applications Platform",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Symbian",
+   "text": "MOAP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Maemo": [
   {
    "source": "https://wiki.debian.org/Mobile/",
@@ -274,6 +378,28 @@
    "text": "MeeGo 1.2 Harmattan",
    "via": "authority-finds.py (mobile-operating-system.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "MoCor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mocor OS, MocorOS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mobile NixOS": [
+  {
+   "source": "url:https://wiki.pine64.org/wiki/PinePhone_Software_Releases",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NixOS Mobile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Moebian": [
@@ -320,6 +446,14 @@
    "when": "2026-12-06"
   }
  ],
+ "OS2000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Symbian",
+   "text": "OS2000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "OpenEZX": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_operating_system",
@@ -340,12 +474,46 @@
    "when": "2026-12-06"
   }
  ],
+ "PalmDOS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Symbian",
+   "text": "PalmDOS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Plasma Mobile": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_operating_system",
    "text": "KDE Plasma Mobile",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PureOS": [
+  {
+   "source": "wiki:Category:Mobile Linux",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:PureOS",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Pure OS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Symbian",
+   "text": "PureOS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "QtMoko": [
@@ -412,6 +580,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Sirin OS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SirinOS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Smart Feature OS": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_operating_system",
@@ -438,6 +614,50 @@
    "text": "Symbian^3",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Symbian",
+   "text": "S60 5th edition",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Symbian",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Anna",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Belle, Nokia Belle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Symbian",
+   "text": "Symbian^1 models",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Symbian",
+   "text": "Symbian^2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ubuntu Touch": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Symbian",
+   "text": "UBports",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Uhuru Mobile": [
@@ -446,6 +666,14 @@
    "text": "Android-based secure operating system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Volla OS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called VollaOS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Windows CE": [
@@ -466,6 +694,14 @@
    "text": "Version of Windows Mobile, released in 2001",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Windows Mobile": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Microsoft Smartphone 2002",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "iOS": [

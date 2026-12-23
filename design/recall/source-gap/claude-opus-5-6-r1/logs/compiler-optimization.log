@@ -1,0 +1,21 @@
+--- opus call, 28s, exit 0, prompt 11083 chars, stdout 9210 chars
+es": ["array transposition", "dimension reordering"]}
+], "sources": [
+{"kind": "url", "ref": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html", "path": "", "why": "describes struct reorg, prefetch and function reordering"},
+{"kind": "github", "ref": "llvm/llvm-project", "path": "bolt/lib/Passes", "why": "post-link layout passes"}
+]},
+{"kind": "Tensor and machine-learning compiler optimizations", "why": "Graph-level compilers such as XLA, TVM and MLIR are recent and sit outside LLVM's lib/Transforms.", "answers": [
+{"name": "Operator fusion", "aliases": ["op fusion", "kernel fusion", "layer fusion"]},
+{"name": "Layout assignment", "aliases": ["data layout transformation", "layout optimization"]},
+{"name": "Bufferization", "aliases": ["one-shot bufferization"]},
+{"name": "Multi-output fusion", "aliases": ["sibling fusion"]},
+{"name": "Batch normalization folding", "aliases": ["batchnorm folding", "conv-bn fusion"]},
+{"name": "Transpose folding", "aliases": ["transpose elimination", "transpose sinking"]},
+{"name": "All-reduce combining", "aliases": ["all-reduce combiner", "collective combining"]}
+], "sources": [
+{"kind": "github", "ref": "openxla/xla", "path": "xla/hlo/transforms", "why": "XLA graph transformations by file"},
+{"kind": "github", "ref": "apache/tvm", "path": "src/relax/transform", "why": "TVM graph transformations by file"},
+{"kind": "github", "ref": "llvm/llvm-project", "path": "mlir/lib/Dialect/Linalg/Transforms", "why": "tensor-level transforms"}
+]}
+]}
+stderr: usage: 7433 in, 4007 out

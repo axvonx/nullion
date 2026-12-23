@@ -29,3 +29,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Magica Cloth (suggested: heisenbug) — Magica Cloth is a Unity cloth asset, not a general physics engine.
 - Physics Abstraction Layer (suggested: heisenbug) — PAL is an abstraction layer wrapping other engines, so a wrapper.
+
+## 2026-12-22
+
+- DualSPHysics (suggested: heisenbug) — Engineering SPH CFD solver: a scientific simulator rather than a physics engine.
+- Libbulletjme (suggested: heisenbug) — Java/JNI wrapper around Bullet; wrappers are out.

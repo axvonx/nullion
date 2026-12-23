@@ -265,6 +265,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/search-engine.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-23 01:02 UTC (Sonnet; its 35 unsure to Opus, which answered 33; precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (104): 360 Search, Alexandria, BinaryEdge, CORE, Clew, Criminal IP, DarkSearch, Dimensions, Elicit, Europe PMC, Exa, FOFA, Haystak, Kilos, Komo, LeakIX, Netlas, Not Evil, Onyphe, PublicWWW, RefSeek, Right Dao, Scopus, SimplyHired, Stract, The Lens, Torch, Walla!, Web of Science, iAsk, 13TABS, Amidalla, Anoox, ArtCyclopedia, Artado Search, Blog Surf, Bonzamate, Burf.co, CNKI, CQVIP, ChatNoir, Crawlson, DSearch, Ekoru, Epic Search, Findx, Fynd, GMX Search, GoodSearch, Gabanza, Givero, Gnomit, Gowiki, High Browse, Ichido, Infinity Decentralized, Infotiger, Jambo, Keybot, Kozmonavt, Kukei.eu, LetSearch.ru, Live Search Books, Lixia Labs Search, Marlo, Meorca, Moose.at, Netzzappen, Ninfex, Paperity, Plumb, PriEco, PrivacyWall, Privado, Private.sh, SOLOFIELD, Scientific Information Database, SeSe Engine, SearchScene, Siik, Slzii.com, Sparrho, Spyda, StarFinder, Teclis, Thunderstone, TinyGem, Vuhuv, Wanfang Data, Weblog DataBase, Wikilala, Yessle, Yisou, Zarebin, eTools.ch, fastbot, greppr, kaz.kz, kilroy, search.dxhub.de, search.tl, Seekport, sengine.info, wbsrch.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/search-engine.md: 4.
+- Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## search-engine
 _Name a search engine_
 

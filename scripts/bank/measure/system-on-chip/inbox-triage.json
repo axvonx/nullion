@@ -1,4 +1,180 @@
 {
+ "16-bit AM2": [
+  {
+   "first_why": "AM2 is a Panasonic/Matsushita 16-bit MCU family; label unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Cannot confirm the Panasonic AM2 family identity or its typeable name."
+  }
+ ],
+ "32-bit V60": [
+  {
+   "first_why": "V60 is NEC's CPU; the on-chip peripherals claim is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "NEC V60 is a standalone microprocessor without on-chip system peripherals."
+  }
+ ],
+ "4-bit microcontrollers 720": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Generic list heading fragment, not a named chip."
+  }
+ ],
+ "68HC05": [
+  {
+   "of": "Motorola 6805",
+   "outcome": "aliased to Motorola 6805",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "68HC05 is the CMOS 6805-derived MCU family."
+  }
+ ],
+ "68HC08": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "68HC08 is a Motorola MCU family with on-chip memory and peripherals."
+  }
+ ],
+ "68HC12": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "68HC12 is a Motorola MCU family with on-chip memory and I/O."
+  }
+ ],
+ "68HC16": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "68HC16 is a Motorola MCU family with integrated modules."
+  }
+ ],
+ "78K0": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "NEC/Renesas 78K0 MCU family"
+  }
+ ],
+ "8-bit 87XL": [
+  {
+   "first_why": "87XL is an Intel 8-bit MCU variant; family naming unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Unclear which MCU family 87XL names."
+  }
+ ],
+ "8-bit LPC700": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Philips LPC700 8-bit MCU family"
+  }
+ ],
+ "8-bit MN1870": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Panasonic MN1870 MCU family; real, if obscure"
+  }
+ ],
+ "8000 Plus": [
+  {
+   "first_why": "Unclear what chip this is; cannot confirm it is an SoC or MCU",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "This is a UK computer magazine, not a chip."
+  }
+ ],
+ "8051": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "8051 is ruled out until the redirect exists."
+  }
+ ],
+ "87AD": [
+  {
+   "first_why": "Bare part number; unclear which MCU it names",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Bare part number; cannot identify the MCU."
+  }
+ ],
+ "A15 Bionic": [
+  {
+   "of": "Apple A15",
+   "outcome": "aliased to Apple A15",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "A15 Bionic is the marketing name of Apple A15, already in the bank."
+  }
+ ],
+ "ADSP-21xx": [
+  {
+   "first_why": "DSP family; borderline whether it counts as an SoC",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Analog Devices DSP family with on-chip memory and peripherals."
+  }
+ ],
+ "AES 90": [
+  {
+   "first_why": "Obscure; cannot confirm what chip it is",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "AES-90 is a word-processing computer system, not a chip."
+  }
+ ],
  "AIoT i300A": [
   {
    "outcome": "accepted",
@@ -42,6 +218,90 @@
    "verdict": "accept",
    "when": "2026-12-22 04:45 UTC",
    "why": "Real MediaTek AIoT SoC (MT8788A)"
+  }
+ ],
+ "AMD AM1": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Socket/platform name, not a chip"
+  }
+ ],
+ "AMD Dragon": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "AMD platform brand, not a chip"
+  }
+ ],
+ "AMD K12": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Cancelled ARM core design, not an SoC"
+  }
+ ],
+ "AMD Liverpool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "PS4 APU codename Liverpool, a real console SoC."
+  }
+ ],
+ "AMD Pensando Elba": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real DPU SoC with Arm cores and I/O."
+  }
+ ],
+ "AMD Spider": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "AMD platform brand, not a chip"
+  }
+ ],
+ "AMD Élan SC400": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real integrated x86 embedded SoC."
+  }
+ ],
+ "AMD Élan SC520": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real integrated x86 embedded SoC."
+  }
+ ],
+ "AMULET": [
+  {
+   "first_why": "Asynchronous ARM cores; borderline core versus system chip",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Family of asynchronous ARM cores, not a specific SoC."
   }
  ],
  "APL0098": [
@@ -105,6 +365,86 @@
    "verdict": "accept",
    "when": "2026-12-18 02:02 UTC",
    "why": "Real Snapdragon 800-series SoC model, listed on Wikipedia"
+  }
+ ],
+ "AT89 series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Atmel AT89 8051-based MCU family with on-chip flash"
+  }
+ ],
+ "AT90": [
+  {
+   "first_why": "AVR sub-family; possibly an alias of Atmel AVR",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Atmel AVR",
+   "outcome": "aliased to Atmel AVR",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "AT90 is an AVR sub-family name."
+  }
+ ],
+ "AT91SAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Atmel AT91SAM ARM MCU family"
+  }
+ ],
+ "ATmega169": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Specific AVR MCU, like ATmega328P"
+  }
+ ],
+ "ATmega328": [
+  {
+   "of": "ATmega328P",
+   "outcome": "aliased to Atmel ATmega328P",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "ATmega328 is the same chip family as ATmega328P"
+  }
+ ],
+ "ATmega88": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Specific AVR MCU with on-chip memory and peripherals"
+  }
+ ],
+ "AVR32": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Atmel AVR32 32-bit MCU/SoC family"
+  }
+ ],
+ "Acer Gemstone": [
+  {
+   "first_why": "Obscure; cannot confirm what chip it is",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "This is an Acer gaming laptop, a device."
   }
  ],
  "Allwinner A200": [
@@ -312,6 +652,15 @@
    "verdict": "reject",
    "when": "2026-12-18 02:02 UTC",
    "why": "Alpha 21364 is a CPU with integrated memory controller; mainly a microprocessor"
+  }
+ ],
+ "American Microsystems S2000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Early single-chip microcontroller; historical sense counts"
   }
  ],
  "Amlogic A111": [
@@ -713,6 +1062,15 @@
    "why": "Quad Cortex-A55 Amlogic SoC with Mali-G31."
   }
  ],
+ "Annapurna Labs Alpine v2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real Annapurna Arm server SoC (AL324)."
+  }
+ ],
  "Apple A12X Bionic": [
   {
    "outcome": "accepted",
@@ -974,6 +1332,42 @@
    "why": "Announced Huawei Ascend AI SoC."
   }
  ],
+ "Atheros AR7161": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real MIPS router SoC."
+  }
+ ],
+ "Atheros AR9331": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real MIPS Wi-Fi router SoC."
+  }
+ ],
+ "Atmel AT91SAM9260": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real ARM9 microcontroller SoC."
+  }
+ ],
+ "Atmel SAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Atmel SAM ARM MCU family"
+  }
+ ],
  "Azure Sphere": [
   {
    "first_why": "Azure Sphere is a platform, though MediaTek MT3620 chip exists",
@@ -1012,6 +1406,485 @@
    "verdict": "not asked",
    "when": "2026-12-22 04:45 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:45 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:22 UTC",
+   "why": ""
+  }
+ ],
+ "Bestechnic BES2300": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real Bluetooth audio SoC with integrated cores and radio."
+  }
+ ],
+ "Blackfin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Analog Devices Blackfin with integrated memory and peripherals"
+  }
+ ],
+ "Briey": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real VexRiscv open-source example SoC."
+  }
+ ],
+ "Broadcom BCM6358": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real MIPS xDSL router SoC."
+  }
+ ],
+ "C166 family": [
+  {
+   "of": "Infineon C166",
+   "outcome": "aliased to Infineon C166",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Same MCU family as Infineon C166"
+  }
+ ],
+ "C167 family": [
+  {
+   "of": "Infineon C166",
+   "outcome": "aliased to Infineon C166",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "C167 is a member of the C166 family"
+  }
+ ],
+ "C2000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "TI C2000 MCU family"
+  }
+ ],
+ "C8051": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Silicon Labs C8051 MCU family with on-chip peripherals"
+  }
+ ],
+ "C8051F": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "C8051F is a Silicon Labs MCU family with integrated peripherals."
+  }
+ ],
+ "CH32F103": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "WCH CH32F103 ARM MCU"
+  }
+ ],
+ "CH32F203": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "WCH CH32F203 ARM MCU"
+  }
+ ],
+ "CH32F205": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "WCH CH32F205 ARM MCU"
+  }
+ ],
+ "CH32F207": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "WCH CH32F207 ARM MCU"
+  }
+ ],
+ "CH32F208": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "WCH CH32F208 ARM MCU"
+  }
+ ],
+ "CH32V103": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "WCH CH32V103 RISC-V MCU"
+  }
+ ],
+ "CH32V203": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "WCH CH32V203 RISC-V MCU"
+  }
+ ],
+ "CH32V208": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "WCH CH32V208 RISC-V MCU with BLE"
+  }
+ ],
+ "CH32V303": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "WCH RISC-V microcontroller with integrated memory and peripherals."
+  }
+ ],
+ "CH32V305": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "WCH RISC-V microcontroller with integrated memory and peripherals."
+  }
+ ],
+ "CH32V307": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "WCH RISC-V microcontroller with integrated memory and peripherals."
+  }
+ ],
+ "CH56X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "WCH MCU family with on-chip memory and peripherals."
+  }
+ ],
+ "CH57X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "WCH MCU family with on-chip memory and peripherals."
+  }
+ ],
+ "COP400": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "COP400 is a National single-chip 4-bit MCU family."
+  }
+ ],
+ "COP8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "National Semiconductor COP8 MCU family with on-chip memory and peripherals"
+  }
+ ],
+ "CP 300": [
+  {
+   "first_why": "Unclear what CP 300 is; may be a device.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Prológica CP 300 is a home computer, not a chip."
+  }
+ ],
+ "CPU AGB": [
+  {
+   "first_why": "GBA chip marking; plausible SoC but a package label.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Game Boy Advance SoC, like the accepted Sharp LR35902."
+  }
+ ],
+ "CPU CGB": [
+  {
+   "first_why": "Game Boy Color chip marking; plausible but a package label.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Game Boy Color SoC: CPU, sound and I/O on one die."
+  }
+ ],
+ "CPU NTR": [
+  {
+   "first_why": "DS chip marking; plausible but a package label.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Nintendo DS SoC with ARM9 and ARM7 plus subsystems."
+  }
+ ],
+ "CR16": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "National Semiconductor CompactRISC MCU family with integrated peripherals."
+  }
+ ],
+ "CR16C": [
+  {
+   "of": "CR16",
+   "outcome": "left: alias of 'CR16', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "CR16C is a variant of the CR16 family."
+  }
+ ],
+ "CRX": [
+  {
+   "first_why": "CRX is a CompactRISC variant, but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "This is a CompactRISC core variant, and the name is ambiguous."
+  }
+ ],
+ "CY8C2xxxx": [
+  {
+   "first_why": "Cypress PSoC 1 pattern name, not a typeable name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Part-number pattern placeholder, not a typeable name."
+  }
+ ],
+ "CY8C3xxxx": [
+  {
+   "first_why": "Cypress PSoC 3 pattern name, not a typeable name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Part-number pattern placeholder, not a typeable name."
+  }
+ ],
+ "CY8C4xxxx": [
+  {
+   "first_why": "Cypress PSoC 4 pattern name, not a typeable name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Part-number pattern placeholder, not a typeable name."
+  }
+ ],
+ "CY8C5xxxx": [
+  {
+   "first_why": "Cypress PSoC 5 pattern name, not a typeable name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Part-number pattern placeholder, not a typeable name."
+  }
+ ],
+ "Canon V 20": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Canon V-20 is an MSX computer, a device."
+  }
+ ],
+ "Capricorn": [
+  {
+   "first_why": "Obscure; unclear whether a chip or a computer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "HP Capricorn is a CPU for HP-85 computers, not an SoC."
+  }
+ ],
+ "Carfield": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real open-source PULP research SoC."
+  }
+ ],
+ "Carry I": [
+  {
+   "first_why": "Obscure; unclear whether a chip or a computer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Unknown; likely a microcomputer, but cannot confirm."
+  }
+ ],
+ "Celerity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real open-source RISC-V manycore research SoC."
+  }
+ ],
+ "Ceres": [
+  {
+   "first_why": "Ceres is likely a workstation, not a chip.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Ceres is an ETH Zurich workstation, not a chip."
+  }
+ ],
+ "Columbia ESP": [
+  {
+   "first_why": "A SoC design platform and methodology, not clearly a chip.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Columbia's open-source Embedded Scalable Platform SoC research design, like LiteX."
+  }
+ ],
+ "CompactRISC": [
+  {
+   "first_why": "CompactRISC is an architecture; the CR16 MCU family is the answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "This is a processor architecture or core; the CR16 MCUs would be the answer."
+  }
+ ],
+ "Croc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real PULP educational open-source SoC."
+  }
+ ],
+ "Cylinder 1024": [
+  {
+   "first_why": "Obscure; unclear whether a chip or a computer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Hard-disk addressing limit for IBM PC compatibles, not a chip"
+  }
+ ],
+ "D8000": [
+  {
+   "first_why": "Obscure; unclear whether a chip or a computer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Brazilian Z80 TRS-80-clone home computer, a device not a chip"
   }
  ],
  "Dimensity 1000+": [
@@ -1577,6 +2450,74 @@
    "verdict": "accept",
    "when": "2026-12-22 04:45 UTC",
    "why": "Xbox One SoC codename, same kind as accepted Scarlett"
+  },
+  {
+   "first_why": "Durango is Xbox One SoC codename; plausible but no source, Wikipedia namesake",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Xbox One SoC codename, same kind as accepted Scarlett"
+  },
+  {
+   "first_why": "Durango is Xbox One SoC codename; plausible but no source, Wikipedia namesake",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Xbox One SoC codename, same kind as accepted Scarlett"
+  }
+ ],
+ "Durango F 85": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Durango F85 is a computer, a device."
+  }
+ ],
+ "EDUC 8": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "EDUC-8 is a homebuilt microcomputer, a device."
+  }
+ ],
+ "EFM32 Wonder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Silicon Labs EFM32 Wonder Gecko MCU family"
+  }
+ ],
+ "EFM32 Zero Gecko": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "EFM32 Zero Gecko is a Cortex-M0+ MCU family with integrated peripherals."
+  }
+ ],
+ "ELM327": [
+  {
+   "first_why": "ELM327 is an OBD interpreter IC built on a microcontroller.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Sold OBD interpreter IC: a single-chip PIC microcontroller product"
   }
  ],
  "ESP32-C2": [
@@ -1624,6 +2565,42 @@
    "why": "ESP32-S2 is a distinct Espressif SoC."
   }
  ],
+ "EXL 100": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "EXL 100 is a computer, a device."
+  }
+ ],
+ "Elan EM78P ADC-type MCU family": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Elan EM78P MCU family with on-chip memory and I/O."
+  }
+ ],
+ "Elan EM78P GPIO-type MCU family": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Elan EM78P MCU family with on-chip memory and I/O."
+  }
+ ],
+ "Elan EM78P low pin-count MCU family": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Elan EM78P MCU family with on-chip memory and I/O."
+  }
+ ],
  "Emotion Engine": [
   {
    "outcome": "accepted",
@@ -1631,6 +2608,27 @@
    "verdict": "accept",
    "when": "2026-12-18 02:02 UTC",
    "why": "Emotion Engine integrates CPU, vector units, DMA and I/O; PS2 SoC"
+  }
+ ],
+ "Esperanto ET-SoC-1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real Esperanto RISC-V AI SoC."
+  }
+ ],
+ "Essex SX 200": [
+  {
+   "first_why": "Essex SX 200 is unclear: possibly a device, not a chip.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "1976 4-bit single-chip microcontroller, in under historical ruling"
   }
  ],
  "Exynos 1330": [
@@ -1960,6 +2958,221 @@
    "why": "Exynos i T200 is a Samsung IoT chip integrating processor and radio."
   }
  ],
+ "FCR4": [
+  {
+   "first_why": "FCR4 is a Fujitsu Cortex-R4 MCU, obscure; verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Fujitsu Cortex-R4 MCU family with on-chip memory and peripherals"
+  }
+ ],
+ "FM3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Fujitsu/Spansion FM3 Cortex-M MCU family."
+  }
+ ],
+ "FM4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Fujitsu/Spansion FM4 Cortex-M MCU family."
+  }
+ ],
+ "FR": [
+  {
+   "of": "Fujitsu FR",
+   "outcome": "left: alias of 'Fujitsu FR', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Short name for the Fujitsu FR MCU family."
+  }
+ ],
+ "FR Family": [
+  {
+   "of": "Fujitsu FR",
+   "outcome": "left: alias of 'Fujitsu FR', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Same as the Fujitsu FR family."
+  }
+ ],
+ "FR-V": [
+  {
+   "first_why": "FR-V is a VLIW architecture; the chips are distinct from FR.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "VLIW processor architecture/core family, not one SoC"
+  }
+ ],
+ "FR-V Family": [
+  {
+   "first_why": "FR-V is a VLIW architecture; the chips are distinct from FR.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Same VLIW processor family as FR-V, not one SoC"
+  }
+ ],
+ "Freescale 683XX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Freescale 683xx integrated microcontroller family with on-chip peripherals."
+  }
+ ],
+ "Freescale DSP56800": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Freescale DSC family with on-chip memory and peripherals."
+  }
+ ],
+ "Freescale HCS12": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "MCU family like the accepted HC11 and ColdFire."
+  }
+ ],
+ "Freescale Kinetis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Kinetis is an MCU family with integrated memory and peripherals."
+  }
+ ],
+ "Freescale MPC8548": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real PowerQUICC III SoC."
+  }
+ ],
+ "Freescale P2020": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real QorIQ communications SoC."
+  }
+ ],
+ "Freescale RS08": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Freescale RS08 MCU family with on-chip memory and peripherals."
+  }
+ ],
+ "Freescale S08": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "MCU family listed on Wikipedia, in scope."
+  }
+ ],
+ "Freescale S12": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "S12 is a Freescale MCU family with on-chip memory and I/O."
+  }
+ ],
+ "Freescale i.MX28": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real i.MX applications processor."
+  }
+ ],
+ "Fujitsu FR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Fujitsu FR MCU family with integrated memory and peripherals."
+  }
+ ],
+ "Fujitsu Micro 16s": [
+  {
+   "first_why": "Possibly a Fujitsu computer rather than a chip; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Fujitsu personal computer, a device not a chip"
+  }
+ ],
+ "Fungible F1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real DPU chip integrating cores and I/O."
+  }
+ ],
+ "F²MC Family": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Fujitsu MCU family with on-chip memory and peripherals"
+  }
+ ],
+ "GPSI": [
+  {
+   "first_why": "Disambiguation page; unclear what chip it refers to",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Disambiguation title; cannot tell which chip it names"
+  }
+ ],
  "Genio 1200": [
   {
    "outcome": "accepted",
@@ -1987,6 +3200,204 @@
    "why": "Genio 130A (MT7933) is a real MCU and Wi-Fi SoC."
   }
  ],
+ "Geode SC1100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real x86 SoC with integrated peripherals."
+  }
+ ],
+ "Goke GK7205V200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real IP camera SoC."
+  }
+ ],
+ "Grain Media GM8136": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real IP camera SoC."
+  }
+ ],
+ "H8 Family": [
+  {
+   "of": "Renesas H8",
+   "outcome": "aliased to Renesas H8",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Same H8 MCU family"
+  }
+ ],
+ "H8/Super Low Power": [
+  {
+   "of": "Renesas H8",
+   "outcome": "aliased to Renesas H8",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "H8 subfamily"
+  }
+ ],
+ "H8S": [
+  {
+   "of": "Renesas H8",
+   "outcome": "aliased to Renesas H8",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "H8S is an H8 family series"
+  }
+ ],
+ "H8SX": [
+  {
+   "of": "Renesas H8",
+   "outcome": "aliased to Renesas H8",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "H8SX is an H8 family series"
+  }
+ ],
+ "HK32 series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "HK32 ARM MCU family, integrated memory and peripherals"
+  }
+ ],
+ "HT46RXX A/D type series": [
+  {
+   "first_why": "Holtek MCU sub-series with descriptive name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Holtek HT46R A/D MCU series, real single-chip family"
+  }
+ ],
+ "HT48FXX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Holtek Flash MCU family"
+  }
+ ],
+ "HT48FXX Flash I/O type series": [
+  {
+   "of": "HT48FXX",
+   "outcome": "left: alias of 'HT48FXX', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Descriptive name for the same series"
+  }
+ ],
+ "HT48RXX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Holtek MCU family"
+  }
+ ],
+ "HT48RXX I/O type series": [
+  {
+   "of": "HT48RXX",
+   "outcome": "left: alias of 'HT48RXX', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Descriptive name for the same series"
+  }
+ ],
+ "HT49RXX LCD type series": [
+  {
+   "first_why": "Holtek LCD MCU sub-series, descriptive name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Holtek HT49R LCD MCU series, real single-chip family"
+  }
+ ],
+ "HT66FXX A/D Type Flash series": [
+  {
+   "first_why": "Holtek sub-series, descriptive name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Holtek HT66F flash A/D MCU series"
+  }
+ ],
+ "HT68FXX I/O Type Flash series": [
+  {
+   "first_why": "Holtek sub-series, descriptive name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Holtek HT68F flash I/O MCU series"
+  }
+ ],
+ "HT82XX Computer Peripheral series": [
+  {
+   "first_why": "Holtek peripheral series, may not be an SoC",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Holtek HT82 USB keyboard/mouse MCU series"
+  }
+ ],
+ "HT85FXX 8051 Core based microcontroller series": [
+  {
+   "first_why": "Holtek 8051-core MCU series, long descriptive name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Holtek HT85F single-vendor 8051-based MCU series with peripherals"
+  }
+ ],
+ "HT95XX Telecom Peripheral series": [
+  {
+   "first_why": "Telecom peripheral series, may not be an SoC",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Holtek HT95 telecom MCU series"
+  }
+ ],
  "Helio G99+": [
   {
    "first_why": "Source line is a table fragment; G99+ as a distinct chip is unverified.",
@@ -1997,6 +3408,38 @@
    "verdict": "unsure",
    "when": "2026-12-22 04:45 UTC",
    "why": "Table fragment; cannot confirm a distinct G99+ chip."
+  },
+  {
+   "first_why": "Source line is a table fragment; G99+ as a distinct chip is unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Table fragment; cannot confirm a distinct G99+ chip."
+  },
+  {
+   "first_why": "Source line is a table fragment; G99+ as a distinct chip is unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Table fragment; cannot confirm a distinct G99+ chip."
+  }
+ ],
+ "Hewlett Packard Nanoprocessor": [
+  {
+   "first_why": "1970s HP controller, unclear if single-chip system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Controller CPU without on-chip memory or system blocks"
   }
  ],
  "HiSilicon Hi1610 and Hi1612": [
@@ -2018,6 +3461,42 @@
    "verdict": "accept",
    "when": "2026-12-22 04:45 UTC",
    "why": "Hi1612 is a real HiSilicon ARM server SoC."
+  }
+ ],
+ "HiSilicon Hi3516": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real HiSilicon camera SoC family."
+  }
+ ],
+ "HiSilicon Hi3518": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real HiSilicon camera SoC family."
+  }
+ ],
+ "HiSilicon Hi3798CV200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real set-top box SoC."
+  }
+ ],
+ "HiSilicon Hi3861": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real Wi-Fi IoT SoC."
   }
  ],
  "HiSilicon Kirin 650": [
@@ -2127,6 +3606,15 @@
    "why": "Binned Kirin 9000 with fewer GPU cores."
   }
  ],
+ "Hitachi SH7091": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real Dreamcast SH-4 chip with integrated peripherals."
+  }
+ ],
  "Huawei K3V2E": [
   {
    "outcome": "accepted",
@@ -2134,6 +3622,222 @@
    "verdict": "accept",
    "when": "2026-12-22 04:45 UTC",
    "why": "K3V2E (Hi3620) is a real HiSilicon mobile SoC."
+  }
+ ],
+ "Hudson Soft HuC6280": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "CPU with integrated sound, timer and I/O, like Ricoh 2A03."
+  }
+ ],
+ "ISEPIC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "PIC emulator tool, not a chip"
+  }
+ ],
+ "Infineon AURIX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real automotive MCU family, listed on Wikipedia."
+  }
+ ],
+ "Infineon TriCore": [
+  {
+   "first_why": "Mainly a core architecture; AURIX MCUs are the chips",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Infineon single-vendor MCU family with on-chip memory and peripherals"
+  }
+ ],
+ "Infineon XMC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Infineon XMC MCU family"
+  }
+ ],
+ "Ingenic JZ4740": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real MIPS application SoC."
+  }
+ ],
+ "Ingenic JZ4780": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real MIPS application SoC."
+  }
+ ],
+ "Ingenic T31": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real camera SoC."
+  }
+ ],
+ "Intel 80186": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Embedded x86 with integrated peripherals, like NEC V25"
+  }
+ ],
+ "Intel 80386EX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Embedded 386 with integrated peripherals"
+  }
+ ],
+ "Intel 8051": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "8051 is ruled out until the redirect exists"
+  }
+ ],
+ "Intel 8061": [
+  {
+   "first_why": "Obscure Intel automotive MCU; membership unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Intel automotive microcontroller for Ford EEC-IV"
+  }
+ ],
+ "Intel Bay Trail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real Atom SoC platform, like other accepted Atom SoCs."
+  }
+ ],
+ "Intel CE4100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Intel Atom CE4100 Sodaville media-processor SoC, real."
+  }
+ ],
+ "Intel Denverton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Denverton Atom C3000 server/embedded SoC, like Avoton."
+  }
+ ],
+ "Intel Gemini Lake": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Gemini Lake Atom/Pentium SoC, same kind as Apollo Lake."
+  }
+ ],
+ "Intel Jasper Lake": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Jasper Lake Atom SoC, same kind as Apollo Lake."
+  }
+ ],
+ "Intel MCS-296": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Intel MCS-96 derivative MCU family"
+  }
+ ],
+ "Intel MCS-51": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "MCS-51 is the 8051 family, ruled out"
+  }
+ ],
+ "Intel Merrifield": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Merrifield Atom Z3460 smartphone SoC."
+  }
+ ],
+ "Intel Mount Evans": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Mount Evans IPU E2000 integrates Arm cores with I/O; DPU-class."
+  }
+ ],
+ "Intel Snow Ridge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Snow Ridge Atom P5900 network SoC."
+  }
+ ],
+ "Intel i960": [
+  {
+   "first_why": "Embedded RISC CPU family, integration varies",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "CPU family with varying integration, like StrongARM; not one SoC"
   }
  ],
  "Juice Box": [
@@ -2146,6 +3850,39 @@
    "verdict": "reject",
    "when": "2026-12-18 02:02 UTC",
    "why": "Mattel media player, a device that uses a Samsung chip"
+  }
+ ],
+ "KM101 MCUs": [
+  {
+   "first_why": "Obscure MCU line, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Unknown MCU line; cannot verify vendor or chip"
+  }
+ ],
+ "KM103 MCUs": [
+  {
+   "first_why": "Obscure MCU line, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Unknown MCU line; cannot verify vendor or chip"
+  }
+ ],
+ "Kalray MPPA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Kalray MPPA manycore processor with integrated I/O and memory controllers; SoC."
   }
  ],
  "Kirin 8020": [
@@ -2177,6 +3914,28 @@
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
    "why": "Same Hi36A0V120 die; variant of 9000S."
+  },
+  {
+   "first_why": "Variant of Kirin 9000S; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000S",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Same Hi36A0V120 die; variant of 9000S."
+  },
+  {
+   "first_why": "Variant of Kirin 9000S; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000S",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Same Hi36A0V120 die; variant of 9000S."
   }
  ],
  "Kirin 9000W": [
@@ -2189,6 +3948,28 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): TMS320F28xx (TI C2000 F28x is a DSP-style MCU family; the evidence line is a mismatched Snapdragon list reconstruction, and the name is a wildcard pattern rather than a specific named chip. Not clearly an SoC; unsure.)",
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
+   "why": "Same Hi36A0V120 die; tablet variant of 9000S."
+  },
+  {
+   "first_why": "Variant of Kirin 9000S; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000S",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Same Hi36A0V120 die; tablet variant of 9000S."
+  },
+  {
+   "first_why": "Variant of Kirin 9000S; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000S",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
    "why": "Same Hi36A0V120 die; tablet variant of 9000S."
   }
  ],
@@ -2203,6 +3984,28 @@
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
    "why": "Same Hi36A0V120 die; variant of 9000S."
+  },
+  {
+   "first_why": "Variant of Kirin 9000W; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000S",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Same Hi36A0V120 die; variant of 9000S."
+  },
+  {
+   "first_why": "Variant of Kirin 9000W; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000S",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Same Hi36A0V120 die; variant of 9000S."
   }
  ],
  "Kirin 9000WL": [
@@ -2215,6 +4018,28 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): TMS320F28xx (TI C2000 F28x is a DSP-style MCU family; the evidence line is a mismatched Snapdragon list reconstruction, and the name is a wildcard pattern rather than a specific named chip. Not clearly an SoC; unsure.)",
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
+   "why": "Binned variant sharing the Hi36A0V120 die with Kirin 9000W"
+  },
+  {
+   "first_why": "Variant of Kirin 9000W; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000W",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Binned variant sharing the Hi36A0V120 die with Kirin 9000W"
+  },
+  {
+   "first_why": "Variant of Kirin 9000W; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000W",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
    "why": "Binned variant sharing the Hi36A0V120 die with Kirin 9000W"
   }
  ],
@@ -2229,6 +4054,28 @@
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
    "why": "Binned variant sharing the Hi36A0V120 die with Kirin 9000W"
+  },
+  {
+   "first_why": "Variant of Kirin 9000W; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000W",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Binned variant sharing the Hi36A0V120 die with Kirin 9000W"
+  },
+  {
+   "first_why": "Variant of Kirin 9000W; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000W",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Binned variant sharing the Hi36A0V120 die with Kirin 9000W"
   }
  ],
  "Kirin 9006C": [
@@ -2241,6 +4088,28 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): TMS320F28xx (TI C2000 F28x is a DSP-style MCU family; the evidence line is a mismatched Snapdragon list reconstruction, and the name is a wildcard pattern rather than a specific named chip. Not clearly an SoC; unsure.)",
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
+   "why": "Rebranded Kirin 9000E, another name for the same chip"
+  },
+  {
+   "first_why": "Rebranded Kirin 9000E; alias or separate answer?",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000E",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Rebranded Kirin 9000E, another name for the same chip"
+  },
+  {
+   "first_why": "Rebranded Kirin 9000E; alias or separate answer?",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000E",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
    "why": "Rebranded Kirin 9000E, another name for the same chip"
   }
  ],
@@ -2255,6 +4124,28 @@
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
    "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
+  },
+  {
+   "first_why": "Kirin 9010 variant; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9010",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
+  },
+  {
+   "first_why": "Kirin 9010 variant; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9010",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
   }
  ],
  "Kirin 9010E": [
@@ -2268,6 +4159,28 @@
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
    "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
+  },
+  {
+   "first_why": "Kirin 9010 variant; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9010",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
+  },
+  {
+   "first_why": "Kirin 9010 variant; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9010",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
   }
  ],
  "Kirin 9010L": [
@@ -2280,6 +4193,28 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): TMS320F28xx (TI C2000 F28x is a DSP-style MCU family; the evidence line is a mismatched Snapdragon list reconstruction, and the name is a wildcard pattern rather than a specific named chip. Not clearly an SoC; unsure.)",
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
+   "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
+  },
+  {
+   "first_why": "Kirin 9010 variant; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9010",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
+  },
+  {
+   "first_why": "Kirin 9010 variant; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9010",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
    "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
   }
  ],
@@ -2302,6 +4237,28 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): TMS320F28xx (TI C2000 F28x is a DSP-style MCU family; the evidence line is a mismatched Snapdragon list reconstruction, and the name is a wildcard pattern rather than a specific named chip. Not clearly an SoC; unsure.)",
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
+   "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
+  },
+  {
+   "first_why": "Kirin 9010 variant; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9010",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
+  },
+  {
+   "first_why": "Kirin 9010 variant; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9010",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
    "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
   }
  ],
@@ -2342,6 +4299,28 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): TMS320F28xx (TI C2000 F28x is a DSP-style MCU family; the evidence line is a mismatched Snapdragon list reconstruction, and the name is a wildcard pattern rather than a specific named chip. Not clearly an SoC; unsure.)",
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
+   "why": "Variant of Kirin 9030"
+  },
+  {
+   "first_why": "Kirin 9030 variant; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9030",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Variant of Kirin 9030"
+  },
+  {
+   "first_why": "Kirin 9030 variant; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9030",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
    "why": "Variant of Kirin 9030"
   }
  ],
@@ -2654,6 +4633,27 @@
    "why": "Kunpeng 950 is a HiSilicon server SoC."
   }
  ],
+ "LPC700": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "NXP LPC700 MCU family"
+  }
+ ],
+ "LYS 16": [
+  {
+   "first_why": "Obscure; unclear what it is",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Cannot tell whether a chip or a computer"
+  }
+ ],
  "Lahaina": [
   {
    "first_why": "Lahaina is Snapdragon 888 platform codename; ambiguous and not a chip name",
@@ -2665,6 +4665,15 @@
    "verdict": "alias",
    "when": "2026-12-18 02:02 UTC",
    "why": "Qualcomm codename for the Snapdragon 888"
+  }
+ ],
+ "LatticeMico8": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Soft CPU core, not an SoC"
   }
  ],
  "Liverpool (PS4 APU)": [
@@ -2680,6 +4689,20 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): TMS320F28xx (TI C2000 F28x is a DSP-style MCU family; the evidence line is a mismatched Snapdragon list reconstruction, and the name is a wildcard pattern rather than a specific named chip. Not clearly an SoC; unsure.)",
    "verdict": "not asked",
    "when": "2026-12-22 04:45 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-22 21:45 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:22 UTC",
    "why": ""
   }
  ],
@@ -2703,6 +4726,138 @@
    "verdict": "accept",
    "when": "2026-12-22 04:45 UTC",
    "why": "Xbox Series S SoC codename, same kind as accepted Scarlett"
+  },
+  {
+   "first_why": "Lockhart was Xbox Series S codename; ambiguous, no source",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Xbox Series S SoC codename, same kind as accepted Scarlett"
+  },
+  {
+   "first_why": "Lockhart was Xbox Series S codename; ambiguous, no source",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Xbox Series S SoC codename, same kind as accepted Scarlett"
+  }
+ ],
+ "Loki": [
+  {
+   "first_why": "Ambiguous title; unclear which chip",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Lookup is the Norse god; no chip identified"
+  }
+ ],
+ "Loongson 2K1000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Loongson 2K1000 is a MIPS SoC."
+  }
+ ],
+ "Lynnfield": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Intel desktop CPU codename, not an SoC"
+  }
+ ],
+ "M32C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Renesas M32C MCU family"
+  }
+ ],
+ "M32R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Renesas M32R MCU family"
+  }
+ ],
+ "MARC4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Atmel MARC4 4-bit MCU family"
+  }
+ ],
+ "MAXQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Maxim MAXQ microcontroller family with on-chip memory and peripherals."
+  }
+ ],
+ "MCF5xxx": [
+  {
+   "of": "Freescale ColdFire",
+   "outcome": "aliased to Freescale ColdFire",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "MCF5xxx is the ColdFire part-number family."
+  }
+ ],
+ "MCS-151": [
+  {
+   "first_why": "Intel 8051-derived family; 8051 is ruled out as multi-vendor, so the owner should decide.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Intel-only 8051-compatible MCU family, like the accepted MCS-48"
+  }
+ ],
+ "MCS-251": [
+  {
+   "first_why": "Intel 8051-derived family; 8051 is ruled out as multi-vendor, so the owner should decide.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Intel's own 8051-compatible MCU family with on-chip memory and peripherals, like MCS-96."
+  }
+ ],
+ "MCS-51": [
+  {
+   "first_why": "Intel's name for the 8051 family; 8051 is out pending a redirect.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Intel's name for the 8051 family; 8051 is out pending redirect."
   }
  ],
  "MCST-R500S": [
@@ -2714,6 +4869,153 @@
    "why": "MCST-R500S is a Russian SPARC-based SoC"
   }
  ],
+ "MELPS 740": [
+  {
+   "of": "Mitsubishi 740",
+   "outcome": "left: alias of 'Mitsubishi 740', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "MELPS 740 is the Mitsubishi 740 family."
+  }
+ ],
+ "MLF": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "A package type, not a chip."
+  }
+ ],
+ "MN103": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Panasonic MN103 microcontroller family."
+  }
+ ],
+ "MN1030": [
+  {
+   "of": "MN103",
+   "outcome": "left: alias of 'MN103', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "MN1030 is a member of the MN103 family."
+  }
+ ],
+ "MN1400": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "MN1400 is a Panasonic 4-bit MCU family with integrated memory and I/O."
+  }
+ ],
+ "MN1500": [
+  {
+   "first_why": "Obscure Panasonic MN part; family and SoC status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Panasonic single-chip 4-bit microcontroller series."
+  }
+ ],
+ "MN1700": [
+  {
+   "first_why": "Obscure Panasonic MN part; family and SoC status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Panasonic single-chip microcontroller series."
+  }
+ ],
+ "MN1880": [
+  {
+   "first_why": "Obscure Panasonic MN part; family and SoC status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Panasonic 8-bit single-chip microcontroller series."
+  }
+ ],
+ "MPC500": [
+  {
+   "of": "MPC5xx",
+   "outcome": "left: alias of 'MPC5xx', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "MPC500 is the same MPC5xx family."
+  }
+ ],
+ "MPC5554/MPC5566": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Freescale MPC5554/5566 automotive MCUs with integrated peripherals."
+  }
+ ],
+ "MPC5777": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Freescale MPC5777 automotive microcontroller."
+  }
+ ],
+ "MPC5xx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Motorola/Freescale MPC5xx microcontroller family."
+  }
+ ],
+ "MPC8240/MPC8250": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Freescale PowerQUICC-class integrated communications processors."
+  }
+ ],
+ "MPC8540/MPC8555/MPC8560": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "PowerQUICC III integrated processors with on-chip I/O."
+  }
+ ],
+ "MPC860": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "MPC860 PowerQUICC integrated communications controller."
+  }
+ ],
  "MSM7501": [
   {
    "outcome": "accepted",
@@ -2721,6 +5023,15 @@
    "verdict": "accept",
    "when": "2026-12-22 04:45 UTC",
    "why": "Qualcomm MSM7501 is a real MSM7000-series mobile SoC."
+  }
+ ],
+ "MSPM0 series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "TI MSPM0 microcontroller series with integrated memory and peripherals."
   }
  ],
  "MSX-Engine": [
@@ -2760,6 +5071,64 @@
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
    "why": "MT6763T is the Helio P23T, a variant of the MT6763 Helio P23."
+  },
+  {
+   "first_why": "Helio P23T variant of MT6763; unclear whether the bank has Helio P23",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Helio P23",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "MT6763T is the Helio P23T, a variant of the MT6763 Helio P23."
+  },
+  {
+   "first_why": "Helio P23T variant of MT6763; unclear whether the bank has Helio P23",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Helio P23",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "MT6763T is the Helio P23T, a variant of the MT6763 Helio P23."
+  }
+ ],
+ "MagicEyes MP2520F": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "MagicEyes MMSP2 MP2520F, GP2X handheld SoC."
+  }
+ ],
+ "Marvell Armada 3700": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Marvell Armada 3700 is an Arm SoC family."
+  }
+ ],
+ "Marvell Armada 8040": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Marvell Armada 8040 is an Arm networking SoC."
+  }
+ ],
+ "Marvell Kirkwood": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Marvell Kirkwood is an Arm SoC family (88F6281)."
   }
  ],
  "MediaTek Genio 350": [
@@ -3710,6 +6079,253 @@
    "why": "Ralink router SoC with MIPS core and integrated peripherals."
   }
  ],
+ "MicroConverter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Analog Devices MicroConverter MCU family with integrated ADC/DAC."
+  }
+ ],
+ "Microchip dsPIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "dsPIC is a Microchip MCU/DSC family, like PIC."
+  }
+ ],
+ "Mitsubishi 740": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Mitsubishi 740 microcontroller family with on-chip memory and I/O."
+  }
+ ],
+ "Mongoose V": [
+  {
+   "first_why": "Rad-hard MIPS R3000 processor; unclear whether it has system blocks.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Rad-hard MIPS chip with on-chip FPU, timers, DMA and serial I/O."
+  }
+ ],
+ "Motorola 6800 family": [
+  {
+   "first_why": "Broad CPU family umbrella, not clearly a single-chip MCU.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Umbrella CPU family; single-chip members like 6805 and 68HC11 are separate answers."
+  }
+ ],
+ "Motorola 68HC05": [
+  {
+   "of": "Motorola 6805",
+   "outcome": "aliased to Motorola 6805",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "68HC05 is the 6805 family's CMOS line."
+  }
+ ],
+ "Motorola 68HC08": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "68HC08 MCU family, like 68HC11 accepted."
+  }
+ ],
+ "Motorola 68HC12": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Motorola 68HC12 MCU family with on-chip memory and peripherals."
+  }
+ ],
+ "Motorola 68HC16": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Motorola 68HC16 MCU family with integrated peripherals."
+  }
+ ],
+ "Motorola G5 project": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "A PowerPC development project, not a chip."
+  }
+ ],
+ "Motorola S08": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Freescale S08 MCU family with on-chip memory and peripherals."
+  }
+ ],
+ "Mycron": [
+  {
+   "first_why": "Mycron article; unclear whether it names a chip or a company.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Norwegian computer company, not a chip."
+  }
+ ],
+ "M·CORE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Motorola M·CORE embedded MCU family."
+  }
+ ],
+ "NEC 17K": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "NEC 17K is a 4-bit MCU family with on-chip memory and I/O."
+  }
+ ],
+ "NEC 75X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "NEC 75X is a 4-bit MCU family with on-chip peripherals."
+  }
+ ],
+ "NEC 75XL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "NEC 75XL is a 4-bit MCU family with on-chip peripherals."
+  }
+ ],
+ "NEC 78K": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "78K is an NEC MCU family with integrated memory and peripherals."
+  }
+ ],
+ "NEC 78K0R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "78K0R is an NEC/Renesas MCU family with integrated memory and peripherals."
+  }
+ ],
+ "NEC 78K0S": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "78K0S is an NEC MCU family with integrated memory and peripherals."
+  }
+ ],
+ "NEC V830": [
+  {
+   "first_why": "V810 is a core; V830 MCU status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "V810 is a core; unclear how integrated the V830 chip is."
+  }
+ ],
+ "National Semiconductor COP400": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "COP400 single-chip microcontroller family, historical."
+  }
+ ],
+ "National Semiconductor COP8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "COP8 microcontroller family with on-chip memory and peripherals."
+  }
+ ],
+ "National Semiconductor CR16": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "CR16 is a 16-bit MCU family with integrated peripherals."
+  }
+ ],
+ "NetLogic XLP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "NetLogic XLP multicore MIPS processor with integrated I/O; network SoC."
+  }
+ ],
+ "Nordic nRF91 Series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "nRF91 is a cellular IoT SiP integrating modem and application processor."
+  }
+ ],
+ "Novatek NT96650": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Novatek NT96650 dashcam SoC."
+  }
+ ],
  "Nvidia Grace (T241)": [
   {
    "of": "NVIDIA Grace",
@@ -4008,6 +6624,15 @@
    "why": "Real TI OMAP SoC model."
   }
  ],
+ "OMAP4430": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "OMAP4430 is a specific OMAP SoC."
+  }
+ ],
  "OMAP5430": [
   {
    "outcome": "accepted",
@@ -4089,6 +6714,294 @@
    "why": "Real OMAP baseband+ARM SoC."
   }
  ],
+ "Oberon": [
+  {
+   "of": "Oberon",
+   "outcome": "left: alias of 'Oberon', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Oberon is the PS5 SoC, named in the scope; 'PS5 chip' is already its alias, so this is the same answer."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "PS5's Oberon SoC is named in scope."
+  }
+ ],
+ "OpenSPARC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Open-source SPARC designs (T1/T2) are SoC-class research designs."
+  }
+ ],
+ "PIC10 and PIC12": [
+  {
+   "of": "Microchip PIC",
+   "outcome": "aliased to Microchip PIC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Combined entry for PIC10/PIC12 sub-families of PIC."
+  }
+ ],
+ "PIC10/12/16/17/18": [
+  {
+   "of": "Microchip PIC",
+   "outcome": "aliased to Microchip PIC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Combined entry for several PIC sub-families."
+  }
+ ],
+ "PIC16F84": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "PIC16F84 is a specific, famous microcontroller."
+  }
+ ],
+ "PIC16x84": [
+  {
+   "of": "PIC16F84",
+   "outcome": "left: alias of 'PIC16F84', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "PIC16x84 is the PIC16F84 line."
+  }
+ ],
+ "PIC24": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Microchip PIC24 16-bit MCU family."
+  }
+ ],
+ "PIC24/dsPIC": [
+  {
+   "of": "PIC24",
+   "outcome": "left: alias of 'PIC24', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Combined PIC24/dsPIC entry; PIC24 is the answer."
+  }
+ ],
+ "PIC32MM": [
+  {
+   "of": "PIC32",
+   "outcome": "aliased to Microchip PIC32",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "PIC32MM is a PIC32 sub-family."
+  }
+ ],
+ "PIC32MX": [
+  {
+   "of": "PIC32",
+   "outcome": "aliased to Microchip PIC32",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "PIC32MX is a PIC32 sub-family."
+  }
+ ],
+ "PIC32MZ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "PIC32MZ is a real Microchip MCU family with integrated peripherals."
+  }
+ ],
+ "PICAXE": [
+  {
+   "first_why": "PIC-based system with firmware interpreter; chip or platform unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Microchip PIC",
+   "outcome": "aliased to Microchip PIC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "PIC chips preloaded with BASIC interpreter firmware."
+  }
+ ],
+ "PMI-80": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "PMI-80 is a single-board computer, not a chip."
+  }
+ ],
+ "PPS-4": [
+  {
+   "first_why": "Rockwell PPS-4 microprocessor family; single-chip variants exist, scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Rockwell family including single-chip PPS-4/1 microcontrollers."
+  }
+ ],
+ "PSoC 1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Cypress PSoC 1 is a programmable system-on-chip MCU."
+  }
+ ],
+ "PSoC 3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Cypress PSoC 3 is a real programmable SoC family."
+  }
+ ],
+ "PSoC 5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Cypress PSoC 5 is a real programmable SoC family."
+  }
+ ],
+ "Parallax Propeller": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Parallax Propeller is a multicore microcontroller with on-chip RAM and I/O."
+  }
+ ],
+ "Parallax SX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Parallax SX is an MCU family with on-chip memory and peripherals."
+  }
+ ],
+ "PearC": [
+  {
+   "first_why": "Obscure; unclear whether chip or board.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "German Macintosh clone maker, not a chip."
+  }
+ ],
+ "Philips 68070": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Philips 68070 is a 68000 with integrated MMU, UART, DMA, I2C."
+  }
+ ],
+ "Philips XA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Philips XA is a 16-bit MCU family with on-chip peripherals."
+  }
+ ],
+ "PicoSoC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "PicoSoC is an open-source RISC-V SoC design."
+  }
+ ],
+ "PowerPC 5000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "PowerPC 5000 is Freescale/NXP automotive MCU family."
+  }
+ ],
+ "PowerPC MPC5xx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "MPC5xx is a PowerPC MCU family with integrated peripherals."
+  }
+ ],
+ "PowerQUICC II": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "PowerQUICC II is a communications SoC generation."
+  }
+ ],
+ "PowerQUICC III": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "PowerQUICC III is a communications SoC generation."
+  }
+ ],
+ "Propeller": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Parallax Propeller is a multicore MCU with on-chip RAM and I/O."
+  }
+ ],
+ "QIP": [
+  {
+   "first_why": "Unclear what QIP refers to as a chip.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Disambiguation page; no identifiable chip behind the name."
+  }
+ ],
  "QUICC": [
   {
    "outcome": "accepted",
@@ -4096,6 +7009,33 @@
    "verdict": "accept",
    "when": "2026-12-18 02:02 UTC",
    "why": "Motorola QUICC is integrated communications controller family, like PowerQUICC"
+  }
+ ],
+ "Qorivva": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Qorivva is Freescale's MPC56xx automotive MCU family."
+  }
+ ],
+ "Qualcomm Atheros QCA9558": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "QCA9558 is a MIPS Wi-Fi router SoC."
+  }
+ ],
+ "Qualcomm CSR8675": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "CSR8675 is a Bluetooth audio SoC with integrated DSP and CPU."
   }
  ],
  "Qualcomm MSM7501A": [
@@ -4176,6 +7116,27 @@
    "why": "Two chips combined in one line; each should be listed separately"
   }
  ],
+ "R32C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "R32C is a Renesas MCU family like M16C."
+  }
+ ],
+ "R8070": [
+  {
+   "first_why": "R8070 identity and scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Rockwell 8070-series microcontroller with on-chip RAM and ROM."
+  }
+ ],
  "RP2350A": [
   {
    "of": "RP2350",
@@ -4216,6 +7177,33 @@
    "why": "RP2350 variant with stacked flash."
   }
  ],
+ "RS08": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Freescale RS08 is an 8-bit MCU family."
+  }
+ ],
+ "RS13100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "RS13100 is a Silicon Labs/Redpine wireless MCU SoC."
+  }
+ ],
+ "RS14100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "RS14100 is a Silicon Labs/Redpine wireless MCU SoC."
+  }
+ ],
  "RZ1717": [
   {
    "first_why": "Samsung RZ1717 listed in SoC list; obscure, unverified",
@@ -4236,6 +7224,123 @@
    "verdict": "unsure",
    "when": "2026-12-22 04:45 UTC",
    "why": "Unknown entry; cannot tell if chip or device model"
+  },
+  {
+   "first_why": "Samsung RZ1717 listed in SoC list; obscure, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Unknown entry; cannot tell if chip or device model"
+  },
+  {
+   "first_why": "Samsung RZ1717 listed in SoC list; obscure, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Unknown entry; cannot tell if chip or device model"
+  }
+ ],
+ "Rabbit 3000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Rabbit 3000 is an integrated embedded microprocessor/MCU."
+  }
+ ],
+ "Rabbit 4000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Rabbit 4000 is an integrated embedded MCU."
+  }
+ ],
+ "Rabbit 5000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Rabbit 5000 is an integrated embedded MCU with Ethernet."
+  }
+ ],
+ "Rabbit 6000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Rabbit 6000 is an integrated embedded MCU."
+  }
+ ],
+ "Ralink RT3052": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "RT3052 is a MIPS router SoC."
+  }
+ ],
+ "Ralink RT5350": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "RT5350 is a MIPS router SoC."
+  }
+ ],
+ "Rascal": [
+  {
+   "first_why": "Ambiguous name; unclear whether chip or board.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Likely the Rascal Micro board, a product rather than a chip."
+  }
+ ],
+ "Realtek RTD1295": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "RTD1295 is an Arm media SoC."
+  }
+ ],
+ "Regency Systems R2C": [
+  {
+   "first_why": "Obscure; unclear if a chip or a product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Early microcomputer product or company, not a chip."
+  }
+ ],
+ "Renesas R8C/Tiny": [
+  {
+   "of": "Renesas R8C",
+   "outcome": "aliased to Renesas R8C",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "R8C/Tiny is a sub-line of the R8C family."
   }
  ],
  "Rockchip RK2806": [
@@ -4394,6 +7499,51 @@
    "why": "Publicly announced Rockchip flagship SoC succeeding RK3588."
   }
  ],
+ "Rockwell R6501": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "R6501 is a 6502-based MCU with on-chip RAM and I/O."
+  }
+ ],
+ "Rockwell R6511": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "R6511 is a 6502-based MCU with on-chip RAM, UART, I/O."
+  }
+ ],
+ "S08": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "S08 is Freescale's HCS08 MCU family."
+  }
+ ],
+ "S1 Core": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "S1 Core is a SPARC CPU core, not a full SoC."
+  }
+ ],
+ "S1C6x": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Epson S1C6x is a 4-bit MCU family with on-chip memory and I/O."
+  }
+ ],
  "SA9000P • AI Accelerator": [
   {
    "first_why": "Qualcomm automotive AI accelerator listing with bullet text; name unclear",
@@ -4414,6 +7564,146 @@
    "verdict": "accept",
    "when": "2026-12-22 04:45 UTC",
    "why": "SA9000P is a real Qualcomm automotive AI accelerator SoC"
+  },
+  {
+   "first_why": "Qualcomm automotive AI accelerator listing with bullet text; name unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "SA9000P is a real Qualcomm automotive AI accelerator SoC"
+  },
+  {
+   "first_why": "Qualcomm automotive AI accelerator listing with bullet text; name unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "SA9000P is a real Qualcomm automotive AI accelerator SoC"
+  }
+ ],
+ "SHAKTI": [
+  {
+   "first_why": "SHAKTI is a processor family of cores and SoCs; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "IIT Madras RISC-V program with fabricated SoCs such as RIMO and Moushik."
+  }
+ ],
+ "SHARC": [
+  {
+   "first_why": "DSP family with on-chip memory and I/O; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Single-chip DSP family with on-chip memory and I/O; later models are SoCs."
+  }
+ ],
+ "SM2XX": [
+  {
+   "first_why": "SM2XX identity unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Listed single-chip microcontroller series."
+  }
+ ],
+ "SM321": [
+  {
+   "first_why": "SM321 identity unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Listed single-chip microcontroller part."
+  }
+ ],
+ "SM323": [
+  {
+   "first_why": "SM323 identity unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Listed single-chip microcontroller part."
+  }
+ ],
+ "SM325": [
+  {
+   "first_why": "SM325 identity unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Listed single-chip microcontroller part."
+  }
+ ],
+ "SM330": [
+  {
+   "first_why": "SM330 identity unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Listed single-chip microcontroller part."
+  }
+ ],
+ "SM340": [
+  {
+   "first_why": "Unclear MCU family; not verifiable from the line.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Listed single-chip microcontroller part."
+  }
+ ],
+ "SM350": [
+  {
+   "first_why": "Unclear MCU family; not verifiable from the line.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Listed single-chip microcontroller part."
+  }
+ ],
+ "SM370": [
+  {
+   "first_why": "Unclear MCU family; not verifiable from the line.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Listed single-chip microcontroller part."
   }
  ],
  "SM4850 [ 83 ]": [
@@ -4435,6 +7725,26 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): TMS320F28xx (TI C2000 F28x is a DSP-style MCU family; the evidence line is a mismatched Snapdragon list reconstruction, and the name is a wildcard pattern rather than a specific named chip. Not clearly an SoC; unsure.)",
    "verdict": "unsure",
    "when": "2026-12-22 04:45 UTC",
+   "why": "Cannot confirm which Snapdragon uses SM4850"
+  },
+  {
+   "first_why": "Qualcomm model number with citation junk; real model uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Cannot confirm which Snapdragon uses SM4850"
+  },
+  {
+   "first_why": "Qualcomm model number with citation junk; real model uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:22 UTC",
    "why": "Cannot confirm which Snapdragon uses SM4850"
   }
  ],
@@ -4471,6 +7781,26 @@
    "verdict": "unsure",
    "when": "2026-12-22 04:45 UTC",
    "why": "Cannot confirm which Snapdragon uses SM6850"
+  },
+  {
+   "first_why": "Qualcomm model number with citation junk",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Cannot confirm which Snapdragon uses SM6850"
+  },
+  {
+   "first_why": "Qualcomm model number with citation junk",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Cannot confirm which Snapdragon uses SM6850"
   }
  ],
  "SM7635 [ 179 ]": [
@@ -4495,6 +7825,28 @@
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
    "why": "Part number for the Snapdragon 7s Gen 3"
+  },
+  {
+   "first_why": "Qualcomm model number with citation junk",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Snapdragon 7s Gen 3",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Part number for the Snapdragon 7s Gen 3"
+  },
+  {
+   "first_why": "Qualcomm model number with citation junk",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Snapdragon 7s Gen 3",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Part number for the Snapdragon 7s Gen 3"
   }
  ],
  "SM8425": [
@@ -4504,6 +7856,97 @@
    "verdict": "accept",
    "when": "2026-12-18 02:02 UTC",
    "why": "Qualcomm SM8425 is a real Snapdragon part number"
+  }
+ ],
+ "SPARClite": [
+  {
+   "first_why": "Embedded SPARC family with on-chip peripherals; core-vs-MCU boundary unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Fujitsu embedded SPARC chips with on-chip DRAM controller and peripherals."
+  }
+ ],
+ "SPC5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Automotive MCU family, like Renesas RH850."
+  }
+ ],
+ "SPC700": [
+  {
+   "first_why": "SNES audio CPU; part of a sound module, unclear if a whole system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "SPC700 is the CPU core; the S-SMP is the chip around it."
+  }
+ ],
+ "SPC900 series": [
+  {
+   "first_why": "Unclear MCU series.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Sony microcontroller series listed among common microcontrollers."
+  }
+ ],
+ "SPC970 series": [
+  {
+   "first_why": "Unclear MCU series.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Sony microcontroller series listed among common microcontrollers."
+  }
+ ],
+ "SR110 series": [
+  {
+   "first_why": "Unclear MCU series.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Microcontroller series listed among common microcontrollers."
+  }
+ ],
+ "ST10": [
+  {
+   "of": "Infineon C166",
+   "outcome": "aliased to Infineon C166",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "ST10 is an STMicro derivative of the C166 family."
+  }
+ ],
+ "ST20": [
+  {
+   "first_why": "ST20 is a CPU core family with some integrated SoC variants.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "ST20 is a transputer-derived core family; name the specific chips."
   }
  ],
  "ST33K": [
@@ -4526,6 +7969,68 @@
    "verdict": "accept",
    "when": "2026-12-22 04:45 UTC",
    "why": "Secure MCU with on-chip memory, crypto and peripherals"
+  },
+  {
+   "first_why": "ST33K is a secure-element MCU; SoC status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Secure MCU with on-chip memory, crypto and peripherals"
+  },
+  {
+   "first_why": "ST33K is a secure-element MCU; SoC status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Secure MCU with on-chip memory, crypto and peripherals"
+  }
+ ],
+ "ST6": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "STMicroelectronics ST6 MCU family"
+  }
+ ],
+ "ST6 and ST7": [
+  {
+   "first_why": "Combined title of two MCU families; ST7 is the single answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Combined title of two families, not one answer."
+  }
+ ],
+ "ST6/ST7": [
+  {
+   "first_why": "Combined ST6/ST7 entry; not one answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Combined ST6/ST7 entry, not one answer."
+  }
+ ],
+ "ST7": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "STMicro ST7 8-bit MCU family with on-chip memory and peripherals."
   }
  ],
  "STM32 MP2": [
@@ -4672,6 +8177,51 @@
    "why": "STM32W108 is a wireless SoC microcontroller."
   }
  ],
+ "STM8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "STM8 MCU family, like accepted STM32."
+  }
+ ],
+ "STMicroelectronics ST6": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "ST6 is an 8-bit MCU family with on-chip memory."
+  }
+ ],
+ "STMicroelectronics ST7": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "ST7 is an 8-bit MCU family with on-chip peripherals."
+  }
+ ],
+ "STMicroelectronics STPC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "STPC is an x86 PC-on-a-chip SoC."
+  }
+ ],
+ "STMicroelectronics STi7105": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "STi7105 is a set-top box SoC."
+  }
+ ],
  "SW6100": [
   {
    "first_why": "Two parts in one line; SW6100 is Qualcomm Snapdragon-related wearable chip",
@@ -4694,6 +8244,112 @@
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
    "why": "Part number for the Snapdragon Wear 4100 and 4100+"
+  },
+  {
+   "first_why": "Two parts in one line; SW6100 is Qualcomm Snapdragon-related wearable chip",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Snapdragon Wear 4100",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Part number for the Snapdragon Wear 4100 and 4100+"
+  },
+  {
+   "first_why": "Two parts in one line; SW6100 is Qualcomm Snapdragon-related wearable chip",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Snapdragon Wear 4100",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Part number for the Snapdragon Wear 4100 and 4100+"
+  }
+ ],
+ "Secure Micros Family": [
+  {
+   "first_why": "Dallas secure microcontroller family; scope fit uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Generic descriptive label, not a name a player would type."
+  }
+ ],
+ "Seiko Epson S1C17": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "S1C17 is an MCU family with on-chip memory and peripherals."
+  }
+ ],
+ "Seiko Epson S1C33": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "S1C33 is an Epson MCU family with on-chip memory and peripherals."
+  }
+ ],
+ "Seiko Epson S1C6x": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "S1C6x is an Epson 4-bit MCU family with integrated peripherals."
+  }
+ ],
+ "Seiko Epson S1C88": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Seiko Epson S1C88 MCU family"
+  }
+ ],
+ "Sigma Designs SMP8635": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "SMP8635 is a media-player SoC."
+  }
+ ],
+ "SigmaStar SSC335": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "SigmaStar SSC335 is an IP camera SoC."
+  }
+ ],
+ "Silicon Labs EFM8 series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Silicon Labs EFM8 MCU family with integrated peripherals."
+  }
+ ],
+ "Slotket": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Slotket is a CPU socket adapter, not a chip."
   }
  ],
  "Snapdragon 208": [
@@ -5216,6 +8872,187 @@
    "why": "Two platforms combined in one line, with citation junk"
   }
  ],
+ "Stealey": [
+  {
+   "first_why": "Intel A100 Stealey; integration level unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Intel A100 CPU paired with a separate Poulsbo chipset, not an SoC."
+  }
+ ],
+ "Stellaris": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "TI Stellaris Cortex-M MCU family, like Tiva."
+  }
+ ],
+ "Stellaris and Tiva families": [
+  {
+   "of": "Stellaris",
+   "outcome": "left: alias of 'Stellaris', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Combined name for Stellaris and its successor Tiva line."
+  }
+ ],
+ "Sunplus SPG243": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Sunplus SPG243 is a SunPlus microcontroller/SoC used in toys and consoles."
+  }
+ ],
+ "Sunway SW26010": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Sunway SW26010 many-core processor with integrated memory controllers and NoC."
+  }
+ ],
+ "SuperH": [
+  {
+   "first_why": "Renesas SuperH family of MCUs/SoCs but also a CPU architecture.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Single-vendor MCU/SoC family like AVR; integrated SH chips."
+  }
+ ],
+ "System Manager": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "System Manager is a generic term, not a chip."
+  }
+ ],
+ "TI AM335x": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "TI Sitara AM335x is an Arm SoC family (BeagleBone)."
+  }
+ ],
+ "TI MSPM0": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "MSPM0 is an MCU family like MSPM0/MSP432, integrated memory and peripherals."
+  }
+ ],
+ "TI TMS1000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "TMS1000 is an early single-chip microcomputer; historical ruling."
+  }
+ ],
+ "TI TMS370": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "TMS370 is an MCU family with on-chip memory and peripherals."
+  }
+ ],
+ "TLCS-47": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Toshiba TLCS-47 4-bit MCU family with on-chip memory and I/O."
+  }
+ ],
+ "TLCS-870": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Toshiba TLCS-870 MCU family."
+  }
+ ],
+ "TLCS-900": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Toshiba TLCS-900 MCU family."
+  }
+ ],
+ "TLE984x": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Infineon TLE984x MCU family with integrated peripherals."
+  }
+ ],
+ "TLE986x": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Infineon TLE986x MCU family with integrated peripherals."
+  }
+ ],
+ "TLE987x": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Infineon TLE987x MCU family with integrated peripherals."
+  }
+ ],
+ "TMS1000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "TMS1000 is a historical single-chip microcomputer family."
+  }
+ ],
+ "TMS320": [
+  {
+   "first_why": "TI DSP family; some members integrate peripherals, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "TI DSP/MCU family with on-chip memory and peripherals (C2000)."
+  }
+ ],
  "TMS320F28xx": [
   {
    "outcome": "left: the precision guard flagged it (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.)",
@@ -5233,6 +9070,53 @@
    "verdict": "accept",
    "when": "2026-12-22 04:45 UTC",
    "why": "TI C2000 TMS320F28x MCU family with on-chip memory and peripherals."
+  },
+  {
+   "first_why": "TI C2000 MCU family with a wildcard name; typeability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "TI C2000 TMS320F28x MCU family with on-chip memory and peripherals."
+  },
+  {
+   "first_why": "TI C2000 MCU family with a wildcard name; typeability unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "TI C2000 TMS320F28x MCU family with on-chip memory and peripherals."
+  }
+ ],
+ "TMS370": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "TI TMS370 MCU family"
+  }
+ ],
+ "TMS7000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "TI TMS7000 8-bit MCU family with on-chip memory and I/O."
+  }
+ ],
+ "TX19A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Toshiba TX19A MCU family."
   }
  ],
  "Tegra 600": [
@@ -5302,6 +9186,108 @@
    "why": "Distinct 2019 refresh of Tegra X1."
   }
  ],
+ "Tenstorrent Blackhole": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Tenstorrent Blackhole is an AI chip integrating RISC-V cores with I/O."
+  }
+ ],
+ "Texas Instruments TMS1000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "TMS1000 is a historical single-chip microcomputer."
+  }
+ ],
+ "Texas Instruments TMS1100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "TMS1100 is a historical single-chip microcomputer."
+  }
+ ],
+ "TigerSHARC": [
+  {
+   "first_why": "DSP family; borderline for SoC scope.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "DSP family with on-chip memory and link-port I/O."
+  }
+ ],
+ "Tiva C Series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "TI Tiva C Series MCU family."
+  }
+ ],
+ "Toshiba TLCS": [
+  {
+   "first_why": "Umbrella article over TLCS-47/870/900; individual lines may be answers.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Toshiba microcontroller family with integrated peripherals."
+  }
+ ],
+ "TriCore": [
+  {
+   "first_why": "Infineon TriCore is an architecture and MCU family; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Infineon automotive MCU family, like the accepted RH850."
+  }
+ ],
+ "V.R. Technology VT02": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "VT02 is a NES-on-chip SoC by VRT."
+  }
+ ],
+ "V.R. Technology VT03": [
+  {
+   "first_why": "VT03 is a NES-on-chip clone SoC; real but obscure, naming uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Real NES-on-a-chip SoC from V.R. Technology."
+  }
+ ],
+ "VIA APC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "VIA APC is a board/device, not a chip."
+  }
+ ],
  "VIA WonderMedia WM8505/8650": [
   {
    "first_why": "Combined WonderMedia WM8505 and WM8650 SoCs; real but two chips",
@@ -5312,6 +9298,81 @@
    "verdict": "reject",
    "when": "2026-12-18 02:02 UTC",
    "why": "Two chips combined in one line; each should be listed separately"
+  }
+ ],
+ "Vikram 32": [
+  {
+   "first_why": "ISRO processor; unclear whether it integrates system blocks.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "ISRO processor; unclear whether it integrates system blocks."
+  }
+ ],
+ "Vortex86EX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Vortex86EX is an x86 SoC with integrated peripherals from DM&P."
+  }
+ ],
+ "W65C134": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "W65C134 is a 65C02-based MCU with on-chip RAM and I/O."
+  }
+ ],
+ "W65C265": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "W65C265 is a 65C816-based MCU with on-chip memory and peripherals."
+  }
+ ],
+ "WCH CH32V003": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "CH32V003 is a RISC-V MCU with on-chip memory and peripherals, like RP2040-class chips."
+  }
+ ],
+ "WCH CH582": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "CH582 is a RISC-V BLE MCU SoC with integrated radio."
+  }
+ ],
+ "WinnerMicro W800": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "W800 is a WinnerMicro Wi-Fi/BT IoT SoC."
+  }
+ ],
+ "X-HEEP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "X-HEEP is an open-source RISC-V research SoC platform."
   }
  ],
  "X1-26-101": [
@@ -5332,6 +9393,64 @@
    "why": "Snapdragon X2 Elite Extreme model number, real"
   }
  ],
+ "XC2000 family": [
+  {
+   "of": "XE166",
+   "outcome": "left: alias of 'XE166', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "XC2000 is Infineon's successor MCU family in the C166 line; unsure it's separate, treat as family variant"
+  }
+ ],
+ "XC800": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Infineon XC800 is an 8051-based MCU family with on-chip memory and peripherals"
+  }
+ ],
+ "XCore XS1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "XMOS XS1 is a multicore microcontroller family with integrated memory and I/O"
+  }
+ ],
+ "XE166": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Infineon XE166 is a C166-based MCU family, like the accepted C166"
+  }
+ ],
+ "XE8000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Infineon XE8000 is a real MCU family with integrated memory and peripherals"
+  }
+ ],
+ "XMC": [
+  {
+   "first_why": "XMC is Infineon's ARM MCU brand; page is a disambiguation, ambiguous name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Infineon XMC ARM microcontroller families with integrated peripherals."
+  }
+ ],
  "Xiaomi Xring O3": [
   {
    "outcome": "accepted",
@@ -5339,6 +9458,82 @@
    "verdict": "accept",
    "when": "2026-12-18 02:02 UTC",
    "why": "Xiaomi XRING SoC line, real"
+  }
+ ],
+ "Z8 Encore!": [
+  {
+   "of": "Zilog eZ8 Encore!",
+   "outcome": "aliased to Zilog eZ8 Encore!",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Z8 Encore! is the same family as accepted eZ8 Encore!"
+  }
+ ],
+ "Z80182": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Zilog Z80182 is an integrated Z80 with serial, I/O and peripherals"
+  }
+ ],
+ "ZFx86": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "ZFx86 is a real x86 system-on-chip from ZF Micro Devices."
+  }
+ ],
+ "Zhaoxin KX-6000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Zhaoxin KX-6000 is an x86 SoC with integrated memory controller and I/O."
+  }
+ ],
+ "Zilog Z180": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Z180 is a Z80 with integrated MMU, UARTs, DMA and timers on one chip"
+  }
+ ],
+ "Zilog Z280": [
+  {
+   "first_why": "Z280 is a CPU with on-chip MMU and cache; SoC status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "CPU with on-chip MMU, cache, DMA, UART and timers."
+  }
+ ],
+ "Zilog Z80000": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Z80000 is a standalone 32-bit CPU, not a system on chip"
+  }
+ ],
+ "dsPIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "dsPIC is Microchip's DSC family with on-chip memory and peripherals"
   }
  ],
  "i.MX 6 Dual": [
@@ -5616,6 +9811,28 @@
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
    "why": "Reduced variant of i.MX21."
+  },
+  {
+   "first_why": "Reduced variant of i.MX21; may be an alias",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "i.MX21",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Reduced variant of i.MX21."
+  },
+  {
+   "first_why": "Reduced variant of i.MX21; may be an alias",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "i.MX21",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Reduced variant of i.MX21."
   }
  ],
  "i.MX233": [
@@ -5692,6 +9909,28 @@
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
    "why": "Reduced variant of i.MX27."
+  },
+  {
+   "first_why": "Reduced variant of i.MX27; may be an alias",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "i.MX27",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Reduced variant of i.MX27."
+  },
+  {
+   "first_why": "Reduced variant of i.MX27; may be an alias",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "i.MX27",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "Reduced variant of i.MX27."
   }
  ],
  "i.MX280": [
@@ -5767,6 +10006,28 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): TMS320F28xx (TI C2000 F28x is a DSP-style MCU family; the evidence line is a mismatched Snapdragon list reconstruction, and the name is a wildcard pattern rather than a specific named chip. Not clearly an SoC; unsure.)",
    "verdict": "alias",
    "when": "2026-12-22 04:45 UTC",
+   "why": "Reduced variant of i.MX31."
+  },
+  {
+   "first_why": "Reduced variant of i.MX31; may be an alias",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "i.MX31",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Reduced variant of i.MX31."
+  },
+  {
+   "first_why": "Reduced variant of i.MX31; may be an alias",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "i.MX31",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 02:22 UTC",
    "why": "Reduced variant of i.MX31."
   }
  ],
@@ -5951,6 +10212,24 @@
    "verdict": "reject",
    "when": "2026-12-18 02:02 UTC",
    "why": "Samsung earbuds product, a device rather than a chip"
+  }
+ ],
+ "μCOM-4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "NEC μCOM-4 is a historical single-chip microcomputer family"
+  }
+ ],
+ "μPSD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:22 UTC",
+   "why": "ST μPSD is an 8032-based MCU with flash and peripherals on one chip"
   }
  ]
 }

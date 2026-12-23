@@ -944,6 +944,29 @@
     "VRML"
    ]
   },
+  "VTK": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "lead": "The <b>Visualization Toolkit</b> (<b>VTK</b>) is a free software system for 3D computer graphics, image processing and scientific visualization.",
+   "missing": false,
+   "qid": "Q2307285",
+   "redirects": {
+    "VTK (File format)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from miscapitalisations",
+     "Redirects from subtopics"
+    ],
+    "VTK (file format)": [
+     "Redirects from subtopics"
+    ],
+    "Visualization Tookit": [],
+    "Visualization Toolkit": []
+   },
+   "title": "VTK",
+   "wikidata": [
+    "VTK"
+   ]
+  },
   "Wavefront .obj file": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1156,6 +1179,13 @@
    "redirect": false,
    "to": null
   },
+  "BDF": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "BDF"
+  },
   "Blaxxum": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1204,6 +1234,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Cinema 4D"
+  },
+  "Boundary representation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Boundary representation"
   },
   "CATIA Part": {
    "disambiguation": false,
@@ -1382,6 +1419,13 @@
    "redirect": true,
    "to": "3D Manufacturing Format"
   },
+  "Indexed 3D Scene Layer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Inventor Part": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1443,6 +1487,13 @@
   "Microstation CAD Drawing file format": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Misfit Model 3D": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1598,6 +1649,13 @@
    "redirect": false,
    "to": null
   },
+  "RenderMan Interface Bytestream": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Revit Family": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1611,6 +1669,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "SAT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SAT"
   },
   "STL file": {
    "disambiguation": false,
@@ -1696,6 +1761,20 @@
    "redirect": false,
    "to": "Suzanne"
   },
+  "UCD": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "UCD"
+  },
+  "VDB": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "VDB"
+  },
   "VRML XML": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1723,6 +1802,13 @@
    "rcats": [],
    "redirect": true,
    "to": "VRML"
+  },
+  "Visualization Tookit": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "VTK"
   },
   "Visualization Toolkit": {
    "disambiguation": false,

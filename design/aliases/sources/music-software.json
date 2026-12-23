@@ -2700,6 +2700,27 @@
    "redirect": false,
    "to": null
   },
+  "BM3": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BP2": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "BP2"
+  },
+  "Bars and Pipes": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Ben Finn": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2791,12 +2812,26 @@
    "redirect": true,
    "to": "Csound"
   },
+  "DMP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "DMP"
+  },
   "Denny Jaeger": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Synclavier"
+  },
+  "EZD": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "EZD"
   },
   "Ecasound": {
    "disambiguation": false,
@@ -2909,6 +2944,13 @@
    "rcats": [],
    "redirect": true,
    "to": "LilyPond"
+  },
+  "GROOVE System": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Gadget": {
    "disambiguation": false,
@@ -3024,6 +3066,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Logic Pro"
+  },
+  "Loopy": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Loopy"
   },
   "MAGIX Samplitude/ Sequoia": {
    "disambiguation": false,
@@ -3176,6 +3225,13 @@
    "redirect": true,
    "to": "MUSIC-N"
   },
+  "Music Studio": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Music Writer": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3218,6 +3274,13 @@
    "redirect": true,
    "to": "Logic Pro"
   },
+  "Note Processor": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Novel Intervallic Network Jamming Architecture for Music": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3254,6 +3317,13 @@
    "rcats": [],
    "redirect": true,
    "to": "MusiXTeX"
+  },
+  "PTE": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "PTE"
   },
   "Patcher": {
    "disambiguation": false,
@@ -3475,12 +3545,40 @@
    "redirect": false,
    "to": null
   },
+  "Steinberg Dorico": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Steinberg HALion": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Steinberg HALion Symphonic Orchestra": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "HALion"
+  },
+  "Steinberg WaveLab": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Surge": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Surge"
   },
   "Synclavier PSMT": {
    "disambiguation": false,
@@ -3495,6 +3593,15 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "SynthV": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Synthesizer V"
   },
   "Tidal": {
    "disambiguation": true,
@@ -3547,6 +3654,13 @@
    "redirect": false,
    "to": null
   },
+  "Zebra": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Zebra"
+  },
   "alexfose": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3567,6 +3681,16 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "hUGE": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Huge"
   },
   "iiwusynth": {
    "disambiguation": false,

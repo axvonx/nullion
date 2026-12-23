@@ -1,0 +1,26 @@
+--- opus call, 29s, exit 0, prompt 9867 chars, stdout 8702 chars
+]},
+{"name": "jGRASP", "aliases": ["GRASP"]},
+{"name": "Small Basic", "aliases": ["Microsoft Small Basic"]},
+{"name": "Mu", "aliases": ["Mu Editor"]},
+{"name": "KTurtle", "aliases": []},
+{"name": "Alice", "aliases": ["Alice 3"]}
+], "sources": [
+{"kind": "wiki", "ref": "Category:Educational programming languages", "path": "", "why": "includes beginner languages with their environments"},
+{"kind": "wiki", "ref": "Category:Integrated development environments", "path": "", "why": "includes the teaching IDEs"}
+]},
+{"kind": "Mobile, console and device platform SDK IDEs", "why": "Platform owners ship them with their own SDKs, and many died with the platform.", "answers": [
+{"name": "DevEco Studio", "aliases": ["Huawei DevEco Studio"]},
+{"name": "Tizen Studio", "aliases": ["Samsung Tizen Studio"]},
+{"name": "Momentics", "aliases": ["QNX Momentics", "Momentics IDE"]},
+{"name": "Carbide.c++", "aliases": ["Carbide", "Nokia Carbide.c++"]},
+{"name": "AIDE", "aliases": ["Android IDE"]},
+{"name": "Swift Playgrounds", "aliases": ["Swift Playground"]},
+{"name": "WeChat DevTools", "aliases": ["WeChat Developer Tools"]},
+{"name": "Wind River Workbench", "aliases": ["Workbench", "VxWorks Workbench"]}
+], "sources": [
+{"kind": "wiki", "ref": "Category:Mobile software programming tools", "path": "", "why": "collects mobile platform development tools"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Mobile_app_development", "path": "", "why": "tables of mobile platforms and their IDEs"}
+]}
+]}
+stderr: usage: 7167 in, 4120 out

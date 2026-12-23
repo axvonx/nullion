@@ -1777,6 +1777,13 @@
    "redirect": true,
    "to": "Active record pattern"
   },
+  "Async Request-Reply": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Bill Pugh singleton": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1906,6 +1913,13 @@
    "redirect": true,
    "to": "Iterator pattern"
   },
+  "Data Access Object Factory": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Data access object (DAO) design pattern": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1914,6 +1928,22 @@
    ],
    "redirect": true,
    "to": "Data access object"
+  },
+  "Dead Letter Queue": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Deferred": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from ambiguous terms"
+   ],
+   "redirect": true,
+   "to": "Defer"
   },
   "Delegate method": {
    "disambiguation": false,
@@ -2020,6 +2050,13 @@
    "redirect": true,
    "to": "Servant (design pattern)"
   },
+  "Dirty Bit": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "The Time (Dirty Bit)"
+  },
   "Domain object model": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2062,6 +2099,13 @@
    "redirect": true,
    "to": "Observer pattern"
   },
+  "Expert": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Expert"
+  },
   "Factory class": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2076,6 +2120,13 @@
    "redirect": true,
    "to": "Factory (object-oriented programming)"
   },
+  "Fake": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Fake"
+  },
   "Fluent API": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2089,6 +2140,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Future": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Future"
   },
   "Hierarchical visitor pattern": {
    "disambiguation": false,
@@ -2113,6 +2171,20 @@
    "redirect": true,
    "to": "Template method pattern"
   },
+  "Horizontal Partitioning": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Identity Federation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Impersonator pattern": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2123,6 +2195,13 @@
   "Loan Pattern": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Look-Aside Cache": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2155,6 +2234,20 @@
    "redirect": true,
    "to": "Model–view–controller"
   },
+  "Main Loop": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Materialised View": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Mementto pattern": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2182,6 +2275,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Mixin"
+  },
+  "Mock": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Mock"
   },
   "Model Objects": {
    "disambiguation": false,
@@ -2298,6 +2398,13 @@
    "redirect": true,
    "to": "Factory method pattern"
   },
+  "Outbox": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Email"
+  },
   "Outbox pattern": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2364,6 +2471,45 @@
    "redirect": true,
    "to": "Bridge pattern"
   },
+  "Pipe": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Pipe"
+  },
+  "Pipe and Filter Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pipeline (software)"
+  },
+  "Pipeline programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pipeline (software)"
+  },
+  "Pipes": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from ambiguous terms",
+    "Redirects from plurals"
+   ],
+   "redirect": true,
+   "to": "Pipe"
+  },
+  "Plug-in Architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Producers-consumers": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2400,6 +2546,13 @@
    ],
    "redirect": true,
    "to": "Publish–subscribe pattern"
+  },
+  "Rate Limiting": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Read and write lock pattern": {
    "disambiguation": false,
@@ -2461,6 +2614,13 @@
    "redirect": true,
    "to": "Resource acquisition is initialization"
   },
+  "Schwarz Counter": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Scope-based Resource Management": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2475,12 +2635,38 @@
    "redirect": true,
    "to": "Readers–writer lock"
   },
+  "Smart and Dumb Components": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Spy": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from common nouns",
+    "Redirects mentioned in hatnotes",
+    "Redirects to related topics"
+   ],
+   "redirect": true,
+   "to": "Espionage"
+  },
   "Strangler Application": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Stub": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Stub"
   },
   "Tagging interface": {
    "disambiguation": false,

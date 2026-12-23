@@ -67,3 +67,63 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - DarkMX HTTPS over Tor Protocol (suggested: race) — Description string from a list; the playable name is DarkMX itself.
+
+## 2026-12-23
+
+- Arweave (suggested: leak) — Permanent blockchain storage network, closer to the storage exclusion than file sharing.
+- Filecoin (suggested: leak) — Incentivized storage marketplace; its categories include cloud applications and file hosting.
+- croc (suggested: race) — Relay-assisted point-to-point transfer tool, not a file-sharing network.
+- AmbaCoin (suggested: heisenbug) — AmbaCoin is a cryptocurrency/storage project, not a file-sharing network.
+- Anna's Archive (suggested: leak) — Shadow library search engine, not a P2P network or client.
+- BATON | BATON Overlay (suggested: heisenbug) — BATON is an overlay data structure, not a file-sharing program.
+- BTDigg (suggested: race) — BTDigg is a DHT search engine, not a network or client.
+- BitVault (suggested: heisenbug) — BitVault is a research storage architecture, not a file-sharing network.
+- Bitzi (suggested: race) — Bitzi is a file metadata catalog, not a sharing network.
+- Broadcatching (suggested: race) — Broadcatching is a generic technique, not a named network.
+- Chomikuj (suggested: leak) — Chomikuj is a file hosting service, closer to cloud storage.
+- Chord (suggested: race) — DHT lookup algorithm, not a file-sharing network or client.
+- Content Addressable Network (CAN) | Content addressable network (suggested: race) — DHT research design, not a file-sharing network or client.
+- DHT (suggested: race) — DHT is a generic term.
+- Darknet (suggested: race) — Darknet is a generic concept.
+- Distributed hash table (suggested: race) — Distributed hash table is a generic term.
+- Emerald Program (suggested: heisenbug) — Emerald Program is not a file-sharing network.
+- End System Multicast (suggested: race) — End System Multicast is a multicast concept, not file sharing.
+- Globule (suggested: heisenbug) — Globule is a CDN/web replication tool, not file sharing.
+- Hector (suggested: heisenbug) — Distributed storage entry, not P2P file sharing.
+- Jigdo (suggested: race) — Assembles images from HTTP/FTP mirrors; not peer-to-peer.
+- KickassTorrents (suggested: npe) — KickassTorrents is a torrent index website, not a network or client.
+- Koorde (suggested: heisenbug) — DHT algorithm, not a file-sharing network or client.
+- Kubity (suggested: heisenbug) — Cloud storage service for 3D content; out of scope.
+- LIBOX (suggested: heisenbug) — LIBOX is a cloud file-sharing service, out of scope.
+- Legion (suggested: heisenbug) — Grid computing system, not file sharing.
+- Library Genesis (suggested: race) — Library Genesis is a website/shadow library, not a P2P network or client.
+- MObStor (suggested: heisenbug) — MObStor is Yahoo's cloud object storage.
+- MagmaFS (suggested: heisenbug) — MagmaFS is a distributed filesystem, not a file-sharing network.
+- Moozone (suggested: leak) — Categorized as cloud storage and file hosting; out of scope.
+- MyIrcDcLinks (suggested: race) — Direct Connect hub-linking utility, not a client or network.
+- NetChatLink (suggested: race) — Direct Connect hub-linking utility, not a client or network.
+- Norton Zone (suggested: heisenbug) — Norton Zone is cloud file sharing, out of scope.
+- OpenAutonomy (suggested: heisenbug) — OpenAutonomy is a distributed storage project, not a file-sharing network.
+- P-Grid (suggested: heisenbug) — P-Grid is a P2P overlay research system, not file sharing.
+- P2PTV (suggested: heisenbug) — P2PTV is a generic category of streaming, not a named network.
+- PAST | PAST storage utility (suggested: heisenbug) — PAST is a storage utility research system, not file sharing.
+- PPS (suggested: heisenbug) — PPStream is P2P video streaming, not file sharing.
+- Pastry (suggested: race) — Pastry is a DHT overlay research protocol, not file sharing.
+- Putlocker (suggested: race) — Putlocker is a streaming website.
+- Pydio (suggested: race) — Pydio is a self-hosted cloud file sharing platform.
+- RARBG (suggested: leak) — RARBG was a torrent indexing website, not a network or client.
+- Rawflow (suggested: heisenbug) — Peercasting streaming system, not file sharing.
+- RushTera (suggested: heisenbug) — RushTera is a distributed storage company/product, not P2P sharing.
+- Seeks (suggested: race) — Seeks is a P2P search engine, not file sharing.
+- Self-certifying File System (suggested: race) — Self-certifying File System is a network filesystem, not P2P sharing.
+- Tapestry (suggested: heisenbug) — Tapestry is a DHT overlay research system.
+- TomP2P (suggested: race) — TomP2P is a DHT library, not a file-sharing program.
+- WeTransfer (suggested: npe) — Cloud file-transfer service, not P2P.
+- Windows Live Mesh (suggested: race) — Cloud sync service by Microsoft, out of scope.
+- YIFY (suggested: leak) — Release group, not a network or program.
+- YaCy (suggested: race) — P2P search engine sharing an index, not a file-sharing network.
+- YourBittorrent (suggested: race) — Torrent indexing website, not a network or client.
+- Z-Library (suggested: race) — Shadow library website, not P2P network or client.
+- Zettabox (suggested: heisenbug) — Cloud storage service, out of scope.
+- jDCBot (suggested: heisenbug) — Java bot-building library, not a file-sharing program.
+- RuTracker | ruTracker.org (suggested: race) — Torrent tracker website, not a network or client.

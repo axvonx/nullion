@@ -1,10 +1,58 @@
 {
+ "2-way merge sort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called two-merge sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AA-sort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called AA sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AKS sorting network": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "AlphaSort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called alpha sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BlockQuicksort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called block quicksort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRadix sort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CRadix, cache-efficient radix sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cole's parallel merge sort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cole's merge sort, parallel merge sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Columnsort": [
@@ -23,12 +71,56 @@
    "when": "2026-12-21"
   }
  ],
+ "External merge sort": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/External_sorting",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called external mergesort, external sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Glidesort": [
+  {
+   "source": "github:scandum/quadsort README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called glide sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Grailsort": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Holy grailsort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called holy grail sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hyperquicksort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called hyper quicksort, hypercube quicksort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IPS4o": [
@@ -55,12 +147,262 @@
    "when": "2026-12-07"
   }
  ],
+ "K-way merge sort": [
+  {
+   "source": "local:refs/dads-terms.tsv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called multiway merge sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LCP merge sort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LCP mergesort, string mergesort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LearnedSort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called learned sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Onesweep": [
+  {
+   "source": "github:b0nes164/GPUSorting README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called onesweep radix sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Parallel sorting by regular sampling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PSRS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Peeksort": [
+  {
+   "source": "url:https://arxiv.org/abs/1805.04154",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called peek sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Powersort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 4-way powersort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quadsort": [
+  {
+   "source": "github:scandum/quadsort README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called quad sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Radix exchange sort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called radix exchange",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Randomized Shellsort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called randomised shell sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Shearsort": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "ShiversSort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Shivers sort, shiverssort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ska sort": [
+  {
+   "source": "github:Morwenn/cpp-sort docs/Sorters.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ska sort, ska_sort, skasort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Super Scalar String Sample Sort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called S5, pS5, string sample sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tree selection sort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called tree selection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VergeSort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called verge sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zig-zag sort": [
+  {
+   "source": "url:https://arxiv.org/abs/1403.2777",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called zigzag sort, zigzagsort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "adaptive ShiversSort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called adaptive Shivers sort, adaptive shiverssort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "address calculation sort": [
+  {
+   "source": "local:refs/dads-terms.tsv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called address calculation sorting",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "balanced k-way merge sort": [
+  {
+   "source": "local:refs/dads-terms.tsv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called balanced merge sort, k-way merge sort, multiway merge sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "balanced merge sort": [
+  {
+   "source": "local:refs/dads-terms.tsv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called balanced k-way merge sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "blitsort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called blit sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "block_indirect_sort": [
+  {
+   "source": "github:boostorg/sort include/boost/sort",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called block indirect sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/boostorg/sort/include/boost/sort",
+   "text": "block_indirect_sort",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "bucket oblivious sort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called oblivious bucket sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "bucket sort": [
@@ -71,12 +413,176 @@
    "when": "2026-12-06"
   }
  ],
+ "drop-merge sort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called drop merge sort, dropmerge sort, dropmergesort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "dual-pivot quicksort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DualPivotQuicksort, Yaroslavskiy quicksort, dual pivot quicksort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "flat_stable_sort": [
+  {
+   "source": "github:boostorg/sort include/boost/sort",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called flat stable sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/boostorg/sort/include/boost/sort",
+   "text": "flat_stable_sort",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "forward radix sort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called forward radixsort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "list insertion sort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called list insertion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "melsort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called encroaching lists sort, mel sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "merge sort": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_sorting_algorithms",
    "text": "bottom-up merge sort",
    "via": "authority-finds.py (sorting-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "poplar sort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called poplarsort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "rotate merge sort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rotation merge sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "rotatesort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called rotate sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "samplesort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hadoop TeraSort, tera sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "signature sort": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Integer_sorting",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called signature sorting",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "spinsort": [
+  {
+   "source": "github:Morwenn/cpp-sort docs/Sorters.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:boostorg/sort include/boost/sort",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called spin sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/boostorg/sort/include/boost/sort",
+   "text": "spinsort",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sqrtsort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sqrt sort, square root sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "vqsort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Highway vqsort, VQSort, vectorized quicksort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "α-merge sort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called alpha merge sort, alpha-merge sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "α-stack sort": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called alpha stack sort, alpha-stack sort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

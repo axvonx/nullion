@@ -1,10 +1,62 @@
 {
+ "AAFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AMI ACPI Firmware Table, ASUS AAFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ACPI RAS Feature Table": [
   {
    "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
    "text": "5.2.20. ACPI RAS Feature Table",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ACPI RAS2 Feature Table": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.21. ACPI RAS2 Feature Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.21. ACPI RAS2 Feature Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ASF!": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ASF, Alert Standard Format Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ASPT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AMD Secure Processor Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "ASPT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BATB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lenovo BATB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BDAT": [
@@ -29,6 +81,26 @@
    "text": "“CCEL”",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.35. CC Event Log ACPI Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CDIT": [
+  {
+   "source": "github:tianocore/edk2 MdePkg/Include/IndustryStandard/Acpi65.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Component Distance Information Table, Component Locality Distance Information Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CRAT": [
@@ -67,12 +139,66 @@
    "when": "2026-12-06"
   }
  ],
+ "DSDT (Differentiated System Description Table)": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.11.1. Differentiated System Description Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.11.1. Differentiated System Description Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DTPR": [
+  {
+   "source": "github:acpica/acpica source/common/ahtable.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DMA TXT Protection Ranges, TXT DMA Protection Ranges",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "DTPR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "DTPR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ECDT": [
   {
    "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
    "text": "Embedded Controller Boot Resources Table",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ERDT": [
+  {
+   "source": "github:acpica/acpica source/common/ahtable.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Enhanced Resource Director Technology table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ETDT": [
@@ -89,6 +215,162 @@
    "when": "2026-12-06"
   }
  ],
+ "FACS (Firmware ACPI Control Structure)": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.10. Firmware ACPI Control Structure",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.10. Firmware ACPI Control Structure",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FIDT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AMI FIDT, Firmware ID Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GSCI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GMCH SCI Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HMAT": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.28. Heterogeneous Memory Attribute Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBFT": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "IBFT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "IBFT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IERS": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "IERS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "IERS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IOVT": [
+  {
+   "source": "github:acpica/acpica source/common/ahtable.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called I/O Virtualization Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "IOVT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IRDT": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "IRDT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KEYP": [
+  {
+   "source": "github:acpica/acpica source/common/ahtable.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Key Programming Interface Table, Key Programming Interface table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "KEYP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "KEYP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LUFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lenovo LUFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MADT (Multiple APIC Description Table)": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.12. Multiple APIC Description Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.12. Multiple APIC Description Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MATR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Memory Address Translation Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MCHI": [
   {
    "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
@@ -101,6 +383,46 @@
    "text": "MCHI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MHSP": [
+  {
+   "source": "url:https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Microsoft Pluton Security Processor Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "MHSP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "MHSP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MRRM": [
+  {
+   "source": "github:acpica/acpica source/common/ahtable.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Memory Range and Region Mapping Table, Memory Range and Region Mapping table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "NBFT": [
@@ -117,6 +439,52 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.27. Non HDAudio Link Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Non-HDAudio Link Table": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "Non HDAudio Link Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSDT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Override System Description Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PDTT": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.29. Platform Debug Trigger Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PHAT": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.32. Platform Health Assessment Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "POAT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lenovo POAT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PRMT": [
@@ -127,12 +495,94 @@
    "when": "2026-12-06"
   }
  ],
+ "PSDT (Persistent System Description Table)": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.11.3. Persistent System Description Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.11.3. Persistent System Description Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PTDT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PTDT table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Platform Memory Topology Table": [
   {
    "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
    "text": "Platform Memory Topology Table",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RHCT": [
+  {
+   "source": "url:https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RISC-V Hart Capabilities Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "RHCT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RIMT": [
+  {
+   "source": "url:https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RISC-V IO Mapping Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "RIMT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RQSC": [
+  {
+   "source": "github:acpica/acpica source/common/ahtable.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RISC-V Quality of Service Controller table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "RQSC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "S3PT": [
@@ -171,6 +621,28 @@
    "when": "2026-12-06"
   }
  ],
+ "SDEV": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.27. Secure Devices",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSDT (Secondary System Description Table)": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.11.2. Secondary System Description Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.11.2. Secondary System Description Table",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "STAO": [
   {
    "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
@@ -199,6 +671,24 @@
    "text": "“SWFT”",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SoundWire File Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "SWFT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "SWFT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Smart Battery Table": [
@@ -231,6 +721,14 @@
    "when": "2026-12-06"
   }
  ],
+ "VIOT": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.32. Virtual I/O Translation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "WDDT": [
   {
    "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
@@ -245,6 +743,32 @@
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "XENV": [
+  {
+   "source": "url:https://uefi.org/acpi",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Xen Environment Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
+   "text": "XENV",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "XENV",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

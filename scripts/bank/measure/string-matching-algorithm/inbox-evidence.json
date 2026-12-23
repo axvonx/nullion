@@ -1,4 +1,34 @@
 {
+ "ABNDM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Approximate BNDM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Abrahamson's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Abrahamson, Abrahamson-Kosaraju",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alphabet-Friendly FM-index": [
+  {
+   "source": "url:http://pizzachili.dcc.uchile.cl/indexes.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AF-index, AFFM-index",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Apostolico–Crochemore algorithm": [
   {
    "source": "https://ligm.univ-eiffel.fr/~lecroq/string/",
@@ -23,6 +53,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Baeza-Yates-Navarro": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Baeza-Yates-Navarro algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Baeza-Yates-Perleberg": [
   {
    "source": "model memory",
@@ -37,6 +75,38 @@
    "text": "Berry-Ravindran algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Bidirectional FM-index": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 2FM-index, bidirectional BWT search",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Breslauer-Galil": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Breslauer-Galil algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chang-Marr": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Chang-Marr algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Clifford-Clifford": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Clifford-Clifford algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cole-Gottlieb-Lewenstein": [
@@ -55,6 +125,88 @@
    "when": "2026-12-06"
   }
  ],
+ "DFC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Direct Filter Classification",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EPSM": [
+  {
+   "source": "github:smart-tool/smart source/algos",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Exact Packed String Matching",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Exact Packed String Matching": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EPSM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Extended Backward Oracle Matching": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EBOM, Extended BOM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FDR": [
+  {
+   "source": "github:intel/hyperscan src/fdr",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:FDR (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FDR algorithm, Hyperscan FDR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FM-index": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FM-index backward search, Ferragina-Manzini backward search",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fast Average Optimal Shift-Or": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FAOSO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fast Search": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fast Search algorithm, Fast-Search",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Fischer–Paterson": [
   {
    "source": "https://en.wikipedia.org/wiki/String-searching_algorithm",
@@ -71,12 +223,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Forward SBNDM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FSBNDM, Forward Simplified BNDM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Galil–Giancarlo algorithm": [
   {
    "source": "https://ligm.univ-eiffel.fr/~lecroq/string/",
    "text": "Galil-Giancarlo algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Generic SIMD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Mula's algorithm, SIMD-friendly substring search",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "KMP Skip Search": [
@@ -93,6 +261,12 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KMR, Karp-Miller-Rosenberg algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Knuth-Morris-Pratt": [
@@ -103,12 +277,34 @@
    "when": "2026-12-06"
   }
  ],
+ "LZ-index": [
+  {
+   "source": "url:http://pizzachili.dcc.uchile.cl/indexes.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lempel-Ziv index, Navarro's LZ-index",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Maximal Shift algorithm": [
   {
    "source": "https://ligm.univ-eiffel.fr/~lecroq/string/",
    "text": "Maximal Shift algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MultiBDM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Multi-BDM, Multiple BDM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Not So Naive algorithm": [
@@ -127,12 +323,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Porat-Porat": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Porat and Porat streaming algorithm, Porat-Porat algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Quick Search": [
   {
    "source": "https://ligm.univ-eiffel.fr/~lecroq/string/",
    "text": "Quick Search algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RLFM-index": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RLFM, Run-length FM-index",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Reverse Colussi algorithm": [
@@ -151,12 +363,48 @@
    "when": "2026-12-06"
   }
  ],
+ "SSABS": [
+  {
+   "source": "github:smart-tool/smart source/algos",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SSABS algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSEF": [
+  {
+   "source": "github:smart-tool/smart source/algos",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SSE Filter, SSEF algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sellers algorithm": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Setwise Boyer-Moore-Horspool": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SBMH, Set-wise Boyer-Moore-Horspool",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Shift-Or": [
@@ -181,6 +429,28 @@
    "text": "String Matching on Ordered Alphabets algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TVSBS": [
+  {
+   "source": "github:smart-tool/smart source/algos",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TVSBS algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tarhio-Ukkonen": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tarhio-Ukkonen algorithm, approximate Boyer-Moore",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Teddy": [
@@ -215,12 +485,60 @@
    "when": "2026-12-06"
   }
  ],
+ "Two-Way Nondeterministic DAWG Matching": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TNDM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ukkonen cut-off": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ukkonen's cutoff algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ukkonen's cut-off algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ukkonen cutoff, cut-off heuristic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Ukkonen's cutoff": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Vishkin's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Vishkin, Vishkin's parallel string matching",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vishkin's dueling algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called deterministic sampling, witness dueling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Weak Factor Recognition": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WFR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Zhu-Takaoka algorithm": [

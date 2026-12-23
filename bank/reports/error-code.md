@@ -267,3 +267,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/error-code.md: 1.
 - Left for you in the Inbox: 3 (2 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:05 UTC (Sonnet; its 18 unsure to Opus, which answered 18; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (52): Chipkill, ABA routing number check digit, BASE-R FEC, CRC-15-CAN, CRC-16/DNP, CRC-16/MODBUS, CRC-16/XMODEM, CRC-32/BZIP2, CRC-32/MPEG-2, CRC-32Q, CRC-64/XZ, CRC-8/AUTOSAR, CRC-8/MAXIM-DOW, Clay code, DNA Fountain, EVENODD, G.709 FEC, HEDGES, Helberg code, ISIN check digit, ISO 6346 check digit, ISO 7064 MOD 11-10, ISO 7064 MOD 11-2, ISO 7064 MOD 37,36, ISO 7064 MOD 97-10, ISSN check digit, KP4 FEC, KR4 FEC, LDPC-Staircase, LDPC-Triangle, Liberation code, marker code, Moore code, regenerating code, Row-Diagonal Parity, STAR code, Sliding Window RLC, Tenengolts code, UPC check digit, Varshamov-Tenengolts code, watermark code, X-Code, Zipper code, bivariate bicycle code, cFEC, cat code, color code, oFEC, random linear network coding, residue code, spinal codes, toric code.
+- Folded into an existing answer as an alias (1): CRC-16/ARC -> CRC-16.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/error-code.md: 1.
+- Left for you in the Inbox: 2 (1 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

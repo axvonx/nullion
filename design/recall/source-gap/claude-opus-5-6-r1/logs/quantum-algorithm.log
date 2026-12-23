@@ -1,0 +1,20 @@
+--- opus call, 36s, exit 0, prompt 9326 chars, stdout 11047 chars
+alization-algorithms", "path": "", "why": "course covering VQE, Krylov, SQD and SKQD"},
+{"kind": "url", "ref": "https://arxiv.org/abs/2312.00178", "path": "", "why": "review of quantum subspace methods"}
+]},
+{"kind": "Optimisation, annealing and sampling algorithms", "why": "Optimisation and Gibbs-sampling algorithms are mostly descriptive names from papers, several of them too recent for the category.", "answers": [
+{"name": "Decoded quantum interferometry", "aliases": ["DQI"]},
+{"name": "Quantum adiabatic algorithm", "aliases": ["QAA", "adiabatic quantum optimization"]},
+{"name": "Quantum Metropolis sampling", "aliases": ["quantum Metropolis algorithm"]},
+{"name": "Grover adaptive search", "aliases": ["GAS"]},
+{"name": "Quantum Hamiltonian descent", "aliases": ["QHD"]},
+{"name": "Jordan's gradient algorithm", "aliases": ["quantum gradient estimation", "Jordan's algorithm"]},
+{"name": "Quantum-enhanced Markov chain Monte Carlo", "aliases": ["QeMCMC", "quantum-enhanced MCMC"]},
+{"name": "Quantum simulated annealing", "aliases": ["QSA"]}
+], "sources": [
+{"kind": "url", "ref": "https://quantumalgorithmzoo.org/", "path": "", "why": "optimisation, numerics and simulation sections"},
+{"kind": "url", "ref": "https://arxiv.org/abs/2312.02279", "path": "", "why": "survey of quantum optimisation algorithms"},
+{"kind": "github", "ref": "qiskit-community/qiskit-optimization", "path": "qiskit_optimization/algorithms", "why": "implements Grover adaptive search and other optimisers"}
+]}
+]}
+stderr: usage: 6839 in, 5001 out

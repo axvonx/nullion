@@ -1,0 +1,23 @@
+--- opus call, 40s, exit 0, prompt 6440 chars, stdout 7695 chars
+entational and container components"]},
+{"name": "Hooks Pattern", "aliases": ["hooks", "custom hooks"]},
+{"name": "Provider Pattern", "aliases": ["provider"]},
+{"name": "Islands Architecture", "aliases": ["islands"]},
+{"name": "Revealing Module", "aliases": ["revealing module pattern"]}],
+"sources": [
+{"kind": "url", "ref": "https://www.patterns.dev/", "path": "", "why": "JS and React pattern catalogue"},
+{"kind": "url", "ref": "https://www.patterns.dev/react/", "path": "", "why": "React section"}]},
+{"kind": "Machine learning and LLM agent patterns", "why": "These were published recently and concern models and data pipelines, outside the classic object-oriented repos.", "answers": [
+{"name": "Prompt Chaining", "aliases": ["prompt chain"]},
+{"name": "Orchestrator-Workers", "aliases": ["orchestrator workers", "orchestrator-worker"]},
+{"name": "Evaluator-Optimizer", "aliases": ["evaluator optimizer"]},
+{"name": "Feature Store", "aliases": []},
+{"name": "Hashed Feature", "aliases": ["feature hashing"]},
+{"name": "Feature Cross", "aliases": ["feature crosses"]},
+{"name": "Two-Phase Predictions", "aliases": ["two phase predictions"]},
+{"name": "Retrieval-Augmented Generation", "aliases": ["RAG"]}],
+"sources": [
+{"kind": "url", "ref": "https://www.anthropic.com/engineering/building-effective-agents", "path": "", "why": "names agent workflow patterns"},
+{"kind": "github", "ref": "GoogleCloudPlatform/ml-design-patterns", "path": "", "why": "code for the ML Design Patterns book"}]}
+]}
+stderr: usage: 5679 in, 5018 out

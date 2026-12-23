@@ -1,0 +1,1045 @@
+{
+ "linux-system-call": {
+  "osf_syscall": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_syscall",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_old_open": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_old_open",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_wait4": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_wait4",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_old_creat": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_old_creat",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_execve": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_execve",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_getfsstat": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_getfsstat",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "exec_with_loader": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "exec_with_loader",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_nrecvmsg": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_nrecvmsg",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_nsendmsg": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_nsendmsg",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_nrecvfrom": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_nrecvfrom",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_naccept": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_naccept",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_ngetpeername": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_ngetpeername",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_ngetsockname": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_ngetsockname",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_chflags": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_chflags",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_fchflags": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_fchflags",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_old_stat": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_old_stat",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_old_lstat": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_old_lstat",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_set_program_attributes": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_set_program_attributes",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_profil": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_profil",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_old_sigaction": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_old_sigaction",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_getlogin": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_getlogin",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_setlogin": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_setlogin",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_reboot": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_reboot",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_revoke": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_revoke",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_old_fstat": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_old_fstat",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_mremap": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_mremap",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_sbrk": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_sbrk",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_sstk": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_sstk",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_old_vadvise": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_old_vadvise",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_kmodcall": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_kmodcall",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_mincore": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_mincore",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_old_getpgrp": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_old_getpgrp",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_setitimer": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_setitimer",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_old_wait": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_old_wait",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_table": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_table",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_getitimer": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_getitimer",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_plock": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_plock",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_old_sigvec": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_old_sigvec",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_old_sigblock": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_old_sigblock",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_old_sigsetmask": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_old_sigsetmask",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_sigstack": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_sigstack",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_old_vtrace": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_old_vtrace",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_gettimeofday": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_gettimeofday",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_getrusage": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_getrusage",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_settimeofday": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_settimeofday",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_utimes": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_utimes",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_old_sigreturn": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_old_sigreturn",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_adjtime": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_adjtime",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_gethostid": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_gethostid",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_sethostid": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_sethostid",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_old_killpg": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_old_killpg",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_oldquota": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_oldquota",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_pid_block": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_pid_block",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_pid_unblock": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_pid_unblock",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_sigwaitprim": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_sigwaitprim",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_nfssvc": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_nfssvc",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_fstatfs": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_fstatfs",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_asynch_daemon": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_asynch_daemon",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_getfh": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_getfh",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_exportfs": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_exportfs",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_alt_plock": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_alt_plock",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_getmnt": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_getmnt",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_alt_sigpending": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_alt_sigpending",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_alt_setsid": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_alt_setsid",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_swapon": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_swapon",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_mvalid": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_mvalid",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_getaddressconf": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_getaddressconf",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_msleep": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_msleep",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_mwakeup": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_mwakeup",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_signal": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_signal",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_utc_gettime": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_utc_gettime",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_utc_adjtime": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_utc_adjtime",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_security": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_security",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_kloadcall": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_kloadcall",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_stat": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_stat",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_lstat": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_lstat",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_fstat": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_fstat",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_statfs64": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_statfs64",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_fstatfs64": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_fstatfs64",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_waitid": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_waitid",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_priocntlset": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_priocntlset",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_sigsendset": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_sigsendset",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_set_speculative": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_set_speculative",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_msfs_syscall": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_msfs_syscall",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_sysinfo": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_sysinfo",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_uadmin": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_uadmin",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_fuser": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_fuser",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_proplist_syscall": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_proplist_syscall",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_ntp_adjtime": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_ntp_adjtime",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_ntp_gettime": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_ntp_gettime",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_pathconf": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_pathconf",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_fpathconf": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_fpathconf",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_uswitch": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_uswitch",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_audcntl": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_audcntl",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_audgen": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_audgen",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_subsys_info": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_subsys_info",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_afs_syscall": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_afs_syscall",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_swapctl": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_swapctl",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_memcntl": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_memcntl",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "osf_fdatasync": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "osf_fdatasync",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "dipc": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "dipc",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "timerfd": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/alpha/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "timerfd",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   },
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/s390/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "timerfd",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   },
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/mips/kernel/syscalls/syscall_n32.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "timerfd",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   },
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/mips/kernel/syscalls/syscall_n64.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "timerfd",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   },
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/mips/kernel/syscalls/syscall_o32.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "timerfd",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "atomic_barrier": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/m68k/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "atomic_barrier",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "multiplexer": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/powerpc/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "multiplexer",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "swapcontext": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/powerpc/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "swapcontext",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "utimesat": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/powerpc/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "utimesat",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "execv": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/sparc/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "execv",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "memory_ordering": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/sparc/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "memory_ordering",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "spill": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/xtensa/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "spill",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "xtensa": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/xtensa/kernel/syscalls/syscall.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "xtensa",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ],
+  "cachectl": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/mips/kernel/syscalls/syscall_n32.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "cachectl",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   },
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/mips/kernel/syscalls/syscall_n64.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "cachectl",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   },
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/mips/kernel/syscalls/syscall_o32.tbl",
+    "via": "syscall-tables.py",
+    "when": "2026-12-22",
+    "text": "cachectl",
+    "under": "a kernel syscall table, which the scope names as the authority"
+   }
+  ]
+ }
+}

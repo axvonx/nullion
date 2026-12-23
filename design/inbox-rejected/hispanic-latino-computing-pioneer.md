@@ -165,3 +165,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Theresa A. Maldonado (suggested: heisenbug) — Electrical engineer in photonics; not notable for computing work
 - Valentina L. Garza (suggested: heisenbug) — Television writer and producer
 - Cristiano Amon (suggested: race) — Brazilian Qualcomm executive; business notability, not clearly Hispanic-classified computing pioneer.
+
+## 2026-12-23
+
+- Waldemar Cordeiro (suggested: heisenbug) — Italian-born artist; non-Latino pioneer who worked in Brazil is out.

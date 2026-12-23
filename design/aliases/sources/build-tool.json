@@ -102,6 +102,16 @@
     "cutting edge"
    ]
   },
+  "Browserify": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "lead": "<b>Browserify</b> is an open-source JavaScript module bundler that allows developers to write and use Node.js-style modules that compile for use in the browser.",
+   "missing": false,
+   "qid": "Q22906933",
+   "redirects": {},
+   "title": "Browserify",
+   "wikidata": []
+  },
   "Buildout": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -709,12 +719,29 @@
    "redirect": false,
    "to": null
   },
+  "Module Management System": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Nrwl Nx": {
    "disambiguation": false,
    "fetched": "2026-12-20",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "PIO": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Pio"
   },
   "Pantsbuild": {
    "disambiguation": false,
@@ -736,6 +763,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Apache Maven"
+  },
+  "Rush Stack": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "SConscript": {
    "disambiguation": false,
@@ -765,6 +799,13 @@
    "redirect": false,
    "to": null
   },
+  "SwiftPM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Turbo": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -773,6 +814,13 @@
    ],
    "redirect": true,
    "to": "Turbocharger"
+  },
+  "UBT": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "UBT"
   },
   "VoidZero": {
    "disambiguation": false,
@@ -802,9 +850,44 @@
    "redirect": false,
    "to": "Cutting edge"
   },
+  "go-task": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "moonrepo": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "nmake.exe": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "pydoit": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "pyinvoke": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "rushjs": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

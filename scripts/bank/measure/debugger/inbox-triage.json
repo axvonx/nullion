@@ -1,4 +1,16 @@
 {
+ "AFD": [
+  {
+   "first_why": "Likely IBM VM Advanced Full-screen Debugger, but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Cannot confirm an IBM debugger named AFD."
+  }
+ ],
  "ARM Development Studio 5": [
   {
    "first_why": "Arm's toolchain suite with a debugger; IDE-like product, not a debugger by name.",
@@ -9,6 +21,27 @@
    "verdict": "reject",
    "when": "2026-12-18 02:10 UTC",
    "why": "Eclipse-based IDE toolchain suite; IDEs as a whole are out."
+  }
+ ],
+ "Affinic Debugger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Affinic Debugger is a GUI debugger over gdb."
+  }
+ ],
+ "BGB": [
+  {
+   "first_why": "Game Boy emulator with debugger; mostly an emulator.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Game Boy emulator known for its breakpoint and stepping debugger."
   }
  ],
  "Black Magic Probe": [
@@ -50,6 +83,34 @@
    "verdict": "accept",
    "when": "2026-12-22 19:04 UTC",
    "why": "Described as a portable emulator and PC debugger; built-in debugger widely used."
+  },
+  {
+   "first_why": "Bochs is an emulator with built-in debugger; primarily an emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Described as a portable emulator and PC debugger; built-in debugger widely used."
+  }
+ ],
+ "C-SPY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "IAR C-SPY is a real embedded debugger."
+  }
+ ],
+ "CA InterTest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "CA InterTest is a CICS interactive debugger."
   }
  ],
  "CDB": [
@@ -59,6 +120,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "CDB is Microsoft's console debugger, part of Debugging Tools for Windows."
+  }
+ ],
+ "CEDF": [
+  {
+   "first_why": "CEDF is a CICS transaction for EDF, not clearly a separate debugger name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "CICS Execution Diagnostic Facility; interactive transaction debugger, called CEDF."
   }
  ],
  "Cheat Engine": [
@@ -91,6 +164,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:04 UTC",
    "why": "Memory scanner and debugger with breakpoints and stepping."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Cheat Engine includes a real debugger; Wikipedia calls it memory scanner and debugger."
   }
  ],
  "Chrome DevTools": [
@@ -111,6 +191,66 @@
    "why": "Chronon was a real time-travel debugger for Java."
   }
  ],
+ "Cordbg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Cordbg is the .NET SDK command-line debugger."
+  }
+ ],
+ "Cortex-Debug": [
+  {
+   "first_why": "VS Code extension front end for gdb; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Named ARM debugger extension for VS Code; In under the scope."
+  }
+ ],
+ "CrossView Pro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "TASKING CrossView Pro is an embedded debugger."
+  }
+ ],
+ "Devel::ptkdb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Devel::ptkdb is a Perl/Tk graphical debugger."
+  }
+ ],
+ "Emulicious": [
+  {
+   "first_why": "Emulator with built-in debugger; mainly an emulator.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Emulator with a well-known source-level debugger for homebrew."
+  }
+ ],
+ "FLIT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "FLIT was a historical debugger for the TX-0 and PDP-1."
+  }
+ ],
  "Firefox Developer Tools": [
   {
    "outcome": "accepted",
@@ -118,6 +258,44 @@
    "verdict": "accept",
    "when": "2026-12-22 19:04 UTC",
    "why": "Firefox Developer Tools includes a named JS debugger, Firebug/Venkman successor; browser debugger, not an IDE."
+  }
+ ],
+ "GLSL-Debugger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "GLSL-Debugger is a real GLSL shader debugger."
+  }
+ ],
+ "IBM Debug Tool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "IBM Debug Tool is a real mainframe debugger."
+  }
+ ],
+ "IBM Debug for z/OS": [
+  {
+   "of": "IBM Debug Tool",
+   "outcome": "left: alias of 'IBM Debug Tool', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Renamed version of the same product line."
+  }
+ ],
+ "IBM z/OS Debugger": [
+  {
+   "of": "IBM Debug Tool",
+   "outcome": "left: alias of 'IBM Debug Tool', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Later name of IBM Debug Tool."
   }
  ],
  "IKARUS": [
@@ -138,6 +316,18 @@
    "why": "Intel Distribution for GDB is a named Intel debugger product."
   }
  ],
+ "J-Link GDB Server": [
+  {
+   "first_why": "A gdb server for J-Link probes, not a debugger itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Probe gdb server, not a debugger itself."
+  }
+ ],
  "Java Platform Debugger Architecture": [
   {
    "outcome": "accepted",
@@ -147,6 +337,54 @@
    "why": "JPDA is the Java debugging architecture; commonly named, though it is a framework."
   }
  ],
+ "MDbg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "MDbg is Microsoft's managed .NET debugger sample."
+  }
+ ],
+ "MULTI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Green Hills MULTI is a real commercial debugger."
+  }
+ ],
+ "Micromon": [
+  {
+   "first_why": "Several monitors named Micromon; target unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Commodore PET/VIC machine-language monitor with break and step."
+  }
+ ],
+ "MobDebug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "MobDebug is a remote Lua debugger."
+  }
+ ],
+ "MonAm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "MonAm is the Devpac debugger for Amiga/Atari."
+  }
+ ],
  "NTSD": [
   {
    "outcome": "accepted",
@@ -154,6 +392,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "NTSD is Microsoft's NT Symbolic Debugger, a real debugger."
+  }
+ ],
+ "NVIDIA Nsight": [
+  {
+   "first_why": "Nsight is a tool suite with debuggers; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "NVIDIA's CUDA and graphics debugger suite."
   }
  ],
  "Nexus": [
@@ -166,6 +416,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:10 UTC",
    "why": "Nexus is an embedded debug interface standard, not a program."
+  }
+ ],
+ "No$GBA": [
+  {
+   "first_why": "Emulator with debugger; mainly an emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Nocash GBA emulator famous as a debugger."
   }
  ],
  "Node Inspector": [
@@ -186,6 +448,15 @@
    "why": "OLIVER is a historical debugger listed on Wikipedia's memory debugger page."
   }
  ],
+ "OpenVMS Debugger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "OpenVMS Debugger is a real source-level debugger."
+  }
+ ],
  "PGDBG": [
   {
    "outcome": "accepted",
@@ -193,6 +464,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "PGDBG is the PGI parallel graphical debugger."
+  }
+ ],
+ "PIX": [
+  {
+   "first_why": "Graphics debugger and analyzer; borderline as a debugger.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Microsoft graphics debugger with shader stepping."
   }
  ],
  "Periscope": [
@@ -207,6 +490,36 @@
    "why": "Periscope: 1980s DOS debugger with optional hardware breakpoint board"
   }
  ],
+ "ProDG": [
+  {
+   "first_why": "Game console toolchain debugger; borderline and unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "SN Systems console debugger for PlayStation."
+  }
+ ],
+ "PyDbg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "PyDbg is a Python Win32 debugger library."
+  }
+ ],
+ "PyKD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "PyKD is a named Python extension for WinDbg."
+  }
+ ],
  "QIRA": [
   {
    "outcome": "accepted",
@@ -214,6 +527,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "QIRA is a real timeless debugger by geohot."
+  }
+ ],
+ "RAD Debugger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "The RAD Debugger is a native graphical debugger."
+  }
+ ],
+ "Rasta Ring 0 Debugger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Rasta Ring 0 Debugger is a real kernel debugger."
+  }
+ ],
+ "RemedyBG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "RemedyBG is a real Windows debugger."
   }
  ],
  "Replay": [
@@ -245,6 +585,34 @@
    "verdict": "accept",
    "when": "2026-12-22 19:04 UTC",
    "why": "SID: Digital Research's Symbolic Instruction Debugger for CP/M"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "SID, Symbolic Instruction Debugger from Digital Research for CP/M."
+  }
+ ],
+ "SOS": [
+  {
+   "first_why": "SOS is the .NET debugging extension; the name is ambiguous.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": ".NET debugger extension with its own name."
+  }
+ ],
+ "SOSEX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "SOSEX is a named WinDbg debugger extension."
   }
  ],
  "Script Debugger": [
@@ -276,6 +644,16 @@
    "run": "precision check 2/2",
    "verdict": "accept",
    "when": "2026-12-22 19:04 UTC",
+   "why": "Late Night Software's AppleScript editor has breakpoints, stepping and variable inspection."
+  },
+  {
+   "first_why": "Script Debugger is a Mac AppleScript editor; Microsoft Script Debugger is a different real debugger.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
    "why": "Late Night Software's AppleScript editor has breakpoints, stepping and variable inspection."
   }
  ],
@@ -309,6 +687,18 @@
    "why": "TMON is a real classic Mac debugger, like MacsBug."
   }
  ],
+ "TSO TEST": [
+  {
+   "first_why": "TSO TEST is a TSO command, closer to a command than a program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "MVS TSO interactive debugger for assembler programs."
+  }
+ ],
  "Time Travel Debugging": [
   {
    "outcome": "rejected",
@@ -316,6 +706,48 @@
    "verdict": "reject",
    "when": "2026-12-22 05:20 UTC",
    "why": "Generic technique name; though WinDbg feature, not a distinct debugger."
+  }
+ ],
+ "Topaz for Program Analysis": [
+  {
+   "first_why": "Mainframe analysis product; debugger status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Program analysis tool; the debugger is Xpediter."
+  }
+ ],
+ "Voltron": [
+  {
+   "first_why": "Voltron is a UI for gdb/lldb, not a debugger itself.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Named debugger front end UI; front ends are In."
+  }
+ ],
+ "WinAppDbg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "WinAppDbg is a Python Win32 debugging framework."
+  }
+ ],
+ "ZSID": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "ZSID is a real Zilog Z80 symbolic debugger."
   }
  ],
  "Zend Debugger": [
@@ -334,6 +766,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "debugpy is the Python debug adapter used by VS Code."
+  }
+ ],
+ "dnSpy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "dnSpy is a real .NET debugger and assembly editor."
+  }
+ ],
+ "gDEBugger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "gDEBugger is a real OpenGL debugger from Graphic Remedy."
   }
  ],
  "kmdb": [
@@ -357,6 +807,69 @@
    "why": "ndb: GoogleChromeLabs' Node.js debugger built on Chrome DevTools"
   }
  ],
+ "netcoredbg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "netcoredbg is Samsung's real open-source .NET Core debugger."
+  }
+ ],
+ "pdb++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "pdb++ is a real enhanced Python debugger with its own name."
+  }
+ ],
+ "phpdbg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "phpdbg is PHP's real interactive source-level debugger."
+  }
+ ],
+ "probe-rs": [
+  {
+   "first_why": "probe-rs is a debug toolkit with GDB server; debugger status borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Embedded Rust debugging toolkit with its own debugger."
+  }
+ ],
+ "pry-byebug": [
+  {
+   "first_why": "pry-byebug adds stepping to Pry; it's a Ruby plugin, borderline named debugger.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Ruby debugger adding stepping and breakpoints to Pry."
+  }
+ ],
+ "pyOCD": [
+  {
+   "first_why": "pyOCD is a debug probe toolkit with gdbserver; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Cortex-M debugger with halt, step and breakpoint commands."
+  }
+ ],
  "rdebug": [
   {
    "outcome": "accepted",
@@ -364,6 +877,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:20 UTC",
    "why": "rdebug is the Ruby command-line debugger (ruby-debug)."
+  }
+ ],
+ "wdb": [
+  {
+   "first_why": "wdb is a real Python web debugger, but little evidence of this exact name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Real Python web debugger."
   }
  ],
  "x32dbg": [
@@ -374,6 +899,15 @@
    "verdict": "alias",
    "when": "2026-12-22 05:20 UTC",
    "why": "x32dbg is the 32-bit build of x64dbg."
+  }
+ ],
+ "xdb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "xdb is HP-UX's real source-level debugger."
   }
  ]
 }

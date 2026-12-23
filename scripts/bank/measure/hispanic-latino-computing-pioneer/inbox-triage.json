@@ -1,4 +1,22 @@
 {
+ "Adolfo Guzmán Arenas": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Mexican computer scientist, AI and databases."
+  }
+ ],
+ "Alejandro Jaimes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Colombian computer scientist, multimedia and information retrieval."
+  }
+ ],
  "Alexander Gelbukh": [
   {
    "first_why": "Russian-born Mexican NLP computer scientist; Hispanic classification uncertain.",
@@ -59,6 +77,15 @@
    "why": "Physician and Olympic sport shooter; not computing"
   }
  ],
+ "Ann Quiroz Gates": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Hispanic American computer scientist, software engineering researcher."
+  }
+ ],
  "Aracely Quispe Neira": [
   {
    "first_why": "Listed as woman scientist; computing notability unverified.",
@@ -71,6 +98,27 @@
    "why": "NASA systems engineer and astronomer; not notable for computing"
   }
  ],
+ "Ariel Futoransky": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Argentine security researcher and software developer."
+  }
+ ],
+ "Arnaldo Carvalho de Melo": [
+  {
+   "first_why": "Brazilian Linux perf developer; Hispanic/Latino classification unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.)",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian Linux kernel developer known for perf and pahole; Latin American, so in scope."
+  }
+ ],
  "Arturo Rosenblueth": [
   {
    "first_why": "Mexican physiologist, cybernetics pioneer; computing notability borderline.",
@@ -81,6 +129,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:31 UTC",
    "why": "Mexican co-founder of cybernetics with Wiener; Cyberneticists category"
+  }
+ ],
+ "Carlos Afonso": [
+  {
+   "first_why": "Brazilian internet pioneer; classification unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian internet pioneer, Internet Hall of Fame inductee; Latin American."
   }
  ],
  "Carlos I. Noriega": [
@@ -113,6 +173,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:08 UTC",
    "why": "Astronaut with computer science degrees; Ochoa precedent makes this borderline"
+  },
+  {
+   "first_why": "Astronaut with computer science degree; like Ochoa but weaker computing notability.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Astronaut with computer science degrees; Ochoa precedent makes this borderline"
   }
  ],
  "Cecilia Berdichevsky": [
@@ -136,6 +206,18 @@
    "why": "Aerospace systems engineer; not notable for computing work"
   }
  ],
+ "Claudia Bauzer Medeiros": [
+  {
+   "first_why": "Brazilian database researcher; classification unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian database researcher at Unicamp; Latin American computing scientist."
+  }
+ ],
  "Claudio Gutiérrez": [
   {
    "first_why": "Chilean database researcher; Wikipedia notability and classification unconfirmed.",
@@ -155,6 +237,27 @@
    "verdict": "reject",
    "when": "2026-12-18 01:56 UTC",
    "why": "Brazilian Qualcomm executive; business notability, not clearly Hispanic-classified computing pioneer."
+  }
+ ],
+ "César Cerrudo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Argentine security researcher."
+  }
+ ],
+ "Demi Getschko": [
+  {
+   "first_why": "Brazilian internet pioneer; classification unclear.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian computer scientist and internet pioneer; Wikipedia categories confirm."
   }
  ],
  "Diego E. Hernández": [
@@ -179,6 +282,27 @@
    "verdict": "reject",
    "when": "2026-12-18 01:56 UTC",
    "why": "Transplant surgeon; not computing"
+  }
+ ],
+ "Dilma Da Silva": [
+  {
+   "first_why": "Brazilian operating systems researcher; classification unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.)",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian operating systems researcher; Wikipedia lists her as a Brazilian computer scientist."
+  }
+ ],
+ "Ermanno Pietrosemoli": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Venezuela-based wireless networking pioneer."
   }
  ],
  "Ernesto Gonzalez": [
@@ -211,6 +335,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:08 UTC",
    "why": "Disambiguation page; cannot tell which person is meant"
+  },
+  {
+   "first_why": "Ambiguous name resolving to disambiguation page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Disambiguation page; cannot tell which person is meant"
   }
  ],
  "Fernando Flores": [
@@ -223,6 +357,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:31 UTC",
    "why": "Chilean; co-wrote Understanding Computers and Cognition, built The Coordinator"
+  }
+ ],
+ "Florencio Utreras": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Chilean internet pioneer."
   }
  ],
  "Félix Soto Toro": [
@@ -276,6 +419,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:08 UTC",
    "why": "No article; field unknown"
+  },
+  {
+   "first_why": "No article evidence; computing role unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "No article; field unknown"
   }
  ],
  "Gerardo Pardo-Castellote": [
@@ -298,6 +451,37 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:08 UTC",
    "why": "DDS pioneer at RTI, but possibly Spain-born; classification unknown"
+  },
+  {
+   "first_why": "RTI DDS pioneer; Hispanic classification and Wikipedia notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "DDS pioneer at RTI, but possibly Spain-born; classification unknown"
+  }
+ ],
+ "Gerardo Richarte": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Argentine security researcher."
+  }
+ ],
+ "Gonzalo Frasca": [
+  {
+   "first_why": "Uruguayan game scholar; computing notability unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Uruguayan video game designer and researcher; game software is computing work."
   }
  ],
  "Guillermo Sapiro": [
@@ -307,6 +491,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:31 UTC",
    "why": "Uruguayan-born image processing and computer vision researcher."
+  }
+ ],
+ "Gustavo Niemeyer": [
+  {
+   "first_why": "Brazilian software developer; classification unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.)",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian software developer at Canonical; wrote Go libraries such as mgo."
   }
  ],
  "Helen Arteaga Landaverde": [
@@ -321,6 +517,57 @@
    "why": "Public health figure and politician; not computing"
   }
  ],
+ "Hugo Scolnik": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Argentine computer scientist, cryptography."
+  }
+ ],
+ "Héctor Ruiz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Mexican-American semiconductor executive, AMD CEO."
+  }
+ ],
+ "Ida Holz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Uruguayan internet pioneer."
+  }
+ ],
+ "Imre Simon": [
+  {
+   "first_why": "Hungarian-born Brazilian; classification unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian computer scientist (tropical semiring); Latin American by nationality and career."
+  }
+ ],
+ "Isaquino Benadof": [
+  {
+   "first_why": "Obscure; identity and notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Unknown name with no source or lookup behind it."
+  }
+ ],
  "Ismael Valenzuela": [
   {
    "first_why": "Hispanic list entry; computing role unverified.",
@@ -333,6 +580,15 @@
    "why": "Jockey; not computing"
   }
  ],
+ "Iván Arce": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Argentine security researcher."
+  }
+ ],
  "Javier Soltero": [
   {
    "first_why": "Real software executive, but Wikipedia's Hispanic/Latino classification of Soltero is unconfirmed.",
@@ -343,6 +599,30 @@
    "verdict": "accept",
    "when": "2026-12-22 19:08 UTC",
    "why": "Venezuelan-born software executive (Hyperic, Acompli, Outlook); Latin American-born is in scope."
+  }
+ ],
+ "Jayme Luiz Szwarcfiter": [
+  {
+   "first_why": "Brazilian computer scientist; classification unclear.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian graph theorist and computer scientist."
+  }
+ ],
+ "Jean Paul Jacob": [
+  {
+   "first_why": "Brazilian IBM researcher; classification unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian computer scientist and IBM researcher."
   }
  ],
  "Jo-Ann Feigofsky Burdian": [
@@ -374,6 +654,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 19:08 UTC",
+   "why": "No article; field unknown"
+  },
+  {
+   "first_why": "No article evidence; field unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:08 UTC",
    "why": "No article; field unknown"
   }
  ],
@@ -409,6 +699,37 @@
    "verdict": "accept",
    "when": "2026-12-22 19:08 UTC",
    "why": "Hispanic engineer-astronaut; co-developed digital mammography imaging, like Ochoa"
+  },
+  {
+   "first_why": "Mexican-American astronaut/engineer; computing notability marginal.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Mexican-American engineer; co-developed the first full-field digital mammography system; scope parallels Ochoa."
+  }
+ ],
+ "José Valim": [
+  {
+   "first_why": "Brazilian creator of Elixir; classification unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian creator of the Elixir programming language."
+  }
+ ],
+ "Juan Carlos Niebles": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Colombian computer vision researcher."
   }
  ],
  "Juan Garay": [
@@ -421,6 +742,60 @@
    "verdict": "accept",
    "when": "2026-12-22 05:31 UTC",
    "why": "Argentine-born cryptographer Juan A. Garay; article found is a swimmer namesake"
+  }
+ ],
+ "Juan Pablo Bello": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Venezuelan-born music technology and audio researcher."
+  }
+ ],
+ "Juliana Freire": [
+  {
+   "first_why": "Brazilian computer scientist; classification unclear.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian computer scientist and ACM Fellow."
+  }
+ ],
+ "Juliano Rizzo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Argentine security researcher, BEAST and CRIME attacks."
+  }
+ ],
+ "Julián Dunayevich": [
+  {
+   "first_why": "Argentine; notability in computing unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Cannot identify any computing notability for this name."
+  }
+ ],
+ "Laura I. Gómez": [
+  {
+   "first_why": "Mexican-American tech entrepreneur; computing notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Mexican-American tech worker; early Twitter internationalization, founded Atipica."
   }
  ],
  "Lissette Martinez": [
@@ -445,6 +820,51 @@
    "verdict": "reject",
    "when": "2026-12-18 01:56 UTC",
    "why": "Civil rights activist and politician; not computing"
+  }
+ ],
+ "Luis Enrique Sucar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Mexican computer scientist, probabilistic graphical models."
+  }
+ ],
+ "Luiz André Barroso": [
+  {
+   "first_why": "Brazilian Google engineer; classification unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian Google engineer; pioneer of warehouse-scale computing."
+  }
+ ],
+ "Luiz Henrique de Figueiredo": [
+  {
+   "first_why": "Brazilian, Lua contributor; classification unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.)",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian co-creator of the Lua programming language."
+  }
+ ],
+ "Marcelo Tosatti": [
+  {
+   "first_why": "Brazilian Linux kernel developer; classification unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian Linux kernel developer; maintained the 2.4 kernel series."
   }
  ],
  "Marcelo Weinberger": [
@@ -481,6 +901,30 @@
    "verdict": "reject",
    "when": "2026-12-18 01:56 UTC",
    "why": "NASA research engineer working on solar sails; not computing"
+  }
+ ],
+ "Mike Krieger": [
+  {
+   "first_why": "Brazilian-born Instagram cofounder; classification unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian-born programmer and Instagram cofounder."
+  }
+ ],
+ "Nivio Ziviani": [
+  {
+   "first_why": "Brazilian computer scientist; classification unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian information retrieval and computer science researcher at UFMG."
   }
  ],
  "Olga D. González-Sanabria": [
@@ -537,6 +981,18 @@
    "why": "Chilean computer scientist, algorithms and data structures, Chile internet pioneer."
   }
  ],
+ "Paulo S. L. M. Barreto": [
+  {
+   "first_why": "Brazilian cryptographer; classification unclear.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian cryptographer; co-designed Whirlpool and BN curves."
+  }
+ ],
  "Pedro Beauchamp": [
   {
    "first_why": "Puerto Rican list entry; computing role unverified.",
@@ -547,6 +1003,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:56 UTC",
    "why": "Endocrinologist; not computing"
+  }
+ ],
+ "Pedro Felipe Felzenszwalb": [
+  {
+   "first_why": "Brazilian-born computer vision researcher; classification unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.)",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian-born computer vision researcher; Grace Murray Hopper Award laureate."
   }
  ],
  "Ramón López Irizarry": [
@@ -573,6 +1041,18 @@
    "why": "Puerto Rican physician and medical researcher; not computing"
   }
  ],
+ "Raúl Espejo": [
+  {
+   "first_why": "Chilean cybernetics scholar; computing notability unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Chilean cybernetician; ran operations for Project Cybersyn."
+  }
+ ],
  "Raúl J. Fernández": [
   {
    "first_why": "No article evidence; computing role unverified.",
@@ -594,6 +1074,27 @@
    "why": "Argentine computing pioneer, Clementina team; source line lists her."
   }
  ],
+ "René Vidal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Chilean-born computer vision researcher; Latin American-born, in scope."
+  }
+ ],
+ "Ricardo Bianchini": [
+  {
+   "first_why": "Brazilian computer scientist; scope unclear on Brazilians as Hispanic or Latino.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian systems researcher at Microsoft; ACM and IEEE Fellow."
+  }
+ ],
  "Richard Velázquez": [
   {
    "first_why": "No article evidence; computing role unverified.",
@@ -604,6 +1105,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:56 UTC",
    "why": "Mechanical engineer known for race car design, not computing"
+  }
+ ],
+ "Roberto Ierusalimschy": [
+  {
+   "first_why": "Brazilian, Lua creator; scope unclear whether Brazilians count as Latino.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian computer scientist and Lua creator; Latin American counts under scope."
   }
  ],
  "Rosa Maria Calles": [
@@ -678,6 +1191,18 @@
    "why": "Argentine software engineering researcher, UBA and Imperial College"
   }
  ],
+ "Sergio Beltrán": [
+  {
+   "first_why": "Not identifiable with confidence; notability in computing unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not sure this person exists as a notable computing pioneer; memory only, no article.)",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Mexican pioneer who brought Mexico's first computer to UNAM."
+  }
+ ],
  "Sixto González": [
   {
    "first_why": "Puerto Rican list entry; likely not computing-notable.",
@@ -714,6 +1239,18 @@
    "why": "Painter"
   }
  ],
+ "Tadao Takahashi": [
+  {
+   "first_why": "Brazilian computing pioneer of Japanese descent; Latino classification unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian computer scientist and Brazilian internet pioneer; Brazilian counts under scope."
+  }
+ ],
  "Theresa A. Maldonado": [
   {
    "first_why": "Listed as woman scientist; field unverified.",
@@ -745,6 +1282,63 @@
    "verdict": "reject",
    "when": "2026-12-18 01:56 UTC",
    "why": "Television writer and producer"
+  }
+ ],
+ "Virgílio Almeida": [
+  {
+   "first_why": "Brazilian computer scientist; Wikipedia Latino classification uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian computer scientist at UFMG, notable in computing."
+  }
+ ],
+ "Waldemar Celes": [
+  {
+   "first_why": "Brazilian Lua contributor; Latino classification and notability uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian computer scientist, Lua co-creator at PUC-Rio."
+  }
+ ],
+ "Waldemar Cordeiro": [
+  {
+   "first_why": "Italian-born Brazilian computer art pioneer; Latino classification uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Italian-born artist; non-Latino pioneer who worked in Brazil is out."
+  }
+ ],
+ "Yoshiko Wakabayashi": [
+  {
+   "first_why": "Brazilian computer scientist of Japanese descent; Latino classification uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Brazilian computer scientist, Brazilian Academy of Sciences member."
+  }
+ ],
+ "Óscar Varsavsky": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:08 UTC",
+   "why": "Argentine mathematician and early computing pioneer, Latin American-born."
   }
  ]
 }

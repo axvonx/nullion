@@ -75,6 +75,20 @@
    "when": "2026-12-06"
   }
  ],
+ "BITNET Relay": [
+  {
+   "source": "wiki:BITNET Relay",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bitnet Relay Chat, Relay",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Baidu Hi": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
@@ -109,6 +123,14 @@
    "text": "BeagleIM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BeeBEEP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BiP": [
@@ -159,6 +181,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Bloomberg Messaging": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "Bloomberg Messaging",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Boljoo": [
   {
    "source": "https://en.wikipedia.org/wiki/Boljoo",
@@ -199,6 +229,14 @@
    "when": "2026-12-07"
   }
  ],
+ "CB Simulator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "CB Simulator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CGI:IRC": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
@@ -220,6 +258,14 @@
    "text": "Video chat and instant messaging client",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Campfire": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 37signals Campfire",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ChatON": [
@@ -366,6 +412,14 @@
    "when": "2026-12-07"
   }
  ],
+ "DDP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "DDP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DingTalk": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
@@ -433,6 +487,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Escribitionist": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "Escribitionist",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Exclu": [
   {
    "source": "https://en.wikipedia.org/wiki/Exclu",
@@ -473,12 +535,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Fire": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Fire.app",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FireChat": [
   {
    "source": "https://en.wikipedia.org/wiki/FireChat",
    "text": "Mobile messaging app",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Flip": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "Flip",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Flock": [
@@ -499,6 +577,14 @@
    "text": "Flock",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Flowdock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Fluux": [
@@ -711,6 +797,12 @@
    "text": "HCL Sametime",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "IBM Lotus Sametime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "IMPP": [
@@ -731,6 +823,14 @@
    "text": "IMPP",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IP Messenger": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IPMsg",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IRCCloud": [
@@ -1019,6 +1119,26 @@
    "when": "2026-12-06"
   }
  ],
+ "LAN Messenger": [
+  {
+   "source": "wiki:LAN messenger",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "LAN messenger",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Lark": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
@@ -1192,6 +1312,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Mail.Ru Agent": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MRA, Mail.ru Agent",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MailTime": [
   {
    "source": "https://en.wikipedia.org/wiki/MailTime",
@@ -1300,6 +1428,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Microsoft Live Communications Server 2005": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "LCS 2005",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Microsoft Messaging": [
   {
    "source": "https://en.wikipedia.org/wiki/Microsoft_Messaging",
@@ -1322,6 +1458,14 @@
    "text": "Defunct digital media company",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Mobilecast": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "Mobilecast",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Momo": [
@@ -1383,6 +1527,14 @@
    "when": "2026-12-07"
   }
  ],
+ "NateOn": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Nate On",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Nettalk": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
@@ -1416,6 +1568,12 @@
    "text": "OSCAR TOC",
    "via": "authority-finds.py (instant-messenger.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "OSCAR TOC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Odigo Messenger": [
@@ -1494,6 +1652,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Proteus": [
+  {
+   "source": "wiki:Proteus (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Psi+": [
   {
    "source": "https://en.everybodywiki.com/Comparison_of_XMPP_clients",
@@ -1542,6 +1714,14 @@
    "text": "Retroshare",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Reuters Messaging": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "Reuters Messaging",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "RingCentral Glip": [
@@ -1713,6 +1893,36 @@
    "text": "Snapchat",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Snapchat",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Snap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "Snapchat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Snow": [
@@ -1759,6 +1969,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Steam Chat": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Steam Friends",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Stoat": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
@@ -1801,6 +2019,14 @@
    "text": "Symphony (software)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "TERM-talk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PLATO term-talk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "TOC": [
@@ -1855,12 +2081,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Tango Live": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "Tango Live",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Tawkers": [
   {
    "source": "https://en.wikipedia.org/wiki/Tawkers",
    "text": "Instant messaging software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Teamnote": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "Teamnote",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Teamwire": [
@@ -1897,6 +2139,14 @@
    "text": "Defunct encrypted messaging app",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "The Palace": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "The Palace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Thomson Reuters Messenger": [
@@ -1990,6 +2240,14 @@
    "when": "2026-12-07"
   }
  ],
+ "WOLF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "WOLF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "WeeChat": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
@@ -2003,6 +2261,14 @@
    "under": "Wikipedia Category:IRC clients (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WinPopup": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Win Popup",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Windows Chat": [
@@ -2086,6 +2352,14 @@
    "text": "Zalo",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Zephyr Notification Service": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
+   "text": "Zephyr Notification Service",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "aMSN": [
@@ -2202,6 +2476,14 @@
    "when": "2026-12-07"
   }
  ],
+ "net send": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Messenger service",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "qutIM": [
   {
    "source": "https://xmpp.org/software",
@@ -2216,6 +2498,94 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Instant_messaging",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Talk_(software)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called new talk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "write": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/man-pages-names.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/posix-utilities.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Instant_messaging",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Talk_(software)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Unix write",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ytalk": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Instant_messaging",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Talk_(software)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called YTalk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

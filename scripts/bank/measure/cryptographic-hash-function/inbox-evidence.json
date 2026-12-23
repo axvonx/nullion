@@ -1,9 +1,259 @@
 {
+ "ARIRANG": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://web.archive.org/web/2017/https://ehash.iaik.tugraz.at/wiki/The_SHA-3_Zoo",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ARIRANG-256",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AURORA": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AURORA-256",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "AURORA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Abacus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "Abacus [ 4 ] [ 55 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Anemoi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Anemoi hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ascon-XOF128": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ascon-XOF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BLAKE2b": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://www.blake2.net/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BLAKE2 bp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BLAKE2 sp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Belt-Hash": [
+  {
+   "source": "github:RustCrypto/hashes",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BelT hash, STB 34.101.31, STB 34.101.31 hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Blender": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "Blender [ 30 ] [ 31 ] [ 32 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Boole": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "Boole [ 56 ] [ 57 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CHI": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CHI hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRUNCH": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CRUNCH hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CellHash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cell hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Charles–Goren–Lauter hash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CGL, CGL hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chaum–van Heijst–Pfitzmann hash": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Provably_secure_cryptographic_hash_function",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Security_of_cryptographic_hash_functions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Chaum-van Heijst-Pfitzmann, CvHP, CvHP hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cheetah": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cheetah hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DCH": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "DCH [ 4 ] [ 58 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DHA-256": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DHA256",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dynamic SHA": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DynamicSHA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dynamic SHA2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "Dynamic SHA2 [ 37 ] [ 38 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ESCH256": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Esch, SPARKLE hash, Sparkle hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ESSENCE": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ESSENCE hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Edon-R": [
@@ -14,6 +264,132 @@
    "when": "2026-12-21"
   }
  ],
+ "EnRUPT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "EnRUPT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FFT-Hash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FFT-Hash I, FFT-Hash II",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GLUON": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GLUON hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Griffin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Griffin hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Grindahl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Grindahl-256, Grindahl-512",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HASH 2X": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "HASH 2X [ citation needed ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Haraka": [
+  {
+   "source": "wiki:Haraka (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Haraka v2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "KNOT-Hash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KNOT hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Khichidi-1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "Khichidi-1 [ 4 ] [ 59 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kupyna": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LAKE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LAKE-256",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LASH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LASH-160, LASH-256",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LPS hash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Charles-Goren-Lauter hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LSH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LUX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "LUX [ 45 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Lesamnta": [
   {
    "source": "model memory",
@@ -22,12 +398,490 @@
    "when": "2026-12-21"
   }
  ],
+ "Lesamnta-LW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Lesamnta LW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MCSSHA-3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "MCSSHA-3 [ 46 ] [ 47 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MDC-4": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MDC4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MIXIT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "MIXIT [ 71 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Maraca": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "Maraca [ 69 ] [ 70 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MeshHash": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "MeshHash [ 4 ] [ 60 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MiMC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MiMC hash, MiMCHash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Monolith": [
+  {
+   "source": "github:Plonky3/Plonky3",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Monolith hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/Plonky3/Plonky3/",
+   "text": "monolith",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MuHash": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Security_of_cryptographic_hash_functions",
+   "text": "MuHASH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Provably_secure_cryptographic_hash_function",
+   "text": "MuHASH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PHOTON": [
+  {
+   "source": "url:https://csrc.nist.gov/projects/lightweight-cryptography/finalists",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://csrc.nist.gov/projects/lightweight-cryptography/round-2-candidates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PHOTON hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ParallelHash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ParallelHash128",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ParallelHash128": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ParallelHash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pedersen hash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Poseidon": [
+  {
+   "source": "github:HorizenLabs/poseidon2 plain_implementations/src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Poseidon hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Poseidon2": [
+  {
+   "source": "github:HorizenLabs/poseidon2 plain_implementations/src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:Plonky3/Plonky3",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Poseidon 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/Plonky3/Plonky3/",
+   "text": "poseidon2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Reinforced Concrete": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Reinforced Concrete hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rescue": [
+  {
+   "source": "github:Plonky3/Plonky3",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Rescue hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/Plonky3/Plonky3/",
+   "text": "rescue",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rescue-Prime": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RPO, Rescue Prime",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SHAMATA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "SHAMATA [ 4 ] [ 61 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPONGENT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SPONGENT hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SWIFFTX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SWIFFT-X",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sarmal [ 26 ]": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "Sarmal [ 26 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sgàil [ 48 ] [ 49 ]": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "Sgàil [ 48 ] [ 49 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "StreamHash [ 4 ] [ 62 ]": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "StreamHash [ 4 ] [ 62 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Subterranean 2.0": [
+  {
+   "source": "url:https://csrc.nist.gov/projects/lightweight-cryptography/round-2-candidates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Subterranean",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TIB3 [ 27 ]": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "TIB3 [ 27 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tangle [ 4 ] [ 63 ]": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "Tangle [ 4 ] [ 63 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Tiger": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Tip5": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tip5 hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TupleHash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TupleHash128",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TupleHash128": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TupleHash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TurboSHAKE": [
+  {
+   "source": "github:XKCP/XKCP lib/high",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://keccak.team/third_party.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TurboSHAKE128, TurboSHAKE256",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TurboSHAKE128": [
+  {
+   "source": "url:https://www.rfc-editor.org/rfc/rfc9861.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TurboSHAKE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TurboSHAKE256": [
+  {
+   "source": "url:https://www.rfc-editor.org/rfc/rfc9861.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Turbo SHAKE256",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Twister": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Twister (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Twister hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Twister [ 50 ] [ 51 ]": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
+   "text": "Twister [ 50 ] [ 51 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Whirlpool": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zémor-Tillich hash function": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Security_of_cryptographic_hash_functions",
+   "text": "The Zémor-Tillich hash function",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Provably_secure_cryptographic_hash_function",
+   "text": "The Zémor-Tillich hash function",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zémor–Tillich hash": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Provably_secure_cryptographic_hash_function",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Security_of_cryptographic_hash_functions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tillich-Zemor, Tillich-Zémor, Zemor-Tillich",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "bash-hash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called STB 34.101.77",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "bash256": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called STB 34.101.77, bash-hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "bash384": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bash-384",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "bash512": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bash-512",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cSHAKE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called cSHAKE128, cSHAKE256",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cSHAKE128": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cSHAKE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

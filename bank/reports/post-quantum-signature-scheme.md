@@ -89,3 +89,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (2): SQIsign2D-East -> SQIsign, SQIsign2D-West -> SQIsign.
 - Rejected to design/inbox-rejected/post-quantum-signature-scheme.md: 1.
 - Left for you in the Inbox: 4 (1 unsure, 2 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:14 UTC (Sonnet; its 7 unsure to Opus, which answered 6; precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): BBQ (Wikipedia article is Barbecue; BBQ is not a known PQ signature scheme (BBQ is a block-cipher-based AES-related construct at best). Unsupported.); Winternitz (Winternitz one-time signature (WOTS) is a building block of hash-based schemes; listed on Wikipedia Hash-based cryptography as 'Winternitz scheme', but it is a one-time signature component rather than a standalone named scheme; WOTS/WOTS+ more apt. Ruled alias/component.); PRISM (Wikipedia PRISM is the surveillance program; no known PQ signature scheme by this name (a source line reads 'None'). Not sure it exists.); BiBa (BiBa (Bins and Balls) is a one-time broadcast authentication signature from Perrig (2001), hash-based and quantum-resistant in principle, but not designed as a post-quantum scheme; the source line was empty.))
+
+- Accepted into their suggested tiers as (auto), no source names them (26): Aigis-sig, Antrag, CMSS, CSI-SharK, FLASH, GCKSign, GMSS, GPV, HFEv-, KKS, LegRoast, Loquat, MQ-Sign, MQQ-SIG, Mitaka, ModFalcon, NCC-Sign, PASSSign, PKP-DSS, QUARTZ, Rainier, Ring-TESLA, SQIPrime, TESLA, TTS, enTTS.
+- Folded into an existing answer as an alias (4): BLISS-B -> BLISS, Oil and Vinegar -> UOV, Parallel-CFS -> CFS, SPHINCS+C -> SLH-DSA.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/post-quantum-signature-scheme.md: 0.
+- Left for you in the Inbox: 8 (5 unsure, 2 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

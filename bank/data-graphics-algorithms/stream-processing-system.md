@@ -3,7 +3,7 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 > Any named system or framework for continuous processing of unbounded data streams, research or production.
 
 ## Off-by-one
-- Spark Structured Streaming | Structured Streaming | Spark Streaming | Apache Spark Streaming (auto)
+- Spark Structured Streaming | Structured Streaming | Spark Streaming | Apache Spark Streaming | Apache Spark | Spark (auto)
 - Apache Flink | Flink (auto)
 
 ## Works on my machine
@@ -34,6 +34,11 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Apache NiFi | NiFi (auto)
 - StreamSets Data Collector | StreamSets | SDC (auto)
 - StreamBase (auto)
+- Apache Pekko Streams | Pekko Streams (auto)
+- Bacon.js (auto)
+- Highland.js (auto)
+- RxJS | Reactive Extensions for JavaScript (auto)
+- RxJava | Reactive Extensions for Java (auto)
 
 ## Race condition
 - Boyer–Moore majority vote algorithm | Boyer-Moore voting algorithm | Moore's voting algorithm | Majority vote algorithm | MJRTY (auto)
@@ -68,6 +73,23 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Hydroflow (auto)
 - Storm Trident (auto)
 - ZIO Streams (auto)
+- Alibaba Cloud Realtime Compute for Apache Flink (auto)
+- Broadway (auto)
+- Cloudera Streaming Analytics | CSA (auto)
+- Decodable (auto)
+- Delta Live Tables | DLT (auto)
+- Estuary Flow (auto)
+- GenStage (auto)
+- Microsoft StreamInsight | StreamInsight (auto)
+- Monix (auto)
+- Oracle Event Processing | OEP (auto)
+- SAP Event Stream Processor (auto)
+- Spring Cloud Data Flow | SCDF (auto)
+- TIBCO BusinessEvents | TIBCO BE (auto)
+- Timeplus (auto)
+- Timeplus Proton (auto)
+- Ververica Platform (auto)
+- SAP ESP (auto)
 
 ## Heisenbug
 - Lossy Count Algorithm | Lossy Counting (auto)
@@ -144,6 +166,28 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Noria (auto)
 - SEEP (auto)
 - TimeStream (auto)
+- Blink | Alibaba Blink (auto)
+- BriskStream (auto)
+- Coral8 (auto)
+- DBSP (auto)
+- DBToaster (auto)
+- DataTorrent RTS (auto)
+- DeltaStream (auto)
+- Denormalized (auto)
+- Drizzle (auto)
+- Epsio (auto)
+- Feldera (auto)
+- Goka (auto)
+- JStorm (auto)
+- Puma (auto)
+- Apache RocketMQ Streams | RocketMQ Streams (auto)
+- SmallRye Mutiny (auto)
+- StreamBox (auto)
+- Stylus (auto)
+- Tencent Cloud Oceanus | Oceanus (auto)
+- Tribeca (auto)
+- WebSphere Business Events (auto)
+- openPDC (auto)
 
 ## Bit Flip
 - Gigascope
@@ -159,4 +203,5 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - mq-bridge (suggested: heisenbug)
 - yasdb (suggested: heisenbug)
 - MOA (Massive Online Analysis) | Massive Online Analysis (suggested: heisenbug)
-- Apache Spark | Spark (suggested: off-by-one)
+- Oracle CEP (suggested: race)
+- psi (suggested: heisenbug)

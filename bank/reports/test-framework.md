@@ -271,3 +271,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/test-framework.md: 0.
 - Left for you in the Inbox: 3 (1 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 03:59 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (37): COBOL Check, Ceedling, Chef InSpec, Common Test, EarlGrey, Expecto, Goss, KIF, KUTTL, Kiwi, Kotest, Molecule, OSVVM, OVM, Rational Functional Tester, Rational Robot, Reqnroll, Serverspec, Spek, Swift Testing, TcUnit, Terratest, Test Kitchen, Test2, Testinfra, UI Automator, UVM, UVVM, cargo-nextest, cocotb, gocheck, gopter, node-tap, nose2, rstest, utest, uvu.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/test-framework.md: 0.
+- Left for you in the Inbox: 3 (1 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

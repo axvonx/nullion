@@ -1,4 +1,13 @@
 {
+ "2PL-HP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "High-priority 2PL is a named real-time locking protocol."
+  }
+ ],
  "ARIES/IM": [
   {
    "outcome": "left: the precision guard flagged it (ARIES/IM is a B-tree index management and recovery method (Mohan); it includes index concurrency control but is primarily a recovery algorithm, so it is out of scope. Memory only.)",
@@ -6,6 +15,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:17 UTC",
    "why": "ARIES/IM is a named B-tree index concurrency control and recovery method (Mohan)."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "ARIES/IM is a real B-tree index concurrency protocol."
   }
  ],
  "Altruistic locking": [
@@ -17,6 +33,33 @@
    "why": "Altruistic locking is a named 2PL extension protocol (Salem, Garcia-Molina, Shands)."
   }
  ],
+ "Backward-oriented optimistic concurrency control": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "BOCC is a named validation variant of optimistic concurrency control."
+  }
+ ],
+ "Bamboo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Bamboo is a SIGMOD 2021 locking protocol with early write retirement."
+  }
+ ],
+ "Caracal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Caracal is a deterministic database concurrency design (SOSP 2021)."
+  }
+ ],
  "Cautious waiting": [
   {
    "outcome": "accepted",
@@ -26,6 +69,75 @@
    "why": "Cautious waiting is a named deadlock-avoiding locking protocol (Hsu and Zhang)."
   }
  ],
+ "Clock-SI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Clock-SI is a snapshot isolation protocol for partitioned databases."
+  }
+ ],
+ "Detock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Detock is a deterministic geo-distributed transaction protocol."
+  }
+ ],
+ "DrTM": [
+  {
+   "first_why": "DrTM is a system built on HTM and RDMA; the protocol name is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Named HTM+RDMA distributed transaction protocol design, cited like Silo or Calvin."
+  }
+ ],
+ "Escrow locking": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Escrow locking is O'Neil's named concurrency method."
+  }
+ ],
+ "FaRM": [
+  {
+   "first_why": "FaRM is a system; its OCC protocol is not named separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.)",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "FaRM's distributed OCC protocol is commonly cited by the system name."
+  }
+ ],
+ "Forward-oriented optimistic concurrency control": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "FOCC is a named forward-validation variant of optimistic concurrency control."
+  }
+ ],
+ "Granola": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Granola is a real distributed transaction coordination protocol."
+  }
+ ],
  "HyPer MVCC": [
   {
    "outcome": "accepted",
@@ -33,6 +145,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:17 UTC",
    "why": "HyPer's MVCC (Neumann et al. 2015) is a named multiversion scheme, like Hekaton's."
+  }
+ ],
+ "IC3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "IC3 is a named concurrency control from Wang and Kimura."
   }
  ],
  "Index locking": [
@@ -47,6 +168,33 @@
    "why": "Silberschatz's named index-locking protocol for phantom prevention; distinct from next-key locking."
   }
  ],
+ "InvalSTM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "InvalSTM is a named invalidation-based STM protocol."
+  }
+ ],
+ "JVSTM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "JVSTM is a named multiversion STM."
+  }
+ ],
+ "Janus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Janus is a named consolidated concurrency control and consensus protocol."
+  }
+ ],
  "LSA": [
   {
    "first_why": "Lazy Snapshot Algorithm is a real STM, but the name 'LSA' is ambiguous.",
@@ -59,6 +207,24 @@
    "why": "Lazy Snapshot Algorithm (Riegel et al.), the STM protocol TinySTM builds on"
   }
  ],
+ "Lanin–Shasha": [
+  {
+   "outcome": "left: the precision guard flagged it (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Lanin–Shasha is a B-tree concurrent deletion algorithm."
+  }
+ ],
+ "MDCC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "MDCC is a named multi-datacenter optimistic commit protocol."
+  }
+ ],
  "MaaT": [
   {
    "outcome": "accepted",
@@ -66,6 +232,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:17 UTC",
    "why": "MaaT is a named dynamic-timestamp-range optimistic protocol for distributed transactions."
+  }
+ ],
+ "Multiversion optimistic concurrency control": [
+  {
+   "first_why": "Generic multiversion OCC phrase; unclear whether it is a distinct named protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Recognized named scheme in the literature (MV-OCC, e.g., Larson et al.)."
   }
  ],
  "No-wait": [
@@ -80,6 +258,33 @@
    "why": "Named 2PL deadlock-handling rule, like wait-die; NO_WAIT appears in literature"
   }
  ],
+ "OLFIT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "OLFIT is a named concurrency control for B+-trees."
+  }
+ ],
+ "OPT-SACRIFICE": [
+  {
+   "outcome": "left: the precision guard flagged it (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.)",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "OPT-SACRIFICE is a named real-time optimistic protocol from Haritsa."
+  }
+ ],
+ "OPT-WAIT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "OPT-WAIT is a named real-time optimistic protocol."
+  }
+ ],
  "Orthogonal key-value locking": [
   {
    "outcome": "accepted",
@@ -87,6 +292,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:17 UTC",
    "why": "Orthogonal key-value locking is a named B-tree concurrency protocol (Graefe, Kimura)."
+  }
+ ],
+ "PWV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "PWV is a named early write visibility protocol."
+  }
+ ],
+ "Percolator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Percolator is a named snapshot isolation transaction protocol."
+  }
+ ],
+ "Plor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Plor is a named concurrency control protocol (SIGMOD 2022)."
+  }
+ ],
+ "Precisely Serializable Snapshot Isolation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Precisely serializable snapshot isolation is a named SSI variant."
   }
  ],
  "Precision locking": [
@@ -98,6 +339,54 @@
    "why": "Precision locking is a named predicate-locking variant (Jordan et al.), used in HyPer."
   }
  ],
+ "Primary copy locking": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Primary copy locking is a named replicated-database locking protocol."
+  }
+ ],
+ "RSTM": [
+  {
+   "first_why": "RSTM is a library; its algorithms may be the real entries.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Rochester STM is a named STM design, comparable to TinySTM or SwissTM."
+  }
+ ],
+ "Read/write priority ceiling protocol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Read/write priority ceiling is a named real-time database protocol."
+  }
+ ],
+ "Rococo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Rococo is a named distributed transaction concurrency protocol."
+  }
+ ],
+ "SLOG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "SLOG is a named geo-replicated transaction protocol."
+  }
+ ],
  "Serialization graph testing": [
   {
    "outcome": "accepted",
@@ -105,6 +394,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:17 UTC",
    "why": "Serialization graph testing is a named concurrency control scheduler."
+  }
+ ],
+ "Speculative concurrency control": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Speculative concurrency control is a named real-time database protocol."
+  }
+ ],
+ "TAPIR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "TAPIR is a named transaction protocol over inconsistent replication."
   }
  ],
  "Tree protocol": [
@@ -115,6 +422,24 @@
    "verdict": "alias",
    "when": "2026-12-22 05:17 UTC",
    "why": "Textbook 'tree protocol' is the Silberschatz–Kedem tree locking protocol."
+  }
+ ],
+ "Very Lightweight Locking": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Very Lightweight Locking is a named deterministic locking protocol."
+  }
+ ],
+ "WAIT-50": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): FaRM (FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias.); OPT-SACRIFICE (Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious.); Lanin–Shasha (Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "WAIT-50 is a named real-time optimistic protocol."
   }
  ],
  "Wait-depth limited": [

@@ -19,6 +19,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Alpert quadrature": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Alpert, hybrid Gauss-trapezoidal rule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bayesian quadrature": [
   {
    "source": "https://en.wikipedia.org/wiki/Numerical_integration",
@@ -37,6 +45,14 @@
    "text": "Bayesian quadrature",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Bažant–Oh rules": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bazant-Oh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Chebyshev quadrature": [
@@ -79,6 +95,48 @@
    "when": "2026-12-21"
   }
  ],
+ "Duffy transformation quadrature": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Duffy, Duffy rule, Duffy transformation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Durand's rule": [
+  {
+   "source": "url:https://mathworld.wolfram.com/Newton-CotesFormulas.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Durand",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://mathworld.wolfram.com/Newton-CotesFormulas.html",
+   "text": "Durand's Rule",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://mathworld.wolfram.com/Newton-CotesFormulas.html",
+   "text": "Durand's rule",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Filon–Clenshaw–Curtis rule": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Gander–Gautschi adaptive Lobatto": [
   {
    "source": "model memory",
@@ -95,6 +153,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Gauss–Turán quadrature": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Turán quadrature",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Gregory's formula": [
   {
    "source": "https://mathworld.wolfram.com/topics/NumericalIntegration.html",
@@ -109,6 +175,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Kapur–Rokhlin quadrature": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kapur-Rokhlin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lebedev quadrature": [
@@ -139,12 +213,64 @@
    "when": "2026-12-21"
   }
  ],
+ "Longman's method": [
+  {
+   "source": "url:https://dlmf.nist.gov/3.5",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Longman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "McLaren's rule": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called McLaren, McLaren sphere rule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Milne's rule": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Newton%E2%80%93Cotes_formulas",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Milne, Milne rule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ooura–Mori method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ooura-Mori double exponential",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Ooura–Mori quadrature": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Padua points cubature": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Padua points",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Patterson quadrature": [
@@ -205,6 +331,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Shovelton's rule": [
+  {
+   "source": "url:https://mathworld.wolfram.com/Newton-CotesFormulas.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Simpson's rule": [
   {
    "source": "https://mathworld.wolfram.com/topics/NumericalIntegration.html",
@@ -235,6 +375,12 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Stroud, Stroud cubature",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "T-Integration": [
@@ -245,12 +391,86 @@
    "when": "2026-12-07"
   }
  ],
+ "Telles quadrature": [
+  {
+   "source": "github:dealii/dealii include/deal.II/base/quadrature_lib.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Telles, Telles transformation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WSABI": [
+  {
+   "source": "github:EmuKit/emukit emukit/quadrature/methods",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called warped sequential active Bayesian integration",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Woolhouse's Formulas": [
   {
    "source": "https://mathworld.wolfram.com/topics/NumericalIntegration.html",
    "text": "Woolhouse's Formulas",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "adaptive Gauss–Hermite quadrature": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AGHQ, adaptive Gauss-Hermite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kernel herding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called herding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kernel quadrature": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Bayesian_quadrature",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called kernel cubature",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "polynomial lattice rule": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called polynomial lattice",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "spherical-radial cubature rule": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cubature Kalman filter rule, spherical-radial rule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "tanh–sinh quadrature": [
@@ -267,6 +487,20 @@
    "text": "Composite Trapezoidal Rule",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "unscented transform": [
+  {
+   "source": "wiki:Unscented transform",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sigma-point rule, unscented transformation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

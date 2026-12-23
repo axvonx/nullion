@@ -1,0 +1,24 @@
+--- opus call, 29s, exit 0, prompt 12163 chars, stdout 8263 chars
+c generator"]},
+{"name": "postgresql_autodoc", "aliases": ["postgresql autodoc"]},
+{"name": "ansible-doctor", "aliases": ["ansible doctor"]}
+], "sources": [
+{"kind": "github", "ref": "shuaibiyy/awesome-tf", "path": "README.md", "why": "Terraform tool list including doc tools"},
+{"kind": "github", "ref": "dhamaniasad/awesome-postgres", "path": "README.md", "why": "Postgres list with schema documentation tools"},
+{"kind": "url", "ref": "https://github.com/topics/documentation-tool", "path": "", "why": "cross-domain topic listing"}
+]},
+{"kind": "Commercial and proprietary Windows-era documentation tools", "why": "Closed-source licences keep them out of distro repositories, the free-software category and the open source trees.", "answers": [
+{"name": "Doc-O-Matic", "aliases": ["docomatic", "doc o matic"]},
+{"name": "GhostDoc", "aliases": ["ghost doc"]},
+{"name": "Document! X", "aliases": ["Document X", "documentx"]},
+{"name": "VSdocman", "aliases": ["vs docman"]},
+{"name": "Imagix 4D", "aliases": ["imagix"]},
+{"name": "HelpNDoc", "aliases": ["help n doc"]},
+{"name": "Help & Manual", "aliases": ["help and manual"]},
+{"name": "MadCap Flare", "aliases": ["flare"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Comparison_of_documentation_generators", "path": "", "why": "licence column includes proprietary tools"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_help_authoring_tools", "path": "", "why": "enumerates commercial help builders"}
+]}
+]}
+stderr: usage: 7880 in, 3836 out

@@ -3,7 +3,7 @@ id: state-management-library · domain: languages-tools · status: approved
 > Any named published library for holding and updating application state in a front-end framework, current or historical.
 
 ## Off-by-one
-- Redux | Redux.js | React Redux (auto)
+- Redux | Redux.js | React Redux | Redux Kotlin | Redux.NET | flutter_redux (auto)
 
 ## Works on my machine
 - The Elm Architecture | Elm Architecture
@@ -12,7 +12,7 @@ id: state-management-library · domain: languages-tools · status: approved
 ## Null pointer exception
 - TanStack Query | React Query | Vue Query | Tanstack (auto)
 - Apollo Client (auto)
-- NgRx | ngrx store (auto)
+- NgRx | ngrx store | NgRx SignalStore | NgRx ComponentStore (auto)
 - Redux Toolkit | RTK (auto)
 - Recoil | Recoil.js (auto)
 - MobX | mobx-vue-lite | mobx.js (auto)
@@ -35,7 +35,7 @@ id: state-management-library · domain: languages-tools · status: approved
 - XState (auto)
 - Knockout.js | KnockoutJS | Knockout (auto)
 - Cycle.js (auto)
-- Ampersand.js (auto)
+- Ampersand.js | Ampersand (auto)
 - Jotai | jotai.js (auto)
 - ng-redux (auto)
 - BLoC | Business Logic Component (auto)
@@ -44,7 +44,7 @@ id: state-management-library · domain: languages-tools · status: approved
 
 ## Race condition
 - Alt.js | Alt (auto)
-- Overmind (auto)
+- Overmind | Overmind.js (auto)
 - Baobab (auto)
 - Preact Signals (auto)
 - Remx (auto)
@@ -73,8 +73,24 @@ id: state-management-library · domain: languages-tools · status: approved
 - Redux ORM (auto)
 - Jumpsuit (auto)
 - vuex-redux | vuex-redux Make Redux as simple as Vuex (auto)
-- DeLorean.js (auto)
+- DeLorean.js | DeLorean (auto)
 - XState Store (auto)
+- Elf (auto)
+- Blazor-State (auto)
+- CanJS (auto)
+- Elmish (auto)
+- Flyd (auto)
+- JSData (auto)
+- NuclearJS (auto)
+- Om (auto)
+- Pinia Colada (auto)
+- RxAngular State (auto)
+- Scoped Model (auto)
+- Spine.js | Spine (auto)
+- Starbeam (auto)
+- TanStack DB (auto)
+- angular-redux | @angular-redux/store (auto)
+- re-frame (auto)
 
 ## Heisenbug
 - Fulcro (auto)
@@ -165,6 +181,23 @@ id: state-management-library · domain: languages-tools · status: approved
 - elfi | https://github.com/madx/elfi (auto)
 - react-simplified (auto)
 - McFly (auto)
+- Citrus (auto)
+- Javelin (auto)
+- Keechma (auto)
+- Lux.js (auto)
+- Maverick Signals (auto)
+- MiniRx (auto)
+- Mobius (auto)
+- Reactively (auto)
+- Signalium (auto)
+- Signia (auto)
+- StateAdapt (auto)
+- Statery (auto)
+- Stent (auto)
+- signals.dart (auto)
+- states_rebuilder (auto)
+- little-state-machine | useStateMachine (auto)
+- usignal (auto)
 
 ## Bit Flip
 - Flummox
@@ -175,5 +208,17 @@ id: state-management-library · domain: languages-tools · status: approved
 - react-loadable-context (suggested: heisenbug)
 - react-singleton-hook (suggested: heisenbug)
 - react-storage-context (suggested: race)
-- Elf (suggested: race)
-- NgRx SignalStore (suggested: race)
+- Bounce (suggested: heisenbug)
+- Falcor (suggested: heisenbug)
+- Finity (suggested: heisenbug)
+- Fluxor (suggested: race)
+- GetX (suggested: npe)
+- Katana (suggested: heisenbug)
+- MVIKotlin (suggested: heisenbug)
+- Mavericks (suggested: race)
+- Om Next (suggested: leak)
+- Orbit MVI (suggested: race)
+- Provider (suggested: npe)
+- ReSwift (suggested: race)
+- ReactorKit (suggested: race)
+- Yewdux (suggested: heisenbug)

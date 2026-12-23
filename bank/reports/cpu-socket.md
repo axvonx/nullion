@@ -224,3 +224,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/cpu-socket.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:02 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PGA168 (A package-type name with a pin count, not a named socket; out of scope under the scope spec.); PGA68 (A package-type name with a pin count, not a named socket; out of scope under the scope spec.); Socket S1g3 (It is a generation variant of AMD Socket S1 (S1g1 to S1g4). Only a memory suggestion supports it, and the Wikipedia article is Socket S1, so it is an alias of that entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (12): LGA 4926, Socket 0, Socket FS1r2, Socket S1g2, Socket S1g4, G3, PGA132, Socket 288, Socket 431, Socket 499, Socket 587, Socket N.
+- Folded into an existing answer as an alias (10): LGA 1150 / Socket H3 -> LGA 1150, LGA 1151 / Socket H4 -> LGA 1151, LGA 1155 / Socket H2 -> LGA 1155, LGA 1156 / Socket H -> LGA 1156, LGA 1356 / Socket B2 -> LGA 1356, LGA 1366 / Socket B -> LGA 1366, Socket F (LGA 1207) -> F, Socket L -> F, Socket TR4 / Socket SP3r2 -> TR4, Socket sTRX4 / Socket SP3r3 -> sTRX4.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cpu-socket.md: 2.
+- Left for you in the Inbox: 11 (3 unsure, 0 proposed aliases, 8 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

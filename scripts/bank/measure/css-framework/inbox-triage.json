@@ -1,4 +1,22 @@
 {
+ "320 and Up": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "320 and Up is a real mobile-first CSS framework."
+  }
+ ],
+ "AUI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Atlassian User Interface (AUI) is a real CSS/front-end library with its own name."
+  }
+ ],
  "Atomic CSS": [
   {
    "first_why": "Atomic CSS is a methodology/approach; Acss library exists but name is generic.",
@@ -9,6 +27,222 @@
    "verdict": "accept",
    "when": "2026-12-22 05:19 UTC",
    "why": "Yahoo's Atomic CSS (ACSS/Atomizer) is a named published utility-class system."
+  },
+  {
+   "first_why": "Atomic CSS is a methodology/approach; Acss library exists but name is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Yahoo's Atomic CSS (ACSS/Atomizer) is a named published utility-class system."
+  }
+ ],
+ "Atomizer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Atomizer (Yahoo ACSS) is a real atomic CSS utility tool/framework."
+  }
+ ],
+ "Augmented UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Augmented UI is a real CSS framework for sci-fi UIs."
+  }
+ ],
+ "Base": [
+  {
+   "first_why": "Generic name; several projects named Base.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Base, a small responsive CSS framework."
+  }
+ ],
+ "Basecoat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Basecoat is a real Tailwind-based component CSS library."
+  }
+ ],
+ "BlueTrip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "BlueTrip is a real historical CSS framework."
+  }
+ ],
+ "Bolt": [
+  {
+   "first_why": "Possibly a small CSS kit, but name is generic and unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "bolt.css, a classless drop-in stylesheet."
+  }
+ ],
+ "Bootstrap Italia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Bootstrap Italia is a named Bootstrap-based Italian government design system kit."
+  }
+ ],
+ "Bootswatch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Named published Bootstrap theme stylesheet collection."
+  }
+ ],
+ "Bootswatch Cerulean": [
+  {
+   "of": "Bootswatch",
+   "outcome": "left: alias of 'Bootswatch', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Single Bootswatch theme."
+  }
+ ],
+ "Bootswatch Cosmo": [
+  {
+   "of": "Bootswatch",
+   "outcome": "left: alias of 'Bootswatch', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Single Bootswatch theme."
+  }
+ ],
+ "Bootswatch Cyborg": [
+  {
+   "of": "Bootswatch",
+   "outcome": "left: alias of 'Bootswatch', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Single Bootswatch theme."
+  }
+ ],
+ "Bootswatch Darkly": [
+  {
+   "of": "Bootswatch",
+   "outcome": "left: alias of 'Bootswatch', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Single Bootswatch theme."
+  }
+ ],
+ "Bootswatch Flatly": [
+  {
+   "of": "Bootswatch",
+   "outcome": "left: alias of 'Bootswatch', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Single Bootswatch theme."
+  }
+ ],
+ "Bootswatch Journal": [
+  {
+   "of": "Bootswatch",
+   "outcome": "left: alias of 'Bootswatch', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Single Bootswatch theme."
+  }
+ ],
+ "Bootswatch Lumen": [
+  {
+   "of": "Bootswatch",
+   "outcome": "left: alias of 'Bootswatch', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Single Bootswatch theme."
+  }
+ ],
+ "Bootswatch Paper": [
+  {
+   "of": "Bootswatch",
+   "outcome": "left: alias of 'Bootswatch', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Single Bootswatch theme."
+  }
+ ],
+ "Bootswatch Readable": [
+  {
+   "of": "Bootswatch",
+   "outcome": "left: alias of 'Bootswatch', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Single Bootswatch theme."
+  }
+ ],
+ "Bootswatch Sandstone": [
+  {
+   "of": "Bootswatch",
+   "outcome": "left: alias of 'Bootswatch', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Single Bootswatch theme."
+  }
+ ],
+ "Bootswatch Slate": [
+  {
+   "of": "Bootswatch",
+   "outcome": "left: alias of 'Bootswatch', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Single Bootswatch theme."
+  }
+ ],
+ "CSS Bed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "CSS Bed is a real minimal drop-in stylesheet."
+  }
+ ],
+ "ChocolateChip-UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "ChocolateChip-UI is a real mobile CSS/JS UI framework."
   }
  ],
  "Cirrus CSS": [
@@ -18,6 +252,61 @@
    "verdict": "accept",
    "when": "2026-12-22 05:19 UTC",
    "why": "Cirrus CSS is a real named CSS framework (Cirrus by Spiderpig86)."
+  }
+ ],
+ "Clarity": [
+  {
+   "of": "Clarity Design System",
+   "outcome": "left: alias of 'Clarity Design System', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Short form of VMware's Clarity Design System."
+  }
+ ],
+ "Clarity Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Clarity Design System ships CSS and is a named design system."
+  }
+ ],
+ "Cutestrap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Cutestrap is a real minimal CSS framework."
+  }
+ ],
+ "DSFR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "DSFR is the French state design system shipping CSS."
+  }
+ ],
+ "Downstyler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Downstyler is a real classless stylesheet."
+  }
+ ],
+ "Emastic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Emastic is a real historical CSS framework."
   }
  ],
  "FONG": [
@@ -40,6 +329,194 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:19 UTC",
    "why": "Unknown name; source list also covers JS UI libraries"
+  },
+  {
+   "first_why": "FONG appears in an awesome list but I can't confirm what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Unknown name; source list also covers JS UI libraries"
+  }
+ ],
+ "Fabric Core": [
+  {
+   "of": "Office UI Fabric Core",
+   "outcome": "left: alias of 'Office UI Fabric Core', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Same project as Office UI Fabric Core."
+  }
+ ],
+ "Flat UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Flat UI is a real Bootstrap-based UI kit."
+  }
+ ],
+ "Float Label CSS": [
+  {
+   "first_why": "Floating-label form pattern; may not be a full framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Single floating-label form component, not a framework."
+  }
+ ],
+ "Flowbite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Flowbite is a real Tailwind-based component library."
+  }
+ ],
+ "FlyonUI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "FlyonUI is a real Tailwind-based component CSS library."
+  }
+ ],
+ "Framework7": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Framework7 is a real mobile UI framework with its own CSS."
+  }
+ ],
+ "Franken UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Franken UI is a real UIkit/Tailwind-based CSS component library."
+  }
+ ],
+ "Fylgja": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Fylgja is a real CSS framework."
+  }
+ ],
+ "GOV.UK Elements": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "GOV.UK Elements is a real government CSS toolkit."
+  }
+ ],
+ "Gov.br Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Gov.br Design System is a named government design-system CSS."
+  }
+ ],
+ "HyperUI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "HyperUI is a real Tailwind component collection."
+  }
+ ],
+ "Jeet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Jeet is a real Stylus-based grid system framework."
+  }
+ ],
+ "LaTeX.css": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "LaTeX.css is a real classless stylesheet library."
+  }
+ ],
+ "Layui": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Layui is a real CSS/JS UI framework."
+  }
+ ],
+ "Markdown CSS — Air": [
+  {
+   "first_why": "Theme of Markdown CSS; unclear if it counts separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Markdown CSS",
+   "outcome": "aliased to Markdown CSS",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Theme variant of the Markdown CSS project."
+  }
+ ],
+ "Markdown CSS — Modest": [
+  {
+   "first_why": "Theme of Markdown CSS; unclear if it counts separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Markdown CSS",
+   "outcome": "aliased to Markdown CSS",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Theme variant of the Markdown CSS project."
+  }
+ ],
+ "Markdown CSS — Retro": [
+  {
+   "first_why": "Theme of Markdown CSS; unclear if it counts separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Markdown CSS",
+   "outcome": "aliased to Markdown CSS",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Theme variant of the Markdown CSS project."
+  }
+ ],
+ "Master CSS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Master CSS is a real utility-first CSS framework."
   }
  ],
  "Material Components for the Web": [
@@ -62,6 +539,100 @@
    "verdict": "accept",
    "when": "2026-12-22 05:19 UTC",
    "why": "MDC Web: framework-agnostic Sass/CSS component kit, not a React/Vue/Angular library"
+  },
+  {
+   "first_why": "Google's Material Design web components library (MDC Web); a JS/Sass component set, not clearly a CSS framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "MDC Web: framework-agnostic Sass/CSS component kit, not a React/Vue/Angular library"
+  }
+ ],
+ "Meraki UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Meraki UI is a real Tailwind component library."
+  }
+ ],
+ "MercuryCSS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "MercuryCSS is a real lightweight CSS framework."
+  }
+ ],
+ "Mozilla Protocol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Mozilla Protocol is a real design-system CSS library."
+  }
+ ],
+ "Mu": [
+  {
+   "first_why": "Mu minimal CSS exists but name is ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Mu, a minimal CSS framework in the drop-in list"
+  }
+ ],
+ "NHS.UK frontend": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "NHS.UK frontend is a real design-system CSS library."
+  }
+ ],
+ "Nimble.css": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Nimble.css is a named classless stylesheet"
+  }
+ ],
+ "Office UI Fabric Core": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Office UI Fabric Core was a real Microsoft CSS library."
+  }
+ ],
+ "Onsen UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Onsen UI is a real mobile UI framework with CSS components."
+  }
+ ],
+ "Ontario Design System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Ontario Design System is a named government design-system CSS."
   }
  ],
  "Open Props": [
@@ -76,6 +647,30 @@
    "why": "Named published CSS library of design-token variables; widely listed as a CSS framework"
   }
  ],
+ "Pandoc Scholar": [
+  {
+   "first_why": "Pandoc stylesheet theme; unclear if a framework",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Pandoc document-conversion toolkit, not a CSS framework"
+  }
+ ],
+ "Paper": [
+  {
+   "first_why": "Ambiguous name; could be Paper CSS or a Bootswatch theme",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Paper CSS, a known hand-drawn-look CSS framework"
+  }
+ ],
  "PaperCSS": [
   {
    "outcome": "accepted",
@@ -85,6 +680,156 @@
    "why": "PaperCSS is a real hand-drawn style CSS framework."
   }
  ],
+ "Papier": [
+  {
+   "first_why": "Obscure minimal stylesheet; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Listed drop-in minimal CSS stylesheet"
+  }
+ ],
+ "Pavilion": [
+  {
+   "first_why": "Obscure minimal stylesheet; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Listed drop-in minimal CSS; building article is a namesake"
+  }
+ ],
+ "Pollen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Pollen is a real CSS variables library."
+  }
+ ],
+ "Preface": [
+  {
+   "first_why": "Obscure minimal stylesheet; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Listed drop-in minimal CSS; book term is a namesake"
+  }
+ ],
+ "Preline UI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Preline UI is a real Tailwind-based component library."
+  }
+ ],
+ "Propeller": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Propeller is a Material Design CSS framework on Bootstrap"
+  }
+ ],
+ "Ratchet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Ratchet is a real Bootstrap-team mobile CSS framework."
+  }
+ ],
+ "Roble": [
+  {
+   "first_why": "Obscure minimal stylesheet; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Listed drop-in minimal CSS stylesheet"
+  }
+ ],
+ "SUI Mobile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "SUI Mobile is a real Framework7-like mobile CSS toolkit by Alibaba."
+  }
+ ],
+ "Sanitize.css": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Normalizer/reset, out of scope"
+  }
+ ],
+ "Shoelace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Shoelace began as a CSS framework"
+  }
+ ],
+ "Singularity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Singularity is a real grid system toolkit."
+  }
+ ],
+ "Stylize": [
+  {
+   "first_why": "Obscure minimal stylesheet; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Stylize.css, a minimal drop-in stylesheet from the curated dropin-minimal-css list"
+  }
+ ],
+ "Tailwind Elements": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Tailwind Elements is a real Tailwind-based component library."
+  }
+ ],
+ "Terminal CSS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Terminal CSS is a real minimal CSS framework."
+  }
+ ],
  "Topcoat": [
   {
    "outcome": "accepted",
@@ -92,6 +837,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:19 UTC",
    "why": "Topcoat was Adobe's real CSS library for web UI components."
+  }
+ ],
+ "Twind": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Twind is a real Tailwind-in-JS compiler styling system."
   }
  ],
  "UnoCSS": [
@@ -106,6 +860,61 @@
    "why": "Named utility-first atomic CSS system, peer of Windi CSS."
   }
  ],
+ "W3.CSS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "W3.CSS is a real CSS framework; w3c-chocolate is a theme"
+  }
+ ],
+ "WET-BOEW": [
+  {
+   "of": "Web Experience Toolkit (WET)",
+   "outcome": "left: alias of 'Web Experience Toolkit (WET)', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "WET-BOEW is the same Canadian toolkit."
+  }
+ ],
+ "WeUI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "WeUI is a real WeChat-style CSS component library."
+  }
+ ],
+ "Web Experience Toolkit (WET)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Web Experience Toolkit is a real Canadian government CSS/JS framework."
+  }
+ ],
+ "WebTUI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "WebTUI is a real terminal-style CSS library."
+  }
+ ],
+ "Wing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Wing is a real minimal CSS framework."
+  }
+ ],
  "Writ": [
   {
    "outcome": "accepted",
@@ -113,6 +922,843 @@
    "verdict": "accept",
    "when": "2026-12-22 05:19 UTC",
    "why": "Writ is a real classless CSS typographic framework by Zachary Kerr."
+  }
+ ],
+ "YoRHa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "YoRHa is a real Nier-themed CSS stylesheet."
+  }
+ ],
+ "Zen Grids": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Zen Grids is a real Sass/Compass responsive grid system."
+  }
+ ],
+ "a11yana": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "a11yana is a real minimal accessible stylesheet."
+  }
+ ],
+ "ads-gazette": [
+  {
+   "first_why": "Theme from a collection; unclear if separately named.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Theme in a series; parent project unclear."
+  }
+ ],
+ "ads-medium": [
+  {
+   "first_why": "Theme from a collection; unclear if separately named.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Theme in a series; parent project unclear."
+  }
+ ],
+ "ads-notebook": [
+  {
+   "first_why": "Theme from a collection; unclear if separately named.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Theme in a series; parent project unclear."
+  }
+ ],
+ "ads-tufte": [
+  {
+   "first_why": "Theme from a collection; unclear if separately named.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Theme in a series; parent project unclear."
+  }
+ ],
+ "almond": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Almond.css is a real minimal CSS framework."
+  }
+ ],
+ "asciidoctor-skins": [
+  {
+   "first_why": "Collection of Asciidoctor stylesheets, not clearly a framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Skin collection for Asciidoctor output, not a named web framework."
+  }
+ ],
+ "attri": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "attri is a real classless stylesheet."
+  }
+ ],
+ "attri-bright-light-green": [
+  {
+   "of": "attri",
+   "outcome": "left: alias of 'attri', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Color variant of attri."
+  }
+ ],
+ "attri-dark-fairy-pink": [
+  {
+   "of": "attri",
+   "outcome": "left: alias of 'attri', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Color variant of attri."
+  }
+ ],
+ "attri-dark-forest-green": [
+  {
+   "of": "attri",
+   "outcome": "left: alias of 'attri', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Color variant of attri."
+  }
+ ],
+ "attri-light-fairy-pink": [
+  {
+   "of": "attri",
+   "outcome": "left: alias of 'attri', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Color variant of attri."
+  }
+ ],
+ "attri-midnight-green": [
+  {
+   "of": "attri",
+   "outcome": "left: alias of 'attri', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Color variant of attri."
+  }
+ ],
+ "awsm.css (Bigstone)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:39 UTC",
+   "why": ""
+  }
+ ],
+ "awsm.css (Black)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-23 03:39 UTC",
+   "why": ""
+  }
+ ],
+ "awsm.css Default": [
+  {
+   "of": "awsm.css",
+   "outcome": "aliased to awsm.css",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Theme variant of awsm.css."
+  }
+ ],
+ "awsm.css Gondola": [
+  {
+   "of": "awsm.css",
+   "outcome": "aliased to awsm.css",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Theme variant of awsm.css."
+  }
+ ],
+ "awsm.css Mischka": [
+  {
+   "of": "awsm.css",
+   "outcome": "aliased to awsm.css",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Theme variant of awsm.css."
+  }
+ ],
+ "awsm.css Pastelpink": [
+  {
+   "of": "awsm.css",
+   "outcome": "aliased to awsm.css",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Theme variant of awsm.css."
+  }
+ ],
+ "awsm.css Pearllusta": [
+  {
+   "of": "awsm.css",
+   "outcome": "aliased to awsm.css",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Theme variant of awsm.css."
+  }
+ ],
+ "awsm.css Tasman": [
+  {
+   "of": "awsm.css",
+   "outcome": "aliased to awsm.css",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Theme variant of awsm.css."
+  }
+ ],
+ "awsm.css White": [
+  {
+   "of": "awsm.css",
+   "outcome": "aliased to awsm.css",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Theme variant of awsm.css."
+  }
+ ],
+ "axist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "axist is a real classless CSS framework."
+  }
+ ],
+ "bare": [
+  {
+   "first_why": "Generic name; project identity unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "bare.css, a classless drop-in stylesheet."
+  }
+ ],
+ "basic": [
+  {
+   "first_why": "Generic name; project identity unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "basic.css, a minimal classless stylesheet."
+  }
+ ],
+ "bonsai": [
+  {
+   "first_why": "cdnjs bonsai is likely a graphics library, not CSS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Bonsai CSS, a utility CSS framework; the cdnjs entry is a namesake."
+  }
+ ],
+ "brutalist": [
+  {
+   "first_why": "Generic name; unclear which project.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Brutalist drop-in theme; exact project identity unclear."
+  }
+ ],
+ "bullframe": [
+  {
+   "first_why": "Obscure; cannot confirm it is a framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Bullframe, a lightweight CSS framework."
+  }
+ ],
+ "caiuss": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Caiuss is a real CSS framework, in cdnjs."
+  }
+ ],
+ "caramel": [
+  {
+   "first_why": "Generic name; cannot confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Caramel, a small CSS framework."
+  }
+ ],
+ "cardinal": [
+  {
+   "first_why": "Generic name; cannot confirm project.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Cardinal, a modular CSS framework."
+  }
+ ],
+ "centurion": [
+  {
+   "first_why": "Generic name; cannot confirm project.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Centurion, a minimal CSS framework."
+  }
+ ],
+ "cirrus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Cirrus is a real CSS framework."
+  }
+ ],
+ "cleanrmd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "cleanrmd is a classless CSS stylesheet set for R Markdown."
+  }
+ ],
+ "clmaterial": [
+  {
+   "first_why": "Obscure material-style kit; unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "clmaterial, a Material-style CSS kit."
+  }
+ ],
+ "codify": [
+  {
+   "first_why": "Generic name; unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Codify.css, a minimal stylesheet."
+  }
+ ],
+ "comet": [
+  {
+   "first_why": "Generic name; unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Cannot identify a CSS project named comet."
+  }
+ ],
+ "concise": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Concise CSS is a real framework."
+  }
+ ],
+ "dev.css": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "dev.css is a classless CSS stylesheet."
+  }
+ ],
+ "fluidity": [
+  {
+   "first_why": "Obscure; cannot confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Fluidity, a minimal responsive CSS framework."
+  }
+ ],
+ "furtive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Furtive is a real CSS framework."
+  }
+ ],
+ "github-markdown-css": [
+  {
+   "first_why": "Markdown stylesheet; may not count as a framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Named published stylesheet replicating GitHub's Markdown styling."
+  }
+ ],
+ "gutenberg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Gutenberg is a real typography-focused CSS framework."
+  }
+ ],
+ "hiq": [
+  {
+   "first_why": "Obscure; cannot confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "HiQ, a lightweight CSS framework."
+  }
+ ],
+ "holiday.css": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "holiday.css is a real classless stylesheet."
+  }
+ ],
+ "hyp": [
+  {
+   "first_why": "Obscure; cannot confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Listed drop-in classless stylesheet; classless defaults are in scope"
+  }
+ ],
+ "inuitcss": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "inuitcss is a real, well-known CSS framework."
+  }
+ ],
+ "kathamo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Kathamo is a real minimal CSS framework."
+  }
+ ],
+ "koochak": [
+  {
+   "first_why": "Obscure; cannot confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Listed drop-in minimal CSS stylesheet; obscure but real"
+  }
+ ],
+ "kraken": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Kraken is a real CSS framework by Chris Ferdinandi."
+  }
+ ],
+ "lemon": [
+  {
+   "first_why": "Generic name; unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Listed drop-in minimal CSS; fruit article is a namesake"
+  }
+ ],
+ "lissom": [
+  {
+   "first_why": "Obscure; cannot confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Listed drop-in minimal CSS stylesheet"
+  }
+ ],
+ "lotus": [
+  {
+   "first_why": "Lotus minimal CSS plausible, but namesake and not verified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Listed drop-in minimal CSS; disambiguation page is a namesake"
+  }
+ ],
+ "md-air": [
+  {
+   "first_why": "Markdown theme stylesheet; unclear if it counts as a framework",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Named Markdown CSS classless theme; classless defaults count"
+  }
+ ],
+ "md-modest": [
+  {
+   "first_why": "Markdown theme stylesheet; unclear if it counts as a framework",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Named Markdown CSS classless theme; classless defaults count"
+  }
+ ],
+ "md-retro": [
+  {
+   "first_why": "Markdown theme stylesheet; unclear if it counts as a framework",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Named Markdown CSS classless theme; classless defaults count"
+  }
+ ],
+ "md-splendor": [
+  {
+   "first_why": "Markdown theme stylesheet; unclear if it counts as a framework",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Named Markdown CSS classless theme; classless defaults count"
+  }
+ ],
+ "mercury": [
+  {
+   "first_why": "Generic name; could not confirm the CSS project",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Listed drop-in minimal CSS; planet and element are namesakes"
+  }
+ ],
+ "min": [
+  {
+   "first_why": "Generic name; could not confirm a distinct framework",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Min, a known tiny CSS framework"
+  }
+ ],
+ "minimal": [
+  {
+   "first_why": "Generic name; could not confirm a distinct framework",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Listed drop-in stylesheet under that project name"
+  }
+ ],
+ "minimal-stylesheet": [
+  {
+   "first_why": "Descriptive-sounding name, possibly not a named framework",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Listed drop-in stylesheet; the name is its project name"
+  }
+ ],
+ "missing.css": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "missing.css is a real classless CSS library."
+  }
+ ],
+ "mobi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Mobi.css is a real mobile-first CSS framework"
+  }
+ ],
+ "mono": [
+  {
+   "first_why": "Classless stylesheet; ambiguous name, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Listed classless CSS stylesheet; namesakes are irrelevant"
+  }
+ ],
+ "motherplate": [
+  {
+   "first_why": "Motherplate is a small boilerplate kit; unverified as a framework",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Motherplate, a bare-bones responsive CSS boilerplate kit"
+  }
+ ],
+ "no-class.css": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "no-class.css is a named classless stylesheet"
+  }
+ ],
+ "normalize.css": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Normalizer, explicitly out of scope"
+  }
+ ],
+ "oh-my-css": [
+  {
+   "first_why": "Obscure; could not verify it is a framework",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Listed drop-in minimal CSS stylesheet"
+  }
+ ],
+ "ridge.css": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "ridge.css is a named classless stylesheet"
+  }
+ ],
+ "scooter": [
+  {
+   "first_why": "Obscure minimal stylesheet; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Listed drop-in minimal CSS stylesheet"
+  }
+ ],
+ "skeleton-plus": [
+  {
+   "first_why": "Skeleton fork; separate answer or alias unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Skeleton fork with its own name, not a version"
+  }
+ ],
+ "snack": [
+  {
+   "first_why": "Obscure minimal stylesheet; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "snack.css, a minimal drop-in framework listed in dropin-minimal-css"
+  }
+ ],
+ "tent": [
+  {
+   "first_why": "Obscure minimal stylesheet; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Tent CSS, a small CSS framework listed in dropin-minimal-css"
+  }
+ ],
+ "thao": [
+  {
+   "first_why": "Obscure classless stylesheet; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Classless stylesheet listed in curated dropin-minimal-css framework collection"
+  }
+ ],
+ "tty.css": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "tty.css is a named classless terminal-style stylesheet"
+  }
+ ],
+ "vital": [
+  {
+   "first_why": "Obscure minimal stylesheet; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:39 UTC",
+   "why": "Vital, Doximity's minimal CSS framework, listed in dropin-minimal-css"
   }
  ]
 }

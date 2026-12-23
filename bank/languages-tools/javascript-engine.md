@@ -35,6 +35,16 @@ id: javascript-engine · domain: languages-tools · status: approved
 - DynJS (auto)
 - Ejscript (auto)
 - IronJS (auto)
+- DMDScript (auto)
+- FESI (auto)
+- Hop.js (auto)
+- JE (auto)
+- Microvium (auto)
+- PrimJS (auto)
+- SEE | Simple ECMAScript Engine (auto)
+- Sobek (auto)
+- Sval (auto)
+- es6draft (auto)
 
 ## Heisenbug
 - Tamarin | Tamarin Tracing (auto)
@@ -51,7 +61,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Engine262 (auto)
 - Kiesel (auto)
 - JS-Interpreter (auto)
-- Hermes (auto)
+- Hermes | Static Hermes (auto)
 - KJS (auto)
 - Carakan | Opera Carakan (auto)
 - Futhark (auto)
@@ -73,6 +83,9 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Jinter (auto)
 - ScriptEase (auto)
 - YantraJS (auto)
+- InScript (auto)
+- Tachyon (auto)
+- eval5 (auto)
 
 ## Bit Flip
 - Nashorn | Nashorn JavaScript engine
@@ -84,3 +97,10 @@ id: javascript-engine · domain: languages-tools · status: approved
 - mtjs | https://github.com/akakist/mtjs (suggested: heisenbug)
 - PerryTS | https://perryts.com/ (suggested: heisenbug)
 - ScriptC | https://scriptc.dev (suggested: heisenbug)
+- Brimstone (suggested: heisenbug)
+- Continuum (suggested: heisenbug)
+- ESMeta (suggested: race)
+- JSRef (suggested: race)
+- Photon (suggested: heisenbug)
+- SableJS (suggested: race)
+- Echo (suggested: heisenbug)

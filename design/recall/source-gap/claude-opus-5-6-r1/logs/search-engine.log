@@ -1,0 +1,26 @@
+--- opus call, 26s, exit 0, prompt 8946 chars, stdout 7703 chars
+
+{"name": "Not Evil", "aliases": ["notEvil"]},
+{"name": "Candle", "aliases": []},
+{"name": "Kilos", "aliases": []},
+{"name": "DarkSearch", "aliases": ["Dark Search", "DarkSearch.io"]}],
+"sources": [
+{"kind": "wiki", "ref": "Category:Tor onion services", "path": "", "why": "includes onion search engines"},
+{"kind": "github", "ref": "megadose/OnionSearch", "path": "README.md", "why": "lists the onion engines it queries"}]},
+{"kind": "consumer vertical engines: jobs, travel, people, shopping, images", "why": "The harvested verticals are only blogs, code and music, and searx skips commercial verticals without open result pages.", "answers": [
+{"name": "Indeed", "aliases": ["Indeed.com"]},
+{"name": "Kayak", "aliases": ["Kayak.com"]},
+{"name": "Skyscanner", "aliases": ["Sky Scanner"]},
+{"name": "TinEye", "aliases": ["Tin Eye"]},
+{"name": "Pipl", "aliases": []},
+{"name": "Google Shopping", "aliases": ["Froogle", "Google Product Search"]},
+{"name": "Trovit", "aliases": []},
+{"name": "Blinkx", "aliases": []},
+{"name": "PimEyes", "aliases": ["Pim Eyes"]},
+{"name": "BookFinder", "aliases": ["BookFinder.com"]}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_search_engines", "path": "", "why": "sections by content type: jobs, people, shopping, video"},
+{"kind": "wiki", "ref": "Category:Job search engines", "path": "", "why": "enumerates job engines"},
+{"kind": "wiki", "ref": "Category:Travel search engines", "path": "", "why": "enumerates travel engines"}]}
+]}
+stderr: usage: 6600 in, 3617 out

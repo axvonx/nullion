@@ -26,3 +26,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - Luyten (suggested: race) — Luyten is a Java decompiler GUI, but evidence is an astronomer; actually Luyten is real. Doubtful.
+
+## 2026-12-23
+
+- wasm-tools print (suggested: heisenbug) — Subcommand of wasm-tools; Out excludes subcommands.

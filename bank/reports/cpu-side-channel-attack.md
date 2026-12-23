@@ -82,3 +82,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/cpu-side-channel-attack.md: 2.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:02 UTC (Sonnet; its 16 unsure to Opus, which answered 14; precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.))
+
+- Accepted into their suggested tiers as (auto), no source names them (36): ARMageddon, AfterImage, Binoculars, BlindSide, CIPHERLEAKS, Cache Games, CacheZoom, Controlled-channel attack, CopyCat, EntryBleed, FLOP, Frontal attack, Hacky Racers, I See Dead µops, KyberSlash, LadderLeak, Leaky Frontends, Leaky Way, Lord of the Ring(s), Medusa, Nemesis, NetCAT, SLAP, SgxPectre, Spook.js, TDXdown, Take A Way, Template attack, The Spy in the Sandbox, TruSpy, Xlate, iLeakage, Cascade, Flushgeist, Speculative Probing, ÆPIC Leak.
+- Folded into an existing answer as an alias (1): High-order differential power analysis -> power analysis.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cpu-side-channel-attack.md: 23.
+- Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

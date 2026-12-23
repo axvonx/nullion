@@ -7,6 +7,756 @@
    "when": "2026-12-21"
   }
  ],
+ "AMPLE": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_ample",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Anderberg": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_anderberg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Andres-Marzo Delta": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_andres_marzo_delta",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Average common substring distance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ACS, average common substring",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Average linkage": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_average_linkage",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Azzoo": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_azzoo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BARTScore": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BART score",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BERTScore": [
+  {
+   "source": "github:huggingface/evaluate metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:neulab/code-bert-score README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BERT score",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BLEU": [
+  {
+   "source": "github:huggingface/evaluate metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:mjpost/sacrebleu README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Evaluation of machine translation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:BLEU",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BLEU score, bilingual evaluation understudy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BLEURT": [
+  {
+   "source": "github:huggingface/evaluate metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BLEURT score",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BWT-RLE NCD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called BWT RLE normalized compression distance",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baroni-Urbani and Buser similarity": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Baroni-Urbani & Buser, Baroni-Urbani-Buser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baroni-Urbani-Buser I": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baroni_urbani_buser_i",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baroni-Urbani-Buser II": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baroni_urbani_buser_ii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Batagelj-Bren": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_batagelj_bren",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baulieu I": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baulieu_i",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baulieu II": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baulieu_ii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baulieu III": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baulieu_iii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baulieu IV": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baulieu_iv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baulieu IX": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baulieu_ix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baulieu V": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baulieu_v",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baulieu VI": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baulieu_vi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baulieu VII": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baulieu_vii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baulieu VIII": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baulieu_viii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baulieu X": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baulieu_x",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baulieu XI": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baulieu_xi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baulieu XII": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baulieu_xii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baulieu XIII": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baulieu_xiii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baulieu XIV": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baulieu_xiv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baulieu XV": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_baulieu_xv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Baystat": [
+  {
+   "source": "github:chrislit/abydos abydos/distance",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Baystat similarity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Benini I": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_benini_i",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Benini II": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_benini_ii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bennet": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_bennet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bhattacharyya distance": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_bhattacharyya",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Block Levenshtein": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_block_levenshtein",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Block edit distance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called block move distance, edit distance with block moves",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Brainerd-Robinson": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_brainerd_robinson",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Braun-Blanquet": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_braun_blanquet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CIDEr": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Consensus-based Image Description Evaluation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "COMET": [
+  {
+   "source": "github:huggingface/evaluate metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Crosslingual Optimized Metric for Evaluation of Translation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Canberra distance": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_canberra",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chao-Dice": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_chao_dice",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chao-Jaccard": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_chao_jaccard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chapman Ordered Name Compound Similarity": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ChapmanOrderedNameCompoundSimilarity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chebyshev distance": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_chebyshev",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chord distance": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_chord",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CodeBERTScore": [
+  {
+   "source": "github:neulab/code-bert-score README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Code BERT score",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CodeBLEU": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Code BLEU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Consonni-Todeschini I": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_consonni_todeschini_i",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Consonni-Todeschini II": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_consonni_todeschini_ii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Consonni-Todeschini III": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_consonni_todeschini_iii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Consonni-Todeschini IV": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_consonni_todeschini_iv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Consonni-Todeschini V": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_consonni_todeschini_v",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Covington": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_covington",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Covington distance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Covington, Covington alignment, Covington's alignment",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "D2 statistic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called D2, D2 distance",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "D2* statistic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called D2 star, D2*, D2star",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "D2S statistic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called D2S, d2S",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dennis": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_dennis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dice asymmetric I": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_dice_asymmetric_i",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dice asymmetric II": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_dice_asymmetric_ii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Digby": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_digby",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Discounted Levenshtein": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_discounted_levenshtein",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dispersion": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_dispersion",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Doolittle": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_doolittle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dunning": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_dunning",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Entropy NCD": [
+  {
+   "source": "github:life4/textdistance textdistance/algorithms/compression_based.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called entropy normalized compression distance",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Euclidean": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_euclidean",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Eudex": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_eudex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Eudex distance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Eudex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Eyraud": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_eyraud",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fager and McGowan": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_fager_mcgowan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Faith": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_faith",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Feature edit distance": [
+  {
+   "source": "github:dmort27/panphon panphon/distance.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PanPhon feature edit distance, articulatory feature edit distance",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Feature frequency profile": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Alignment-free_sequence_analysis",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FFP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fellegi-Sunter": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_fellegi_sunter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fidelity": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_fidelity",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fleiss": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_fleiss",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fleiss-Levin-Paik": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_fleiss_levin_paik",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FlexMetric": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_flexmetric",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Forbes I": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_forbes_i",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Forbes II": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_forbes_ii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fossum": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_fossum",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Fuzzy score": [
   {
    "source": "https://commons.apache.org/proper/commons-text/apidocs/org/apache/commons/text/similarity/package-summary.html",
@@ -15,12 +765,184 @@
    "when": "2026-12-06"
   }
  ],
+ "GLEU": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Google BLEU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gappy pair kernel": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called gappy pair",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Generalized Jaccard": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "github:anhaidgroup/py_stringmatching py_stringmatching/similarity_measure",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called generalised Jaccard, generalized Jaccard similarity, soft Jaccard",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gilbert index": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_gilbert",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gilbert–Wells index": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_gilbert_wells",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gini I": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_gini_i",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gini II": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_gini_ii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Goodall's measure": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_goodall",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gotoh's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called affine gap distance, affine gap measure",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gower–Legendre coefficient": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_gower_legendre",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Guth": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_guth",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Harris–Lahey coefficient": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_harris_lahey",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hawkins–Dotson coefficient": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_hawkins_dotson",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Henderson–Heron": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_henderson_heron",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Higuera–Mico": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_higuera_mico",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Horn–Morisita index": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_horn_morisita",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hurlbert": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_hurlbert",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "I-Sub": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_iterative_substring",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ISG": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_isg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Inclusion": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_inclusion",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Indice de Similitude-Guth": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Guth similarity index, ISG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Information distance": [
@@ -29,6 +951,32 @@
    "text": "Information distance",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Alignment-free_sequence_analysis",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Information distance",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kolmogorov information distance",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jaccard NM": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_jaccard_nm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Jaccard distance": [
@@ -47,12 +995,196 @@
    "when": "2026-12-06"
   }
  ],
+ "Jensen-Shannon divergence": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_jensen_shannon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Johnson": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_johnson",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kendall tau distance": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kendall_tau",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kent and Foster I": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kent_foster_i",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kent and Foster II": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kent_foster_ii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Kondrak N-gram distance": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Kuhns I": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kuhns_i",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kuhns II": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kuhns_ii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kuhns III": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kuhns_iii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kuhns IV": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kuhns_iv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kuhns IX": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kuhns_ix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kuhns V": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kuhns_v",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kuhns VI": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kuhns_vi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kuhns VII": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kuhns_vii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kuhns VIII": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kuhns_viii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kuhns X": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kuhns_x",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kuhns XI": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kuhns_xi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kuhns XII": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kuhns_xii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kulczynski I": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kulczynski_i",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kulczynski II": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_kulczynski_ii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Köppen I": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_koppen_i",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Köppen II": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_koppen_ii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LDND": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ASJP distance, Levenshtein distance normalized divided",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lempel-Ziv complexity distance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LZ complexity distance, Otu-Sayood distance",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lempel-Ziv distance": [
@@ -94,6 +1226,26 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "github:jitsi/jiwer src/jiwer/measures.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CER",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Longest common prefix": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_lcprefix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Longest common subsequence distance": [
@@ -102,6 +1254,70 @@
    "text": "Longest Common Subsequence Distance",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Longest common substring distance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called LCSstr, longest common substring similarity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Longest common suffix": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_lcsuffix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lorentzian distance": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_lorentzian",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "METEOR": [
+  {
+   "source": "github:huggingface/evaluate metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Evaluation of machine translation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:METEOR",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called METEOR score, Metric for Evaluation of Translation with Explicit ORdering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MLIPNS": [
+  {
+   "source": "github:chrislit/abydos abydos/distance",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Modified Language-Independent Product Name Search",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Manhattan distance": [
@@ -118,12 +1334,128 @@
    "when": "2026-12-06"
   }
  ],
+ "Match Rating Approach comparison": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MRA comparison, match rating comparison",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Match rating approach": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_mra",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Matusita distance": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_matusita",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Maxwell-Pilliner coefficient": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_maxwell_pilliner",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "McConnaughey coefficient": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_mcconnaughey",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Meta-Levenshtein": [
+  {
+   "source": "github:chrislit/abydos abydos/distance",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Meta-Levenshtein distance",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Michelet coefficient": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_michelet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Minkowski distance": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_minkowski",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Morisita index": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_morisita",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Most frequent k characters": [
   {
    "source": "https://en.wikipedia.org/wiki/String_metric",
    "text": "Most frequent k characters",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Mountford index": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_mountford",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MoverScore": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mover score",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mutual information": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_mutual_information",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NIST": [
+  {
+   "source": "wiki:Category:Evaluation of machine translation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NIST metric, NIST score",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Needleman-Wunsch": [
@@ -134,12 +1466,278 @@
    "when": "2026-12-06"
   }
  ],
+ "Normalized compression distance (BWT+RLE)": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_ncd_bwtrle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Normalized compression distance (LZMA)": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_ncd_lzma",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Normalized compression distance (LZSS)": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_ncd_lzss",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Normalized compression distance (RLE)": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_ncd_rle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Normalized compression distance (arithmetic coding)": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_ncd_arith",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Normalized compression distance (bzip2)": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_ncd_bz2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Normalized compression distance (paq9a)": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_ncd_paq9a",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Normalized compression distance (zlib)": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_ncd_zlib",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pearson II": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_pearson_ii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pearson III": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_pearson_iii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pearson phi": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_pearson_phi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pearson-Heron II": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_pearson_heron_ii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Peirce": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_peirce",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Positional q-gram Dice": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_positional_q_gram_dice",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Positional q-gram Jaccard": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_positional_q_gram_jaccard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quantitative cosine": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_quantitative_cosine",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROUGE": [
+  {
+   "source": "github:huggingface/evaluate metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ROUGE score, ROUGE-L, ROUGE-N, Recall-Oriented Understudy for Gisting Evaluation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROUGE-L": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_rouge_l",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROUGE-S": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_rouge_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROUGE-SU": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_rouge_su",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROUGE-W": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_rouge_w",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Raup-Crick": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_raup_crick",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rogers-Tanimoto": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_rogers_tanimoto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rogers-Tanimoto coefficient": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Rogers-Tanimoto similarity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rogers-Tanimoto similarity": [
+  {
+   "source": "github:chrislit/abydos abydos/distance/__init__.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rogers and Tanimoto, Rogers-Tanimoto coefficient",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rogot-Goldberg": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_rogot_goldberg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Russell-Rao": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_russell_rao",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SAPS": [
+  {
+   "source": "github:chrislit/abydos abydos/distance",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Syllable Alignment Pattern Searching",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SAPS (Syllable Alignment Pattern Searching)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SAPS, syllable alignment distance",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sift3": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Sift4 (extended)": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_sift4_extended",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sift4 (simplest)": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_sift4_simplest",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Smith-Waterman": [
@@ -158,12 +1756,106 @@
    "when": "2026-12-21"
   }
  ],
+ "Sokal-Michener": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_sokal_michener",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sokal-Sneath I": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_sokal_sneath_i",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sokal-Sneath II": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_sokal_sneath_ii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sokal-Sneath III": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_sokal_sneath_iii",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sokal-Sneath IV": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_sokal_sneath_iv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sokal-Sneath V": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_sokal_sneath_v",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Sorensen-Dice coefficient": [
   {
    "source": "https://en.wikipedia.org/wiki/String_metric",
    "text": "Sørensen–Dice coefficient",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sorgenfrei": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_sorgenfrei",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stiles": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_stiles",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stuart's tau": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_stuart_tau",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Synoname": [
+  {
+   "source": "github:chrislit/abydos abydos/distance",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Getty Synoname",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TF-IDF": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_tf_idf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TF–IDF distance": [
@@ -174,6 +1866,62 @@
    "when": "2026-12-06"
   }
  ],
+ "Tarwid": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_tarwid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Translation Edit Rate (TER)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TER, translation error rate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tulloss R": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_tulloss_r",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tulloss S": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_tulloss_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tulloss T": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_tulloss_t",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tulloss U": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_tulloss_u",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ulam distance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ulam metric, Ulam's distance",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Van der Loo": [
   {
    "source": "https://search.r-project.org/CRAN/refmans/stringdist/html/stringdist-metrics.html",
@@ -182,12 +1930,330 @@
    "when": "2026-12-07"
   }
  ],
+ "Word Mover's Distance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WMD, word movers distance",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Word error rate (WER)": [
+  {
+   "source": "github:jitsi/jiwer src/jiwer/measures.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Evaluation of machine translation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Word error rate",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called WER",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yujian–Bo distance": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_yujian_bo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Ziv-Merhav cross parsing": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "_bisim": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_bisim",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_cao": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_cao",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_clark": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_clark",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_clement": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_clement",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_cohen_kappa": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_cohen_kappa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_cole": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_cole",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_cormode_lz": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_cormode_lz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_lig3": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_lig3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_maarel": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_maarel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_marking": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_marking",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_marking_metric": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_marking_metric",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_masi": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_masi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_mcewen_michael": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_mcewen_michael",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_millar": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_millar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_ms_contingency": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_ms_contingency",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_ozbay": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_ozbay",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_pearson_chi_squared": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_pearson_chi_squared",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_positional_q_gram_overlap": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_positional_q_gram_overlap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_prefix": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_prefix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_quantitative_jaccard": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_quantitative_jaccard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_rees_levenshtein": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_rees_levenshtein",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_relaxed_hamming": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_relaxed_hamming",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_roberts": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_roberts",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_shapira_storer_i": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_shapira_storer_i",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_steffensen": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_steffensen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_suffix": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_suffix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_tarantula": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_tarantula",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_tetrachoric": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_tetrachoric",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_tichy": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_tichy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_unigram_subtuple": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_unigram_subtuple",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "_upholt": [
+  {
+   "source": "https://github.com/chrislit/abydos/abydos/distance",
+   "text": "_upholt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "chrF": [
+  {
+   "source": "github:huggingface/evaluate metrics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:mjpost/sacrebleu README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called character n-gram F-score, chrF++",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "overlap coefficient": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Simpson similarity, Szymkiewicz-Simpson",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

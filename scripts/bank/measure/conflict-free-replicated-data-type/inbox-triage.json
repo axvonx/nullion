@@ -17,6 +17,18 @@
    "why": "Named add-only monotonic DAG specification in Shapiro et al.'s CRDT study."
   }
  ],
+ "Add-wins map": [
+  {
+   "first_why": "Add-wins map exists in Riak/Akka-style designs, but not clearly a distinct named type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Add-wins (observed-remove) map is a named map CRDT design in the literature."
+  }
+ ],
  "Add-wins set": [
   {
    "of": "OR-Set",
@@ -36,6 +48,27 @@
    "why": "Counting Set, a published set CRDT in Shapiro et al.'s study."
   }
  ],
+ "Causal CRDT": [
+  {
+   "first_why": "Causal CRDTs is a framework name (Almeida delta paper), arguably a family, not a type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Delta-CRDT paper's named family of dot-store CRDTs, used as a kind."
+  }
+ ],
+ "Causal counter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Causal counter (CCounter) is a published delta-CRDT design by Almeida et al."
+  }
+ ],
  "Causal length set": [
   {
    "outcome": "accepted",
@@ -43,6 +76,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:17 UTC",
    "why": "Causal length set, published by Yu and Rostad (2020)."
+  }
+ ],
+ "Computational CRDT": [
+  {
+   "first_why": "Computational CRDTs is a paper concept; unclear if a type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Navalho et al. name computational CRDTs as a class of types."
   }
  ],
  "Continuous Sequence": [
@@ -65,6 +110,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:17 UTC",
    "why": "Named sequence spec in Shapiro et al.'s comprehensive CRDT study."
+  },
+  {
+   "first_why": "No source; not a recognised CRDT name, possibly a description of Logoot-like designs.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Named sequence spec in Shapiro et al.'s comprehensive CRDT study."
+  }
+ ],
+ "Delta-state CRDT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Delta-state dissemination is a mechanism, excluded by scope."
   }
  ],
  "Disable-wins flag": [
@@ -76,6 +140,15 @@
    "why": "Disable-wins flag, a published flag CRDT (Baquero et al.)."
   }
  ],
+ "Eg-walker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Eg-walker is a published sequence CRDT-like algorithm by Gentle and Kleppmann."
+  }
+ ],
  "Enable-wins flag": [
   {
    "outcome": "accepted",
@@ -85,6 +158,148 @@
    "why": "Enable-wins flag, a published flag CRDT (Baquero et al.)."
   }
  ],
+ "Flag": [
+  {
+   "first_why": "Akka Flag is a library class for an enable-once flag.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Enable/disable flag is a standard CRDT type (Akka, Riak DT, Antidote)."
+  }
+ ],
+ "FugueMax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "FugueMax is a published sequence CRDT from the Fugue paper."
+  }
+ ],
+ "G-Flag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Grow-only flag (enable-wins flag family) is a published simple CRDT."
+  }
+ ],
+ "G-Graph": [
+  {
+   "outcome": "left: the precision guard flagged it (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Grow-only graph is a named CRDT in Shapiro's catalogue."
+  }
+ ],
+ "G-Map": [
+  {
+   "first_why": "Grow-only map is plausible but generic; duplicate with line 10.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Grow-only map CRDT, e.g. Antidote map_go."
+  }
+ ],
+ "Grow-only map": [
+  {
+   "first_why": "Grow-only map is plausible but generic; duplicate with line 9.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "G-Map",
+   "outcome": "left: alias of 'G-Map', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Expanded name of G-Map."
+  }
+ ],
+ "Handoff counter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Handoff counter is a published CRDT design by Almeida and Baquero."
+  }
+ ],
+ "LWW-Map": [
+  {
+   "first_why": "LWW-Map is common in libraries; unclear as a published type.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Last-writer-wins map is a widely named CRDT design."
+  }
+ ],
+ "Lexicographic counter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Lexicographic counter is a named CRDT in Riak/Cassandra-style literature, used in published designs."
+  }
+ ],
+ "MV-Map": [
+  {
+   "first_why": "MV-Map is plausible but not clearly a distinct published type.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Multi-value map is plausible, but no clear published design under that name."
+  }
+ ],
+ "Maram": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Maram not a known CRDT; likely made up."
+  }
+ ],
+ "Merkle-CRDT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Merkle-CRDT is a published design by Sanjuan et al."
+  }
+ ],
+ "OD-Flag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Observed-disable flag is a named Riak DT flag type."
+  }
+ ],
+ "OE-Flag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Observed-enable flag is a named Riak DT flag type."
+  }
+ ],
  "OR-Map": [
   {
    "outcome": "accepted",
@@ -92,6 +307,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:17 UTC",
    "why": "OR-Map, named observed-remove map CRDT in the literature."
+  }
+ ],
+ "ORMultiMap": [
+  {
+   "first_why": "Akka class name; the underlying type is OR-Map-like, product API class.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Akka's observed-remove multimap is a distinct named CRDT design."
   }
  ],
  "Op-based counter": [
@@ -118,6 +345,37 @@
    "why": "Bieniusa et al.'s published, distinctly named OR-Set design without tombstones; counts as its own type."
   }
  ],
+ "PNCounterMap": [
+  {
+   "first_why": "Akka class name; product API class, though a counter map type.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Akka map of PN-Counters is a distinct named CRDT type."
+  }
+ ],
+ "Pure op-based CRDT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Pure operation-based CRDTs is a published design by Baquero et al."
+  }
+ ],
+ "Pure operation-based CRDT": [
+  {
+   "of": "Pure op-based CRDT",
+   "outcome": "left: alias of 'Pure op-based CRDT', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Same name spelled out in full."
+  }
+ ],
  "RGASplit": [
   {
    "outcome": "accepted",
@@ -125,6 +383,30 @@
    "verdict": "accept",
    "when": "2026-12-22 05:17 UTC",
    "why": "RGASplit, a published sequence CRDT (Briot et al.)."
+  }
+ ],
+ "Recursive resets map": [
+  {
+   "first_why": "Recursive-reset map is from Riak/academic work, name uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Antidote map_rr, the recursive-resets map CRDT."
+  }
+ ],
+ "Remove-wins map": [
+  {
+   "first_why": "Remove-wins map exists in literature, but naming unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Remove-wins map is a named map CRDT semantics in the literature."
   }
  ],
  "Replayable Event Graph": [
@@ -148,6 +430,16 @@
    "why": "Replicated Fixed-Size Array, named in Shapiro et al.'s CRDT study."
   }
  ],
+ "Replicated Growable Array tree": [
+  {
+   "of": "RGA",
+   "outcome": "aliased to RGA",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Replicated Growable Array tree is a variant of RGA."
+  }
+ ],
  "Replicated Object Notation": [
   {
    "outcome": "rejected",
@@ -157,6 +449,16 @@
    "why": "RON is a data format and protocol, a product-like technique, not a CRDT type."
   }
  ],
+ "Replicated tree with move": [
+  {
+   "of": "Kleppmann's replicated tree",
+   "outcome": "left: proposed as an alias of Kleppmann's replicated tree (a confirmed line: the owner applies)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Same design under another name."
+  }
+ ],
  "Resettable counter": [
   {
    "outcome": "accepted",
@@ -164,6 +466,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:17 UTC",
    "why": "Resettable counter, a published counter CRDT design."
+  }
+ ],
+ "Riak EMCNTR": [
+  {
+   "first_why": "Riak EMCNTR is a real Riak DT type, but product-named.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "riak_dt_emcntr, the embedded counter type used in Riak DT maps."
   }
  ],
  "Riak flag": [
@@ -190,6 +504,27 @@
    "why": "Framework that adds invariants to CRDTs; a technique, not a type."
   }
  ],
+ "Sequence CRDT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Generic family name, not a specific named type."
+  }
+ ],
+ "Sync9": [
+  {
+   "first_why": "Sync9 is a Braid protocol/algorithm; CRDT status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Sync9 is Braid's published sequence CRDT."
+  }
+ ],
  "U-Set": [
   {
    "outcome": "accepted",
@@ -197,6 +532,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:17 UTC",
    "why": "U-Set (unique set), a published set CRDT."
+  }
+ ],
+ "VersionVector": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:01 UTC",
+   "why": "Version vector is a mechanism, excluded by scope."
   }
  ],
  "WOOTH": [

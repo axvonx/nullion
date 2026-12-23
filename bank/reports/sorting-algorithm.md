@@ -171,3 +171,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/sorting-algorithm.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 00:47 UTC (Sonnet; its 13 unsure to Opus, which answered 13; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (29): AA-sort, AlphaSort, LearnedSort, ShiversSort, address calculation sort, blitsort, block_indirect_sort, bucket oblivious sort, drop-merge sort, flat_stable_sort, Glidesort, Holy grailsort, melsort, Parallel sorting by regular sampling, Peeksort, Quadsort, Radix exchange sort, rotatesort, signature sort, Ska sort, spinsort, sqrtsort, Super Scalar String Sample Sort, Tree selection sort, VergeSort, vqsort, Zig-zag sort, α-merge sort, α-stack sort.
+- Folded into an existing answer as an alias (2): TeraSort -> samplesort, Multiway powersort -> Powersort.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (17): 2-way merge sort -> merge sort, BlockQuicksort -> quicksort, CRadix sort -> radix sort, Cole's parallel merge sort -> merge sort, LCP merge sort -> merge sort, Onesweep -> radix sort, balanced k-way merge sort -> merge sort, balanced merge sort -> merge sort, dual-pivot quicksort -> quicksort, External merge sort -> merge sort, forward radix sort -> radix sort, Hyperquicksort -> quicksort, K-way merge sort -> merge sort, list insertion sort -> insertion sort, poplar sort -> smoothsort, Randomized Shellsort -> shell sort, rotate merge sort -> merge sort.
+- Rejected to design/inbox-rejected/sorting-algorithm.md: 17.
+- Left for you in the Inbox: 18 (1 unsure, 17 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

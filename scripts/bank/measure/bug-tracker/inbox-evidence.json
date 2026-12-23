@@ -7,6 +7,14 @@
    "when": "2026-12-06"
   }
  ],
+ "App::SD": [
+  {
+   "source": "https://dist-bugs.branchable.com/software/",
+   "text": "App::SD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Artemis": [
   {
    "source": "model memory",
@@ -67,6 +75,30 @@
    "when": "2026-12-21"
   }
  ],
+ "Bontq": [
+  {
+   "source": "https://dist-bugs.branchable.com/software/",
+   "text": "Bontq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BuGit": [
+  {
+   "source": "https://dist-bugs.branchable.com/software/",
+   "text": "BuGit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BugClipper": [
+  {
+   "source": "https://dist-bugs.branchable.com/software/",
+   "text": "BugClipper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BugTracker.NET": [
   {
    "source": "model memory",
@@ -75,12 +107,36 @@
    "when": "2026-12-21"
   }
  ],
+ "Bugify": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Bugsted": [
   {
    "source": "https://en.wikipedia.org/wiki/Bugsted",
    "text": "Bugsted",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Bugster": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sun Bugster",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CDETS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cisco CDETS, Cisco Defect and Enhancement Tracking System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CMVC": [
@@ -97,6 +153,22 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Countersoft Gemini": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gemini",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DoneDone": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Done Done",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Endeavour Software Project Management": [
@@ -257,6 +329,18 @@
    "text": "HP Quality Center",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called HP ALM, Mercury Quality Center, Quality Center, TestDirector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Helix ALM": [
@@ -273,12 +357,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Huly": [
+  {
+   "source": "url:https://github.com/topics/issue-tracker",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Huly Platform",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Issuezilla": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "JTrac": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Jira Studio": [
@@ -297,6 +403,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Microsoft Connect": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MS Connect",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "OTRS": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems",
@@ -311,6 +425,20 @@
    "text": "Omnitracker",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "OneDev": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OneDev issues",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OpenProject": [
@@ -373,6 +501,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PingCode": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ping Code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Pitz": [
   {
    "source": "model memory",
@@ -381,12 +517,92 @@
    "when": "2026-12-21"
   }
  ],
+ "Plane": [
+  {
+   "source": "url:https://github.com/topics/bug-tracker",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://github.com/topics/issue-tracker",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called makeplane, plane.so",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Product Studio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Microsoft Product Studio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Prophet": [
+  {
+   "source": "https://dist-bugs.branchable.com/software/",
+   "text": "Prophet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PyDitz": [
+  {
+   "source": "https://dist-bugs.branchable.com/software/",
+   "text": "PyDitz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Radar": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Radar",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Apple Radar, Feedback Assistant, RadarWeb, rdar",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SD": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Sifter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SifterApp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Simple Defects": [
+  {
+   "source": "https://dist-bugs.branchable.com/software/",
+   "text": "Simple Defects",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SourceForge": [
@@ -409,6 +625,28 @@
    "text": "StarTeam",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TAPD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tencent TAPD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Taiga": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Targetprocess": [
@@ -451,6 +689,14 @@
    "when": "2026-12-21"
   }
  ],
+ "TicGit-ng": [
+  {
+   "source": "https://dist-bugs.branchable.com/software/",
+   "text": "TicGit-ng",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "TrackerSuite.Net": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems",
@@ -467,6 +713,52 @@
    "when": "2026-12-21"
   }
  ],
+ "WebIssues": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Web Issues",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yandex Tracker": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Yandex.Tracker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yodiz": [
+  {
+   "source": "https://dist-bugs.branchable.com/software/",
+   "text": "Yodiz Bug Tracker",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZenTao": [
+  {
+   "source": "url:https://github.com/topics/bug-tracker",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Chandao, Zen Tao",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "dist-bugs": [
+  {
+   "source": "https://dist-bugs.branchable.com/software/",
+   "text": "dist-bugs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "eTraxis": [
   {
    "source": "model memory",
@@ -475,12 +767,82 @@
    "when": "2026-12-21"
   }
  ],
+ "git-case": [
+  {
+   "source": "https://dist-bugs.branchable.com/software/",
+   "text": "git-case",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "git-dit": [
+  {
+   "source": "url:https://dist-bugs.branchable.com/software/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called git dit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://dist-bugs.branchable.com/software/",
+   "text": "git-dit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "git-issue": [
+  {
+   "source": "github:dspinellis/git-issue README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://dist-bugs.branchable.com/software/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called git issue",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://dist-bugs.branchable.com/software/",
+   "text": "git-issue",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "iTracker": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "phpBugTracker": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called php Bug Tracker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ssb-issues": [
+  {
+   "source": "https://dist-bugs.branchable.com/software/",
+   "text": "ssb-issues",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

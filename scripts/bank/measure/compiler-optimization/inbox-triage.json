@@ -1,4 +1,79 @@
 {
+ "All-reduce combining": [
+  {
+   "first_why": "XLA all-reduce combiner exists; ML-compiler pass, borderline named transformation",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Collective combining is a named XLA transformation merging all-reduces into one"
+  }
+ ],
+ "Allocation sinking": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named optimization in JIT compilers like HotSpot and LuaJIT"
+  }
+ ],
+ "AoS to SoA conversion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Well-known data layout transformation in compiler literature"
+  }
+ ],
+ "Array contraction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Established loop/array optimization in compiler textbooks"
+  }
+ ],
+ "Array padding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Known cache optimization transformation in compiler literature"
+  }
+ ],
+ "Array regrouping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Known array regrouping data-layout optimization in research literature"
+  }
+ ],
+ "Autobox elimination": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named optimization in Java compilers removing boxing"
+  }
+ ],
+ "Batch normalization folding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named graph optimization in ML compilers"
+  }
+ ],
  "Branch chaining": [
   {
    "outcome": "accepted",
@@ -6,6 +81,43 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Branch chaining is named in the scope's control-flow sub-kinds."
+  }
+ ],
+ "Bufferization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named MLIR transformation converting tensors to buffers"
+  }
+ ],
+ "Call-pattern specialization": [
+  {
+   "of": "Constructor specialization",
+   "outcome": "left: alias of 'Constructor specialization', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Same GHC SpecConstr transformation"
+  }
+ ],
+ "Case of known constructor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named GHC simplifier transformation"
+  }
+ ],
+ "Case-of-case": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named GHC simplifier transformation"
   }
  ],
  "Constant folding and propagation": [
@@ -19,6 +131,33 @@
    "verdict": "alias",
    "when": "2026-12-18 02:09 UTC",
    "why": "Common combined name; Wikipedia's constant folding article covers both under that title."
+  }
+ ],
+ "Constructor specialization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "SpecConstr, named GHC optimization"
+  }
+ ],
+ "Contification": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named functional compiler optimization converting functions to continuations"
+  }
+ ],
+ "Dead stripping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named linker/compiler dead code removal technique"
   }
  ],
  "Defunctionalization": [
@@ -39,6 +178,24 @@
    "why": "Classic named compiler scheduling optimization for branch delay slots."
   }
  ],
+ "Destination propagation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Destination propagation is a real MIR optimization in Rust compiler."
+  }
+ ],
+ "Diamond tiling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named polyhedral tiling technique in papers"
+  }
+ ],
  "Dominator-based value numbering": [
   {
    "outcome": "accepted",
@@ -46,6 +203,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Named value numbering technique (Briggs/Cooper/Simpson), distinct from global value numbering."
+  }
+ ],
+ "Empty base optimization": [
+  {
+   "outcome": "left: the precision guard flagged it (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Empty base optimization is a real, named C++ compiler layout optimization."
+  }
+ ],
+ "Eta expansion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Eta expansion is a named transformation in GHC and functional compilers."
+  }
+ ],
+ "Field reordering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named structure layout optimization in compilers"
+  }
+ ],
+ "Function reordering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Function reordering (Pettis-Hansen) is a named code layout optimization."
   }
  ],
  "Global code motion": [
@@ -57,6 +250,34 @@
    "why": "Click's Global Code Motion is a named textbook/paper transformation."
   }
  ],
+ "Global instruction scheduling": [
+  {
+   "of": "Instruction scheduling",
+   "outcome": "aliased to instruction scheduling",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Paper title on global scheduling; a variant of instruction scheduling."
+  }
+ ],
+ "Guarded devirtualization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Well-known named devirtualization technique"
+  }
+ ],
+ "Hyperblock formation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named predicated-region formation technique from literature"
+  }
+ ],
  "Identical code folding": [
   {
    "outcome": "accepted",
@@ -64,6 +285,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Identical code folding is a named linker/compiler size optimization (ICF)."
+  }
+ ],
+ "If-combining": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "If-combining (ifcombine) is a real GCC tree pass merging conditions."
+  }
+ ],
+ "Implicit null check": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Implicit null check is a known JIT optimization using hardware traps."
+  }
+ ],
+ "Indirect call promotion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Indirect call promotion is a well-known PGO-driven transformation."
   }
  ],
  "Inline caching": [
@@ -84,6 +332,54 @@
    "why": "Listed in scope's interprocedural sub-kinds."
   }
  ],
+ "Lambda lifting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Lambda lifting is a classic named transformation in compiler literature."
+  }
+ ],
+ "Layout assignment": [
+  {
+   "first_why": "XLA layout assignment pass; name is generic, borderline",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "XLA's mandatory layout-choosing stage, a codegen mechanism rather than a named optimization"
+  }
+ ],
+ "Let floating": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Let floating is a named GHC transformation (full laziness)."
+  }
+ ],
+ "List scheduling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Classic instruction scheduling algorithm, listed on Wikipedia"
+  }
+ ],
+ "Live range splitting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Standard register allocation-related optimization in textbooks"
+  }
+ ],
  "Lock elision": [
   {
    "outcome": "accepted",
@@ -91,6 +387,129 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Lock elision is a named compiler/JIT optimization, e.g. HotSpot, escape-analysis based."
+  }
+ ],
+ "Machine outlining": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named code-size optimization (outlining) in LLVM and literature"
+  }
+ ],
+ "Macro-fusion scheduling": [
+  {
+   "first_why": "Macro-fusion is hardware; compiler scheduling for it is borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "GCC and LLVM schedulers pair instructions for macro-op fusion"
+  }
+ ],
+ "Matrix transposition of arrays": [
+  {
+   "first_why": "Generic phrase; array transposition layout change is not clearly named",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Descriptive phrase, not a typeable transformation name"
+  }
+ ],
+ "Modulo scheduling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Classic software pipelining technique"
+  }
+ ],
+ "Modulo variable expansion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named technique alongside modulo scheduling in textbooks"
+  }
+ ],
+ "Multi-output fusion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named fusion optimization in XLA and literature"
+  }
+ ],
+ "Null check elimination": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Standard named optimization in JIT and Java compilers"
+  }
+ ],
+ "Operator fusion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Widely named fusion optimization in ML compilers"
+  }
+ ],
+ "Percolation scheduling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named scheduling technique from Nicolau's research"
+  }
+ ],
+ "Pettis-Hansen code positioning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named code layout algorithm from Pettis and Hansen paper"
+  }
+ ],
+ "Reverse if-conversion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named inverse of if-conversion in literature"
+  }
+ ],
+ "Scalar expansion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named loop transformation in textbooks"
+  }
+ ],
+ "Static argument transformation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named functional compiler transformation"
   }
  ],
  "Store-to-load forwarding": [
@@ -102,6 +521,15 @@
    "why": "Listed in scope's memory and scheduling sub-kinds."
   }
  ],
+ "Structure splitting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named data layout optimization"
+  }
+ ],
  "Superblock formation": [
   {
    "outcome": "accepted",
@@ -109,6 +537,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Superblock formation is a named ILP compiler transformation (Hwu et al.)."
+  }
+ ],
+ "Supercompilation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named program transformation technique by Turchin"
   }
  ],
  "Tail merging": [
@@ -120,6 +557,24 @@
    "why": "Tail merging (cross-jumping) is a real named code-size optimization; Wikipedia hit is a namesake."
   }
  ],
+ "Transpose folding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named algebraic optimization in ML compilers"
+  }
+ ],
+ "Treegion scheduling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named scheduling region technique from literature"
+  }
+ ],
  "Value range propagation": [
   {
    "outcome": "accepted",
@@ -127,6 +582,225 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Value range propagation is a named compiler optimization in GCC and papers."
+  }
+ ],
+ "Write barrier elimination": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Named GC-related compiler optimization"
+  }
+ ],
+ "load elimination": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Load elimination is a standard named redundancy elimination transformation."
+  }
+ ],
+ "lock coarsening": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Lock coarsening is a named JIT optimization (HotSpot)."
+  }
+ ],
+ "loop coalescing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Loop coalescing is a textbook loop transformation."
+  }
+ ],
+ "loop normalization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Loop normalization is a textbook loop transformation."
+  }
+ ],
+ "loop reversal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Loop reversal is a textbook loop transformation."
+  }
+ ],
+ "loop skewing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Loop skewing is a textbook loop transformation."
+  }
+ ],
+ "machine code outlining": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Machine outlining is a real code-size optimization (LLVM MachineOutliner)."
+  }
+ ],
+ "named return value optimization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "NRVO is a named copy elision optimization in C++ compilers."
+  }
+ ],
+ "niche optimization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Niche optimization is a named layout optimization in Rust compilers."
+  }
+ ],
+ "on-stack replacement": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "On-stack replacement is a named JIT/compiler technique."
+  }
+ ],
+ "phi optimization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Phi optimization (phiopt) is a named GCC pass transforming PHI nodes."
+  }
+ ],
+ "predictive commoning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Predictive commoning is a named GCC loop optimization."
+  }
+ ],
+ "register coalescing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Register coalescing is a named optimization eliminating copies."
+  }
+ ],
+ "return value optimization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Return value optimization is a well-known named C++ optimization."
+  }
+ ],
+ "shortcut fusion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Shortcut fusion is a named functional-compiler deforestation transformation."
+  }
+ ],
+ "stack slot coloring": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Stack slot coloring is a named LLVM/compiler optimization."
+  }
+ ],
+ "store merging": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Store merging is a named GCC pass combining adjacent stores."
+  }
+ ],
+ "strip mining": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Strip mining is a textbook loop transformation."
+  }
+ ],
+ "swing modulo scheduling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Swing modulo scheduling is a named software pipelining technique."
+  }
+ ],
+ "switch conversion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Switch conversion is a named GCC pass turning switches into lookup tables."
+  }
+ ],
+ "type specialization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Type specialization is a named JIT/compiler optimization."
+  }
+ ],
+ "wavefront parallelization": [
+  {
+   "first_why": "Wavefront parallelization is real but more a parallelization technique than a standard named optimization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Classic loop transformation (Wolfe, Lamport) using skewing for parallel wavefronts"
+  }
+ ],
+ "worker/wrapper transformation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Empty base optimization (EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:37 UTC",
+   "why": "Worker/wrapper transformation is a named GHC optimization."
   }
  ]
 }

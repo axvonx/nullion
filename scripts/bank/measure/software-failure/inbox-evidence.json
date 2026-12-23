@@ -24,6 +24,20 @@
    "when": "2026-12-06"
   }
  ],
+ "2015 Seville Airbus A400M crash": [
+  {
+   "source": "wiki:2015 Seville Airbus A400M crash",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called A400M crash, Airbus A400M Seville",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "2018 Hawaii false missile alert": [
   {
    "source": "model memory",
@@ -64,12 +78,28 @@
    "when": "2026-12-21"
   }
  ],
+ "AMD Phenom TLB bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AMD TLB bug, Barcelona TLB bug, Phenom TLB bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Airbus A400M Seville crash": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "BATS IPO failure": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BATS 2012 IPO, BATS Global Markets IPO glitch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Bank of New York 1985 computer failure": [
@@ -80,6 +110,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Bitcoin March 2013 chain fork": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 2013 Bitcoin fork, BIP 50, Bitcoin 0.8 fork",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Boeing 737 MAX": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_failed_and_overbudget_custom_software_projects",
@@ -88,12 +126,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Boeing 787 248-day bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 787 generator control unit overflow, Dreamliner 248 day bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Boeing Starliner OFT": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Boeing Starliner Orbital Flight Test": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Starliner OFT, Starliner clock bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "British Post Office scandal": [
@@ -112,6 +166,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Cloudflare leap second bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Cloudflare 2017 leap second outage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Copy Fail": [
   {
    "source": "https://en.wikipedia.org/wiki/Copy_Fail",
@@ -126,6 +188,14 @@
    "text": "Corrupted Blood incident",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cougar Point SATA bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Intel 6 Series SATA bug, Sandy Bridge chipset bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cover Oregon": [
@@ -184,6 +254,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Donkey Kong kill screen": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Donkey Kong level 22, level 22 kill screen",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EVE Online boot.ini bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EVE Online boot.ini deletion, EVE Trinity boot.ini",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Excel COVID-19 case loss": [
   {
    "source": "model memory",
@@ -208,12 +294,56 @@
    "when": "2026-12-21"
   }
  ],
+ "F-22 International Date Line bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called F-22 date line bug, Raptor date line crash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "F-22 Raptors date line failure": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_bugs",
    "text": "F-22 Raptors",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Facebook IPO Nasdaq glitch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Facebook IPO glitch, Nasdaq Facebook IPO failure",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Far Lands": [
+  {
+   "source": "wiki:Category:Video game glitches",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Far Lands",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Minecraft Far Lands",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hakuto-R Mission 1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hakuto-R, ispace lunar lander crash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Haswell TSX bug": [
@@ -256,12 +386,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Intel Atom C2000 clock failure": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AVR54, Atom C2000 bug, C2000 LPC clock bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Intel Cougar Point SATA bug": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Intel Raptor Lake instability": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 13th and 14th gen Intel crashing, Raptor Lake crashes, Vmin shift instability",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Knight Capital Group": [
@@ -296,12 +442,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Mars Global Surveyor loss": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Mars Pathfinder priority inversion": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_bugs",
    "text": "Mars Pathfinder",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Microsoft Exchange Y2K22 bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Exchange year 2022 bug, Y2K22",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Minus World": [
@@ -344,6 +506,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Novopay": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called New Zealand teacher payroll, Novopay debacle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Oko early-warning false alarm": [
   {
    "source": "https://www.computerworld.com/article/1524595/epic-failures-11-infamous-software-bugs.html",
@@ -352,12 +522,44 @@
    "when": "2026-12-07"
   }
  ],
+ "Pac-Man kill screen": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Level 256, split-screen level",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pac-Man level 256 glitch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Map 256 glitch, Pac-Man kill screen, Pac-Man split screen",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Panama radiation therapy overdoses": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Panama radiotherapy accident": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Instituto Oncologico Nacional accident, Multidata, Panama radiation overdoses",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Parity multisig wallet freeze": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Parity wallet bug, Parity wallet freeze, devops199",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Patriot missile Dhahran failure": [
@@ -376,6 +578,22 @@
    "when": "2026-12-21"
   }
  ],
+ "Phoenix pay system": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Canada Phoenix pay system, Phoenix payroll",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PlayStation 3 leap year bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 8001050F, ApocalyPS3, PS3 leap year bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Post Office Horizon scandal": [
   {
    "source": "model memory",
@@ -390,6 +608,26 @@
    "text": "Queensland Health Payroll System",
    "via": "authority-finds.py (software-failure.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "ROCA vulnerability": [
+  {
+   "source": "wiki:Category:Computer security exploits",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:ROCA vulnerability",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ROCA, Return of Coppersmith's Attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Red Ring of Death": [
@@ -416,6 +654,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Schiaparelli EDM lander": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Schiaparelli crash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Schiaparelli Mars lander": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_bugs",
@@ -438,6 +684,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Spirit rover flash memory anomaly": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Spirit flash bug, Spirit sol 18 anomaly",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Sudden unintended acceleration": [
@@ -472,6 +726,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Titan IV B-32 Milstar failure": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Milstar 3 launch failure, Titan IVB Centaur Milstar",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Titan IV Centaur failure": [
   {
    "source": "model memory",
@@ -504,12 +766,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Vancouver Stock Exchange index error": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VSE truncation bug, Vancouver Stock Exchange rounding error",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Vancouver Stock Exchange index rounding error": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_bugs",
    "text": "Vancouver Stock Exchange",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Virtual Case File": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FBI Virtual Case File, VCF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Wessex Health Authority": [
@@ -544,12 +822,44 @@
    "when": "2026-12-21"
   }
  ],
+ "Y2K22 bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Microsoft Exchange Y2K22 bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Year 2038 problem": [
   {
    "source": "model memory",
    "under": "memory.json (?)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Zenbleed": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CVE-2023-20593",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zune 30 leap year bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Z2K, Zune bug, Zune freeze",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zune leap year bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Z2K8, Zune 30 freeze",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "e-Borders": [
@@ -574,6 +884,14 @@
    "text": "goto fail",
    "via": "authority-finds.py (software-failure.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "iPhone 1 January 1970 bug": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 1970 bug, iOS 1970 bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "npm left-pad incident": [

@@ -1,0 +1,17 @@
+--- opus call, 51s, exit 0, prompt 9768 chars, stdout 11098 chars
+f_software_bugs","path":"","why":"bugs by sector, including consumer devices"},
+{"kind":"url","ref":"https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs","path":"","why":"date-related device failures"}]},
+{"kind":"government, health and emergency service system failures","why":"Public-sector failures are documented in audits and inquiries, not in internet outage categories or company post-mortems.","answers":[
+{"name":"Healthcare.gov launch (2013)","aliases":["Healthcare.gov","Obamacare website"]},
+{"name":"Australian census outage (2016)","aliases":["CensusFail","2016 Australian census"]},
+{"name":"London Ambulance Service dispatch failure (1992)","aliases":["LASCAD","London Ambulance Service"]},
+{"name":"Iowa caucus app failure (2020)","aliases":["Iowa caucus app","Shadow app"]},
+{"name":"IRS Tax Day outage (2018)","aliases":["IRS outage","IRS e-file outage"]},
+{"name":"FCC comment system outage (2017)","aliases":["FCC website crash","John Oliver FCC crash"]},
+{"name":"Canada immigration site crash (2016)","aliases":["Canadian immigration website","CIC website crash"]},
+{"name":"South Korea data center fire (2025)","aliases":["NIRS fire","Daejeon data center fire","G-Drive fire"]}],
+"sources":[
+{"kind":"url","ref":"https://en.wikipedia.org/wiki/List_of_failed_and_overbudget_custom_software_projects","path":"","why":"mostly public-sector systems"},
+{"kind":"url","ref":"https://en.wikipedia.org/wiki/HealthCare.gov","path":"","why":"details the launch failure"}]}
+]}
+stderr: usage: 7010 in, 6455 out

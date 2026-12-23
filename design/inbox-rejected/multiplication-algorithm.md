@@ -42,3 +42,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - Number-theoretic transform (suggested: leak) — A transform used inside multiplication, not itself a multiplication algorithm.
+
+## 2026-12-22
+
+- Carry-less multiplication (suggested: race) — Names the GF(2) product operation itself, not a method; CLMUL instruction is out.
+- Hcub (suggested: heisenbug) — Hcub is a multiple constant multiplication heuristic, not a general multiplication algorithm.
+- Middle product (suggested: race) — Middle product is a partial-product operation, not a named multiplication method.
+- Multiple constant multiplication (suggested: race) — Constant-multiplication optimisation problem, not a general multiplication algorithm; source line is None.
+- RAG-n (suggested: heisenbug) — RAG-n is a constant multiplication adder graph algorithm, not general multiplication.

@@ -1,0 +1,29 @@
+--- opus call, 42s, exit 0, prompt 8333 chars, stdout 6814 chars
+]},
+{"name": "ChaCha12", "aliases": ["ChaCha20/12"]},
+{"name": "Salsa20/12", "aliases": ["Salsa12"]},
+{"name": "Salsa20/8", "aliases": ["Salsa8"]},
+{"name": "HC-128", "aliases": ["HC128"]},
+{"name": "Spritz", "aliases": []},
+{"name": "RC4A", "aliases": []},
+{"name": "RC4+", "aliases": ["RC4 plus"]}],
+"sources": [
+{"kind": "github", "ref": "RustCrypto/stream-ciphers", "path": "", "why": "one crate per cipher, with variants"},
+{"kind": "github", "ref": "weidai11/cryptopp", "path": "", "why": "broad cipher library with variant classes"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/RC4", "path": "", "why": "section on RC4 variants"}]},
+{"kind": "ciphers designed for homomorphic encryption", "why": "This research line dates from about 2015 and lives in papers and research code, not in production libraries or encyclopedia categories.", "answers": [
+{"name": "Kreyvium", "aliases": []},
+{"name": "FLIP", "aliases": []},
+{"name": "FiLIP", "aliases": []},
+{"name": "Rasta", "aliases": []},
+{"name": "Dasta", "aliases": []},
+{"name": "Fasta", "aliases": []},
+{"name": "Masta", "aliases": []},
+{"name": "Pasta", "aliases": ["PASTA-3", "PASTA-4"]},
+{"name": "HERA", "aliases": []},
+{"name": "Rubato", "aliases": []}],
+"sources": [
+{"kind": "github", "ref": "isec-tugraz/hybrid-HE-framework", "path": "ciphers", "why": "one directory per HE-friendly cipher"},
+{"kind": "url", "ref": "https://eprint.iacr.org/2021/731.pdf", "path": "", "why": "Pasta paper comparing HE-friendly ciphers"}]}
+]}
+stderr: usage: 6537 in, 5355 out

@@ -1,0 +1,19 @@
+--- opus call, 46s, exit 0, prompt 10888 chars, stdout 10388 chars
+: ["discrete logarithm in class groups", "CL-DLP"]}
+], "sources": [
+{"kind": "url", "ref": "https://eprint.iacr.org/2018/712.pdf", "path": "", "why": "survey of two VDFs and their assumptions"},
+{"kind": "url", "ref": "https://eprint.iacr.org/2018/1188.pdf", "path": "", "why": "defines unknown-order group assumptions"}
+]},
+{"kind": "Non-commutative group problems", "why": "Braid and other non-abelian group cryptography falls outside the pairing, curve and lattice categories, with its problems filed under group theory.", "answers": [
+{"name": "Conjugacy search problem", "aliases": ["CSP", "conjugator search problem"]},
+{"name": "Simultaneous conjugacy search problem", "aliases": ["SCSP", "multiple conjugacy search problem"]},
+{"name": "Decomposition search problem", "aliases": ["decomposition problem", "double coset search problem"]},
+{"name": "Semidirect discrete logarithm problem", "aliases": ["SDLP", "semidirect product discrete logarithm"]},
+{"name": "Braid Diffie-Hellman problem", "aliases": ["Diffie-Hellman conjugacy problem", "braid Diffie-Hellman conjugacy problem"]},
+{"name": "Group factorization search problem", "aliases": ["factorization search problem"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Non-commutative_cryptography", "path": "", "why": "lists protocols and their underlying problems"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Group-based_cryptography", "path": "", "why": "overview linking group-based problems"}
+]}
+]}
+stderr: usage: 7489 in, 6418 out

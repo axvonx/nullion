@@ -1,4 +1,36 @@
 {
+ "9boot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "9load": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Plan 9 9load",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ABL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Android Boot Loader, Android Bootloader, Qualcomm ABL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "APB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called APB.EXE, Alpha Primary Bootstrap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AT91Bootstrap": [
   {
    "source": "model memory",
@@ -13,6 +45,138 @@
    "text": "Acronis OS Selector",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Air-Boot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AiR-BOOT, airboot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Amiboot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called amiga-boot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ataboot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called atari-bootstrap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BOOTBOOT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called bootboot loader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BootIt Next Generation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BootIt, BootIt Bare Metal, BootIt NG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BootMii": [
+  {
+   "source": "url:https://wiibrew.org/wiki/BootMii",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called boot mii",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CBoot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NVIDIA CBoot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Caterina": [
+  {
+   "source": "github:qmk/qmk_firmware docs/flashing.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Arduino Leonardo bootloader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chimera": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CoLo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Cobalt loader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EFIDroid": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called efi droid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EMILE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Early Mac Image LoadEr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Easyboot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called easy boot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Enoch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FSBL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called First Stage Boot Loader, Zynq FSBL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FreeBSD loader": [
@@ -39,6 +203,60 @@
    "when": "2026-12-06"
   }
  ],
+ "HBOOT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called HTC HBOOT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hekate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hekate ipl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hyper": [
+  {
+   "source": "url:https://github.com/topics/bootloader",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Hyper bootloader, UltraOS Hyper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Katapult": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CanBoot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LLB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Low Level Bootloader, Low-Level Bootloader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lanzaboote": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called lanza boote",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LinuxBoot": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_bootloaders",
@@ -55,12 +273,50 @@
    "when": "2026-12-06"
   }
  ],
+ "MINIX boot monitor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called boot monitor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MLO": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Micronucleus": [
+  {
+   "source": "url:https://docs.platformio.org/en/latest/platforms/atmelavr.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called micronucleus bootloader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OS2LDR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OS/2 loader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OpenBLT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called open blt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OpeniBoot": [
@@ -71,12 +327,124 @@
    "when": "2026-12-06"
   }
  ],
+ "Optiboot": [
+  {
+   "source": "github:MCUdude/MiniCore README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://docs.platformio.org/en/latest/platforms/atmelavr.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Arduino bootloader, opti boot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PMON": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PMON2000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pure64": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "S-Boot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SBOOT, Samsung S-Boot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Simpleboot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called simple boot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sprout": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Edera Sprout",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "System Commander": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Boot_loaders",
    "text": "System Commander",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TILO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TinyUF2": [
+  {
+   "source": "github:qmk/qmk_firmware docs/flashing.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tiny uf2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TomatBoot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tomat boot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "USBaspLoader": [
+  {
+   "source": "github:qmk/qmk_firmware docs/flashing.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called usbasp loader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VMB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VAX primary bootstrap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Ventoy": [
@@ -87,6 +455,36 @@
    "when": "2026-12-06"
   }
  ],
+ "XBL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Qualcomm XBL, eXtensible Boot Loader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "XPC Bootloader": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called XPC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "XeLL": [
+  {
+   "source": "url:https://free60.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called XeLL Reloaded, Xenon Linux Loader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "boot-132": [
   {
    "source": "model memory",
@@ -95,12 +493,84 @@
    "when": "2026-12-21"
   }
  ],
+ "fusée": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called fusee-primary, fusée",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "haiku_loader": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Haiku boot loader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "hpux.efi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HP-UX boot loader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "iBEC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "iBSS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "kboot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PS3 kboot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "kexecboot": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "lk2nd": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called lk 2nd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "nvtboot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tegra nvtboot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "tboot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Trusted Boot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "winresume.exe": [

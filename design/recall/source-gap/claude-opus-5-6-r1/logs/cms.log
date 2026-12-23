@@ -1,0 +1,24 @@
+--- opus call, 28s, exit 0, prompt 11717 chars, stdout 8401 chars
+aliases": ["Yahoo SiteBuilder"]},
+{"name": "Svbtle", "aliases": []}],
+"sources": [
+{"kind": "wiki", "ref": "Category:Blog hosting services", "path": "", "why": "blog hosts, past and present"},
+{"kind": "wiki", "ref": "Category:Defunct blog hosting services", "path": "", "why": "closed blog hosts, if the category exists"},
+{"kind": "url", "ref": "https://wiki.archiveteam.org/index.php/Deathwatch", "path": "", "why": "log of closed hosting and blog services"}]},
+{"kind": "Small self-hosted and minimalist blogging platforms", "why": "Recent indie and fediverse-era projects are known through GitHub and self-hosting lists, not Wikipedia.", "answers": [
+{"name": "WriteFreely", "aliases": ["Write.as"]},
+{"name": "Bear Blog", "aliases": ["Bearblog", "Bear"]},
+{"name": "Chyrp Lite", "aliases": ["Chyrp"]},
+{"name": "HTMLy", "aliases": []},
+{"name": "Mataroa", "aliases": ["mataroa.blog"]},
+{"name": "Plume", "aliases": []},
+{"name": "Micro.blog", "aliases": ["microblog"]},
+{"name": "Known", "aliases": ["Withknown", "idno"]},
+{"name": "FlatPress", "aliases": []},
+{"name": "Halo", "aliases": ["Halo CMS"]}],
+"sources": [
+{"kind": "github", "ref": "awesome-selfhosted/awesome-selfhosted", "path": "README.md", "why": "blogging and CMS sections"},
+{"kind": "url", "ref": "https://awesome-selfhosted.net/tags/blogging-platforms.html", "path": "", "why": "blogging platforms on one page"},
+{"kind": "url", "ref": "https://indieweb.org/projects", "path": "", "why": "IndieWeb publishing projects"}]}
+]}
+stderr: usage: 7772 in, 4025 out

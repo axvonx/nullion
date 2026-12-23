@@ -10,10 +10,12 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Timnit Gebru | Timnit Gebru AI | Gebru (auto)
 - Dorothy Vaughan | Dorothy Johnson Vaughan | Dorothy Vaughn (auto)
 - Alan Emtage | Emtage (auto)
+- Ed Smith (auto)
 
 ## Memory leak
 - Kelsey Hightower (auto)
 - Angie Jones (auto)
+- Kunle Olukotun (auto)
 
 ## Race condition
 - Philip Emeagwali | Phillip Emeagwali | Emeagwali (auto)
@@ -33,6 +35,24 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Jesse Eugene Russell (auto)
 - Shawn Alexander Allen (auto)
 - Thomas Mensah (auto)
+- Abdigani Diriye (auto)
+- Abeba Birhane (auto)
+- Arthur Zang (auto)
+- Bevil Wooding (auto)
+- Bryan Liles (auto)
+- Catt Small (auto)
+- Clarisse Iribagiza (auto)
+- Deborah Raji (auto)
+- Erica Baker (auto)
+- Ethel Cofie (auto)
+- Ire Aderinokun (auto)
+- Juliana Rotich (auto)
+- Moustapha Cissé (auto)
+- Nira Chamberlain (auto)
+- Omar Wasow (auto)
+- Regina Honu (auto)
+- Saron Yitbarek (auto)
+- Vérone Mankou (auto)
 
 ## Heisenbug
 - Marian Croak | Marian R. Croak (auto)
@@ -83,6 +103,15 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Omayra Ortega (auto)
 - Virginia Newell (auto)
 - Jeanette Scissum (auto)
+- Bryant York (auto)
+- Gordon Bellamy (auto)
+- Joseph Saulter (auto)
+- Kathryn Peddrew (auto)
+- Kinnis Gosha (auto)
+- Miriam Mann (auto)
+- Muriel Tramis (auto)
+- Prosper Otemuyiwa (auto)
+- Shikoh Gitau (auto)
 
 ## Bit Flip
 - Clarence Ellis | Clarence Ellis (computer scientist) | Skip Ellis
@@ -93,3 +122,7 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Ola B. Watford (suggested: heisenbug)
 - Ulrica Wilson (suggested: heisenbug)
 - Otis Boykin (suggested: leak)
+- Inioluwa Deborah Raji (suggested: race)
+- John Stanley Ford (suggested: heisenbug)
+- Shakir Mohamed (suggested: race)
+- Xalavier Nelson Jr. (suggested: heisenbug)

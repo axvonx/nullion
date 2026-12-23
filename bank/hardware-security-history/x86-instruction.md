@@ -4,7 +4,7 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 
 ## Off-by-one
 - ADD | addition (auto)
-- MOV | move | MOV CR8 | MOV CR8,reg</code>"}},"i":0}}]}'> MOV CR8,reg (auto)
+- MOV | move | MOV CR8 | MOV CR8,reg</code>"}},"i":0}}]}'> MOV CR8,reg | MOVABS | MOVABSQ (auto)
 - NOT | bitwise not (auto)
 - PUSH | push onto stack | PUSH FS | PUSH GS (auto)
 - XOR | bitwise xor | exclusive or (auto)
@@ -75,6 +75,7 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - MCOMMIT | MCOMMIT Commit Stores To Memory (auto)
 - MONITORX | MONITORX Monitor a memory location for writes in user mode (auto)
 - DECSTP | Decrement x87 FPU Register Stack Pointer (auto)
+- AADD (auto)
 
 ## Heisenbug
 - AAA | ASCII adjust after addition (auto)

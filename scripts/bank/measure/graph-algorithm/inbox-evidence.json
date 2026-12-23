@@ -1,4 +1,48 @@
 {
+ "0-1 BFS": [
+  {
+   "source": "github:cp-algorithms/cp-algorithms src/graph",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 01 BFS, deque BFS, zero-one BFS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AHU algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Aho-Hopcroft-Ullman tree isomorphism",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ALT algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called A* landmarks triangle inequality, A*, landmarks and triangle inequality, ALT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Afforest": [
+  {
+   "source": "github:sbeamer/gapbs README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Afforest connected components",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Amnesiac flooding": [
   {
    "source": "https://en.wikipedia.org/wiki/Amnesiac_flooding",
@@ -15,12 +59,44 @@
    "when": "2026-12-07"
   }
  ],
+ "Anytime Repairing A*": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ARA star, ARA*",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arc flags": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called arc-flag routing, arc-flags",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Articulation point finding (cut vertices)": [
   {
    "source": "https://xlinux.nist.gov/dads/ui.html",
    "text": "cut vertex",
    "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Articulation points (cut vertices)": [
+  {
+   "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
+   "text": "cutpoints",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Assignment problem (min-cost flow)": [
+  {
+   "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
+   "text": "Assignment-problem-min-flow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Auction algorithm": [
@@ -68,6 +144,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Babai's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called quasipolynomial graph isomorphism",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bernstein-Nanongkai-Wulff-Nilsen algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called negative-weight SSSP near-linear",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Best-first search": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_algorithms",
@@ -90,6 +182,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Binary lifting": [
+  {
+   "source": "github:kth-competitive-programming/kactl content/graph",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LCA by binary lifting, binary lifting LCA, jump pointers",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Binary lifting (LCA)": [
+  {
+   "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
+   "text": "lca_binary_lifting",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Boyer-Myrvold planarity test": [
   {
    "source": "model memory",
@@ -104,6 +218,14 @@
    "text": "Boykov-Kolmogorov",
    "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Bridge finding (Tarjan)": [
+  {
+   "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
+   "text": "bridge-searching",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Bridges": [
@@ -127,6 +249,14 @@
    "text": "Capacity Scaling Minimum Cost Flow",
    "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Centroid decomposition": [
+  {
+   "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
+   "text": "CentroidTree",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Chain decomposition": [
@@ -158,6 +288,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Chazelle's algorithm": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Minimum_spanning_tree",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Chazelle's MST algorithm, soft heap MST",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chazelle's minimum spanning tree algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Chazelle's MST, Chazelle's algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chen-Kyng-Liu-Peng-Probst Gutenberg-Sachdeva algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Chen et al. maximum flow, almost-linear-time max flow algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Clauset-Newman-Moore algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CNM algorithm, fast greedy modularity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cole-Vishkin algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cole-Vishkin coloring, Cole-Vishkin colouring, deterministic coin tossing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Collaborative diffusion": [
   {
    "source": "https://en.wikipedia.org/wiki/Collaborative_diffusion",
@@ -181,6 +357,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Conflict-based search": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CBS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Connected-component labeling": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_algorithms",
@@ -189,12 +373,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Connection Scan Algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CSA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Constrained Shortest Path First": [
   {
    "source": "https://en.wikipedia.org/wiki/Constrained_Shortest_Path_First",
    "text": "Constrained Shortest Path First",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Cooper-Harvey-Kennedy algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called A Simple, Fast Dominance Algorithm, Cooper-Harvey-Kennedy dominance algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Core number (k-core decomposition)": [
@@ -213,6 +413,38 @@
    "when": "2026-12-06"
   }
  ],
+ "Customizable contraction hierarchies": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CCH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Customizable route planning": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CRP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cytron's dominance frontier algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Cytron et al. SSA construction",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "D'Esopo-Pape algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called D'Esopo-Pape, Pape's algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DAG shortest paths": [
   {
    "source": "https://xlinux.nist.gov/dads/ui.html",
@@ -221,12 +453,62 @@
    "when": "2026-12-06"
   }
  ],
+ "Delta-stepping": [
+  {
+   "source": "github:sbeamer/gapbs README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called delta stepping algorithm, Δ-stepping",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Deutsch–Schorr–Waite algorithm": [
   {
    "source": "https://xlinux.nist.gov/dads/ui.html",
    "text": "Deutsch-Schorr-Waite algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Diffusing Update Algorithm": [
+  {
+   "source": "wiki:Category:Routing algorithms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Diffusing update algorithm",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DUAL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dijkstra's algorithm (sparse variant)": [
+  {
+   "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
+   "text": "dijkstra_sparse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Direction-optimizing BFS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Beamer's BFS, bottom-up BFS, direction-optimizing breadth-first search",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Eades-Lin-Smyth algorithm": [
@@ -251,6 +533,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Euler tour LCA": [
+  {
+   "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
+   "text": "LCA_Euler",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Euler tour technique": [
   {
    "source": "https://www.wikipedia.com/wiki/Category:Graph_algorithms",
@@ -264,6 +554,30 @@
    "under": "Wikipedia Category:Graph algorithms (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Farach-Colton–Bender LCA algorithm": [
+  {
+   "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
+   "text": "lca_farachcoltonbender",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FastSV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fast SV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Field D*": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Field D star",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Flood fill": [
@@ -280,6 +594,14 @@
    "text": "Fluid Communities",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Fredman-Tarjan algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Fredman–Tarjan MST",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GYO algorithm": [
@@ -311,6 +633,20 @@
    "text": "Distributed minimum spanning tree",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Goldberg-Rao algorithm": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Maximum_flow_problem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Goldberg-Rao, Goldberg–Rao max flow, binary blocking flow algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Graph cut (min cut)": [
@@ -353,6 +689,52 @@
    "when": "2026-12-07"
   }
  ],
+ "Hao-Orlin algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hao-Orlin minimum cut",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Havlak's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Havlak loop finding, Havlak-Tarjan",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Havlak's loop nesting algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Havlak's algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Heavy-light decomposition": [
+  {
+   "source": "wiki:Heavy-light decomposition",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called HLD, heavy-path decomposition",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hierarchical Pathfinding A*": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HPA star, HPA*",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hierholzer's algorithm": [
   {
    "source": "https://xlinux.nist.gov/dads/ui.html",
@@ -373,6 +755,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Highway hierarchies": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called HH, highway hierarchy routing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hopcroft-Tarjan planarity testing": [
   {
    "source": "https://networkx.org/documentation/stable/reference/algorithms/",
@@ -386,6 +776,14 @@
    "under": "networkx/networkx/networkx/algorithms (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hopcroft-Wong algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called planar graph isomorphism",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hoshen–Kopelman algorithm": [
@@ -443,6 +841,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Infomap": [
+  {
+   "source": "github:igraph/igraph src/community",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Infomap algorithm, map equation algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Iterated register coalescing": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Register_allocation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called George and Appel register allocation, George-Appel algorithm, George-Appel coalescing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Johnson's algorithm for elementary circuits": [
   {
    "source": "model memory",
@@ -482,6 +908,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Karger-Stein algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Karger-Stein, Karger–Stein min cut, recursive contraction algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Karger–Klein–Tarjan algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Expected_linear_time_MST_algorithm",
@@ -490,12 +924,42 @@
    "when": "2026-12-07"
   }
  ],
+ "King-Rao-Tarjan algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KRT algorithm, King-Rao-Tarjan",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Kleene's algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Kleene%27s_algorithm",
    "text": "Algorithm in theoretical computer science",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Kruskal's algorithm (with DSU)": [
+  {
+   "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
+   "text": "mst_kruskal_with_dsu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LAD": [
+  {
+   "source": "github:igraph/igraph src/isomorphism",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LAD algorithm, Solnon's LAD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Label propagation": [
@@ -546,6 +1010,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Luby's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Luby's MIS, Luby's MIS algorithm, Luby's maximal independent set algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Luks's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Luks bounded-degree isomorphism",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MENTOR routing algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/MENTOR_routing_algorithm",
@@ -554,12 +1034,36 @@
    "when": "2026-12-07"
   }
  ],
+ "MPM algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Malhotra, Pramodh-Kumar and Maheshwari algorithm, Malhotra-Pramodh Kumar-Maheshwari",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MPM algorithm (Malhotra–Pramodh Kumar–Maheshwari)": [
+  {
+   "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
+   "text": "mpm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Malhotra-Kumar-Maheshwari blocking flow algorithm": [
   {
    "source": "https://xlinux.nist.gov/dads/ui.html",
    "text": "Malhotra-Kumar-Maheshwari blocking flow",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Markov Cluster Algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MCL, Markov clustering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Marlena": [
@@ -592,6 +1096,22 @@
    "text": "MCS algorithm",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "McGregor's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called McGregor maximum common subgraph algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "McSplit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called McSplit algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mega-Merger": [
@@ -627,6 +1147,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Orlin's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Orlin's max flow, Orlin's max flow algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Out-of-kilter algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Out-of-kilter_algorithm",
@@ -643,12 +1171,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Pettie-Ramachandran algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called optimal minimum spanning tree algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Prüfer coding": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_algorithms",
    "text": "Prüfer coding",
    "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "QuickSI": [
+  {
+   "source": "github:RapidsAtHKUST/SubgraphMatching README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Quick SI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Reach-based routing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called reach pruning",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Recursive Largest First algorithm": [
@@ -682,6 +1240,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Semi-NCA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SNCA, Semi-NCA dominator algorithm, SemiNCA, semi-dominator NCA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Shiloach-Vishkin algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Shiloach-Vishkin connected components, Shiloach–Vishkin connectivity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Shortest Augmenting Path": [
   {
    "source": "https://networkx.org/documentation/stable/reference/algorithms/",
@@ -696,6 +1270,14 @@
    "text": "simrank_similarity",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Speaker-listener Label Propagation Algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SLPA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Stable marriage algorithm": [
@@ -722,6 +1304,22 @@
    "when": "2026-12-21"
   }
  ],
+ "Tarjan's offline LCA algorithm": [
+  {
+   "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
+   "text": "lca_tarjan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Thorup's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Thorup's linear-time SSSP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Transit node routing": [
   {
    "source": "https://www.wikipedia.com/wiki/Category:Graph_algorithms",
@@ -745,6 +1343,34 @@
    "when": "2026-12-07"
   }
  ],
+ "TurboISO": [
+  {
+   "source": "github:RapidsAtHKUST/SubgraphMatching README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Subgraph_isomorphism_problem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Turbo ISO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ullmann's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Ullman's algorithm, Ullmann subgraph isomorphism, Ullmann subgraph isomorphism algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VF2++": [
   {
    "source": "https://networkx.org/documentation/stable/reference/algorithms/",
@@ -753,12 +1379,40 @@
    "when": "2026-12-07"
   }
  ],
+ "VF3": [
+  {
+   "source": "github:MiviaLab/vf3lib README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Subgraph_isomorphism_problem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called VF3 algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VoteRank": [
   {
    "source": "https://networkx.org/documentation/stable/reference/algorithms/",
    "text": "VoteRank",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Walktrap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pons-Latapy algorithm, Walktrap algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Warnsdorff's rule": [
@@ -814,6 +1468,14 @@
    "text": "Threshold Graphs find_threshold_graph",
    "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "gSpan": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called graph-based substructure pattern mining",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "lexicographical topological sort": [

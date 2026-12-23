@@ -35,6 +35,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:50 UTC",
    "why": "Kitaev's quantum algorithm for the abelian stabilizer problem; real and named"
+  },
+  {
+   "first_why": "Kitaev's abelian stabilizer problem is real, but 'algorithm' phrasing is not a standard name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Kitaev's quantum algorithm for the abelian stabilizer problem; real and named"
   }
  ],
  "Adiabatic Algorithms": [
@@ -64,6 +74,24 @@
    "why": "Approximate QFT (Coppersmith) is a named variant of the quantum Fourier transform."
   }
  ],
+ "Bayesian phase estimation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Real named phase estimation variant in the literature."
+  }
+ ],
+ "Brassard-Høyer-Tapp collision algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "BHT quantum collision-finding algorithm, real and named."
+  }
+ ],
  "Class Group": [
   {
    "first_why": "Class group computation algorithm; bare name is a fragment of the problem.",
@@ -86,6 +114,33 @@
    "verdict": "reject",
    "when": "2026-12-18 01:33 UTC",
    "why": "An interaction-free computation phenomenon or protocol, not an algorithm."
+  }
+ ],
+ "Decoded quantum interferometry": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "DQI, Jordan et al. 2024 optimisation algorithm."
+  }
+ ],
+ "Farhi–Goldstone–Gutmann NAND tree algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Farhi-Goldstone-Gutmann NAND tree algorithm, well-known."
+  }
+ ],
+ "Faster amplitude estimation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Named amplitude estimation variant (Nakaji)."
   }
  ],
  "Feynman's algorithm": [
@@ -145,6 +200,24 @@
    "why": "Glued trees quantum walk algorithm (Childs et al.) is a named exponential-speedup algorithm."
   }
  ],
+ "Grover's fixed-point search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Grover's fixed-point search, named variant with own paper."
+  }
+ ],
+ "Grover-meets-Simon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Leander-May algorithm combining Grover and Simon."
+  }
+ ],
  "Grover–Rudolph state preparation": [
   {
    "outcome": "accepted",
@@ -152,6 +225,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:50 UTC",
    "why": "Grover–Rudolph state preparation is a well-known named quantum subroutine."
+  }
+ ],
+ "Hallgren's algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Hallgren's quantum algorithm for Pell's equation."
+  }
+ ],
+ "Hastings short path algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Hastings short path algorithm, real and named."
   }
  ],
  "Hidden Nonlinear Structures": [
@@ -164,6 +255,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:33 UTC",
    "why": "A problem family heading, not a named algorithm."
+  }
+ ],
+ "Interaction picture simulation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Low-Wiebe interaction picture Hamiltonian simulation."
   }
  ],
  "Kerenidis–Prakash recommendation algorithm": [
@@ -187,6 +287,24 @@
    "why": "Descriptive zoo heading for a problem area, not an algorithm name."
   }
  ],
+ "Lin-Tong ground state preparation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Lin-Tong near-optimal ground state preparation, real."
+  }
+ ],
+ "Linear combination of Hamiltonian simulation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "LCHS, real Hamiltonian simulation method for non-unitary dynamics."
+  }
+ ],
  "MNRS quantum walk framework": [
   {
    "outcome": "accepted",
@@ -194,6 +312,34 @@
    "verdict": "accept",
    "when": "2026-12-22 05:50 UTC",
    "why": "MNRS (Magniez–Nayak–Roland–Santha) quantum walk search framework is a named method."
+  }
+ ],
+ "MNRS quantum walk search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "MNRS quantum walk search framework."
+  }
+ ],
+ "NAND tree evaluation algorithm": [
+  {
+   "of": "Farhi–Goldstone–Gutmann NAND tree algorithm",
+   "outcome": "left: alias of 'Farhi–Goldstone–Gutmann NAND tree algorithm', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Same algorithm under a different name."
+  }
+ ],
+ "Offline Simon's algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Offline Simon's algorithm, Bonnetain et al."
   }
  ],
  "Principal ideal problem": [
@@ -206,6 +352,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:33 UTC",
    "why": "Number-theory problem solved by Hallgren's algorithm; not an algorithm name."
+  }
+ ],
+ "Projected variational quantum dynamics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "pVQD, real variational dynamics algorithm."
   }
  ],
  "Quantum Adiabatic Algorithm": [
@@ -225,6 +380,45 @@
    "why": "Quantum adiabatic algorithm (Farhi et al.) is a named quantum optimization algorithm."
   }
  ],
+ "Quantum Hamiltonian descent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "QHD, real optimisation algorithm."
+  }
+ ],
+ "Quantum Krylov subspace diagonalization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Quantum Krylov subspace diagonalization, named method."
+  }
+ ],
+ "Quantum Lanczos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "QLanczos, Motta et al., named method."
+  }
+ ],
+ "Quantum alternating operator ansatz": [
+  {
+   "first_why": "Generalisation of QAOA; may be same as QAOA, owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Hadfield et al. 2019 named generalisation of QAOA, with its own paper"
+  }
+ ],
  "Quantum annealing": [
   {
    "outcome": "accepted",
@@ -232,6 +426,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
    "why": "Quantum annealing is a named quantum optimization method, in Wikipedia's Quantum algorithms category."
+  }
+ ],
+ "Quantum complex exponential least squares": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "QCELS, real phase estimation method."
   }
  ],
  "Quantum eigenvalue estimation": [
@@ -247,6 +450,42 @@
    "why": "Another name for phase estimation applied to unitary eigenvalues"
   }
  ],
+ "Quantum eigenvalue transformation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Quantum eigenvalue transformation, Low-Chuang, named."
+  }
+ ],
+ "Quantum equation of motion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "qEOM, real excited-state method."
+  }
+ ],
+ "Quantum filter diagonalization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Quantum filter diagonalization, real named method."
+  }
+ ],
+ "Quantum kernel estimation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Quantum kernel estimation, Havlicek et al."
+  }
+ ],
  "Quantum natural gradient": [
   {
    "outcome": "accepted",
@@ -254,6 +493,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:50 UTC",
    "why": "Quantum natural gradient (Stokes et al.) is a named variational optimization method."
+  }
+ ],
+ "Quantum number field sieve": [
+  {
+   "first_why": "Name ambiguous; BBM algorithm is not clearly called this.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Bernstein–Biasse–Mosca algorithm is real; this name for it is not attested"
   }
  ],
  "Quantum phase estimation for chemistry": [
@@ -268,6 +519,24 @@
    "why": "Application description of phase estimation, not a separate named algorithm"
   }
  ],
+ "Quantum recommendation systems algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Kerenidis-Prakash quantum recommendation algorithm."
+  }
+ ],
+ "Quantum simulated annealing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Quantum simulated annealing, real named algorithm."
+  }
+ ],
  "Quantum simulation by qubitization": [
   {
    "outcome": "accepted",
@@ -275,6 +544,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:50 UTC",
    "why": "Qubitization (Low–Chuang) is a named Hamiltonian simulation method."
+  }
+ ],
+ "Quantum subspace expansion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Quantum subspace expansion, McClean et al."
+  }
+ ],
+ "Quantum-enhanced Markov chain Monte Carlo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Quantum-enhanced MCMC, Layden et al."
+  }
+ ],
+ "Quantum-selected configuration interaction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "QSCI, real named method."
   }
  ],
  "Qubitization / Quantum Signal Processing": [
@@ -297,6 +593,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:50 UTC",
    "why": "Qubitization and quantum signal processing are both named Low–Chuang simulation methods."
+  },
+  {
+   "first_why": "Two names joined by slash; qubitization and QSP are separate named methods.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Qubitization and quantum signal processing are both named Low–Chuang simulation methods."
+  }
+ ],
+ "Ragavan-Vaikuntanathan algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Ragavan-Vaikuntanathan space-efficient factoring algorithm."
   }
  ],
  "Random Circuit Sampling": [
@@ -320,6 +635,33 @@
    "why": "Recursive Fourier sampling (Bernstein–Vazirani) is a named quantum algorithm."
   }
  ],
+ "Recursive QAOA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Recursive QAOA, Bravyi et al., own paper."
+  }
+ ],
+ "Sample-based Krylov quantum diagonalization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "SKQD, real named method."
+  }
+ ],
+ "Sample-based quantum diagonalization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "SQD, real named method."
+  }
+ ],
  "Semiclassical quantum Fourier transform": [
   {
    "outcome": "accepted",
@@ -336,6 +678,63 @@
    "verdict": "accept",
    "when": "2026-12-22 05:50 UTC",
    "why": "Taylor series Hamiltonian simulation (Berry et al.) is a named method, also called LCU."
+  }
+ ],
+ "Van Dam's shifted Legendre symbol algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "van Dam-Hallgren-Ip shifted Legendre symbol algorithm."
+  }
+ ],
+ "Variable-time amplitude amplification": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Ambainis variable-time amplitude amplification."
+  }
+ ],
+ "Variational fast forwarding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "VFF, real named algorithm."
+  }
+ ],
+ "Variational quantum classifier": [
+  {
+   "first_why": "More a model type than a named algorithm.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "VQC: named variational algorithm (Havlíček et al.), in Qiskit documentation"
+  }
+ ],
+ "Warm-start QAOA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Warm-start QAOA, named variant with own paper."
+  }
+ ],
+ "Yamakawa-Zhandry algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "Real named quantum algorithm (Yamakawa–Zhandry 2022), verifiable quantum advantage without structure."
   }
  ],
  "exponential sum": [
@@ -372,6 +771,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:33 UTC",
    "why": "Names a problem or task, not a named quantum algorithm."
+  }
+ ],
+ "q-means": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 00:47 UTC",
+   "why": "q-means is Kerenidis et al.'s named quantum k-means algorithm."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "3Dc+": [
+ "3Dc": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called 3Dc plus",
@@ -173,14 +173,6 @@
    "when": "2026-12-21"
   }
  ],
- "ASTC HDR 6x6 Intermediate": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "ATC": [
   {
    "source": "model memory",
@@ -269,20 +261,6 @@
    "when": "2026-12-21"
   }
  ],
- "CCS": [
-  {
-   "source": "github:torvalds/linux include/uapi/drm/drm_fourcc.h",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called CCS_E, Color Control Surface, Intel CCS",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "CMPR": [
   {
    "source": "model memory",
@@ -339,20 +317,6 @@
    "when": "2026-12-07"
   }
  ],
- "DCC": [
-  {
-   "source": "github:torvalds/linux include/uapi/drm/drm_fourcc.h",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called AMD DCC, Delta Color Compression",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "DXT1": [
   {
    "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
@@ -393,20 +357,6 @@
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "DXV": [
-  {
-   "source": "github:FFmpeg/FFmpeg libavcodec/codec_desc.c",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called DXV3, Resolume DXV",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Dreamcast VQ": [
@@ -535,26 +485,6 @@
    "when": "2026-12-22"
   }
  ],
- "Hap": [
-  {
-   "source": "github:FFmpeg/FFmpeg libavcodec/codec_desc.c",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "github:Vidvox/hap documentation/HapVideoDRAFT.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called HAP codec, Vidvox Hap",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Narrow Channel Compression": [
   {
    "source": "model memory",
@@ -567,20 +497,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called NTBC",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "NotchLC": [
-  {
-   "source": "github:FFmpeg/FFmpeg libavcodec/codec_desc.c",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Notch LC",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -675,14 +591,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "UBWC": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Qualcomm UBWC, Universal Bandwidth Compression",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "VQ": [

@@ -1,4 +1,13 @@
 {
+ "099B 853D 487D B2E9 576F DF71 B46B 4EF8 3656 EE20": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Hex key string, not a codename."
+  }
+ ],
  "AQUACADE": [
   {
    "outcome": "accepted",
@@ -6,6 +15,132 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "AQUACADE is an NSA SIGINT satellite program name revealed through leaked documents."
+  }
+ ],
+ "ARGON": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "ARGON is a CIA satellite mapping program."
+  }
+ ],
+ "AUTOASSOC": [
+  {
+   "first_why": "Plausible NSA tool, but no source and not confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Cannot confirm a leaked source for AUTOASSOC."
+  }
+ ],
+ "Anonoymous Travel": [
+  {
+   "first_why": "Misspelled; probably a service label, not a clear codename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Misspelled service label, not a program codename."
+  }
+ ],
+ "Anonymous Living": [
+  {
+   "first_why": "Probably a service label; origin unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Unknown label from the electrospaces list; possibly a JTRIG tool, cannot confirm."
+  }
+ ],
+ "Atom": [
+  {
+   "first_why": "Can't verify Atom as a leaked NSA/GCHQ codename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Unknown codeword; the Wikipedia article is a chemistry namesake."
+  }
+ ],
+ "BANANAGLEE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NSA Cisco ASA implant in the Shadow Brokers leak."
+  }
+ ],
+ "BATON": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "BATON is an NSA cipher that was never leaked."
+  }
+ ],
+ "BENIGNCERTAIN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Equation Group Cisco tool in the Shadow Brokers leak."
+  }
+ ],
+ "BLACKBOOK": [
+  {
+   "first_why": "BLACKBOOK may be a leaked analysis system; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Possibly an NSA analysis tool, but I cannot confirm it."
+  }
+ ],
+ "BLATSTING": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Equation Group Shadow Brokers tool for Cisco devices."
+  }
+ ],
+ "BUZZDIRECTION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "ANT implant for Fortinet firewalls, in the Shadow Brokers leak."
+  }
+ ],
+ "CATALYST": [
+  {
+   "first_why": "Can't verify CATALYST.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Cannot confirm which agency or program this names."
   }
  ],
  "CATSMI Project": [
@@ -18,6 +153,28 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:01 UTC",
    "why": "Listed covername; nature and owning agency unverified."
+  },
+  {
+   "first_why": "CATSMI Project is a listed name, but its nature and leak status are unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Listed covername; nature and owning agency unverified."
+  }
+ ],
+ "CHANGELING": [
+  {
+   "first_why": "Possibly a Shadow Brokers tool, but I'm not sure of it.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Cannot confirm CHANGELING as a leaked NSA/GCHQ tool."
   }
  ],
  "CHIMNEYPOT": [
@@ -27,6 +184,37 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "CHIMNEYPOT is a GCHQ/NSA Snowden-leaked program for monitoring/forwarding of embassy and network data."
+  },
+  {
+   "first_why": "Possibly a real leaked NSA/GCHQ codename, but no source confirms what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Cannot place CHIMNEYPOT; may be confused with ANT's CHIMNEYPOOL."
+  }
+ ],
+ "CLEAN SWEEP": [
+  {
+   "first_why": "Model memory only; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "GCHQ JTRIG tool for masquerading Facebook wall posts."
+  }
+ ],
+ "CONVEYANCE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NSA upstream collection program, listed on Wikipedia's PRISM page."
   }
  ],
  "CROSSHAIR": [
@@ -41,6 +229,30 @@
    "why": "NSA cooperative HF direction-finding network named in leaked documents."
   }
  ],
+ "Columbus": [
+  {
+   "first_why": "Columbus's role in the PRISM page is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Role on the PRISM page is unknown; cannot confirm it is a codename."
+  }
+ ],
+ "DEWDROP": [
+  {
+   "first_why": "Unverified; I can't place it.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Equation Group implant in the Shadow Brokers dumps."
+  }
+ ],
  "DORIAN": [
   {
    "first_why": "DORIAN is listed, but I can't verify what it is or its leak.",
@@ -53,6 +265,87 @@
    "why": "Manned Orbiting Laboratory security compartment, declassified; not an NSA/GCHQ program."
   }
  ],
+ "DRSN": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "DRSN is a DoD network, not a leaked program."
+  }
+ ],
+ "DRYAD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "DRYAD is a public numeral cipher system."
+  }
+ ],
+ "EARLYSHOVEL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Shadow Brokers Red Hat Sendmail exploit."
+  }
+ ],
+ "EBBISLAND": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Shadow Brokers Solaris RPC exploit."
+  }
+ ],
+ "ECHOWRECKER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Shadow Brokers Samba exploit."
+  }
+ ],
+ "ELIGIBLEBACHELOR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Shadow Brokers Fortinet exploit."
+  }
+ ],
+ "ELIGIBLECANDIDATE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Shadow Brokers Equation Group exploit."
+  }
+ ],
+ "ENVISIONCOLLISION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Shadow Brokers Equation Group tool."
+  }
+ ],
+ "ESCALATEPLOWMAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Shadow Brokers WatchGuard exploit."
+  }
+ ],
  "EWOKFRENZY": [
   {
    "outcome": "accepted",
@@ -60,6 +353,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "EWOKFRENZY is a leaked GCHQ/NSA Android and iOS app exploitation project for Angry Birds-type apps."
+  }
+ ],
+ "EXTREMEPARR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Shadow Brokers Solaris privilege-escalation tool."
   }
  ],
  "EgotisticalGoat and EgotisticalGiraffe": [
@@ -74,6 +376,117 @@
    "why": "Two codenames joined in one entry; each is a separate answer."
   }
  ],
+ "ExSp00k": [
+  {
+   "first_why": "Can't verify ExSp00k.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Unknown name; cannot verify agency or kind."
+  }
+ ],
+ "FAA702 Operations": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Descriptive term (FISA 702 operations), not a codename."
+  }
+ ],
+ "FALLOUT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NSA upstream data-processing system, listed on Wikipedia's PRISM page."
+  }
+ ],
+ "FISHBOWL": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "FISHBOWL was an openly acknowledged secure phone program."
+  }
+ ],
+ "FROSTBURG": [
+  {
+   "first_why": "FROSTBURG appears in PRISM context; role unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NSA supercomputer that was declassified, not leaked."
+  }
+ ],
+ "GAMBIT": [
+  {
+   "first_why": "Can't verify GAMBIT.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NRO reconnaissance satellite program, not NSA or GCHQ."
+  }
+ ],
+ "GESTATOR": [
+  {
+   "first_why": "Possibly a leaked GCHQ/NSA tool; not confirmed.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "GCHQ JTRIG tool for amplifying messages on video sites."
+  }
+ ],
+ "GHOSTHUNTER": [
+  {
+   "first_why": "Possibly a leaked Five Eyes program; agency not confirmed.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NSA Menwith Hill program locating targets; leaked via The Intercept."
+  }
+ ],
+ "GHOSTWOLF": [
+  {
+   "first_why": "Not confirmed.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Cannot place GHOSTWOLF in leaked documents."
+  }
+ ],
+ "GILGAMESH": [
+  {
+   "first_why": "Possibly a leaked NSA geolocation tool; not confirmed.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NSA geolocation system in Snowden documents (Intercept drone reporting)."
+  }
+ ],
  "Gold Phone": [
   {
    "first_why": "Gold Phone is a listed name, but I can't verify whether it's a codename.",
@@ -84,6 +497,40 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:01 UTC",
    "why": "Possibly a secure phone designation rather than a program codename."
+  },
+  {
+   "first_why": "Listed on electrospaces; unclear whether it is a program or a device.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "A secure telephone nickname, not a program codename."
+  }
+ ],
+ "HARVEST": [
+  {
+   "first_why": "HARVEST appears in PRISM context; role unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "IBM 7950 NSA computer that was declassified, not leaked."
+  }
+ ],
+ "HAVOK": [
+  {
+   "first_why": "Not confirmed; might be a different kind of thing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "GCHQ JTRIG real-time website cloning tool."
   }
  ],
  "HUSH PUPPY": [
@@ -95,6 +542,16 @@
    "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-18 02:01 UTC",
+   "why": "Unsourced model memory; no known leaked NSA/GCHQ program by this name."
+  },
+  {
+   "first_why": "HUSH PUPPY is not a known leaked NSA/GCHQ codename; possibly a misremembering.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
    "why": "Unsourced model memory; no known leaked NSA/GCHQ program by this name."
   }
  ],
@@ -110,6 +567,63 @@
    "why": "Combined entry of two separate codenames."
   }
  ],
+ "IC Off the record": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Chat service label, not a program codename."
+  }
+ ],
+ "INDRA": [
+  {
+   "first_why": "Can't verify INDRA.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Unknown codeword; cannot confirm agency or kind."
+  }
+ ],
+ "INTRUDER": [
+  {
+   "first_why": "Can't verify INTRUDER.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Naval ocean surveillance satellite (NRO/Navy), not an NSA or GCHQ program."
+  }
+ ],
+ "IVY BELLS": [
+  {
+   "first_why": "Cold War tapping operation; not clearly leaked documents.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Navy/NSA cable tap exposed by spying and press, not leaked documents."
+  }
+ ],
+ "JOURNEYMAN": [
+  {
+   "first_why": "JOURNEYMAN may be a leaked tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Possibly an NSA tool, but I cannot confirm it."
+  }
+ ],
  "JUMPSEAT": [
   {
    "outcome": "accepted",
@@ -117,6 +631,207 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "JUMPSEAT is an NSA/NRO SIGINT satellite program name revealed in leaked documents."
+  }
+ ],
+ "KODA": [
+  {
+   "first_why": "Can't verify KODA.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Wikipedia article is a radio station namesake; the codeword is unknown."
+  }
+ ],
+ "Killswitch": [
+  {
+   "first_why": "Killswitch's role is unclear; may be a generic term.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Generic term or film title, not an NSA codename."
+  }
+ ],
+ "LACONIC": [
+  {
+   "first_why": "Can't verify LACONIC.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Cannot confirm agency or kind."
+  }
+ ],
+ "LANYARD": [
+  {
+   "first_why": "Can't verify LANYARD.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "KH-6 NRO reconnaissance satellite, not NSA or GCHQ."
+  }
+ ],
+ "LOVEINT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "LOVEINT is a term for abuse, not a program codename."
+  }
+ ],
+ "Lustre": [
+  {
+   "first_why": "Lustre is a French-linked treaty; NSA/GCHQ participation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Codename of the France–Five Eyes SIGINT sharing agreement, revealed in the Snowden leaks."
+  }
+ ],
+ "MAGNUM": [
+  {
+   "first_why": "MAGNUM is a SIGINT satellite; likely NRO, not clearly a leaked NSA program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NRO SIGINT satellite, not an NSA or GCHQ program."
+  }
+ ],
+ "MALLARD": [
+  {
+   "first_why": "Real nickname, but unclear whether NSA/GCHQ leaked program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "A real nickname, but its agency and kind are unclear."
+  }
+ ],
+ "MARBLED GECKO": [
+  {
+   "first_why": "Not confirmed.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "GCHQ JTRIG tool for downloading full-resolution Google Earth imagery."
+  }
+ ],
+ "MERCURY": [
+  {
+   "first_why": "Too generic; unclear which program or whether it was leaked.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Generic name, likely an NRO SIGINT satellite."
+  }
+ ],
+ "MINIATURE HERO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NSA/GCHQ Snowden-era program for Skype collection."
+  }
+ ],
+ "MONKEYROCKET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NSA MONKEYROCKET, anonymous access program from the Snowden documents."
+  }
+ ],
+ "MYSTIC STAR": [
+  {
+   "first_why": "Communications program, not clearly surveillance, and not clearly leaked.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Presidential communications network, not a surveillance program."
+  }
+ ],
+ "Marjorie-Wiki": [
+  {
+   "first_why": "Likely an internal wiki name, not a surveillance program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Possibly an internal wiki rather than a program; cannot verify."
+  }
+ ],
+ "NOCON": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Dissemination marking, not a program codename."
+  }
+ ],
+ "NOPEN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NSA remote access tool leaked by the Shadow Brokers."
+  }
+ ],
+ "NYMROD": [
+  {
+   "first_why": "Possibly an NSA/GCHQ database system; leak status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NSA name-recognition database revealed in Snowden documents (Spiegel, Merkel story)."
+  }
+ ],
+ "OCTAVE": [
+  {
+   "first_why": "Ambiguous name and unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Possibly an NSA telephony database; leak origin unclear."
   }
  ],
  "ODDJOB": [
@@ -131,6 +846,39 @@
    "why": "NSA implant framework leaked in the Shadow Brokers dumps."
   }
  ],
+ "OLYMPIA": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Olympia is a CSE program, partner alone."
+  }
+ ],
+ "ONYX": [
+  {
+   "first_why": "Onyx is mainly the Swiss interception system; NSA link unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Onyx is the Swiss interception system, not an NSA/GCHQ program."
+  }
+ ],
+ "OUTBOARD": [
+  {
+   "first_why": "Real nickname, but program and leak status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Cannot identify the program or its leak source."
+  }
+ ],
  "Olympic Games": [
   {
    "first_why": "Olympic Games is the Stuxnet operation, a US program that leaked, but NSA involvement is unclear and it is not an SIGINT codename.",
@@ -140,6 +888,16 @@
    "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
+   "why": "Joint NSA/Israel Stuxnet operation codename, made public through leaks."
+  },
+  {
+   "first_why": "Olympic Games is the Stuxnet operation, a US program that leaked, but NSA involvement is unclear and it is not an SIGINT codename.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
    "why": "Joint NSA/Israel Stuxnet operation codename, made public through leaks."
   }
  ],
@@ -152,6 +910,18 @@
    "why": "Ivy Bells was a Cold War submarine tapping operation, not a leaked NSA/GCHQ codename."
   }
  ],
+ "PATHFINDER": [
+  {
+   "first_why": "Possibly an NSA analysis tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NSA text-analysis tool known from 1990s reporting; leak origin unclear."
+  }
+ ],
  "PATTERNTRACER": [
   {
    "first_why": "PATTERNTRACER is a listed name, but I can't verify its nature.",
@@ -162,6 +932,37 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:01 UTC",
    "why": "Electrospaces listing only; cannot confirm agency or leak status."
+  },
+  {
+   "first_why": "Listed on electrospaces; leak origin and agency not confirmed.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Leaked NSA analysis tool codename listed among Snowden-era codewords."
+  }
+ ],
+ "PDDGs": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Presidential directives abbreviation, not a program codename."
+  }
+ ],
+ "PITCHIMPAIR": [
+  {
+   "first_why": "Not confirmed.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Equation Group redirector list codename in the Shadow Brokers dumps."
   }
  ],
  "POPPY": [
@@ -176,6 +977,54 @@
    "why": "NRO/NRL ELINT satellite program, declassified rather than leaked."
   }
  ],
+ "Proceso": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Mexican magazine, not a codename."
+  }
+ ],
+ "QUANTUMBOT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "QUANTUM family implant in the Snowden documents."
+  }
+ ],
+ "QUANTUMDNS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "QUANTUM family DNS injection in the Snowden documents."
+  }
+ ],
+ "QUANTUMSMACKDOWN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "QUANTUM family tool in the Snowden documents."
+  }
+ ],
+ "QUASAR": [
+  {
+   "first_why": "Real nickname, but program and leak status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Cannot identify the program or its leak source."
+  }
+ ],
  "QUILL": [
   {
    "first_why": "QUILL is a listed name, but I can't verify its nature.",
@@ -188,6 +1037,99 @@
    "why": "NRO experimental radar satellite, declassified, not leaked NSA/GCHQ."
   }
  ],
+ "RAINFALL": [
+  {
+   "first_why": "Real nickname, but program and leak status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Pine Gap/Rhyolite-related codename; may be a facility name, leak status unclear."
+  }
+ ],
+ "RAMPART-I": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NSA RAMPART-I special-source access program, in the Snowden documents."
+  }
+ ],
+ "RAMPART-M": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NSA RAMPART-M special-source access program, in the Snowden documents."
+  }
+ ],
+ "RAMPART-T": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NSA RAMPART-T special-source access program, in the Snowden documents."
+  }
+ ],
+ "Roaring Creek": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Facility/station name, out of scope."
+  }
+ ],
+ "SALVAGERABBIT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NSA flash-drive exfiltration implant in the leaked ANT/TAO documents."
+  }
+ ],
+ "SENIOR SCOUT": [
+  {
+   "first_why": "Likely an airborne SIGINT program; leak status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "US Air Force airborne SIGINT system, acknowledged, not an NSA/GCHQ leak."
+  }
+ ],
+ "SENIOR SPAN": [
+  {
+   "first_why": "Likely an airborne sensor program; leak status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "U-2 satellite-relay sensor program of the Air Force, not leaked NSA."
+  }
+ ],
+ "SHAMROCK": [
+  {
+   "first_why": "Real NSA program, but exposed by Church Committee, not a leak.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Exposed by the Church Committee, not by leaked documents."
+  }
+ ],
  "SIGINT Enabling Project": [
   {
    "outcome": "left: the precision guard flagged it (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.)",
@@ -195,6 +1137,70 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "SIGINT Enabling Project is the umbrella program for BULLRUN, leaked in 2013 documents."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "A descriptive program label, not a codename; Bullrun and Edgehill are the codenames."
+  }
+ ],
+ "SKIDROWE": [
+  {
+   "first_why": "Can't confirm what SKIDROWE is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Cannot place SKIDROWE."
+  }
+ ],
+ "SLIPSTREAM": [
+  {
+   "first_why": "Can't tie SLIPSTREAM to a specific leaked NSA/GCHQ program.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "GCHQ JTRIG tool for inflating page views."
+  }
+ ],
+ "SNICK": [
+  {
+   "first_why": "Appears in leaked documents, but nature of the system is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Codename for a GCHQ station in Oman: a facility name."
+  }
+ ],
+ "SOCIAL ANTHROPOID": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Leaked Snowden-era NSA/GCHQ program codename."
+  }
+ ],
+ "SPEARGUN": [
+  {
+   "first_why": "Cable-tapping program run by GCSB; NSA involvement unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "GCSB cable program; extent of NSA participation unclear."
   }
  ],
  "SPINALTAP": [
@@ -207,6 +1213,94 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:01 UTC",
    "why": "Electrospaces listing only; cannot confirm agency or leak status."
+  },
+  {
+   "first_why": "Listed on electrospaces but I can't confirm it is a leaked program.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "NSA tool combining TAO active-op data with passive SIGINT; Snowden documents."
+  }
+ ],
+ "SPRING BISHOP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Leaked Snowden-era NSA program for finding targets' private photos."
+  }
+ ],
+ "STOICSURGEON": [
+  {
+   "first_why": "Can't verify what STOICSURGEON is or who ran it.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Equation Group rootkit in the Shadow Brokers dumps."
+  }
+ ],
+ "STONEGHOST": [
+  {
+   "first_why": "Intelligence-sharing network; unclear if it counts as a surveillance program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "DIA intelligence-sharing network, not an NSA/GCHQ program."
+  }
+ ],
+ "SWAMP DONKEY": [
+  {
+   "first_why": "Can't verify SWAMP DONKEY.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "GCHQ JTRIG tool that locates and encrypts files on targets."
+  }
+ ],
+ "SYNAPSE": [
+  {
+   "first_why": "Real nickname, but program and leak status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Possibly a data-model name from a Snowden slide; unclear whether it is a program."
+  }
+ ],
+ "Slate": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Generic word from a PRISM page list, not a codename."
+  }
+ ],
+ "Social Rebranding": [
+  {
+   "first_why": "Probably a service label; origin unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Unknown label from the electrospaces list; possibly a JTRIG tool, cannot confirm."
   }
  ],
  "TICKETWINDOW": [
@@ -231,6 +1325,40 @@
    "verdict": "unsure",
    "when": "2026-12-18 02:01 UTC",
    "why": "Possibly a commercial multibeam antenna name, not a program codename."
+  },
+  {
+   "first_why": "Listed on electrospaces; the leak and agency are unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Multibeam satellite antenna; may be a commercial product name, not codename."
+  }
+ ],
+ "TRANSIENT THURIBLE": [
+  {
+   "first_why": "Can't verify TRANSIENT THURIBLE's origin or agency.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "GCHQ project named in Snowden documents."
+  }
+ ],
+ "TROJAN SPIRIT": [
+  {
+   "first_why": "Army communications system; unclear if it fits scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Army satellite communications system, not an NSA/GCHQ surveillance program."
   }
  ],
  "TRUMPET": [
@@ -245,6 +1373,30 @@
    "why": "NRO SIGINT satellite, not an NSA/GCHQ program from leaked documents."
   }
  ],
+ "Treaty Transfer": [
+  {
+   "first_why": "Probably a service label; origin unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Unknown label from the electrospaces list; agency and kind unclear."
+  }
+ ],
+ "UNDERPASS": [
+  {
+   "first_why": "Can't verify UNDERPASS.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "GCHQ JTRIG tool for changing online poll outcomes."
+  }
+ ],
  "Unified Targeting Tool": [
   {
    "first_why": "Unified Targeting Tool is a leaked NSA tool, but a descriptive name rather than a codename.",
@@ -255,6 +1407,49 @@
    "verdict": "accept",
    "when": "2026-12-18 02:01 UTC",
    "why": "Named NSA targeting tool revealed by Snowden leaks."
+  },
+  {
+   "first_why": "Unified Targeting Tool is a leaked NSA tool, but a descriptive name rather than a codename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Named NSA targeting tool revealed by Snowden leaks."
+  }
+ ],
+ "VICTORYDANCE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "Leaked NSA/CIA Wi-Fi mapping program for Yemen; NSA took part."
+  }
+ ],
+ "VORTEX": [
+  {
+   "first_why": "SIGINT satellite name; NSA participation and leak unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "SIGINT satellite revealed in press reporting, not an NSA/GCHQ document leak."
+  }
+ ],
+ "WARPATH": [
+  {
+   "first_why": "Can't confirm WARPATH or its owner.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 21:45 UTC",
+   "why": "GCHQ JTRIG mass SMS delivery tool."
   }
  ],
  "XCONCORD": [

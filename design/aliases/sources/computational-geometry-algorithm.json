@@ -883,6 +883,18 @@
    "title": "Visvalingam–Whyatt algorithm",
    "wikidata": []
   },
+  "Warnock algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "lead": "The <b>Warnock algorithm</b> is a hidden-surface algorithm invented by John Warnock that is typically used in the field of computer graphics. \nIt solves the problem of rendering a complicated image by recursive subdivision of a scene until areas are obtained that are trivial to compute. In other words, if the scene is simple enough to compute efficiently then it is rendered; otherwise it is divided into smaller parts which are likewise tested for simplicity.",
+   "missing": false,
+   "qid": "Q2549576",
+   "redirects": {
+    "Area subdivision algorithm": []
+   },
+   "title": "Warnock algorithm",
+   "wikidata": []
+  },
   "Weiler–Atherton clipping algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -902,6 +914,20 @@
   }
  },
  "names": {
+  "Area subdivision algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Warnock algorithm"
+  },
+  "BPA": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "BPA"
+  },
   "Badouel ray-triangle intersection algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -922,6 +948,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "CPD": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "CPD"
   },
   "Catmull–Clark": {
    "disambiguation": false,
@@ -958,6 +991,13 @@
    "redirect": true,
    "to": "Delaunay tessellation field estimator"
   },
+  "Delaunay mesh refinement": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Delone tessellation field estimator": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -965,9 +1005,30 @@
    "redirect": false,
    "to": null
   },
+  "FMM": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "FMM"
+  },
+  "GICP": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "GJPT triangulation": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Garland–Heckbert simplification": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1014,9 +1075,23 @@
    "redirect": false,
    "to": null
   },
+  "MSW algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Martínez–Rueda–Feito": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Mitchell–Mount–Papadimitriou algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1027,6 +1102,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "NDT": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "NDT"
   },
   "Optimal bitonic tour": {
    "disambiguation": false,
@@ -1044,6 +1126,13 @@
    ],
    "redirect": true,
    "to": "Pia"
+  },
+  "Poisson reconstruction": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "QEM": {
    "disambiguation": false,
@@ -1099,6 +1188,13 @@
    "redirect": false,
    "to": "SAT"
   },
+  "Screened Poisson reconstruction": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Seidel's algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-19",
@@ -1148,6 +1244,13 @@
    "redirect": true,
    "to": "Chan's algorithm"
   },
+  "Umeyama alignment": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Voronoi iteration": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1172,6 +1275,13 @@
   "iterative end-point fit algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "lambda-mu smoothing": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

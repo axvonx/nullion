@@ -25,3 +25,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - MemPGO (suggested: heisenbug) — MemPGO is a profile-guided workflow, not a named transformation.
 - Sandbox Vectorizer | The Sandbox Vectorizer (suggested: race) — Names a pass/tool in LLVM, not a textbook transformation.
 - rel-lookup-table-converter (suggested: heisenbug) — LLVM pass/file name; not a textbook transformation name.
+
+## 2026-12-23
+
+- Layout assignment (suggested: heisenbug) — XLA's mandatory layout-choosing stage, a codegen mechanism rather than a named optimization
+- Matrix transposition of arrays (suggested: race) — Descriptive phrase, not a typeable transformation name

@@ -4,7 +4,7 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 
 ## Off-by-one
 - Paxos | Paxos algorithm | The Part-Time Parliament | Basic Paxos | Paxos distributed consensus algorithm (auto)
-- Raft | Raft consensus | Raft algorithm (auto)
+- Raft | Raft consensus | Raft algorithm | KRaft (auto)
 
 ## Works on my machine
 
@@ -20,6 +20,7 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 ## Memory leak
 - Hashgraph | Hashgraph consensus | Swirlds Hashgraph (auto)
 - Ben-Or Randomized Consensus | Ben-Or et al (auto)
+- ABCAST (auto)
 
 ## Race condition
 - MinBFT (auto)
@@ -29,16 +30,28 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - ByzCoin | Kogias et al (auto)
 - GHOST | Sompolinsky and Zohar | Greedy Heaviest Observed Subtree (auto)
 - Canetti-Rabin (auto)
-- Casper CBC (auto)
+- Casper CBC | CBC Casper | Correct-by-Construction Casper (auto)
 - Exponential Information Gathering (auto)
 - GHOSTDAG (auto)
 - Lachesis (auto)
 - PHANTOM (auto)
-- QBFT (auto)
+- QBFT | Quorum Byzantine Fault Tolerance (auto)
 - Rabin's randomized consensus (auto)
 - SPECTRE (auto)
 - TowerBFT (auto)
 - WPaxos | Wide-area Paxos (auto)
+- EIG (auto)
+- Accord (auto)
+- Alpenglow (auto)
+- BABE | Blind Assignment for Blockchain Extension (auto)
+- Clique | Clique PoA (auto)
+- FaB Paxos | Fast Byzantine Paxos (auto)
+- GRANDPA | GHOST-based Recursive Ancestor Deriving Prefix Agreement (auto)
+- Rabin's randomized Byzantine agreement | Rabin's algorithm (auto)
+- S-Paxos (auto)
+- Shoal (auto)
+- Totem (auto)
+- Narwhal and Tusk | Narwhal&Tusk (auto)
 
 ## Heisenbug
 - M2Paxos (auto)
@@ -129,6 +142,26 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - Tempo (auto)
 - Thunderella (auto)
 - Turpin-Coan (auto)
+- Bracha's randomized consensus (auto)
+- CRaft (auto)
+- Cachin-Kursawe-Shoup (auto)
+- Damysus (auto)
+- Dumbo-NG (auto)
+- Fast-HotStuff (auto)
+- FruitChains (auto)
+- HotStuff-2 (auto)
+- HovercRaft (auto)
+- Mahi-Mahi (auto)
+- MonadBFT (auto)
+- Mostefaoui-Moumen-Raynal (auto)
+- PaLa (auto)
+- Prime (auto)
+- Prism (auto)
+- Sailfish (auto)
+- Shoal++ (auto)
+- Speeding Dumbo (auto)
+- Trans/Total (auto)
+- VABA | Validated Asynchronous Byzantine Agreement (auto)
 
 ## Bit Flip
 - Synod | Synod protocol | Lamport Synod
@@ -136,4 +169,3 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - Atlas (suggested: leak)
-- EIG (suggested: race)

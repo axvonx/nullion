@@ -68,3 +68,19 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - Floyd–Evans production language (suggested: heisenbug) — A notation for writing parsers, not a parsing algorithm
+
+## 2026-12-22
+
+- Beam search parsing (suggested: leak) — Beam search is a pruning strategy applied to parsers, not one parsing algorithm.
+- CCG parsing (suggested: race) — Parsing for a grammar formalism; no single algorithm named.
+- Deep biaffine parsing (suggested: race) — Neural scoring model (Dozat–Manning), not a parsing algorithm.
+- GLL combinators (suggested: heisenbug) — Names a parser-combinator library implementing GLL, a tool not an algorithm.
+- Inside-outside algorithm (suggested: race) — Inside-outside is a probabilistic parameter estimation algorithm, not a parser.
+- K-best parsing (suggested: race) — K-best extraction ranks trees from a forest, not a parsing algorithm.
+- LCFRS parsing (suggested: heisenbug) — Parsing for a grammar formalism, not one named algorithm.
+- MCFG parsing (suggested: heisenbug) — Parsing for a grammar formalism, not one named algorithm.
+- PMCFG parsing (suggested: heisenbug) — Parsing for a grammar formalism, not one named algorithm.
+- Range concatenation grammar parsing (suggested: heisenbug) — Parsing for a grammar formalism, not one named algorithm.
+- TAG parsing (suggested: race) — Parsing for a grammar formalism; generic name, not one algorithm.
+- coarse-to-fine parsing (suggested: race) — Pruning strategy family, not one named parsing algorithm.
+- link (suggested: heisenbug) — Scraped link text, not an algorithm.

@@ -1,4 +1,13 @@
 {
+ "AIDE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "AIDE is a real Android IDE app for on-device development."
+  }
+ ],
  "Ada Programming Support Environment": [
   {
    "outcome": "accepted",
@@ -29,6 +38,15 @@
    "why": "Script editor bundling editing, running and debugging AppleScript on macOS; named IDE-like."
   }
  ],
+ "Clarion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Clarion is a 4GL IDE and language by SoftVelocity."
+  }
+ ],
  "CodePen": [
   {
    "first_why": "Browser-based code playground; arguably a cloud IDE, borderline.",
@@ -39,6 +57,24 @@
    "verdict": "accept",
    "when": "2026-12-18 02:13 UTC",
    "why": "Browser-based coding environment; Wikipedia categorizes it as an online IDE."
+  }
+ ],
+ "Codenvy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Codenvy was a cloud IDE, basis of Eclipse Che."
+  }
+ ],
+ "CrossWorks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Rowley CrossWorks is an embedded IDE, also CrossStudio."
   }
  ],
  "Eclipse JDT": [
@@ -71,6 +107,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:13 UTC",
    "why": "Eclipse-based modelling IDE for the GAML language; a pedagogic IDE."
+  }
+ ],
+ "Glitch": [
+  {
+   "first_why": "Glitch is a browser-based coding platform; IDE status borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Glitch.com was a browser-based coding workspace, like Cloud9 or Replit."
   }
  ],
  "Google Cloud Shell": [
@@ -121,6 +169,81 @@
    "why": "C dialect and compiler for robot boards, not a named IDE."
   }
  ],
+ "JetBrains Fleet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "JetBrains Fleet is a JetBrains IDE/editor."
+  }
+ ],
+ "KTurtle": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "KTurtle is an educational Logo interpreter, not a full IDE."
+  }
+ ],
+ "Kiro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Kiro is Amazon's agentic IDE based on Code OSS."
+  }
+ ],
+ "Koding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Koding was a browser-based cloud IDE."
+  }
+ ],
+ "Lapce": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Lapce is an open-source code editor/IDE written in Rust."
+  }
+ ],
+ "MCUXpresso IDE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "MCUXpresso IDE is NXP's Eclipse-based embedded IDE."
+  }
+ ],
+ "Momentics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "QNX Momentics is the QNX Eclipse-based IDE."
+  }
+ ],
+ "Mu": [
+  {
+   "first_why": "Mu is a beginner Python editor; IDE status borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Mu Editor is a beginner Python IDE with run, debug and REPL."
+  }
+ ],
  "Oracle Enterprise Pack for Eclipse": [
   {
    "outcome": "accepted",
@@ -142,6 +265,24 @@
    "why": "Educational pseudocode IDE with editor, step execution and flowcharts."
   }
  ],
+ "PSoC Creator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "PSoC Creator is Cypress's IDE for PSoC devices."
+  }
+ ],
+ "PearAI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "PearAI is an AI code editor, VS Code fork."
+  }
+ ],
  "Positron": [
   {
    "outcome": "accepted",
@@ -158,6 +299,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:13 UTC",
    "why": "Named online IDE and hosting; browser-based workspace."
+  }
+ ],
+ "Quartus Prime": [
+  {
+   "first_why": "Quartus Prime is an FPGA design suite; IDE status borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Intel FPGA vendor toolchain shell: HDL editing, compile, simulate, program."
   }
  ],
  "Revolution": [
@@ -229,6 +382,24 @@
    "why": "Visual programming environment for children; categorized as a pedagogic IDE."
   }
  ],
+ "Simplicity Studio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Simplicity Studio is Silicon Labs' Eclipse-based IDE."
+  }
+ ],
+ "Smalltalk/V": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Smalltalk/V is a historical Smalltalk development environment."
+  }
+ ],
  "Smile": [
   {
    "first_why": "Mac scripting environment; ambiguous name, borderline IDE.",
@@ -265,6 +436,27 @@
    "why": "Visual programming environment for children, like Scratch."
   }
  ],
+ "Studio 5000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Studio 5000 is Rockwell's PLC programming environment/IDE."
+  }
+ ],
+ "TIA Portal": [
+  {
+   "first_why": "TIA Portal is Siemens' engineering framework; IDE status borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Siemens PLC engineering IDE with editing, compiling and online debugging."
+  }
+ ],
  "TeXShop": [
   {
    "first_why": "LaTeX editor environment for Mac; closer to editor, borderline.",
@@ -286,6 +478,33 @@
    "why": "Think Pascal was a Symantec Mac Pascal IDE, a historical product like Think C."
   }
  ],
+ "Tizen Studio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Tizen Studio is Samsung's official Tizen IDE."
+  }
+ ],
+ "Trae": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Trae is ByteDance's AI IDE."
+  }
+ ],
+ "Turbo Basic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Borland Turbo Basic was an integrated BASIC IDE like Turbo Pascal."
+  }
+ ],
  "Turtlestitch": [
   {
    "first_why": "Web-based pedagogic block IDE for embroidery; borderline.",
@@ -296,6 +515,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:13 UTC",
    "why": "Snap!-based browser programming environment; a pedagogic IDE."
+  }
+ ],
+ "TwinCAT": [
+  {
+   "first_why": "TwinCAT is a PLC runtime and Visual Studio-based development environment.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Beckhoff TwinCAT XAE is a PLC programming IDE built on Visual Studio."
   }
  ],
  "URBI": [
@@ -310,6 +541,28 @@
    "why": "Robotics middleware platform and scripting language, not an IDE."
   }
  ],
+ "Visual C++ 6.0": [
+  {
+   "first_why": "Version of Visual C++ product; scope on versions unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Visual C++",
+   "outcome": "aliased to Microsoft Visual C++",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "A specific version of the Microsoft Visual C++ IDE."
+  }
+ ],
+ "Visual FoxPro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Visual FoxPro is in Wikipedia's Integrated development environments category."
+  }
+ ],
  "Visual Objects": [
   {
    "outcome": "accepted",
@@ -317,6 +570,81 @@
    "verdict": "accept",
    "when": "2026-12-18 02:13 UTC",
    "why": "Named Windows IDE and language by GrafX/Computer Associates."
+  }
+ ],
+ "VisualAge Smalltalk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "VisualAge Smalltalk is IBM's Smalltalk IDE."
+  }
+ ],
+ "Vivado": [
+  {
+   "first_why": "Vivado is an FPGA design suite; IDE status borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Xilinx calls it the Vivado IDE; vendor FPGA toolchain environment."
+  }
+ ],
+ "Void": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Void is an open-source AI code editor, Cursor alternative."
+  }
+ ],
+ "WeChat DevTools": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "WeChat DevTools is the IDE for WeChat mini programs."
+  }
+ ],
+ "WebSphere Studio Application Developer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "WebSphere Studio Application Developer is IBM's Eclipse-based IDE."
+  }
+ ],
+ "WinDev": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "WinDev is PC SOFT's IDE."
+  }
+ ],
+ "Wind River Workbench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Wind River Workbench is the Eclipse-based VxWorks IDE."
+  }
+ ],
+ "Windsurf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "Windsurf is Codeium's AI IDE."
   }
  ],
  "Xilinx ISE": [
@@ -335,6 +663,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:13 UTC",
    "why": "Sun's browser-based development environment for mashups; cloud IDE."
+  }
+ ],
+ "e² studio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:44 UTC",
+   "why": "e² studio is Renesas's Eclipse-based embedded IDE."
   }
  ]
 }

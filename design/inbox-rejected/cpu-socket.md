@@ -29,3 +29,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - mP6 (suggested: heisenbug) — Rise mP6 is a CPU model that used Socket 7.
 - Mobile Module Connector (suggested: heisenbug) — Board-to-board module connector, like the cartridge slots the scope excludes.
 - Slot B (suggested: heisenbug) — Edge-connector slot, like Slot 1, Slot A and Slot 2, which the scope excludes.
+
+## 2026-12-23
+
+- Slot (suggested: npe) — Generic slot term; Slot 1 and Slot 2 are out of scope.
+- rPGA (suggested: race) — Package-type name, not a socket.

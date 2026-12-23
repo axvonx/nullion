@@ -38,3 +38,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Interactive C (suggested: heisenbug) — C dialect and compiler for robot boards, not a named IDE.
 - Rodin Platform | Rodin tool (suggested: heisenbug) — Event-B formal modelling and proof tool, not a programming IDE.
 - TeXShop (suggested: heisenbug) — TeX editor for documents, not a programming IDE.
+
+## 2026-12-23
+
+- KTurtle (suggested: heisenbug) — KTurtle is an educational Logo interpreter, not a full IDE.

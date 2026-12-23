@@ -15,6 +15,7 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - Sam Altman (auto)
 - Emily Gorcenski | Gorcenski (auto)
 - Christopher Wylie | Chris Wylie (auto)
+- Chris Hughes (auto)
 
 ## Race condition
 - Sophie Wilson | Roger Wilson | Wilson (auto)
@@ -28,6 +29,33 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - David Bohnett (auto)
 - Martine Rothblatt (auto)
 - Naomi Ceder (auto)
+- Arlan Hamilton (auto)
+- Christine Lemmer-Webber (auto)
+- Christine Love (auto)
+- Jennell Jaquays (auto)
+- Joel Simkhai (auto)
+- Justine Tunney (auto)
+- Keith Rabois (auto)
+- Merritt Kopas (auto)
+- Os Keyes (auto)
+- Robert Yang (auto)
+- Vivienne Ming (auto)
+- danah boyd (auto)
+- Aubrey Edwards (auto)
+- Christopher Strachey (auto)
+- Emilia Schatz (auto)
+- Emma Kinema (auto)
+- Gabby DaRienzo (auto)
+- Gareth Damian Martin (auto)
+- Gordon Bellamy (auto)
+- Jacques Servin (auto)
+- Jeb Havens (auto)
+- Jessica Mak (auto)
+- Juno Morrow (auto)
+- Matt Conn (auto)
+- Mattie Brice (auto)
+- Nicky Case (auto)
+- Veda Hlubinka Cook (auto)
 
 ## Heisenbug
 - Luca Trevisan (auto)
@@ -45,10 +73,18 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - Coraline Ada Ehmke | Coraline Ehmke | Ehmke (auto)
 - Ellen Ullman (auto)
 - Megan Smith (auto)
+- Alex Hanna (auto)
+- Danielle Foré (auto)
+- Eric Allman (auto)
+- Jamie Faye Fenton (auto)
+- Jon Hall (auto)
+- Kate Craig-Wood (auto)
+- Kristin Paget (auto)
+- Leah Rowe (auto)
+- Peter Landin (auto)
+- Ric Weiland (auto)
+- Sandy Stone (auto)
 
 ## Bit Flip
 - Rebecca Heineman
   note: Rebecca Heineman won the 1980 Atari National Space Invaders Championship, widely cited as the first national video game tournament, and went on to co-found Interplay.
-
-## Inbox
-- Chris Hughes (suggested: leak)

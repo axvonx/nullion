@@ -1,4 +1,46 @@
 {
+ "2-inch floppy disk": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Floppy_disk_variants",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_floppy_disk_formats",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called LT-1, Zenith minifloppy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "3-inch floppy disk": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Floppy_disk_variants",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3-inch floppy, CF2, Compact Floppy, Compact Floppy Disc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Amdisk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 3-inch Amdisk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Amstrad 3-inch disk": [
   {
    "source": "model memory",
@@ -19,6 +61,18 @@
    "text": "BD-RE XL",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_optical_discs",
+   "text": "BD-R & BD-RE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_optical_discs",
+   "text": "Blu-ray 3D",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Blue Book": [
@@ -35,6 +89,14 @@
    "text": "Compact disc format",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "CDV": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_optical_discs",
+   "text": "CDV",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CDVU+": [
@@ -75,6 +137,20 @@
    "when": "2026-12-07"
   }
  ],
+ "China Video Disc": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Enhanced_Versatile_Disc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CVD, Chaoji Video CD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Clik!": [
   {
    "source": "https://en.wikipedia.org/wiki/Floppy_disk_variants",
@@ -89,6 +165,28 @@
    "text": "Data format used for audio compact discs",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Compact Floppy": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Floppy_disk_variants",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 3-inch floppy, CF2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DDS (Digital Data Storage)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Disk_pack",
+   "text": "Digital Data Storage",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DEC RX01": [
@@ -113,6 +211,14 @@
    "text": "DEC RX50",
    "via": "authority-finds.py (removable-storage.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "DVD card": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Disk_pack",
+   "text": "DVD card",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DVD+R DS": [
@@ -147,6 +253,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Digital Multilayer Disk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DMD, Digital Multilayer Disc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Disk pack": [
   {
    "source": "https://en.wikipedia.org/wiki/Floppy_disk_variants",
@@ -179,12 +293,60 @@
    "when": "2026-12-06"
   }
  ],
+ "Famicom Disk System disk card": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Disk Card, FDS disk, Famicom disk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fluorescent Multilayer Disc": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Optical_disc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FMD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_optical_discs",
+   "text": "Fluorescent Multilayer Disc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GIGAMO": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "GameCube game disc": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Nintendo_optical_discs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GameCube Optical Disc, GameCube disc, Nintendo GameCube Game Disc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_optical_discs",
+   "text": "GameCube Game Disc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HD DVD-R": [
@@ -219,6 +381,14 @@
    "when": "2026-12-07"
   }
  ],
+ "High-Definition Versatile Multilayer Disc": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_optical_discs",
+   "text": "High-Definition Versatile Multilayer Disc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Holographic Versatile Card": [
   {
    "source": "https://en.wikipedia.org/wiki/Holographic_Versatile_Card",
@@ -233,6 +403,106 @@
    "text": "Optical disc whose functionality varies depending on the device it is used on",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "IBM 1316 disk pack": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Disk_pack",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_IBM_magnetic_disk_drives",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 1316 disk pack, IBM 1316 Disk Pack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM 2310 disk cartridge": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Disk_pack",
+   "text": "IBM 2310",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM 2311 disk pack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Disk_pack",
+   "text": "IBM 2311",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM 2314 disk pack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Disk_pack",
+   "text": "IBM 2314s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM 2315 cartridge": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Disk_pack",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_IBM_magnetic_disk_drives",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 2315 disk cartridge, IBM 2315 Disk Cartridge",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM 2316 disk pack": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_IBM_magnetic_disk_drives",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 2316 disk pack, IBM 2316 Disk Pack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM 3336 disk pack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3336 disk pack, IBM 3336 Disk Pack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM 3348 data module": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_IBM_magnetic_disk_drives",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3348 Data Module, IBM 3348",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IBM 33FD": [
@@ -259,6 +529,34 @@
    "when": "2026-12-07"
   }
  ],
+ "IBM 5440": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_IBM_magnetic_disk_drives",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 5440 disk cartridge, IBM 5440 Disk Cartridge",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM DemiDiskette": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Floppy_disk_variants",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 4-inch floppy, Demi Diskette, DemiDiskette",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IVDR": [
   {
    "source": "https://en.wikipedia.org/wiki/IVDR",
@@ -273,6 +571,46 @@
    "under": "memory.json (?)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Iomega Peerless": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Peerless",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LD-ROM": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/GD-ROM",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/LaserActive",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Nintendo_optical_discs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LD-ROM², LaserDisc ROM, Mega LD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_optical_discs",
+   "text": "LD-ROM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LV-ROM": [
@@ -323,6 +661,38 @@
    "when": "2026-12-21"
   }
  ],
+ "Mini Blu-ray Disc": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Blu-ray",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/DVD_recordable",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/HD_DVD",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mini BD, Mini Blu-ray",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_optical_discs",
+   "text": "Mini Blu-ray Disc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Mixed-mode CD": [
   {
    "source": "https://en.wikipedia.org/wiki/Mixed-mode_CD",
@@ -363,6 +733,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Personal Video Disc": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_optical_discs",
+   "text": "Personal Video Disc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PlayStation CD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PS1 disc, black disc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ProData": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Optical_storage_media",
@@ -385,6 +771,22 @@
    "text": "Cartridge-based hard disk drive format",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "RL02K": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DEC RL02K, RL02 cartridge, RL02 disk pack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Removable disk pack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Disk_pack",
+   "text": "Removable disk packs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SD Blu-ray": [
@@ -417,6 +819,30 @@
    "when": "2026-12-07"
   }
  ],
+ "SyQuest": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SyQuest, SyQuest 44MB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SyQuest EZFlyer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called EZ Flyer, EZFlyer, EZFlyer 230",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SyQuest SQ400": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SQ400, SyQuest 44 MB cartridge",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Television Electronic Disc": [
   {
    "source": "https://en.wikipedia.org/wiki/Television_Electronic_Disc",
@@ -439,6 +865,14 @@
    "text": "UDO",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VHD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Video High Density",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "VMD": [
@@ -479,6 +913,50 @@
    "text": "WORM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Wii U optical disc": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Nintendo_optical_discs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Wii U Game Disc, Wii U disc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wii optical disc": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Nintendo_optical_discs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Wii Game Disc, Wii disc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "XGD3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called XGD, Xbox Game Disc 3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zip": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Zip 100",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

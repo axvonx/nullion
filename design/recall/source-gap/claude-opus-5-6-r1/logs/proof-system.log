@@ -1,0 +1,23 @@
+--- opus call, 33s, exit 0, prompt 9920 chars, stdout 9074 chars
+": "Naproche", "aliases": ["Isabelle/Naproche"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Proof_assistant", "path": "", "why": "comparison table of systems"},
+{"kind": "url", "ref": "https://www.cs.ru.nl/~freek/100/", "path": "", "why": "names systems with formalized theorems"}
+]},
+{"kind": "Named axiomatic systems for specific logics and arithmetic", "why": "They are named by letter codes or authors and filed under modal, non-classical or arithmetic topics instead of proof theory.", "answers": [
+{"name": "S4", "aliases": ["modal logic S4", "Lewis S4"]},
+{"name": "S5", "aliases": ["modal logic S5", "Lewis S5"]},
+{"name": "System K", "aliases": ["modal system K", "K"]},
+{"name": "Gödel-Löb logic", "aliases": ["GL", "provability logic GL"]},
+{"name": "Lambek calculus", "aliases": ["syntactic calculus"]},
+{"name": "Heyting arithmetic", "aliases": ["HA"]},
+{"name": "Primitive recursive arithmetic", "aliases": ["PRA", "Skolem arithmetic"]},
+{"name": "Robinson arithmetic", "aliases": ["Robinson's Q", "system Q"]},
+{"name": "Second-order arithmetic", "aliases": ["Z2"]}
+], "sources": [
+{"kind": "wiki", "ref": "Category:Systems of formal logic", "path": "", "why": "named formal logics"},
+{"kind": "wiki", "ref": "Category:Formal theories of arithmetic", "path": "", "why": "named arithmetic systems"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_axiomatic_systems_in_logic", "path": "", "why": "enumerates Hilbert-style axiomatizations"}
+]}
+]}
+stderr: usage: 7044 in, 4667 out

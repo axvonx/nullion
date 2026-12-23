@@ -65,6 +65,78 @@
    "why": "Shcounterenw is a real ratified hypervisor extension."
   }
  ],
+ "Shgatpa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real hypervisor extension, listed in RVA profiles."
+  }
+ ],
+ "Shtvala": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real Sh extension for htval behavior."
+  }
+ ],
+ "Shvstvala": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real Sh extension for vstval behavior."
+  }
+ ],
+ "Shvstvecd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real Sh extension for vstvec mode."
+  }
+ ],
+ "Sm1p11": [
+  {
+   "first_why": "Privileged version marker; unclear whether it counts as an extension.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Profiles spec defines Sm1p11 as an extension naming privileged version 1.11."
+  }
+ ],
+ "Sm1p12": [
+  {
+   "first_why": "Privileged version marker; unclear whether it counts as an extension.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Profiles spec defines Sm1p12 as an extension naming privileged version 1.12."
+  }
+ ],
+ "Sm1p13": [
+  {
+   "first_why": "Privileged version marker; unclear whether it counts as an extension.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Sm1p13 is a named extension, mandatory in the RVA23 profile."
+  }
+ ],
  "Smaia": [
   {
    "outcome": "accepted",
@@ -72,6 +144,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:51 UTC",
    "why": "Smaia is the ratified advanced interrupt architecture extension."
+  }
+ ],
+ "Smcdeleg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Ratified counter delegation extension."
   }
  ],
  "Smcntrpmf": [
@@ -110,6 +191,15 @@
    "why": "Smdbltrp is the ratified double trap extension."
   }
  ],
+ "Smmpm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real machine-level pointer masking extension."
+  }
+ ],
  "Smnpm": [
   {
    "outcome": "accepted",
@@ -128,6 +218,51 @@
    "why": "Smrnmi is the ratified resumable NMI extension."
   }
  ],
+ "Ss1p11": [
+  {
+   "first_why": "Privileged version marker; unclear whether it counts as an extension.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Profiles spec defines Ss1p11 as a supervisor-version extension."
+  }
+ ],
+ "Ss1p12": [
+  {
+   "first_why": "Privileged version marker; unclear whether it counts as an extension.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Profiles spec defines Ss1p12 as a supervisor-version extension."
+  }
+ ],
+ "Ss1p13": [
+  {
+   "first_why": "Privileged version marker; unclear whether it counts as an extension.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Ss1p13 is a named extension in the RVA23 profile."
+  }
+ ],
+ "Ssccfg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real counter configuration extension."
+  }
+ ],
  "Ssccptr": [
   {
    "outcome": "accepted",
@@ -135,6 +270,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:51 UTC",
    "why": "Ssccptr is a ratified supervisor extension."
+  }
+ ],
+ "Sscounterenw": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real extension for writable scounteren bits."
   }
  ],
  "Sscsrind": [
@@ -182,6 +326,27 @@
    "why": "Sspm is a defined pointer masking extension."
   }
  ],
+ "Ssqosid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real QoS identifiers extension."
+  }
+ ],
+ "Ssstrict": [
+  {
+   "first_why": "Profile-defined name; membership under scope uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Ssstrict is a named S-extension defined in the RVA23 profile."
+  }
+ ],
  "Sstateen": [
   {
    "outcome": "rejected",
@@ -216,6 +381,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:51 UTC",
    "why": "Ssu64xl is a ratified supervisor extension."
+  }
+ ],
+ "Supm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real user-mode pointer masking extension."
   }
  ],
  "Sv32": [
@@ -254,6 +428,24 @@
    "why": "Svadu is a ratified extension."
   }
  ],
+ "Svbare": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real Sv extension permitting Bare mode."
+  }
+ ],
+ "Svrsw60t59b": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real Sv extension reserving PTE software bits."
+  }
+ ],
  "Svukte": [
   {
    "outcome": "accepted",
@@ -284,6 +476,33 @@
    "why": "T transactional memory named in the ISA manual's extension list"
   }
  ],
+ "Za128rs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real reservation set size extension."
+  }
+ ],
+ "Za64rs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real reservation set size extension."
+  }
+ ],
+ "Zalasr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real load-acquire/store-release extension."
+  }
+ ],
  "Zalrsc": [
   {
    "outcome": "accepted",
@@ -291,6 +510,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:51 UTC",
    "why": "Zalrsc is a ratified LR/SC-only atomics extension."
+  }
+ ],
+ "Zam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real misaligned atomics extension in the ISA manual."
+  }
+ ],
+ "Zama16b": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real 16-byte misaligned atomicity granule extension."
+  }
+ ],
+ "Zclsd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real compressed load/store pair extension."
   }
  ],
  "Zcmop": [
@@ -302,6 +548,90 @@
    "why": "Zcmop is a ratified extension and is listed in the scope examples."
   }
  ],
+ "Zfbfmin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real scalar BF16 conversion extension."
+  }
+ ],
+ "Zibi": [
+  {
+   "first_why": "Branch-with-immediate extension; ratification status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real RISC-V International Z-extension for branch with immediate; not vendor."
+  }
+ ],
+ "Zic64b": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real 64-byte cache block extension."
+  }
+ ],
+ "Ziccamoa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real main-memory atomics extension."
+  }
+ ],
+ "Ziccamoc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real atomic compare-and-swap cacheability extension."
+  }
+ ],
+ "Ziccif": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real instruction fetch coherence extension."
+  }
+ ],
+ "Zicclsm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real misaligned load/store extension."
+  }
+ ],
+ "Ziccrse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real LR/SC forward progress extension."
+  }
+ ],
+ "Zilsd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real load/store pair integer extension."
+  }
+ ],
  "Zve64d": [
   {
    "outcome": "accepted",
@@ -309,6 +639,108 @@
    "verdict": "accept",
    "when": "2026-12-22 05:51 UTC",
    "why": "Zve64d is a ratified vector extension."
+  }
+ ],
+ "Zvfbfa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real additional vector BF16 extension."
+  }
+ ],
+ "Zvfbfmin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real vector BF16 conversion extension."
+  }
+ ],
+ "Zvfbfwma": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real vector BF16 widening multiply-accumulate extension."
+  }
+ ],
+ "Zvfofp8min": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real vector OFP8 conversion extension."
+  }
+ ],
+ "Zvl16384b": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real minimum vector length extension."
+  }
+ ],
+ "Zvl2048b": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real minimum vector length extension."
+  }
+ ],
+ "Zvl32768b": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Zvl32768b is a real minimum vector length extension in the V spec."
+  }
+ ],
+ "Zvl4096b": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Zvl4096b is a real minimum vector length extension in the V spec."
+  }
+ ],
+ "Zvl65536b": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Zvl65536b is a real minimum vector length extension in the V spec."
+  }
+ ],
+ "Zvl8192b": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Zvl8192b is a real minimum vector length extension in the V spec."
+  }
+ ],
+ "Zvqdotq": [
+  {
+   "first_why": "Zvqdotq is a real vector dot-product extension, but I'm unsure of its ratification status.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 02:16 UTC",
+   "why": "Real RISC-V International vector quad-widening dot-product extension."
   }
  ]
 }

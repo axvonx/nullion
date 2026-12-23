@@ -1,0 +1,25 @@
+--- opus call, 35s, exit 0, prompt 6340 chars, stdout 9003 chars
+ Ultra Path Interconnect", "aliases": ["UPI", "Ultra Path Interconnect"]},
+{"name": "Front-side bus", "aliases": ["FSB"]},
+{"name": "Direct Media Interface", "aliases": ["DMI"]},
+{"name": "CCIX", "aliases": ["Cache Coherent Interconnect for Accelerators"]},
+{"name": "Gen-Z", "aliases": ["Gen-Z interconnect"]}
+], "sources": [
+{"kind": "wiki", "ref": "Category:Computer buses", "path": "", "why": "includes processor interconnects"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates", "path": "", "why": "main bus table lists CPU links"}
+]},
+{"kind": "On-chip SoC and open-core buses", "why": "They are invisible to software, so kernel trees mention them only in passing and not as named drivers.", "answers": [
+{"name": "Wishbone", "aliases": ["Wishbone bus"]},
+{"name": "Avalon", "aliases": ["Avalon bus", "Avalon-MM", "Avalon Memory-Mapped Interface"]},
+{"name": "CoreConnect", "aliases": ["IBM CoreConnect"]},
+{"name": "Processor Local Bus", "aliases": ["PLB"]},
+{"name": "TileLink", "aliases": []},
+{"name": "AHB", "aliases": ["Advanced High-performance Bus", "AMBA AHB"]},
+{"name": "AXI", "aliases": ["Advanced eXtensible Interface", "AMBA AXI"]},
+{"name": "Open Core Protocol", "aliases": ["OCP"]}
+], "sources": [
+{"kind": "github", "ref": "enjoy-digital/litex", "path": "litex/soc/interconnect", "why": "one file per on-chip bus"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/System_on_a_chip", "path": "", "why": "names common on-chip buses"}
+]}
+]}
+stderr: usage: 5636 in, 4396 out

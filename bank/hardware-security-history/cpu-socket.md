@@ -4,13 +4,13 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 
 ## Off-by-one
 - AM4 | Socket AM4 | AM4 socket | AMD AM4 (auto)
-- LGA 1151 | Socket 1151 | Socket H4 | FCLGA1151 (auto)
+- LGA 1151 | Socket 1151 | Socket H4 | FCLGA1151 | LGA 1151 / Socket H4 (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
-- LGA 1150 | Socket 1150 | Socket H3 | FCLGA1150 (auto)
-- LGA 1155 | Socket 1155 | Socket H2 | Intel Socket 1155pin | FCLGA1155 (auto)
+- LGA 1150 | Socket 1150 | Socket H3 | FCLGA1150 | LGA 1150 / Socket H3 (auto)
+- LGA 1155 | Socket 1155 | Socket H2 | Intel Socket 1155pin | FCLGA1155 | LGA 1155 / Socket H2 (auto)
 - LGA 2011 | Socket 2011 | Socket R | FCLGA2011 | LGA 2011-1 (auto)
 - Socket 7 (auto)
 - Socket 478 | mPGA478 | Socket PGA478 (auto)
@@ -21,17 +21,23 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - AM2 | Socket AM2 | AMD AM2 (auto)
 - AM3 | Socket AM3 (auto)
 - AM3+ | Socket AM3+ | AM3+ socket (auto)
-- LGA 1156 | Socket 1156 | Socket H (auto)
-- LGA 1366 | Socket 1366 | Socket B (auto)
+- LGA 1156 | Socket 1156 | Socket H | LGA 1156 / Socket H (auto)
+- LGA 1366 | Socket 1366 | Socket B | LGA 1366 / Socket B (auto)
 - Socket A | Socket 462 | AMD Socket 462 (auto)
 - Socket 370 | PGA370 | S370 (auto)
 
 ## Memory leak
 - LGA 1851 | Socket 1851 | Socket V1 (auto)
+- Socket N (auto)
 
 ## Race condition
 - LGA 2066 | Socket 2066 | Socket R4 (auto)
 - LGA 1954 (auto)
+- Socket 0 (auto)
+- Socket FS1r2 (auto)
+- Socket S1g2 (auto)
+- Socket S1g4 (auto)
+- G3 (auto)
 
 ## Heisenbug
 - LGA 1248 | Socket 1248 (auto)
@@ -58,7 +64,7 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - Socket 4 (auto)
 - Socket 5 (auto)
 - Socket S1 | Socket 638 (auto)
-- TR4 | Socket TR4 | TR4 socket (auto)
+- TR4 | Socket TR4 | TR4 socket | Socket TR4 / Socket SP3r2 (auto)
 - LGA 2011-3 | Socket 2011-3 | LGA 2011-v3 (auto)
 - LGA 3647 | Socket 3647 | SVLCLGA3647 (auto)
 - LGA 4677 | Socket E (auto)
@@ -72,10 +78,10 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - FM2+ | Socket FM2+ (auto)
 - SP3 | Socket SP3 | AMD SP3 (auto)
 - SP5 | Socket SP5 (auto)
-- sTRX4 | Socket sTRX4 | sTRX4 socket | TRX4 | SP3r3 (auto)
+- sTRX4 | Socket sTRX4 | sTRX4 socket | TRX4 | SP3r3 | Socket sTRX4 / Socket SP3r3 (auto)
 - sTR5 | Socket sTR5 | TR5 | Socket TR5 (auto)
 - LGA 771 | Socket J | Socket 771 (auto)
-- LGA 1356 | Socket B2 | Socket 1356 (auto)
+- LGA 1356 | Socket B2 | Socket 1356 | LGA 1356 / Socket B2 (auto)
 - LGA 1567 | Socket LS (auto)
 - Socket 479 | Socket M | MPGA479M | PBGA479 | H-PBGA479 | BGA479 (auto)
 - Socket 495 | μPGA2 | Intel Socket 495 | Micro PGA2 (auto)
@@ -83,7 +89,7 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - Socket 940 (auto)
 - Socket 563 (auto)
 - FT1 | Socket FT1 | BGA413 (auto)
-- F | Socket F | Socket 1207FX | Socket L1 | LGA 1207 | Socket 1207 (auto)
+- F | Socket F | Socket 1207FX | Socket L1 | LGA 1207 | Socket 1207 | Socket F (LGA 1207) | Socket F / Socket L | Socket L (auto)
 - G1 | Socket G1 | rPGA988A (auto)
 - G2 | Socket G2 | PGA 989 (auto)
 - sWRX8 | Socket sWRX8 | Socket WRX8 | WRX8 (auto)
@@ -92,7 +98,26 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - Socket rPGA988B | rPGA988B (auto)
 - Socket SP4 | SP4 (auto)
 - Socket 463 | Socket 463/ Socket NexGen (auto)
+- LGA 4926 (auto)
+- PGA132 (auto)
+- Socket 288 (auto)
+- Socket 431 (auto)
+- Socket 499 (auto)
+- Socket 587 (auto)
 
 ## Bit Flip
 - PAC418
   note: It held the original Itanium, Merced, Intel's long-delayed 2001 IA-64 debut that sold so poorly the press nicknamed it the Itanic.
+
+## Inbox
+- Socket S1g3 (suggested: race)
+- LGA 1567 (Socket LS) (suggested: race)
+- LGA 2011 (Socket R) (suggested: leak)
+- LGA 2066 (Socket R4) (suggested: leak)
+- LGA 771 (Socket J) (suggested: leak)
+- LGA 775 (Socket T) (suggested: npe)
+- PGA168 (suggested: heisenbug)
+- PGA68 (suggested: heisenbug)
+- Socket G3 (rPGA946B/947) | rPGA 946B/947 / Socket G3 (suggested: heisenbug)
+- Socket G1 (rPGA988A) | rPGA 988A / Socket G1 (suggested: heisenbug)
+- Socket G2 (rPGA988B) | rPGA 988B / Socket G2 (suggested: heisenbug)

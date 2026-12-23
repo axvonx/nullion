@@ -184,6 +184,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/lgbtq-person-in-computing.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-23 02:10 UTC (Sonnet; its 23 unsure to Opus, which answered 23; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (39): Chris Hughes, Alex Hanna, Arlan Hamilton, Christine Lemmer-Webber, Christine Love, Danielle Foré, Eric Allman, Jamie Faye Fenton, Jennell Jaquays, Joel Simkhai, Jon Hall, Justine Tunney, Kate Craig-Wood, Keith Rabois, Kristin Paget, Leah Rowe, Merritt Kopas, Os Keyes, Peter Landin, Ric Weiland, Robert Yang, Sandy Stone, Vivienne Ming, danah boyd, Aubrey Edwards, Christopher Strachey, Emilia Schatz, Emma Kinema, Gabby DaRienzo, Gareth Damian Martin, Gordon Bellamy, Jacques Servin, Jeb Havens, Jessica Mak, Juno Morrow, Matt Conn, Mattie Brice, Nicky Case, Veda Hlubinka Cook.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/lgbtq-person-in-computing.md: 5.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 16/16 sampled answers are members (100%); 13/16 also have an acceptable tier. Not members: none.

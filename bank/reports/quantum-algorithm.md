@@ -236,3 +236,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/quantum-algorithm.md: 2.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 00:47 UTC (Sonnet; its 3 unsure to Opus, which answered 2; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (40): Bayesian phase estimation, Brassard-Høyer-Tapp collision algorithm, Decoded quantum interferometry, Farhi–Goldstone–Gutmann NAND tree algorithm, Faster amplitude estimation, Grover's fixed-point search, Grover-meets-Simon, Hallgren's algorithm, Hastings short path algorithm, Interaction picture simulation, Lin-Tong ground state preparation, Linear combination of Hamiltonian simulation, MNRS quantum walk search, Offline Simon's algorithm, Projected variational quantum dynamics, Quantum Hamiltonian descent, Quantum Krylov subspace diagonalization, Quantum Lanczos, Quantum alternating operator ansatz, Quantum complex exponential least squares, Quantum eigenvalue transformation, Quantum equation of motion, Quantum filter diagonalization, Quantum kernel estimation, Quantum recommendation systems algorithm, Quantum simulated annealing, Quantum subspace expansion, Quantum-enhanced Markov chain Monte Carlo, Quantum-selected configuration interaction, Ragavan-Vaikuntanathan algorithm, Recursive QAOA, Sample-based Krylov quantum diagonalization, Sample-based quantum diagonalization, Van Dam's shifted Legendre symbol algorithm, Variable-time amplitude amplification, Variational fast forwarding, Variational quantum classifier, Warm-start QAOA, Yamakawa-Zhandry algorithm, q-means.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/quantum-algorithm.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -26,3 +26,18 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - QuickTime Alternative (suggested: race) — Codec pack, not a player application itself
 - Video Disk Recorder (suggested: race) — VDR is a DVR/recording server, not a player
 - xwax (suggested: heisenbug) — xwax is DJ vinyl emulation software, not a media player
+
+## 2026-12-23
+
+- ActiveMovie (suggested: race) — Multimedia framework (DirectShow predecessor), not a player app; engines are out.
+- HoustonTracker (suggested: race) — HoustonTracker is a tracker (music editor), not a player.
+- OctaMED | MED (suggested: race) — OctaMED is a tracker/music editor, not a player.
+- MilkyTracker (suggested: race) — Tracker, a music editor; editors are out.
+- NoiseTracker (suggested: race) — NoiseTracker is a tracker (editor), not a player.
+- OZMod (suggested: heisenbug) — Java mod-playing library; libraries are out.
+- OpenMPT (suggested: race) — Tracker and module editor; editors are out.
+- ProTracker (suggested: race) — ProTracker is a tracker (editor), not a player.
+- Radium (suggested: heisenbug) — Radium is a tracker/editor, not a player.
+- TraxWeekly (suggested: race) — TraxWeekly is a module diskmag, not a player.
+- GStreamer (suggested: npe) — GStreamer is a multimedia framework, out of scope.
+- uFMOD (suggested: heisenbug) — uFMOD is a library for playing XM, not a player app.

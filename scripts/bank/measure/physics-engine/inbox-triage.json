@@ -1,4 +1,25 @@
 {
+ "APE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "APE, ActionScript Physics Engine, is a real Flash 2D physics engine."
+  }
+ ],
+ "ARCSim": [
+  {
+   "first_why": "ARCSim is a cloth simulator from Berkeley; physics engine scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Berkeley adaptive cloth simulation library; cloth simulation is in scope."
+  }
+ ],
  "Aether.Physics2D": [
   {
    "outcome": "accepted",
@@ -8,6 +29,15 @@
    "why": "Aether.Physics2D is a real Box2D-derived .NET physics engine (formerly Farseer/VelcroPhysics)."
   }
  ],
+ "Arcade Physics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Phaser's Arcade Physics is a named physics system, though bundled in a game engine."
+  }
+ ],
  "Avian": [
   {
    "outcome": "accepted",
@@ -15,6 +45,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Avian is a real Rust/Bevy physics engine (formerly bevy_xpbd)."
+  }
+ ],
+ "Bounce": [
+  {
+   "first_why": "Bounce physics engine exists (Erin Catto's 3D engine) but name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Bounce is a real open-source 3D rigid-body physics engine (Irlan Robson)."
   }
  ],
  "Box2D.js": [
@@ -27,6 +69,24 @@
    "why": "Emscripten port of Box2D to JavaScript; a variant of Box2D."
   }
  ],
+ "Box2DFlash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Box2DFlash is a separately named Box2D port to ActionScript 3."
+  }
+ ],
+ "Box2DWeb": [
+  {
+   "outcome": "left: the precision guard flagged it (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Box2DWeb is a named JavaScript port of Box2D, like Planck.js."
+  }
+ ],
  "Drake": [
   {
    "first_why": "Drake is a robotics multibody dynamics toolbox; borderline between engine and robotics simulator.",
@@ -37,6 +97,113 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Drake has its own multibody dynamics and contact solver, like MuJoCo or DART."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Drake is a real MIT/TRI multibody dynamics toolbox with simulation."
+  }
+ ],
+ "DualSPHysics": [
+  {
+   "first_why": "DualSPHysics is an SPH fluid solver; scientific simulator vs engine unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Engineering SPH CFD solver: a scientific simulator rather than a physics engine."
+  }
+ ],
+ "Edyn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Edyn is a real C++ ECS-based physics engine."
+  }
+ ],
+ "Fisix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Fisix Engine is a real Flash AS3 physics engine."
+  }
+ ],
+ "Fisix Engine": [
+  {
+   "of": "Fisix",
+   "outcome": "left: alias of 'Fisix', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Same engine as Fisix, just with Engine appended."
+  }
+ ],
+ "Goblin Physics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "GoblinPhysics is a real JavaScript 3D physics engine."
+  }
+ ],
+ "JBox2D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "JBox2D is a named Java port of Box2D."
+  }
+ ],
+ "JaxSim": [
+  {
+   "first_why": "JaxSim is a JAX-based differentiable simulator for robotics; real but niche.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "JAX differentiable robotics physics engine, same kind as Brax."
+  }
+ ],
+ "JigLibFlash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "JigLibFlash is a real named Flash port of JigLib."
+  }
+ ],
+ "JigLibJS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "JigLibJS is a real JavaScript port of JigLib."
+  }
+ ],
+ "Libbulletjme": [
+  {
+   "first_why": "Libbulletjme is a Java binding for Bullet, likely a wrapper.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Java/JNI wrapper around Bullet; wrappers are out."
   }
  ],
  "MSC Adams": [
@@ -60,6 +227,27 @@
    "why": "Magica Cloth is a Unity cloth asset, not a general physics engine."
   }
  ],
+ "Moby": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Moby is a real rigid-body dynamics simulator by Evan Drumwright."
+  }
+ ],
+ "Motor2": [
+  {
+   "first_why": "Motor2 is a Flash/AS3 physics engine; uncertain, weak evidence.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Separately named ActionScript 3 2D physics engine (polygonal labs)."
+  }
+ ],
  "MuJoCo MJX": [
   {
    "of": "MuJoCo",
@@ -70,6 +258,48 @@
    "why": "MJX is the JAX implementation within MuJoCo; a variant of MuJoCo."
   }
  ],
+ "MuJoCo Warp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "MuJoCo Warp is a named GPU-accelerated MuJoCo implementation."
+  }
+ ],
+ "NVIDIA APEX": [
+  {
+   "first_why": "NVIDIA APEX is a PhysX-based modules framework, not clearly separate engine.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "NVIDIA's named dynamics framework of clothing, destruction and particle simulation modules."
+  }
+ ],
+ "NVIDIA Blast": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "NVIDIA Blast is a real destruction simulation library."
+  }
+ ],
+ "NVIDIA Flow": [
+  {
+   "first_why": "NVIDIA Flow is a real-time fluid/fire simulation; engine status borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "NVIDIA real-time grid fluid, smoke and fire simulation library."
+  }
+ ],
  "NVIDIA Warp": [
   {
    "outcome": "left: the precision guard flagged it (Warp is a general GPU kernel and simulation framework in Python, not a physics engine under the scope; it has some physics examples but is not itself an engine.)",
@@ -77,6 +307,13 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "NVIDIA Warp is a real differentiable simulation framework used for physics simulation."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "NVIDIA Warp is a differentiable simulation framework including physics; real, named."
   }
  ],
  "Newton": [
@@ -116,6 +353,24 @@
    "why": "OpenTissue is a real open-source physics simulation library (rigid bodies, deformables)."
   }
  ],
+ "Phys2D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Phys2D is a real Java 2D physics engine."
+  }
+ ],
+ "Physaxe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Physaxe is a real Haxe physics engine, Box2D-like."
+  }
+ ],
  "Physics Abstraction Layer": [
   {
    "outcome": "rejected",
@@ -125,6 +380,24 @@
    "why": "PAL is an abstraction layer wrapping other engines, so a wrapper."
   }
  ],
+ "Rubikon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rubikon is Valve's Source 2 physics engine."
+  }
+ ],
+ "True Axis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "True Axis is a real commercial physics SDK."
+  }
+ ],
  "VPhysics": [
   {
    "outcome": "accepted",
@@ -132,6 +405,75 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "VPhysics is Valve's Source engine physics interface, built on Havok; historically named."
+  }
+ ],
+ "Vega FEM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "VegaFEM is a real deformable-body simulation library."
+  }
+ ],
+ "Velcro Physics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Velcro Physics is a real .NET engine, fork of Farseer."
+  }
+ ],
+ "WOW-Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "WOW-Engine is a real Flash 3D physics engine."
+  }
+ ],
+ "bevy_xpbd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "bevy_xpbd is a real Rust physics engine, predecessor of Avian."
+  }
+ ],
+ "gradSim": [
+  {
+   "first_why": "gradSim is a research differentiable simulator; real but more a paper.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Released differentiable rigid, soft and cloth simulator, like Brax."
+  }
+ ],
+ "qu3e": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "qu3e is a real lightweight 3D rigid-body physics engine in C++."
+  }
+ ],
+ "verlet-js": [
+  {
+   "first_why": "verlet-js is a real JS Verlet library; physics engine status borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Self-described JavaScript Verlet physics engine with particles and constraints."
   }
  ]
 }

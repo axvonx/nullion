@@ -192,3 +192,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/conflict-free-replicated-data-type.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 23:01 UTC (Sonnet; its 14 unsure to Opus, which answered 13; precision check 9/10; flagged (stayed in the Inbox): G-Graph (No source; the grow-only graph is a generic description (2P2P-Graph is the named design), so I can't confirm G-Graph exists as a named CRDT.))
+
+- Accepted into their suggested tiers as (auto), no source names them (22): Add-wins map, Causal CRDT, Causal counter, Computational CRDT, Eg-walker, FugueMax, G-Flag, G-Map, Handoff counter, LWW-Map, Lexicographic counter, Merkle-CRDT, OD-Flag, OE-Flag, ORMultiMap, PNCounterMap, Pure op-based CRDT, Recursive resets map, Remove-wins map, Riak EMCNTR, Sync9, Flag.
+- Folded into an existing answer as an alias (1): Replicated Growable Array tree -> RGA.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (1): Replicated tree with move -> Kleppmann's replicated tree.
+- Rejected to design/inbox-rejected/conflict-free-replicated-data-type.md: 4.
+- Left for you in the Inbox: 6 (5 unsure, 1 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

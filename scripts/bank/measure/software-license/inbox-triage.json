@@ -21,6 +21,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:56 UTC",
    "why": "GNU list anchor for the AT&T Public License"
+  },
+  {
+   "first_why": "A page anchor for the AT&T Public License; the name needs cleaning.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AT&T Public License",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "GNU list anchor for the AT&T Public License"
   }
  ],
  "#dsl": [
@@ -114,6 +125,45 @@
    "why": "A published copyleft license with a Wikipedia article."
   }
  ],
+ "Anyone But Richard M Stallman License": [
+  {
+   "outcome": "left: the precision guard flagged it (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.)",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Real published joke license (ABRMS)."
+  }
+ ],
+ "Apple Model License for Research": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Apple Model License for Research is a real published license."
+  }
+ ],
+ "Apple Sample Code License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Apple Sample Code License is a real published license."
+  }
+ ],
+ "Atmosphere License": [
+  {
+   "first_why": "Atmosphere License uncertain; not clearly established.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Unknown license name, no source; cannot confirm it exists."
+  }
+ ],
  "BSD License": [
   {
    "first_why": "BSD family name; it could alias BSD-3-Clause.",
@@ -125,6 +175,44 @@
    "verdict": "alias",
    "when": "2026-12-18 02:51 UTC",
    "why": "Common name for the BSD license, usually meaning 3-clause"
+  }
+ ],
+ "BigCode OpenRAIL-M": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "BigCode OpenRAIL-M is a real published license."
+  }
+ ],
+ "BigCode OpenRAIL-M v1": [
+  {
+   "of": "BigCode OpenRAIL-M",
+   "outcome": "left: alias of 'BigCode OpenRAIL-M', which is no tiered answer",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Version of BigCode OpenRAIL-M."
+  }
+ ],
+ "BigScience BLOOM RAIL 1.0": [
+  {
+   "of": "BigScience RAIL License",
+   "outcome": "left: alias of 'BigScience RAIL License', which is no tiered answer",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Version name of BigScience BLOOM RAIL license."
+  }
+ ],
+ "BigScience RAIL License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "BigScience RAIL/BLOOM RAIL license is real, published."
   }
  ],
  "CERN Open Hardware Licence Version 2": [
@@ -147,6 +235,55 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "Published CERN-OHL v2 title; in SPDX; scope covers code or content"
+  },
+  {
+   "first_why": "Hardware license, and 'Version 2' is ambiguous across the CERN-OHL-2.0 variants.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Published CERN-OHL v2 title; in SPDX; scope covers code or content"
+  }
+ ],
+ "Chicken Dance License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Chicken Dance License is a real joke license."
+  }
+ ],
+ "CockroachDB Community License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "CockroachDB Community License is a real published source-available license."
+  }
+ ],
+ "Coffeeware": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Coffeeware is a known informal license."
+  }
+ ],
+ "Community Data License Agreement": [
+  {
+   "first_why": "CDLA is a family; SPDX has Permissive and Sharing variants separately",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Family name covering separate Permissive and Sharing licenses, like Creative Commons."
   }
  ],
  "Confluent Community License": [
@@ -156,6 +293,51 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "Confluent Community License is a real, published source-available license."
+  }
+ ],
+ "Cooperative Non-Violent Public License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Cooperative Non-Violent Public License is a real published license."
+  }
+ ],
+ "Cooperative Software License": [
+  {
+   "first_why": "Cooperative Software License existence uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Possibly a real ethical/co-op license; existence unverified, no source."
+  }
+ ],
+ "Creative Commons Attribution 2.0": [
+  {
+   "first_why": "CC-BY-2.0 is in SPDX, but the CC family ruling blocks it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "CC-BY-2.0 is a specific SPDX license; family ruling covers bare name only."
+  }
+ ],
+ "Creative Commons Attribution 2.5": [
+  {
+   "first_why": "CC-BY-2.5 is in SPDX, but the CC family ruling blocks it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "CC-BY-2.5 is a specific SPDX license."
   }
  ],
  "Creative Commons Attribution 2.5 Australia": [
@@ -178,6 +360,28 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "SPDX CC-BY-2.5-AU, a standalone SPDX entry; not the bare family name"
+  },
+  {
+   "first_why": "CC regional port; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "SPDX CC-BY-2.5-AU, a standalone SPDX entry; not the bare family name"
+  }
+ ],
+ "Creative Commons Attribution 3.0": [
+  {
+   "first_why": "CC-BY-3.0 is in SPDX, but the CC family ruling blocks it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "CC-BY-3.0 is a specific SPDX license."
   }
  ],
  "Creative Commons Attribution 3.0 Australia": [
@@ -199,6 +403,16 @@
    "run": "precision check 2/2",
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
+   "why": "SPDX CC-BY-3.0-AU standalone entry"
+  },
+  {
+   "first_why": "CC regional port; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
    "why": "SPDX CC-BY-3.0-AU standalone entry"
   }
  ],
@@ -222,6 +436,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "SPDX CC-BY-3.0-AT standalone entry"
+  },
+  {
+   "first_why": "CC regional port; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "SPDX CC-BY-3.0-AT standalone entry"
   }
  ],
  "Creative Commons Attribution 3.0 Germany": [
@@ -243,6 +467,16 @@
    "run": "precision check 2/2",
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
+   "why": "SPDX CC-BY-3.0-DE standalone entry"
+  },
+  {
+   "first_why": "CC regional port; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
    "why": "SPDX CC-BY-3.0-DE standalone entry"
   }
  ],
@@ -266,6 +500,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "SPDX CC-BY-3.0-IGO standalone entry"
+  },
+  {
+   "first_why": "CC IGO version; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "SPDX CC-BY-3.0-IGO standalone entry"
   }
  ],
  "Creative Commons Attribution 3.0 Netherlands": [
@@ -287,6 +531,16 @@
    "run": "precision check 2/2",
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
+   "why": "SPDX CC-BY-3.0-NL standalone entry"
+  },
+  {
+   "first_why": "CC regional port; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
    "why": "SPDX CC-BY-3.0-NL standalone entry"
   }
  ],
@@ -310,6 +564,100 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "SPDX CC-BY-3.0-US standalone entry"
+  },
+  {
+   "first_why": "CC regional port; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "SPDX CC-BY-3.0-US standalone entry"
+  }
+ ],
+ "Creative Commons Attribution No Derivatives 4.0": [
+  {
+   "first_why": "CC-BY-ND-4.0 is in SPDX, but the CC family ruling blocks it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "CC-BY-ND-4.0 is a specific SPDX license."
+  }
+ ],
+ "Creative Commons Attribution Non Commercial 2.0": [
+  {
+   "first_why": "CC-BY-NC-2.0 is in SPDX, but the CC family ruling blocks it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.)",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "CC-BY-NC-2.0 is a specific SPDX license."
+  }
+ ],
+ "Creative Commons Attribution Non Commercial 3.0": [
+  {
+   "first_why": "CC-BY-NC-3.0 is in SPDX, but the CC family ruling blocks it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.)",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "CC-BY-NC-3.0 is a specific SPDX license."
+  }
+ ],
+ "Creative Commons Attribution Non Commercial 4.0": [
+  {
+   "first_why": "CC-BY-NC-4.0 is in SPDX, but the CC family ruling blocks it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "CC-BY-NC-4.0 is a specific SPDX license."
+  }
+ ],
+ "Creative Commons Attribution Non Commercial Share Alike 2.0": [
+  {
+   "first_why": "CC-BY-NC-SA-2.0 is in SPDX, but the CC family ruling blocks it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "CC-BY-NC-SA-2.0 is a specific SPDX license."
+  }
+ ],
+ "Creative Commons Attribution Non Commercial Share Alike 3.0": [
+  {
+   "first_why": "CC-BY-NC-SA-3.0 is in SPDX, but the CC family ruling blocks it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "CC-BY-NC-SA-3.0 is a specific SPDX license."
+  }
+ ],
+ "Creative Commons Attribution Non Commercial Share Alike 4.0": [
+  {
+   "first_why": "CC-BY-NC-SA-4.0 is in SPDX, but the CC family ruling blocks it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.)",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "CC-BY-NC-SA-4.0 is a specific SPDX license."
   }
  ],
  "Creative Commons Attribution Share Alike 2.1 Japan": [
@@ -332,6 +680,28 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "SPDX CC-BY-SA-2.1-JP standalone entry"
+  },
+  {
+   "first_why": "CC regional port; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "SPDX CC-BY-SA-2.1-JP standalone entry"
+  }
+ ],
+ "Creative Commons Attribution Share Alike 3.0": [
+  {
+   "first_why": "CC-BY-SA-3.0 is in SPDX, but the CC family ruling blocks it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.)",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "CC-BY-SA-3.0 is a specific SPDX license."
   }
  ],
  "Creative Commons Attribution-ShareAlike 3.0 IGO": [
@@ -353,6 +723,16 @@
    "run": "precision check 2/2",
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
+   "why": "SPDX CC-BY-SA-3.0-IGO standalone entry"
+  },
+  {
+   "first_why": "CC IGO version; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
    "why": "SPDX CC-BY-SA-3.0-IGO standalone entry"
   }
  ],
@@ -376,6 +756,103 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "SPDX CC-SA-1.0, the old Share Alike license"
+  },
+  {
+   "first_why": "Old CC version; the CC family ruling is pending.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "SPDX CC-SA-1.0, the old Share Alike license"
+  }
+ ],
+ "CreativeML OpenRAIL-M": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "CreativeML OpenRAIL-M is a real published license."
+  }
+ ],
+ "Death and Repudiation License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Death and Repudiation License is a real published license."
+  }
+ ],
+ "DeepFloyd IF Research License Agreement": [
+  {
+   "first_why": "Single-company model license; not in SPDX, may count as a company EULA",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Single-company license pinned to one model."
+  }
+ ],
+ "Do No Harm License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Do No Harm License is a real published license."
+  }
+ ],
+ "Don't Be a Dick Public License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Don't Be a Dick Public License is a real published license."
+  }
+ ],
+ "EFF Open Audio License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "EFF Open Audio License is a real published license."
+  }
+ ],
+ "Educational Community License v2.0": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "SPDX ECL-2.0, Educational Community License 2.0"
+  }
+ ],
+ "FAIR Noncommercial Research License": [
+  {
+   "first_why": "Meta's research license, not in SPDX; company-specific",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Single-company research license, not SPDX or broadly published."
+  }
+ ],
+ "Fair Core License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Fair Core License is a real published license (FCL-1.0)."
   }
  ],
  "GNU Free Documentation License v1.1 or later": [
@@ -448,6 +925,28 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "GNU Verbatim Copying License, a published content license"
+  },
+  {
+   "first_why": "GNU Verbatim is a documentation permission notice, not clearly a software license.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "GNU Verbatim Copying License, a published content license"
+  }
+ ],
+ "Gemma Terms of Use": [
+  {
+   "first_why": "Google's terms of use; may be a company EULA, not a published license",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Company terms of use for one product."
   }
  ],
  "Greenware": [
@@ -462,6 +961,51 @@
    "why": "Licensing model like careware, no single published license text"
   }
  ],
+ "Grok 2 Community License Agreement": [
+  {
+   "first_why": "xAI company license, not in SPDX; may count as a company EULA",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Single-company license pinned to one model."
+  }
+ ],
+ "H Research License": [
+  {
+   "first_why": "Single-company research license, not in SPDX",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Single-company research license, not SPDX."
+  }
+ ],
+ "Hot Potato License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Hot Potato License is a real joke license."
+  }
+ ],
+ "Intel Research Use License Agreement": [
+  {
+   "first_why": "Intel company license, not in SPDX",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Single-company research license, not SPDX."
+  }
+ ],
  "Jahia": [
   {
    "first_why": "Real license (Jahia Community Source), but the bare name is ambiguous.",
@@ -473,6 +1017,133 @@
    "verdict": "alias",
    "when": "2026-12-18 02:51 UTC",
    "why": "GNU list anchor for Jahia Community Source License"
+  }
+ ],
+ "Llama 2 Community License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Llama 2 Community License is a real published license."
+  }
+ ],
+ "Llama 2 Community License Agreement": [
+  {
+   "first_why": "Meta company license pinned to one model version",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Meta license pinned to one model version."
+  }
+ ],
+ "Llama 3 Community License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Llama 3 Community License is a real published license, separate from Llama 2."
+  }
+ ],
+ "Llama 3 Community License Agreement": [
+  {
+   "first_why": "Meta company license pinned to one model version",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Meta license pinned to one model version."
+  }
+ ],
+ "Llama 3.1 Community License Agreement": [
+  {
+   "first_why": "Meta company license pinned to one model version",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Meta license pinned to one model version."
+  }
+ ],
+ "Llama 3.2 Community License Agreement": [
+  {
+   "first_why": "Meta company license pinned to one model version",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Meta license pinned to one model version."
+  }
+ ],
+ "Llama 3.3 Community License Agreement": [
+  {
+   "first_why": "Meta company license pinned to one model version",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Published distribution license with its own text; versions count as separate answers"
+  }
+ ],
+ "Llama 4 Community License Agreement": [
+  {
+   "first_why": "Meta company license pinned to one model version",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Separately published Llama license version; versions count as separate answers"
+  }
+ ],
+ "Markus Kuhn License": [
+  {
+   "of": "HPND-Markus-Kuhn",
+   "outcome": "left: alias of 'HPND-Markus-Kuhn', which is no tiered answer",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Name for SPDX HPND-Markus-Kuhn license."
+  }
+ ],
+ "Microsoft Limited Reciprocal License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Ms-LRL is a real published Microsoft license, listed in SPDX."
+  }
+ ],
+ "Microsoft Reference Source License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Ms-RSL is a real published license, SPDX-listed."
+  }
+ ],
+ "Mistral AI Research License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Mistral AI Research License is a real published license."
   }
  ],
  "Mozilla Open Software Patent License": [
@@ -509,6 +1180,26 @@
    "verdict": "alias",
    "when": "2026-12-22 05:56 UTC",
    "why": "GNU list anchor for this Microsoft shared source license"
+  },
+  {
+   "first_why": "Microsoft Shared Source; the name is obscure and ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Microsoft Shared Source CLI, C#, and JScript License",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "GNU list anchor for this Microsoft shared source license"
+  }
+ ],
+ "NVIDIA Open Model License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "NVIDIA Open Model License is a real published license."
   }
  ],
  "NetscapeJavaScript": [
@@ -533,6 +1224,38 @@
    "verdict": "alias",
    "when": "2026-12-22 05:56 UTC",
    "why": "GNU list anchor for Netscape JavaScript License"
+  },
+  {
+   "first_why": "The Netscape JavaScript License is real, but the name is a page anchor.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Netscape JavaScript License",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "GNU list anchor for Netscape JavaScript License"
+  }
+ ],
+ "Nonviolent Public License": [
+  {
+   "first_why": "Possibly same as Cooperative Non-Violent license or distinct; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Non-Violent Public License: published ethical license, CNPL's predecessor."
+  }
+ ],
+ "OGA-BY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "OGA-BY is a real OpenGameArt attribution license."
   }
  ],
  "OHL": [
@@ -547,6 +1270,33 @@
    "why": "Ambiguous abbreviation, not a specific license name"
   }
  ],
+ "ORC License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "ORC License is a real published license."
+  }
+ ],
+ "Open Data Commons Attribution License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "ODC-By, Open Data Commons Attribution License, is in SPDX"
+  }
+ ],
+ "Open Data Commons Public Domain Dedication and License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "PDDL-1.0 is in SPDX"
+  }
+ ],
  "Open Government Licence": [
   {
    "first_why": "The generic name could mean OGL-UK-1.0, 2.0 or 3.0, or the Canadian one.",
@@ -558,6 +1308,30 @@
    "verdict": "alias",
    "when": "2026-12-18 02:51 UTC",
    "why": "Bare name of the UK Open Government Licence, current version"
+  }
+ ],
+ "Open RAIL++-M License": [
+  {
+   "first_why": "Published OpenRAIL variant, not in SPDX; a standalone license",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Standalone published OpenRAIL variant used for Stable Diffusion 2"
+  }
+ ],
+ "OpenRAIL": [
+  {
+   "first_why": "OpenRAIL is a family of licenses, not one license",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "A license family, not one specific license"
   }
  ],
  "PPL3a": [
@@ -585,6 +1359,24 @@
    "why": "Established published Perl licensing terms, listed by GNU"
   }
  ],
+ "PolyForm Internal Use License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "PolyForm Internal Use is a real standalone license."
+  }
+ ],
+ "PolyForm Perimeter License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "PolyForm Perimeter is a real standalone license."
+  }
+ ],
  "PolyForm Shield License 1.0.0": [
   {
    "outcome": "accepted",
@@ -592,6 +1384,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "PolyForm Shield 1.0.0 is a real SPDX-listed source-available license."
+  }
+ ],
+ "PolyForm Strict License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "PolyForm Strict is a real standalone license."
   }
  ],
  "PythonOld": [
@@ -605,6 +1406,33 @@
    "verdict": "alias",
    "when": "2026-12-18 02:51 UTC",
    "why": "GNU anchor for Python 1.6a2 and earlier license"
+  }
+ ],
+ "Redis Source Available License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Redis Source Available License is a real published license."
+  }
+ ],
+ "Squeak License": [
+  {
+   "outcome": "left: the precision guard flagged it (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.)",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Squeak License is a real published license (SPDX Squeak-era, Apple)."
+  }
+ ],
+ "Star And Thank Author License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Star And Thank Author License is a real published license."
   }
  ],
  "Sun Solaris Source Code": [
@@ -629,6 +1457,44 @@
    "verdict": "alias",
    "when": "2026-12-22 05:56 UTC",
    "why": "GNU list anchor for this Sun license"
+  },
+  {
+   "first_why": "Real license, but the name is a page anchor.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sun Solaris Source Code (Foundation Release) License",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "alias",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "GNU list anchor for this Sun license"
+  }
+ ],
+ "Sustainable Use License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "n8n Sustainable Use License is a real published license."
+  }
+ ],
+ "Timescale License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Timescale License is a real published license."
+  }
+ ],
+ "Tongyi Qianwen License Agreement": [
+  {
+   "outcome": "left: the precision guard flagged it (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.)",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "Tongyi Qianwen License Agreement is a real published license."
   }
  ],
  "Unicode License Agreement": [
@@ -642,6 +1508,15 @@
    "verdict": "alias",
    "when": "2026-12-18 02:51 UTC",
    "why": "SPDX full-name prefix of the Unicode data files license"
+  }
+ ],
+ "YaST License": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:53 UTC",
+   "why": "YaST License is a real SPDX-listed license."
   }
  ],
  "Yahoo": [

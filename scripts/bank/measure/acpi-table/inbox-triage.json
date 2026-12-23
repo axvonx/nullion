@@ -1,4 +1,64 @@
 {
+ "5.2.24.11. Microcontroller Boot Performance Table": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "FPDT sub-record heading with a section number."
+  }
+ ],
+ "5.2.24.8. Host Firmware Boot Performance Table": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "FPDT sub-record heading with a section number."
+  }
+ ],
+ "AAFT": [
+  {
+   "first_why": "AAFT is a vendor table seen in firmware dumps, but no source names it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Possible AMI/ASUS vendor table; no source or doc confirms it."
+  }
+ ],
+ "ACPI RAS2 Feature Table": [
+  {
+   "first_why": "Section heading for RAS2 table; need to check RAS2 is in the category.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "The RAS2 table's spec name, ACPI 6.5/6.6 section 5.2.21."
+  }
+ ],
+ "ASF!": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "ASF! is the Alert Standard Format table, a spec-listed signature."
+  }
+ ],
+ "ASPT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "ASPT listed in ACPI 6.6 spec signature table."
+  }
+ ],
  "AmHealthy": [
   {
    "outcome": "rejected",
@@ -6,6 +66,40 @@
    "verdict": "reject",
    "when": "2026-12-18 01:50 UTC",
    "why": "AmHealthy is not a table; likely a field or flag name in the spec."
+  }
+ ],
+ "BATB": [
+  {
+   "first_why": "BATB is unverified, with no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Possible Lenovo vendor table; unverified, the article is a namesake."
+  }
+ ],
+ "CC Event Log ACPI Table (CCEL)": [
+  {
+   "of": "CCEL",
+   "outcome": "aliased to CCEL",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Full name of CCEL."
+  }
+ ],
+ "CDIT": [
+  {
+   "first_why": "CDIT is plausible, but no source confirms it.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "HSA spec Component Distance Information Table, an ACPI table next to CRAT."
   }
  ],
  "CRAT": [
@@ -17,6 +111,232 @@
    "why": "CRAT is the Component Resource Association Table, an ACPI table in the AMD HSA/Linux kernel docs."
   }
  ],
+ "Clock Domain": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Clock Domain is a concept, not a table."
+  }
+ ],
+ "Common Memory Device": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Common Memory Device is a structure, not a table."
+  }
+ ],
+ "Common Memory Device Header": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "A structure header, not a table."
+  }
+ ],
+ "DSDT (Differentiated System Description Table)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:13 UTC",
+   "why": ""
+  }
+ ],
+ "DTPR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "DTPR listed in the ACPI spec signature table."
+  }
+ ],
+ "ERDT": [
+  {
+   "first_why": "ERDT is plausibly real (Intel RDT) but unsourced here.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Intel Enhanced RDT ACPI table, defined in Intel's RDT specification."
+  }
+ ],
+ "FACS (Firmware ACPI Control Structure)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:13 UTC",
+   "why": ""
+  }
+ ],
+ "FIDT": [
+  {
+   "first_why": "FIDT is a possible AMI table, unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AMI Aptio Firmware ID Table, commonly seen in acpidump output."
+  }
+ ],
+ "GSCI": [
+  {
+   "first_why": "GSCI is unverified, unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Claimed Intel GMCH SCI table; cannot confirm, the article is a namesake."
+  }
+ ],
+ "Heterogeneous Memory Attribute Table (HMAT)": [
+  {
+   "of": "HMAT",
+   "outcome": "aliased to HMAT",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Full name of HMAT."
+  }
+ ],
+ "IBFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "IBFT is the iSCSI Boot Firmware Table, spec-listed."
+  }
+ ],
+ "IERS": [
+  {
+   "first_why": "Listed in the ACPI spec table of signatures, but I can't confirm what IERS is.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Listed in the ACPI 6.5/6.6 table signature list."
+  }
+ ],
+ "IOVT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "IOVT listed in ACPI 6.6 spec signature table."
+  }
+ ],
+ "IRDT": [
+  {
+   "first_why": "Appears in the ACPI 6.6 signature list only, and I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Listed in the ACPI 6.6 table signature list."
+  }
+ ],
+ "KEYP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "KEYP listed in ACPI spec signature table."
+  }
+ ],
+ "LUFT": [
+  {
+   "first_why": "LUFT is unverified, unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Claimed Lenovo table; no evidence found."
+  }
+ ],
+ "MADT (Multiple APIC Description Table)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:13 UTC",
+   "why": ""
+  }
+ ],
+ "MATR": [
+  {
+   "first_why": "MATR is unverified, unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Cannot confirm a MATR ACPI signature; the article is a namesake."
+  }
+ ],
+ "MBPT Pointer": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "A pointer record inside FPDT, not a table with its own signature."
+  }
+ ],
+ "MHSP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "MHSP listed in ACPI spec signature table."
+  }
+ ],
+ "MRRM": [
+  {
+   "first_why": "MRRM is probably real but not found in a source.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Intel Memory Range and Region Mapping table; Linux added MRRM support."
+  }
+ ],
+ "MTMR": [
+  {
+   "first_why": "MTMR is an Intel MID timer table, unsourced here.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "MTMR is a Simple Firmware Interface table, not an ACPI table."
+  }
+ ],
  "NHLT": [
   {
    "outcome": "accepted",
@@ -24,6 +344,129 @@
    "verdict": "accept",
    "when": "2026-12-22 05:09 UTC",
    "why": "NHLT is Non-HD Audio Link Table, an Intel ACPI table with 4-char signature."
+  }
+ ],
+ "Non HDAudio Link Table (NHLT)": [
+  {
+   "of": "NHLT",
+   "outcome": "aliased to NHLT",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Full name of NHLT."
+  }
+ ],
+ "Non-HDAudio Link Table": [
+  {
+   "first_why": "Real table (NHLT signature) but the line is its descriptive name, not the signature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Spec name of the NHLT table, listed in ACPI 6.6."
+  }
+ ],
+ "OSDT": [
+  {
+   "first_why": "OSDT is unverified, unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "ACPICA defines OSDT, the Override System Description Table."
+  }
+ ],
+ "POAT": [
+  {
+   "first_why": "POAT is unverified, unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Claimed Lenovo table; unverified, the article is a namesake."
+  }
+ ],
+ "PSDT (Persistent System Description Table)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:13 UTC",
+   "why": ""
+  }
+ ],
+ "PTDT": [
+  {
+   "first_why": "PTDT is unverified, unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Unknown signature; may be a confusion with PDTT."
+  }
+ ],
+ "Platform Debug Trigger Table (PDTT)": [
+  {
+   "of": "PDTT",
+   "outcome": "aliased to PDTT",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Full name of PDTT."
+  }
+ ],
+ "Platform Health Assessment Table (PHAT)": [
+  {
+   "of": "PHAT",
+   "outcome": "aliased to PHAT",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Full name of PHAT."
+  }
+ ],
+ "RHCT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "RHCT listed in ACPI 6.6 spec."
+  }
+ ],
+ "RIMT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "RIMT listed in ACPI 6.6 spec."
+  }
+ ],
+ "RQSC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "RQSC listed in ACPI 6.6 spec."
+  }
+ ],
+ "S3 Performance Table": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "A sub-record of FPDT, not a table with its own signature."
   }
  ],
  "S3PT": [
@@ -36,6 +479,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:50 UTC",
    "why": "S3 Performance Table, signature S3PT, referenced from FPDT"
+  }
+ ],
+ "SSDT (Secondary System Description Table)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 01:13 UTC",
+   "why": ""
   }
  ],
  "SWFT": [
@@ -58,6 +510,23 @@
    "verdict": "accept",
    "when": "2026-12-22 05:09 UTC",
    "why": "SoundWire File Table; signature reserved in ACPI 6.5 description header table"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "SWFT listed in ACPI 6.5/6.6 spec signature table."
+  }
+ ],
+ "Secure Devices table (SDEV)": [
+  {
+   "of": "SDEV",
+   "outcome": "aliased to SDEV",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Full name of SDEV."
   }
  ],
  "Storage Volume Key Location Table": [
@@ -67,6 +536,199 @@
    "verdict": "accept",
    "when": "2026-12-18 01:50 UTC",
    "why": "ACPI 6.5 section 5.2.35 defines SVKL, Storage Volume Key Location Table; real ACPI table."
+  }
+ ],
+ "VRTC": [
+  {
+   "first_why": "VRTC is an Intel MID table, unsourced here.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Intel MID vRTC belongs to the SFI platform, not an ACPI table."
+  }
+ ],
+ "Virtual I/O Translation Table (VIOT)": [
+  {
+   "of": "VIOT",
+   "outcome": "aliased to VIOT",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "Full name of VIOT."
+  }
+ ],
+ "XENV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "XENV listed in ACPI spec signature table."
+  }
+ ],
+ "_MAF": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name (leading underscore), not a table."
+  }
+ ],
+ "_MBM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
+  }
+ ],
+ "_MEM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
+  }
+ ],
+ "_MIF": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
+  }
+ ],
+ "_MOD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
+  }
+ ],
+ "_MSG": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
+  }
+ ],
+ "_MSM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
+  }
+ ],
+ "_MTL": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
+  }
+ ],
+ "_MTP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
+  }
+ ],
+ "_NTT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
+  }
+ ],
+ "_PAR": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
+  }
+ ],
+ "_PSE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
+  }
+ ],
+ "_PTP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
+  }
+ ],
+ "_PUR": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
+  }
+ ],
+ "_RBO": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
+  }
+ ],
+ "_RBW": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
+  }
+ ],
+ "_RDI": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
+  }
+ ],
+ "_RNG": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:13 UTC",
+   "why": "AML object name, not a table."
   }
  ]
 }

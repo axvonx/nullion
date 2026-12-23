@@ -5033,6 +5033,15 @@
    "redirect": true,
    "to": "OpenText"
   },
+  "China National Knowledge Infrastructure": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "CNKI"
+  },
   "CiteSeer": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5154,6 +5163,13 @@
    "redirect": true,
    "to": "DuckDuckGo"
   },
+  "EBI Search": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "EBI Search"
+  },
   "Eco Browser": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5185,6 +5201,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Empas"
+  },
+  "Europe PubMed Central": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Europe PubMed Central"
   },
   "ExpertRank": {
    "disambiguation": false,
@@ -5352,12 +5375,26 @@
    "redirect": true,
    "to": "Daum (web portal)"
   },
+  "Haosou": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Qihoo 360"
+  },
   "Hulbee": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "ISI Web of Knowledge": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Web of Science"
   },
   "Info": {
    "disambiguation": true,
@@ -5422,6 +5459,13 @@
    ],
    "redirect": true,
    "to": "Baidu"
+  },
+  "Lens": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Lens"
   },
   "Livelink": {
    "disambiguation": false,
@@ -5504,6 +5548,13 @@
    "rcats": [],
    "redirect": true,
    "to": "GoPubMed"
+  },
+  "Metaphor": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Metaphor"
   },
   "Momondo A/S": {
    "disambiguation": false,
@@ -5921,6 +5972,13 @@
    "redirect": false,
    "to": null
   },
+  "Wanfang": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Wanfang"
+  },
   "WebCrawler Search": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5959,6 +6017,16 @@
    ],
    "redirect": true,
    "to": "Knowledge Engine (search engine)"
+  },
+  "WoS": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "WOS"
   },
   "Www google": {
    "disambiguation": false,

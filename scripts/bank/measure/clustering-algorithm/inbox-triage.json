@@ -1,4 +1,13 @@
 {
+ "4C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "4C: computing correlation connected clusters, a real correlation clustering algorithm."
+  }
+ ],
  "Adaptive Resonance Theory": [
   {
    "outcome": "accepted",
@@ -6,6 +15,36 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "Adaptive resonance theory is listed in scope under competitive and neural."
+  }
+ ],
+ "Alternating k-medoids": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Named k-medoids variant (alternating Voronoi iteration)."
+  }
+ ],
+ "Anderberg": [
+  {
+   "first_why": "Anderberg's hierarchical clustering algorithm in ELKI; name rarely typed alone.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Anderberg's named agglomerative hierarchical clustering algorithm, listed in ELKI"
+  }
+ ],
+ "Annulus": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "ELKI outlier detection method, not clustering."
   }
  ],
  "AutoClass": [
@@ -17,6 +56,56 @@
    "why": "AutoClass is a real Bayesian mixture-model clustering system (Cheeseman & Stutz)."
   }
  ],
+ "BETULA k-Means": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "BETULA k-means is a real named clustering method."
+  }
+ ],
+ "BICO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "BICO: real coreset-based BIRCH-inspired k-means streaming clustering algorithm."
+  }
+ ],
+ "BIRCH Leaf Clustering": [
+  {
+   "of": "BIRCH",
+   "outcome": "left: proposed as an alias of BIRCH (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Extracts leaf clusters of BIRCH's CF-tree."
+  }
+ ],
+ "BIRCH k-Means": [
+  {
+   "first_why": "BIRCH followed by k-means; variant or alias unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "BIRCH",
+   "outcome": "left: proposed as an alias of BIRCH (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "BIRCH CF-tree leaves clustered with k-means; a BIRCH variant"
+  }
+ ],
+ "BLASTClust": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "BLASTClust: real protein sequence clustering tool/algorithm."
+  }
+ ],
  "Bayesian Hierarchical Clustering": [
   {
    "outcome": "accepted",
@@ -24,6 +113,174 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "Heller & Ghahramani's hierarchical clustering algorithm; real and in scope."
+  }
+ ],
+ "Best Of Multiple k-means": [
+  {
+   "first_why": "Meta-wrapper running k-means repeatedly; maybe not a distinct algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Describes repeated k-means restarts, not a distinct named algorithm"
+  }
+ ],
+ "BiMax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Bimax is a real biclustering algorithm; co-clustering is in scope."
+  }
+ ],
+ "Buckshot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Buckshot is a real document clustering algorithm (Scatter/Gather)."
+  }
+ ],
+ "CACTUS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "CACTUS is a real categorical data clustering algorithm."
+  }
+ ],
+ "CASH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "CASH: subspace clustering via Hough transform."
+  }
+ ],
+ "CD-HIT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "CD-HIT is a real sequence clustering algorithm."
+  }
+ ],
+ "CFSFDP (Density Peak Clustering)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-22 22:56 UTC",
+   "why": ""
+  }
+ ],
+ "CLICK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "CLICK is a real graph-based clustering algorithm for expression data."
+  }
+ ],
+ "CLOPE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "CLOPE is a real transactional/categorical clustering algorithm."
+  }
+ ],
+ "COOLCAT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "COOLCAT is a real entropy-based categorical clustering algorithm."
+  }
+ ],
+ "COP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "COP is an outlier detection method."
+  }
+ ],
+ "COPAC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "COPAC is a real correlation clustering algorithm, in ELKI."
+  }
+ ],
+ "CenterOfMassMetaClustering": [
+  {
+   "first_why": "ELKI meta-clustering helper; unclear if a published named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "ELKI meta-clustering helper class name, not a published algorithm name"
+  }
+ ],
+ "Cheng and Church": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Cheng and Church is a real biclustering algorithm."
+  }
+ ],
+ "Ckmeans": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "CKMeans is a real k-means variant."
+  }
+ ],
+ "CluStream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "CluStream is a real stream clustering algorithm."
+  }
+ ],
+ "ClusTree": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "ClusTree is a real anytime stream clustering algorithm."
+  }
+ ],
+ "ClusterGAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "ClusterGAN is a real named deep clustering method."
   }
  ],
  "Conceptual clustering": [
@@ -36,6 +293,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:23 UTC",
    "why": "Paradigm covering COBWEB and others, not a single algorithm"
+  }
+ ],
+ "Contrastive Clustering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Contrastive Clustering is a real named deep clustering method (Li et al.)."
+  }
+ ],
+ "D-Stream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "D-Stream is a real density-based stream clustering algorithm."
   }
  ],
  "DBCLASD": [
@@ -54,6 +329,87 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "DBSCAN++ is named explicitly in scope as an In variant."
+  }
+ ],
+ "DBSTREAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "DBSTREAM is a real density-based stream clustering algorithm."
+  }
+ ],
+ "DNACLUST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "DNACLUST is a real sequence clustering tool/algorithm."
+  }
+ ],
+ "DOC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "DOC is a real density-based projective clustering algorithm."
+  }
+ ],
+ "DWOF": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "DWOF is an outlier detection method."
+  }
+ ],
+ "DeLiClu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "DeLiClu is a density-link clustering algorithm."
+  }
+ ],
+ "Deep Clustering Network": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Deep Clustering Network is a real named deep clustering method."
+  }
+ ],
+ "Deep Embedded Clustering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Deep Embedded Clustering (DEC) is a real clustering algorithm."
+  }
+ ],
+ "DeepCluster": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "DeepCluster is a real self-supervised clustering method by Caron et al."
+  }
+ ],
+ "DenStream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "DenStream is a real density-based stream clustering algorithm."
   }
  ],
  "Dendrite method": [
@@ -76,6 +432,34 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "Caliński–Harabasz 1974 MST-based clustering method, a real named algorithm"
+  },
+  {
+   "first_why": "Real 1960s clustering method (Dendrite method), obscure; confirm it is a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Caliński–Harabasz 1974 MST-based clustering method, a real named algorithm"
+  }
+ ],
+ "DependencyDerivator": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Correlation dependency analysis tool, not clustering."
+  }
+ ],
+ "DiSH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "DiSH is a real subspace clustering algorithm."
   }
  ],
  "Dirichlet Process Mixture Model": [
@@ -86,6 +470,62 @@
    "verdict": "alias",
    "when": "2026-12-22 05:13 UTC",
    "why": "Same as scope's model-based Dirichlet process mixtures."
+  },
+  {
+   "of": "Dirichlet process mixtures",
+   "outcome": "left: alias of 'Dirichlet process mixtures', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Same as the Dirichlet process mixture model named in scope."
+  }
+ ],
+ "EMOutlier": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Outlier detector."
+  }
+ ],
+ "ENCLUS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "ENCLUS is a real entropy-based subspace clustering algorithm."
+  }
+ ],
+ "ERiC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "ERiC is a real correlation clustering algorithm."
+  }
+ ],
+ "EagerPAM": [
+  {
+   "first_why": "PAM variant; obscure, could be alias of k-medoids.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Named PAM swap variant from the FasterPAM work"
+  }
+ ],
+ "Evidential c-means": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Evidential c-means is a real belief-function clustering algorithm."
   }
  ],
  "Expectation–maximization algorithm": [
@@ -98,6 +538,154 @@
    "verdict": "accept",
    "when": "2026-12-18 01:23 UTC",
    "why": "Widely named as EM clustering; Wikipedia lists it under cluster analysis algorithms"
+  }
+ ],
+ "Exponion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Exponion is an accelerated exact k-means algorithm."
+  }
+ ],
+ "FABIA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "FABIA is a real biclustering algorithm."
+  }
+ ],
+ "FANNY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "FANNY is a real fuzzy clustering algorithm (Kaufman-Rousseeuw)."
+  }
+ ],
+ "FDBSCAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "FDBSCAN is fuzzy DBSCAN, a density-based variant."
+  }
+ ],
+ "FastCLARA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "FastCLARA is a named CLARA variant."
+  }
+ ],
+ "FastCLARANS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "FastCLARANS is a named CLARANS variant."
+  }
+ ],
+ "FastDOC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "FastDOC is a subspace clustering algorithm."
+  }
+ ],
+ "FastMSC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Medoid silhouette clustering variant."
+  }
+ ],
+ "FastOPTICS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "FastOPTICS is a named OPTICS variant."
+  }
+ ],
+ "FastPAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "FastPAM is a named k-medoids algorithm."
+  }
+ ],
+ "FastPAM1": [
+  {
+   "of": "FastPAM",
+   "outcome": "left: alias of 'FastPAM', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "FastPAM1 is a variant of FastPAM."
+  }
+ ],
+ "FasterCLARA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "FasterCLARA is a named CLARA variant."
+  }
+ ],
+ "FasterMSC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "FasterMSC is a medoid silhouette clustering variant."
+  }
+ ],
+ "FasterPAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "FasterPAM is a named k-medoids algorithm."
+  }
+ ],
+ "FlowSOM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "FlowSOM is a real SOM-based clustering algorithm for cytometry."
+  }
+ ],
+ "Fractionation": [
+  {
+   "first_why": "Fractionation is an ambiguous term; Scatter/Gather fractionation is obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Scatter/Gather Fractionation (Cutting et al. 1992) is a named document clustering algorithm"
   }
  ],
  "Fuzzy clustering": [
@@ -121,6 +709,174 @@
    "why": "GDBSCAN is a real generalized density-based clustering algorithm (Sander et al.)."
   }
  ],
+ "Gath–Geva": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Gath–Geva is a real fuzzy clustering algorithm."
+  }
+ ],
+ "Gaussian Mixture Model (EM)": [
+  {
+   "of": "Gaussian mixture models",
+   "outcome": "left: alias of 'Gaussian mixture models', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Same as GMM fit by EM."
+  }
+ ],
+ "GaussianModel": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Outlier detection model, not clustering."
+  }
+ ],
+ "GaussianUniformMixture": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Outlier detection method."
+  }
+ ],
+ "GriDBSCAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "GriDBSCAN is a grid-based DBSCAN variant."
+  }
+ ],
+ "Gustafson–Kessel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Gustafson–Kessel is a real fuzzy clustering algorithm."
+  }
+ ],
+ "HACAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "HACAM is hierarchical agglomerative clustering around medoids."
+  }
+ ],
+ "HDBSCAN*": [
+  {
+   "of": "HDBSCAN",
+   "outcome": "aliased to HDBSCAN",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "HDBSCAN* is the same algorithm's formulation."
+  }
+ ],
+ "HPStream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "HPStream is a real projected stream clustering algorithm."
+  }
+ ],
+ "Hamerly's algorithm": [
+  {
+   "of": "k-means",
+   "outcome": "aliased to k-means",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Hamerly's is an accelerated exact k-means variant."
+  }
+ ],
+ "Hamerly's k-means": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Hamerly's accelerated k-means is a named variant."
+  }
+ ],
+ "Hartigan-Wong": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Hartigan-Wong is a named k-means variant; variants are in scope."
+  }
+ ],
+ "HiCO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "HiCO is hierarchical correlation clustering."
+  }
+ ],
+ "HiSC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "HiSC is a real hierarchical subspace clustering algorithm."
+  }
+ ],
+ "HySort OD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Outlier detection method."
+  }
+ ],
+ "ISA": [
+  {
+   "first_why": "ISA is a real biclustering algorithm but the name is ambiguous.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Iterative Signature Algorithm, a published biclustering method; co-clustering is in scope"
+  }
+ ],
+ "ISODATA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Classic ISODATA clustering algorithm."
+  }
+ ],
+ "Improved Deep Embedded Clustering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "IDEC, deep embedded clustering variant."
+  }
+ ],
  "Information bottleneck method": [
   {
    "first_why": "Information bottleneck is a general method; used for clustering but not clearly a clustering algorithm.",
@@ -133,6 +889,240 @@
    "why": "Tishby's method used for clustering (agglomerative/sequential IB); listed as clustering algorithm"
   }
  ],
+ "Invariant Information Clustering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "IIC, unsupervised deep clustering method."
+  }
+ ],
+ "Iterative Signature Algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Biclustering algorithm; co-clustering is in scope."
+  }
+ ],
+ "JULE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "JULE, deep clustering method."
+  }
+ ],
+ "K-harmonic means": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "K-harmonic means clustering."
+  }
+ ],
+ "KNNDD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Outlier detection method."
+  }
+ ],
+ "KNNJoin": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "A kNN join operation, not clustering."
+  }
+ ],
+ "KNNKernelDensityMinimaClustering": [
+  {
+   "first_why": "ELKI density-minima clustering; real but obscure, class-name form",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "ELKI class name for a minor 1D helper, not a canonical name"
+  }
+ ],
+ "KNNSOS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "KNNSOS is an outlier detector, out of scope"
+  }
+ ],
+ "Kernel fuzzy c-means": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Named variant of fuzzy c-means."
+  }
+ ],
+ "LIMBO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "LIMBO, information-bottleneck categorical clustering."
+  }
+ ],
+ "LMCLUS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "LMCLUS is a published linear manifold subspace clustering algorithm"
+  }
+ ],
+ "LSDBC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "LSDBC is a published local-density-based clustering algorithm"
+  }
+ ],
+ "Linclust": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Linear-time sequence clustering in MMseqs2."
+  }
+ ],
+ "Linear Memory NN-Chain": [
+  {
+   "of": "Hierarchical clustering",
+   "outcome": "aliased to hierarchical clustering",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Implementation variant of agglomerative linkage, not a separate named algorithm"
+  }
+ ],
+ "Lingo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Lingo search-result clustering algorithm (Carrot2)."
+  }
+ ],
+ "Lloyd's k-means": [
+  {
+   "of": "k-means",
+   "outcome": "aliased to k-means",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Lloyd's algorithm is the standard k-means"
+  }
+ ],
+ "Lloyd's k-medians": [
+  {
+   "first_why": "k-medians variant; may be separate from k-means, owner decides",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "k-medians",
+   "outcome": "aliased to k-medians",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Lloyd-style k-medians is the standard k-medians algorithm"
+  }
+ ],
+ "MAFIA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "MAFIA subspace clustering algorithm."
+  }
+ ],
+ "MCODE": [
+  {
+   "first_why": "Network complex detection; borderline graph community detection.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Molecular Complex Detection, a network clustering algorithm; consistent with MCL and Louvain rulings"
+  }
+ ],
+ "MacQueen's k-means": [
+  {
+   "of": "k-means",
+   "outcome": "aliased to k-means",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "MacQueen's k-means is a k-means variant"
+  }
+ ],
+ "Medoid Linkage Clustering": [
+  {
+   "first_why": "Medoid linkage is real hierarchical variant but obscure naming",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Published hierarchical clustering variant using medoid linkage"
+  }
+ ],
+ "MiniMax with Anderberg acceleration": [
+  {
+   "of": "Minimax clustering",
+   "outcome": "left: alias of 'Minimax clustering', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Acceleration implementation of minimax linkage"
+  }
+ ],
+ "MiniMax with NN-Chain": [
+  {
+   "of": "Minimax clustering",
+   "outcome": "left: alias of 'Minimax clustering', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "NN-chain implementation of minimax linkage"
+  }
+ ],
+ "Minimax clustering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Minimax linkage clustering (Bien and Tibshirani) is a named hierarchical method"
+  }
+ ],
  "Model-based clustering": [
   {
    "first_why": "Generic approach name; scope lists Gaussian mixture models as the algorithm.",
@@ -143,6 +1133,35 @@
    "verdict": "reject",
    "when": "2026-12-18 01:23 UTC",
    "why": "Generic approach; specific algorithms like GMM by EM are answers"
+  }
+ ],
+ "OPSM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Order-preserving submatrix biclustering algorithm."
+  }
+ ],
+ "OPTICS with Heap": [
+  {
+   "of": "OPTICS",
+   "outcome": "aliased to OPTICS",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Data-structure implementation variant of OPTICS"
+  }
+ ],
+ "OPTICS with List": [
+  {
+   "of": "OPTICS",
+   "outcome": "aliased to OPTICS",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Data-structure implementation variant of OPTICS"
   }
  ],
  "OPTICS-Xi": [
@@ -163,6 +1182,104 @@
    "why": "ORCLUS is a real arbitrarily oriented subspace clustering algorithm (Aggarwal & Yu)."
   }
  ],
+ "P3C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "P3C subspace clustering, listed in ELKI."
+  }
+ ],
+ "PAMMEDSIL": [
+  {
+   "first_why": "PAMMEDSIL is a PAM silhouette variant; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Published PAM variant (van der Laan et al. 2003)"
+  }
+ ],
+ "PAMSIL": [
+  {
+   "first_why": "PAMSIL is a silhouette-based PAM variant; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Published silhouette-maximising PAM variant (van der Laan et al. 2003)"
+  }
+ ],
+ "ParalleGeneralizedDBSCAN": [
+  {
+   "of": "DBSCAN",
+   "outcome": "aliased to DBSCAN",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Parallel implementation of generalized DBSCAN"
+  }
+ ],
+ "Parallel Lloyd's Algorithm": [
+  {
+   "of": "k-means",
+   "outcome": "aliased to k-means",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Parallel implementation of Lloyd's k-means"
+  }
+ ],
+ "PhenoGraph": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Graph-based single-cell clustering using Louvain."
+  }
+ ],
+ "Plaid model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Plaid model biclustering."
+  }
+ ],
+ "Possibilistic fuzzy c-means": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Named fuzzy c-means variant."
+  }
+ ],
+ "PreDeCon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "PreDeCon subspace density clustering, in ELKI."
+  }
+ ],
+ "QUBIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "QUBIC biclustering algorithm."
+  }
+ ],
  "Quick Shift": [
   {
    "outcome": "accepted",
@@ -170,6 +1287,131 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "Quick Shift is listed in scope under mode-seeking."
+  }
+ ],
+ "RepresentativeUncertainClustering": [
+  {
+   "first_why": "Uncertain-data clustering method; real but obscure class name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Representative clustering of uncertain data, a published algorithm (Züfle et al.)"
+  }
+ ],
+ "Reynolds’ PAM": [
+  {
+   "of": "k-medoids",
+   "outcome": "aliased to k-medoids",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Reynolds' PAM is an efficient PAM variant"
+  }
+ ],
+ "Rough k-means": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Rough set k-means variant."
+  }
+ ],
+ "SAMBA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "SAMBA biclustering algorithm."
+  }
+ ],
+ "SC3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "SC3 single-cell consensus clustering."
+  }
+ ],
+ "SCAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "SCAN clustering, deep or structural network variant."
+  }
+ ],
+ "SLINK-based HDBSCAN*": [
+  {
+   "of": "HDBSCAN",
+   "outcome": "aliased to HDBSCAN",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "SLINK-based implementation variant of HDBSCAN*"
+  }
+ ],
+ "SNN clustering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Shared nearest neighbor clustering is a published algorithm (Jarvis-Patrick/Ertöz)"
+  }
+ ],
+ "SPADE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "SPADE clustering for cytometry data."
+  }
+ ],
+ "SPICi": [
+  {
+   "first_why": "Protein network clustering; borderline community detection.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Published fast protein-network clustering algorithm; graph clustering is ruled in"
+  }
+ ],
+ "STIRR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "STIRR categorical data clustering algorithm."
+  }
+ ],
+ "STREAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "STREAM data stream clustering algorithm."
+  }
+ ],
+ "Scatter/Gather": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Scatter/Gather document clustering."
   }
  ],
  "Sequence clustering": [
@@ -184,6 +1426,40 @@
    "why": "Task or topic (clustering biological sequences), not a named algorithm"
   }
  ],
+ "Shallot": [
+  {
+   "first_why": "Shallot is a k-medoids accelerated variant; name ambiguous with vegetable",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Named k-medoids variant in ELKI; the listing context rules out the vegetable namesake"
+  }
+ ],
+ "Simplified Elkan": [
+  {
+   "of": "k-means",
+   "outcome": "aliased to k-means",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Elkan acceleration variant of k-means"
+  }
+ ],
+ "Simplified Hierarchy Extraction": [
+  {
+   "first_why": "Hierarchy extraction from OPTICS/HDBSCAN; not a clustering algorithm itself clearly",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Extracts clusters from an existing hierarchy; a post-processing step, not a clustering algorithm"
+  }
+ ],
  "Spectral Co-clustering": [
   {
    "outcome": "accepted",
@@ -193,6 +1469,187 @@
    "why": "Spectral co-clustering is explicitly In under co-clustering algorithms."
   }
  ],
+ "SpectralNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "SpectralNet deep spectral clustering."
+  }
+ ],
+ "Spherical Elkan k-means": [
+  {
+   "of": "k-means",
+   "outcome": "aliased to k-means",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Spherical Elkan acceleration variant of k-means"
+  }
+ ],
+ "Spherical Hamerly k-means": [
+  {
+   "of": "k-means",
+   "outcome": "aliased to k-means",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Spherical Hamerly acceleration variant of k-means"
+  }
+ ],
+ "Spherical Lloyd k-means": [
+  {
+   "of": "k-means",
+   "outcome": "aliased to k-means",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Spherical variant of Lloyd k-means"
+  }
+ ],
+ "Spherical simplified Elkan k-means": [
+  {
+   "of": "k-means",
+   "outcome": "aliased to k-means",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Spherical simplified Elkan variant of k-means"
+  }
+ ],
+ "Spherical simplified Hamerly k-means": [
+  {
+   "of": "k-means",
+   "outcome": "aliased to k-means",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Spherical simplified Hamerly variant of k-means"
+  }
+ ],
+ "Spherical single-assignment k-means": [
+  {
+   "of": "k-means",
+   "outcome": "aliased to k-means",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Spherical single-assignment variant of k-means"
+  }
+ ],
+ "Squeezer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Squeezer categorical clustering algorithm."
+  }
+ ],
+ "StreamKM++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "StreamKM++ streaming k-means variant."
+  }
+ ],
+ "Support Vector Clustering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Support vector clustering (Ben-Hur et al.) is a published clustering algorithm"
+  }
+ ],
+ "Swarm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Swarm sequence clustering method."
+  }
+ ],
+ "TextClust": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "textclust stream text clustering algorithm."
+  }
+ ],
+ "TribeMCL": [
+  {
+   "of": "Markov clustering",
+   "outcome": "aliased to Markov clustering",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "TribeMCL is MCL applied to protein families."
+  }
+ ],
+ "Trimmed k-means": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Trimmed k-means robust variant."
+  }
+ ],
+ "TrimmedMeanApproach": [
+  {
+   "first_why": "Trimmed mean approach is an ELKI clustering evaluation/ensemble helper; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "ELKI spatial outlier detection method, not clustering"
+  }
+ ],
+ "TrivialAllInOne": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Trivial baseline putting all points in one cluster, not a real algorithm"
+  }
+ ],
+ "TwoStep cluster": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "TwoStep clustering algorithm, BIRCH-like, in SPSS."
+  }
+ ],
+ "UK-means": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "UK-means is a published uncertain-data k-means variant"
+  }
+ ],
+ "Variational Deep Embedding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "VaDE deep generative clustering."
+  }
+ ],
  "WaveCluster": [
   {
    "outcome": "accepted",
@@ -200,6 +1657,62 @@
    "verdict": "accept",
    "when": "2026-12-22 05:13 UTC",
    "why": "WaveCluster is listed in scope under grid and subspace."
+  }
+ ],
+ "X-shift": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "X-shift density-based clustering for cytometry."
+  }
+ ],
+ "Yinyang k-means": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Yinyang k-means, named k-means variant."
+  }
+ ],
+ "evoStream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "evoStream evolutionary stream clustering."
+  }
+ ],
+ "k-d-tree Pruning": [
+  {
+   "of": "k-means",
+   "outcome": "aliased to k-means",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "k-d tree pruning is an acceleration of k-means"
+  }
+ ],
+ "k-d-tree filtering": [
+  {
+   "of": "k-means",
+   "outcome": "aliased to k-means",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "k-d tree filtering is an acceleration of k-means"
+  }
+ ],
+ "xMOTIFs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "xMOTIFs is a real biclustering algorithm for gene expression."
   }
  ]
 }

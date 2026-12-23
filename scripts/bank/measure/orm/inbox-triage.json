@@ -8,6 +8,36 @@
    "why": "ActiveAndroid is a real Android ActiveRecord-style ORM for SQLite."
   }
  ],
+ "Analogue": [
+  {
+   "first_why": "Analogue is a PHP data mapper ORM, but obscure and uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Analogue ORM: real PHP data mapper ORM for Laravel."
+  }
+ ],
+ "Apache Torque": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Apache Torque is a real Java ORM."
+  }
+ ],
+ "Atlas.Orm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Atlas.Orm is a real PHP data mapper ORM."
+  }
+ ],
  "Beam": [
   {
    "first_why": "Beam is ambiguous; Apache Beam isn't an ORM, no clear ORM by that name.",
@@ -49,6 +79,61 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Wikipedia lists it as ORM software; its built-in ORM is called CakePHP ORM."
+  },
+  {
+   "first_why": "CakePHP is a web framework with built-in ORM; listed, but name is the framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Wikipedia lists it as ORM software; its built-in ORM is called CakePHP ORM."
+  }
+ ],
+ "CakePHP ORM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "CakePHP ORM is a named ORM within CakePHP, commonly called that."
+  }
+ ],
+ "Castor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Castor is a Java data binding and JDO persistence framework."
+  }
+ ],
+ "Class::DBI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Class::DBI is a classic Perl ORM."
+  }
+ ],
+ "CocoBase": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "CocoBase is a real Java object-relational mapping product."
+  }
+ ],
+ "Cycle ORM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Cycle ORM is a real PHP data mapper ORM."
   }
  ],
  "DBFlow": [
@@ -58,6 +143,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "DBFlow is a real Android SQLite ORM library."
+  }
+ ],
+ "Deepkit ORM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Deepkit ORM is a real TypeScript ORM."
+  }
+ ],
+ "DevExpress XPO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "DevExpress XPO is a real .NET ORM."
   }
  ],
  "Drift": [
@@ -78,6 +181,24 @@
    "why": "Exposed is JetBrains' Kotlin SQL framework with a DAO ORM layer."
   }
  ],
+ "Floor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Floor is a real Flutter SQLite ORM-style library."
+  }
+ ],
+ "GLORP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "GLORP is a real Smalltalk object-relational mapper."
+  }
+ ],
  "GRDB.swift": [
   {
    "outcome": "accepted",
@@ -85,6 +206,45 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "GRDB.swift is a Swift SQLite toolkit with record-mapping ORM features."
+  }
+ ],
+ "Granite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Granite is a real Crystal ORM."
+  }
+ ],
+ "Hanami Model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Hanami Model is Hanami's ORM layer, built on ROM."
+  }
+ ],
+ "Idiorm": [
+  {
+   "first_why": "Idiorm is a fluent query builder; Paris is its ORM companion.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Idiorm's own README calls it an object-relational mapper for PHP."
+  }
+ ],
+ "InstantObjects": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "InstantObjects is a real Delphi object persistence framework."
   }
  ],
  "Isar": [
@@ -96,6 +256,15 @@
    "why": "Isar is a Flutter/Dart NoSQL object database with object mapping."
   }
  ],
+ "Joist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Joist is a real TypeScript ORM."
+  }
+ ],
  "JugglingDB": [
   {
    "outcome": "accepted",
@@ -105,6 +274,18 @@
    "why": "JugglingDB is a Node.js multi-database ORM."
   }
  ],
+ "Korma": [
+  {
+   "first_why": "Korma is a Clojure SQL DSL, closer to a query builder.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Korma, a Clojure library with entities and relations, is commonly called an ORM."
+  }
+ ],
  "Ktorm": [
   {
    "outcome": "accepted",
@@ -112,6 +293,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Ktorm is a Kotlin ORM framework."
+  }
+ ],
+ "MagicalRecord": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "MagicalRecord is a real Core Data wrapper with an ActiveRecord style."
   }
  ],
  "Massive": [
@@ -124,6 +314,15 @@
    "verdict": "reject",
    "when": "2026-12-22 05:45 UTC",
    "why": "Massive.js is a SQL-first Postgres data mapper and says it is not an ORM."
+  }
+ ],
+ "Mito": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Mito is a real Common Lisp ORM."
   }
  ],
  "MongoMapper": [
@@ -144,6 +343,45 @@
    "why": "NPoco is a .NET micro-ORM, fork of PetaPoco."
   }
  ],
+ "Norm": [
+  {
+   "first_why": "Norm exists as a Nim ORM, but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Norm by moigagoo is a real ORM for Nim."
+  }
+ ],
+ "ODB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "ODB is a real C++ ORM from CodeSynthesis."
+  }
+ ],
+ "Orange ORM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Orange ORM is a real Node.js ORM."
+  }
+ ],
+ "Paris": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Paris is the real Active Record style PHP ORM built on Idiorm."
+  }
+ ],
  "PetaPoco": [
   {
    "outcome": "accepted",
@@ -153,6 +391,15 @@
    "why": "PetaPoco is a .NET micro-ORM."
   }
  ],
+ "Piccolo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Piccolo is a real Python ORM."
+  }
+ ],
  "Prisma Client Go": [
   {
    "outcome": "accepted",
@@ -160,6 +407,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:16 UTC",
    "why": "Prisma Client Go is a Prisma-based Go ORM-style client; listed on awesome-go-orms."
+  }
+ ],
+ "QxOrm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "QxOrm is a real C++/Qt ORM library."
   }
  ],
  "ROM-rb": [
@@ -189,6 +445,15 @@
    "why": "Requery is a Java/Kotlin/Android object mapping and SQL generator ORM."
   }
  ],
+ "Rose::DB::Object": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Rose::DB::Object is a real Perl ORM."
+  }
+ ],
  "SQLModel": [
   {
    "outcome": "accepted",
@@ -205,6 +470,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Sequel is a Ruby database toolkit with ORM."
+  }
+ ],
+ "Sequel::Model": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Sequel::Model is the ORM layer of Ruby's Sequel."
   }
  ],
  "Slick": [
@@ -228,6 +502,25 @@
    "why": "Speedment is a Java ORM/stream-based database access toolkit."
   }
  ],
+ "Spot": [
+  {
+   "of": "Spot2",
+   "outcome": "left: alias of 'Spot2', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Spot is the earlier name of the same PHP ORM."
+  }
+ ],
+ "Spot2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Spot2 is a real PHP ORM."
+  }
+ ],
  "Sql2o": [
   {
    "outcome": "accepted",
@@ -235,6 +528,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Sql2o is a Java micro-ORM mapping results to objects."
+  }
+ ],
+ "SqlSugar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "SqlSugar is a real .NET ORM."
   }
  ],
  "Squeryl": [
@@ -246,6 +548,15 @@
    "why": "Squeryl is a Scala ORM with a DSL."
   }
  ],
+ "SubSonic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "SubSonic is a real .NET ORM."
+  }
+ ],
  "Sugar ORM": [
   {
    "outcome": "accepted",
@@ -255,6 +566,15 @@
    "why": "Sugar ORM is an Android SQLite ORM."
   }
  ],
+ "Sutando": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Sutando is a real Node.js ORM modeled on Laravel Eloquent."
+  }
+ ],
  "SwiftData": [
   {
    "outcome": "accepted",
@@ -262,6 +582,36 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "SwiftData is Apple's object persistence framework, successor to Core Data."
+  }
+ ],
+ "TMS Aurelius": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "TMS Aurelius is a real Delphi ORM."
+  }
+ ],
+ "Telerik Data Access": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Telerik Data Access, formerly OpenAccess, is a real .NET ORM."
+  }
+ ],
+ "Toucan": [
+  {
+   "first_why": "Toucan ORM is not verifiable and the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Toucan, Metabase's Clojure library, offers ORM-style models."
   }
  ],
  "Typegoose": [
@@ -289,6 +639,16 @@
    "verdict": "accept",
    "when": "2026-12-18 02:16 UTC",
    "why": "WebObjects includes Enterprise Objects Framework ORM; listed on Wikipedia ORM list."
+  }
+ ],
+ "XPO": [
+  {
+   "of": "DevExpress XPO",
+   "outcome": "left: alias of 'DevExpress XPO', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "XPO is the short name for DevExpress XPO."
   }
  ],
  "beego": [
@@ -323,6 +683,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:45 UTC",
    "why": "Possibly a Redis key-value store, not an object-relational mapper; cannot verify."
+  },
+  {
+   "first_why": "go-store is obscure; unclear whether it is a true ORM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "Possibly a Redis key-value store, not an object-relational mapper; cannot verify."
   }
  ],
  "linq2db": [
@@ -332,6 +702,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "linq2db is a .NET LINQ-based micro-ORM."
+  }
+ ],
+ "mORMot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "mORMot is a real Delphi framework with an ORM."
   }
  ],
  "relate": [
@@ -344,6 +723,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:16 UTC",
    "why": "Listed in Wikipedia's ORM comparison; the Wikipedia article is an unrelated namesake."
+  }
+ ],
+ "sqlite_orm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 03:46 UTC",
+   "why": "sqlite_orm is a real C++ ORM for SQLite."
   }
  ],
  "web2py": [

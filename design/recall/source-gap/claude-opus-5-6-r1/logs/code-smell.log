@@ -1,0 +1,26 @@
+--- opus call, 43s, exit 0, prompt 9607 chars, stdout 8666 chars
+ "Over-fetching"]},
+{"name": "Improper Instantiation", "aliases": []},
+{"name": "Monolithic Persistence", "aliases": []},
+{"name": "No Caching", "aliases": ["Missing Caching"]},
+{"name": "Retry Storm", "aliases": ["Retry Storms"]},
+{"name": "Synchronous I/O", "aliases": ["Synchronous IO", "Blocking I/O"]}
+], "sources": [
+{"kind": "github", "ref": "MicrosoftDocs/architecture-center", "path": "docs/antipatterns", "why": "One directory per performance antipattern"},
+{"kind": "url", "ref": "https://learn.microsoft.com/en-us/azure/architecture/antipatterns/", "path": "", "why": "Index page listing the antipatterns"}
+]},
+{"kind": "Front-end smells in JavaScript, React, HTML and CSS", "why": "The sources assume Java-style classes, so markup, stylesheet, callback and component smells do not appear.", "answers": [
+{"name": "Callback Hell", "aliases": ["Pyramid of Doom"]},
+{"name": "Prop Drilling", "aliases": ["Props Drilling"]},
+{"name": "Div Soup", "aliases": ["Divitis"]},
+{"name": "Classitis", "aliases": []},
+{"name": "Tag Soup", "aliases": []},
+{"name": "Undoing Styles", "aliases": ["Undoing CSS"]},
+{"name": "Overqualified Selectors", "aliases": ["Qualified Selectors"]},
+{"name": "Specificity Wars", "aliases": ["Specificity War"]}
+], "sources": [
+{"kind": "url", "ref": "https://csswizardry.com/2012/11/code-smells-in-css/", "path": "", "why": "Enumerates CSS code smells"},
+{"kind": "url", "ref": "http://callbackhell.com/", "path": "", "why": "Reference page for callback hell"}
+]}
+]}
+stderr: usage: 6735 in, 5754 out

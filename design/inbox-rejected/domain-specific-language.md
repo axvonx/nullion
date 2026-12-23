@@ -52,3 +52,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - ActionScript 3.0 (suggested: race) — ActionScript is a general-purpose scripting language; version variant anyway.
 - Progress 4GL (suggested: race) — OpenEdge ABL is a full object-oriented business application language, effectively general-purpose.
+
+## 2026-12-23
+
+- Ditaa (suggested: race) — Converter tool for ASCII art, not a named language
+- GoAT (suggested: heisenbug) — ASCII-art diagram renderer tool, not a language
+- Svgbob (suggested: heisenbug) — ASCII-art to SVG converter tool, not a language
+- Symbolator (suggested: heisenbug) — Tool that renders HDL component symbols; input is VHDL/Verilog
+- WireViz (suggested: heisenbug) — Tool whose input is YAML data, a file format

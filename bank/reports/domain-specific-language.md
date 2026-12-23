@@ -516,3 +516,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/domain-specific-language.md: 2.
 - Left for you in the Inbox: 11 (7 unsure, 0 proposed aliases, 4 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 03:42 UTC (Sonnet; its 15 unsure to Opus, which answered 14; precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (85): Action Code Script, Alda, Antimony, Bicep, BioNetGen Language, Bitcoin Script, BlockDiag, CSSL, Caddyfile, Cadence, Cairo, Cedar, ChoiceScript, Circom, Clarity, D2, DBML, DMIS, Dynatrace Query Language, ESQL, Earthfile, Event Query Language, FEEL, Fe, FetchXML, Flux, Harlowe, Huff, InfluxQL, Ink, JQL, Kappa, LIGO, LogQL, LogsQL, LookML, Marlowe, MetricsQL, Michelson, Move, NRQL, Nextflow, Noir, Nomnoml, PDL2, Papyrus, Pikchr, Polar, Power Fx, Power Query M, PuzzleScript, Ren'Py, SCUMM, SIMAN, SLAM II, SOQL, SOSL, Scilla, Sentinel, Sigma, Snakemake, Snort rules language, Splunk Search Processing Language, Strudel, Suricata rules, Sway, TraceQL, Twee, URScript, VAL, Vega-Lite, Workflow Description Language, YARA-L, Yul, ZIL, Zeek scripting language, ActDiag, Bytefield, Erd, nwdiag, packetdiag, rackdiag, seqdiag, Vega, WaveDrom.
+- Folded into an existing answer as an alias (1): Graphviz -> DOT.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/domain-specific-language.md: 5.
+- Left for you in the Inbox: 14 (10 unsure, 0 proposed aliases, 4 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

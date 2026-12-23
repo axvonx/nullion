@@ -1,4 +1,43 @@
 {
+ "9boot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "9front's 9boot loads the Plan 9 kernel"
+  }
+ ],
+ "9load": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Plan 9 9load bootloader for PCs"
+  }
+ ],
+ "ABL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Qualcomm Android Boot Loader, real bootloader stage"
+  }
+ ],
+ "APB": [
+  {
+   "first_why": "Alpha Primary Bootstrap; unclear whether it is a named loader",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "OpenVMS Alpha primary bootstrap APB.EXE loads the VMS kernel"
+  }
+ ],
  "AT91Bootstrap": [
   {
    "outcome": "accepted",
@@ -6,6 +45,159 @@
    "verdict": "accept",
    "when": "2026-12-22 05:11 UTC",
    "why": "AT91Bootstrap is Microchip/Atmel's first-stage bootloader for AT91 ARM chips."
+  }
+ ],
+ "Air-Boot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "AiR-BOOT is a real boot manager for OS/2 and PCs"
+  }
+ ],
+ "Amiboot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Linux/m68k Amiga boot loader"
+  }
+ ],
+ "Ataboot": [
+  {
+   "outcome": "left: the precision guard flagged it (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Linux/m68k Atari bootstrap loader"
+  }
+ ],
+ "BOOTBOOT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "BOOTBOOT is a real multi-arch bootloader protocol and loader"
+  }
+ ],
+ "BootIt Next Generation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Terabyte Unlimited boot manager"
+  }
+ ],
+ "BootMii": [
+  {
+   "first_why": "Wii homebrew boot tool; borderline loader vs hack tool",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Wii boot2-level loader that starts the system menu or homebrew"
+  }
+ ],
+ "CBoot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "NVIDIA Tegra CBoot bootloader"
+  }
+ ],
+ "CFE": [
+  {
+   "first_why": "Broadcom CFE is firmware but acts as bootloader; scope excludes firmware",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Common Firmware Environment is firmware; scope excludes firmware"
+  }
+ ],
+ "Caterina": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Arduino Leonardo/Micro Caterina USB bootloader"
+  }
+ ],
+ "Chimera": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Chimera, Mac OS X x86 bootloader that preceded Chameleon"
+  }
+ ],
+ "CoLo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "CoLo is the Cobalt MIPS boot loader"
+  }
+ ],
+ "EFIDroid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "EFIDroid is a UEFI-based multiboot loader for Android"
+  }
+ ],
+ "EMILE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "EMILE is the Early Mac Image LoadEr for m68k Linux"
+  }
+ ],
+ "Easyboot": [
+  {
+   "first_why": "Easyboot is mainly a boot-disc creation tool",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "bztsrc's Easyboot is a multiboot boot manager, successor to BOOTBOOT"
+  }
+ ],
+ "Enoch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Enoch is a Chameleon-derived Hackintosh bootloader"
+  }
+ ],
+ "FSBL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Xilinx Zynq First Stage Boot Loader"
   }
  ],
  "FreeBSD loader": [
@@ -24,6 +216,81 @@
    "verdict": "accept",
    "when": "2026-12-22 05:11 UTC",
    "why": "GAG (Graphical Boot Manager) is a real multi-boot PC boot manager."
+  }
+ ],
+ "HBOOT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "HTC Android HBOOT bootloader"
+  }
+ ],
+ "HID Bootloader": [
+  {
+   "first_why": "Generic name for STM32 HID bootloader; ambiguous",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Generic descriptive name for an MCU flash-update loader, not an OS loader"
+  }
+ ],
+ "Hekate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Hekate is a Nintendo Switch bootloader"
+  }
+ ],
+ "Hyper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Hyper is a real UltraOS bootloader"
+  }
+ ],
+ "IO.SYS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "IO.SYS is the DOS system file, not a bootloader"
+  }
+ ],
+ "Katapult": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Katapult is a Klipper-ecosystem bootloader (formerly CanBoot)"
+  }
+ ],
+ "LLB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Apple iOS Low Level Bootloader"
+  }
+ ],
+ "Lanzaboote": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Lanzaboote is a Secure Boot loader for NixOS"
   }
  ],
  "LinuxBoot": [
@@ -46,6 +313,37 @@
    "verdict": "accept",
    "when": "2026-12-22 05:11 UTC",
    "why": "Linux-in-flash loader that kexecs the target OS, like Petitboot; listed among bootloaders"
+  },
+  {
+   "first_why": "LinuxBoot is a firmware-resident Linux kernel/runtime replacing UEFI drivers; arguably firmware, not a loader.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Linux-in-flash loader that kexecs the target OS, like Petitboot; listed among bootloaders"
+  }
+ ],
+ "Luma3DS": [
+  {
+   "first_why": "3DS custom firmware, not clearly a bootloader",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "3DS custom firmware, not a bootloader"
+  }
+ ],
+ "MINIX boot monitor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "MINIX boot monitor loads the MINIX kernel"
   }
  ],
  "MLO": [
@@ -55,6 +353,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:11 UTC",
    "why": "MLO is the TI OMAP first-stage U-Boot SPL image loaded by ROM."
+  }
+ ],
+ "Micronucleus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Micronucleus is an ATtiny USB bootloader"
+  }
+ ],
+ "OS2LDR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "OS/2 loader that starts the OS/2 kernel"
   }
  ],
  "Open Network Install Environment (ONIE)": [
@@ -67,6 +383,117 @@
    "verdict": "reject",
    "when": "2026-12-18 01:51 UTC",
    "why": "ONIE is an install environment for switch operating systems; scope excludes installers"
+  }
+ ],
+ "OpenBLT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "OpenBLT is an open source embedded bootloader"
+  }
+ ],
+ "Optiboot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Optiboot is the Arduino AVR bootloader"
+  }
+ ],
+ "PMON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "PMON is a MIPS boot monitor/loader"
+  }
+ ],
+ "Pure64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Pure64 is a real x86-64 bootloader"
+  }
+ ],
+ "S-Boot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Samsung S-Boot is the Galaxy bootloader"
+  }
+ ],
+ "Simpleboot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Simpleboot is a real bootloader by bzt"
+  }
+ ],
+ "Sprout": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Edera Sprout is a Rust UEFI bootloader"
+  }
+ ],
+ "TILO": [
+  {
+   "first_why": "TILO uncertain; could be a Linux loader",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "TILO from sparc-utils loads Linux kernels on SPARC over TFTP"
+  }
+ ],
+ "TinyUF2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "TinyUF2 is a real UF2 bootloader for microcontrollers."
+  }
+ ],
+ "TomatBoot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "TomatBoot is a real UEFI boot manager by tomatboot project."
+  }
+ ],
+ "USBaspLoader": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "USBaspLoader is a real USB bootloader for AVR microcontrollers."
+  }
+ ],
+ "VMB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "VMB is the VAX primary bootstrap program loading VMS."
   }
  ],
  "Ventoy": [
@@ -89,6 +516,46 @@
    "verdict": "accept",
    "when": "2026-12-22 05:11 UTC",
    "why": "Ventoy's boot menu loads and boots ISO images; listed among bootloaders"
+  },
+  {
+   "first_why": "Ventoy is a tool creating multi-boot USB drives with its own boot menu; borderline installer/loader.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Ventoy's boot menu loads and boots ISO images; listed among bootloaders"
+  }
+ ],
+ "XBL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Qualcomm XBL is a real bootloader stage loading Android/kernel."
+  }
+ ],
+ "XPC Bootloader": [
+  {
+   "first_why": "XPC Bootloader unclear; could be real or fabricated.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "XPC was a Hackintosh EFI bootloader"
+  }
+ ],
+ "XeLL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "XeLL is a real Xbox 360 Linux bootloader."
   }
  ],
  "boot-132": [
@@ -100,6 +567,63 @@
    "why": "boot-132 is a real Darwin/Hackintosh boot loader derived from Apple's boot."
   }
  ],
+ "fusée": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Fusée is a real Nintendo Switch bootloader/payload loader exploit."
+  }
+ ],
+ "haiku_loader": [
+  {
+   "first_why": "haiku_loader is a file name for Haiku's bootloader; uncertain as a name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Haiku's boot loader, commonly named haiku_loader"
+  }
+ ],
+ "hpux.efi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "hpux.efi is the real HP-UX Itanium boot loader."
+  }
+ ],
+ "iBEC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "iBEC is Apple's iOS boot stage loader, real."
+  }
+ ],
+ "iBSS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "iBSS is a real Apple iOS boot stage loader."
+  }
+ ],
+ "kboot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "kboot is a real Linux-based bootloader for PS3 and PowerPC."
+  }
+ ],
  "kexecboot": [
   {
    "outcome": "accepted",
@@ -107,6 +631,36 @@
    "verdict": "accept",
    "when": "2026-12-22 05:11 UTC",
    "why": "kexecboot is a real kexec-based Linux bootloader for embedded devices."
+  }
+ ],
+ "lk2nd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "lk2nd is a real secondary bootloader for Qualcomm devices."
+  }
+ ],
+ "nvtboot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "nvtboot is a real Nvidia Tegra boot stage loader."
+  }
+ ],
+ "tboot": [
+  {
+   "first_why": "tboot is Intel TXT measured launch environment loader; arguably a loader but not a standalone bootloader.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Ataboot (I can't confirm that a loader called Ataboot exists. It is likely an invented name, and the 'atari-bootstrap' alias suggests it was fabricated.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:00 UTC",
+   "why": "Intel TXT pre-kernel module that measures and launches the kernel"
   }
  ],
  "winresume.exe": [

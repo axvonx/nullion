@@ -88,3 +88,23 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - KakaoGroup (suggested: heisenbug) — KakaoGroup is a corporate conglomerate; its messenger is KakaoTalk, a separate answer.
+
+## 2026-12-23
+
+- Code Shikara (suggested: heisenbug) — Code Shikara is malware spreading via IM, not a messenger.
+- Excite (suggested: race) — Web portal name; its messenger was Excite PAL.
+- FaceTime (suggested: npe) — FaceTime is voice/video calling, out of scope.
+- FirstClass (suggested: race) — Groupware/BBS system centred on email and conferencing, not primarily IM.
+- Fuze Box (suggested: heisenbug) — Conferencing and collaboration product; conferencing is out of scope.
+- Microsoft Office Communications Server (suggested: race) — IM server software; servers are out of scope.
+- Microsoft Office Live Communications Server (suggested: race) — IM server software; servers are out of scope.
+- NetMeeting (suggested: leak) — NetMeeting is conferencing software, out of scope as primarily voice/video.
+- Office Communications Server (suggested: leak) — IM server software; servers are out of scope.
+- Oracle Beehive (suggested: race) — Oracle Beehive is a collaboration suite, not primarily a messenger.
+- Quantum Link (suggested: race) — Quantum Link was an online service, not primarily messenger.
+- SIP (suggested: race) — General VoIP signalling protocol; SIMPLE is the IM extension.
+- Session Initiation Protocol (suggested: leak) — SIP is a VoIP signaling protocol, not an IM protocol in scope; voice-focused.
+- Signal Protocol (suggested: race) — Encryption protocol used inside messengers, not a messaging service or protocol.
+- Talker (suggested: heisenbug) — Generic type of chat server, not a named messenger.
+- Text messaging (suggested: npe) — Text messaging is the generic SMS standard concept, out of scope.
+- SMS | Text messaging SMS (suggested: npe) — SMS as a standard is explicitly out of scope.

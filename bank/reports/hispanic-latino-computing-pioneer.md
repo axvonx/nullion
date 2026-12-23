@@ -184,6 +184,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/hispanic-latino-computing-pioneer.md: 0.
 - Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-23 02:08 UTC (Sonnet; its 32 unsure to Opus, which answered 30; precision check 3/10, second sample 10/10; flagged (stayed in the Inbox): Sergio Beltrán (Not sure this person exists as a notable computing pioneer; memory only, no article.); Arnaldo Carvalho de Melo (Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.); Luiz Henrique de Figueiredo (Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.); Dilma Da Silva (Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.); Gustavo Niemeyer (Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.); Pedro Felipe Felzenszwalb (Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.); Juliana Freire (Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.))
+
+- Accepted into their suggested tiers as (auto), no source names them (40): José M. Hernández, Adolfo Guzmán Arenas, Alejandro Jaimes, Ann Quiroz Gates, Ariel Futoransky, Carlos Afonso, Claudia Bauzer Medeiros, César Cerrudo, Demi Getschko, Ermanno Pietrosemoli, Florencio Utreras, Gerardo Richarte, Gonzalo Frasca, Héctor Ruiz, Hugo Scolnik, Ida Holz, Imre Simon, Iván Arce, Jayme Luiz Szwarcfiter, Jean Paul Jacob, José Valim, Juan Carlos Niebles, Juan Pablo Bello, Juliano Rizzo, Laura I. Gómez, Luis Enrique Sucar, Luiz André Barroso, Marcelo Tosatti, Mike Krieger, Nivio Ziviani, Paulo S. L. M. Barreto, Raúl Espejo, René Vidal, Ricardo Bianchini, Roberto Ierusalimschy, Tadao Takahashi, Virgílio Almeida, Waldemar Celes, Yoshiko Wakabayashi, Óscar Varsavsky.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/hispanic-latino-computing-pioneer.md: 1.
+- Left for you in the Inbox: 14 (14 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## hispanic-latino-computing-pioneer
 _Name a Hispanic or Latino computing pioneer_
 

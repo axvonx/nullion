@@ -1,4 +1,12 @@
 {
+ "ADLENGINE": [
+  {
+   "source": "https://itch.io/game-development/engines",
+   "text": "ADLENGINE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Action Game Maker": [
   {
    "source": "https://en.wikipedia.org/wiki/Action_Game_Maker",
@@ -45,6 +53,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Arcade Game Designer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AGD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Ardor3D": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_game_engines",
@@ -72,6 +88,14 @@
    "text": "Armory",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Asura": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Asura engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Avalanche Engine": [
@@ -110,12 +134,74 @@
    "when": "2026-12-06"
   }
  ],
+ "BGI/Ethornell": [
+  {
+   "source": "github:morkt/GARbro docs/supported.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://vndb.org/r/engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BGI, Buriko General Interpreter, Ethornell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BennuGD": [
   {
    "source": "https://en.wikipedia.org/wiki/BennuGD",
    "text": "Video game development platform",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Bezel Engine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bezel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bitsy": [
+  {
+   "source": "github:ellisonleao/magictools README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://itch.io/game-development/engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bitsy Game Maker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://itch.io/game-development/engines",
+   "text": "bitsy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Blam Engine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Blam, Blam!, Halo engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cafu Engine": [
@@ -140,6 +226,26 @@
    "when": "2026-12-06"
   }
  ],
+ "CatSystem2": [
+  {
+   "source": "github:morkt/GARbro docs/supported.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://vndb.org/r/engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CS2, CatSystem 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Ceramic": [
   {
    "source": "https://github.com/stevinz/awesome-game-engine-dev",
@@ -162,6 +268,20 @@
    "text": "🎉 Citrus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Clickteam Fusion": [
+  {
+   "source": "https://itch.io/game-development/engines",
+   "text": "www.clickteam.com/clickteam-fusion-2-5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://itch.io/game-development/engines",
+   "text": "www.clickteam.com/multimedia-fusion-2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CopperCube": [
@@ -264,6 +384,14 @@
    "when": "2026-12-06"
   }
  ],
+ "DarkPlaces": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dark Places, DarkPlaces engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Disrupt Engine": [
   {
    "source": "model memory",
@@ -288,12 +416,50 @@
    "when": "2026-12-06"
   }
  ],
+ "Dragon Engine": [
+  {
+   "source": "url:https://www.pcgamingwiki.com/wiki/Category:Engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Yakuza engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DragonRuby": [
+  {
+   "source": "https://itch.io/game-development/engines",
+   "text": "dragonruby.org",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DragonRuby Game Toolkit": [
+  {
+   "source": "https://itch.io/game-development/engines",
+   "text": "DragonRuby Game Toolkit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Duality": [
   {
    "source": "https://github.com/stevinz/awesome-game-engine-dev",
    "text": "Duality",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EDuke32": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called eduke",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Ebitengine": [
@@ -324,6 +490,20 @@
    "text": "🎉 Egret",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Enfusion": [
+  {
+   "source": "url:https://www.pcgamingwiki.com/wiki/Category:Engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Enfusion Engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Engo": [
@@ -364,6 +544,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Evolution Engine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Evolution, Warframe engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Excalibur.js": [
   {
    "source": "https://github.com/stevinz/awesome-game-engine-dev",
@@ -378,6 +566,14 @@
    "text": "🎉 FIFE",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FTEQW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FTE, FTE QuakeWorld",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FWK": [
@@ -460,6 +656,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Flickgame": [
+  {
+   "source": "https://itch.io/game-development/engines",
+   "text": "Flickgame",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Flixel": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_game_engines",
@@ -481,6 +685,20 @@
    "text": "Flowlab.io",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ForzaTech": [
+  {
+   "source": "url:https://www.pcgamingwiki.com/wiki/Category:Engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Forza Tech, ForzaTech Engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Foundation Engine": [
@@ -566,6 +784,14 @@
    "when": "2026-12-06"
   }
  ],
+ "GZDoom": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GZ Doom, UZDoom",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Galacean": [
   {
    "source": "https://github.com/stevinz/awesome-game-engine-dev",
@@ -604,6 +830,20 @@
    "text": "🎉 Gideros",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Graphic Adventure Creator": [
+  {
+   "source": "wiki:Graphic Adventure Creator",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GAC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HARFANG 3D": [
@@ -670,6 +910,20 @@
    "text": "Heaps",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hedgehog Engine": [
+  {
+   "source": "url:https://www.pcgamingwiki.com/wiki/Category:Engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hedgehog Engine 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hilo3D": [
@@ -740,6 +994,14 @@
    "text": "Insomniac Engine",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Isogenic Engine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Isogenic, Isogenic Game Engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Jake2": [
@@ -910,12 +1172,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Magma Engine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Magma",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Magnum": [
   {
    "source": "https://github.com/stevinz/awesome-game-engine-dev",
    "text": "Magnum Engine",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MegaZeux": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MZX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Microsoft MakeCode Arcade": [
@@ -966,12 +1244,40 @@
    "when": "2026-12-06"
   }
  ],
+ "Monogatari": [
+  {
+   "source": "github:morkt/GARbro docs/supported.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://vndb.org/r/engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Monogatari engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MxEngine": [
   {
    "source": "https://github.com/stevinz/awesome-game-engine-dev",
    "text": "🎉 MxEngine",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NESmaker": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NES Maker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Nau Engine": [
@@ -1100,6 +1406,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Orochi": [
+  {
+   "source": "url:https://www.pcgamingwiki.com/wiki/Category:Engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OROCHI 4, Orochi Engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Oryol": [
   {
    "source": "https://github.com/stevinz/awesome-game-engine-dev",
@@ -1154,12 +1474,60 @@
    "when": "2026-12-06"
   }
  ],
+ "Pixel Vision 8": [
+  {
+   "source": "https://itch.io/game-development/engines",
+   "text": "Pixel Vision 8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Polycode": [
   {
    "source": "https://github.com/stevinz/awesome-game-engine-dev",
    "text": "🎉 Polycode",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Professional Adventure Writer": [
+  {
+   "source": "wiki:Professional Adventure Writer",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PAW, PAWS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PuzzleScript": [
+  {
+   "source": "github:ellisonleao/magictools README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://itch.io/game-development/engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Puzzle Script",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://itch.io/game-development/engines",
+   "text": "PuzzleScript",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Pyrogenesis": [
@@ -1184,6 +1552,20 @@
    "text": "🎉 QICI Engine",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Quest": [
+  {
+   "source": "url:https://www.ifwiki.org/Authoring_system",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Quest 5, Text Adventures Quest",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "REDengine 3": [
@@ -1224,6 +1606,26 @@
    "when": "2026-12-06"
   }
  ],
+ "RealLive": [
+  {
+   "source": "github:morkt/GARbro docs/supported.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://vndb.org/r/engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Real Live",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Rebel Fork Framework": [
   {
    "source": "https://github.com/ChessMax/awesome-game-engines",
@@ -1236,6 +1638,14 @@
    "text": "Rebel Fork Framework",
    "via": "authority-finds.py (game-engine.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Recoil": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Recoil Engine, Recoil RTS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Renzora Engine": [
@@ -1278,6 +1688,20 @@
    "when": "2026-12-06"
   }
  ],
+ "SiglusEngine": [
+  {
+   "source": "url:https://vndb.org/r/engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Siglus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Sim RPG Maker": [
   {
    "source": "batch-00.txt line 986",
@@ -1301,6 +1725,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Slipspace Engine": [
+  {
+   "source": "url:https://www.pcgamingwiki.com/wiki/Category:Engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Slipspace",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Spartan Engine": [
   {
    "source": "https://github.com/stevinz/awesome-game-engine-dev",
@@ -1315,6 +1753,34 @@
    "text": "🎉 Superpowers",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Swarm Engine": [
+  {
+   "source": "url:https://www.pcgamingwiki.com/wiki/Category:Engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Swarm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TADS": [
+  {
+   "source": "url:https://www.ifwiki.org/Authoring_system",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TADS 3, Text Adventure Development System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "TIC-80": [
@@ -1353,6 +1819,42 @@
    "when": "2026-12-21"
   }
  ],
+ "The Games Factory": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Games Factory, TGF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "The Quill": [
+  {
+   "source": "wiki:The Quill (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Quill",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tiger Engine": [
+  {
+   "source": "url:https://www.pcgamingwiki.com/wiki/Category:Engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Destiny engine, Tiger",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Torque": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_game_engines",
@@ -1373,6 +1875,14 @@
    "under": "refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Torque 2D": [
+  {
+   "source": "https://itch.io/game-development/engines",
+   "text": "Torque 2D",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Tribes Engine": [
@@ -1397,6 +1907,14 @@
    "text": "Turso3d",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TyranoBuilder": [
+  {
+   "source": "https://itch.io/game-development/engines",
+   "text": "TyranoBuilder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TyranoScript": [
@@ -1521,6 +2039,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Wolf RPG Editor": [
+  {
+   "source": "github:ellisonleao/magictools README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called WOLF RPG Editor, Wolf RPG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wonderland Engine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Wonderland",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "WorldForge": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_game_engines",
@@ -1534,6 +2074,14 @@
    "under": "refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "X-Ray Engine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called X-Ray",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Xash3D": [
@@ -1550,6 +2098,26 @@
    "text": "Game engine",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "YU-RIS": [
+  {
+   "source": "github:morkt/GARbro docs/supported.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://vndb.org/r/engines",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called YuRis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ZDoom": [
@@ -1698,6 +2266,14 @@
    "text": "nCine",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "www.flickgame.org": [
+  {
+   "source": "https://itch.io/game-development/engines",
+   "text": "www.flickgame.org",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ÖbEngine": [

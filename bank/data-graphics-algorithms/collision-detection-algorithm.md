@@ -9,16 +9,17 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 ## Works on my machine
 
 ## Null pointer exception
-- AABB tree | dynamic AABB tree | BB tree | bounding volume hierarchy | BVH | bounding box tree | bvh tree | bounding volume tree | DBVT (auto)
+- AABB tree | dynamic AABB tree | BB tree | bounding volume hierarchy | BVH | bounding box tree | bvh tree | bounding volume tree | DBVT | Dynamic BVH | Dynamic BVH in C# (auto)
 - binary space partitioning | BSP | BSP tree | Binary Space Partition | Binary space partition tree (auto)
 - spatial hash | spatial hashing | spatial hash grid | hash grid | Optimized spatial hashing (auto)
-- sweep and prune | sort and sweep | SaP (auto)
-- k-d tree | k-dimensional tree (auto)
-- uniform grid | spatial grid | grid broad phase | uniform spatial grid (auto)
+- sweep and prune | sort and sweep | SaP | Incremental sweep and prune | gSaP (auto)
+- k-d tree | k-dimensional tree | Adaptive k-d tree | Implicit k-d tree (auto)
+- uniform grid | spatial grid | grid broad phase | uniform spatial grid | Hierarchical grid (auto)
 - swept AABB | swept AABB test (auto)
 - OBB tree | oriented bounding box tree | oriented bounding box hierarchy (auto)
 - octree | oct tree | octree collision | Octal tree (auto)
 - Box pruning (auto)
+- BoxTree (auto)
 
 ## Memory leak
 - cell list | linked cell method (auto)
@@ -26,12 +27,30 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - Gilbert–Johnson–Keerthi distance algorithm (auto)
 - Multi-SAP (auto)
 - Speculative contacts (auto)
+- Automatic box pruning (auto)
+- SOLID (auto)
+- Signed distance field collision | SDF collision (auto)
 
 ## Race condition
-- GJK | Gilbert-Johnson-Keerthi | Cameron's enhanced GJK (auto)
+- GJK | Gilbert-Johnson-Keerthi | Cameron's enhanced GJK | Enhanced GJK (auto)
 - Bridson continuous collision detection | Bridson continuous collision (auto)
 - Devillers–Guigue triangle test (auto)
 - Muller–Preparata algorithm (auto)
+- O'Rourke convex polygon intersection (auto)
+- Additive CCD (auto)
+- Bernstein sign classification (auto)
+- Guigue-Devillers triangle-triangle test (auto)
+- HPCCD | Hybrid Parallel Continuous Collision Detection (auto)
+- Image-space collision detection (auto)
+- Interval root finder (auto)
+- Multi box pruning (auto)
+- OPCODE | Optimized Collision Detection (auto)
+- RSS tree | Rectangle swept sphere tree (auto)
+- openGJK (auto)
+- DEFORMCD (auto)
+- Discrete Voronoi Diagrams (DVD) | Fast Proximity Computation Using Discrete Voronoi Diagrams (auto)
+- Self-CCD (auto)
+- SWIFT++ (auto)
 
 ## Heisenbug
 - Lin–Canny | Lin-Canny closest features | Lin-Canny | Lin-Canny Closest Features Algorithm (auto)
@@ -69,6 +88,27 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - PQP | Proximity Query Package (auto)
 - Dynamic Plane Shifting BSP Traversal (auto)
 - Voxmap-PointShell (auto)
+- BVTT front tracking (auto)
+- C2A (auto)
+- CInDeR (auto)
+- DCOL (auto)
+- Growth distance (auto)
+- H-COLLIDE (auto)
+- H-Walk (auto)
+- Inner sphere tree (auto)
+- NBS contact detection (auto)
+- Normal cone culling (auto)
+- PIVOT (auto)
+- Provot's cubic CCD (auto)
+- Q-Collide (auto)
+- Quick-CULLIDE (auto)
+- QuickCD (auto)
+- RECODE (auto)
+- Representative triangles (auto)
+- Signed volumes method (auto)
+- TightCCD (auto)
+- gProximity (auto)
+- IMMPACT (auto)
 
 ## Bit Flip
 - Tight-Inclusion CCD
@@ -76,4 +116,4 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 
 ## Inbox
 - Nesterov-accelerated GJK (suggested: race)
-- O'Rourke convex polygon intersection (suggested: race)
+- Interval root finder CCD (suggested: race)

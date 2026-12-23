@@ -1,4 +1,88 @@
 {
+ "ACORN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "ACORN: predicate-agnostic filtered HNSW-based ANN search, published design"
+  }
+ ],
+ "AiSAQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "AiSAQ: all-in-storage ANNS with product quantization, disk-resident"
+  }
+ ],
+ "Anchor Graph Hashing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Anchor Graph Hashing: published learned hashing method for ANN"
+  }
+ ],
+ "BANG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "BANG: billion-scale GPU ANN graph search paper"
+  }
+ ],
+ "BBAnn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "BBAnn: billion-scale ANN, BigANN-benchmark disk method"
+  }
+ ],
+ "C2LSH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "C2LSH: collision counting LSH, published design"
+  }
+ ],
+ "CAPS": [
+  {
+   "first_why": "CAPS: filtered ANN partition index plausible, but unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "CAPS: practical partition index for filtered similarity search (Gupta et al. 2023)"
+  }
+ ],
+ "CXL-ANNS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "CXL-ANNS: published ANN system using CXL memory"
+  }
+ ],
+ "Cartesian k-means": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Cartesian k-means: published quantization method for ANN"
+  }
+ ],
  "Cluster with Auctions for Vector Search": [
   {
    "first_why": "Paper title on clustering with auctions for vector search; method name unclear.",
@@ -9,6 +93,42 @@
    "verdict": "reject",
    "when": "2026-12-18 01:23 UTC",
    "why": "Paper title, not a typeable method name"
+  }
+ ],
+ "DB-LSH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "DB-LSH: dynamic-bucketing LSH, published ANN design"
+  }
+ ],
+ "DPG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "DPG: diversified proximity graph, published graph ANN method"
+  }
+ ],
+ "ELPIS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "ELPIS: published graph-based ANN index using divide-and-conquer"
+  }
+ ],
+ "Entropy-based LSH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Entropy-based LSH: published LSH variant (Panigrahy)"
   }
  ],
  "Faiss + Intel SVS": [
@@ -44,6 +164,51 @@
    "why": "Filtered-DiskANN is a published filtered-search graph index (WWW 2023)."
   }
  ],
+ "FilteredVamana": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "FilteredVamana: filtered DiskANN variant from the paper"
+  }
+ ],
+ "GANNS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "GANNS: GPU-based graph ANN search method"
+  }
+ ],
+ "HCNNG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "HCNNG: hierarchical clustering-based nearest neighbor graph, published"
+  }
+ ],
+ "HM-ANN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "HM-ANN: heterogeneous memory graph ANN, published"
+  }
+ ],
+ "HQANN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "HQANN: hybrid query ANN method, published"
+  }
+ ],
  "IVFPQR": [
   {
    "of": "IVF-PQ",
@@ -52,6 +217,15 @@
    "verdict": "alias",
    "when": "2026-12-18 01:23 UTC",
    "why": "IVFPQR is IVFPQ with refinement; a variant of IVF-PQ, class name in FAISS."
+  }
+ ],
+ "K-means Hashing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "K-means Hashing: published ANN hashing method (He et al.)"
   }
  ],
  "Knowhere": [
@@ -63,6 +237,15 @@
    "why": "Knowhere is Milvus's vector search engine, listed in ann-benchmarks."
   }
  ],
+ "LM-DiskANN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "LM-DiskANN: low-memory DiskANN variant, published"
+  }
+ ],
  "LOPQ": [
   {
    "outcome": "accepted",
@@ -70,6 +253,72 @@
    "verdict": "accept",
    "when": "2026-12-22 05:10 UTC",
    "why": "Locally Optimized Product Quantization (Kalantidis & Avrithis 2014), a named PQ variant."
+  }
+ ],
+ "LSB-tree": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "LSB-tree: published LSH-based index for ANN"
+  }
+ ],
+ "LazyLSH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "LazyLSH: published LSH for fractional metrics ANN"
+  }
+ ],
+ "MI-File": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "MI-File: metric inverted file, published approximate similarity index"
+  }
+ ],
+ "NAPP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "NAPP: neighborhood approximation index, used in NMSLIB"
+  }
+ ],
+ "NHQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "NHQ: native hybrid query graph ANN, published"
+  }
+ ],
+ "PANNG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "PANNG: pruned ANNG graph index used in NGT"
+  }
+ ],
+ "PANNS": [
+  {
+   "first_why": "PANNS: small Python ANN library; obscure but likely real",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "panns: Python ANN library using random projection trees"
   }
  ],
  "PDX": [
@@ -82,6 +331,33 @@
    "verdict": "reject",
    "when": "2026-12-18 01:23 UTC",
    "why": "PDX is a vertical data layout used under indexes, not an index"
+  }
+ ],
+ "PM-LSH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "PM-LSH: projected-space LSH ANN method, published"
+  }
+ ],
+ "PP-Index": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "PP-Index: permutation prefix index, published ANN method"
+  }
+ ],
+ "PipeANN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "PipeANN: published disk-based ANN pipelined search system"
   }
  ],
  "Practical near neighbor search via group testing": [
@@ -105,6 +381,18 @@
    "why": "Query-aware LSH (Huang et al., VLDB 2015), published ANN hashing method."
   }
  ],
+ "R2LSH": [
+  {
+   "first_why": "R2LSH: likely a 2D-projection LSH paper, uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "R2LSH: ICDE 2020 LSH over two-dimensional projected spaces"
+  }
+ ],
  "RAFT": [
   {
    "first_why": "RAFT is NVIDIA's GPU library containing ANN algorithms; now cuVS; not clearly an index itself.",
@@ -125,6 +413,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:10 UTC",
    "why": "NVIDIA RAFT GPU ANN library (CAGRA, IVF-PQ), named in ann-benchmarks"
+  },
+  {
+   "first_why": "RAFT is NVIDIA's GPU library containing ANN algorithms; now cuVS; not clearly an index itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "NVIDIA RAFT GPU ANN library (CAGRA, IVF-PQ), named in ann-benchmarks"
   }
  ],
  "Residual Quantization with Implicit Neural Codebooks": [
@@ -137,6 +435,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:23 UTC",
    "why": "Paper title; the method's name is QINCo"
+  }
+ ],
+ "SK-LSH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "SK-LSH: sorting-keys LSH, published ANN index"
   }
  ],
  "SOAR": [
@@ -157,6 +464,15 @@
    "why": "SPFresh: incremental in-place update for SPANN-style vector index (SOSP 2023)."
   }
  ],
+ "SRS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "SRS: tiny-index projection-based ANN method, published"
+  }
+ ],
  "Scalable Nearest Neighbor Search with Compact Codes": [
   {
    "outcome": "rejected",
@@ -164,6 +480,51 @@
    "verdict": "reject",
    "when": "2026-12-18 01:23 UTC",
    "why": "Paper title, not a named index; a sentence-like title."
+  }
+ ],
+ "SeRF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "SeRF: segment graph for range-filtering ANN, published"
+  }
+ ],
+ "Semantic Hashing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Semantic Hashing: Salakhutdinov-Hinton learned hashing for similarity search"
+  }
+ ],
+ "Spherical Hashing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Spherical Hashing: published binary hashing ANN method"
+  }
+ ],
+ "Stitched-Vamana": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "Stitched-Vamana: filtered DiskANN variant from the paper"
+  }
+ ],
+ "SymphonyQG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "SymphonyQG: graph ANN with quantization, published"
   }
  ],
  "VQLite": [
@@ -178,6 +539,24 @@
    "why": "Vector-quantization ANN search library listed on awesome-vector-search"
   }
  ],
+ "iRangeGraph": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "iRangeGraph: range-filtering ANN graph index, published"
+  }
+ ],
+ "ip-NSW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "ip-NSW: graph index for maximum inner product search (Morozov & Babenko 2018)."
+  }
+ ],
  "randomized k-d trees": [
   {
    "of": "FLANN randomized KD-trees",
@@ -186,6 +565,23 @@
    "verdict": "alias",
    "when": "2026-12-22 05:10 UTC",
    "why": "Randomized KD-tree forests are the same design as FLANN's randomized KD-trees."
+  },
+  {
+   "of": "FLANN",
+   "outcome": "aliased to FLANN",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "FLANN's randomized KD-tree forest; scope lists KD-tree forests/FLANN randomized KD-trees"
+  }
+ ],
+ "τ-MNG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-22 22:56 UTC",
+   "why": "τ-MNG: published graph ANN index (Peng et al., SIGMOD 2023), tau-monotonic neighborhood graph."
   }
  ]
 }

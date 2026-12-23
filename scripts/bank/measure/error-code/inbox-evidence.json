@@ -1,10 +1,26 @@
 {
+ "ABA routing number check digit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ABA checksum, routing number checksum",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Algebraic geometry code": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_algebraic_coding_theory_topics",
    "text": "Algebraic geometry code",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BASE-R FEC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FC-FEC, Firecode FEC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Bacon–Shor code": [
@@ -39,12 +55,178 @@
    "when": "2026-12-07"
   }
  ],
+ "CRC-15-CAN": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Cyclic_redundancy_check",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CAN CRC, CRC-15, CRC-15-CAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-16": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CRC-16-ANSI, CRC-16-IBM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-16/DNP": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CRC-16-DNP, DNP3 CRC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-16/MODBUS": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CRC-16-MODBUS, Modbus CRC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-16/XMODEM": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CRC-16-XMODEM, XMODEM CRC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-32/BZIP2": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CRC-32-BZIP2, bzip2 CRC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-32/MPEG-2": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MPEG-2 CRC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-32Q": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Cyclic_redundancy_check",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CRC-32/AIXM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CRC-64": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "CRC-64/XZ": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CRC-64-XZ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-8/AUTOSAR": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CRC-8-AUTOSAR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CRC-8/MAXIM-DOW": [
+  {
+   "source": "url:https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CRC-8/MAXIM, Dallas 1-Wire CRC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CSS code": [
@@ -84,6 +266,26 @@
    "under": "Wikipedia Category:Error detection and correction (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "wiki:Chipkill",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SDDC, chipkill ECC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Clay code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Clay codes, coupled-layer code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Concatenated code": [
@@ -102,6 +304,20 @@
    "when": "2026-12-07"
   }
  ],
+ "DNA Fountain": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/DNA_digital_data_storage",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DNA Fountain code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Duo-binary turbo code": [
   {
    "source": "model memory",
@@ -116,6 +332,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "EVENODD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called EVENODD code, even-odd code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Even-weight code": [
@@ -148,12 +372,36 @@
    "when": "2026-12-06"
   }
  ],
+ "G.709 FEC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GFEC, RS(255,239)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Gottesman–Kitaev–Preskill code": [
   {
    "source": "https://en.wikipedia.org/wiki/Gottesman%E2%80%93Kitaev%E2%80%93Preskill_code",
    "text": "Quantum error correcting code",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "HEDGES": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HEDGES code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Helberg code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Helberg codes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hexacode": [
@@ -172,6 +420,54 @@
    "when": "2026-12-21"
   }
  ],
+ "ISIN check digit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ISO 6346 check digit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called container check digit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ISO 7064 MOD 11-10": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MOD 11,10, MOD 11-10, Mod 11-10",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ISO 7064 MOD 11-2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MOD 11-2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ISO 7064 MOD 37,36": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MOD 37,36, Mod 37-36",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ISO 7064 MOD 97-10": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MOD 97-10, mod 97",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ISO/IEC 7064": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Error_detection_and_correction",
@@ -180,12 +476,72 @@
    "when": "2026-12-07"
   }
  ],
+ "ISSN check digit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ISSN checksum",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "KP4 FEC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KP-FEC, RS(544,514)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "KR4 FEC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KR-FEC, RS(528,514)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Knuth balanced code": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "LDPC-Staircase": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called LDPC Staircase code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LDPC-Triangle": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called LDPC Triangle code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Liberation code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Liberation codes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lifted-product code": [
@@ -202,6 +558,14 @@
    "text": "Linear code",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Moore code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Moore ARQ code, van Duuren code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Online codes": [
@@ -252,12 +616,28 @@
    "when": "2026-12-21"
   }
  ],
+ "Row-Diagonal Parity": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RDP, RDP code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SFV (Simple File Verification)": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_algebraic_coding_theory_topics",
    "text": "SFV",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "STAR code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called STAR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Serially concatenated convolutional codes": [
@@ -281,6 +661,14 @@
    "text": "Code used in quantum error correction",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Sliding Window RLC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RLC FEC, sliding window random linear code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Snake-in-the-box code": [
@@ -345,6 +733,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Tenengolts code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called non-binary VT code, q-ary VT code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Two-out-of-five code": [
   {
    "source": "https://en.wikipedia.org/wiki/Two-out-of-five_code",
@@ -361,6 +757,14 @@
    "when": "2026-12-21"
   }
  ],
+ "UPC check digit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called UPC-A check digit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VIN check digit": [
   {
    "source": "model memory",
@@ -369,12 +773,156 @@
    "when": "2026-12-21"
   }
  ],
+ "Varshamov-Tenengolts code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VT code, Varshamov–Tenengolts code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "X-Code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called X-code array code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zipper code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called zipper codes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "binary Golay code": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "bivariate bicycle code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BB code, gross code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cFEC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 400ZR CFEC, concatenated FEC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cat code": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Quantum_error_correction",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called cat qubit code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "color code": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Quantum_error_correction",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Color code",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called colour code, topological color code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "marker code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called marker codes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "oFEC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OpenROADM FEC, open FEC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "random linear network coding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RLNC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "regenerating code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MSR code, regenerating codes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "residue code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called mod-3 residue code, residue check",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "spinal codes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called spinal code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "toric code": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Quantum_error_correction",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Kitaev code, Kitaev toric code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "watermark code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Davey-MacKay code, Davey-MacKay watermark code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

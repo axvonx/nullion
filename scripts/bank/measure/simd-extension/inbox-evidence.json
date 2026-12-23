@@ -1,4 +1,26 @@
 {
+ "3DNow! Professional": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/3DNow!",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 3DNow Professional, 3DNow! Pro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ARMv6 SIMD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ARM media instructions, ARMv6 media extensions",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Alpha MVI": [
   {
    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
@@ -23,12 +45,178 @@
    "when": "2026-12-07"
   }
  ],
- "HiFi": [
+ "Double Hummer": [
   {
    "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
+   "under": "named by claude-opus-5-6-r1; also called Blue Gene/L double FPU, PowerPC 440 FP2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ESP32-S3 PIE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PIE, Processor Instruction Extensions, Xtensa PIE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FEAT_DotProd": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/AArch64/AArch64Features.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ASIMDDP, Arm dot product extension, DotProd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FEAT_FCMA": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/AArch64/AArch64Features.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Arm complex number extension, FCMA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FEAT_FHM": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/AArch64/AArch64Features.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ASIMDFHM, FP16FML",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FEAT_RDM": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/AArch64/AArch64Features.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ASIMDRDM, RDMA, rounding double multiply accumulate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FEAT_SVE_AES": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/AArch64/AArch64Features.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SVE AES, SVE2-AES",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FEAT_SVE_BitPerm": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/AArch64/AArch64Features.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SVE BitPerm, SVE2 BitPerm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HPC-ACE": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/SPARC64_V",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called High Performance Computing - Arithmetic Computational Extensions",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HPC-ACE2": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/SPARC64_V",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HPC-ACE 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Helium": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Helium floating point, MVE floating point",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM 3090 Vector Facility": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3090 VF, S/370 vector facility, System/370 Vector Facility",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LRBni": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Larrabee New Instructions",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MAX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/3DNow!",
+   "text": "MAX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MAX-2": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Multimedia_Acceleration_eXtensions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Multimedia Acceleration eXtensions 2, PA-RISC MAX-2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MIPS DSP ASE": [
@@ -71,6 +259,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MXU2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ingenic MXU2, XBurst MXU2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PA-RISC MAX": [
   {
    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
@@ -87,12 +283,28 @@
    "when": "2026-12-21"
   }
  ],
+ "QPX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Blue Gene/Q QPX, Quad Processing eXtension",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RISC-V P extension": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "SPE2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Signal Processing Engine 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SSE4.2": [
@@ -122,6 +334,178 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FEAT_SVE2p2, SVE2p2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "System/370 Vector Facility": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IBM 3090 Vector Facility",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VDSPv2": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/CSKY/CSKY.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called C-SKY VDSPv2, CSKY VDSP2, VDSP2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vector Facility for z/Architecture": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called VX, VXE0, s390x vector facility, z/Architecture vector facility, z13 vector, z13 vector facility",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vector-Enhancements Facility 2": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/SystemZ/SystemZFeatures.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called VXE2, vector enhancements facility 2, vxe2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vector-Enhancements Facility 3": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/SystemZ/SystemZFeatures.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VXE3, vector enhancements facility 3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "XCVsimd": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/RISCV/RISCVFeatures.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CORE-V SIMD, CORE-V SIMD extension",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "XpulpNN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Xpulp NN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "XpulpV2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PULP SIMD extension, Xpulp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zve32f": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/RISCV/RISCVFeatures.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called zve32f",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zve64f": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/RISCV/RISCVFeatures.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called zve64f",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zve64x": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/RISCV/RISCVFeatures.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called zve64x",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zvfbfwma": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/RISCV/RISCVFeatures.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called vector BF16 widening multiply-add extension",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zvfhmin": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/RISCV/RISCVFeatures.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called minimal vector half-precision extension, zvfhmin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "iWMMXt2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called WMMX2, Wireless MMX 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

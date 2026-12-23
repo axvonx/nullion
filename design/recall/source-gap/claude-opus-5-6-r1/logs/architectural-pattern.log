@@ -1,0 +1,22 @@
+--- opus call, 46s, exit 0, prompt 9810 chars, stdout 8825 chars
+ ["active object pattern"]},
+{"name": "Presentation-Abstraction-Control", "aliases": ["PAC"]},
+{"name": "Reflection", "aliases": ["reflection pattern", "open implementation"]},
+{"name": "Interceptor", "aliases": ["interceptor pattern"]},
+{"name": "Component Configurator", "aliases": ["service configurator"]}],
+"sources": [
+{"kind": "url", "ref": "https://www.dre.vanderbilt.edu/~schmidt/POSA/POSA2/", "path": "", "why": "POSA2 pattern overview"},
+{"kind": "wiki", "ref": "Category:Software design patterns", "path": "", "why": "holds many POSA articles"}]},
+{"kind": "Operating system kernel structures", "why": "Kernel designs sit in operating-system categories, and the harvested kernel tree documents one design rather than listing the alternatives.", "answers": [
+{"name": "Monolithic kernel", "aliases": ["monolithic kernel architecture"]},
+{"name": "Hybrid kernel", "aliases": ["hybrid kernel architecture"]},
+{"name": "Exokernel", "aliases": ["exokernel architecture"]},
+{"name": "Unikernel", "aliases": ["library operating system", "libOS"]},
+{"name": "Multikernel", "aliases": ["multikernel architecture"]},
+{"name": "Nanokernel", "aliases": ["picokernel"]},
+{"name": "Separation kernel", "aliases": ["MILS architecture"]}],
+"sources": [
+{"kind": "wiki", "ref": "Category:Operating system kernels", "path": "", "why": "kernel design articles"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Kernel_(operating_system)", "path": "", "why": "section on kernel design approaches"}]}
+]}
+stderr: usage: 6826 in, 4621 out

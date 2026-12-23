@@ -8,6 +8,15 @@
    "why": "Martin's abstractness metric (A) for packages"
   }
  ],
+ "Access to Foreign Data (ATFD)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "ATFD is a known design-flaw detection metric (Marinescu, Lanza)."
+  }
+ ],
  "Afferent coupling": [
   {
    "outcome": "accepted",
@@ -15,6 +24,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:58 UTC",
    "why": "Martin's afferent coupling (Ca), listed in scope"
+  }
+ ],
+ "All-uses coverage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "All-uses is a classic data-flow coverage criterion (Rapps-Weyuker)."
+  }
+ ],
+ "Attribute inheritance factor (AIF)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "AIF is a MOOD metric (Brito e Abreu)."
+  }
+ ],
+ "Boolean expression complexity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Checkstyle's named metric for boolean operators per expression; published in tool docs."
+  }
+ ],
+ "Bus factor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Bus factor is a well-known project risk measure with a Wikipedia article."
   }
  ],
  "COCOMO": [
@@ -34,6 +79,60 @@
    "verdict": "alias",
    "when": "2026-12-22 05:58 UTC",
    "why": "Successor version of COCOMO model"
+  },
+  {
+   "of": "COCOMO",
+   "outcome": "aliased to COCOMO",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "COCOMO II is a version of COCOMO; scope lists COCOMO as one answer."
+  }
+ ],
+ "CPU usage": [
+  {
+   "of": "CPU utilization",
+   "outcome": "left: alias of 'CPU utilization', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "CPU usage is another name for CPU utilization."
+  }
+ ],
+ "CPU utilization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "CPU utilization is a standard runtime performance measure."
+  }
+ ],
+ "CRAP score": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "CRAP score combines complexity and coverage; published by Savoia."
+  }
+ ],
+ "Change entropy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Hassan's code change entropy is a published defect-prediction metric."
+  }
+ ],
+ "Class fan-out complexity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Checkstyle's ClassFanOutComplexity is a named metric documented in tool docs."
   }
  ],
  "Clone coverage": [
@@ -46,6 +145,30 @@
    "verdict": "accept",
    "when": "2026-12-22 05:58 UTC",
    "why": "Published clone-detection metric: share of code covered by clones (Juergens, ConQAT)."
+  }
+ ],
+ "Code age": [
+  {
+   "first_why": "Code age is generic; published definition unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Code age is a named behavioral code analysis metric (Tornhill) and a defect-prediction feature."
+  }
+ ],
+ "Code ownership": [
+  {
+   "first_why": "Code ownership metric (Bird et al.) exists, but the title is a generic concept.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Ownership metric from Bird et al., 'Don't touch my code'; a published measure."
   }
  ],
  "Complexity": [
@@ -66,6 +189,42 @@
    "why": "Named metric family, like DORA metrics"
   }
  ],
+ "Cost Performance Index": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Cost Performance Index is an earned value management metric, used in software projects."
+  }
+ ],
+ "Cost Variance": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Cost Variance is an earned value management metric."
+  }
+ ],
+ "Cumulative Layout Shift (CLS)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Cumulative Layout Shift is a Core Web Vitals metric."
+  }
+ ],
+ "Data Access Metric": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Data Access Metric is a QMOOD design metric (Bansiya and Davis)."
+  }
+ ],
  "Defect detection percentage": [
   {
    "outcome": "accepted",
@@ -75,6 +234,15 @@
    "why": "Defect detection percentage, a known testing metric"
   }
  ],
+ "Defect injection rate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Defect injection rate is a standard quality process metric."
+  }
+ ],
  "Defect leakage": [
   {
    "outcome": "accepted",
@@ -82,6 +250,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:58 UTC",
    "why": "Defect leakage, a known quality metric"
+  }
+ ],
+ "Defect rejection ratio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Defect rejection ratio is a recognized defect process metric."
   }
  ],
  "Distance from the main sequence": [
@@ -103,6 +280,61 @@
    "verdict": "accept",
    "when": "2026-12-22 05:58 UTC",
    "why": "Defined SRE reliability measure: allowed unreliability, 1 minus the SLO."
+  },
+  {
+   "first_why": "SRE concept; a budget more than a measure",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Defined SRE reliability measure: allowed unreliability, 1 minus the SLO."
+  }
+ ],
+ "Error budget burn rate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Error budget burn rate is an SRE metric from the Google SRE workbook."
+  }
+ ],
+ "Failed deployment recovery time": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Failed deployment recovery time is the renamed DORA MTTR metric."
+  }
+ ],
+ "First Contentful Paint (FCP)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "First Contentful Paint is a standard web performance metric."
+  }
+ ],
+ "First Input Delay (FID)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "First Input Delay was a Core Web Vitals metric."
+  }
+ ],
+ "First Meaningful Paint (FMP)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "First Meaningful Paint was a Lighthouse performance metric, now deprecated."
   }
  ],
  "Flow efficiency": [
@@ -114,6 +346,33 @@
    "why": "Flow efficiency, a lean delivery metric"
   }
  ],
+ "Flow load": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Flow load is a Flow Framework metric measuring work in progress."
+  }
+ ],
+ "Flow time": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Flow time is a Flow Framework metric (Kersten)."
+  }
+ ],
+ "Flow velocity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Flow velocity is a named Kanban/SAFe flow metric (items completed per period)."
+  }
+ ],
  "Four golden signals": [
   {
    "outcome": "accepted",
@@ -121,6 +380,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:58 UTC",
    "why": "Named metric family from Google SRE book"
+  }
+ ],
+ "Halstead complexity": [
+  {
+   "of": "Halstead complexity measures",
+   "outcome": "aliased to Halstead complexity measures",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Near-identical name for the Halstead complexity measures family."
   }
  ],
  "Halstead delivered bugs": [
@@ -141,6 +410,15 @@
    "why": "Halstead program length (N)"
   }
  ],
+ "IFPUG function points": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "IFPUG function points are a standardized size measure, ISO 20926."
+  }
+ ],
  "Ideal days": [
   {
    "first_why": "Estimation unit like story points; less formally defined",
@@ -151,6 +429,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:58 UTC",
    "why": "Named agile estimation unit (Cohn), analogous to story points, which are in scope."
+  }
+ ],
+ "Interaction to Next Paint (INP)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Interaction to Next Paint is a Core Web Vitals metric."
   }
  ],
  "KLOC": [
@@ -198,6 +485,18 @@
    "why": "Logical lines of code, a size metric (LLOC)"
   }
  ],
+ "Loop coverage": [
+  {
+   "first_why": "Loop coverage is a code coverage criterion; borderline between metric and criterion.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Named code coverage criterion, like branch coverage; listed on Wikipedia."
+  }
+ ],
  "Loose Class Cohesion (LCC)": [
   {
    "outcome": "accepted",
@@ -240,6 +539,27 @@
    "why": "SonarQube-documented metric; tool-named metrics are in scope."
   }
  ],
+ "Mean time to acknowledge (MTTA)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "MTTA is a standard incident response metric."
+  }
+ ],
+ "Memory usage": [
+  {
+   "first_why": "Memory usage is a generic runtime measure, not clearly a named metric.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "reject",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Generic runtime word, not a specifically named metric."
+  }
+ ],
  "Method Inheritance Factor (MIF)": [
   {
    "outcome": "accepted",
@@ -247,6 +567,36 @@
    "verdict": "accept",
    "when": "2026-12-22 05:58 UTC",
    "why": "MIF, MOOD metric"
+  }
+ ],
+ "Misra and Bhavsar": [
+  {
+   "first_why": "Misra and Bhavsar is an author-named MOOD-page entry, likely a complexity metric name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "reject",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Author names cited on the MOOD page, not a metric."
+  }
+ ],
+ "Multiple condition coverage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Multiple condition coverage is a standard structural coverage criterion."
+  }
+ ],
+ "NESMA function points": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "NESMA function points are an ISO-standardized sizing method."
   }
  ],
  "NPath complexity": [
@@ -277,6 +627,39 @@
    "why": "Nines express availability"
   }
  ],
+ "Non-commenting source statements (NCSS)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "NCSS is a known size metric used by JavaNCSS."
+  }
+ ],
+ "PF": [
+  {
+   "first_why": "PF is the MOOD Polymorphism Factor abbreviation; ambiguous standing alone.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "PF: MOOD Polymorphism Factor, an established abbreviation."
+  }
+ ],
+ "Parameter value coverage": [
+  {
+   "first_why": "Parameter value coverage is a coverage criterion in testing; obscure, borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Named code coverage criterion listed in the code coverage literature."
+  }
+ ],
  "Person-months": [
   {
    "first_why": "Effort unit, COCOMO output; borderline unit not metric",
@@ -287,6 +670,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:58 UTC",
    "why": "COCOMO's effort unit, listed under the size sub-kind."
+  }
+ ],
+ "Phase containment effectiveness": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Phase containment effectiveness is an established defect-containment process metric."
+  }
+ ],
+ "Probability of failure on demand": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "PFD/POFOD is a standard reliability measure in IEC 61508 and Sommerville."
   }
  ],
  "Proportional set size": [
@@ -315,6 +716,52 @@
    "verdict": "accept",
    "when": "2026-12-22 05:58 UTC",
    "why": "Named estimation model like COCOMO, which the estimation sub-kind includes."
+  },
+  {
+   "first_why": "Estimation model, like COCOMO, but not a metric per se",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Named estimation model like COCOMO, which the estimation sub-kind includes."
+  }
+ ],
+ "Queries per second": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "QPS is a standard throughput performance metric."
+  }
+ ],
+ "Region coverage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Region coverage is an LLVM coverage metric."
+  }
+ ],
+ "Relative code churn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Relative code churn is Nagappan and Ball's published defect predictor."
+  }
+ ],
+ "Reliability rating": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "SonarQube reliability rating is a named A-E metric in tool documentation."
   }
  ],
  "Remediation cost": [
@@ -327,6 +774,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:58 UTC",
    "why": "Defined SQALE measure behind the technical debt index."
+  },
+  {
+   "first_why": "SQALE/Sonar concept; generic term",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Defined SQALE measure behind the technical debt index."
+  }
+ ],
+ "Remediation effort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "SonarQube remediation effort is a named measure of technical debt."
   }
  ],
  "Requirements coverage": [
@@ -373,6 +839,53 @@
    "verdict": "alias",
    "when": "2026-12-22 05:58 UTC",
    "why": "SQALE's index is the SQALE measure"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "SQALE index is a named technical-debt measure in SQALE method."
+  }
+ ],
+ "SQALE rating": [
+  {
+   "of": "SQALE index",
+   "outcome": "left: alias of 'SQALE index', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "alias",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "SQALE rating is a grade derived from the SQALE index."
+  }
+ ],
+ "Schedule Performance Index": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "SPI is a standard earned value metric used in software projects."
+  }
+ ],
+ "Schedule variance": [
+  {
+   "first_why": "Schedule variance is an earned value metric; general project management, not software-specific.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Earned-value process metric used in software project measurement."
+  }
+ ],
+ "Security rating": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "SonarQube security rating is a named metric in tool documentation."
   }
  ],
  "Service level indicator": [
@@ -384,6 +897,36 @@
    "why": "SLI is a named measure of service performance"
   }
  ],
+ "Speed Index": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Speed Index is a WebPageTest/Lighthouse page-load metric."
+  }
+ ],
+ "Sum of coupling": [
+  {
+   "first_why": "Sum of coupling is obscure; the published definition is not confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Sum of coupling (SOC) is a temporal coupling metric in Code Maat/Tornhill."
+  }
+ ],
+ "Temporal coupling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Temporal (change) coupling is a named coupling measure (Tornhill, Gall)."
+  }
+ ],
  "Tight Class Cohesion (TCC)": [
   {
    "outcome": "accepted",
@@ -391,6 +934,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:58 UTC",
    "why": "TCC, Bieman and Kang cohesion metric"
+  }
+ ],
+ "Time to Interactive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Time to Interactive is a Lighthouse performance metric."
   }
  ],
  "Time to first byte (TTFB)": [
@@ -412,6 +964,24 @@
    "why": "Time to restore service is MTTR/DORA recovery time"
   }
  ],
+ "Total Blocking Time": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Total Blocking Time is a Lighthouse performance metric."
+  }
+ ],
+ "Unadjusted function points": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Unadjusted function points is a named function point analysis size measure."
+  }
+ ],
  "WEAVE score": [
   {
    "outcome": "accepted",
@@ -419,6 +989,42 @@
    "verdict": "accept",
    "when": "2026-12-18 02:52 UTC",
    "why": "WEAVE score is a listed software metric on Wikipedia's Software metric page."
+  }
+ ],
+ "Weight of Class": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Weight of Class is a known design-flaw detection metric (Lanza and Marinescu)."
+  }
+ ],
+ "Work in progress": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "WIP is a standard Kanban flow metric."
+  }
+ ],
+ "Work item age": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "accept",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "Work item age is a named Kanban flow metric."
+  }
+ ],
+ "includeProcessedEventEntries": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
+   "verdict": "reject",
+   "when": "2026-12-22 21:43 UTC",
+   "why": "A web-vitals config option, not a metric."
   }
  ]
 }

@@ -1,4 +1,130 @@
 {
+ "Alligator noise": [
+  {
+   "source": "url:https://www.sidefx.com/docs/houdini/nodes/vop/curlnoise.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Houdini alligator noise, alligator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Anisotropic noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Goldberg anisotropic noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Better gradient noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Kensler noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bitangent noise": [
+  {
+   "source": "github:atyuwen/bitangent_noise README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called bitangent curl noise, bitangent_noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Blistered turbulence": [
+  {
+   "source": "url:https://help.maxon.net/r3d/maya/en-us/Content/html/Maxon+Noise.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called blistered turbulence noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Buya noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Buya",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cubist noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cubist",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Curly-Alligator noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called curly alligator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cyclostationary Gabor noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called cyclostationary noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Displaced turbulence": [
+  {
+   "source": "url:https://help.maxon.net/r3d/maya/en-us/Content/html/Maxon+Noise.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called displaced turbulence noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Divergence-free noise": [
+  {
+   "source": "github:atyuwen/bitangent_noise README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called divergence free noise, incompressible noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Erosion noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called eroded noise, erosion fBm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Gabor noise": [
   {
    "source": "model memory",
@@ -23,6 +149,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Hermite noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hermite spline noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Inigo Quilez gradient noise": [
   {
    "source": "unknown",
@@ -36,6 +170,26 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "url:https://www.decarpentier.nl/scape-procedural-extensions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called jordan noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lattice convolution noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called convolution noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Local random-phase noise": [
@@ -44,6 +198,44 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Luka noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Luka",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Musgrave noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Musgrave texture",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Naki noise": [
+  {
+   "source": "url:https://help.maxon.net/r3d/maya/en-us/Content/html/Maxon+Noise.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Naki",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nutous noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nutous",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OpenSimplex2": [
@@ -74,6 +266,44 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called periodic Perlin noise, tiling Perlin noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Perlin surflet noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Perlin surflet, surflet noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Polka dot noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called polkadot noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Simplex cellular noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called simplex Worley noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Simplex curl noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called curl simplex noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Simplex noise (Gustavson)": [
@@ -92,6 +322,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Stars noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called star noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Swiss turbulence": [
   {
    "source": "model memory",
@@ -108,6 +346,28 @@
    "when": "2026-12-21"
   }
  ],
+ "Uber noise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ubernoise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VL noise": [
+  {
+   "source": "url:https://help.maxon.net/r3d/maya/en-us/Content/html/Maxon+Noise.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Wavelet turbulence": [
   {
    "source": "model memory",
@@ -122,6 +382,64 @@
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Chebyshev Worley, Chebyshev noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called billowy Worley, inverse Worley noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Manhattan Worley, Manhattan noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called periodic Worley noise, tiling Worley noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cellular fBm, fractal Worley noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "fBm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called fBm with derivatives, noise derivatives fBm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called fBm surface, fractional Brownian field",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "flow noise": [
+  {
+   "source": "github:stegu/psrdnoise README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called flow simplex noise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ridged multifractal": [

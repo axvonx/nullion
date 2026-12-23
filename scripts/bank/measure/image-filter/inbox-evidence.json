@@ -15,6 +15,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Anime4K": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Anime 4K",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Area averaging": [
   {
    "source": "model memory",
@@ -31,6 +39,28 @@
    "when": "2026-12-21"
   }
  ],
+ "ArtCNN": [
+  {
+   "source": "https://github.com/libretro/slang-shaders/edge-smoothing",
+   "text": "artcnn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "B-spline": [
+  {
+   "source": "wiki:B-spline",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Spline, cubic B-spline",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BM3D": [
   {
    "source": "https://en.wikipedia.org/wiki/Block-matching_and_3D_filtering",
@@ -39,20 +69,48 @@
    "when": "2026-12-07"
   }
  ],
+ "Blackman": [
+  {
+   "source": "github:ImageMagick/ImageMagick MagickCore/resize.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Blackman filter, Blackman window",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Blackman window": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Blackman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bloom": [
+  {
+   "source": "wiki:Bloom (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bloom effect, light bloom",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "COSFIRE": [
   {
    "source": "https://en.wikipedia.org/wiki/COSFIRE",
    "text": "Trainable filter for computer vision",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Cartoon": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "Census transform": [
@@ -71,6 +129,30 @@
    "when": "2026-12-21"
   }
  ],
+ "Contrast Adaptive Sharpening": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AMD CAS, CAS, FidelityFX CAS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Crystallize": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called crystallise",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Deblocking filter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pixel-art_scaling_algorithms",
+   "text": "Deblocking",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Deriche edge detector": [
   {
    "source": "https://en.wikipedia.org/wiki/Edge_detection",
@@ -79,12 +161,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Durand bilateral tone mapping": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Durand",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Entropy filter": [
   {
    "source": "https://scikit-image.org/docs/0.20.x/api/skimage.filters.rank.html",
    "text": "skimage.filters.rank.entropy",
    "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "FSR": [
+  {
+   "source": "https://github.com/libretro/glsl-shaders/",
+   "text": "fsr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/libretro/slang-shaders/edge-smoothing",
+   "text": "fsr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "FXAA": [
@@ -119,6 +223,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Fattal tone mapping": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Fattal, Fattal02",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FidelityFX Super Resolution 1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EASU, FSR 1, FSR1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Frangi filter": [
   {
    "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
@@ -127,12 +247,40 @@
    "when": "2026-12-06"
   }
  ],
+ "Frei-Chen": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Edge_detection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Frei-Chen edge detector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Frei–Chen operator": [
   {
    "source": "https://en.wikipedia.org/wiki/Edge_detection",
    "text": "Frei–Chen operator",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Frost filter": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Speckle_(interference)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Frost speckle filter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Gaussian high-pass filter": [
@@ -149,6 +297,20 @@
    "text": "General mn-type image filter",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Hann": [
+  {
+   "source": "github:ImageMagick/ImageMagick MagickCore/resize.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hann window, Hanning",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Haralick edge detector": [
@@ -207,12 +369,64 @@
    "when": "2026-12-06"
   }
  ],
+ "Jinc": [
+  {
+   "source": "github:ImageMagick/ImageMagick MagickCore/resize.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bessel filter, EWA Jinc, EWA Lanczos, jinc filter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Kaiser filter": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Kawase blur": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dual Kawase, dual Kawase blur",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kopf-Lischinski": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Pixel-art_scaling_algorithms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Depixelizing Pixel Art",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kuan filter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kuan",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "L0 smoothing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called L0 gradient minimization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lanczos-2": [
@@ -244,6 +458,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Lee filter": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Speckle_(interference)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lee speckle filter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Lens blur": [
   {
    "source": "model memory",
@@ -266,6 +494,14 @@
    "text": "Log Gabor filter",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MLAA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called morphological antialiasing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Majority filter": [
@@ -308,12 +544,68 @@
    "when": "2026-12-07"
   }
  ],
+ "NEDI": [
+  {
+   "source": "https://github.com/libretro/glsl-shaders/",
+   "text": "nedi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/libretro/slang-shaders/edge-smoothing",
+   "text": "nedi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NIS": [
+  {
+   "source": "https://github.com/libretro/slang-shaders/edge-smoothing",
+   "text": "nis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nevatia-Babu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Nevatia-Babu operator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Notch filter": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Omniscale": [
+  {
+   "source": "github:libretro/glsl-shaders",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OmniScale",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/libretro/glsl-shaders/",
+   "text": "omniscale",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/libretro/slang-shaders/edge-smoothing",
+   "text": "omniscale",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Optimum \"L\" filter": [
@@ -330,6 +622,14 @@
    "text": "Oriented energy filters",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Ostromoukhov dithering": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called variable-coefficient error diffusion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Percentile filter": [
@@ -396,6 +696,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Robidoux": [
+  {
+   "source": "github:ImageMagick/ImageMagick MagickCore/resize.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Robidoux filter, Robidoux sharp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Robidoux Sharp": [
+  {
+   "source": "github:ImageMagick/ImageMagick MagickCore/resize.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Robidoux Sharp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Robinson compass mask": [
   {
    "source": "https://en.wikipedia.org/wiki/Edge_detection",
@@ -412,6 +740,54 @@
    "when": "2026-12-21"
   }
  ],
+ "RotSprite": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Pixel-art_scaling_algorithms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rot Sprite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SABR": [
+  {
+   "source": "github:libretro/glsl-shaders",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called sabr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/libretro/glsl-shaders/",
+   "text": "sabr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/libretro/slang-shaders/edge-smoothing",
+   "text": "sabr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SMAA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called enhanced subpixel morphological antialiasing, subpixel morphological anti-aliasing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SUSAN": [
   {
    "source": "https://en.wikipedia.org/wiki/Edge_detection",
@@ -426,6 +802,52 @@
    "text": "sato",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ScaleFX": [
+  {
+   "source": "github:libretro/glsl-shaders",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:libretro/slang-shaders edge-smoothing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Pixel-art_scaling_algorithms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Scale FX, scalefx",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/libretro/glsl-shaders/",
+   "text": "scalefx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/libretro/slang-shaders/edge-smoothing",
+   "text": "scalefx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ScaleNx": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pixel-art_scaling_algorithms",
+   "text": "ScaleNx in Python",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Scharr": [
@@ -450,6 +872,42 @@
    "when": "2026-12-21"
   }
  ],
+ "Sierra Lite": [
+  {
+   "source": "github:makew0rld/dither error_diffusers.go",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Filter Lite, Sierra-2-4A",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sierra dithering": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Dither",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Frankie Sierra dithering, Sierra, Sierra Lite, Sierra-3, Two-row Sierra",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sinc interpolation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pixel-art_scaling_algorithms",
+   "text": "sinc interpolation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Sobel (horizontal)": [
   {
    "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
@@ -466,12 +924,56 @@
    "when": "2026-12-06"
   }
  ],
+ "Spline36": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Spline 36",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Steerable filter": [
   {
    "source": "https://en.wikipedia.org/wiki/Steerable_filter",
    "text": "Image processing filter that can be rotated to any orientation",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Super Eagle": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Pixel-art_scaling_algorithms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SuperEagle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Super xBR": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Pixel-art_scaling_algorithms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called super-xbr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Symmetric nearest neighbour": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SNN filter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Tilt-shift": [
@@ -506,12 +1008,28 @@
    "when": "2026-12-07"
   }
  ],
+ "XDoG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called extended difference of Gaussians",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "YCbCr transform": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "cleanEdge": [
+  {
+   "source": "https://github.com/libretro/slang-shaders/edge-smoothing",
+   "text": "cleanEdge",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "dilation": [
@@ -550,6 +1068,18 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "url:https://developer.mozilla.org/en-US/docs/Web/SVG/Element#filter_primitive_elements",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "geometric mean filter": [
@@ -566,6 +1096,20 @@
    "text": "skimage.filters.rank.equalize",
    "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "hq2x": [
+  {
+   "source": "https://github.com/libretro/glsl-shaders/",
+   "text": "scalehq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/libretro/slang-shaders/edge-smoothing",
+   "text": "scalehq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "hqx": [
@@ -600,12 +1144,108 @@
    "when": "2026-12-07"
   }
  ],
+ "mwsr": [
+  {
+   "source": "https://github.com/libretro/slang-shaders/edge-smoothing",
+   "text": "mwsr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "nnEDI3": [
+  {
+   "source": "https://github.com/libretro/glsl-shaders/",
+   "text": "nnedi3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/libretro/slang-shaders/edge-smoothing",
+   "text": "nnedi3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "unsharp mask": [
   {
    "source": "https://en.wikipedia.org/wiki/Kernel_(image_processing)",
    "text": "Unsharp masking",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "vectorscale": [
+  {
+   "source": "https://github.com/libretro/slang-shaders/edge-smoothing",
+   "text": "vectorscale",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xBRZ": [
+  {
+   "source": "github:libretro/glsl-shaders",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:libretro/slang-shaders edge-smoothing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Pixel-art_scaling_algorithms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called xBRZ scaler, xbrz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/libretro/glsl-shaders/",
+   "text": "xbrz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/libretro/slang-shaders/edge-smoothing",
+   "text": "xbrz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xSAL": [
+  {
+   "source": "https://github.com/libretro/glsl-shaders/",
+   "text": "xsal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/libretro/slang-shaders/edge-smoothing",
+   "text": "xsal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "xSoft": [
+  {
+   "source": "https://github.com/libretro/glsl-shaders/",
+   "text": "xsoft",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/libretro/slang-shaders/edge-smoothing",
+   "text": "xsoft",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

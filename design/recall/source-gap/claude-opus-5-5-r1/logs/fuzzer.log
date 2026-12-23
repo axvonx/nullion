@@ -1,0 +1,28 @@
+--- opus call, 48s, exit 0, prompt 14792 chars, stdout 5342 chars
+{"kind": "github", "ref": "secfigo/Awesome-Fuzzing", "path": "README.md", "why": "lists Windows fuzzers"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Fuzzing", "path": "", "why": "history and tools"}
+]},
+{"kind": "CPU, hardware and hypervisor fuzzers", "why": "These are research artifacts on hardware or virtualization targets, outside FuzzBench's software benchmarks and outside distro packaging.", "answers": [
+{"name": "Revizor", "aliases": []},
+{"name": "DifuzzRTL", "aliases": []},
+{"name": "TheHuzz", "aliases": []},
+{"name": "Transynther", "aliases": []},
+{"name": "Nyx", "aliases": ["Nyx-Net"]},
+{"name": "HyperCube", "aliases": ["Hyper-Cube"]}
+], "sources": [
+{"kind": "github", "ref": "wcventure/FuzzingPaper", "path": "README.md", "why": "hardware and hypervisor fuzzing sections"}
+]},
+{"kind": "Early historical fuzzers (1990s–2000s)", "why": "These predate GitHub and current packaging, so few of them survive in FuzzBench or Pentoo.", "answers": [
+{"name": "crashme", "aliases": []},
+{"name": "mangleme", "aliases": []},
+{"name": "ISIC", "aliases": ["IP Stack Integrity Checker"]},
+{"name": "Bunny the Fuzzer", "aliases": ["bunny"]},
+{"name": "Sharefuzz", "aliases": []},
+{"name": "SPIKE", "aliases": ["Spike"]},
+{"name": "ref_fuzz", "aliases": []}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Fuzzing", "path": "", "why": "history section"},
+{"kind": "github", "ref": "secfigo/Awesome-Fuzzing", "path": "README.md", "why": "older tools list"}
+]}
+]}
+stderr: usage: 9679 in, 4898 out

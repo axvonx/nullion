@@ -227,3 +227,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/acpi-table.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 01:13 UTC (Sonnet; its 18 unsure to Opus, which answered 11; precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.))
+
+- Accepted into their suggested tiers as (auto), no source names them (17): SWFT, ASF!, ASPT, CDIT, DTPR, ERDT, IOVT, KEYP, MHSP, MRRM, RHCT, RIMT, RQSC, XENV, IBFT, IERS, IRDT.
+- Folded into an existing answer as an alias (7): Non HDAudio Link Table (NHLT) -> NHLT, Secure Devices table (SDEV) -> SDEV, Heterogeneous Memory Attribute Table (HMAT) -> HMAT, Platform Debug Trigger Table (PDTT) -> PDTT, Platform Health Assessment Table (PHAT) -> PHAT, Virtual I/O Translation Table (VIOT) -> VIOT, CC Event Log ACPI Table (CCEL) -> CCEL.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/acpi-table.md: 27.
+- Left for you in the Inbox: 16 (11 unsure, 0 proposed aliases, 5 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

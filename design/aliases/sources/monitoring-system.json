@@ -704,6 +704,23 @@
   }
  },
  "names": {
+  "AMP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Amp"
+  },
+  "Amazon Managed Prometheus": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Apache HertzBeat": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -774,9 +791,23 @@
    "redirect": true,
    "to": "System Center Operations Manager"
   },
+  "Falcon LogScale": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "GNU Krell Monitors": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Google Dapper": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -884,6 +915,13 @@
    "redirect": false,
    "to": null
   },
+  "ITRS Geneos": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "InCharge": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -909,6 +947,20 @@
    "redirect": false,
    "to": "Kuma"
   },
+  "Log Analytics": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Logfire": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Logit": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -922,6 +974,15 @@
    "rcats": [],
    "redirect": true,
    "to": "Mom (disambiguation)"
+  },
+  "Mimir": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from titles without diacritics"
+   ],
+   "redirect": true,
+   "to": "Mímir"
   },
   "Mom 2005": {
    "disambiguation": false,
@@ -958,6 +1019,13 @@
    "redirect": false,
    "to": null
   },
+  "OMD": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "OMD"
+  },
   "OPNET": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -968,6 +1036,20 @@
   "Observer Suite": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Open Monitoring Distribution": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Oracle Cloud Infrastructure Monitoring": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1114,12 +1196,26 @@
    "redirect": true,
    "to": "Splunk"
   },
+  "Stackdriver Trace": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Stackify Retrace": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Sumo": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Sumo"
   },
   "Sun Enterprise SyMON": {
    "disambiguation": false,
@@ -1145,6 +1241,13 @@
    "redirect": true,
    "to": "OverOps"
   },
+  "Tempo": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Tempo"
+  },
   "Trisul": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1152,12 +1255,28 @@
    "redirect": false,
    "to": "Trisul"
   },
+  "Unicenter": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Unicenter"
+  },
   "Windows Performance Monitor": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "X-Ray": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "X-ray"
   },
   "op5": {
    "disambiguation": false,

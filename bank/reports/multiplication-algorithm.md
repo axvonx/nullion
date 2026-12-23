@@ -200,3 +200,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/multiplication-algorithm.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 23:10 UTC (Sonnet; its 11 unsure to Opus, which answered 11; precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Bernstein's algorithm (The name is ambiguous. Bernstein's work on multiplication by constants is not a standard named algorithm, and 'Bernstein's algorithm' also refers to other things (e.g. Bernstein–Vazirani). It reads as a vague label rather than a named multiplication kind.); Schönhage's triadic algorithm (I am not sure this exists as a distinct named algorithm. Schönhage's ternary variant of Schönhage–Strassen is not widely named this way, and the aliases look like invented descriptions of a variant.))
+
+- Accepted into their suggested tiers as (auto), no source names them (23): Mulders' short product, 4:2 compressor tree, Additive FFT multiplication, Balanced delay tree, Berlekamp multiplier, Bipartite modular multiplication, Bull-Horrocks algorithm, Chinese rod multiplication, Coarsely Integrated Hybrid Scanning, Coarsely Integrated Operand Scanning, Comb method, Digit-serial multiplier, Finely Integrated Operand Scanning, Finely Integrated Product Scanning, Finger multiplication, Irrational base discrete weighted transform, Japanese stick multiplication, Logarithm multiplication, Nikhilam method, Overturned-stairs tree, Separated Operand Scanning, Three-prime NTT multiplication, Vedic multiplier.
+- Folded into an existing answer as an alias (4): Karatsuba–Ofman multiplication over GF(2) -> Karatsuba, Toom-6.5 -> Toom–Cook multiplication, Toom-8.5 -> Toom–Cook multiplication, Unbalanced Toom-Cook -> Toom–Cook multiplication.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/multiplication-algorithm.md: 5.
+- Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -7,6 +7,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Apple Network Server": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Network Server",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "text": "Network Server",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Apple Network Server 500": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
@@ -31,12 +45,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Apple Workgroup Server 9150": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Apple Workgroup Server 9150",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerBook_G3",
+   "text": "Apple Workgroup Server 9150",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mac Studio": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mac Studio M3 Ultra, Mac Studio M4 Max",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Mac mini": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models_grouped_by_CPU_type",
    "text": "Mac mini G4",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called M4 Mac mini, Mac mini 2024, Mac mini M4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mac mini Server": [
@@ -89,6 +137,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MacBook (black)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerBook_G3",
+   "text": "black MacBook",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MacBook Air": [
   {
    "source": "https://everymac.com/systems/apple/index-apple-specs-applespec.html",
@@ -113,6 +169,56 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called M3 MacBook Air",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://support.apple.com/en-us/102869",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called M3 MacBook Air, MacBook Air M3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called M4 MacBook Air, MacBook Air M4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MacBook Neo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "MacBook Neo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "text": "MacBook Neo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerBook_G3",
+   "text": "MacBook Neo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_Mac_G4",
+   "text": "MacBook Neo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MacBook Pro": [
@@ -157,6 +263,36 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called M4 MacBook Pro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called M3 MacBook Pro, MacBook Pro M3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://support.apple.com/en-us/108052",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called M5 MacBook Pro, MacBook Pro M5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MacBook Pro (15-inch, Aluminum)": [
@@ -165,6 +301,12 @@
    "text": "MacBook Pro Aluminum 15\"",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "text": "MacBook Pro Aluminum 15",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MacBook Pro (15-inch, Unibody)": [
@@ -173,6 +315,12 @@
    "text": "MacBook Pro Unibody 15\"",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "text": "MacBook Pro Unibody 15",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MacBook Pro (17-inch, Aluminum)": [
@@ -181,6 +329,52 @@
    "text": "MacBook Pro Aluminum 17\"",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "text": "MacBook Pro Aluminum 17",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Macintosh 128K": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Macintosh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "text": "Macintosh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerBook_G3",
+   "text": "Macintosh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_Mac_G4",
+   "text": "Macintosh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Macintosh 20th Anniversary": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "20th Anniversary",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "text": "20th Anniversary",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Macintosh 512Ke": [
@@ -353,6 +547,48 @@
    "text": "Mac NC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Macintosh Performa 5200": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Performa 5200",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Macintosh Performa 5400": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Performa 5400",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Macintosh Performa 6200": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Performa 6200",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Macintosh Quadra 610": [
@@ -583,6 +819,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Performa 520": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Performa 520",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Performa 5200CD": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models_grouped_by_CPU_type",
@@ -615,6 +859,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Performa 5260/120": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Performa 5260/120",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Performa 5260CD": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models_grouped_by_CPU_type",
@@ -631,6 +883,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Performa 5280/120": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Performa 5280/120",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Performa 5280CD": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models_grouped_by_CPU_type",
@@ -645,6 +905,12 @@
    "text": "Performa 5300CD",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Performa 5300CD DE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Performa 5320CD": [
@@ -653,6 +919,22 @@
    "text": "Performa 5320CD",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Performa 5400/160": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Performa 5400/160",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Performa 5400/180": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Performa 5400/180",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Performa 5400CD": [
@@ -679,12 +961,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Performa 5430": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Performa 5430",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Performa 5430CD": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models_grouped_by_CPU_type",
    "text": "Performa 5430CD",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Performa 5440": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Performa 5440",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Performa 5440CD": [
@@ -709,6 +1007,12 @@
    "text": "Performa 560",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Performa 560 Money Edition",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Performa 575": [
@@ -765,6 +1069,14 @@
    "text": "Performa 600/600CD",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Performa 600CD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Performa 600CD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Performa 6110CD": [
@@ -917,6 +1229,12 @@
    "text": "Performa 630CD",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Performa 630CD DOS Compatible [ 43 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Performa 6310CD": [
@@ -941,6 +1259,14 @@
    "text": "Performa 6320",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Performa 6320CD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Performa 6320CD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Performa 635CD": [
@@ -991,12 +1317,38 @@
    "when": "2026-12-06"
   }
  ],
+ "Performa 6400": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Performa 6400 /200 Video Editing Edition",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Performa 6400 /180",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Performa 6400 /200",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Performa 640CD": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models_grouped_by_CPU_type",
    "text": "Performa 640CD",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Performa 640CD DOS Compatible [ 49 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Performa 6410": [
@@ -1013,6 +1365,40 @@
    "text": "Performa 6420",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Power Mac G4 Digital Audio": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Power_Mac_G4",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Digital Audio G4, Power Mac G4 (Digital Audio)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Power Mac G4 Mirrored Drive Doors": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Power_Mac_G4",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MDD G4, Power Mac G4 MDD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Power Macintosh 4400": [
@@ -1107,6 +1493,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Power Macintosh 6100": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Power Macintosh 6100/60",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Power Macintosh 6200": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
@@ -1127,6 +1521,12 @@
    "text": "Power Macintosh 6300",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Performa",
+   "text": "Power Macintosh 6300/160",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Power Macintosh 6300/120": [
@@ -1265,6 +1665,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Power Macintosh G3 Blue and White": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Power_Mac_G4",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called B&W G3, Blue and White G3, Power Mac G3 Blue & White",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Power Macintosh G3 Minitower": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
@@ -1319,6 +1739,14 @@
    "text": "PowerBook 1400c/cs",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PowerBook 1400c": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerBook_G3",
+   "text": "PowerBook 1400c",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PowerBook 145": [
@@ -1523,20 +1951,24 @@
    "when": "2026-12-06"
   }
  ],
- "PowerBook 550": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
-   "text": "PowerBook 550",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "PowerBook 550c": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models_grouped_by_CPU_type",
    "text": "PowerBook 550c",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "text": "PowerBook 550",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "text": "PowerBook 550",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PowerBook Duo 210": [
@@ -1609,6 +2041,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PowerBook FireWire": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "text": "PowerBook FireWire",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PowerBook G3": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
@@ -1627,6 +2067,94 @@
    "text": "PowerBook G3",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerBook_G3",
+   "text": "PowerBook G3 \" Kanga",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PowerBook G3 (PDQ)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerBook_G3",
+   "text": "Powerbook G3 PDQ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PowerBook G3 Lombard": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/PowerBook_G3",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Lombard, Lombard PowerBook, PowerBook G3 Bronze Keyboard",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PowerBook G3 Pismo": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/PowerBook_G3",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pismo, Pismo PowerBook, PowerBook (FireWire), PowerBook G3 FireWire",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PowerBook G3 Series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerBook_G3",
+   "text": "PowerBook G3 Series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PowerBook G3 Wallstreet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PowerBook G3 Series, Wallstreet PowerBook",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PowerBook G3 Wallstreet II": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerBook_G3",
+   "text": "Wallstreet II/PDQ\" PowerBook",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PowerBook G4 12-inch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 12-inch PowerBook G4, PowerBook G4 12",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PowerBook G4 Aluminum": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/PowerBook_G4",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AlBook, Aluminium PowerBook G4, Aluminum PowerBook, Aluminum PowerBook G4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PowerBook G4 Aluminum 17": [
@@ -1817,6 +2345,12 @@
    "text": "iBook G3 \"Snow\" 14\"",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Clamshell iBook, iBook Clamshell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "iBook G3 Dual USB": [
@@ -1865,6 +2399,24 @@
    "text": "iMac 27\"",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called M3 iMac, iMac M3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called M4 iMac, iMac M4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "iMac (Aluminum)": [
@@ -1875,12 +2427,28 @@
    "when": "2026-12-06"
   }
  ],
+ "iMac DV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iMac DV Special Edition, iMac G3 DV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "iMac G3 (Slot Loading)": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
    "text": "iMac G3 Slot Loading",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "iMac with Retina 5K display": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 5K iMac, Retina 5K iMac, iMac 5K",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

@@ -1,4 +1,12 @@
 {
+ "AHA programming": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AHA programming, Avoid hasty abstractions",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Abstraction principle": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_principles",
@@ -19,12 +27,18 @@
    "when": "2026-12-06"
   }
  ],
- "Avoid premature optimization": [
+ "Amplification principle": [
   {
-   "source": "https://java-design-patterns.com/principles",
-   "text": "Avoid Premature Optimization",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "url:https://www.rfc-editor.org/rfc/rfc3439.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RFC 3439 amplification principle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Boy Scout Rule": [
@@ -33,6 +47,14 @@
    "text": "Boy-Scout Rule",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Broken Windows": [
+  {
+   "source": "https://github.com/dwmkerr/hacker-laws/README.md",
+   "text": "OpenSource: Joy of Programming - The Broken Window Theory",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Crash-only software": [
@@ -103,6 +125,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Doherty Threshold": [
+  {
+   "source": "https://lawsofux.com/",
+   "text": "Doherty Threshold",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Eliminate Waste (Lean Software Development)": [
+  {
+   "source": "https://github.com/dwmkerr/hacker-laws/README.md",
+   "text": "Lean Software Development: Eliminate Waste",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Encapsulate What Varies": [
   {
    "source": "https://github.com/iluwatar/programming-principles",
@@ -125,6 +163,38 @@
    "when": "2026-12-07"
   }
  ],
+ "Fate-sharing": [
+  {
+   "source": "url:https://www.rfc-editor.org/rfc/rfc1958",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.rfc-editor.org/rfc/rfc1958.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.rfc-editor.org/rfc/rfc3439.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Fate-sharing",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Fate sharing, Fate-sharing principle, fate sharing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Favor composition over inheritance": [
   {
    "source": "https://github.com/iluwatar/programming-principles",
@@ -137,6 +207,14 @@
    "text": "Favor Composition Over Inheritance",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Fitts's Law": [
+  {
+   "source": "https://github.com/dwmkerr/hacker-laws/README.md",
+   "text": "Fitts' Law",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Fundamental theorem of software engineering": [
@@ -198,6 +276,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Kernighan's Law": [
+  {
+   "source": "https://github.com/dwmkerr/hacker-laws/README.md",
+   "text": "Kernighan's Law",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Law of Common Region": [
+  {
+   "source": "https://lawsofux.com/",
+   "text": "Law of Common Region",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lehman's laws of software evolution": [
+  {
+   "source": "wiki:Category:Computer architecture statements",
+   "text": "Lehman's laws of software evolution",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Let it crash": [
   {
    "source": "model memory",
@@ -222,6 +324,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Locality of behaviour": [
+  {
+   "source": "url:https://htmx.org/essays/locality-of-behaviour/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LoB, Locality of behavior",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Low Coupling": [
   {
    "source": "https://github.com/iluwatar/programming-principles",
@@ -241,6 +357,14 @@
    "under": "Wikipedia Category:Object-oriented programming (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Make illegal states unrepresentable": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called make invalid states unrepresentable",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Make it work, make it right, make it fast": [
@@ -271,6 +395,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Mooers's law": [
+  {
+   "source": "wiki:Category:Computer architecture statements",
+   "text": "Mooers's law",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Offensive programming": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_principles",
@@ -287,12 +419,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Paradox of the Active User": [
+  {
+   "source": "https://lawsofux.com/",
+   "text": "Paradox of the Active User",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Parse, don't validate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Parse dont validate, parse don't validate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Physical data independence": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Privacy by default": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Data protection by default",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Privilege separation": [
@@ -309,6 +465,48 @@
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Recognition rather than recall": [
+  {
+   "source": "url:https://www.nngroup.com/articles/ten-usability-heuristics/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Recognition over recall",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rule of Extensibility": [
+  {
+   "source": "url:http://www.catb.org/~esr/writings/taoup/html/ch01s06.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Extensibility rule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rule of Generation": [
+  {
+   "source": "url:http://www.catb.org/~esr/writings/taoup/html/ch01s06.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Generation rule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Rule of Three": [
@@ -329,6 +527,20 @@
    "text": "Rule of three",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Rule of Transparency": [
+  {
+   "source": "url:http://www.catb.org/~esr/writings/taoup/html/ch01s06.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Transparency rule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Rule of clarity": [
@@ -387,12 +599,34 @@
    "when": "2026-12-21"
   }
  ],
+ "Secure by default": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Secure_by_design",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Secure defaults, Security by default, secure defaults",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Secure by design": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Separation of Privilege": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Saltzer_and_Schroeder%27s_design_principles",
+   "text": "Separation of privilege",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Separation of mechanism and policy": [
@@ -457,12 +691,40 @@
    "when": "2026-12-07"
   }
  ],
+ "Simplicity principle": [
+  {
+   "source": "url:https://www.rfc-editor.org/rfc/rfc3439.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RFC 3439 simplicity principle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Single choice principle": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Tesler's law": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_development_philosophies",
    "text": "Law of conservation of complexity",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/dwmkerr/hacker-laws/README.md",
+   "text": "The Law of Conservation of Complexity (Tesler's Law)",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "The Zen of Python": [
@@ -485,6 +747,34 @@
    "text": "Tolerant Reader",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Visibility of system status": [
+  {
+   "source": "url:https://www.nngroup.com/articles/ten-usability-heuristics/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System status visibility",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zero trust": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Secure_by_design",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called never trust, always verify",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Zero-overhead principle": [

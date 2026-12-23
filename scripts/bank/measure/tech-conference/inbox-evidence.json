@@ -7,6 +7,14 @@
    "when": "2026-12-07"
   }
  ],
+ "AI Engineer World's Fair": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AI Engineer, AI Engineer Summit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AI Expo Taiwan": [
   {
    "source": "https://en.wikipedia.org/wiki/AI_Expo_Taiwan",
@@ -54,6 +62,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Ai4": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ai4 Conference",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Akademy": [
   {
    "source": "model memory",
@@ -68,6 +84,28 @@
    "text": "Algorithms and Data Structures Symposium",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "All Systems Go!": [
+  {
+   "source": "url:https://lwn.net/Archives/ConferenceByYear/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called All Systems Go, systemd.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AmiWest": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Android Developer Lab": [
@@ -116,12 +154,46 @@
    "when": "2026-12-07"
   }
  ],
+ "AsiaBSDCon": [
+  {
+   "source": "url:https://www.freebsd.org/events/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Asia BSD Con",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Asian Young Researchers Conference on Computational and Omics Biology": [
   {
    "source": "https://en.wikipedia.org/wiki/Asian_Young_Researchers_Conference_on_Computational_and_Omics_Biology",
    "text": "Asian Young Researchers Conference on Computational and Omics Biology",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Assembly": [
+  {
+   "source": "url:https://www.demoparty.net/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Demo parties",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ASM, Assembly Summer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Atlassian Team": [
@@ -233,12 +305,40 @@
    "when": "2026-12-06"
   }
  ],
+ "Blender Conference": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BCON",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BlueHat": [
   {
    "source": "https://en.wikipedia.org/wiki/Computer_security_conference",
    "text": "BlueHat",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Breakpoint": [
+  {
+   "source": "wiki:Category:Demo parties",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Breakpoint",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Breakpoint demoparty",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BruCON": [
@@ -285,6 +385,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CEDEC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Computer Entertainment Developers Conference",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CES Asia": [
   {
    "source": "unknown",
@@ -313,6 +421,14 @@
    "text": "CNBloggerCon",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "CSSconf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CSS Conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CSUN Assistive Technology Conference": [
@@ -355,6 +471,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Clojure/conj": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Clojure Conj",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Collision": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Collision Conference, Web Summit Vancouver",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Commodore Vegas Expo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CommVEx",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CommunicAsia": [
   {
    "source": "https://en.wikipedia.org/wiki/CommunicAsia",
@@ -385,6 +525,14 @@
    "text": "Conference on Implementation and Application of Automata",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Config": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Figma Config",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cop CON": [
@@ -483,6 +631,14 @@
    "when": "2026-12-06"
   }
  ],
+ "DevOps Enterprise Summit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DOES, Enterprise Technology Leadership Summit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DevOpsDays": [
   {
    "source": "model memory",
@@ -497,6 +653,14 @@
    "text": "DEVSEC Conf",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Developers Summit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Devsumi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Diana Initiative": [
@@ -521,6 +685,14 @@
    "text": "Department of Defense Cyber Crime Conference",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DrupalCon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Drupal Con",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ER (International Conference on Conceptual Modeling)": [
@@ -552,6 +724,14 @@
    "when": "2026-12-07"
   }
  ],
+ "ElixirConf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Elixir Conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Embedded Systems Conference": [
   {
    "source": "model memory",
@@ -566,6 +746,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EmberConf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Esri Education User Conference": [
@@ -676,6 +864,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Evoke": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Evoke demoparty",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FOSS4G": [
   {
    "source": "unknown",
@@ -737,6 +933,20 @@
    "text": "GITEX Vietnam",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "GOTO": [
+  {
+   "source": "wiki:Goto",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GOTO Conference, GOTO Copenhagen, JAOO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Galactic Hacker Party": [
@@ -895,6 +1105,14 @@
    "when": "2026-12-07"
   }
  ],
+ "GopherChina": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GopherCon": [
   {
    "source": "model memory",
@@ -925,6 +1143,14 @@
    "text": "GrrCon",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HITCON": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Hacks in Taiwan Conference",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HOTI": [
@@ -1042,6 +1268,64 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HashiConf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HashiCorp Conference",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Heisenbug": [
+  {
+   "source": "url:https://jugru.org/en/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Heisenbug",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hexacon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HighLoad++": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Highload",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HolyJS": [
+  {
+   "source": "url:https://jugru.org/en/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hot Chips": [
@@ -1423,6 +1707,28 @@
    "when": "2026-12-06"
   }
  ],
+ "JJUG CCC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JPoint": [
+  {
+   "source": "url:https://jugru.org/en/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "JSConf": [
   {
    "source": "model memory",
@@ -1455,6 +1761,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Kafka Summit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Kernel Recipes": [
   {
    "source": "model memory",
@@ -1477,6 +1791,30 @@
    "text": "Kiwicon",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "KotlinConf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LEAP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LEAP Riyadh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Laracon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Laracon EU, Laracon US",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LayerOne": [
@@ -1565,7 +1903,7 @@
    "when": "2026-12-06"
   }
  ],
- "MWC Barcelona": [
+ "MWC": [
   {
    "source": "https://en.wikipedia.org/wiki/MWC_Barcelona",
    "text": "Mobile industry exhibition",
@@ -1636,6 +1974,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Monitorama": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "NATO Software Engineering Conferences": [
   {
    "source": "batch-00.txt line 709",
@@ -1643,6 +1989,14 @@
    "under": "Wikipedia Category:Computer conferences (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NDC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NDC Oslo, Norwegian Developers Conference",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "NZNOG": [
@@ -1659,6 +2013,22 @@
    "text": "Internet-related conference in New Zealand",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Next.js Conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NixCon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nix Con",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "NodeConf": [
@@ -1706,6 +2076,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ODSC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Open Data Science Conference",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OMR Festival": [
@@ -1806,6 +2184,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Outline": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "P99 CONF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PAX": [
   {
    "source": "model memory",
@@ -1860,12 +2254,34 @@
    "when": "2026-12-07"
   }
  ],
+ "PyCon JP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PyData": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PyTorch Conference": [
+  {
+   "source": "url:https://events.linuxfoundation.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PyTorch Conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "QCon": [
@@ -1914,6 +2330,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Ray Summit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "React Conf": [
   {
    "source": "model memory",
@@ -1928,6 +2352,20 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Revision": [
+  {
+   "source": "wiki:Category:Demo parties",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Revision demoparty",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "RightsCon": [
@@ -2004,6 +2442,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Rust Nation UK": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RustConf": [
   {
    "source": "model memory",
@@ -2018,6 +2464,14 @@
    "text": "S4:SCADA Security Scientific Symposium",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SAP Sapphire": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SAPPHIRE NOW, Sapphire, Sapphire Now",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SAPO Codebits": [
@@ -2116,6 +2570,20 @@
    "when": "2026-12-06"
   }
  ],
+ "SREcon": [
+  {
+   "source": "url:https://www.usenix.org/conferences/byname",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SRE Con",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SSTIC": [
   {
    "source": "https://en.wikipedia.org/wiki/Computer_security_conference",
@@ -2179,6 +2647,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Security Analyst Summit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SAS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Selected Areas in Cryptography": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_science_conference_acronyms",
@@ -2192,6 +2668,14 @@
    "under": "Wikipedia Category:Computer science conferences (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ServerlessConf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Serverlessconf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Shape Modeling International": [
@@ -2265,6 +2749,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Solskogen": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Splunk .conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called .conf, Splunk conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Spring Joint Computer Conference": [
   {
    "source": "model memory",
@@ -2311,6 +2811,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Strata Data Conference": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Strata, Strata + Hadoop World",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Superhighway Summit": [
@@ -2380,12 +2888,58 @@
    "when": "2026-12-07"
   }
  ],
+ "The AI Summit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AI Summit London, AI Summit New York",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "The Gathering": [
+  {
+   "source": "wiki:Category:Demo parties",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "The Hackers Conference": [
   {
    "source": "https://en.wikipedia.org/wiki/Computer_security_conference",
    "text": "The Hackers Conference",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "The Next Web Conference": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TNW, TNW Conference",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "The Party": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called The Party demoparty",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tokyo Demo Fest": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ToorCon": [
@@ -2426,12 +2980,62 @@
    "when": "2026-12-06"
   }
  ],
+ "VCF East": [
+  {
+   "source": "url:https://vcfed.org/events/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Vintage Computer Festival East",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VCF Midwest": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VCF West": [
+  {
+   "source": "url:https://vcfed.org/events/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Vintage Computer Festival West",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VRTO": [
   {
    "source": "https://en.wikipedia.org/wiki/VRTO",
    "text": "International exhibition and professional conference",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Velocity": [
+  {
+   "source": "url:https://www.infoq.com/conferences/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called O'Reilly Velocity, Velocity Conference",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "VidCon": [
@@ -2456,6 +3060,22 @@
    "text": "Virus Bulletin",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VivaTech": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Viva Technology",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VueConf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called VueConf US",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "WABI": [

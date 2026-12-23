@@ -1,0 +1,23 @@
+--- opus call, 35s, exit 0, prompt 9031 chars, stdout 7219 chars
+": ["Beam Wire"]},
+{"name": "IOC", "aliases": ["Perl IOC"]},
+{"name": "Spring4D", "aliases": ["Spring for Delphi", "Delphi Spring Framework"]},
+{"name": "Emballo", "aliases": []},
+{"name": "Copland", "aliases": []}],
+"sources": [
+{"kind": "url", "ref": "https://metacpan.org/search?q=dependency+injection", "path": "", "why": "searches CPAN for DI modules"},
+{"kind": "github", "ref": "Fr0sT-Brutal/awesome-pascal", "path": "README.md", "why": "lists Delphi and Pascal libraries"}]},
+{"kind": "PHP framework container components", "why": "They ship as components of a larger framework, so they are tagged by framework rather than as standalone DI projects.", "answers": [
+{"name": "Laravel Service Container", "aliases": ["Illuminate Container", "illuminate/container", "Laravel container"]},
+{"name": "Laminas ServiceManager", "aliases": ["Zend ServiceManager", "laminas-servicemanager"]},
+{"name": "Laminas DI", "aliases": ["Zend\\Di", "laminas-di", "Zend DI"]},
+{"name": "Nette DI", "aliases": ["nette/di"]},
+{"name": "Aura.Di", "aliases": ["Aura DI"]},
+{"name": "League Container", "aliases": ["league/container"]},
+{"name": "Yii DI", "aliases": ["yiisoft/di"]},
+{"name": "Auryn", "aliases": ["rdlowrey/auryn"]}],
+"sources": [
+{"kind": "github", "ref": "ziadoz/awesome-php", "path": "README.md", "why": "has a dependency injection section"},
+{"kind": "url", "ref": "https://packagist.org/providers/psr/container-implementation", "path": "", "why": "packages that provide a PSR-11 container"}]}
+]}
+stderr: usage: 6733 in, 4744 out

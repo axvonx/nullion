@@ -403,6 +403,20 @@
    "redirect": false,
    "to": null
   },
+  "Elliptic curve FFT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Fast Fourier Aliasing-based Sparse Transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Gentleman-Sande": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -431,12 +445,28 @@
    "redirect": true,
    "to": "Chirp Z-transform"
   },
+  "MSDFT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "MSRFFT": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "NUFFT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Non-uniform discrete Fourier transform"
   },
   "Nussbaumer polynomial transform": {
    "disambiguation": false,
@@ -532,6 +562,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "TFT": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "TFT"
   },
   "Temperton self-sorting FFT": {
    "disambiguation": false,

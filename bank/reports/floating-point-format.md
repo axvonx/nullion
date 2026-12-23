@@ -204,3 +204,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/floating-point-format.md: 2.
 - Left for you in the Inbox: 20 (5 unsure, 0 proposed aliases, 15 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:06 UTC (Sonnet; its 17 unsure to Opus, which answered 17; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (38): .NET decimal, Java BigDecimal, Python decimal, binary80, takum, 20e4 depth float, AMD Am9511 floating point, Atari BCD floating point, BBC BASIC floating point, FP6 E2M3, FP6 E3M2, FP8 E3M4, FP8 E4M3FNUZ, FP8 E5M2FNUZ, HFP8, HP Saturn BCD float, HP-41 BCD float, HiFloat8, IBM 1620 floating point, IBM 704 floating point, Itanium 82-bit register format, Locomotive BASIC 40-bit float, MIL-STD-1750A 48-bit extended, Microsoft Binary Floating-Point (MSFP), MSX BASIC BCD float, Motorola 68881 packed decimal real, PDP-11 FP11 floating-point format, SHARC 40-bit extended float, Sinclair ZX Spectrum 5-byte float, TI-83 BCD float, TI-89 SMAP II BCD float, TI-99/4A radix-100 float, TMS320C3x floating point, Unsigned 10-bit float, Unsigned 11-bit float, Wozniak 6502 floating point, Xbox 360 7e3 float, Triple-double.
+- Folded into an existing answer as an alias (3): FP10 -> R11G11B10F, FP11 -> R11G11B10F, Radiance XYZE -> Radiance RGBE.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (3): Applesoft BASIC floating point -> Microsoft Binary Format, Commodore BASIC 40-bit float -> Microsoft Binary Format, Commodore BASIC floating point -> Microsoft Binary Format.
+- Rejected to design/inbox-rejected/floating-point-format.md: 4.
+- Left for you in the Inbox: 21 (3 unsure, 3 proposed aliases, 15 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

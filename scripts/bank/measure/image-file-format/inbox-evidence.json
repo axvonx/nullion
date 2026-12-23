@@ -1,4 +1,72 @@
 {
+ ".bay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".bay",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ ".cri": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".cri",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ ".mdc": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".mdc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ ".pxn": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".pxn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ ".tco": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".tco",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "2DL": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "2DL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "3FR": [
+  {
+   "source": "github:ImageMagick/ImageMagick coders/dng.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Raw_image_format",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hasselblad 3FR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "3GPP EMS black-and-white picture (large)": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -55,12 +123,122 @@
    "when": "2026-12-06"
   }
  ],
+ "ADEX IMG": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ADEX IMG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ADRG": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ADRG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "ADRG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "AFPhoto": [
   {
    "source": "https://en.wikipedia.org/wiki/Image_file_format",
    "text": "AFPhoto",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AIPD": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "AIPD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AMOS Icon Bank": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "AMOS Icon Bank",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AMOS Picture Bank": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "AMOS Picture Bank",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AMOS Sprite Bank": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "AMOS Sprite Bank",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AN2": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "AN2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ANSI 379": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ANSI 379",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ANSI 381": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ANSI 381",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ANSI Art": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ANSI Art",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ARF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ARF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ARN": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ARN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ARRIRAW": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".ari",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ARW": [
@@ -91,6 +269,54 @@
    "when": "2026-12-06"
   }
  ],
+ "AVS X image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "AVS X image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AWD": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "AWD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Abekas YUV": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Abekas YUV",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Acorn Draw": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Acorn Draw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Acorn Sprite": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Acorn Sprite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Adobe DNG (Digital Negative)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".raw .rwl .dng",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Adobe Illustrator (AI)": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -107,12 +333,532 @@
    "when": "2026-12-06"
   }
  ],
+ "Adobe Illustrator Exchange": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Adobe Illustrator Exchange",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Advanced Art Studio": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Graphics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://recoil.sourceforge.net/formats.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OCP Art Studio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Advanced Art Studio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alias PIX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Alias PIX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alpha Microsystems BMP": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Alpha Microsystems BMP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Amber ARR Bitmap Image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Amber ARR Bitmap Image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Amiga Metafile": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Amiga Metafile",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Amiga Workbench icon": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Amiga Workbench icon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Analyze": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Analyze 7.5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Analyze AVW": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Analyze AVW",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Andrew Toolkit raster": [
+  {
+   "source": "url:https://netpbm.sourceforge.net/doc/directory.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ATK raster, Andrew raster",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AniST": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "AniST",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Animator PIC/CEL": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Animator PIC/CEL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Animator Pro PIC": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Animator Pro PIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Apac3 APP": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Apac3 APP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Aperio SVS": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Aperio SVS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Apple Preferred": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Apple Preferred",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Applixware Bitmap": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Applixware Bitmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Applixware Graphics": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Applixware Graphics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arc/Info ASCII Grid": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "Raster drivers AAIGrid -- Arc/Info ASCII Grid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Art Director": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Art Director",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ArtMaster88": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ArtMaster88",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ArtPro": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ArtPro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ArtWorks": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ArtWorks",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ArtWorx Data Format": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ArtWorx Data Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arts & Letters graphics file": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Arts & Letters graphics file",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Aseprite": [
+  {
+   "source": "local:refs/DROID_SignatureFile_V125.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/wikipedia-lists/List_of_file_formats.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Aseprite",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ASE, ASEPRITE file",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Graphics Studio": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Atari Graphics Studio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Interlaced Studio": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Atari Interlaced Studio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AtariGraphics": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "AtariGraphics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AtariTools-800": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "AtariTools-800",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AutoCAD Slide": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "AutoCAD Slide",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BEF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "BEF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BFLI": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "BFLI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BGI image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "BGI image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BIF (Ventana BIF)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "BIF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BLP": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Graphics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Blizzard Picture, Blizzard texture",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "BLP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BMI": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "BMI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BMP": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "OS/2 bitmap family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BRS": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "BRS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BRender PIX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "BRender PIX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BSB": [
+  {
+   "source": "github:OSGeo/gdal frmts",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://gdal.org/en/stable/drivers/raster/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BSB raster chart, KAP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "BSB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "BSB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BSB (Maptech/NOAA BSB)": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "BSB -- Maptech/NOAA BSB Nautical Chart Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BT": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "BT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BT (VTP .bt)": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "BT -- VTP .bt Binary Terrain Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BTIF": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "image/prs.btif",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BTPC": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "BTPC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bennet Yee face": [
+  {
+   "source": "url:https://netpbm.sourceforge.net/doc/directory.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called YBM, ybm face",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bio-Rad confocal": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bio-Rad PIC, Biorad",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bio-Rad confocal image (PIC)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "BioRad confocal image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bob ray tracer bitmap": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Bob ray tracer bitmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Brunsli": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Brunsli",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bugbiter APAC239i": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Bugbiter APAC239i",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CADRG": [
+  {
+   "source": "url:https://gdal.org/en/stable/drivers/raster/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Compressed ARC Digitized Raster Graphics",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "CADRG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CAL (CALS raster)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": "CAL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CALS": [
@@ -152,6 +898,62 @@
    "when": "2026-12-07"
   }
  ],
+ "CCX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "CCX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CD-I IFF IMAG": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "CD-I IFF IMAG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CD5": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "CD5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CDU-Paint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "CDU-Paint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CDView encrypted image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "CDView encrypted image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CEOS": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "CEOS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CEOS SAR": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "SAR_CEOS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CGM": [
   {
    "source": "model memory",
@@ -185,6 +987,88 @@
    "under": "ImageMagick/ImageMagick/coders (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CMP": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "CMP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CMU Andrew Toolkit image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "CMU Andrew Toolkit image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CMU window manager bitmap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CMUWM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "CMU Window Manager bitmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CMX": [
+  {
+   "source": "local:refs/DROID_SignatureFile_V125.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Corel Metafile Exchange, Corel Presentation Exchange",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "CMX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "COASP": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "COASP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "COSAR": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "COSAR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CPA": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "CPA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CPG": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "CPG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "CPT": [
@@ -222,6 +1106,32 @@
    "when": "2026-12-06"
   }
  ],
+ "CR3": [
+  {
+   "source": "github:ImageMagick/ImageMagick coders/dng.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/DROID_SignatureFile_V125.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Raw_image_format",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Canon CR3, Canon Raw 3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CRW": [
   {
    "source": "https://imagemagick.org/formats/",
@@ -250,6 +1160,208 @@
    "text": "CUR",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CUR (Windows cursor)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Windows 1.0 Cursor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CUT (Dr. Halo)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Dr. Halo CUT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Calamus Raster Graphic": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Calamus Raster Graphic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Calamus Vector Graphic": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Calamus Vector Graphic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Canon CR2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": "Canon Raw v2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Canon CR3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": "Canon Raw v3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Canon RAW (CRW, CR2, CR3)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".crw .cr2 .cr3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Canvas": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Canvas",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Casio CAM": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Casio CAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CgBI": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "CgBI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Champions' Interlace": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Champions' Interlace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cloé picture": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Cloé picture",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ColoRIX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ColoRIX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Color Exchange Format": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Color Exchange Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ColorViewSquash": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ColorViewSquash",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ComAnsi": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ComAnsi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CompuLog": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "CompuLog",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CompuServe RLE": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "CompuServe RLE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Corel Photo-Paint image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Corel Photo-Paint image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Corel Wavelet": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Corel Wavelet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Crack Art": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Graphics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://recoil.sourceforge.net/formats.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CA1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Crack Art",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cyber Paint Cell": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Cyber Paint Cell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "D-GRAPH": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "D-GRAPH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DCR": [
@@ -304,6 +1416,46 @@
    "when": "2026-12-06"
   }
  ],
+ "DEGAS": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Extended DEGAS image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DEGAS Elite brush": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DEGAS Elite brush",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DEGAS Elite icon": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DEGAS Elite icon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DESR VFF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DESR VFF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DGI": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DGI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DICOM": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
@@ -351,6 +1503,220 @@
    "when": "2026-12-06"
   }
  ],
+ "DIMAP": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "DIMAP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DIN": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DIN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DM2": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DM2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DM3": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DM3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DM4": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DM4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DOQ1": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "DOQ1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DOQ2": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "DOQ2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DR2D": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DR2D",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DRAWX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DRAWX Vector Graphics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DRW": [
+  {
+   "source": "local:refs/DROID_SignatureFile_V125.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Micrografx Designer, Micrografx Draw",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DUO": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DUO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DXP": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DXP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DataShow GRA": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DataShow GRA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DataShow Sprite": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DataShow Sprite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Daylon Leveller Heightfield": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "Leveller -- Daylon Leveller Heightfield",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Deep Zoom": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Deep Zoom Deep Zoom image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DelmPaint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DelmPaint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeltaVision": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DeltaVision",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeskMate Draw": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DeskMate Draw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeskMate Paint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DeskMate Paint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DeskPic": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DeskPic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dia": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Dia",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Diddle sketch": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Diddle sketch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DiddleBug sketch": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DiddleBug sketch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Digi Paint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Digi Paint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dir Logo Maker": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Dir Logo Maker",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DjVu": [
   {
    "source": "https://en.wikipedia.org/wiki/Image_file_format",
@@ -385,6 +1751,72 @@
    "when": "2026-12-06"
   }
  ],
+ "Doodle": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Graphics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://recoil.sourceforge.net/formats.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called C64 Doodle, Doodle!",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Doodle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Doré Raster": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Doré Raster",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Draw256": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Draw256",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DrawIt": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DrawIt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DrawPlus": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DrawPlus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DrawStudio": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DrawStudio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Drawfile": [
   {
    "source": "https://en.wikipedia.org/wiki/Drawn_File",
@@ -399,6 +1831,38 @@
    "text": "Drawoble",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Drazlace": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Drazlace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Drazpaint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Drazpaint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DuneGraph": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "DuneGraph",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ECI Graphic Editor": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ECI Graphic Editor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ECW": [
@@ -431,6 +1895,22 @@
    "when": "2026-12-07"
   }
  ],
+ "EHdr (ESRI .hdr Labelled)": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "EHdr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EIR (Erdas Imagine Raw)": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "EIR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "EMF": [
   {
    "source": "https://en.wikipedia.org/wiki/Image_file_format",
@@ -443,6 +1923,58 @@
    "text": "EMF+",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ENVI": [
+  {
+   "source": "github:OSGeo/gdal doc/source/drivers/raster",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ENVI raster",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "ENVI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ENVI .hdr Labelled Raster": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "ENVI -- ENVI .hdr Labelled Raster",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EOSAT FAST": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "FAST",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EPOC MBM": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "EPOC MBM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EPOC Sketch": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "EPOC Sketch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "EPSI": [
@@ -459,12 +1991,178 @@
    "when": "2026-12-06"
   }
  ],
+ "EPSILON": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "EPSILON",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ER Mapper Raster": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ER Mapper Raster",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ER Mapper Vector": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ER Mapper Vector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ERDAS IMAGINE": [
+  {
+   "source": "url:https://gdal.org/en/stable/drivers/raster/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ERDAS IMG, HFA, IMG (ERDAS)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ERDAS Imagine IMG": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ERDAS Imagine IMG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ERDAS LAN": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "LAN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ERDAS LAN/GIS": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ERDAS LAN/GIS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ERF": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
    "text": "ERF",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ERI": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ERI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ERMapper ERS": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "ERS -- ERMapper .ERS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ERS (ER Mapper Raster)": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "ERS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ESAT": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "ESAT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ESM Software PIX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Esm Software PIX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EZ-Art": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "EZ-Art",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EZ-Art Professional": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "EZ-Art Professional",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Eclipse TILE": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Eclipse TILE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EggPaint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "EggPaint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Elecard Wavelet Image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Elecard Wavelet Image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Embedded Vector Editor": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Embedded Vector Editor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Envision": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Envision",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Epson Printer Bitmaps": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Epson Printer Bitmaps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Exif": [
@@ -488,6 +2186,110 @@
    "when": "2026-12-06"
   }
  ],
+ "FAXX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "FAXX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FBM": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "FBM image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FFLI": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "FFLI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FIASCO": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "FIASCO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FIF (Fractal Image Format)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "FIF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FL32": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "FL32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FLI Graph": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "FLI Graph",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FLI Profi": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "FLI Profi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FMAC2COM": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "FMAC2COM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FONTASY graphics": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "FONTASY graphics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FRA": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "FRA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FSH": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "FSH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FTEX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FTC, FTU, Independence War 2 texture",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FUIF": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
@@ -504,12 +2306,72 @@
    "when": "2026-12-07"
   }
  ],
+ "FaceSaver": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "FaceSaver",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Falcon True Color": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Falcon True Color",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FastSpr sprite file": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "FastSpr sprite file",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fastgraph Pixel Run Format": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Fastgraph Pixel Run Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "FlashPix": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.netfpx",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "FreeHand": [
+  {
+   "source": "local:refs/DROID_SignatureFile_V125.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FH, Macromedia FreeHand",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "FreeHand",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Freelance Graphics Drawing": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Freelance Graphics Drawing",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Fuji Xerox ART-EX": [
@@ -528,6 +2390,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Fullscreen Construction Kit": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Fullscreen Construction Kit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fun with Art": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Fun with Art",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Funpaint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Funpaint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "G3 fax": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -544,6 +2430,54 @@
    "when": "2026-12-07"
   }
  ],
+ "G9B": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "G9B",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GAF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GAF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GD": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GD image format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GD2": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GD2 image format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GED": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GED",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GEM IMG": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GEM Raster",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GEM Metafile": [
   {
    "source": "model memory",
@@ -552,12 +2486,244 @@
    "when": "2026-12-21"
   }
  ],
+ "GEM VDI Metafile": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GEM VDI Metafile",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GEM-View Dither": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GEM-View Dither",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GFF": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "GFF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GFF (Sandia GSAT)": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "GFF -- Sandia National Laboratories GSAT File Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GFY": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GFY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GIF": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "image/vnd.sealedmedia.softseal.gif",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "GIFBLAST": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GIFBLAST",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GIMP Brush": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GIMP Brush",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GIMP Pattern": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GIMP Pattern",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GIMP animated brush": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GIMP Animated Brush",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GND": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": "GND",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GRF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GRF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GRFX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GRFX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GST ART": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GST ART",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GX1": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GX1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GX2": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GX2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GXA": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GXA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GXF": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "GXF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GenBin": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "GenBin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gephard Hires Graphics": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Gephard Hires Graphics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gerber": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Gerber format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gifpress": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Gifpress",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gigascreen": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Gigascreen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GlowIcons": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "GlowIcons",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GoPro RAW (GPR)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".gpr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Graph Saurus": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Graph Saurus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Graph2Font": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Graph2Font",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Graphic PhotoDefiner": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Graphic PhotoDefiner",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Graphic Workshop Thumbnail": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Graphic Workshop Thumbnail",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Graphic Workshop self-displaying picture": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Graphic Workshop self-displaying picture",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HEIC": [
@@ -572,6 +2738,12 @@
    "text": "heif-sequence",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MIAF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HEJ2K": [
@@ -580,6 +2752,62 @@
    "text": "hej2k",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HF2": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "HF2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HF2/HFZ": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "HF2 -- HF2/HFZ heightfield raster",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HFA": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "HFA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HIPS": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "HIPS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HLR": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "HLR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HMR": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "HMR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HP 100LX/200LX icon": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "HP 100LX/200LX icon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HP-GL": [
@@ -602,6 +2830,46 @@
    "when": "2026-12-06"
   }
  ],
+ "HR": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "HR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HRU": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "HRU",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HS2": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "HS2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HSI JPEG": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "HSI JPEG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HSI Raw": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "HSI Raw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "HVIF": [
   {
    "source": "https://en.wikipedia.org/wiki/Image_file_format",
@@ -616,12 +2884,140 @@
    "when": "2026-12-06"
   }
  ],
+ "Hard Interlace Picture": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Hard Interlace Picture",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Harvard Graphics": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Harvard Graphics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Harvard Montage": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Harvard Montage",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hasselblad FFF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".fff",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hi-Eddi": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Hi-Eddi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hi-Pic Creator": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Hi-Pic Creator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HiPix": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "hipix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hires FLI Designer": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Hires FLI Designer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hires Manager": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Hires Manager",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hires-Bitmap": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Hires-Bitmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IBM KIPS bitmap": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "IBM KIPS bitmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ICE": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ICE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ICER": [
   {
    "source": "https://en.wikipedia.org/wiki/ICER_%28file_format%29",
    "text": "Image compression file format",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ICN": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ICN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ICO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": "ICO/CUR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ICO (Windows icon)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Windows 1.0 Icon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ICR": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ICR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ICS": [
@@ -640,12 +3036,200 @@
    "when": "2026-12-06"
   }
  ],
+ "IFF DEEP": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "IFF-DEEP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ILWIS Raster Map": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "ILWIS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IMG Scan": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "IMG Scan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IMPACJ": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "IMPACJ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ING 15": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ING 15",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "INSP": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Insta360 INSP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "INT95a": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "INT95a",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IPI": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "IPI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IPLab": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "IPLab",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IRIS CMYK Front End Processor CT": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "IRIS CMYK Front End Processor CT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ISIS2": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "ISIS2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ISIS3": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "ISIS3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IWC": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "IWC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IconVG": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Graphics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IVG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "IconVG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Idrisi Raster Format": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "RST",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ikon": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Ikon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Image Exchange Format": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Image Exchange Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ImageScal (3LightsSoftware)": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.3lightssoftware.imagescal",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "ImageWise Picture": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ImageWise Picture",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ImageZero": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ImageZero",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Imagic Film/Picture": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Imagic Film/Picture",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Img Software Set": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Img Software Set",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ImgStar": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ImgStar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ImmerVision IVP": [
@@ -664,6 +3248,126 @@
    "when": "2026-12-07"
   }
  ],
+ "In-A-Vision": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "In-A-Vision",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "InShape IIM": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "InShape IIM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IndyPaint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "IndyPaint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Inset PIX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Inset PIX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Instant Graphics and Sound": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Instant Graphics and Sound",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "InterPainter": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "InterPainter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intergraph Raster": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Intergraph Raster",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Interlace Graphics Editor": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Interlace Graphics Editor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Interlace Hires Editor": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Interlace Hires Editor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Interlace Logo Designer": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Interlace Logo Designer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Interleaf image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Interleaf image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "J Wavelet Image Codec": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "J Wavelet Image Codec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "J6I": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "J6I",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JAM": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "JAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JAXA PALSAR": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "JAXAPALSAR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "JBIG2": [
   {
    "source": "batch-00.txt line 570",
@@ -671,6 +3375,30 @@
    "under": "Wikipedia Category:Computer file formats (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "JDEM": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "JDEM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JEDMICS C4": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "JEDMICS C4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JGF5": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "JGF5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "JNG": [
@@ -749,6 +3477,28 @@
    "text": "jphc",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "JPEG 2000 codestream",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JPEG 360": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "JPEG 360",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "JPEG Pleno": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "JPEG Pleno",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "JPEG Stereo": [
@@ -833,6 +3583,14 @@
    "when": "2026-12-06"
   }
  ],
+ "JPEGT": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "JPEGT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "JPH": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -847,6 +3605,38 @@
    "text": "jpm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Jeff's Image Format": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Jeff's Image Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jet Graphics Planner": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Jet Graphics Planner",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jovian Logic VI": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Jovian Logic VI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Just Buttons BTN": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Just Buttons BTN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "KDC": [
@@ -873,6 +3663,44 @@
    "when": "2026-12-07"
   }
  ],
+ "KEA": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "KEA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "KEA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KFX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "KFX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KIFF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "KIFF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KQP": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "KQP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "KRA": [
   {
    "source": "https://en.wikipedia.org/wiki/Image_file_format",
@@ -885,6 +3713,22 @@
    "text": "KRA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "KRO": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "KRO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KSS-Paint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "KSS-Paint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "KTX": [
@@ -903,6 +3747,14 @@
    "when": "2026-12-06"
   }
  ],
+ "KYG": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "KYG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Karbon": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -911,12 +3763,436 @@
    "when": "2026-12-06"
   }
  ],
+ "KiSS CEL": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "KiSS CEL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Koala MicroIllustrator": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Koala MicroIllustrator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Koala Painter": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Graphics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://recoil.sourceforge.net/formats.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called KOA, Koala, KoalaPaint",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kodak RAW (DCS, DCR, DRF, K25, KDC)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".dcs .dcr .drf .k25 .kdc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kolor Raw": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Kolor Raw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kompresor do Animatora": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Kompresor do Animatora",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KwikDraw": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "KwikDraw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "L1B": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "L1B",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LEONARD's Sketch": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "LEONARD's Sketch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LIFF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "LIFF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LSM": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "LSM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LSS16": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "LSS16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Larka Edytor Obiekt": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Larka Edytor Obiekt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Laughing Dog Screen Maker": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Laughing Dog Screen Maker",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Laughing Dog Screen Maker COM file": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Laughing Dog Screen Maker COM file",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LdPic": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "LdPic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Leaf MOS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".mos",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Leveller": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "Leveller",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Liberty IM": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Liberty IM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LightWork Image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "LightWork Image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lisp Machine bitmap": [
+  {
+   "source": "url:https://netpbm.sourceforge.net/doc/directory.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LispM, Lispm bitmap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Lisp Machine Bitmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Little Draw": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Little Draw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Logo-Painter": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Logo-Painter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lossless JPEG": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Lossless JPEG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lotus 1-2-3 Chart": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Lotus 1-2-3 Chart",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lotus Manuscript graphics": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Lotus Manuscript graphics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ludek Maker": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Ludek Maker",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lumena CEL": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Lumena CEL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lumena PIX/BPX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Lumena PIX/BPX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LuraDocument Format": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "LuraDocument Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LuraWave": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "LuraWave",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MAG": [
+  {
+   "source": "local:refs/DROID_SignatureFile_V125.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://recoil.sourceforge.net/formats.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MAKI2, MAKIchan Graphics",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MAG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MAKI": [
+  {
+   "source": "url:https://recoil.sourceforge.net/formats.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MAKIchan v1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MAKIchan Graphics": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MAKIchan Graphics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MBM": [
   {
    "source": "https://en.wikipedia.org/wiki/MBM_%28file_format%29",
    "text": "MBM (file format)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MCS": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MCS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MDA/MDP": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MDA/MDP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MDI": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MDI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MDP": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Graphics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FireAlpaca MDP, MediBang Paint",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MDP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MFF": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "MFF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MFF2": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "MFF2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MGR bitmap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MGR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MGR bitmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MIG": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MIG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MINC": [
+  {
+   "source": "wiki:MINC",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Medical Image NetCDF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MLDF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MLDF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MNG": [
@@ -939,6 +4215,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MPH": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MPH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MPO": [
   {
    "source": "https://imagemagick.org/formats/",
@@ -955,6 +4239,20 @@
    "when": "2026-12-07"
   }
  ],
+ "MRF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MRF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "MRF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MRW": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
@@ -967,6 +4265,30 @@
    "text": "MRW",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MSGN": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "MSGN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MSP": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MSP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MTN": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MTN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MVG": [
@@ -988,6 +4310,94 @@
    "under": "ImageMagick/ImageMagick/coders (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MZM": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MZM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mad Designer": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Mad Designer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mad Studio": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Mad Studio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Magic Desk icon": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Magic Desk icon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Magic Painter": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Magic Painter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Magick Persistent Cache": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Magick Persistent Cache",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mamiya MEF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".mef",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mamut": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Mamut",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Maya IFF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Maya IFF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MegaPaint BLD": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MegaPaint BLD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MetaMorph Stack": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "MetaMorph Stack",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Micrografx IGX": [
@@ -1014,12 +4424,52 @@
    "when": "2026-12-06"
   }
  ],
+ "MiraMon Raster": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "MiraMon Raster",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mono Magic": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Mono Magic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MrSID": [
   {
    "source": "https://en.wikipedia.org/wiki/MrSID",
    "text": "Image file format",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Multi Palette Picture": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Multi Palette Picture",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Multi-Lace Editor": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Multi-Lace Editor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Multi-Picture Format": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Multi-Picture Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NAPLPS": [
@@ -1036,6 +4486,14 @@
    "when": "2026-12-06"
   }
  ],
+ "NASA Raster Metafile": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "NASA Raster Metafile",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "NEF": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
@@ -1050,12 +4508,76 @@
    "when": "2026-12-06"
   }
  ],
+ "NEOchrome": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Graphics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://recoil.sourceforge.net/formats.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:NEOchrome",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NEO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "NEOchrome",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NETPIC": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "NETPIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NIST IHead": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "NIST IHead",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "NITF": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "vnd.nitf",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NIfTI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NII, NIfTI-1, nii",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NLAPS Data Format": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "NDF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NRRD": [
@@ -1079,6 +4601,174 @@
    "when": "2026-12-06"
   }
  ],
+ "NWT_GRD": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "NWT_GRD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NWT_GRD/NWT_GRC": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "NWT_GRD/NWT_GRC -- Northwood/Vertical Mapper File Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NXI": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "NXI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NeXT 2-bit RLE": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "NeXT 2-bit RLE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NeoDesk icon": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "NeoDesk icon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NeoDraw": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "NeoDraw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NewIcons": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "NewIcons",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Newsroom": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Newsroom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nikon RAW (NEF, NRW)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".nef .nrw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nintendo Wii TPL": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Nintendo Wii TPL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nitrogen Fingers Paint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Nitrogen Fingers Paint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nitrogen Fingers Text": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Nitrogen Fingers Text",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nokia Group Graphic (NGG)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Nokia Group Graphic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nokia Logo Manager bitmap (NOL)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Nokia Logo Manager bitmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nokia Operator Logo (NOL)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Nokia Operator Logo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nokia Picture Message (OTA bitmap)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Nokia Picture Message",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nokia Startup Logo": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Nokia Startup Logo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nova AEX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Nova AEX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OIL": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "OIL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OLPC 565": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "OLPC 565",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OPTIKS COM image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "OPTIKS COM image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ORF": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
@@ -1093,12 +4783,44 @@
    "when": "2026-12-06"
   }
  ],
+ "OS/2 Bitmap Array (BA)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "OS/2 Bitmap Array",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OS/2 Icon (ICO)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "OS/2 Icon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "OS/2 Pointer (PTR)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "OS/2 Pointer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "OTA": [
   {
    "source": "https://en.wikipedia.org/wiki/OTA_bitmap",
    "text": "File format",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ObjectGraphics OGL": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ObjectGraphics OGL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "OpenDocument Graphics (ODG)": [
@@ -1137,12 +4859,100 @@
    "when": "2026-12-07"
   }
  ],
+ "P-Screen COM Screen": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "P-Screen COM Screen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "P4I": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "P4I",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PAX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PAX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PAux": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "PAux",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PCIDSK": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "PCIDSK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PCIF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PCIF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PCO B16": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "image/vnd.pco.b16",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "PCPaint BSAVE": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PCPaint BSAVE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PCPaint CLP": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PCPaint CLP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PCPaint PIC": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PCPaint PIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PCR image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PCR image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PCRaster": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "PCRaster",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PCX": [
@@ -1153,12 +4963,56 @@
    "when": "2026-12-06"
   }
  ],
+ "PDL": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PDL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PDN": [
   {
    "source": "https://en.wikipedia.org/wiki/Image_file_format",
    "text": "PDN",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PDS": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PDS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "PDS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PDS3": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "PDS -- Planetary Data System v3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PDS4": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PDS4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "PDS4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PEF": [
@@ -1175,12 +5029,36 @@
    "when": "2026-12-06"
   }
  ],
+ "PEP": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PEP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PFM": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "PFS": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PFS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PGC": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PGC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PGML": [
@@ -1195,6 +5073,78 @@
    "text": "PGML",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PGX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PGX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PHM": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PHM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PHOTOMOD Raster File": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "PHOTOMOD Raster File",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PIC": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PIC (Dr. Halo)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Dr. Halo PIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PIC2": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PIC2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PICTRIS PIC": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PICTRIS PIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PICtor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": "PICtor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PIF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PIF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PIK": [
@@ -1226,12 +5176,92 @@
    "when": "2026-12-06"
   }
  ],
+ "PKM": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Graphics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ETC1 PKM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PKM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PKP": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PKP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PL4": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PL4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PLOT-10": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PLOT-10",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PM": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PNG": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "image/vnd.sealed.png",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Fireworks PNG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PNG Plus": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PNG Plus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PRF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PRF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "PRF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PSB": [
@@ -1264,12 +5294,154 @@
    "when": "2026-12-06"
   }
  ],
+ "PTG": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PTG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PVR": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Graphics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PVRTC, PVRTC file, PowerVR texture",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PWC": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PWC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PWDraw": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PWDraw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PWG Raster": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "pwg-raster",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PXM": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PXM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PabloPaint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PabloPaint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Paint Magic": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Paint Magic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Paint.NET (PDN)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Paint.NET image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PaintPro": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PaintPro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PaintShop Pro (PSP)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PaintShop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PaintTool SAI (SAI)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PaintTool SAI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Painter PIX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Painter PIX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Painter RIFF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Painter RIFF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Painter's Apprentice": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Painter's Apprentice",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Paintworks": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Paintworks",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Palette Master": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Palette Master",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Palm Database ImageViewer": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Palm Database ImageViewer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Palm Pixmap": [
@@ -1293,12 +5465,314 @@
    "when": "2026-12-06"
   }
  ],
+ "Palm bitmap": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Palm bitmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Panasonic RW2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": "Panasonic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Panasonic RW2 (RAW)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".raw .rw2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PaperPort (MAX)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PaperPort",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pegasus PIC": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Pegasus PIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pegasus PIC2": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Pegasus PIC2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pentax PEF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": "Pentax",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pentax RAW (PEF, PTX)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".pef .ptx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Perfect Pix": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Perfect Pix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Phase One IIQ (CAP, EIP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".cap .iiq .eip",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PhotoChrome": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PhotoChrome",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Photoshop PSD": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "image/vnd.adobe.photoshop",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Picroma Plasma": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Picroma Plasma",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pixar picture": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Pixar picture",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pixia": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Pixia",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pixie": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Pixie",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Pixlr document": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Pixlr document",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Plan 9 image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Plan 9 Image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PowerGraphics": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PowerGraphics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Presentation Manager Metafile": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Presentation Manager Metafile",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PrintMaster": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PrintMaster",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PrintPartner": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PrintPartner",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Printfox bitmap": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Printfox bitmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Prism Paint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Prism Paint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ProShape": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ProShape",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Professional Draw": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Professional Draw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Psion PIC": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Psion PIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Public Painter": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Public Painter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Q0": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Q0",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QDV": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "QDV",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QOIR": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "QOIR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QRT": [
+  {
+   "source": "url:https://netpbm.sourceforge.net/doc/directory.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QRT ray tracer output",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "QRT Ray Tracer bitmap": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "QRT Ray Tracer bitmap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QTIF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "QTIF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QTL": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "QTL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quake 2 texture (WAL)": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Quake 2 Texture",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quantel VPB image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Quantel VPB image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QuantumPaint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "QuantumPaint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "RAF": [
@@ -1315,12 +5789,140 @@
    "when": "2026-12-06"
   }
  ],
+ "RAG-D": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "RAG-D",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RAMbrandt": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "RAMbrandt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RAW": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": "RAW",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RDIB": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "RDIB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "REKO Cardset": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "REKO Cardset",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RGFX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "RGFX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RIK": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "RIK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "RIPscrip": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "vnd.rip",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RIPscrip Icon": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "RIPscrip Icon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RISC OS Sprite": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Acorn Sprite, Sprite file",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RK Image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "RK Image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RLI": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "RLI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RMC": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "RMC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RMF": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "RMF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ROI_PAC": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "ROI_PAC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RPF": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "RPFTOC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RRASTER": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "RRASTER",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "RS-274X (Gerber)": [
@@ -1331,12 +5933,94 @@
    "when": "2026-12-07"
   }
  ],
+ "RUN Paint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "RUN Paint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RW2": [
+  {
+   "source": "github:ImageMagick/ImageMagick coders/dng.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/DROID_SignatureFile_V125.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Raw_image_format",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Panasonic RW2, Panasonic raw",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Radiance HDR": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
    "text": "Radiance",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Rainbow Painter": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Rainbow Painter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Raster Master RAW": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Raster Master RAW",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rawzor RWZ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".rwz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rocky Interlace Picture": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Rocky Interlace Picture",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Run-length colour encoding": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Run-length colour encoding",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SAGA GIS grid": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "SAGA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SAI": [
@@ -1347,12 +6031,404 @@
    "when": "2026-12-06"
   }
  ],
+ "SAMAR Hires Interlace": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "SAMAR Hires Interlace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SBIG CCDOPS image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "SBIG CCDOPS image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SCODL": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "SCODL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SCR": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "SCR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SDA": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "SDA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SDW": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "SDW",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SHP": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "SHP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIGDEM": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "SIGDEM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIMIS": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "SIMIS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SRP": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "SRP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SRTM HGT": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "SRTMHGT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SRW": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Raw_image_format",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Samsung raw",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "STAD PAC": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "STAD PAC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "STiNG": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "STiNG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Saracen Paint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Saracen Paint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Satori Canvas": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Satori Canvas",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Second Nature Screensaver Graphic": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Second Nature Screensaver Graphic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Segmented Hyper Graphics": [
   {
    "source": "https://en.wikipedia.org/wiki/Segmented_Hyper_Graphics",
    "text": "Computer image file format",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Semi-Graphic logos Editor": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Semi-Graphic logos Editor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Serious Engine texture file": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Serious Engine texture file",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Signum! Compressed Image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Signum! Compressed Image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Simple Vector Format": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Simple Vector Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sinbad Slideshow": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Sinbad Slideshow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sinclair QL screen": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Sinclair QL screen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Skencil SK": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Skencil SK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sketch": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Sketch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SlideShow for VBXE": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "SlideShow for VBXE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Smart Zoom Image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Smart Zoom Image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Softimage PIC": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Softimage PIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Somera Graphic Format": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Somera Graphic Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sony ARW": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": "Sony Raw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sony RAW (ARW, SRF, SR2)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".arw .srf .sr2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sony SR2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".sr2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sony SRF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".srf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Spectrum 512": [
+  {
+   "source": "local:refs/DROID_SignatureFile_V125.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Graphics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://recoil.sourceforge.net/formats.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SPC, SPU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Spectrum 512 Extended": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Spectrum 512 Extended",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Spooky Sprites": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Spooky Sprites",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Spot DIMAP": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "DIMAP -- Spot DIMAP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sprite Master": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Sprite Master",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SpritePad": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "SpritePad",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Standard Graphics 3": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Standard Graphics 3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Star Painter": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Star Painter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Starbase bitmap file": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Starbase bitmap file",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stop Press Canvas": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Stop Press Canvas",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Storyboard PIC/CAP": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Storyboard PIC/CAP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Structured Fax File": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Structured Fax File",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "StuffIt Image Format": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "StuffIt Image Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Sun Raster": [
@@ -1373,6 +6449,98 @@
    "text": "RAS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sun TAAC image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Sun TAAC image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sun icon": [
+  {
+   "source": "url:https://netpbm.sourceforge.net/doc/directory.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sun Icon format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Sun icon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Super IRG": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Super IRG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sxz": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Sxz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Syberia Texture": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Syberia Texture",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SymbOS graphic": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "SymbOS graphic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Synu": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Synu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TG4": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "TG4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TGA (Truevision TARGA)": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "TGA -- TARGA Image File Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TI picture file": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "TI picture file",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TIFF": [
@@ -1411,6 +6579,48 @@
    "text": "Georefence standard for TIFF file format",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "BigTIFF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://gdal.org/en/stable/drivers/raster/index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called COG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Dexxa TIFF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Island Graphics TIFF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Olympus FluoView Image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "SNAP_TIFF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TIFF/EP": [
@@ -1448,6 +6658,14 @@
    "when": "2026-12-06"
   }
  ],
+ "TIL (EarthWatch/DigitalGlobe)": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "TIL -- EarthWatch/DigitalGlobe .TIL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "TIM": [
   {
    "source": "https://imagemagick.org/formats/",
@@ -1469,6 +6687,84 @@
    "when": "2026-12-06"
   }
  ],
+ "TIM2": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "TIM2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TLG": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "TLG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TPL": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Graphics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GameCube TPL, Texture Palette Library",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TUNDRA": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "TUNDRA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TXS": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "TXS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Taquart Interlace Picture": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Taquart Interlace Picture",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TealPaint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "TealPaint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Technicolor Dream": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Technicolor Dream",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TelePaint/Splash graphics": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "TelePaint/Splash graphics",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Tencent TAP": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -1477,12 +6773,212 @@
    "when": "2026-12-07"
   }
  ],
+ "Texture Maker0": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Texture Maker0",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TheDraw Save File": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "TheDraw Save File",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TilePic": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "TilePic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tilez texture": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Tilez texture",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tiny Stuff": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Graphics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://recoil.sourceforge.net/formats.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TNY, Tiny",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Tiny Stuff",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "TinyVG": [
   {
    "source": "https://en.wikipedia.org/wiki/Image_file_format",
    "text": "TinyVG—binary",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "TkImg RAW": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "TkImg RAW",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Top Draw": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Top Draw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ToyBox icon": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ToyBox icon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "True Paint I": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "True Paint I",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Trzmiel": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Trzmiel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "UHIC": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "UHIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "UNIX plot format": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "UNIX Plot Format",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "USGS ASCII DEM": [
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "USGSDEM -- USGS ASCII DEM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Unirast": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Unirast",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Usenix FaceSaver": [
+  {
+   "source": "url:https://netpbm.sourceforge.net/doc/directory.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FS, FaceSaver",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Utah RLE": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Run-length encoding",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "V.Flash PTX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "V.Flash PTX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VBM": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "VBM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VEGX": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "VEGX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VIPS": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "VIPS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VITec": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "VITec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "VORT": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "VORT file",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "VTF": [
@@ -1501,6 +6997,68 @@
    "when": "2026-12-07"
   }
  ],
+ "VectorDrawable": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AVD, Android Vector Drawable",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Verity Image": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Verity Image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vidcom 64": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Vidcom 64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vidig Paint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Vidig Paint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vista data file": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Vista data file",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vivid IMG": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Vivid IMG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WAL": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Graphics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Quake 2 texture, Quake II WAL, WAL texture",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "WDP (Windows Media Photo)": [
   {
    "source": "https://imagemagick.org/formats/",
@@ -1509,12 +7067,116 @@
    "when": "2026-12-06"
   }
  ],
+ "WGT Block": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "WGT Block",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WGT Sprite": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "WGT Sprite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "WMF": [
   {
    "source": "https://en.wikipedia.org/wiki/Image_file_format",
    "text": "Metafile",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "WOBA": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "WOBA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WPB": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "WPB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WSQ": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "WSQ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WebP": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "WebP 2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WhyPic": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "WhyPic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Wigmore Artist 64": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Wigmore Artist 64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WinDraw": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "WinDraw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WinFax SPD": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "WinFax Fax Image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WinMiPS": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "WinMiPS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Windows DDB": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Windows DDB",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "X-Face": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "X-Face",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "X3F": [
@@ -1552,12 +7214,60 @@
    "when": "2026-12-06"
   }
  ],
+ "XBIN": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "XBIN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XIFF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "XIFF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "XISF": [
   {
    "source": "https://en.wikipedia.org/wiki/Image_file_format",
    "text": "XISF",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "XL-Paint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "XL-Paint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XLD4": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "XLD4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XNG": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "XNG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "XVT-Draw": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "XVT-Draw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Xara": [
@@ -1588,6 +7298,196 @@
    "when": "2026-12-07"
   }
  ],
+ "Xcursor": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Xcursor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Xerox Doodle brush": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Xerox Doodle brush",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Xerox EDMICS-MMR": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Xerox EDMICS-MMR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Xerox EDMICS-RLC": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Xerox EDMICS-RLC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Xfig": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FIG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Xim": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Xim",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "YBM": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "YBM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yale LUX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": "Yale LUX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Young Picasso": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Young Picasso",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZBR": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ZBR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZMF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ZMF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZX Paintbrush": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ZX-Paintbrush",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZX Spectrum SCR": [
+  {
+   "source": "url:https://recoil.sourceforge.net/formats.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SCR, Spectrum screen, ZX Spectrum screen",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZXpaintyONE": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ZXpaintyONE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZZ ROUGH": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "ZZ ROUGH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zeiss BIVAS": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Zeiss BIVAS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zoomify PFF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Zoomify PFF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zoomify ZIF": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Zoomify ZIF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zpng": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Zpng",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "eRocket Skin": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "eRocket Skin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "geoPaint": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "geoPaint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "iCEDraw": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "iCEDraw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "iThmb": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "iThmb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "image/vnd.globalgraphics.pgb": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -1602,6 +7502,22 @@
    "text": "image/vnd.imgformats.ssimf",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "mDraw": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "mDraw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "net.CyberCards": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "net.CyberCards",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "vnd.3lightssoftware.imagescal": [
@@ -1626,6 +7542,14 @@
    "text": "vnd.imgformats.ssimf",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "xRes": [
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "xRes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

@@ -1,10 +1,24 @@
 {
+ "2PL-HP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 2PL high priority, High Priority 2PL, two-phase locking high priority",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ARIES/IM": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ARIES IM, ARIES index management",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Altruistic locking": [
@@ -15,12 +29,92 @@
    "when": "2026-12-21"
   }
  ],
+ "Backward-oriented optimistic concurrency control": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BOCC, backward validation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bamboo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bamboo 2PL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Caracal": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cautious waiting": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Clock-SI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Clock SI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Detock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DrTM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Escrow locking": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called O'Neil escrow method, escrow method, escrow transactional method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FaRM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FaRM OCC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Forward-oriented optimistic concurrency control": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FOCC, forward validation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Granola": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HyPer MVCC": [
@@ -31,12 +125,50 @@
    "when": "2026-12-21"
   }
  ],
+ "IC3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IC3 concurrency control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Index locking": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
    "text": "Index locking",
    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "InvalSTM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Inval STM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JVSTM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Java Versioned STM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Janus": [
+  {
+   "source": "wiki:Janus (protocol)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LSA": [
@@ -47,12 +179,36 @@
    "when": "2026-12-21"
   }
  ],
+ "Lanin–Shasha": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Lanin-Shasha deletion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MDCC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Multi-Data Center Consistency",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MaaT": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Multiversion optimistic concurrency control": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MV-OCC, MVOCC, multiversion OCC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "No-wait": [
@@ -63,6 +219,30 @@
    "when": "2026-12-21"
   }
  ],
+ "OLFIT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called optimistic latch-free index traversal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OPT-SACRIFICE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called optimistic sacrifice",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OPT-WAIT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called optimistic wait",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Orthogonal key-value locking": [
   {
    "source": "model memory",
@@ -71,12 +251,84 @@
    "when": "2026-12-21"
   }
  ],
+ "PWV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called early write visibility, piece-wise visibility",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Percolator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Google Percolator, Percolator transaction model, Percolator transactions",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Plor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pessimistic locking and optimistic reading",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Precisely Serializable Snapshot Isolation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PSSI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Precision locking": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Primary copy locking": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called primary copy 2PL, primary copy two-phase locking",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RSTM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Rochester STM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Read/write priority ceiling protocol": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RWPCP, read-write priority ceiling protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rococo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rococo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SLOG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Serialization graph testing": [
@@ -93,6 +345,38 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Speculative concurrency control": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SCC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TAPIR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Transactional Application Protocol for Inconsistent Replication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Very Lightweight Locking": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called VLL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WAIT-50": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OPT-WAIT-50, Wait 50",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Wait-depth limited": [

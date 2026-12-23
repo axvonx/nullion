@@ -1,10 +1,52 @@
 {
+ "ABC": [
+  {
+   "source": "wiki:ABC (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Yet Another BitTorrent Client",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ANts P2P": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Academic Torrents": [
   {
    "source": "https://en.wikipedia.org/wiki/Academic_Torrents",
    "text": "File-sharing website",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Acquisition": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_file-sharing_applications",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Gnutella",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Acquisition for Mac",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "AirDC++": [
@@ -21,6 +63,20 @@
    "text": "Proprietary file sharing between Apple devices",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "wiki:Category:Distributed data storage",
+   "text": "Airdrop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alliance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AllianceP2P",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "AnoNet": [
@@ -39,6 +95,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Aquila": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "Aquila",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Avalanche": [
   {
    "source": "https://en.wikipedia.org/wiki/Avalanche_%28P2P%29",
@@ -53,6 +117,14 @@
    "text": "BCDC++",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BearFlix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gnutella",
+   "text": "#F4E3FF</span>\"}]]}'> BearFlix",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "BiglyBT": [
@@ -77,6 +149,28 @@
    "when": "2026-12-06"
   }
  ],
+ "BitSpirit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bit Spirit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BitTornado": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_BitTorrent_clients",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bit Tornado",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BitTorrent": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_BitTorrent_clients",
@@ -89,6 +183,12 @@
    "text": "BitTorrent protocol",
    "via": "authority-finds.py (file-sharing.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Mainline",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Bitflu": [
@@ -120,6 +220,124 @@
    "under": "Wikipedia Category:File sharing networks (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cabos": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Gnutella",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/Category:ファイル共有ソフト",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/ファイル共有ソフト",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Carracho": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CuteMX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gnutella",
+   "text": "CuteMX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "CuteMX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "CzDC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "CzDC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DB Hub": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "DB Hub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DC#": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "DC Sharp Hub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DC++": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "fulDC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "RevConnect",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DC-hublink": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "DC-hublink",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DCDM++": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "DCDM++",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DCTC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "DCTC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DDCH DevDirect Connect Hub": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "DDCH DevDirect Connect Hub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Dat": [
@@ -154,6 +372,26 @@
    "text": "Advanced Direct Connect",
    "via": "authority-finds.py (file-sharing.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NeoModus Direct Connect",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Drop": [
+  {
+   "source": "wiki:Category:Distributed data storage",
+   "text": "Drop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "EXeem": [
@@ -162,6 +400,52 @@
    "text": "Peer-to-peer file sharing client",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Ethereum Swarm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Swarm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Eximius": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "Eximius",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FilePipe": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gnutella",
+   "text": "FilePipe",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FilePizza": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called File Pizza",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FilesWire": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gnutella",
+   "text": "#F4E3FF</span>\"}]]}'>FilesWire",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Filetopia": [
@@ -182,6 +466,36 @@
    "text": "Filetopia",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "FlowLib": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "FlowLib",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Flud": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Folx": [
+  {
+   "source": "wiki:Folx",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Fopnu": [
@@ -206,6 +520,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Funshion": [
+  {
+   "source": "wiki:Category:Distributed data storage",
+   "text": "Funshion",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GigaTribe": [
   {
    "source": "https://en.wikipedia.org/wiki/GigaTribe",
@@ -220,6 +542,46 @@
    "text": "Gnotella",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Grouper": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Halite": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HeXHub": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "HeXHub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hub-Link": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "Hub-Link",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hypercore": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hypercore Protocol, Hyperdrive",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "I2P": [
@@ -280,6 +642,30 @@
    "when": "2026-12-07"
   }
  ],
+ "KCeasy": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gnutella",
+   "text": "#F4E3FF</span>\"}]]}'> KCeasy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KDX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kademlia": [
+  {
+   "source": "wiki:Category:Distributed data storage",
+   "text": "Kademlia",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Kazaa Lite": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file-sharing_applications",
@@ -292,6 +678,22 @@
    "text": "Kazaa Lite",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kiwi Alpha": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gnutella",
+   "text": "#F4E3FF</span>\"}]]}'> Kiwi Alpha",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kuro": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LBRY": [
@@ -308,12 +710,42 @@
    "when": "2026-12-06"
   }
  ],
+ "LamaHub": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "LamaHub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LibreTorrent": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Libre Torrent",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LinuxDC++": [
   {
    "source": "https://www.wikipedia.org/wiki/List_of_file-sharing_programs_for_Linux_and_BSD",
    "text": "LinuxDC++",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LocalSend": [
+  {
+   "source": "url:https://github.com/topics/file-sharing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Local Send",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lphant": [
@@ -350,6 +782,20 @@
    "text": "MP3 Rocket",
    "via": "authority-finds.py (file-sharing.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "MUTE": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Anonymous_P2P",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mactella": [
@@ -421,6 +867,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Napigator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Nearby Share": [
   {
    "source": "https://en.wikipedia.org/wiki/Nearby_Share",
@@ -429,12 +883,36 @@
    "when": "2026-12-07"
   }
  ],
+ "NeoModus Direct Connect": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "NeoModus Direct Connect",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Net::DirectConnect": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "Net::DirectConnect",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Newtella": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_historical_Gnutella_clients",
    "text": "Newtella",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OFFSystem": [
+  {
+   "source": "wiki:Category:Distributed data storage",
+   "text": "OFFSystem",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "OneSwarm": [
@@ -463,6 +941,22 @@
    "text": "OnionShare",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Open Direct Connect Hub": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "Open Direct Connect Hub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Open Media Network": [
+  {
+   "source": "wiki:Category:Distributed data storage",
+   "text": "Open Media Network",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "OpenFT": [
@@ -499,6 +993,28 @@
    "text": "Chinese peer-to-peer streaming video network software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "PTDCH": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "PTDCH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PairDrop": [
+  {
+   "source": "url:https://github.com/topics/file-sharing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pair Drop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Pando": [
@@ -552,6 +1068,38 @@
    "when": "2026-12-07"
   }
  ],
+ "Poisoned": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gnutella",
+   "text": "#F4E3FF</span>\"}]]}'> Poisoned",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PtokaX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "PtokaX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Publius": [
+  {
+   "source": "wiki:Category:Distributed data storage",
+   "text": "Publius",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QQ Xuanfeng": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called QQ Whirlwind",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Qtella": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_historical_Gnutella_clients",
@@ -576,6 +1124,14 @@
    "when": "2026-12-07"
   }
  ],
+ "RusHub": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "RusHub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SHAREit": [
   {
    "source": "https://en.wikipedia.org/wiki/SHAREit",
@@ -590,6 +1146,70 @@
    "text": "Scour Exchange",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Scour Inc.": [
+  {
+   "source": "wiki:Category:Distributed data storage",
+   "text": "Scour Inc.",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ShakesPeer": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "ShakesPeer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Share": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gnutella",
+   "text": "Share",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "Share",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ShareDrop": [
+  {
+   "source": "url:https://github.com/topics/file-sharing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Share Drop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Snapdrop": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Snap Drop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Spotnet": [
@@ -638,6 +1258,22 @@
    "under": "memory.json (?)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Symella": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gnutella",
+   "text": "#F4E3FF</span>\"}]]}'>Symella",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tahoe-LAFS": [
+  {
+   "source": "wiki:Category:Distributed data storage",
+   "text": "Tahoe LAFS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "The Circle": [
@@ -698,6 +1334,38 @@
    "text": "\"Transmission-Qt\"",
    "via": "authority-finds.py (file-sharing.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Tuotu": [
+  {
+   "source": "wiki:Category:Distributed data storage",
+   "text": "Tuotu",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "UFOHub": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "UFOHub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vagaa": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VerliHub": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "VerliHub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "WebTorrent": [
@@ -766,6 +1434,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Xtorrent": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Xunlei": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_BitTorrent_clients",
@@ -778,6 +1454,22 @@
    "text": "Xunlei",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Yhub": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "Yhub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "YnHub": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "YnHub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Zapya": [
@@ -794,6 +1486,38 @@
    "text": "BitTorrent client for streaming video",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Zultrax": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gnutella",
+   "text": "#F4E3FF</span>\"}]]}'> Zultrax",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "giFTcurs": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gnutella",
+   "text": "giFTcurs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "giFToxic": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gnutella",
+   "text": "giFToxic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "giFTwin32": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gnutella",
+   "text": "giFTwin32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "iMule": [
@@ -845,6 +1569,46 @@
    "under": "Wikipedia Category:File sharing networks (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "microdc2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "microdc2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ncdc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "openDCd": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "openDCd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "py-dchub": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
+   "text": "py-dchub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "sendme": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iroh sendme",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

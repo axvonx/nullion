@@ -32,13 +32,14 @@ id: hardware-description-language · domain: hardware-security-history · status
 - XLS (auto)
 - Spatial | https://github.com/stanford-ppl/spatial (auto)
 - SAFL (auto)
+- Flow to HDL (auto)
 
 ## Heisenbug
 - AHPL | A Hardware Programming Language (auto)
 - VerilogCSP (auto)
 - Ruby HDL | Ruby (hardware description language) (auto)
 - Network Definition Language | NDL (auto)
-- Lava (auto)
+- Lava | Kansas Lava (auto)
 - Clash | CλaSH (auto)
 - SystemRDL (auto)
 - Spade (auto)
@@ -112,12 +113,31 @@ id: hardware-description-language · domain: hardware-security-history · status
 - HDCaml (auto)
 - Hawk (auto)
 - SFL (auto)
+- ACT (auto)
+- AMAZE (auto)
+- Bach C (auto)
+- Blarney (auto)
+- Caisson (auto)
+- LARD (auto)
+- LOG/iC (auto)
+- Mitrion-C (auto)
+- PLPL (auto)
+- PyGears (auto)
+- SA-C (auto)
+- Sapper (auto)
+- SecVerilog (auto)
+- Streams-C (auto)
+- Transmogrifier C (auto)
+- muFP | µFP (auto)
+- DIME-C (auto)
+- Instant-SoC (auto)
 
 ## Bit Flip
 - Lola
   note: Lola is a hardware description language designed by Niklaus Wirth, creator of Pascal, and used with his Project Oberon hardware work.
 
 ## Inbox
-- ACT (suggested: heisenbug)
 - Julia-Verilog (suggested: heisenbug)
 - Lucid (suggested: race)
+- PDL (suggested: heisenbug)
+- TI-HDL (suggested: heisenbug)

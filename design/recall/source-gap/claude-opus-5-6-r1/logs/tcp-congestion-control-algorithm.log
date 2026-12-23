@@ -1,0 +1,22 @@
+--- opus call, 52s, exit 0, prompt 9376 chars, stdout 7721 chars
+d designs", "why": "They are newer than most mainline modules and live in vendor branches or paper repositories.", "answers": [
+{"name": "BBRv3", "aliases": ["BBR3", "TCP BBRv3"]},
+{"name": "Copa", "aliases": ["TCP Copa"]},
+{"name": "Nimbus", "aliases": []},
+{"name": "TCP LoLa", "aliases": ["LoLa"]},
+{"name": "TCP Prague", "aliases": ["Prague"]},
+{"name": "ABC", "aliases": ["Accel-Brake Control"]}],
+"sources": [
+{"kind": "github", "ref": "google/bbr", "path": "", "why": "Google's BBR releases, with v3 documented"},
+{"kind": "github", "ref": "L4STeam/linux", "path": "net/ipv4", "why": "L4S kernel tree with the Prague module"},
+{"kind": "url", "ref": "https://dblp.org/search/publ/api?q=delay-based%20congestion%20control&h=1000&format=json", "path": "", "why": "Titles of delay-based designs"}]},
+{"kind": "Community out-of-tree Linux modules and BBR forks", "why": "Hobbyist and VPS-tuning modules are distributed through personal GitHub repositories and never reach mainline or Wikipedia.", "answers": [
+{"name": "TCP Brutal", "aliases": ["Brutal", "tcp-brutal"]},
+{"name": "BBRplus", "aliases": ["BBR Plus", "bbrplus"]},
+{"name": "BBR Tsunami", "aliases": ["tcp_tsunami", "Tsunami"]},
+{"name": "BBR nanqinlang", "aliases": ["tcp_nanqinlang", "nanqinlang"]}],
+"sources": [
+{"kind": "github", "ref": "ylx2016/Linux-NetSpeed", "path": "", "why": "Installer script offering several BBR forks"},
+{"kind": "github", "ref": "apernet/tcp-brutal", "path": "", "why": "The Brutal kernel module"}]}
+]}
+stderr: usage: 6986 in, 6354 out

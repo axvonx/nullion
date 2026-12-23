@@ -216,3 +216,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/hardware-description-language.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:07 UTC (Sonnet; its 6 unsure to Opus, which answered 5; precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.))
+
+- Accepted into their suggested tiers as (auto), no source names them (19): ACT, AMAZE, Bach C, Blarney, Caisson, LARD, LOG/iC, Mitrion-C, PLPL, PyGears, SA-C, Sapper, SecVerilog, Streams-C, Transmogrifier C, muFP, DIME-C, Flow to HDL, Instant-SoC.
+- Folded into an existing answer as an alias (1): Kansas Lava -> Lava.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/hardware-description-language.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

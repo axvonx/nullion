@@ -228,6 +228,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/display-technology.md: 0.
 - Left for you in the Inbox: 1 (0 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-23 00:52 UTC (Sonnet; its 40 unsure to Opus, which answered 40; precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.))
+
+- Accepted into their suggested tiers as (auto), no source names them (32): CromaClear, Diamondtron, Dual-cell LCD, Electrofluidic display, Laser beam scanning, Lixie display, Memory LCD, Micro-OLED, NanoCell, Pepper's ghost, Persistence of vision display, Photonic crystal display, QNED, Quick Response Liquid Powder Display, SiPix, Talaria projector, Tandem OLED, Telescopic pixel display, Triluminos, Trivision, Waveguide display, Additron tube, Eight-segment display, Geer tube, Computer-generated holographic display, Mini-LED backlit LCD, Neon lamp, Plasmonic display, Quantum-dot LED (QD-LED), Rear-projection display, TDEL, QD-LCD.
+- Folded into an existing answer as an alias (19): CSTN -> STN display, Dynamic AMOLED -> OLED, E Ink Carta -> E Ink, E Ink Gallery -> E Ink, E Ink Kaleido -> E Ink, E Ink Pearl -> E Ink, E Ink Spectra -> E Ink, E Ink Triton -> E Ink, FSTN -> STN display, MLA OLED -> OLED, Neo QLED -> QLED, P-OLED -> OLED, Blue Phase -> liquid-crystal display, Electric paper -> E Ink, Electromechanical flip-dot display -> flip-disc display, Ink -> E Ink, Light-emitting capacitor -> electroluminescent display, Radar CRT -> cathode ray tube, Flexible OLED (FOLED) -> OLED.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/display-technology.md: 61.
+- Left for you in the Inbox: 9 (6 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 16/20 also have an acceptable tier. Not members: none.

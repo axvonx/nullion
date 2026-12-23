@@ -178,3 +178,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Casper the Friendly Ghost (suggested: race) — Cartoon ghost, not a protocol.
 - Conflux (suggested: race) — Public blockchain system; its protocol is Tree-Graph/GHAST, products are out
+
+## 2026-12-22
+
+- Psync (suggested: heisenbug) — Psync is a context-graph IPC mechanism, not a consensus protocol.
+- SINTRA (suggested: heisenbug) — Intrusion-tolerant replication toolkit or architecture, not one protocol.
+- Skeen's algorithm (suggested: race) — Failure-free atomic multicast ordering; no agreement despite crashes.
+- Narwhal (suggested: race) — DAG mempool for data dissemination; the consensus is Tusk or Bullshark.
+- Physical DAG (suggested: heisenbug) — Generic design category, not a named protocol.

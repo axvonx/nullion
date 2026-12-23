@@ -195,3 +195,19 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/stream-processing-system.md: 0.
 - Left for you in the Inbox: 9 (8 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-22 21:44 UTC (Sonnet; its 1 unsure to Opus, which answered 1; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): Apache Spark -> Spark Structured Streaming.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/stream-processing-system.md: 0.
+- Left for you in the Inbox: 9 (8 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 00:48 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.))
+
+- Accepted into their suggested tiers as (auto), no source names them (44): Alibaba Cloud Realtime Compute for Apache Flink, Apache Pekko Streams, Bacon.js, Blink, BriskStream, Broadway, Cloudera Streaming Analytics, Coral8, DBSP, DBToaster, DataTorrent RTS, Decodable, Delta Live Tables, DeltaStream, Denormalized, Drizzle, Epsio, Estuary Flow, Feldera, GenStage, Goka, Highland.js, JStorm, Microsoft StreamInsight, Monix, Oracle Event Processing, Puma, Apache RocketMQ Streams, RxJS, RxJava, SAP Event Stream Processor, SmallRye Mutiny, Spring Cloud Data Flow, StreamBox, Stylus, TIBCO BusinessEvents, Tencent Cloud Oceanus, Timeplus, Timeplus Proton, Tribeca, Ververica Platform, SAP ESP, WebSphere Business Events, openPDC.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/stream-processing-system.md: 3.
+- Left for you in the Inbox: 11 (10 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

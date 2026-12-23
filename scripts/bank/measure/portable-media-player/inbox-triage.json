@@ -1,4 +1,244 @@
 {
+ "AGPTEK": [
+  {
+   "first_why": "Budget MP3 player brand; unclear if it counts as a line.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Brand whose products are mainly budget MP3 players"
+  }
+ ],
+ "Aigo": [
+  {
+   "first_why": "Brand of MP3 players; the brand alone may be out of scope.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "General electronics company brand, no distinct player line named"
+  }
+ ],
+ "Archos FM Recorder": [
+  {
+   "of": "Archos Jukebox",
+   "outcome": "aliased to Archos Jukebox",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Model of Archos Jukebox Recorder family"
+  }
+ ],
+ "Archos Recorder": [
+  {
+   "of": "Archos Jukebox",
+   "outcome": "aliased to Archos Jukebox",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Archos Recorder is the Jukebox Recorder model"
+  }
+ ],
+ "Boodo Khan": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Boodo Khan is a Sony boombox line, not a portable media player."
+  }
+ ],
+ "Creative ZEN Mozaic": [
+  {
+   "of": "Creative Zen",
+   "outcome": "aliased to Creative Zen",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Model in Creative Zen line"
+  }
+ ],
+ "Creative ZEN V": [
+  {
+   "of": "Creative Zen",
+   "outcome": "aliased to Creative Zen",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Model in Creative Zen line"
+  }
+ ],
+ "Creative ZEN Vision:M": [
+  {
+   "of": "Creative Zen",
+   "outcome": "aliased to Creative Zen",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Zen Vision:M is a model in Creative Zen line"
+  }
+ ],
+ "Creative ZEN X-Fi 2": [
+  {
+   "of": "Creative Zen",
+   "outcome": "aliased to Creative Zen",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Model in Creative Zen line"
+  }
+ ],
+ "Creative ZEN X-Fi 3": [
+  {
+   "of": "Creative Zen",
+   "outcome": "aliased to Creative Zen",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Model in Creative Zen line"
+  }
+ ],
+ "Creative ZEN X-Fi Style": [
+  {
+   "of": "Creative Zen",
+   "outcome": "aliased to Creative Zen",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Model in Creative Zen line"
+  }
+ ],
+ "Daisy MP3 Player": [
+  {
+   "first_why": "Obscure open-source player project; hard to verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Cannot verify this open-source player project"
+  }
+ ],
+ "Dell DJ Port": [
+  {
+   "first_why": "Dell DJ line is real; port name form is unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Dell DJ",
+   "outcome": "aliased to Dell Digital Jukebox",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Rockbox wiki page name for the Dell DJ port; names Dell DJ."
+  }
+ ],
+ "Disney Mix Stick": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Disney Mix Stick was a real kids' MP3 player line."
+  }
+ ],
+ "HiFi Walker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "HiFi Walker is a real DAP product line."
+  }
+ ],
+ "HiFiMAN": [
+  {
+   "first_why": "Headphone brand that also makes DAPs; brand alone.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Began as Head-Direct DAP maker; known HiFiMAN players"
+  }
+ ],
+ "HitClips": [
+  {
+   "first_why": "Toy micro-cartridge music players; borderline for portable media player.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Tiger/Hasbro pocket music player line using micro-cartridges"
+  }
+ ],
+ "I-Jam": [
+  {
+   "first_why": "Obscure MP3 player brand; hard to verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Early-2000s MP3 player brand"
+  }
+ ],
+ "Infinity Intimate": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Infinity Intimate is a speaker line, not a portable player."
+  }
+ ],
+ "Innioasis": [
+  {
+   "first_why": "Brand of DAPs (Y1); unsure if a line.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Brand of dedicated players (Y1, Y2)"
+  }
+ ],
+ "Insignia Pilot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Insignia Pilot was a Best Buy MP3 player line."
+  }
+ ],
+ "Insignia Sport": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Insignia Sport was a Best Buy MP3 player line."
+  }
+ ],
+ "Intel Pocket Concert": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Intel Pocket Concert was a real portable MP3 player."
+  }
+ ],
  "Iriver E-series": [
   {
    "of": "iRiver",
@@ -9,6 +249,45 @@
    "why": "E-series is a family of iriver players; the line is iRiver."
   }
  ],
+ "JVC Alneo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "JVC Alneo is a real digital audio player line."
+  }
+ ],
+ "Juice Box": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Mattel Juice Box was a portable video player line."
+  }
+ ],
+ "KLH Solo": [
+  {
+   "first_why": "Cannot verify KLH Solo as a portable player line.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Cannot verify KLH Solo as a portable player"
+  }
+ ],
+ "Kenwood Media Keg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Kenwood Media Keg was a real hard-disk player line."
+  }
+ ],
  "Lasonic": [
   {
    "outcome": "left: the precision guard flagged it (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.)",
@@ -16,6 +295,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "Lasonic is a real portable audio player brand listed in Wikipedia's portable audio players category."
+  },
+  {
+   "first_why": "Brand known for portable radios and cassette players; product line unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Brand known mainly for boomboxes and radios, not pocketable players"
   }
  ],
  "Linux4Nano": [
@@ -28,6 +317,120 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "Linux4Nano was a project porting Linux to the iPod nano, like iPodLinux."
+  }
+ ],
+ "Luxury & Precision": [
+  {
+   "first_why": "Brand L&P makes DAPs; brand versus line unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Chinese hi-res DAP maker, L&P players"
+  }
+ ],
+ "Meizu MiniPlayer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Meizu MiniPlayer was a real MP3 player line."
+  }
+ ],
+ "Mighty Vibe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Mighty Vibe is a real streaming clip player."
+  }
+ ],
+ "MintyMP3": [
+  {
+   "first_why": "Adafruit DIY kit; borderline as a product line.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Adafruit DIY pocket MP3 player kit, a named product"
+  }
+ ],
+ "Mura Hi-Stepper": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Cannot verify Mura Hi-Stepper"
+  }
+ ],
+ "MusicGremlin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "MusicGremlin was a Wi-Fi portable music player."
+  }
+ ],
+ "My First Sony": [
+  {
+   "first_why": "Kids' Sony line including players; mixed scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Kids' general electronics line, not mainly media players"
+  }
+ ],
+ "Network Walkman": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Network Walkman was a distinct sub-line of digital players."
+  }
+ ],
+ "Nike PSA Play": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Nike psa[play was a real Nike-branded MP3 player."
+  }
+ ],
+ "Onda": [
+  {
+   "first_why": "Brand of tablets and players; brand alone.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "General electronics brand (tablets, boards), no distinct player line"
+  }
+ ],
+ "Panasonic D-snap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Panasonic D-snap was a real portable audio player line."
   }
  ],
  "Panasonic Shockwave": [
@@ -75,6 +478,36 @@
    "why": "Pocket Rockers is a Fisher-Price portable audio player line, a named product line."
   }
  ],
+ "PortalPlayer": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Chip maker, not a player"
+  }
+ ],
+ "Questyle": [
+  {
+   "first_why": "Hi-res audio brand with DAPs; brand versus line unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Hi-res DAP maker (QP1R, QP2R)"
+  }
+ ],
+ "RaveMP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "RaveMP was a real MP3 player line."
+  }
+ ],
  "Rio Volt": [
   {
    "first_why": "Rio Volt was a real Rio CD/MP3 player line, but unsourced; verify.",
@@ -85,6 +518,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:44 UTC",
    "why": "Rio Volt was Rio's portable CD/MP3 player line, sold as its own line."
+  }
+ ],
+ "Ruizu": [
+  {
+   "first_why": "Budget MP3 player brand; brand alone.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Budget MP3 player brand"
   }
  ],
  "S1 MP3 player": [
@@ -99,6 +544,108 @@
    "why": "Generic Chinese S1 MP3 player design; Wikipedia article in Digital audio players."
   }
  ],
+ "Slacker Portable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Slacker portable players were a real streaming player line."
+  }
+ ],
+ "Snowsky": [
+  {
+   "first_why": "Brand of budget players; brand versus line unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "FiiO sub-brand of retro players (Echo Mini)"
+  }
+ ],
+ "SonyNWAPort": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Rockbox port label, not a player name"
+  }
+ ],
+ "Sports Walkman": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Sports Walkman was a real Walkman sub-line."
+  }
+ ],
+ "Surfans": [
+  {
+   "first_why": "Chinese DAP brand; not clearly a named product line",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Chinese DAP brand (Surfans F20)"
+  }
+ ],
+ "Surfans F28": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Individual model"
+  }
+ ],
+ "Tangara": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Tangara is an open-source DAP product line"
+  }
+ ],
+ "Teclast": [
+  {
+   "first_why": "Brand mainly of tablets and MP3 players, not a distinct line",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "General tablet/electronics brand, no distinct player line"
+  }
+ ],
+ "Tempotec": [
+  {
+   "first_why": "DAP brand; Variations is its line",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "DAP maker, Variations player line"
+  }
+ ],
+ "TerraTecM3Po": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Individual model, port label"
+  }
+ ],
  "Toshiba Walky": [
   {
    "first_why": "Toshiba Walky was a real Toshiba portable cassette/audio line, but unsourced; verify.",
@@ -111,6 +658,109 @@
    "why": "Toshiba Walky was Toshiba's portable cassette player line."
   }
  ],
+ "TrekStor i.Beat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "TrekStor i.Beat is a real MP3 player line"
+  }
+ ],
+ "Video Walkman": [
+  {
+   "first_why": "Sony Video Walkman branding is real but may be a Walkman variant",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Walkman",
+   "outcome": "aliased to Walkman",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "alias",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Sony Walkman variant branding"
+  }
+ ],
+ "Walkman One": [
+  {
+   "first_why": "Walkman custom firmware tool; borderline firmware platform",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Real custom firmware for Sony Walkman DAPs; firmware platforms are in scope."
+  }
+ ],
+ "Wampy": [
+  {
+   "first_why": "Obscure; unclear what it is",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Real alternative UI/firmware mod for Sony Walkman players; player software counts."
+  }
+ ],
+ "We Are Rewind": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "We Are Rewind makes pocket cassette players"
+  }
+ ],
+ "XclefMT500": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Individual model, port label"
+  }
+ ],
+ "YAMPP": [
+  {
+   "first_why": "Yampp is an early MP3 player line; obscure, uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Real 'Yet Another MP3 Player' DIY player line (yampp-3 etc.)."
+  }
+ ],
+ "emCORE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "emCORE is open-source iPod firmware"
+  }
+ ],
+ "ferenczy.coex.cz/mt-500": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "URL, not an answer"
+  }
+ ],
+ "http://neuros-firmware.sourceforge.net/": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "URL, not an answer"
+  }
+ ],
  "iHiFi 760/960": [
   {
    "of": "iHiFi",
@@ -119,6 +769,16 @@
    "verdict": "alias",
    "when": "2026-12-18 01:44 UTC",
    "why": "Model numbers of the iHiFi line; models are never answers."
+  },
+  {
+   "first_why": "Model numbers under iHiFi; the iHiFi line is not in the bank.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Individual model numbers; iHiFi line not in bank"
   }
  ],
  "iHiFi 770": [
@@ -129,6 +789,16 @@
    "verdict": "alias",
    "when": "2026-12-18 01:44 UTC",
    "why": "Model number of the iHiFi line; models are never answers."
+  },
+  {
+   "first_why": "Model number under iHiFi; the line is not in the bank.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Individual model number; iHiFi line not in bank"
   }
  ],
  "iHiFi 770C": [
@@ -139,6 +809,16 @@
    "verdict": "alias",
    "when": "2026-12-18 01:44 UTC",
    "why": "Model number of the iHiFi line; models are never answers."
+  },
+  {
+   "first_why": "Model number under iHiFi; the line is not in the bank.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Individual model number; iHiFi line not in bank"
   }
  ],
  "iHiFi 800": [
@@ -149,6 +829,49 @@
    "verdict": "alias",
    "when": "2026-12-18 01:44 UTC",
    "why": "Model number of the iHiFi line; models are never answers."
+  },
+  {
+   "first_why": "Model number under iHiFi; the line is not in the bank.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "reject",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Individual model number; iHiFi line not in bank"
+  }
+ ],
+ "ibiza Rhapsody": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Haier ibiza Rhapsody is a named DAP line"
+  }
+ ],
+ "mobiBLU": [
+  {
+   "first_why": "Brand with Cube line; brand-only may be out",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Real MP3-player-only brand (Cube); a player line like iRiver or Cowon."
+  }
+ ],
+ "xDuoo": [
+  {
+   "first_why": "DAP brand; line-versus-brand unclear",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
+   "verdict": "accept",
+   "when": "2026-12-23 01:01 UTC",
+   "why": "Real DAP line (X3, X10), comparable to FiiO and Shanling."
   }
  ]
 }

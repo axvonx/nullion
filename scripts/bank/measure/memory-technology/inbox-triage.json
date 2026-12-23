@@ -1,4 +1,111 @@
 {
+ "184-pin DIMM": [
+  {
+   "of": "DIMM",
+   "outcome": "aliased to DIMM",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Pin-count variant of DIMM"
+  }
+ ],
+ "214-pin": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "A pin count, not a technology"
+  }
+ ],
+ "240-pin DIMM": [
+  {
+   "of": "DIMM",
+   "outcome": "aliased to DIMM",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Pin-count variant of DIMM"
+  }
+ ],
+ "288-pin DIMM": [
+  {
+   "of": "DIMM",
+   "outcome": "aliased to DIMM",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Pin-count variant of DIMM"
+  }
+ ],
+ "30-pin SIMM": [
+  {
+   "of": "SIMM",
+   "outcome": "aliased to SIMM",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Pin-count variant of SIMM"
+  }
+ ],
+ "3D NAND": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "3D NAND is a real flash cell/stack technology"
+  }
+ ],
+ "3D optical data storage": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Optical disc storage, out of scope"
+  }
+ ],
+ "3D-RAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "3D-RAM is a real video RAM technology by Mitsubishi/Sun"
+  }
+ ],
+ "72-pin SO-DIMM": [
+  {
+   "of": "SO-DIMM",
+   "outcome": "left: alias of 'SO-DIMM', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Pin-count variant of SO-DIMM"
+  }
+ ],
+ "A-RAM": [
+  {
+   "first_why": "A-RAM is a real DRAM variant but obscure; confirm",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Real capacitorless DRAM cell technology with its own Wikipedia article"
+  }
+ ],
+ "BEDO DRAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "BEDO DRAM is a real DRAM generation"
+  }
+ ],
  "BTDi": [
   {
    "first_why": "BTDi is unclear; likely a module or interface term, needs owner check.",
@@ -8,6 +115,16 @@
    "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
    "verdict": "unsure",
    "when": "2026-12-18 01:59 UTC",
+   "why": "Unknown term; no article or description to identify it"
+  },
+  {
+   "first_why": "BTDi is unclear; likely a module or interface term, needs owner check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 02:12 UTC",
    "why": "Unknown term; no article or description to identify it"
   }
  ],
@@ -23,6 +140,15 @@
    "why": "Named non-volatile RAM approach, like NVDIMM"
   }
  ],
+ "CAMM2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Real named memory module standard, like SO-DIMM"
+  }
+ ],
  "CRAM": [
   {
    "outcome": "left: the precision guard flagged it (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
@@ -30,6 +156,13 @@
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
    "why": "CRAM (Computational RAM / Cryptographic RAM) is a named memory technology; ambiguous but listed in Data_storage."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Real historical memory (Computational RAM); the 'CRAM' name is ambiguous but plausible"
   }
  ],
  "CXL memory": [
@@ -44,6 +177,65 @@
    "why": "Memory attached over the CXL interconnect, not a memory technology"
   }
  ],
+ "Cached DRAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Cached DRAM is a real DRAM variant"
+  }
+ ],
+ "DDR-200": [
+  {
+   "of": "DDR",
+   "outcome": "aliased to DDR",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Speed grade of DDR SDRAM"
+  }
+ ],
+ "DDR-266": [
+  {
+   "of": "DDR",
+   "outcome": "aliased to DDR",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Speed grade of DDR SDRAM"
+  }
+ ],
+ "DDR-333": [
+  {
+   "of": "DDR",
+   "outcome": "aliased to DDR",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Speed grade of DDR SDRAM"
+  }
+ ],
+ "DDR-400": [
+  {
+   "of": "DDR",
+   "outcome": "aliased to DDR",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Speed grade of DDR SDRAM"
+  }
+ ],
+ "DDR2 DIMM": [
+  {
+   "of": "DDR2",
+   "outcome": "left: alias of 'DDR2', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "DDR2 module form of DDR2"
+  }
+ ],
  "DDR2 SDRAM": [
   {
    "of": "DDR2",
@@ -52,6 +244,54 @@
    "verdict": "alias",
    "when": "2026-12-18 01:59 UTC",
    "why": "DDR2 SDRAM is the full name of DDR2."
+  },
+  {
+   "of": "DDR2",
+   "outcome": "left: alias of 'DDR2', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "DDR2 SDRAM is the full name of DDR2"
+  }
+ ],
+ "DDR2 SO-DIMM": [
+  {
+   "of": "SO-DIMM",
+   "outcome": "left: alias of 'SO-DIMM', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "A specific DDR2 SO-DIMM product description"
+  }
+ ],
+ "DDR2-1066": [
+  {
+   "of": "DDR2",
+   "outcome": "left: alias of 'DDR2', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Speed grade of DDR2"
+  }
+ ],
+ "DDR2-400": [
+  {
+   "of": "DDR2",
+   "outcome": "left: alias of 'DDR2', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Speed grade of DDR2"
+  }
+ ],
+ "DDR2-533": [
+  {
+   "of": "DDR2",
+   "outcome": "left: alias of 'DDR2', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Speed grade of DDR2"
   }
  ],
  "DDR3 SDRAM": [
@@ -62,6 +302,24 @@
    "verdict": "alias",
    "when": "2026-12-18 01:59 UTC",
    "why": "DDR3 SDRAM is the full name of DDR3."
+  },
+  {
+   "of": "DDR3",
+   "outcome": "left: alias of 'DDR3', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "DDR3 SDRAM is the full name of DDR3"
+  }
+ ],
+ "DDR3 SO-DIMM": [
+  {
+   "of": "SO-DIMM",
+   "outcome": "left: alias of 'SO-DIMM', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "DDR3 variant of SO-DIMM module"
   }
  ],
  "DDR3L-RS": [
@@ -75,6 +333,37 @@
    "verdict": "alias",
    "when": "2026-12-18 01:59 UTC",
    "why": "Low-voltage reduced-standby variant of DDR3"
+  },
+  {
+   "first_why": "DDR3L-RS is a DDR3 low-voltage variant; may be an alias of DDR3.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "DDR3",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Low-voltage reduced-standby variant of DDR3"
+  }
+ ],
+ "DDR4 SO-DIMM": [
+  {
+   "of": "SO-DIMM",
+   "outcome": "left: alias of 'SO-DIMM', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "DDR4 SO-DIMM is a variant of SO-DIMM"
+  }
+ ],
+ "DDR5 SO-DIMM": [
+  {
+   "of": "SO-DIMM",
+   "outcome": "left: alias of 'SO-DIMM', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "DDR5 SO-DIMM is a variant of SO-DIMM"
   }
  ],
  "Dimond ring": [
@@ -110,6 +399,15 @@
    "why": "IBM ECC-on-SIMM memory module technology"
   }
  ],
+ "Early-stage NVRAM FeRAM ReRAM FeFET memory": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "List of several technologies, not one answer"
+  }
+ ],
  "Electronic quantum holography": [
   {
    "first_why": "Electronic quantum holography is an experimental storage concept; scope excludes quantum memory.",
@@ -122,6 +420,42 @@
    "why": "Quantum storage concept; the scope excludes quantum memory"
   }
  ],
+ "FPM DRAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "FPM DRAM is a real DRAM generation"
+  }
+ ],
+ "Fast Page Mode DRAM": [
+  {
+   "outcome": "left: the precision guard flagged it (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Named DRAM type/generation (FPM DRAM), a real memory technology."
+  }
+ ],
+ "Ferroelectric tunnel junction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Ferroelectric tunnel junction memory is a real emerging non-volatile memory"
+  }
+ ],
+ "Floating body effect": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "A physical effect in SOI transistors, not a memory technology."
+  }
+ ],
  "Floating-gate MOS memory": [
   {
    "outcome": "left: the precision guard flagged it (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.)",
@@ -129,6 +463,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
    "why": "Floating-gate MOS memory is the cell technology behind EPROM and flash."
+  },
+  {
+   "first_why": "Floating-gate MOS memory is a cell technology but the name is a heading fragment",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Floating-gate MOSFET memory cell is a named cell technology underlying EPROM and flash"
   }
  ],
  "Floating-gate MOSFET": [
@@ -141,6 +485,44 @@
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
    "why": "Floating-gate cell technology underlying EPROM, EEPROM and flash"
+  },
+  {
+   "first_why": "Floating-gate MOSFET is the cell device underlying flash; borderline component, not memory type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Floating-gate cell technology underlying EPROM, EEPROM and flash"
+  }
+ ],
+ "GDDR2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Named graphics DRAM generation"
+  }
+ ],
+ "GDDR5X": [
+  {
+   "of": "GDDR5",
+   "outcome": "aliased to GDDR",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Enhanced variant of GDDR5"
+  }
+ ],
+ "GDDR6X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "GDDR6X is a named DRAM standard generation"
   }
  ],
  "Geer tube": [
@@ -155,6 +537,51 @@
    "why": "Early colour television display tube, not computer memory"
   }
  ],
+ "HBM-PIM": [
+  {
+   "first_why": "Processing-in-memory HBM variant; separate answer or alias of HBM unclear",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Samsung processing-in-memory HBM is a distinct named memory technology"
+  }
+ ],
+ "HBM2E": [
+  {
+   "first_why": "HBM2 enhancement; whether it counts as own generation unclear",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Named HBM generation; generations of a standard are their own answers"
+  }
+ ],
+ "HBM3E": [
+  {
+   "first_why": "HBM3 enhancement; whether it counts as own generation unclear",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Named HBM generation; generations of a standard are their own answers"
+  }
+ ],
+ "HBM4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "HBM4 is a named generation of HBM"
+  }
+ ],
  "Holographic data storage": [
   {
    "outcome": "rejected",
@@ -162,6 +589,52 @@
    "verdict": "reject",
    "when": "2026-12-18 01:59 UTC",
    "why": "Holographic data storage is a storage medium, out by default."
+  },
+  {
+   "first_why": "Storage medium; out by default unless presented as memory",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Storage medium, out by default per scope"
+  }
+ ],
+ "Interleaved memory": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "A memory access/organization technique, not a storage technology."
+  }
+ ],
+ "Iomega ZIP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Removable disk drive product, out"
+  }
+ ],
+ "LPDDR5X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "LPDDR5X is a named LPDDR generation"
+  }
+ ],
+ "LRDIMM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "LRDIMM is a named memory module standard"
   }
  ],
  "Linear Flash": [
@@ -176,6 +649,63 @@
    "why": "PC Card memory card format, which belongs to removable storage"
   }
  ],
+ "M.2": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "SSD/expansion card form factor, not memory technology"
+  }
+ ],
+ "MDRAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "MDRAM is a real DRAM variant"
+  }
+ ],
+ "MOS memory": [
+  {
+   "first_why": "Broad family-like term; overlaps semiconductor memory; unclear if answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Broad family covering DRAM, SRAM, flash; not one technology"
+  }
+ ],
+ "MRDIMM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "MRDIMM is a named memory module standard"
+  }
+ ],
+ "Magnetostrictive delay line": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Magnetostrictive delay line is a historical delay-line memory"
+  }
+ ],
+ "Memory Stick": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Memory card, explicitly out"
+  }
+ ],
  "Memtransistor": [
   {
    "first_why": "Memtransistor is a research memristive transistor; emerging memory, borderline.",
@@ -186,6 +716,55 @@
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
    "why": "Emerging memristive memory device, akin to the memristor"
+  }
+ ],
+ "MicroDIMM": [
+  {
+   "of": "SO-DIMM",
+   "outcome": "left: alias of 'SO-DIMM', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "MicroDIMM is a smaller module form; module variant of SO-DIMM class"
+  }
+ ],
+ "Mitsubishi MH8S64APHC-6 DIMM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Single product part number"
+  }
+ ],
+ "MoSys": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "A company, not a technology"
+  }
+ ],
+ "Multi-port Cache DRAM": [
+  {
+   "first_why": "Real DRAM variant but obscure; unclear if named technology",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Named DRAM variant (MDRAM-type cache DRAM) listed in DRAM article"
+  }
+ ],
+ "NAS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Network storage, wrong kind of thing"
   }
  ],
  "NOMFET": [
@@ -200,6 +779,34 @@
    "why": "Research organic memory transistor, listed under computer storage devices"
   }
  ],
+ "Nano-RAM": [
+  {
+   "of": "NRAM",
+   "outcome": "aliased to NRAM",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Nano-RAM is the NRAM technology"
+  }
+ ],
+ "Network-attached storage": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Network storage, not memory technology"
+  }
+ ],
+ "Nintendo optical discs": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Optical discs, out of scope"
+  }
+ ],
  "NoRMA": [
   {
    "first_why": "NoRMA is obscure; unclear whether it is a memory technology.",
@@ -212,6 +819,43 @@
    "why": "Memory access architecture model like NUMA, not a technology"
   }
  ],
+ "PC2-5300": [
+  {
+   "of": "DDR2",
+   "outcome": "left: alias of 'DDR2', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Module rating for DDR2-667"
+  }
+ ],
+ "PSRAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "PSRAM is a real named RAM type"
+  }
+ ],
+ "Parity memory": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Error-detection scheme, not a memory technology; parity alone is ambiguous."
+  }
+ ],
+ "Penta-level cell (PLC)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Penta-level cell is a flash cell technology"
+  }
+ ],
  "Processor registers": [
   {
    "first_why": "Processor registers are on-chip memory but not a named technology; borderline.",
@@ -222,6 +866,75 @@
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
    "why": "Named on-chip memory, like CPU cache"
+  },
+  {
+   "first_why": "Processor registers are on-chip memory but not a named technology; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Named on-chip memory, like CPU cache"
+  }
+ ],
+ "Programmable fuse ROM": [
+  {
+   "first_why": "Fuse-programmed ROM is real (PROM), but likely alias of PROM; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PROM",
+   "outcome": "aliased to PROM",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Fuse-programmed ROM is PROM"
+  }
+ ],
+ "Quad-level cell (QLC)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Quad-level cell is a flash cell technology"
+  }
+ ],
+ "RIMM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "RIMM is a named Rambus module standard"
+  }
+ ],
+ "RIMM (184-pin)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:12 UTC",
+   "why": ""
+  }
+ ],
+ "RIMM (Rambus Inline Memory Module)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:12 UTC",
+   "why": ""
+  }
+ ],
+ "Rambus DRAM (RDRAM)": [
+  {
+   "of": "RDRAM",
+   "outcome": "aliased to RDRAM",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Rambus DRAM is RDRAM"
   }
  ],
  "Reflective memory": [
@@ -257,6 +970,42 @@
    "why": "RPMB is a protected partition feature of eMMC, not a memory technology."
   }
  ],
+ "SLDRAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "SLDRAM is a real DRAM standard"
+  }
+ ],
+ "SO-DIMM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "SO-DIMM is named in scope"
+  }
+ ],
+ "SOT-MRAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "SOT-MRAM is a real emerging non-volatile memory"
+  }
+ ],
+ "Semiconductor memory": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Broad family, not a specific technology per scope subtitle."
+  }
+ ],
  "Serial Port Memory Technology": [
   {
    "outcome": "accepted",
@@ -264,6 +1013,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
    "why": "Serial Port Memory Technology is a named DRAM-related memory standard."
+  }
+ ],
+ "Single-instance storage": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Deduplication technique, not memory"
+  }
+ ],
+ "Single-level cell (SLC)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Single-level cell is a flash cell technology"
   }
  ],
  "Spin-transfer torque RAM": [
@@ -274,6 +1041,13 @@
    "verdict": "alias",
    "when": "2026-12-18 01:59 UTC",
    "why": "STT-RAM is the same as spin-transfer torque magnetic RAM; line 20 spells it fully."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "STT-RAM is a real emerging non-volatile memory"
   }
  ],
  "Spin-transfer torque magnetic RAM": [
@@ -283,6 +1057,23 @@
    "verdict": "accept",
    "when": "2026-12-18 01:59 UTC",
    "why": "STT-MRAM is a named emerging non-volatile memory."
+  },
+  {
+   "of": "Spin-transfer torque RAM",
+   "outcome": "left: alias of 'Spin-transfer torque RAM', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Same STT-MRAM technology, variant name"
+  }
+ ],
+ "TTRAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "TTRAM is a real twin-transistor RAM cell technology"
   }
  ],
  "Thin film": [
@@ -294,6 +1085,43 @@
    "why": "Thin film is a general material technique, not a memory technology."
   }
  ],
+ "TransFlash": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Memory card format, out"
+  }
+ ],
+ "Triple-level cell (TLC)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Triple-level cell is a flash cell technology"
+  }
+ ],
+ "UDIMM": [
+  {
+   "of": "DIMM",
+   "outcome": "aliased to DIMM",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Unbuffered DIMM type"
+  }
+ ],
+ "UGR": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Disambiguation page, not an answer"
+  }
+ ],
  "ULLtraDIMM": [
   {
    "outcome": "rejected",
@@ -301,6 +1129,71 @@
    "verdict": "reject",
    "when": "2026-12-18 01:59 UTC",
    "why": "ULLtraDIMM is a single product, out per scope."
+  }
+ ],
+ "V-NAND": [
+  {
+   "of": "3D NAND",
+   "outcome": "left: alias of '3D NAND', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "V-NAND is Samsung's name for 3D NAND"
+  }
+ ],
+ "Very Low Profile": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Form-factor descriptor, not a technology"
+  }
+ ],
+ "WRAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "WRAM is a real video RAM technology"
+  }
+ ],
+ "Wide I/O": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Wide I/O is a real DRAM standard"
+  }
+ ],
+ "ZBT SRAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "ZBT SRAM is a real SRAM type"
+  }
+ ],
+ "Zig-zag in-line package": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Chip package type, not memory technology"
+  }
+ ],
+ "unbuffered DIMM": [
+  {
+   "of": "DIMM",
+   "outcome": "aliased to DIMM",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:12 UTC",
+   "why": "Variant of DIMM module type, not counted separately."
   }
  ]
 }

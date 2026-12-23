@@ -38,6 +38,9 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 ## Memory leak
 - Charles B. Wang (auto)
 - Harry Shum | Heung-Yeung Shum (auto)
+- Dawn Song (auto)
+- Jeannette Wing (auto)
+- Raja Koduri (auto)
 
 ## Race condition
 - Frances Yao (auto)
@@ -67,6 +70,12 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Shang-Hua Teng (auto)
 - Suhas Patil (auto)
 - Jawed Karim (auto)
+- Baiju Bhatt (auto)
+- Justin Kan (auto)
+- Percy Liang (auto)
+- Shree Nayar (auto)
+- Subhash Khot (auto)
+- Tsu-Jae King Liu (auto)
 
 ## Heisenbug
 - Ravindra K. Ahuja | Ravindra Ahuja (auto)
@@ -170,6 +179,7 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Dado Banatao (auto)
 - Min Kao (auto)
 - Simon Sze | SM Sze (auto)
+- Kevin Lin (auto)
 
 ## Bit Flip
 - Nasir Ahmed | Nasir Ahmed (engineer)
@@ -181,7 +191,6 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Subbarao Kambhampati (suggested: heisenbug)
 - Ming-Hsuan Yang (suggested: heisenbug)
 - Ravi Sandhu (suggested: race)
-- Baiju Bhatt (suggested: race)
 - Guy Kawasaki (suggested: leak)
 - Crystal Lee (suggested: heisenbug)
 - Irene Mei Zhi Shum (suggested: heisenbug)
@@ -189,3 +198,8 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Divya Narendra (suggested: heisenbug)
 - Kai Hwang (suggested: race)
 - Niki Parmar (suggested: race)
+- Jason Wei (suggested: race)
+- Jenova Chen (suggested: race)
+- Qi Lu (suggested: race)
+- Ravi Sethi (suggested: leak)
+- Yejin Choi (suggested: race)

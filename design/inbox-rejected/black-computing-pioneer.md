@@ -32,3 +32,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Angela Benton (suggested: race) — Notable as a tech businesswoman and founder, not for technical computing work.
 - Evelyn Nicol (suggested: heisenbug) — Microbiologist and immunologist; no documented computing work.
+
+## 2026-12-23
+
+- Bitange Ndemo (suggested: race) — Notable as an ICT policy civil servant and business academic, not for technical work.
+- Jacky Wright (suggested: leak) — Notable as a business executive, not for technical computing work.
+- John W. Thompson (suggested: leak) — Notable as a corporate executive (Symantec, Microsoft), not technical work.
+- Ken Coleman (suggested: race) — Article is a baseball broadcaster; the SGI namesake was an executive.
+- Ory Okolloh (suggested: race) — Notable as a lawyer and activist, not for technical work.
+- Tom Ilube (suggested: race) — Categorised as a chief executive and philanthropist; business notability only.

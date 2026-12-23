@@ -1,0 +1,18 @@
+--- opus call, 46s, exit 0, prompt 9373 chars, stdout 8467 chars
+lvm/llvm-project", "path": "llvm/lib/Target/CSKY/CSKY.td", "why": "lists C-SKY VDSP features"},
+{"kind": "github", "ref": "qemu/qemu", "path": "target/mips/tcg/mxu_translate.c", "why": "documents Ingenic MXU"},
+{"kind": "github", "ref": "bminor/binutils-gdb", "path": "opcodes/ppc-opc.c", "why": "tags embedded Power opcodes with SPE and SPE2"}
+]},
+{"kind": "IBM mainframe vector facilities", "why": "No s390 or z/Architecture directory is in the listings, and IBM calls these facilities rather than extensions.", "answers": [
+{"name": "Vector Facility for z/Architecture", "aliases": ["z/Architecture vector facility", "z13 vector facility", "s390x vector facility", "VXE0"]},
+{"name": "Vector-enhancements facility 1", "aliases": ["vector enhancements facility 1", "VXE"]},
+{"name": "Vector-enhancements facility 2", "aliases": ["vector enhancements facility 2", "VXE2"]},
+{"name": "Vector-enhancements facility 3", "aliases": ["vector enhancements facility 3", "VXE3"]},
+{"name": "Vector packed-decimal facility", "aliases": ["vector packed decimal", "VXD"]},
+{"name": "IBM 3090 Vector Facility", "aliases": ["3090 VF", "System/370 Vector Facility", "S/370 vector facility"]}
+], "sources": [
+{"kind": "github", "ref": "llvm/llvm-project", "path": "llvm/lib/Target/SystemZ/SystemZFeatures.td", "why": "defines each vector facility by name"},
+{"kind": "github", "ref": "torvalds/linux", "path": "arch/s390/kernel/processor.c", "why": "lists s390 hardware capability names such as vxe and vxd"}
+]}
+]}
+stderr: usage: 7163 in, 6053 out

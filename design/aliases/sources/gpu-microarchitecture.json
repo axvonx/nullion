@@ -1535,6 +1535,20 @@
   }
  },
  "names": {
+  "3Dlabs GLINT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "3Dlabs Permedia": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "9500 pro": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1708,6 +1722,20 @@
    "redirect": false,
    "to": "Ada"
   },
+  "Apple AGX": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Apple GPU family 6": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "ArtX Flipper": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1739,6 +1767,13 @@
   "Broadcom VideoCore": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CLX2": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1950,12 +1985,26 @@
    "redirect": true,
    "to": "Hopper (microarchitecture)"
   },
+  "Huawei Maleoon": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "I915": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Intel Graphics Technology"
+  },
+  "Imagination PowerVR": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Intel Battlemage": {
    "disambiguation": false,
@@ -2167,6 +2216,20 @@
    "redirect": true,
    "to": "Kepler (microarchitecture)"
   },
+  "MBX": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "MBX"
+  },
+  "MIAOW GPU": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Mali-G77": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2215,6 +2278,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Maxwell (microarchitecture)"
+  },
+  "NV20": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "GeForce 3 series"
+  },
+  "NV40": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "GeForce 6 series"
   },
   "NVIDIA A100": {
    "disambiguation": false,
@@ -2346,6 +2423,13 @@
    "redirect": true,
    "to": "Kepler (microarchitecture)"
   },
+  "Nvidia NV2A": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Nvidia RSX": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2399,6 +2483,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Pascal (microarchitecture)"
+  },
+  "PowerVR2": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Quake3.exe": {
    "disambiguation": false,
@@ -2459,6 +2550,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "RCP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "RCP"
   },
   "RV350": {
    "disambiguation": false,
@@ -2732,6 +2830,29 @@
    "redirect": true,
    "to": "RDNA (microarchitecture)"
   },
+  "Rendition Vérité": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Rendition, Inc."
+  },
+  "SGI InfiniteReality": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SGI RealityEngine": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Series 1xxx": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2746,12 +2867,26 @@
    "redirect": true,
    "to": "Graphics Core Next"
   },
+  "TNT2": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "RIVA TNT2"
+  },
   "Tensor Core": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Volta (microarchitecture)"
+  },
+  "Tenstorrent Blackhole": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Tesla 10 Series": {
    "disambiguation": false,
@@ -2815,6 +2950,27 @@
    "rcats": [],
    "redirect": true,
    "to": "S3 ViRGE"
+  },
+  "VideoCore 6": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Vortex GPGPU": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Wii U GPU": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "X1300": {
    "disambiguation": false,
@@ -2892,6 +3048,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Radeon R400 series"
+  },
+  "XGPU": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "i740": {
    "disambiguation": false,

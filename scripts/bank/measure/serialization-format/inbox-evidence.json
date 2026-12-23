@@ -167,6 +167,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Apache Fory": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apache Fury, Fory, Fury",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Apache ORC": [
   {
    "source": "https://en.wikipedia.org/wiki/Apache_ORC",
@@ -247,6 +255,14 @@
    "when": "2026-12-07"
   }
  ],
+ "BCS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Binary Canonical Serialization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BED": [
   {
    "source": "https://en.wikipedia.org/wiki/BED_%28file_format%29",
@@ -269,6 +285,14 @@
    "text": "bufr",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Bebop": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BeerXML": [
@@ -311,12 +335,48 @@
    "when": "2026-12-07"
   }
  ],
+ "Binary property list": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called bplist",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bincode": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Binson": [
   {
    "source": "https://ar5iv.labs.arxiv.org/html/2201.02089",
    "text": "https://github.com/alialavia/binson",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Borsh": [
+  {
+   "source": "github:djkoloski/rust_serialization_benchmark README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:near/borsh README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Binary Object Representation Serializer for Hashing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CAR": [
@@ -367,6 +427,26 @@
    "when": "2026-12-07"
   }
  ],
+ "CSON": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CoffeeScript Object Notation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CityGML": [
   {
    "source": "https://en.wikipedia.org/wiki/CityGML",
@@ -413,6 +493,14 @@
    "text": "Compound document file format",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "D-Bus wire format": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called D-Bus marshalling, D-Bus marshalling format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DAG-CBOR": [
@@ -623,6 +711,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Erlang External Term Format": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ETF, External Term Format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ethereum ABI encoding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Contract ABI encoding, Solidity ABI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "European Data Format": [
   {
    "source": "https://en.wikipedia.org/wiki/European_Data_Format",
@@ -653,6 +757,14 @@
    "text": "Scientific document format",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "FAST": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FAST protocol, FIX Adapted for Streaming",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FASTA": [
@@ -700,6 +812,30 @@
    "text": "Fibex",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "FIX tag-value encoding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FIX, FIX tagvalue",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Feather": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FlatGeobuf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FlexBuffers": [
@@ -806,6 +942,14 @@
    "when": "2026-12-07"
   }
  ],
+ "GVariant": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GVariant serialization format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "GXL": [
   {
    "source": "https://en.wikipedia.org/wiki/GXL",
@@ -852,6 +996,22 @@
    "text": "geo+json-seq",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GeoParquet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Geobuf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Godot binary resource": [
@@ -1039,6 +1199,14 @@
    "when": "2026-12-07"
   }
  ],
+ "ISO 8583": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ISO8583",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IXML": [
   {
    "source": "https://en.wikipedia.org/wiki/IXML",
@@ -1212,6 +1380,14 @@
    "text": "XML notation for geographic features",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Kiwi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kiwi message format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LDAP Data Interchange Format (LDIF)": [
@@ -1460,6 +1636,20 @@
    "when": "2026-12-06"
   }
  ],
+ "NBT": [
+  {
+   "source": "github:WerWolv/ImHex-Patterns README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Named Binary Tag",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "NDR": [
   {
    "source": "https://en.wikipedia.org/wiki/Network_Data_Representation",
@@ -1634,6 +1824,14 @@
    "text": "OpenStep",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OpenStep property list": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ASCII plist, NeXTSTEP plist",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OpenStreetMap XML": [
@@ -1812,6 +2010,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Postcard": [
+  {
+   "source": "github:djkoloski/rust_serialization_benchmark README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called postcard wire format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Protein Data Bank": [
   {
    "source": "https://en.wikipedia.org/wiki/Protein_Data_Bank_%28file_format%29",
@@ -1914,6 +2126,12 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RESP3, Redis Serialization Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "RINEX": [
@@ -1932,6 +2150,14 @@
    "when": "2026-12-07"
   }
  ],
+ "RLP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Recursive Length Prefix",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RNDF": [
   {
    "source": "https://en.wikipedia.org/wiki/RNDF",
@@ -1946,6 +2172,14 @@
    "text": "RailML",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Recursive Length Prefix": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RLP, RLP encoding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "RelPipe": [
@@ -2004,6 +2238,28 @@
    "when": "2026-12-07"
   }
  ],
+ "SCALE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SCALE codec, Simple Concatenated Aggregate Little-Endian",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SDLang": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SDL, Simple Declarative Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SEED": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -2034,6 +2290,14 @@
    "text": "smpte336m",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SNBT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Stringified NBT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SOAP 1.1": [
@@ -2076,6 +2340,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SSZ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Simple Serialize, SimpleSerialize",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "STEP Part 21": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -2092,12 +2364,28 @@
    "when": "2026-12-06"
   }
  ],
+ "SWIFT MT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ISO 15022, MT messages, SWIFT MT messages",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SXML": [
   {
    "source": "https://en.wikipedia.org/wiki/SXML",
    "text": "Markup language; alternative syntax for writing XML data as S-expressions",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Safetensors": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Sample and Data Relationship Format": [
@@ -2212,6 +2500,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Simple Serialize": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SSZ, SimpleSerialize",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Siren": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -2292,6 +2588,40 @@
    "when": "2026-12-06"
   }
  ],
+ "TOON": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Token-Oriented Object Notation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TRADACOMS": [
+  {
+   "source": "wiki:Category:Electronic data interchange",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:TRADACOMS",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TTML": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -2306,6 +2636,14 @@
    "text": "International standard for terminology exchange",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "TopoJSON": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Training Center XML": [
@@ -2404,6 +2742,28 @@
    "when": "2026-12-06"
   }
  ],
+ "VDF": [
+  {
+   "source": "github:WerWolv/ImHex-Patterns README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KeyValues, Valve Data Format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Valve KeyValues": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called KeyValues, VDF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "WBXML": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -2418,6 +2778,14 @@
    "text": "Web Services Inspection Language",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Well-known binary": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called WKB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Well-known text (WKT)": [

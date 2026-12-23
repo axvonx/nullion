@@ -109,3 +109,28 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Intel i740 | i740 (suggested: race) — Single chip/product (Intel740, codename Auburn), not a named architecture family.
 - GeForce 256 (suggested: leak) — Product/chip (NV10); its architecture is named Celsius.
+
+## 2026-12-23
+
+- Imageon (suggested: leak) — ATI handheld multimedia product brand, not a GPU architecture.
+- Fahrenheit (suggested: heisenbug) — Microsoft/SGI graphics API project, not hardware.
+- MUSA (suggested: leak) — Moore Threads compute platform, CUDA-like; its architectures have other names.
+- Vivante (suggested: leak) — Company name, not an architecture.
+- Apple silicon (suggested: npe) — Apple's SoC platform, not a GPU architecture.
+- GeForce 2 (suggested: leak) — Product series, not an architecture.
+- GeForce 20 (suggested: npe) — Product series; architecture is Turing.
+- GeForce 8 (suggested: leak) — Product series; architecture is Tesla.
+- GigaPixel (suggested: race) — Company name, not an architecture.
+- Instinct (suggested: leak) — AMD Instinct is a product line, not an architecture.
+- Matrox Mystique (suggested: race) — Matrox Mystique is a product (SKU), not an architecture.
+- MediaQ (suggested: race) — MediaQ is a company, not an architecture.
+- Radeon (suggested: npe) — Bare brand name; generations are R100 to R500.
+- Rendition (suggested: heisenbug) — Rendition is a company, not an architecture.
+- S3 (suggested: leak) — S3 is a company, not an architecture.
+- Spectre 1000 (suggested: heisenbug) — Planned 3dfx board product on Rampage, not an architecture.
+- Spectre 2000 (suggested: heisenbug) — Planned 3dfx board product on Rampage, not an architecture.
+- Spectre 3000 (suggested: heisenbug) — Planned 3dfx board product on Rampage, not an architecture.
+- Stexar (suggested: heisenbug) — Stexar is a company, not an architecture.
+- Trident (suggested: race) — Trident is a company, not an architecture.
+- Velocity 100 (suggested: race) — Velocity 100 is a product (card), not an architecture.
+- Velocity 200 (suggested: race) — Velocity 200 is a product (card), not an architecture.

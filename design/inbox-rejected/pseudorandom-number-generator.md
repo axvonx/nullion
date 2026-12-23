@@ -18,3 +18,19 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Maximum-length sequence (suggested: race) — A class of LFSR output sequences, not a named generator design
 - Pseudorandom binary sequence (suggested: race) — Describes a kind of bit stream, not a named generator.
+
+## 2026-12-22
+
+- CryptGenRandom (suggested: leak) — CryptGenRandom is an OS API, excluded by scope.
+- Lorenz cipher (suggested: leak) — Historical cipher machine, not a PRNG design
+- drand48 (suggested: leak) — drand48 is an API call; its generator is an LCG
+- grube73_mrg2 (suggested: heisenbug) — Grube 1973 parameter set for an MRG, not a named generator
+- grube73_mrg3 (suggested: heisenbug) — Grube 1973 parameter set for an MRG, not a named generator
+- loop_7fff_w64 (suggested: heisenbug) — Deliberately flawed test loop generator for the test suite, not a design.
+- loop_antigap_w64 (suggested: heisenbug) — Deliberately flawed test generator for SmokeRand, not a real design.
+- nasam (suggested: heisenbug) — Evensen's NASAM is a mixing function; mixers on their own are out
+- ranhash (suggested: heisenbug) — Numerical Recipes Ranhash is a random hash function, which scope puts out.
+- rrmxmx (suggested: heisenbug) — Evensen's rrmxmx is a bit mixer/finalizer, which scope puts out.
+- sirius64_bad (suggested: heisenbug) — Deliberately broken test variant, not a named design
+- speck128sc (suggested: heisenbug) — Speck block cipher in a harness mode, not a named generator
+- wanghash64 (suggested: heisenbug) — Wang hash is a hash function, out of scope.

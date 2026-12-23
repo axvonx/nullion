@@ -1,10 +1,102 @@
 {
+ "0/1 Adam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ZeroOneAdam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "1-bit Adam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OneBitAdam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "1-bit LAMB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OneBitLamb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "8-bit Adam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Adam8bit, AdamW8bit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "A2Grad": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "a2grad",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/jettify/pytorch-optimizer/torch_optimizer",
+   "text": "a2grad",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AIDA": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "aida",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ALI-G": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "alig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AMOS": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "amos",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "AMSBound": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "ASAM": [
+  {
+   "source": "github:davda54/sam README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Adaptive Sharpness-Aware Minimization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AccSGD": [
+  {
+   "source": "https://github.com/jettify/pytorch-optimizer/torch_optimizer",
+   "text": "accsgd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AdEMAMix": [
@@ -15,6 +107,94 @@
    "when": "2026-12-07"
   }
  ],
+ "AdaGC": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "adagc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AdaLite": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "adalite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AdaLomo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AdaMod": [
+  {
+   "source": "github:jettify/pytorch-optimizer torch_optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:kozistr/pytorch_optimizer pytorch_optimizer/optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "adamod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/jettify/pytorch-optimizer/torch_optimizer",
+   "text": "adamod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AdaNorm": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "adanorm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AdaPNM": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "adapnm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AdaShift": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "adashift",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AdaSmooth": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "adasmooth",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "AdagradDA": [
   {
    "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
@@ -23,12 +203,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Adai": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "adai",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Adam": [
   {
    "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
    "text": "optax.optimistic_adam_v2",
    "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "AdamC": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "adamc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AdamG": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "adamg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AdamP": [
@@ -47,12 +251,162 @@
    "when": "2026-12-06"
   }
  ],
+ "AggMo": [
+  {
+   "source": "github:jettify/pytorch-optimizer torch_optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:kozistr/pytorch_optimizer pytorch_optimizer/optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called aggregated momentum",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "aggmo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/jettify/pytorch-optimizer/torch_optimizer",
+   "text": "aggmo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "AvaGrad": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "avagrad",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BAdam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CAME": [
+  {
+   "source": "github:kozistr/pytorch_optimizer pytorch_optimizer/optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Confidence-guided Adaptive Memory Efficient Optimization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "came",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cautious AdamW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called C-AdamW, cautious optimizer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DP-Adam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Differentially private Adam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DP-FTRL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "DP-SGD": [
   {
    "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
    "text": "optax.contrib.dpsgd",
    "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Dai–Yuan conjugate gradient": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dai-Yuan",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
+   "text": "Dai–Yuan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dash": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "dash",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Delta-bar-delta": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Delta-bar-delta rule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DiLoCo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Distributed Low-Communication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dion": [
+  {
+   "source": "github:microsoft/dion README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Distributed Orthonormalization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DoWG": [
@@ -63,6 +417,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Downpour SGD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dual averaging": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nesterov dual averaging",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EF-SGD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called error-feedback SGD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "EKFAC": [
   {
    "source": "model memory",
@@ -71,12 +449,158 @@
    "when": "2026-12-21"
   }
  ],
+ "Elastic Averaging SGD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EASGD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EmoNavi": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "emonavi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Entropy-SGD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Entropy SGD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Exponentiated gradient": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called EG, Exponentiated gradient descent",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Extragradient method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Extragradient, Korpelevich method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FAdam": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "fadam",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FISTA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fast iterative shrinkage-thresholding algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FTRL": [
   {
    "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
    "text": "FtrlOptimizer",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FedAdam": [
+  {
+   "source": "github:adap/flower framework/py/flwr/server/strategy",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FedAvg": [
+  {
+   "source": "github:adap/flower framework/py/flwr/server/strategy",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Federated_learning",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Federated averaging",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FedProx": [
+  {
+   "source": "github:adap/flower framework/py/flwr/server/strategy",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Federated_learning",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Finito": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fira": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "fira",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fletcher–Reeves": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fletcher-Reeves conjugate gradient",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
+   "text": "Fletcher–Reeves",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Full-matrix Adagrad": [
@@ -95,6 +619,84 @@
    "when": "2026-12-21"
   }
  ],
+ "GSAM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Surrogate Gap Guided Sharpness-Aware Minimization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Grams": [
+  {
+   "source": "github:kozistr/pytorch_optimizer pytorch_optimizer/optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "grams",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hestenes–Stiefel": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hestenes-Stiefel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
+   "text": "Hestenes–Stiefel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hogwild!": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hogwild",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IVON": [
+  {
+   "source": "github:team-approx-bayes/ivon README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Improved Variational Online Newton",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Katyusha": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Kron": [
   {
    "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
@@ -109,6 +711,128 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "LOMO": [
+  {
+   "source": "github:kozistr/pytorch_optimizer pytorch_optimizer/optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Low-Memory Optimization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "lomo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LaProp": [
+  {
+   "source": "github:kozistr/pytorch_optimizer pytorch_optimizer/optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "laprop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LazyAdam": [
+  {
+   "source": "github:tensorflow/addons tensorflow_addons/optimizers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called lazy Adam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LoRA-RITE": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "lora_rite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Local SGD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LookSAM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MARS": [
+  {
+   "source": "github:kozistr/pytorch_optimizer pytorch_optimizer/optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "mars",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MISO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MSVAG": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "msvag",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Magma": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "magma",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Mechanic": [
@@ -135,11 +859,35 @@
    "when": "2026-12-21"
   }
  ],
+ "Noisy Adam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Noisy K-FAC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Noisy KFAC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Noisy SGD": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Optimistic Adam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OAdam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Optimistic Gradient Descent": [
@@ -150,12 +898,76 @@
    "when": "2026-12-06"
   }
  ],
+ "OrthoGrad": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "orthograd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PNM": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "pnm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PSGD": [
+  {
+   "source": "github:kozistr/pytorch_optimizer pytorch_optimizer/optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PSGD Kron, Preconditioned SGD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "psgd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Padam": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Paged AdamW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PagedAdamW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Polak–Ribière": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Polak-Ribiere, Polak–Ribière–Polyak",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
+   "text": "Polak–Ribière",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PowerSign": [
@@ -166,12 +978,60 @@
    "when": "2026-12-06"
   }
  ],
+ "Projected gradient descent": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gradient projection method, PGD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Proximal Adagrad": [
   {
    "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
    "text": "ProximalAdagradOptimizer",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "QHM": [
+  {
+   "source": "github:jettify/pytorch-optimizer torch_optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:kozistr/pytorch_optimizer pytorch_optimizer/optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called quasi-hyperbolic momentum",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "qhm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/jettify/pytorch-optimizer/torch_optimizer",
+   "text": "qhm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "QSGD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called quantized SGD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Quickprop": [
@@ -182,6 +1042,14 @@
    "when": "2026-12-07"
   }
  ],
+ "RACS": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "racs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "RMSProp": [
   {
    "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
@@ -190,12 +1058,64 @@
    "when": "2026-12-07"
   }
  ],
+ "ROSE": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "rose",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Random coordinate descent": [
   {
    "source": "https://en.wikipedia.org/wiki/Random_coordinate_descent",
    "text": "Optimization algorithm",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Ranger21": [
+  {
+   "source": "github:kozistr/pytorch_optimizer pytorch_optimizer/optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "ranger21",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Reduced gradient": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
+   "text": "Reduced gradient",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Regularized dual averaging": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RDA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "S2GD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called semi-stochastic gradient descent",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SAG": [
@@ -214,6 +1134,36 @@
    "when": "2026-12-21"
   }
  ],
+ "SARA": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "sara",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SARAH": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Stochastic_variance_reduction",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called StochAstic Recursive grAdient algoritHm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SCAFFOLD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SGD": [
   {
    "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
@@ -226,6 +1176,102 @@
    "text": "MomentumOptimizer",
    "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
+   "text": "steepest descent",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SGDP": [
+  {
+   "source": "https://github.com/jettify/pytorch-optimizer/torch_optimizer",
+   "text": "sgdp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SGDW": [
+  {
+   "source": "https://github.com/jettify/pytorch-optimizer/torch_optimizer",
+   "text": "sgdw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SNSM": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "snsm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPAM": [
+  {
+   "source": "github:kozistr/pytorch_optimizer pytorch_optimizer/optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "spam",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPIDER": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Stochastic_variance_reduction",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Stochastic Path-Integrated Differential Estimator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPlus": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "splus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SRMM": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "srmm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SSO": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "sso",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "STORM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Stochastic Recursive Momentum",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SVRG": [
@@ -236,12 +1282,72 @@
    "when": "2026-12-21"
   }
  ],
+ "SWATS": [
+  {
+   "source": "github:jettify/pytorch-optimizer torch_optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:kozistr/pytorch_optimizer pytorch_optimizer/optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Switching from Adam to SGD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "swats",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/jettify/pytorch-optimizer/torch_optimizer",
+   "text": "swats",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Scaled conjugate gradient": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SCG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Schedule-Free SGD": [
   {
    "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
    "text": "optax.contrib.schedule_free_sgd",
    "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Scion": [
+  {
+   "source": "github:kozistr/pytorch_optimizer pytorch_optimizer/optimizer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "scion",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Stochastic gradient Langevin dynamics": [
@@ -260,12 +1366,96 @@
    "when": "2026-12-07"
   }
  ],
+ "SuperSAB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TAM": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "tam",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TernGrad": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "VOGN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Variational Online Gauss-Newton",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vadam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Variational Adam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ano": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "ano",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dual_adam": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "dual_adam",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "exadam": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "exadam",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "grokfast": [
+  {
+   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
+   "text": "grokfast",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "iRprop+": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Rprop",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Improved Rprop, iRprop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "proximal gradient descent": [

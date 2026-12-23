@@ -1,4 +1,69 @@
 {
+ "AB3": [
+  {
+   "of": "Adams-Bashforth",
+   "outcome": "aliased to Adams-Bashforth",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "AB3 is third-order Adams-Bashforth."
+  }
+ ],
+ "AB4": [
+  {
+   "of": "Adams-Bashforth",
+   "outcome": "aliased to Adams-Bashforth",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "AB4 is fourth-order Adams-Bashforth."
+  }
+ ],
+ "AB5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Adams-Bashforth 5th-order method, named solver in DifferentialEquations.jl"
+  }
+ ],
+ "ABDF2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Adaptive-step BDF2 method for stiff ODEs"
+  }
+ ],
+ "ABM32": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Adams-Bashforth-Moulton 3rd/2nd order predictor-corrector method"
+  }
+ ],
+ "ABM43": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Adams-Bashforth-Moulton 4th/3rd order predictor-corrector method"
+  }
+ ],
+ "ABM54": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Adams-Bashforth-Moulton 5th/4th order predictor-corrector method"
+  }
+ ],
  "ACDC": [
   {
    "first_why": "No known ODE solver by this name; likely a namesake",
@@ -9,6 +74,72 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "ACDC: Cash-Wright Fortran continuation BVP code for singularly perturbed problems"
+  }
+ ],
+ "AN5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Adams-Nordsieck fifth order multistep method"
+  }
+ ],
+ "AitkenNeville": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Aitken-Neville extrapolation method for ODEs"
+  }
+ ],
+ "Alshina2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Alshina 2nd-order Runge-Kutta method with real-valued stability"
+  }
+ ],
+ "Alshina3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Alshina 3rd-order Runge-Kutta method"
+  }
+ ],
+ "Alshina6": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Alshina 6th-order Runge-Kutta method"
+  }
+ ],
+ "Anas5(w)": [
+  {
+   "first_why": "Anas5(w) is a parameterised RK variant; name includes argument",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Anastassi phase-fitted fifth-order RK method"
+  }
+ ],
+ "Assimulo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Assimulo is a Python package for solving ODEs/DAEs"
   }
  ],
  "BDF (dense output)": [
@@ -25,6 +156,34 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:45 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:15 UTC",
+   "why": ""
+  }
+ ],
+ "BS5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Bogacki-Shampine 5th-order Runge-Kutta method"
+  }
+ ],
+ "Berkeley Madonna": [
+  {
+   "first_why": "Berkeley Madonna is simulation software using ODE solvers; borderline as solver",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named ODE modeling and solving software package"
   }
  ],
  "Blanes-Moan": [
@@ -34,6 +193,63 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Blanes-Moan symplectic partitioned Runge-Kutta methods"
+  }
+ ],
+ "Boris pusher": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Boris pusher is a named integrator for charged particle ODEs"
+  }
+ ],
+ "BridgeDiffEq": [
+  {
+   "first_why": "BridgeDiffEq is a wrapper package for Bridge.jl solvers",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Julia package exposing Bridge.jl ODE solvers"
+  }
+ ],
+ "BridgeDiffEq.BridgeBS3": [
+  {
+   "first_why": "BridgeBS3 is a Bridge.jl solver name; obscure",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Bogacki-Shampine",
+   "outcome": "aliased to Bogacki–Shampine method",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified Bogacki-Shampine 3 routine"
+  }
+ ],
+ "BridgeDiffEq.BridgeR3": [
+  {
+   "first_why": "BridgeR3 is a Bridge.jl solver name; obscure",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Runge-Kutta",
+   "outcome": "aliased to Runge-Kutta 4",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified third-order Runge-Kutta routine"
+  }
+ ],
+ "BridgeDiffEq.jl": [
+  {
+   "of": "BridgeDiffEq",
+   "outcome": "left: alias of 'BridgeDiffEq', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Julia package suffix spelling of BridgeDiffEq"
   }
  ],
  "Bulirsch–Stoer method": [
@@ -69,6 +285,178 @@
    "why": "ARKODE Butcher-table constant passed as parameter, not a typed solver name."
   }
  ],
+ "CFRLDDRK64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Niegemann et al.)."
+  }
+ ],
+ "CKLLSRK43_2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named Calvo-Kennedy low-storage Runge-Kutta method."
+  }
+ ],
+ "CKLLSRK54_3C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Kennedy et al.)."
+  }
+ ],
+ "CKLLSRK54_3C_3R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Kennedy et al.)."
+  }
+ ],
+ "CKLLSRK54_3M_3R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Kennedy et al.)."
+  }
+ ],
+ "CKLLSRK54_3M_4R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Kennedy et al.)."
+  }
+ ],
+ "CKLLSRK54_3N_3R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Kennedy et al.)."
+  }
+ ],
+ "CKLLSRK54_3N_4R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Kennedy et al.)."
+  }
+ ],
+ "CKLLSRK65_4M_4R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Kennedy et al.)."
+  }
+ ],
+ "CKLLSRK75_4M_5R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Kennedy et al.)."
+  }
+ ],
+ "CKLLSRK85_4C_3R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Kennedy et al.)."
+  }
+ ],
+ "CKLLSRK85_4FM_4R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Kennedy et al.)."
+  }
+ ],
+ "CKLLSRK85_4M_3R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Kennedy et al.)."
+  }
+ ],
+ "CKLLSRK85_4P_3R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Kennedy et al.)."
+  }
+ ],
+ "CKLLSRK95_4C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Kennedy et al.)."
+  }
+ ],
+ "CKLLSRK95_4M": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Kennedy et al.)."
+  }
+ ],
+ "CKLLSRK95_4S": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Kennedy et al.)."
+  }
+ ],
+ "CVODE (BDF)": [
+  {
+   "of": "CVODE",
+   "outcome": "aliased to CVODE",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "BDF variant of CVODE in Sundials.jl."
+  }
+ ],
+ "CarpenterKennedy2N54": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Carpenter-Kennedy 2N low-storage fourth-order Runge-Kutta method."
+  }
+ ],
  "Cash4": [
   {
    "first_why": "Cash4 is a SciML Rosenbrock/SDIRK method name; obscure but plausibly real.",
@@ -101,6 +489,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Named collocation method for ODE boundary-value and optimal-control problems."
+  },
+  {
+   "first_why": "Pseudospectral method is mainly for PDEs/BVPs; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named collocation method for ODE boundary-value and optimal-control problems."
   }
  ],
  "Crank–Nicolson method": [
@@ -110,6 +508,33 @@
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
    "why": "Crank–Nicolson is a named implicit ODE integrator (trapezoidal rule)."
+  }
+ ],
+ "DASKR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "DASKR is a DAE solver, DASPK variant with root finding"
+  }
+ ],
+ "DDEABM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "DDEABM is a real Adams-Bashforth-Moulton DDE solver."
+  }
+ ],
+ "DDEBDF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "DDEBDF is a real BDF-based DDE solver."
   }
  ],
  "DDRIV": [
@@ -141,6 +566,17 @@
    "verdict": "alias",
    "when": "2026-12-22 05:45 UTC",
    "why": "DE/STEP/INTRP routines form the Shampine-Gordon Adams code"
+  },
+  {
+   "first_why": "Shampine-Gordon DE code's routine triple, not a single name",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Shampine-Gordon",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "DE/STEP/INTRP routines form the Shampine-Gordon Adams code"
   }
  ],
  "DEABM": [
@@ -161,6 +597,33 @@
    "why": "SLATEC BDF stiff solver"
   }
  ],
+ "DGLDDRK73_C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named Dispersion-dissipation low-storage Runge-Kutta method (Toulorge-Desmet)."
+  }
+ ],
+ "DGLDDRK84_C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Toulorge-Desmet)."
+  }
+ ],
+ "DGLDDRK84_F": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Toulorge-Desmet)."
+  }
+ ],
  "DKLAG6": [
   {
    "outcome": "accepted",
@@ -168,6 +631,49 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Thompson and Corwin's DDE solver"
+  }
+ ],
+ "DP5": [
+  {
+   "of": "Dormand-Prince",
+   "outcome": "aliased to Dormand-Prince",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "DP5 is Dormand-Prince 5(4), as in ode45"
+  }
+ ],
+ "DP8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Dormand-Prince 8th-order Runge-Kutta method"
+  }
+ ],
+ "DPM-Solver": [
+  {
+   "first_why": "DPM-Solver is an ODE solver for diffusion models; domain-specific",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named high-order ODE solver method for diffusion probability-flow ODEs"
+  }
+ ],
+ "DPM-Solver++": [
+  {
+   "first_why": "DPM-Solver++ is a diffusion ODE solver; variant of DPM-Solver, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Separately published improved diffusion ODE solver method"
   }
  ],
  "DVERK": [
@@ -179,6 +685,103 @@
    "why": "Verner Runge-Kutta 6(5) code (IMSL/Hull-Enright-Jackson)"
   }
  ],
+ "DiffEqGPU": [
+  {
+   "first_why": "DiffEqGPU is a GPU ensemble solver package for DifferentialEquations.jl",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named GPU ODE solver package in DifferentialEquations.jl"
+  }
+ ],
+ "EPIRK5s3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Exponential Rosenbrock-type EPIRK method of order 5"
+  }
+ ],
+ "ESDIRK436L2SA2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Kennedy-Carpenter ESDIRK method"
+  }
+ ],
+ "ESDIRK437L2SA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Kennedy-Carpenter ESDIRK method"
+  }
+ ],
+ "ESDIRK547L2SA2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Kennedy-Carpenter ESDIRK method"
+  }
+ ],
+ "ESDIRK54I8L2SA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Kennedy-Carpenter ESDIRK method"
+  }
+ ],
+ "ESERK5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "ESERK5 is a named stabilized explicit RK method."
+  }
+ ],
+ "ETD2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Exponential time differencing 2nd-order method"
+  }
+ ],
+ "ExplicitRK": [
+  {
+   "first_why": "Generic explicit RK wrapper type, not clearly a distinct named method",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Runge-Kutta",
+   "outcome": "aliased to Runge-Kutta 4",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Generic tableau-driven explicit Runge-Kutta solver"
+  }
+ ],
+ "ExtrapolationMidpointDeuflhard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Deuflhard midpoint extrapolation method"
+  }
+ ],
  "FATODE": [
   {
    "outcome": "accepted",
@@ -186,6 +789,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Fortran adjoint ODE solver package"
+  }
+ ],
+ "FBDF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "FBDF is a fixed-leading-coefficient BDF solver in OrdinaryDiffEq"
   }
  ],
  "FEHLBERG_13_7_8": [
@@ -198,6 +810,18 @@
    "verdict": "reject",
    "when": "2026-12-18 01:33 UTC",
    "why": "ARKODE Butcher-table constant; parameter name, not how the method is called."
+  }
+ ],
+ "FRK65(w=0)": [
+  {
+   "first_why": "Parameterised Runge-Kutta variant; name includes argument",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Fitted Runge-Kutta 6(5) method in OrdinaryDiffEq"
   }
  ],
  "GIRK416": [
@@ -225,6 +849,358 @@
    "why": "GeometricIntegrators symmetric three-stage Runge-Kutta integrator exposed in DiffEq."
   }
  ],
+ "GPUEuler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "GPUEuler is a named GPU Euler ODE solver."
+  }
+ ],
+ "GPURK4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SimpleDiffEq GPU RK4 solver, a named ODE integrator."
+  }
+ ],
+ "GPUSimpleATsit5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SimpleDiffEq GPU adaptive Tsitouras 5 integrator."
+  }
+ ],
+ "GPUVern7": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SimpleDiffEq GPU Verner 7 integrator."
+  }
+ ],
+ "GPUVern9": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SimpleDiffEq GPU Verner 9 integrator."
+  }
+ ],
+ "GRK4A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Kaps-Rentrop GRK4A Rosenbrock method"
+  }
+ ],
+ "GeometricIntegrators.jl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "GeometricIntegrators.jl is a Julia package of ODE geometric integrators"
+  }
+ ],
+ "GeometricIntegratorsDiffEq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Real Julia package wrapping GeometricIntegrators.jl ODE solvers."
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GICrouzeix": [
+  {
+   "first_why": "Package-qualified Crouzeix method name; not a natural typed answer.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Crouzeix method",
+   "outcome": "left: alias of 'Crouzeix method', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified Crouzeix SDIRK method"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIEuler": [
+  {
+   "of": "Euler",
+   "outcome": "aliased to Euler's method",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "GIEuler is the explicit Euler method in this wrapper."
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIGLRK(s)": [
+  {
+   "first_why": "Gauss-Legendre RK with a '(s)' parameter; qualified name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Gauss-Legendre Runge-Kutta",
+   "outcome": "left: alias of 'Gauss-Legendre Runge-Kutta', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified Gauss-Legendre RK with stage parameter"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIHeun2": [
+  {
+   "of": "Heun",
+   "outcome": "aliased to Heun's method",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "GIHeun2 is Heun's second-order method."
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIImplicitEuler": [
+  {
+   "first_why": "Implicit Euler variant, package-qualified; unclear if separate answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Backward Euler",
+   "outcome": "aliased to Backward Euler method",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified implicit Euler"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIImplicitMidpoint": [
+  {
+   "first_why": "Implicit midpoint variant, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Implicit midpoint method",
+   "outcome": "aliased to Implicit midpoint",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified implicit midpoint"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIKutta": [
+  {
+   "first_why": "Kutta's method, package-qualified name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kutta's method",
+   "outcome": "left: alias of \"Kutta's method\", which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified Kutta third-order method"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GILobattoIIIA": [
+  {
+   "first_why": "Lobatto IIIA method, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Lobatto IIIA",
+   "outcome": "aliased to Lobatto IIIA",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified Lobatto IIIA"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GILobattoIIIA(s)": [
+  {
+   "first_why": "Lobatto IIIA with '(s)' parameter; qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Lobatto IIIA",
+   "outcome": "aliased to Lobatto IIIA",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified Lobatto IIIA with stage parameter"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GILobattoIIIB": [
+  {
+   "first_why": "Lobatto IIIB method, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Lobatto IIIB",
+   "outcome": "aliased to Lobatto IIIB",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified Lobatto IIIB"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GILobattoIIIB(s)": [
+  {
+   "first_why": "Lobatto IIIB with '(s)' parameter; qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Lobatto IIIB",
+   "outcome": "aliased to Lobatto IIIB",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified Lobatto IIIB with stage parameter"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GILobattoIIIC": [
+  {
+   "first_why": "Lobatto IIIC method, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Lobatto IIIC",
+   "outcome": "aliased to Lobatto IIIC",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified Lobatto IIIC"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GILobattoIIIC(s)": [
+  {
+   "first_why": "Lobatto IIIC with '(s)' parameter; qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Lobatto IIIC",
+   "outcome": "aliased to Lobatto IIIC",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified Lobatto IIIC with stage parameter"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GILobattoIIID": [
+  {
+   "first_why": "Lobatto IIID method, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Lobatto IIID",
+   "outcome": "aliased to Lobatto IIID",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified Lobatto IIID"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GILobattoIIID(s)": [
+  {
+   "first_why": "Lobatto IIID with '(s)' parameter; qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Lobatto IIID",
+   "outcome": "aliased to Lobatto IIID",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified Lobatto IIID with stage parameter"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GILobattoIIIE": [
+  {
+   "first_why": "Lobatto IIIE method, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Lobatto IIIE",
+   "outcome": "aliased to Lobatto IIIE",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified Lobatto IIIE"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GILobattoIIIE(s)": [
+  {
+   "first_why": "Lobatto IIIE with '(s)' parameter; qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Lobatto IIIE",
+   "outcome": "aliased to Lobatto IIIE",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified wrapper of the Lobatto IIIE Runge-Kutta method"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GILobattoIIIF": [
+  {
+   "first_why": "Lobatto IIIF method, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Lobatto IIIF",
+   "outcome": "aliased to Lobatto IIIF",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified wrapper of the Lobatto IIIF method"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GILobattoIIIF(s)": [
+  {
+   "first_why": "Lobatto IIIF with '(s)' parameter; qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Lobatto IIIF",
+   "outcome": "aliased to Lobatto IIIF",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Stage-parameterised wrapper of the Lobatto IIIF method"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIMidpoint": [
+  {
+   "first_why": "Midpoint method wrapper name, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Midpoint method",
+   "outcome": "aliased to midpoint method",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "GeometricIntegrators wrapper of the midpoint method"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIQinZhang": [
+  {
+   "first_why": "Qin-Zhang symplectic method, package-qualified.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Qin-Zhang method",
+   "outcome": "left: alias of 'Qin-Zhang method', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Wrapper of the Qin-Zhang symplectic integrator"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIRK4": [
+  {
+   "first_why": "Classical RK4 wrapper; possibly alias of RK4, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RK4",
+   "outcome": "aliased to Runge-Kutta 4",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Wrapper of the classical fourth-order Runge-Kutta method"
+  }
+ ],
  "GeometricIntegratorsDiffEq.GIRK416": [
   {
    "first_why": "Package-qualified solver name; likely alias of GIRK416 but not certain.",
@@ -236,6 +1212,136 @@
    "verdict": "alias",
    "when": "2026-12-18 01:33 UTC",
    "why": "Package-qualified wrapper of GeometricIntegrators' RK416, classical RK4 (1/6 rule)."
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIRK438": [
+  {
+   "first_why": "RK 3/8-rule method wrapper, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "3/8-rule Runge-Kutta",
+   "outcome": "left: alias of '3/8-rule Runge-Kutta', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Wrapper of Kutta's 3/8-rule fourth-order method"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIRadauIA": [
+  {
+   "first_why": "Radau IA method, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Radau IA",
+   "outcome": "aliased to Radau IA",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified wrapper of the Radau IA method"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIRadauIA(s)": [
+  {
+   "first_why": "Radau IA with '(s)' parameter; qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Radau IA",
+   "outcome": "aliased to Radau IA",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Stage-parameterised wrapper of Radau IA"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIRadauIIA": [
+  {
+   "first_why": "Radau IIA method, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Radau IIA",
+   "outcome": "aliased to Radau IIA",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified wrapper of the Radau IIA method"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIRadauIIA(s)": [
+  {
+   "first_why": "Radau IIA with '(s)' parameter; qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Radau IIA",
+   "outcome": "aliased to Radau IIA",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Stage-parameterised wrapper of Radau IIA"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIRalston2": [
+  {
+   "first_why": "Ralston second-order method, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Ralston's method",
+   "outcome": "aliased to Ralston's method",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Wrapper of Ralston's second-order method"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIRalston3": [
+  {
+   "first_why": "Ralston third-order method, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Ralston's method",
+   "outcome": "aliased to Ralston's method",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Wrapper of Ralston's third-order variant"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIRunge": [
+  {
+   "first_why": "Runge's method wrapper, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Runge's method",
+   "outcome": "left: alias of \"Runge's method\", which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Wrapper of Runge's second-order method"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GISRK3": [
+  {
+   "first_why": "Symplectic RK3 wrapper, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SRK3",
+   "outcome": "left: alias of 'SRK3', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Wrapper of a symmetric/symplectic third-order RK method"
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GISSPRK3": [
+  {
+   "first_why": "Strong-stability symplectic RK3 wrapper, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SSPRK3",
+   "outcome": "left: alias of 'SSPRK3', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Wrapper of the strong-stability-preserving third-order RK method"
   }
  ],
  "HNV": [
@@ -258,6 +1364,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:45 UTC",
    "why": "Khashin table label, possibly Hairer-Nørsett-Wanner tableau; cannot confirm."
+  },
+  {
+   "first_why": "HNV is a Runge-Kutta scheme name on Khashin's page; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Khashin table label, possibly Hairer-Nørsett-Wanner tableau; cannot confirm."
   }
  ],
  "Hairer4": [
@@ -270,6 +1386,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
    "why": "Hairer's fourth-order SDIRK method, a named OrdinaryDiffEq stiff solver."
+  }
+ ],
+ "Hairer42": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Hairer's 4(2) SDIRK method, named integrator"
   }
  ],
  "Hamming's method": [
@@ -295,6 +1420,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:45 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:15 UTC",
+   "why": ""
   }
  ],
  "Heun's method (third order)": [
@@ -311,6 +1443,76 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:45 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:15 UTC",
+   "why": ""
+  }
+ ],
+ "HochOst4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Hochbruck-Ostermann 4th-order exponential Runge-Kutta method"
+  }
+ ],
+ "IAS15": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "IAS15 is a named high-order N-body ODE integrator"
+  }
+ ],
+ "ImplicitDeuflhardExtrapolation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Deuflhard implicit extrapolation method"
+  }
+ ],
+ "ImplicitEulerExtrapolation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Implicit Euler extrapolation method"
+  }
+ ],
+ "JVODE_Adams": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Nordsieck variable-order Adams method, VODE-derived"
+  }
+ ],
+ "JiTCODE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "JiTCODE is a Python ODE solver package"
+  }
+ ],
+ "KenCarp3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "KenCarp3 is a named ARK/SDIRK stiff ODE method."
   }
  ],
  "KenCarp4": [
@@ -320,6 +1522,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Kennedy-Carpenter ARK4 IMEX method"
+  }
+ ],
+ "KenCarp47": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "KenCarp47 is a named ARK IMEX ODE method."
+  }
+ ],
+ "KenCarp5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "KenCarp5 is a named ARK IMEX ODE method."
+  }
+ ],
+ "KenCarp58": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "KenCarp58 is a named ARK IMEX ODE method."
   }
  ],
  "Kutta method": [
@@ -342,6 +1571,64 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Kutta's third-order method is a real named Runge-Kutta scheme."
+  },
+  {
+   "first_why": "Kutta method is real; GIKutta is a SciML wrapper name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Kutta's third-order method is a real named Runge-Kutta scheme."
+  }
+ ],
+ "Kutta's 3/8 rule": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Kutta's 3/8 rule is a named Runge-Kutta method"
+  }
+ ],
+ "KuttaPRK2p5": [
+  {
+   "first_why": "Parallel RK method by Kutta; name obscure, uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Kutta's parallel Runge-Kutta method in OrdinaryDiffEqPRK"
+  }
+ ],
+ "Kvaerno3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Kvaerno3 is a named ESDIRK stiff ODE method."
+  }
+ ],
+ "Kvaerno4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Kvaerno4 is a named ESDIRK stiff ODE method."
+  }
+ ],
+ "Kvaerno5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Kvaerno5 is a named implicit Runge-Kutta ESDIRK method"
   }
  ],
  "LIMEX": [
@@ -351,6 +1638,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Extrapolation code for linearly implicit DAEs/ODEs"
+  }
+ ],
+ "LSODI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "LSODI is a real ODEPACK solver for implicit systems"
   }
  ],
  "Lie group integrator": [
@@ -371,6 +1667,33 @@
    "why": "Local linearization methods are named integrators for ODEs."
   }
  ],
+ "LoopEuler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SimpleDiffEq looped Euler solver, named ODE integrator."
+  }
+ ],
+ "LoopRK4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SimpleDiffEq looped RK4 solver, named ODE integrator."
+  }
+ ],
+ "MEBDF2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Modified extended BDF method of order 2"
+  }
+ ],
  "MEBDFI": [
   {
    "outcome": "accepted",
@@ -378,6 +1701,48 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Modified extended BDF solver for implicit systems"
+  }
+ ],
+ "MERCURIUS": [
+  {
+   "first_why": "MERCURIUS is a REBOUND hybrid integrator; N-body, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "REBOUND hybrid symplectic integrator; symplectic integrators are in scope"
+  }
+ ],
+ "MSRK5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Mixed-stepsize/Stepsize-optimized RK5 method by Tsitouras-type authors"
+  }
+ ],
+ "MSRK6": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Mixed-stepsize/Stepsize-optimized RK6 method"
+  }
+ ],
+ "MUSN": [
+  {
+   "first_why": "MUSN is obscure multiple-step method; can't verify",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Mattheij-Staarink multiple shooting code for nonlinear boundary-value problems"
   }
  ],
  "Mathcad odesolve": [
@@ -401,6 +1766,42 @@
    "why": "Merson's Runge-Kutta method"
   }
  ],
+ "Midpoint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Explicit midpoint method, a named second-order Runge-Kutta method."
+  }
+ ],
+ "NDBLSRK124": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Niegemann et al.)."
+  }
+ ],
+ "NDBLSRK134": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Niegemann et al.)."
+  }
+ ],
+ "NDBLSRK144": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named low-storage Runge-Kutta method (Niegemann et al.)."
+  }
+ ],
  "NDF": [
   {
    "outcome": "accepted",
@@ -422,6 +1823,24 @@
    "why": "Mickens' named scheme family, designed mainly for ODEs."
   }
  ],
+ "NordsieckBDF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Nordsieck-form BDF integrator, real stiff solver"
+  }
+ ],
+ "NorsettEuler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Norsett exponential Euler method, ETD1"
+  }
+ ],
  "Numerov method": [
   {
    "outcome": "accepted",
@@ -431,6 +1850,18 @@
    "why": "Numerov's method is a real multistep-style integrator for second-order ODEs."
   }
  ],
+ "ODESolve": [
+  {
+   "first_why": "REDUCE ODESolve is a symbolic ODE solver package; generic name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "REDUCE package for symbolic ODE solving"
+  }
+ ],
  "ODEX": [
   {
    "outcome": "accepted",
@@ -438,6 +1869,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Hairer's extrapolation code"
+  }
+ ],
+ "ORK256": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named optimized low-storage Runge-Kutta method (Ketcheson)."
   }
  ],
  "Operator splitting": [
@@ -452,6 +1892,19 @@
    "why": "Operator splitting (Lie-Trotter, Strang) is a real ODE integration method family."
   }
  ],
+ "OrdinaryDiffEqAMF": [
+  {
+   "first_why": "Julia sublibrary name for AMF methods, not a clear solver name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "OrdinaryDiffEq.jl",
+   "outcome": "aliased to OrdinaryDiffEq.jl",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Sublibrary of OrdinaryDiffEq for AMF methods"
+  }
+ ],
  "Orthogonal collocation": [
   {
    "outcome": "accepted",
@@ -459,6 +1912,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Collocation method for BVPs and ODEs"
+  }
+ ],
+ "Owren-Zen 3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Owren-Zen 3, a real Runge-Kutta method with interpolant."
+  }
+ ],
+ "Owren-Zen 4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Owren-Zen 4, a real Runge-Kutta method."
+  }
+ ],
+ "Owren-Zen 5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Owren-Zen 5, a real Runge-Kutta method."
   }
  ],
  "PASVA3": [
@@ -477,6 +1957,31 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "PETSc time-stepping ODE/DAE solver library"
+  }
+ ],
+ "PETScDiffEq": [
+  {
+   "first_why": "PETSc wrapper package; solver suite interface, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PETSc TS",
+   "outcome": "aliased to PETSc TS",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Julia wrapper for PETSc's time-stepping ODE solvers"
+  }
+ ],
+ "PFRK87(w=0)": [
+  {
+   "first_why": "Parameterised Feagin-type RK87 variant; name with argument is awkward",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Phase-fitted Runge-Kutta 8(7) solver in OrdinaryDiffEq"
   }
  ],
  "PRK": [
@@ -557,6 +2062,280 @@
    "why": "Named parallel-in-time integrator for ODE initial-value problems."
   }
  ],
+ "ParsaniKetchesonDeconinck3S105": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named Parsani-Ketcheson-Deconinck low-storage Runge-Kutta method."
+  }
+ ],
+ "ParsaniKetchesonDeconinck3S173": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named Parsani-Ketcheson-Deconinck low-storage Runge-Kutta method."
+  }
+ ],
+ "ParsaniKetchesonDeconinck3S184": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named Parsani-Ketcheson-Deconinck low-storage Runge-Kutta method."
+  }
+ ],
+ "ParsaniKetchesonDeconinck3S205": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named Parsani-Ketcheson-Deconinck low-storage Runge-Kutta method."
+  }
+ ],
+ "ParsaniKetchesonDeconinck3S32": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named Parsani-Ketcheson-Deconinck low-storage Runge-Kutta method."
+  }
+ ],
+ "ParsaniKetchesonDeconinck3S53": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named Parsani-Ketcheson-Deconinck low-storage Runge-Kutta method."
+  }
+ ],
+ "ParsaniKetchesonDeconinck3S82": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Named Parsani-Ketcheson-Deconinck low-storage Runge-Kutta method."
+  }
+ ],
+ "ParsaniKetchesonDeconinck3S94": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Parsani-Ketcheson-Deconinck 3S* low-storage RK method, named integrator"
+  }
+ ],
+ "ProbNumDiffEq.EK0": [
+  {
+   "first_why": "Probabilistic ODE solver EK0, but listing includes order parameter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "EK0 probabilistic ODE solver from ProbNumDiffEq"
+  }
+ ],
+ "ProbNumDiffEq.EK1": [
+  {
+   "first_why": "Probabilistic ODE solver EK1, but listing includes order parameter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "EK1: a probabilistic ODE solver (extended Kalman filter) in ProbNumDiffEq.jl"
+  }
+ ],
+ "PureGebal": [
+  {
+   "first_why": "Pure-Julia Gebal solver, obscure; unclear it's a distinct method.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Pure-Julia LAPACK gebal matrix balancing routine, not an ODE solver"
+  }
+ ],
+ "PyDSTool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "PyDSTool is a Python dynamical systems package with ODE integrators"
+  }
+ ],
+ "QBDF1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Quasi-constant step-size BDF1 solver"
+  }
+ ],
+ "QBDF2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Quasi-constant step-size BDF2 solver"
+  }
+ ],
+ "QNDF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "QNDF is a named quasi-constant step NDF solver"
+  }
+ ],
+ "QNDF1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Quasi-constant step-size NDF1 solver (Shampine-Reichelt family)"
+  }
+ ],
+ "QNDF2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Quasi-constant step-size NDF2 solver"
+  }
+ ],
+ "QuDiffEq": [
+  {
+   "first_why": "Quantum ODE solver package, borderline in scope.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Julia package of quantum algorithms that solve ODEs"
+  }
+ ],
+ "QuDiffEq.QuLDE(k)": [
+  {
+   "first_why": "Quantum linear ODE algorithm with parameter; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "QuLDE: a named quantum linear ODE solver algorithm in QuDiffEq"
+  }
+ ],
+ "QuDiffEq.QuNLDE(k,ϵ)": [
+  {
+   "first_why": "Quantum nonlinear ODE algorithm with parameters; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "QuNLDE: a named quantum nonlinear ODE solver algorithm in QuDiffEq"
+  }
+ ],
+ "QuDiffEq.jl": [
+  {
+   "of": "QuDiffEq",
+   "outcome": "left: alias of 'QuDiffEq', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Same package with .jl suffix."
+  }
+ ],
+ "QuantumNLDiffEq": [
+  {
+   "first_why": "Quantum nonlinear DE package; unclear ODE solver.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Julia package that solves nonlinear differential equations with quantum circuits"
+  }
+ ],
+ "RDPK3Sp35": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Ranocha et al. low-storage RK method RDPK3Sp35"
+  }
+ ],
+ "RDPK3Sp49": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Ranocha et al. low-storage RK method RDPK3Sp49"
+  }
+ ],
+ "RDPK3Sp510": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Ranocha et al. low-storage RK method RDPK3Sp510"
+  }
+ ],
+ "RDPK3SpFSAL35": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Ranocha et al. FSAL low-storage RK method"
+  }
+ ],
+ "RDPK3SpFSAL49": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Ranocha et al. FSAL low-storage RK method"
+  }
+ ],
+ "RDPK3SpFSAL510": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Ranocha et al. FSAL low-storage RK method"
+  }
+ ],
  "RK44": [
   {
    "first_why": "Khashin's RK_44 table label; generic, uncertain.",
@@ -591,6 +2370,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:33 UTC",
    "why": "Variant label in Khashin's table, not a recognized solver name."
+  }
+ ],
+ "RK46NL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Low-storage RK46-NL method by Berland et al."
   }
  ],
  "RK56": [
@@ -641,6 +2429,24 @@
    "why": "Generic stages/order label in Khashin's table, a description not a name."
   }
  ],
+ "RKC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "RKC (Runge-Kutta-Chebyshev) is a named stabilized ODE method."
+  }
+ ],
+ "RKO65": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "RKO65, Ranocha-Ketcheson optimized Runge-Kutta method."
+  }
+ ],
  "RKSUITE": [
   {
    "outcome": "accepted",
@@ -648,6 +2454,151 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Brankin-Gladwell-Shampine Runge-Kutta suite"
+  }
+ ],
+ "ROCK2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "ROCK2 is a named stabilized RK ODE method."
+  }
+ ],
+ "ROCK4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "ROCK4 is a named stabilized Runge-Kutta method"
+  }
+ ],
+ "ROS2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rosenbrock-type ROS2 method"
+  }
+ ],
+ "ROS2PR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rosenbrock-type ROS2PR method"
+  }
+ ],
+ "ROS2S": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rosenbrock-type ROS2S method"
+  }
+ ],
+ "ROS3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rosenbrock method ROS3 (Nørsett-Wolbrandt)"
+  }
+ ],
+ "ROS34PRw": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rosenbrock-W method ROS34PRw"
+  }
+ ],
+ "ROS34PW2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rosenbrock-W method ROS34PW2"
+  }
+ ],
+ "ROS34PW3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rosenbrock-W method ROS34PW3"
+  }
+ ],
+ "ROS3P": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Lang-Verwer Rosenbrock method ROS3P"
+  }
+ ],
+ "ROS3PR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rosenbrock method ROS3PR"
+  }
+ ],
+ "ROS3PRL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rosenbrock method ROS3PRL"
+  }
+ ],
+ "ROS3PRL2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rosenbrock method ROS3PRL2"
+  }
+ ],
+ "RadauIIA3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "3rd-order Radau IIA fully implicit RK method"
+  }
+ ],
+ "RadauIIA5": [
+  {
+   "of": "RADAU5",
+   "outcome": "aliased to Radau IIA",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "5th-order Radau IIA is the method behind RADAU5"
+  }
+ ],
+ "Ralston": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Ralston's second-order Runge-Kutta method."
   }
  ],
  "Ralston's method": [
@@ -671,6 +2622,124 @@
    "why": "Named multiple time-step integrator for Hamiltonian equations of motion."
   }
  ],
+ "Rodas23W": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Steinebach Rosenbrock-W method Rodas23W"
+  }
+ ],
+ "Rodas3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rodas3 Rosenbrock method"
+  }
+ ],
+ "Rodas3P": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rodas3P Rosenbrock method"
+  }
+ ],
+ "Rodas4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rodas4 Rosenbrock method (Hairer-Wanner)"
+  }
+ ],
+ "Rodas42": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rodas42 Rosenbrock method"
+  }
+ ],
+ "Rodas4P": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rodas4P Rosenbrock method (Steinebach)"
+  }
+ ],
+ "Rodas4P2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rodas4P2 Rosenbrock method"
+  }
+ ],
+ "Rodas5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rodas5 is a named Rosenbrock method"
+  }
+ ],
+ "Rodas5P": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rodas5P is a named Rosenbrock method"
+  }
+ ],
+ "Rosenbrock-Wanner": [
+  {
+   "of": "Rosenbrock",
+   "outcome": "aliased to Rosenbrock",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rosenbrock-Wanner is the same Rosenbrock method family."
+  }
+ ],
+ "Rosenbrock23": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rosenbrock23 is a named stiff solver"
+  }
+ ],
+ "Rosenbrock32": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rosenbrock32 stiff method, as in Shampine's ode23s"
+  }
+ ],
+ "RosenbrockW6S4OS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Rosenbrock-W method RosenbrockW6S4OS"
+  }
+ ],
  "Runge's method": [
   {
    "first_why": "Runge's method is real; GIRunge is a wrapper name.",
@@ -690,6 +2759,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
+   "why": "Runge's second-order method is a real named one-step method."
+  },
+  {
+   "first_why": "Runge's method is real; GIRunge is a wrapper name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
    "why": "Runge's second-order method is a real named one-step method."
   }
  ],
@@ -713,6 +2792,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Kutta's 3/8-rule fourth-order Runge-Kutta method is a real named method."
+  },
+  {
+   "first_why": "Kutta's 3/8 rule is real; mapping to GIRK438 is not certain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Kutta's 3/8-rule fourth-order Runge-Kutta method is a real named method."
+  }
+ ],
+ "Ruth's method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Ruth's third-order symplectic integrator is a named method"
   }
  ],
  "SDIRK_2_1_2": [
@@ -727,6 +2825,168 @@
    "why": "ARKODE Butcher-table constant passed as parameter, not a typed solver name."
   }
  ],
+ "SERK2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SERK2 is a named stabilized explicit RK method."
+  }
+ ],
+ "SHLDDRK64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Low-dissipation low-dispersion low-storage RK method SHLDDRK64"
+  }
+ ],
+ "SIR54": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SIR54, a real Runge-Kutta method in OrdinaryDiffEq."
+  }
+ ],
+ "SSPRK104": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SSPRK104 is a named strong-stability-preserving RK method."
+  }
+ ],
+ "SSPRK22": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SSPRK22 is a named SSP Runge-Kutta method."
+  }
+ ],
+ "SSPRK33": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SSPRK33 is the named Shu-Osher SSP RK method."
+  }
+ ],
+ "SSPRK43": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SSPRK43 is a named SSP Runge-Kutta method."
+  }
+ ],
+ "SSPRK432": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SSPRK432 is a named SSP Runge-Kutta method."
+  }
+ ],
+ "SSPRK53": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SSPRK53 is a named SSP Runge-Kutta method."
+  }
+ ],
+ "SSPRK53_2N1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SSPRK53_2N1 is a named low-storage SSP RK method."
+  }
+ ],
+ "SSPRK54": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SSPRK54 is a named SSP Runge-Kutta method."
+  }
+ ],
+ "SSPRK63": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SSPRK63 is a named SSP Runge-Kutta method."
+  }
+ ],
+ "SSPRK73": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SSPRK73 is a named SSP Runge-Kutta method."
+  }
+ ],
+ "SSPRK83": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SSPRK83 is a named SSP Runge-Kutta method."
+  }
+ ],
+ "SSPRK932": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SSPRK932 is a named SSP Runge-Kutta method."
+  }
+ ],
+ "SSPRKMSVS32": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SSPRKMSVS32 is a named SSP multistep method."
+  }
+ ],
+ "SSPRKMSVS43": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SSPRKMSVS43 is a named SSP multistep method."
+  }
+ ],
+ "SSPSDIRK2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SSPSDIRK2 is a named SDIRK ODE method."
+  }
+ ],
  "STRIDE": [
   {
    "outcome": "accepted",
@@ -734,6 +2994,69 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Burrage-Butcher-Chipman implicit RK code"
+  }
+ ],
+ "Scholz4_7": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Scholz 4/7 Rosenbrock method"
+  }
+ ],
+ "SimpleATsit5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SimpleDiffEq adaptive Tsit5 solver."
+  }
+ ],
+ "SimpleEuler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SimpleDiffEq Euler solver, named ODE integrator."
+  }
+ ],
+ "SimpleRK4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SimpleDiffEq RK4 solver, named ODE integrator."
+  }
+ ],
+ "SimpleTsit5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SimpleDiffEq Tsitouras 5(4) solver."
+  }
+ ],
+ "Stabilized explicit methods": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Real family of stabilized explicit RK methods (ROCK, RKC) for stiff ODEs."
+  }
+ ],
+ "Stepanov 5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Stepanov 5th-order Runge-Kutta method."
   }
  ],
  "Strang splitting": [
@@ -768,6 +3091,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "SSPRK3 (Shu-Osher) is a well-known named ODE time integrator."
+  },
+  {
+   "first_why": "SSPRK3 is a real method; GISSPRK3 is a wrapper name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "SSPRK3 (Shu-Osher) is a well-known named ODE time integrator."
+  }
+ ],
+ "TIDES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "TIDES is a Taylor series ODE integrator package"
   }
  ],
  "TR-BDF2": [
@@ -795,6 +3137,116 @@
    "verdict": "alias",
    "when": "2026-12-22 05:45 UTC",
    "why": "DifferentialEquations.jl implementation variant of TR-BDF2"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "TRBDF2 variant is a real named ODE method in DifferentialEquations.jl"
+  }
+ ],
+ "TSLDDRK74": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Two-step low-dissipation low-dispersion RK TSLDDRK74"
+  }
+ ],
+ "Trapezoid": [
+  {
+   "first_why": "Trapezoid method is real, but the name is generic and ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Trapezoidal rule",
+   "outcome": "aliased to trapezoidal method",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "OrdinaryDiffEq name of the trapezoidal-rule ODE integrator"
+  }
+ ],
+ "VCAB3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Variable-coefficient Adams-Bashforth 3rd-order multistep method"
+  }
+ ],
+ "VCAB4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Variable-coefficient Adams-Bashforth 4th-order multistep method"
+  }
+ ],
+ "VCAB5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Variable-coefficient Adams-Bashforth 5th-order multistep method"
+  }
+ ],
+ "VCABM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Variable-coefficient variable-order Adams-Bashforth-Moulton method"
+  }
+ ],
+ "VCABM3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Variable-coefficient Adams-Bashforth-Moulton 3rd-order method"
+  }
+ ],
+ "VCABM4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Variable-coefficient Adams-Bashforth-Moulton 4th-order method"
+  }
+ ],
+ "VCABM5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Variable-coefficient Adams-Bashforth-Moulton 5th-order method"
+  }
+ ],
+ "VNODE-LP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "VNODE-LP is a validated ODE solver"
+  }
+ ],
+ "VODPK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "VODPK is a real VODE variant with Krylov solver"
   }
  ],
  "Variational integrator": [
@@ -833,6 +3285,42 @@
    "why": "Van Veldhuizen's fourth-order Rosenbrock method in OrdinaryDiffEq."
   }
  ],
+ "Vern6": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Verner's Vern6 is a named RK method."
+  }
+ ],
+ "Vern7": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Verner's Vern7 is a named RK method."
+  }
+ ],
+ "Vern8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Verner's Vern8 is a named RK method."
+  }
+ ],
+ "Vern9": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Vern9 is Verner's named 9th-order Runge-Kutta method"
+  }
+ ],
  "Verner / AutoVern": [
   {
    "first_why": "Verner methods are real, but the line is a combined heading.",
@@ -845,6 +3333,15 @@
    "why": "Combined doc heading, not one name; Verner methods belong on their own line."
   }
  ],
+ "WHFast": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "WHFast is a named symplectic Wisdom-Holman integrator"
+  }
+ ],
  "Wisdom-Holman": [
   {
    "outcome": "accepted",
@@ -852,6 +3349,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "Wisdom-Holman symplectic mapping integrator"
+  }
+ ],
+ "XPPAUT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "XPPAUT is a tool for solving ODEs"
+  }
+ ],
+ "adaptive_krylov": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "An option/keyword for exponential integrators, not a solver."
   }
  ],
  "deSolve": [
@@ -870,6 +3385,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "JAX differential equation solver library"
+  }
+ ],
+ "heyoka": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "heyoka is a Taylor ODE integrator library"
+  }
+ ],
+ "impAdams_d": [
+  {
+   "outcome": "left: the precision guard flagged it (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "deSolve implicit Adams (lsode-family) wrapper, a named ODE solver."
   }
  ],
  "mstep": [
@@ -892,6 +3425,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 05:45 UTC",
    "why": "No known SciML solver by this name; may be a scraped fragment."
+  },
+  {
+   "first_why": "mstep is a generic multistep option/label, not clearly a named solver",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Listed in SciML docs but the referent is unclear; may be a fragment"
   }
  ],
  "ode23 (Bogacki–Shampine BS3)": [
@@ -907,6 +3450,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-22 05:45 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:15 UTC",
    "why": ""
   }
  ],
@@ -924,6 +3474,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:45 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:15 UTC",
+   "why": ""
   }
  ],
  "ode23t (trapezoidal rule)": [
@@ -939,6 +3496,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-22 05:45 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:15 UTC",
    "why": ""
   }
  ],
@@ -976,6 +3540,31 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:45 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:15 UTC",
+   "why": ""
+  }
+ ],
+ "ode4ms": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "ode4ms is a real multistep solver in ODE.jl."
+  }
+ ],
+ "ode4s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "ode4s is a real Rosenbrock-type solver in ODE.jl."
   }
  ],
  "ode89": [
@@ -985,6 +3574,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "MATLAB Verner 9(8) Runge-Kutta solver"
+  }
+ ],
+ "odespy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "Odespy is a Python interface to ODE solvers"
   }
  ],
  "predictor–corrector method": [
@@ -1010,6 +3608,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:45 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:15 UTC",
+   "why": ""
   }
  ],
  "rkMethod (deSolve)": [
@@ -1026,6 +3631,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:45 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:15 UTC",
+   "why": ""
+  }
+ ],
+ "scikits.odes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "scikits.odes is a Python wrapper for SUNDIALS ODE solvers"
   }
  ],
  "torchdiffeq": [
@@ -1035,6 +3656,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:45 UTC",
    "why": "PyTorch differentiable ODE solver library"
+  }
+ ],
+ "torchode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:15 UTC",
+   "why": "torchode is a PyTorch ODE solver"
   }
  ]
 }

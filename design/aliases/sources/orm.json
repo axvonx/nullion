@@ -527,6 +527,89 @@
     "sqlalchemy"
    ]
   },
+  "Sequel": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "lead": "A <b>sequel</b> is a work of literature, film, theatre, television, music, or video game that continues the story of, or expands upon, some earlier work. In the common context of a narrative work of fiction, a sequel portrays events set in the same fictional universe as an earlier work, usually chronologically following the events of that work. However, non-fiction sequels in media can also exist, such as a follow-up to a documentary with new information.",
+   "missing": false,
+   "qid": "Q261636",
+   "redirects": {
+    "Authorized sequel": [],
+    "Companion volume": [
+     "Redirects to sections"
+    ],
+    "Direct sequel": [
+     "Redirects to embedded anchors"
+    ],
+    "Fan sequel": [],
+    "Film sequel": [],
+    "Informal sequel": [],
+    "Interquel": [
+     "Redirects from subtopics",
+     "Redirects to embedded anchors"
+    ],
+    "Intraquel": [
+     "Redirects from subtopics",
+     "Redirects to embedded anchors"
+    ],
+    "Legacy sequel": [
+     "Redirects to embedded anchors"
+    ],
+    "List of film sequels": [],
+    "Midquel": [
+     "Redirects from subtopics",
+     "Redirects to embedded anchors"
+    ],
+    "Paraquel": [
+     "Redirects to embedded anchors"
+    ],
+    "Quasi-sequel": [],
+    "Requel": [
+     "Redirects to embedded anchors"
+    ],
+    "Resetquel": [
+     "Redirects to embedded anchors",
+     "Redirects to subtopics"
+    ],
+    "Sequel (fiction)": [],
+    "Sequel (media)": [],
+    "Sequel film": [],
+    "Sequel gap": [
+     "Redirects to sections"
+    ],
+    "Sequel movie": [],
+    "Sequel novel": [],
+    "Sequels": [
+     "Redirects from plurals"
+    ],
+    "Sidestory": [
+     "Redirects from alternative spellings"
+    ],
+    "Stand-alone sequel": [],
+    "Standalone sequel": [
+     "Redirects to embedded anchors",
+     "Redirects to sections"
+    ],
+    "Three-quel": [],
+    "Threequel": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to embedded anchors"
+    ],
+    "Threequel (film term)": [],
+    "Threquel": [],
+    "Unofficial sequel": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Video game sequel": [],
+    "Video game sequels": []
+   },
+   "title": "Sequel",
+   "wikidata": [
+    "follow-up"
+   ]
+  },
   "Storm": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -611,12 +694,43 @@
    "redirect": true,
    "to": "Apache OJB"
   },
+  "Aurelius": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from alternative names",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Aurelia gens"
+  },
+  "Authorized sequel": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequel"
+  },
   "Batoo": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "Batoo"
+  },
+  "CDBI": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cake ORM": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Capitals of the Ming Dynasty": {
    "disambiguation": false,
@@ -721,9 +835,30 @@
    "redirect": true,
    "to": "Ming dynasty"
   },
+  "Fan sequel": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequel"
+  },
+  "Film sequel": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequel"
+  },
   "GRDB": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Go Relational Persistence": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -807,6 +942,13 @@
    "redirect": true,
    "to": "Hibernate (framework)"
   },
+  "Informal sequel": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequel"
+  },
   "JPOX": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -860,6 +1002,13 @@
    "rcats": [],
    "redirect": false,
    "to": "Li Zhen"
+  },
+  "List of film sequels": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequel"
   },
   "Ming Chao": {
    "disambiguation": false,
@@ -976,6 +1125,13 @@
    "redirect": true,
    "to": "Mongoose"
   },
+  "Moor": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Moor"
+  },
   "Mungoose": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1025,6 +1181,13 @@
    "redirect": false,
    "to": "Objection"
   },
+  "OpenAccess": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "OpenAccess"
+  },
   "Policy reform": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1055,6 +1218,13 @@
    "redirect": true,
    "to": "Mongoose"
   },
+  "Quasi-sequel": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequel"
+  },
   "ROM": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1079,12 +1249,49 @@
    "redirect": false,
    "to": null
   },
+  "Sequel film": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequel"
+  },
+  "Sequel movie": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequel"
+  },
+  "Sidestory": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from alternative spellings"
+   ],
+   "redirect": true,
+   "to": "Sequel"
+  },
+  "Stand-alone sequel": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequel"
+  },
   "Storm system": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Storm"
+  },
+  "Telerik OpenAccess": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "The Great Ming": {
    "disambiguation": false,
@@ -1107,12 +1314,47 @@
    "redirect": true,
    "to": "Ming dynasty"
   },
+  "Three-quel": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequel"
+  },
+  "Threquel": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequel"
+  },
+  "Torque": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Torque"
+  },
   "Transition from Yuan to Ming": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Ming dynasty"
+  },
+  "Video game sequel": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequel"
+  },
+  "Video game sequels": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Sequel"
   },
   "Watermelon": {
    "disambiguation": false,
@@ -1136,6 +1378,13 @@
    ],
    "redirect": true,
    "to": "Storm"
+  },
+  "follow-up": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Follow-up"
   },
   "herpestid": {
    "disambiguation": false,

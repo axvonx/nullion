@@ -11,3 +11,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Renesis Player (suggested: heisenbug) — Freeware SVG player application, not a programming interface for rendering.
 - X11 (suggested: leak) — X11 is a windowing system protocol, not a GPU rendering API.
 - VDPAU (suggested: race) — Video decode acceleration API, not a rendering or compute API.
+
+## 2026-12-22
+
+- Kamaros (suggested: heisenbug) — Khronos camera-control API effort, not graphics rendering or compute
+- OpenML (suggested: heisenbug) — Khronos digital media capture/playback API, not GPU rendering
+- OpenVX (suggested: leak) — Computer vision acceleration API, not a graphics API
+- OpenXR (suggested: npe) — XR device/runtime API; rendering goes through other graphics APIs

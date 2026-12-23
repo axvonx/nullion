@@ -16,6 +16,15 @@
    "why": "Pink noise is a signal spectrum, not a procedural noise function algorithm."
   }
  ],
+ "Alligator noise": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Alligator noise is a named noise type in Houdini."
+  }
+ ],
  "Anisotropic Gabor noise": [
   {
    "of": "Gabor noise",
@@ -24,6 +33,163 @@
    "verdict": "alias",
    "when": "2026-12-22 05:47 UTC",
    "why": "Anisotropic Gabor noise (Lagae 2010) is a published variant of Gabor noise."
+  }
+ ],
+ "Anisotropic noise": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Goldberg et al. 2008 anisotropic noise is a published noise."
+  }
+ ],
+ "Better gradient noise": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Kensler et al. 2008 'Better gradient noise' is a published variant."
+  }
+ ],
+ "Bitangent noise": [
+  {
+   "first_why": "Bitangent noise looks real, a curl-noise variant, but I'm not sure of its source.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Bitangent noise: published divergence-free curl-noise alternative (atyuwen)."
+  }
+ ],
+ "Blistered turbulence": [
+  {
+   "first_why": "Blistered turbulence is obscure, and I can't confirm it is a named noise.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.)",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Named noise type in Cinema 4D's noise shader."
+  }
+ ],
+ "Buya noise": [
+  {
+   "first_why": "Buya noise is possibly a Houdini noise type, which I can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.)",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Buya is a named Cinema 4D noise type."
+  }
+ ],
+ "Chebyshev cellular noise": [
+  {
+   "of": "Worley noise",
+   "outcome": "aliased to Worley noise",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Chebyshev distance metric variant of cellular noise."
+  }
+ ],
+ "Cubist noise": [
+  {
+   "first_why": "Cubist noise is possibly a Houdini type, which I can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Cannot confirm Cubist as a named noise type anywhere."
+  }
+ ],
+ "Curly-Alligator noise": [
+  {
+   "first_why": "Curly-Alligator is possibly a Houdini type, which I can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Cannot confirm Curly-Alligator as a named noise type."
+  }
+ ],
+ "Cyclostationary Gabor noise": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Cyclostationary Gabor noise (Gilet et al.) is a published Gabor variant."
+  }
+ ],
+ "Derivative fBm": [
+  {
+   "first_why": "Derivative fBm is a technique, not clearly a separate named noise.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "fBm",
+   "outcome": "aliased to fBm",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Derivative-weighted fBm is a variant of fBm."
+  }
+ ],
+ "Displaced turbulence": [
+  {
+   "first_why": "Displaced turbulence is obscure and its status as a named noise is unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.)",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Named noise type in Cinema 4D's noise shader."
+  }
+ ],
+ "Divergence-free noise": [
+  {
+   "of": "curl noise",
+   "outcome": "left: proposed as an alias of curl noise (a confirmed line: the owner applies)",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Divergence-free noise is Bridson's curl noise."
+  }
+ ],
+ "Erosion noise": [
+  {
+   "first_why": "Erosion noise is a technique and not clearly a standard noise name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Erosion noise shadertoy techniques exist; standard name unclear."
+  }
+ ],
+ "Fractional Brownian surface": [
+  {
+   "first_why": "Fractional Brownian surface is a field, close to fBm.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "fBm",
+   "outcome": "aliased to fBm",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "fBm field or surface; same thing as fBm."
   }
  ],
  "Gabor noise by example": [
@@ -50,6 +216,25 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:16 UTC",
+   "why": ""
+  }
+ ],
+ "Gradient noise with analytic derivatives": [
+  {
+   "first_why": "It is Quilez's derivative noise, possibly an alias of his gradient noise.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Description of gradient noise computed with derivatives, not a name."
   }
  ],
  "Gustavson classic noise": [
@@ -62,6 +247,18 @@
    "why": "Gustavson's classic noise is an implementation of classic Perlin noise."
   }
  ],
+ "Hermite noise": [
+  {
+   "first_why": "Hermite noise is possibly a Houdini type, which I can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Cannot confirm Hermite noise as a distinct named noise."
+  }
+ ],
  "Heterogeneous terrain": [
   {
    "outcome": "rejected",
@@ -69,6 +266,15 @@
    "verdict": "reject",
    "when": "2026-12-22 05:47 UTC",
    "why": "Heterogeneous terrain is a Musgrave terrain model, not a noise function itself."
+  }
+ ],
+ "IQ turbulence": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "IQ turbulence is not a distinct named noise."
   }
  ],
  "Improved Perlin noise": [
@@ -94,6 +300,16 @@
    "why": "Quilez's noise with analytic derivatives is a variant of his gradient noise"
   }
  ],
+ "Inverted Worley noise": [
+  {
+   "of": "Worley noise",
+   "outcome": "aliased to Worley noise",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Inverted Worley is a parameter variant of Worley noise."
+  }
+ ],
  "Jordan turbulence": [
   {
    "first_why": "Jordan turbulence is a real Musgrave-style fractal variant, but scope status is unclear.",
@@ -104,6 +320,25 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "De Carpentier's named derivative-based fractal noise variant; fractal variants are in scope."
+  },
+  {
+   "first_why": "Jordan turbulence is a real fBm variant, but no source and unclear if separate.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Giliam de Carpentier's named derivative-based turbulence variant, alongside Swiss turbulence."
+  }
+ ],
+ "Lattice convolution noise": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Lattice convolution noise (Lewis 1989) is a named noise class."
   }
  ],
  "Local random-phase noise": [
@@ -118,6 +353,28 @@
    "why": "Gilet et al. 2014 spectral procedural noise; spectral noise is in scope."
   }
  ],
+ "Luka noise": [
+  {
+   "first_why": "Luka noise is possibly a Houdini type, which I can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.)",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Luka is a named Cinema 4D noise type."
+  }
+ ],
+ "Manhattan cellular noise": [
+  {
+   "of": "Worley noise",
+   "outcome": "aliased to Worley noise",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Manhattan distance variant of cellular noise."
+  }
+ ],
  "Matérn random field": [
   {
    "first_why": "Matérn fields are real random fields, but not clearly a named procedural noise function.",
@@ -129,6 +386,42 @@
    "verdict": "alias",
    "when": "2026-12-18 01:33 UTC",
    "why": "Gaussian random field with a Matérn covariance, a variant within scope"
+  }
+ ],
+ "Musgrave noise": [
+  {
+   "first_why": "Musgrave refers to a multifractal family, so it is ambiguous as a noise name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Blender's Musgrave texture: named multifractal noise family."
+  }
+ ],
+ "Naki noise": [
+  {
+   "first_why": "Naki noise is possibly a Houdini type, which I can't confirm.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not sure it exists as a named noise. Source line is empty and only model memory supports it.)",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Naki is a named Cinema 4D noise type."
+  }
+ ],
+ "Nutous noise": [
+  {
+   "first_why": "Nutous noise is possibly a Houdini type, which I can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.)",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Nutous is a named Cinema 4D noise type."
   }
  ],
  "OpenSimplex2F": [
@@ -161,6 +454,72 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Scope explicitly includes PCG-based hash noise, like Jenkins hash noise"
+  },
+  {
+   "first_why": "Scope lists PCG-based hash as primitive when used as named noise; ambiguous, no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Scope explicitly includes PCG-based hash noise, like Jenkins hash noise"
+  }
+ ],
+ "Perlin surflet noise": [
+  {
+   "first_why": "Perlin surflets are a real primitive, but whether they count as noise is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Surflets underlie simplex noise; unclear as a standalone noise name."
+  }
+ ],
+ "Polka dot noise": [
+  {
+   "first_why": "Polka dot noise is possibly a sparse-convolution style noise; unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "No known source for polka dot noise."
+  }
+ ],
+ "Simplex cellular noise": [
+  {
+   "first_why": "Simplex cellular noise is not a clearly established name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Simplex-lattice cellular variants exist; name not clearly established."
+  }
+ ],
+ "Simplex curl noise": [
+  {
+   "of": "curl noise",
+   "outcome": "left: proposed as an alias of curl noise (a confirmed line: the owner applies)",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Simplex-based curl noise is an implementation variant of curl noise."
+  }
+ ],
+ "Simplex flow noise": [
+  {
+   "of": "flow noise",
+   "outcome": "aliased to flow noise",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Simplex flow noise is Gustavson's simplex implementation of flow noise."
   }
  ],
  "Simplex noise (Gustavson)": [
@@ -177,6 +536,22 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "not asked",
+   "when": "2026-12-22 23:16 UTC",
+   "why": ""
+  }
+ ],
+ "Sine-wave noise": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Sine-wave noise is generic, not a named noise function."
   }
  ],
  "Smooth Voronoi noise": [
@@ -202,6 +577,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:47 UTC",
    "why": "Eiserloh's named hash-based noise function (SquirrelNoise); hash noise is in scope."
+  }
+ ],
+ "Stars noise": [
+  {
+   "first_why": "Stars noise is obscure and its status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "unsure",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Possibly a Cinema 4D type; cannot confirm."
   }
  ],
  "SuperSimplex noise": [
@@ -238,6 +625,59 @@
    "why": "Galerne et al. 2017 sparse-convolution noise; that sub-kind is in scope."
   }
  ],
+ "Tileable Perlin noise": [
+  {
+   "of": "Perlin noise",
+   "outcome": "aliased to Perlin noise",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "A tiling variant of Perlin noise."
+  }
+ ],
+ "Tileable Worley noise": [
+  {
+   "of": "Worley noise",
+   "outcome": "aliased to Worley noise",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "A tiling variant of Worley noise."
+  }
+ ],
+ "Uber noise": [
+  {
+   "first_why": "Uber noise is a possible shader or library name, which I can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Uber noise: No Man's Sky's named noise (Sean Murray, GDC 2017)."
+  }
+ ],
+ "VL noise": [
+  {
+   "first_why": "VL noise is possibly Voronoi-lattice noise from Houdini; unconfirmed.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.)",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "VL noise: Musgrave's variable-lacunarity distorted noise, also in Cinema 4D."
+  }
+ ],
+ "Value-Perlin noise": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "reject",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Value-Perlin is a vague mix and not a standard named noise."
+  }
+ ],
  "Wavelet turbulence": [
   {
    "outcome": "accepted",
@@ -245,6 +685,16 @@
    "verdict": "accept",
    "when": "2026-12-18 01:33 UTC",
    "why": "Wavelet turbulence (Kim et al. 2008) is a named noise-based technique, though it's fluid-simulation upsampling."
+  }
+ ],
+ "Worley fBm": [
+  {
+   "of": "Worley noise",
+   "outcome": "aliased to Worley noise",
+   "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
+   "verdict": "alias",
+   "when": "2026-12-22 23:16 UTC",
+   "why": "Worley fBm is a fractal sum of Worley noise."
   }
  ]
 }

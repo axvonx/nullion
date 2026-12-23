@@ -172,6 +172,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/windows-version.md: 0.
 - Left for you in the Inbox: 12 (12 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-23 01:12 UTC (Sonnet; its 71 unsure to Opus, which answered 33; precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.))
+
+- Accepted into their suggested tiers as (auto), no source names them (17): Pocket PC, Windows PE, Windows 10 IoT, Cascades, Cedar, Crossbow, Handheld PC 2000, Handheld PC Professional, Merlin, Modular Windows, Photon, Rapier, Snowball, Triton, Windows Embedded POSReady 2009, Phoenix, Windows Small Business Server 2011 Essentials.
+- Folded into an existing answer as an alias (2): Windows 2.01 -> Windows 2.0, Windows Server Blue -> Windows Server 2012 R2.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/windows-version.md: 43.
+- Left for you in the Inbox: 46 (46 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## windows-version
 _Name a Windows version_
 

@@ -256,3 +256,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/terminal-emulator.md: 6.
 - Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 03:59 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.))
+
+- Accepted into their suggested tiers as (auto), no source names them (36): 9term, Android Terminal Emulator, Attachmate EXTRA!, Attachmate Reflection, BlueZone, Butterfly, ConnectBot, DECterm, GNUstep Terminal, Gate One, HostExplorer, JediTerm, JuiceSSH, LilyTerm, Mocha TN3270, NComm, ProComm Plus, QWS3270, QModem, Seyon, SmarTTY, Telemate, Telix, WindTerm, aixterm, cmdtool, dtterm, hpterm, pterm, term.js, winterm, CBterm/C64, Commo, MacWise, NCSA Telnet, QModem Pro.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/terminal-emulator.md: 6.
+- Left for you in the Inbox: 10 (10 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

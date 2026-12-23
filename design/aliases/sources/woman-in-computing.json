@@ -360,6 +360,16 @@
    "title": "Jennifer Rexford",
    "wikidata": []
   },
+  "Jennifer Widom": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "lead": "<b>Jennifer Widom</b> (born 1960 or 1961) is an American computer scientist known for her work in database systems and data management. She is notable for foundational contributions to semi-structured data management and data stream management systems. Since 2017, Widom is the dean of the School of Engineering and professor of computer science at Stanford University. Her honors include the Fletcher Jones Professor of Computer Science and multiple lifetime achievement awards from the Association for Computing Machinery.",
+   "missing": false,
+   "qid": "Q4816089",
+   "redirects": {},
+   "title": "Jennifer Widom",
+   "wikidata": []
+  },
   "Joan Feigenbaum": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -515,6 +525,19 @@
     "Margaret Rose Martonosi"
    ]
   },
+  "Margo Seltzer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "lead": "<b>Margo Ilene Seltzer</b> is an American computer scientist. She is currently the Canada 150 Research Chair in Computer Systems and the Cheriton Family Chair in Computer Science at the University of British Columbia. Previously, Seltzer was the Herchel Smith Professor of Computer Science at Harvard University's John A. Paulson School of Engineering and Applied Sciences and director at the Center for Research on Computation and Society.",
+   "missing": false,
+   "qid": "Q14237",
+   "redirects": {},
+   "title": "Margo Seltzer",
+   "wikidata": [
+    "Margo I. Seltzer",
+    "Margo Ilene Seltzer"
+   ]
+  },
   "Maria Klawe": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -563,6 +586,29 @@
    "wikidata": [
     "Martha Elizabeth Pollack",
     "Martha E. Pollack"
+   ]
+  },
+  "Mary Coombs": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "lead": "<b>Mary Clare Coombs</b> (<span title=\"Name at birth\">née </span> <b>Blood</b>, 4 February 1929 – 28 February 2022) was a British computer programmer and schoolteacher. Employed in 1952 as the first female programmer to work on the LEO computers, she is recognised as the first female commercial programmer. The National Museum of Computing documents her contribution.",
+   "missing": false,
+   "qid": "Q23884035",
+   "redirects": {
+    "Coombs, Mary": [
+     "Redirects from sort names, C",
+     "Redirects from sort names by article title, M"
+    ],
+    "Mary Clare Blood": [],
+    "Mary Clare Coombs": [],
+    "Mary Combs": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Mary Coombs",
+   "wikidata": [
+    "Mary Blood",
+    "Mary Clare Coombs"
    ]
   },
   "Mary Jane Irwin": {
@@ -845,6 +891,21 @@
     "Susan Lois Graham"
    ]
   },
+  "Tal Rabin": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "lead": "<b>Tal Rabin</b> (Hebrew: <span lang=\"he\" dir=\"rtl\">טל רבין</span>; born 1962) is a computer scientist and Professor of Computer and Information Science at the University of Pennsylvania and a Director at Amazon Web Services (AWS). She was previously the head of research at the Algorand Foundation and the head of the cryptography research group at IBM's Thomas J. Watson Research Center.",
+   "missing": false,
+   "qid": "Q17166450",
+   "redirects": {
+    "Tal D. Rabin": [],
+    "טל רבין": [
+     "Redirects to Hebrew-language transliterations"
+    ]
+   },
+   "title": "Tal Rabin",
+   "wikidata": []
+  },
   "Wendy Hall": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -893,6 +954,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Adele Goldstine"
+  },
+  "Alexandra Forsythe": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Anandkumar": {
    "disambiguation": false,
@@ -985,12 +1053,26 @@
    "redirect": true,
    "to": "Barbara Liskov"
   },
+  "Bea Cave-Brown-Cave": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Betty Snyder": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Betty Holberton"
+  },
+  "Blood": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Blood"
   },
   "C. Dwork": {
    "disambiguation": false,
@@ -1106,6 +1188,13 @@
    "redirect": false,
    "to": null
   },
+  "Janet Bashen": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Julia B. Hirschberg": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1201,6 +1290,20 @@
    "redirect": false,
    "to": null
   },
+  "Margo I. Seltzer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Margo Ilene Seltzer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Maria M. Klawe": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1238,6 +1341,29 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Mary Blood": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from short names"
+   ],
+   "redirect": true,
+   "to": "Mary A. Blood"
+  },
+  "Mary Clare Blood": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mary Coombs"
+  },
+  "Mary Clare Coombs": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Mary Coombs"
   },
   "Mary Lou Ehnot Soffa": {
    "disambiguation": false,
@@ -1305,6 +1431,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Natalya Kaspersky"
+  },
+  "Noriko Arai": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Noriko Arai"
   },
   "Patricia G. Selinger": {
    "disambiguation": false,
@@ -1404,6 +1537,13 @@
    "redirect": true,
    "to": "Susan Dumais"
   },
+  "Tal D. Rabin": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Tal Rabin"
+  },
   "Tang Feng": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1412,6 +1552,22 @@
    ],
    "redirect": true,
    "to": "Audrey Tang"
+  },
+  "Val Aurora": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Valerie Aurora"
+  },
+  "Vera Buchthal": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Virginia Williams": {
    "disambiguation": false,
@@ -1440,6 +1596,15 @@
    "rcats": [],
    "redirect": false,
    "to": "Jart"
+  },
+  "טל רבין": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to Hebrew-language transliterations"
+   ],
+   "redirect": true,
+   "to": "Tal Rabin"
   },
   "שפרירה גולדווסר": {
    "disambiguation": false,

@@ -99,7 +99,8 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Automath | Automath theorem prover (auto)
 - Nullstellensatz certificates | Nullstellensatz proof system (auto)
 - Spartan (auto)
-- Cirquent calculus (auto)
+- Cirquent calculus | Cirquents (auto)
+- ST type theory (auto)
 
 ## Bit Flip
 - Logic for Computable Functions | LCF

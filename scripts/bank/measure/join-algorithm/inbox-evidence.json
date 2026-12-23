@@ -1,4 +1,44 @@
 {
+ "AdaptJoin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Adapt-Join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AllPairs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called All-Pairs, All-Pairs similarity join, AllPairs, AllPairs join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BiGJoin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BigJoin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cached Leapfrog Triejoin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CLFTJ, cached trie join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CellJoin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cell join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Colocated join": [
   {
    "source": "model memory",
@@ -13,6 +53,12 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CHT, CHT join, CHTJ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Cyclo-Join": [
@@ -23,12 +69,44 @@
    "when": "2026-12-21"
   }
  ],
+ "DINER (Double Index Nested-Loop Reactive join)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DINER",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Disjoint Interval Partitioning (DIP) join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DIP join, DIPMerge",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Early hash join": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Ed-Join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called EdJoin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Endpoint-Based Interval Join (EBI)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EBI, EBI join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Flow-Join": [
@@ -45,6 +123,12 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FS join, forward scan plane sweep",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Handshake join": [
@@ -63,6 +147,84 @@
    "when": "2026-12-21"
   }
  ],
+ "Hash trie join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hash-trie join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Invisible join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called C-Store invisible join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jive join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called jive-join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lazy Endpoint-Based Interval Join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LEBI, LEBI join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Lookup join": [
+  {
+   "source": "url:https://www.cockroachlabs.com/docs/stable/joins",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called distributed lookup join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MESHJOIN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mesh join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MPJoin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MP-Join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MPMGJN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called multi-predicate merge join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Minesweeper": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Minesweeper join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Overlap interval partition join": [
   {
    "source": "model memory",
@@ -71,12 +233,66 @@
    "when": "2026-12-21"
   }
  ],
+ "PANDA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PANDA algorithm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PPJoin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PPJoin+, position prefix join, ppjoin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PPJoin+": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PPJoin plus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PRPD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called partial redistribution partial duplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Parallel hash join": [
   {
    "source": "model memory",
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called parallel_hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PartEnum": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Part-Enum",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Partial merge join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called partial_merge",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Partition-wise join": [
@@ -87,12 +303,108 @@
    "when": "2026-12-06"
   }
  ],
+ "Pass-Join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PassJoin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PathStack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Path Stack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Plane-sweep join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called forward sweep join, plane sweep join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Quickjoin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Quick Join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "R-tree join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RJ, synchronized R-tree traversal, synchronized tree traversal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Rank join": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Rate-based progressive join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RPJ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Scalable Sweeping-Based Spatial Join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SSSJ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ScaleJoin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called scale join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Seeded tree join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called seeded trees",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Size Separation Spatial Join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called S3J, S³J",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Slam join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called slam-join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Slot index spatial join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SISJ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SplitJoin": [
@@ -111,12 +423,72 @@
    "when": "2026-12-21"
   }
  ],
+ "Stack-Tree-Anc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Stack-Tree-Ancestor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Staircase join": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called staircase-join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TOUCH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TOUCH spatial join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tetris": [
+  {
+   "source": "wiki:Tetris",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tetris join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Timeline join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Timeline Index join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TreeTracker join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TTJ, TreeTracker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Trie-Join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TrieJoin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "TwigStack": [
@@ -125,6 +497,50 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called holistic twig join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "diag-join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called diag join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "exclusion merge join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called exclusion join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "hybrid join": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DB2 hybrid join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "merge-sparse join": [
+  {
+   "source": "url:https://pig.apache.org/docs/latest/perf.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called merge sparse join",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "nested-loop join": [

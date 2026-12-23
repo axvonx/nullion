@@ -35,3 +35,20 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - TXL (suggested: race) — TXL is a source-transformation language that interprets grammars, not a parser generator
+
+## 2026-12-23
+
+- A Compiler Generator (suggested: heisenbug) — Book title by McKeeman et al., not a tool name
+- AnnoFlex (suggested: heisenbug) — AnnoFlex is a lexer generator (Flex-like), not a parser generator.
+- C# Flex (suggested: heisenbug) — C# Flex is a lexer generator, out of scope.
+- C# Lex (suggested: heisenbug) — C# Lex is a lexer generator, out of scope.
+- Compiler Compiler source code (suggested: race) — Compiler Compiler source code is a descriptive link title, not a tool name.
+- Labraj.uni-mb.si (suggested: heisenbug) — A website domain fragment, not a tool name.
+- MOL-360 (suggested: heisenbug) — Systems programming language, not a parser generator
+- Mercury Autocode (suggested: heisenbug) — Programming language, not a parser generator
+- Nemerle (suggested: race) — Nemerle is a programming language, not a parser generator.
+- Q-32 (suggested: leak) — Q-32 is a computer, not a parser generator.
+- Schneider (suggested: heisenbug) — Schneider is a surname fragment, not a tool name.
+- Compiler-Compiler | The compiler-compiler (suggested: leak) — Generic term; scope treats compiler-compiler as alias of the category, not an answer.
+- gelex (suggested: heisenbug) — Gobo Eiffel lexer generator; lexers are out of scope
+- olex (suggested: heisenbug) — Lexer generator; lexers are out of scope

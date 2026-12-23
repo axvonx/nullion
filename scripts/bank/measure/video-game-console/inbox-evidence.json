@@ -19,6 +19,18 @@
    "text": "3D Gamate",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "3D Gamate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "3D Gamate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "406-6 Color TV Sports Video Game": [
@@ -77,6 +89,30 @@
    "when": "2026-12-06"
   }
  ],
+ "A1210": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Evercade",
+   "text": "A1210",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "A1600": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Evercade",
+   "text": "A1600",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "A760": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Evercade",
+   "text": "A760",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "APF TV Fun": [
   {
    "source": "https://en.wikipedia.org/wiki/Home_video_game_console",
@@ -120,6 +156,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Active Game Master": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Active Game Master",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Active Game Master",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Activision 10-in-1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Activision 10-in-1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Adman Sportsvision TV Game Model 1000": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
@@ -142,6 +200,154 @@
    "text": "Advanced Pico Beena",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Advanced Programmable Video System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "Acetronic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Acetronic MPU 1000, MPU-1000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Audiosonic 1292, PP-1292",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "HMG-1292 Advanced Programmable Video System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "HMG-1392 Advanced Programmable Video System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "Jeu Video TV",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "Lansay 1392",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "PP-1292 Advanced Programmable Video System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "PP-1392 Advanced Programmable Video System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Arcadia_2001",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Palladium",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Palladium Video-Computer-Game",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Radofin 1292",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "Super Play Computer 4000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "Super-Space",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "Tele Computer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "Television Computer System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "VC-6000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "Video Computer H-21",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "Vidéo Ordinateur MPT-05",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Database Games Computer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "Voltmace Database",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Allied Leisure Name of the Game": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Name of the Game",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Amstrad GX4000": [
@@ -243,12 +449,232 @@
    "when": "2026-12-06"
   }
  ],
- "Apple Bandai Pippin": [
+ "Apple Pippin": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Apple Bandai Pippin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arcade Action": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Arcade Action",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Arcade Action",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arcade Gold featuring Pac-Man": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Arcade Gold featuring Pac-Man",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arcade Motion Classic": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Arcade Motion Classic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arcade Motion Dual": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Arcade Motion Dual",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Arcadia 2001": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Advision Home Arcade",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Bandai Arcadia",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Cosmos",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Educat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Ekusera",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Home Arcade Centre",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Home Entertainment Centre Ch-50",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "ITMC MPT-03",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Intelligent Game MPT-03",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Intercord XL 2000 System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Intervision 2001",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Polybrain Video Computer Game",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Poppy MPT-03 Tele Computer Spiel",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Prestige Video Computer Game MPT-03",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Robdajet MPT-03",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Rowtron 2000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Schmid TVG-2000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Sheen Home Video Centre 2001",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Soundic MPT-03",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Tedelex Home Arcade",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Tempest MPT-03",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Tobby MPT-03",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Trakton Computer Video Game",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Tryom Video Game Center",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Arcadia_2001",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tunix",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Tunix Home Arcade",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "UVI Compu-Game",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Video Master",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Asaflex 6": [
@@ -259,12 +685,276 @@
    "when": "2026-12-06"
   }
  ],
+ "Asder PC 95": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Asder PC 95",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Asder PC 95",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Astro City Mini": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sega Astro City Mini",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Astro City Mini",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Astro City Mini V": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Astro City Mini V",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari 10-in-1 TV Games": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari 10 in 1 TV Games",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Atari 2600": [
   {
    "source": "https://en.wikipedia.org/wiki/Atari_2600%2B",
    "text": "Video game console released in 2023",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Polyvox VS 2600",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari 2600 Tiny Arcade": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari 2600 Tiny Arcade",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari 7800+": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Evercade",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_home_video_game_consoles",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 7800+, Atari 7800 Plus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari 7800+",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback 12 Gold": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback 12 Gold",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback 2": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Atari_Flashback",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Flashback 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback 2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback 2+": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback 2+",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback 3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback 3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback 4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback 4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback 5": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback 5",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback 50th Anniversary Edition": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback 50th Anniversary Edition",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback 6": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback 6",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback 64": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback 64",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback 7": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback 7",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback 8": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback 8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback 9": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback 9",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback Portable": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback Portable",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback Portable 2.0": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback Portable 2.0",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback Portable 3.0": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback Portable 3.0",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback Portable 4.0": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback Portable 4.0",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Flashback X": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Flashback X",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Gamestation Pro": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Gamestation Pro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Gamestation Pro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Atari Joystick Controller TV Video Game System": [
@@ -281,6 +971,22 @@
    "under": "Wikipedia Category:Dedicated consoles (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Atari Micro Player": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Micro Player",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari Pocket Player": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Atari Pocket Player",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Ayn Odin": [
@@ -330,6 +1036,56 @@
    "when": "2026-12-06"
   }
  ],
+ "Bemani Pocket": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Bemani Pocket",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Binatone TV Master": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Binatone TV Master MK IV, TV Master",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bit System": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Famiclone",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dismac Bit System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Bitman": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Bitman",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Bitman",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "C-2600 Colour": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
@@ -368,6 +1124,14 @@
    "text": "C4003",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "CCE Supergame VG-2800": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Supergame",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CT510": [
@@ -434,6 +1198,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Capcom Home Arcade": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Capcom Home Arcade",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Chameleon": [
   {
    "source": "batch-00.txt line 50",
@@ -443,12 +1227,54 @@
    "when": "2026-12-06"
   }
  ],
+ "Classiq N": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Classiq N",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Classiq N",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Coleco Gemini": [
   {
    "source": "https://en.wikipedia.org/wiki/Coleco_Gemini",
    "text": "Second generation home video game console",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Coleco Sonic": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Coleco Sonic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ColecoVision Flashback": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "ColecoVision Flashback",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Color TV Game Block Breaker": [
@@ -738,12 +1564,54 @@
    "when": "2026-12-06"
   }
  ],
+ "Crazy Boy": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Crazy Boy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Crazy Boy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CreatiVision": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
    "text": "CreatiVision",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Creation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Creation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Creation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cyber Boy": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Cyber Boy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Cyber Boy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Cybiko": [
@@ -778,12 +1646,88 @@
    "when": "2026-12-06"
   }
  ],
+ "DISCover": [
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "DISCover",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "DISCover",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Dendy": [
   {
    "source": "https://www.Wikipedia.org/wiki/Game_consoles_sales",
    "text": "Dendy",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Dendy Classic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Dendy Classic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Dendy Classic-2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Dendy Classic-2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Dendy Junior",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Dendy Junior",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Dendy Junior II",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Dendy Junior II",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Digitron Wireless Xtreme": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Digitron Wireless Xtreme",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Digitron Wireless Xtreme",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Dingoo A320": [
@@ -792,6 +1736,92 @@
    "text": "Dingoo A320",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Dinostar": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Dinostar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Dinostar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dongsheng": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Dongsheng",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Dongsheng",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dr.Boy": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Dr.Boy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Dr.Boy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dynavision": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Famiclone",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://pt.wikipedia.org/wiki/Lista_de_consoles_de_videogame",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Dynacom Dynavision",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Dynavision",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Dynavision",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Dynavision",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "EVO Smart Console": [
@@ -803,12 +1833,74 @@
    "when": "2026-12-06"
   }
  ],
+ "Egret II Mini": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Taito Egret II Mini",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Elektor TV Games Computer": [
   {
    "source": "https://en.wikipedia.org/wiki/Elektor_TV_Games_Computer",
    "text": "Programmable computer system by Elektor",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Evercade EXP": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Evercade",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Blaze Evercade EXP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Evercade EXP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Evercade",
+   "text": "Evercade EXP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Evercade Nexus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Evercade Nexus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "FC Compact": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "FC Compact",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "FC Compact",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "FS-404": [
@@ -835,6 +1927,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Family FR102 / FR202": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Family FR102 / FR202",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Family FR102 / FR202",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Family Game": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Family Game",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Family Game",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Federal 7620": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
@@ -849,6 +1969,42 @@
    "text": "Fernseh Spiel TVG 2006",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Fugi Home Game Computer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Fugi Home Game Computer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Fugi Home Game Computer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GA-3060": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "GA-3060",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "GA-3060",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GP2X Wiz": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Evercade",
+   "text": "Wiz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "GPD XD": [
@@ -899,6 +2055,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Gamax": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Gamax",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Gamax",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Game Boy": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_handheld_game_consoles",
@@ -921,6 +2091,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Game Console R33S": [
+  {
+   "source": "https://rocknix.org/devices/",
+   "text": "Game Console R33S",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Game Gear Micro": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Game Gear Micro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Game Player": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Game Player",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Game Player",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Game Pocket Computer": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_handheld_game_consoles",
@@ -929,12 +2129,78 @@
    "when": "2026-12-06"
   }
  ],
+ "Game Station": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Game Station",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Game Station",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GameForce": [
+  {
+   "source": "https://rocknix.org/devices/",
+   "text": "GameForce",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GameForce Ace": [
+  {
+   "source": "https://rocknix.org/devices/",
+   "text": "GameForce Ace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GamePop": [
   {
    "source": "https://en.wikipedia.org/wiki/Home_video_game_console_generations",
    "text": "GamePop",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Generation NEX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Generation NEX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Generation NEX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Genesis Gencore": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Genesis Gencore",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Geniecom": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Geniecom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Geniecom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Geti-3220": [
@@ -985,12 +2251,62 @@
    "when": "2026-12-06"
   }
  ],
+ "Go Retro! Portable": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Go Retro! Portable",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gold Leopard King": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Gold Leopard King",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Gold Leopard King",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Gradiente Phantom System": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Phantom System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Grandstand": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
    "text": "Grandstand",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GunBoy": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "GunBoy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "GunBoy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HK 1350": [
@@ -1009,12 +2325,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Handy FamiEight": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Handy FamiEight",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Handy FamiEight",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Hanimex 666": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
    "text": "Hanimex 666",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Hanimex HMG-2650": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hide Away Colour TV game": [
@@ -1095,6 +2433,122 @@
    "when": "2026-12-06"
   }
  ],
+ "HyperMegaTech Super Pocket": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Super Pocket",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IQ301 Computer Game": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "IQ301 Computer Game",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "IQ301 Computer Game",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IQ502": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "IQ502",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "IQ502",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intellivision 10 2nd Edition TV Play Power": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Intellivision 10 2nd Edition TV Play Power",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intellivision 10 TV Play Power": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Intellivision 10 TV Play Power",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intellivision 25 TV Play Power": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Intellivision 25 TV Play Power",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intellivision Flashback": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Intellivision Flashback",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intellivision Sprint": [
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "Intellivision Sprint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Intellivision Sprint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Intellivision X2 15 TV Play Power": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Intellivision X2 15 TV Play Power",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Inteltron 7000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Inteltron 7000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Inteltron 7000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Interton VC 4000": [
   {
    "source": "https://en.wikipedia.org/wiki/Home_video_game_console",
@@ -1113,6 +2567,12 @@
    "text": "Interton VC 4000",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "VC 4000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "JV 1002": [
@@ -1137,6 +2597,122 @@
    "under": "Wikipedia Category:Android-based handheld game consoles (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kenga KenKid": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Kenga KenKid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Kenga KenKid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Kibord K-001": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Kibord K-001",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Kibord K-001",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LCD Solarpower": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "LCD Solarpower",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Leapster TV": [
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "Leapster TV",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Leapster TV",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Legends Core": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Legends Core",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Legends Flashback": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Legends Flashback",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Leonardo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Leonardo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Little Master": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Little Master",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Little Master",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Magic Computer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Magic Computer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Magic Computer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Magic Computer PC-95": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Magic Computer PC-95",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Magic Computer PC-95",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Magnavox Odyssey 100": [
@@ -1227,6 +2803,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Master System Evolution": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Tectoy Master System Evolution",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Master System Evolution",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Mec TV Games TVG 1000": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
@@ -1243,12 +2833,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Mega Joy": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Mega Joy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Mega Joy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Mega Kid MK-1000": [
   {
    "source": "https://en.wikipedia.org/wiki/Mega_Kid_MK-1000",
    "text": "Nintendo Entertainment System hardware clone",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MegaRetroN HD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "MegaRetroN HD Gaming Console",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Mentor Colour TV Game": [
@@ -1267,6 +2879,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Micro Genius IQ-201": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Micro Genius IQ-201",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Micro Genius IQ-201",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mitashi Game In Champ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Mitashi Game In Champ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Mitashi Game In Champ",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "MoMA Eve": [
   {
    "source": "https://en.wikipedia.org/wiki/MoMA_Eve",
@@ -1275,12 +2915,40 @@
    "when": "2026-12-07"
   }
  ],
+ "MobiGo": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/VTech",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VTech MobiGo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Most Exciting Home Video Game": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
    "text": "Most Exciting Home Video Game",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "My Arcade Micro Player": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "My Arcade Micro Player",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "My Arcade Micro Player",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "N-Gage": [
@@ -1309,6 +2977,74 @@
    "when": "2026-12-06"
   }
  ],
+ "N-Joypad/CD3900": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "N-Joypad/CD3900",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "N-Joypad/CD3900",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NA-1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "NA-1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NASA Entertainment Computer System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "NASA Entertainment Computer System [ 74 ] [ 115 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "NASA Entertainment Computer System [ 74 ] [ 115 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NB-1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "NB-1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ND-1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "ND-1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Namco Plug & Play": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "The Namco Plug and Play console",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Neo Geo Mini": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NEOGEO mini",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Neo Geo Pocket Color": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_handheld_game_consoles",
@@ -1329,12 +3065,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Neo-Fami": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Neo-Fami",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Neo-Fami",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nichi-man": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Nichi-man",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Nichi-man",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Nintendo 3DS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_handheld_game_consoles",
    "text": "Nintendo 3DS XL",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called New 3DS LL, New 3DS XL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Nintendo Color TV-Game 6": [
@@ -1393,6 +3163,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Nintendo Switch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Switch OLED",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Nintendo Switch Lite": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_handheld_game_consoles",
@@ -1413,6 +3191,18 @@
    "text": "Nintendo Television",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "Nintendo Television",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "Nintendo Television",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NovoKit 2015": [
@@ -1474,6 +3264,14 @@
    "text": "OC 7000 Bataille de Tanks",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "OC-2000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "OC-2000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "OC4": [
@@ -1568,6 +3366,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Pac-Man Connect and Play": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Pac-Man Connect and Play",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Palmtex Super Micro": [
   {
    "source": "https://en.wikipedia.org/wiki/Home_video_game_console",
@@ -1650,12 +3456,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Phantom System": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Famiclone",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gradiente Phantom System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Phantom System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Phantom System",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Philips Tele-Game ES 2201": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
    "text": "Philips Tele-Game ES 2201",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Philips Tele-Spiel ES-2201": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Tele-Spiel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Pistol TV Game-1160": [
@@ -1696,6 +3536,80 @@
    "text": "PlayStation 5 Pro",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Pocket Famicom": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Pocket Famicom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Pocket Famicom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PocketFami": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "PocketFami",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "PocketFami",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PocketStation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Evercade",
+   "text": "PocketStation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "PolyStation": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Famiclone",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Poly Station",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "PolyStation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "PolyStation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Polystation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Polystation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Pong": [
@@ -1756,6 +3670,14 @@
    "when": "2026-12-07"
   }
  ],
+ "R35S/R36S": [
+  {
+   "source": "https://rocknix.org/devices/",
+   "text": "Game Console R35S R36S",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "RDI Halcyon": [
   {
    "source": "https://en.wikipedia.org/wiki/Home_video_game_console",
@@ -1806,12 +3728,68 @@
    "when": "2026-12-06"
   }
  ],
+ "Retro Arcade featuring Pac-Man": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Retro Arcade featuring Pac-Man",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Retro Arcade featuring Space Invaders": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Retro Arcade featuring Space Invaders",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Retro Duo": [
   {
    "source": "https://en.wikipedia.org/wiki/Retro_Duo",
    "text": "Handheld game console",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Retro Duo Portable": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Retro Duo Portable",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Retro Station": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Retro Station",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RetroN 1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "RetroN 1 AV Gaming Console",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RetroN 2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "RetroN 2 Gaming Console",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RetroN 3 HD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "RetroN 3 HD 3in1 Retro Gaming Console",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Retroid Pocket 2": [
@@ -1853,6 +3831,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Rowtron": [
+  {
+   "source": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+   "text": "Rowtron",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Rumble Station": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Rumble Station",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Rumble Station",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SD 90": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
@@ -1875,6 +3875,20 @@
    "under": "Wikipedia Category:Home video game consoles (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SNES-101": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "SNES-101",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "SNES-101",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Sears Tele-Games Video Sport": [
@@ -1903,6 +3917,76 @@
    "text": "Mega Drive/Genesis",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CDX, Sega Multi-Mega",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called JVC X'Eye, WonderMega",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sega Genesis Classic Game Console": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Sega Genesis Classic Game Console",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sega Genesis Mini 2": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Genesis Mini 2, Mega Drive Mini 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Sega Genesis Mini 2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sega Mega Drive Mini 2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Sega Mega Drive Mini 2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sega Mega Drive/Genesis PlayTV Legends": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Sega Mega Drive/Genesis PlayTV Legends",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sega Mega Drive/Genesis PlayTV Legends Volume II": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Sega Mega Drive/Genesis PlayTV Legends Volume II",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Sega Nomad": [
@@ -1929,6 +4013,106 @@
    "when": "2026-12-06"
   }
  ],
+ "Soccer Station": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Soccer Station",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Soccer Station",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Spica": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Spica",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Spica",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Subor SB 978": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Subor SB 978",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Subor SB 978",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Subor SB-218": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Subor SB-218",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Subor SB-218",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SupaBoy Portable Pocket Console": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "SupaBoy Portable Pocket Console",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SupaRetroN HD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "SupaRetroN HD Gaming Console",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Super Com 72": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Super Com 72",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Super Com 72",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Super Com SP-60": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Super Com SP-60 called also Super Com SP-72",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Super Com SP-60 called also Super Com SP-72",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Super Nintendo Entertainment System": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
@@ -1942,6 +4126,100 @@
    "under": "Wikipedia Category:Home video game consoles (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Super Pocket": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Super Pocket",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Evercade",
+   "text": "Super Pocket",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Super Pocket Activision Edition": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Super Pocket Activision Edition",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Super Pocket Atari Edition": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Super Pocket Atari Edition",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Super Pocket Capcom Edition": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Super Pocket Capcom Edition",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Super Pocket Data East Edition": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Super Pocket Data East Edition",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Super Pocket Neo Geo Edition": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Super Pocket Neo Geo Edition",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Super Pocket Rare Edition": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Super Pocket Rare Edition",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Super Pocket Taito Edition": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Super Pocket Taito Edition",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Super Pocket Technōs Edition": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Super Pocket Technōs Edition",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Super Retro Trio": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Super Retro Trio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Super Retro-Cade": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Super Retro-Cade",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Swinxs": [
@@ -1958,6 +4236,14 @@
    "under": "Wikipedia Category:Handheld game consoles (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "System N2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Arcadia_2001",
+   "text": "System N2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TELE-SET GTV 881": [
@@ -2408,6 +4694,14 @@
    "text": "TVG 209",
    "via": "authority-finds.py (video-game-console.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Taito Arcade Selection": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Taito Arcade Selection",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Talent TV Pong": [
@@ -3172,6 +5466,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Turbo Game": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Turbo Game",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Turbo Game",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Turbo Touch 360": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Turbo Touch 360",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Turbo Touch 360",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "TurboGrafx-16": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
@@ -3192,6 +5514,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Turbotronic": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Turbotronic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Turbotronic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Télélude": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
@@ -3208,6 +5544,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Uzebox": [
+  {
+   "source": "https://rocknix.org/devices/",
+   "text": "Uzebox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "V.Smile Pocket": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_handheld_game_consoles",
@@ -3216,12 +5560,48 @@
    "when": "2026-12-06"
   }
  ],
+ "VG Pocket Max": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "VG Pocket Max",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "VG Pocket Max",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "VG Pocket Max",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "VTech ClickStart": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
    "text": "ClickStart",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vectrex Mini": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Vectrex Mini",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Veer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Evercade",
+   "text": "Veer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Video Action": [
@@ -3616,6 +5996,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Videomaster Home T.V. Game": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Videomaster, Videomaster Home TV Game",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Videopac+ G7400": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
@@ -3640,6 +6028,34 @@
    "when": "2026-12-06"
   }
  ],
+ "V~Com": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "V~Com",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "V~Com",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "V~Com Portable": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "V~Com Portable aka Game Boy Clone",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "V~Com Portable aka Game Boy Clone",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "W TV 4": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_first_generation_home_video_game_consoles",
@@ -3648,12 +6064,76 @@
    "when": "2026-12-07"
   }
  ],
+ "Wi Vision": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Wi Vision",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Wi Vision",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Wii": [
   {
    "source": "https://en.wikipedia.org/wiki/Home_video_game_console",
    "text": "Wii Mini",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Wintech": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Wintech",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Wintech",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WizKid": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "WizKid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "WizKid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WonderSwan": [
+  {
+   "source": "https://rocknix.org/devices/",
+   "text": "Bandai Wonderswan / Wonderswan Color",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "X Play Vintage": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "X Play Vintage",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "X Play Vintage",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "XEGS": [
@@ -3734,6 +6214,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Yobo FC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System_hardware_clone",
+   "text": "Yobo FC Game Console",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Famiclone",
+   "text": "Yobo FC Game Console",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Z2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Evercade",
+   "text": "Z2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Z3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Evercade",
+   "text": "Z3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Z4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Evercade",
+   "text": "Z4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ZX Touch": [
   {
    "source": "https://en.wikipedia.org/wiki/ZX_Touch",
@@ -3748,6 +6266,22 @@
    "text": "Defunct domestic South Korean video game console manufactured by Daewoo Electronics",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Zemmix Mini": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Zemmix Mini",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Zemmix Super Mini": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_retro_style_video_game_consoles",
+   "text": "Zemmix Super Mini",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "tele-sports III": [

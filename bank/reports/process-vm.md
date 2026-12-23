@@ -374,3 +374,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/process-vm.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 03:48 UTC (Sonnet; its 24 unsure to Opus, which answered 18; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (63): .NET Micro Framework, Adventure Game Interpreter, AngelScript, Another World VM, AtomVM, Berry, Bitcoin Script interpreter, Boa, Categorical Abstract Machine, Chicory, Cintcode, DTrace DIF virtual machine, EFI Byte Code, EraVM, Escargot, FuelVM, G-machine, GameMonkey Script, GraalWasm, Gravity, Harbour, HashLink, Intcode, Janet, Kiesel, Luau, Mozart, NeoVM, Nova, Open Firmware FCode, Papyrus VM, py-evm, Quake III VM, QuakeC VM, QuickJS-NG, RarVM, SCI, SQLite VDBE, SUPER-CHIP, Sierra Creative Interpreter, TrueType bytecode interpreter, Umka, UnrealScript VM, Uxn, YAP, evmone, mruby/c, nftables VM, revm, Carakan, EOSVM, FDVM, QtScript, Spacemesh Virtual Machine, Swam, TWVM, VMIR, WAKit, WAVM, Wagon, Warpy, Wizard Research Engine, py-wasm.
+- Folded into an existing answer as an alias (1): ZINC Abstract Machine -> ocamlrun.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/process-vm.md: 15.
+- Left for you in the Inbox: 13 (13 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

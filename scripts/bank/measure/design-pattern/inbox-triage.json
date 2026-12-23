@@ -1,4 +1,235 @@
 {
+ "Acceptor-Connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "POSA2 pattern."
+  }
+ ],
+ "Asynchronous Completion Token": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "POSA2 pattern."
+  }
+ ],
+ "Asynchronous Request-Reply": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "Attorney-Client": [
+  {
+   "first_why": "C++ idiom, not clearly from a published pattern language.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "C++ idiom in More C++ Idioms; POSA counts idioms as patterns"
+  }
+ ],
+ "Barton–Nackman trick": [
+  {
+   "first_why": "C++ idiom/trick; borderline for scope.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Named C++ idiom with Wikipedia article; idioms are low-level patterns"
+  }
+ ],
+ "Cache-Aside": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "Choreography": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "Claim Check": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "Compensating Transaction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern, a published catalogue."
+  }
+ ],
+ "Competing Consumers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Enterprise Integration Pattern and Azure pattern."
+  }
+ ],
+ "Component Configurator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "POSA2 pattern."
+  }
+ ],
+ "Compound Components": [
+  {
+   "first_why": "React community pattern; not a published pattern language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Compound pattern, catalogued on patterns.dev"
+  }
+ ],
+ "Compute Resource Consolidation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "Configurable Test Double": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "xUnit Test Patterns test double pattern."
+  }
+ ],
+ "Container/Presentational": [
+  {
+   "first_why": "React community pattern; not a published pattern language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Container/Presentational pattern, catalogued on patterns.dev"
+  }
+ ],
+ "Content-Based Router": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Enterprise Integration Pattern."
+  }
+ ],
+ "Copy-and-swap": [
+  {
+   "first_why": "C++ idiom, borderline for scope.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Well-known C++ idiom, catalogued in More C++ Idioms"
+  }
+ ],
+ "Creator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "GRASP pattern."
+  }
+ ],
+ "Database per Service": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Microservices.io pattern language."
+  }
+ ],
+ "Dead Letter Channel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Enterprise Integration Pattern."
+  }
+ ],
+ "Deployment Stamps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "Domain-driven design": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Design methodology/approach, not a reusable OO design pattern."
+  }
+ ],
+ "Double-Checked Locking Optimization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "POSA2 concurrency pattern."
+  }
+ ],
+ "Dummy Object": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "xUnit Patterns test double."
+  }
+ ],
  "Enterprise Integration Patterns": [
   {
    "first_why": "Book/pattern language by Hohpe and Woolf; it's a catalogue name, not one pattern.",
@@ -9,6 +240,339 @@
    "verdict": "reject",
    "when": "2026-12-18 02:11 UTC",
    "why": "A book/pattern catalogue, not a single named pattern."
+  }
+ ],
+ "Evaluator-Optimizer": [
+  {
+   "first_why": "Recent LLM agent workflow pattern; not a classic catalogue.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "LLM agent workflow, not an object-oriented design pattern"
+  }
+ ],
+ "Execute-Around Pointer": [
+  {
+   "first_why": "C++ idiom, borderline for scope.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Stroustrup's Execute-Around Pointer idiom, catalogued in More C++ Idioms"
+  }
+ ],
+ "Expression Templates": [
+  {
+   "first_why": "C++ technique, borderline for scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Named C++ idiom, catalogued in More C++ Idioms"
+  }
+ ],
+ "Extension Interface": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "POSA2 pattern."
+  }
+ ],
+ "External Configuration Store": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "Fake Object": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "xUnit Patterns test double."
+  }
+ ],
+ "Feature Cross": [
+  {
+   "first_why": "ML design pattern, not object-oriented.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "ML data design pattern, not object-oriented design"
+  }
+ ],
+ "Feature Store": [
+  {
+   "first_why": "ML infrastructure pattern; borderline for scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "ML infrastructure pattern, not object-oriented design"
+  }
+ ],
+ "Federated Identity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "Forwarder-Receiver": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "POSA1 pattern."
+  }
+ ],
+ "Four-Phase Test": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "xUnit Patterns test structure pattern."
+  }
+ ],
+ "Fresh Fixture": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "xUnit Patterns fixture pattern."
+  }
+ ],
+ "GRASP": [
+  {
+   "first_why": "GRASP is a set of principles, not a single pattern.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "A set of principles, not a single named pattern"
+  }
+ ],
+ "Gatekeeper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "Gateway Aggregation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "Gateway Offloading": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "Gateway Routing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "Guaranteed Delivery": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Enterprise Integration Pattern."
+  }
+ ],
+ "Hard-Coded Test Double": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "xUnit Test Patterns test double pattern."
+  }
+ ],
+ "Hashed Feature": [
+  {
+   "first_why": "ML design pattern, not object-oriented.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "ML data representation pattern, not object-oriented design"
+  }
+ ],
+ "Health Endpoint Monitoring": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "High Cohesion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "GRASP pattern."
+  }
+ ],
+ "Higher-Order Component": [
+  {
+   "first_why": "React idiom; not a published pattern language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "HOC pattern, catalogued on patterns.dev"
+  }
+ ],
+ "Hooks Pattern": [
+  {
+   "first_why": "React idiom; not a published pattern language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Hooks pattern, catalogued on patterns.dev"
+  }
+ ],
+ "Humble Object": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "xUnit Patterns pattern."
+  }
+ ],
+ "Index Table": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "Indirection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "GRASP pattern."
+  }
+ ],
+ "Information Expert": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "GRASP pattern."
+  }
+ ],
+ "Low Coupling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "GRASP pattern."
+  }
+ ],
+ "Materialized View": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "Message Filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Enterprise Integration Pattern."
+  }
+ ],
+ "Message Translator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Enterprise Integration Pattern."
+  }
+ ],
+ "Messaging Bridge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern, Messaging Bridge; published pattern language."
+  }
+ ],
+ "Microkernel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "POSA1 architectural pattern."
   }
  ],
  "Mixin": [
@@ -23,6 +587,18 @@
    "why": "Mixin is a recognized named object-oriented design pattern."
   }
  ],
+ "Nifty Counter": [
+  {
+   "first_why": "C++ idiom (Schwarz counter); unclear if it counts as a design pattern.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Schwarz counter, a catalogued C++ idiom"
+  }
+ ],
  "Point of delivery": [
   {
    "outcome": "rejected",
@@ -30,6 +606,177 @@
    "verdict": "reject",
    "when": "2026-12-18 02:11 UTC",
    "why": "Networking data-centre module design, not an object-oriented design pattern."
+  }
+ ],
+ "Policy-Based Design": [
+  {
+   "first_why": "C++ design technique, not clearly a catalogued pattern.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Alexandrescu's policy-based design, from Modern C++ Design"
+  }
+ ],
+ "Process Manager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Enterprise Integration Patterns pattern."
+  }
+ ],
+ "Protected Variations": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "GRASP pattern."
+  }
+ ],
+ "Provider Pattern": [
+  {
+   "first_why": "Microsoft .NET provider model; not clearly a catalogued pattern.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Provider pattern, catalogued on patterns.dev"
+  }
+ ],
+ "Publisher-Subscriber": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Publisher-Subscriber is a real, well-known pattern (Azure catalogue, POSA)."
+  }
+ ],
+ "Pure Fabrication": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "GRASP pattern."
+  }
+ ],
+ "Quarantine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern named Quarantine."
+  }
+ ],
+ "Recipient List": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Enterprise Integration Patterns pattern."
+  }
+ ],
+ "Resequencer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Enterprise Integration Patterns pattern."
+  }
+ ],
+ "Result Verification Patterns": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "xUnit Patterns category heading, not an individual pattern."
+  }
+ ],
+ "Revealing Module": [
+  {
+   "first_why": "JavaScript idiom; not in a published pattern catalogue.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "In Osmani's Learning JavaScript Design Patterns"
+  }
+ ],
+ "Routing Slip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Enterprise Integration Patterns pattern."
+  }
+ ],
+ "Scatter-Gather": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Enterprise Integration Patterns pattern."
+  }
+ ],
+ "Scheduler Agent Supervisor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "Scoped Locking": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "POSA2 concurrency pattern."
+  }
+ ],
+ "Sequential Convoy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern, Sequential Convoy."
+  }
+ ],
+ "Shared Fixture": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "xUnit Test Patterns fixture pattern."
+  }
+ ],
+ "Sidecar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Sidecar is a well-known Azure/cloud design pattern."
   }
  ],
  "Skeleton": [
@@ -42,6 +789,147 @@
    "verdict": "reject",
    "when": "2026-12-18 02:11 UTC",
    "why": "Skeleton code is a stub-writing practice, not a named reusable design pattern."
+  }
+ ],
+ "Splitter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Enterprise Integration Patterns pattern."
+  }
+ ],
+ "Static Content Hosting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern, Static Content Hosting."
+  }
+ ],
+ "Strategized Locking": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "POSA2 concurrency pattern."
+  }
+ ],
+ "Test Data Builder": [
+  {
+   "first_why": "Well-known testing pattern but not in a major catalogue.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Published in Growing Object-Oriented Software (Freeman and Pryce)"
+  }
+ ],
+ "Test Refactorings": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Category heading in xUnit Patterns, not a pattern."
+  }
+ ],
+ "Test Spy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "xUnit Test Patterns test double pattern."
+  }
+ ],
+ "Test Stub": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "xUnit Test Patterns test double pattern."
+  }
+ ],
+ "Test-Specific Subclass": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Real xUnit Patterns pattern by Meszaros."
+  }
+ ],
+ "Testcase Superclass": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "xUnit Test Patterns pattern."
+  }
+ ],
+ "Thread-Safe Interface": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Real POSA2 concurrency pattern."
+  }
+ ],
+ "Two-Phase Predictions": [
+  {
+   "first_why": "Can't confirm it as a published pattern.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "ML serving pattern, not object-oriented design"
+  }
+ ],
+ "Valet Key": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Azure cloud design pattern."
+  }
+ ],
+ "Value Patterns": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "xUnit Patterns category heading, not an individual pattern."
+  }
+ ],
+ "Wire Tap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "Enterprise Integration Patterns pattern."
+  }
+ ],
+ "Wrapper Facade": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Higher-Order Component (A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-23 03:41 UTC",
+   "why": "POSA2 pattern."
   }
  ]
 }

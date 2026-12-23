@@ -23,12 +23,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Apache Aries Blueprint": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Aries Blueprint, Blueprint",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Apache Excalibur": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Excalibur, Excalibur Fortress",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Apache Felix iPOJO": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Beam::Wire": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Beam Wire",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Bootique": [
@@ -39,11 +63,35 @@
    "when": "2026-12-07"
   }
  ],
+ "Bread::Board": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bread Board",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Butterfly DI Container": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Butterfly Container",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CDI": [
   {
    "source": "model memory",
    "under": "a simulated player's guess, called a bank gap: Scope accepts standards-based containers named by their spec, so CDI is in scope. The bank has only Weld.",
    "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  }
+ ],
+ "CanDI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Resin CanDI",
+   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -71,6 +119,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Dip": [
+  {
+   "source": "github:matteocrippa/awesome-swift README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AliSoftware/Dip",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Dirk": [
   {
    "source": "https://github.com/Col-E/Useful-Things/blob/master/libs/dependency-injection.md",
@@ -87,6 +149,44 @@
    "when": "2026-12-07"
   }
  ],
+ "Dynamo.IoC": [
+  {
+   "source": "github:danielpalme/IocPerformance README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dynamo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Eclipse Gemini Blueprint": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gemini Blueprint, Spring Dynamic Modules",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Eclipse Sisu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sisu",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Emballo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FoalTS": [
   {
    "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
@@ -101,6 +201,14 @@
    "text": "https://github.com/frintjs/frint",
    "via": "authority-finds.py (dependency-injection-framework.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Funq": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called funq",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Fx": [
@@ -134,6 +242,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Griffin.Container": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Griffin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hilt": [
   {
    "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
@@ -142,12 +258,64 @@
    "when": "2026-12-06"
   }
  ],
+ "Hiro": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hiro IoC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Hyperf": [
   {
    "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
    "text": "hyperf",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Integrant": [
+  {
+   "source": "github:razum2um/awesome-clojure README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JBoss Microcontainer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JBoss MC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Jam": [
+  {
+   "source": "github:lauris/awesome-scala README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called yakivy/jam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Laravel Service Container": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Illuminate Container, Laravel container, illuminate/container",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "League Container": [
@@ -182,12 +350,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Munq": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Munq IoC, munq",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "NanoContainer": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Needle": [
+  {
+   "source": "github:vsouza/awesome-ios README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Uber Needle, uber/needle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Nette DI": [
@@ -206,6 +396,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Objection": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called atomicobject/objection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Parsley": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Spicefactory Parsley",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PicoContainer.NET": [
   {
    "source": "https://www.hanselman.com/blog/ListOfNETDependencyInjectionContainersIOC",
@@ -214,12 +420,50 @@
    "when": "2026-12-07"
   }
  ],
+ "Plexus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Codehaus Plexus, Plexus Container",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Puzzle.NFactory": [
   {
    "source": "https://www.hanselman.com/blog/ListOfNETDependencyInjectionContainersIOC",
    "text": "Puzzle.NFactory",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Resolver": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called hmlongco/Resolver",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RoboGuice": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called roboguice",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Robotlegs": [
+  {
+   "source": "url:https://github.com/topics/robotlegs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Robotlegs AS3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "S2Container.NET": [
@@ -238,6 +482,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Sisu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Eclipse Sisu",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Spring ActionScript": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Prana, Spring AS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Spring Framework": [
   {
    "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
@@ -246,12 +506,72 @@
    "when": "2026-12-06"
   }
  ],
+ "Spring4D": [
+  {
+   "source": "github:Fr0sT-Brutal/awesome-pascal README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Delphi Spring Framework, Spring for Delphi, Spring4D container",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "StrangeIoC": [
+  {
+   "source": "github:RyanNielson/awesome-unity README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Strange, Strange IoC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SubCut": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called subcut",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SwiftSuspenders": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Swift Suspenders",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Swiz": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Swiz Framework",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Symfony DI": [
   {
    "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
    "text": "symfony",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tapestry IoC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Apache Tapestry IoC, tapestry-ioc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "TinyIoC": [
@@ -270,12 +590,62 @@
    "when": "2026-12-07"
   }
  ],
+ "Weaver": [
+  {
+   "source": "github:matteocrippa/awesome-swift README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:vsouza/awesome-ios README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called scribd/Weaver",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yan": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Yan Container",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Yii DI": [
+  {
+   "source": "url:https://packagist.org/providers/psr/container-implementation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called yiisoft/di",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Zenject": [
   {
    "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
    "text": "zenject",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "distage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Izumi distage, izumi, izumi distage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "dry-system": [
@@ -294,6 +664,34 @@
    "when": "2026-12-07"
   }
  ],
+ "get_it": [
+  {
+   "source": "github:Solido/awesome-flutter README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://pub.dev/packages?q=topic%3Adependency-injection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GetIt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ioc_container": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ioc container dart",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "python-inject": [
   {
    "source": "model memory",
@@ -308,6 +706,22 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "shaku": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Shaku",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "teloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Teloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

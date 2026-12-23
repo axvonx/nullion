@@ -1,12 +1,4 @@
 {
- "3S": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
-   "text": "3S",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "ANTVR Cyclop": [
   {
    "source": "https://vrarwiki.com/wiki/VR_HMDs",
@@ -58,14 +50,6 @@
    "text": "Alcatel Vision",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "Android XR": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
-   "text": "Android XR",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Anduril EagleEye": [
@@ -680,7 +664,13 @@
    "when": "2026-12-06"
   }
  ],
- "Meta Quest 3/3S": [
+ "Meta Quest": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
+   "text": "3S",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
    "text": "Meta Quest 3 3S",
@@ -869,14 +859,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Portals Technology": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
-   "text": "Portals Technology",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Private Eye": [
@@ -1297,14 +1279,6 @@
    "when": "2026-12-06"
   }
  ],
- "VTime XR": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
-   "text": "VTime XR",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Varjo": [
   {
    "source": "model memory",
@@ -1372,14 +1346,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r2; also called Visette",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Vision Systems International": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
-   "text": "Vision Systems International",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -1477,14 +1443,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "cue weapons systems": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Helmet-mounted_display",
-   "text": "cue weapons systems",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "eMagin Z800 3DVisor": [

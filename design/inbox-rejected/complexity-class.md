@@ -45,3 +45,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - SIZE (suggested: race) — Bare family name without a bound; a fragment of SIZE(f(n)).
 - W hierarchy (suggested: race) — A hierarchy of classes W[t], not a single class.
 - Low (suggested: heisenbug) — Property of sets (lowness), not a named class; bare word is a fragment.
+
+## 2026-12-22
+
+- LCL (suggested: race) — Family of distributed problems, not a resource-bounded complexity class.
+- First-order logic (suggested: race) — First-order logic is a logic, not a class name; the class is AC0
+- Grzegorczyk hierarchy (suggested: race) — Grzegorczyk hierarchy is a function hierarchy, not a decision class
+- slicewise (suggested: heisenbug) — slicewise is an adjective for XP, not a class name
+- Star-free languages (suggested: race) — Formal language class, not a resource-bounded complexity class.
+- transitive closure logic (suggested: race) — Transitive closure logic is a logic, not a class name
+- weft (suggested: heisenbug) — Weft is a parameter of the W-hierarchy circuit depth, not a class itself.

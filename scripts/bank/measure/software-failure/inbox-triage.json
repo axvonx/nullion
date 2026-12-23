@@ -1,4 +1,25 @@
 {
+ "1982 Soviet gas pipeline explosion": [
+  {
+   "first_why": "Disputed alleged CIA sabotage story; attack-like, may be apocryphal.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Alleged CIA sabotage, an attack story, likely apocryphal; not a named software defect"
+  }
+ ],
+ "2015 Seville Airbus A400M crash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented software configuration fault crash with a known story."
+  }
+ ],
  "A2LL": [
   {
    "first_why": "A2LL is a Windows bug in 1990s Atari/Sega? Unclear; owner should check",
@@ -20,6 +41,15 @@
    "why": "Named 2007 AMD Barcelona hardware flaw with documented story."
   }
  ],
+ "AMD Phenom TLB bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Named hardware defect, like the Pentium FDIV bug."
+  }
+ ],
  "Airbus A400M Seville crash": [
   {
    "outcome": "accepted",
@@ -27,6 +57,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "2015 crash from missing engine control software configuration; documented."
+  }
+ ],
+ "BATS IPO failure": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented 2012 software bug aborting BATS's own IPO."
   }
  ],
  "Bank of New York 1985 computer failure": [
@@ -38,6 +77,36 @@
    "why": "1985 BoNY counter overflow caused a $23B overdraft; well documented."
   }
  ],
+ "Beresheet": [
+  {
+   "first_why": "Spacecraft name only; failure was gyro/command mishap, not clearly software.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Spacecraft name; the crash followed a manual command, closer to operator error"
+  }
+ ],
+ "Bitcoin March 2013 chain fork": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented 2013 fork caused by a version-specific software bug."
+  }
+ ],
+ "Boeing 787 248-day bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Famous documented 787 generator control unit overflow bug."
+  }
+ ],
  "Boeing Starliner OFT": [
   {
    "outcome": "accepted",
@@ -45,6 +114,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "2019 Starliner uncrewed flight test hit a documented timer software bug."
+  }
+ ],
+ "Boeing Starliner Orbital Flight Test": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented 2019 mission software timer failure, like Ariane 5 Flight 501."
+  }
+ ],
+ "Cloudflare leap second bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented leap second bug with a known story."
   }
  ],
  "Copy Fail": [
@@ -57,6 +144,33 @@
    "verdict": "accept",
    "when": "2026-12-18 01:46 UTC",
    "why": "Named 2026 Linux kernel vulnerability with its own Wikipedia article"
+  }
+ ],
+ "Cougar Point SATA bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Named Intel chipset defect with documented recall."
+  }
+ ],
+ "Donkey Kong kill screen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Famous named game bug with documented history."
+  }
+ ],
+ "EVE Online boot.ini bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented 2007 patch bug that deleted boot.ini."
   }
  ],
  "Electronic Reporting to Government": [
@@ -89,6 +203,36 @@
    "why": "2007 F-22 flight software crashed crossing the International Date Line."
   }
  ],
+ "F-22 International Date Line bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Well-known documented 2007 F-22 software failure."
+  }
+ ],
+ "Facebook IPO Nasdaq glitch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented 2012 Nasdaq software glitch."
+  }
+ ],
+ "Far Lands": [
+  {
+   "first_why": "Terrain generation quirk; more a limit than a failure.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Named, documented Minecraft terrain-generation bug, listed in video game glitches"
+  }
+ ],
  "Guru Meditation": [
   {
    "outcome": "rejected",
@@ -96,6 +240,15 @@
    "verdict": "reject",
    "when": "2026-12-18 01:46 UTC",
    "why": "Amiga error notice display; error code, not a specific failure"
+  }
+ ],
+ "Hakuto-R Mission 1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented 2023 crash from altitude software misestimate."
   }
  ],
  "Haswell TSX bug": [
@@ -131,6 +284,15 @@
    "why": "IRS legacy database itself, not a named failure"
   }
  ],
+ "Intel Atom C2000 clock failure": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Named hardware clock defect with documented history."
+  }
+ ],
  "Intel Cougar Point SATA bug": [
   {
    "outcome": "accepted",
@@ -138,6 +300,64 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "Named 2011 Intel chipset SATA defect that caused a recall."
+  }
+ ],
+ "Intel Raptor Lake instability": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented named CPU defect with microcode fix story."
+  }
+ ],
+ "Mars Global Surveyor loss": [
+  {
+   "first_why": "Loss due to erroneous memory update command; operator error leaning.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented 2006 loss after a bad memory-address software upload"
+  }
+ ],
+ "Microsoft Exchange Y2K22 bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Named, documented Exchange date-parsing bug."
+  }
+ ],
+ "Novopay": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented NZ payroll software failure with a known story."
+  }
+ ],
+ "Pac-Man kill screen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Famous named game bug with documented history."
+  }
+ ],
+ "Pac-Man level 256 glitch": [
+  {
+   "of": "Pac-Man kill screen",
+   "outcome": "left: alias of 'Pac-Man kill screen', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Same level 256 glitch."
   }
  ],
  "Panama radiation therapy overdoses": [
@@ -149,6 +369,24 @@
    "why": "2000 Panama overdoses from treatment planning software; documented case."
   }
  ],
+ "Panama radiotherapy accident": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented software-linked radiotherapy overdoses, like Therac-25."
+  }
+ ],
+ "Parity multisig wallet freeze": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented 2017 smart-contract bug freezing wallets."
+  }
+ ],
  "Phobos-Grunt": [
   {
    "outcome": "accepted",
@@ -156,6 +394,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "2011 Russian Mars probe failure, documented; Fobos-Grunt already an alias."
+  }
+ ],
+ "Phoenix pay system": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Famous Canadian payroll software failure."
+  }
+ ],
+ "PlayStation 3 leap year bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented 2010 leap-year clock bug."
   }
  ],
  "Polsag": [
@@ -182,6 +438,18 @@
    "why": "Failed or overbudget custom project, not a bug incident"
   }
  ],
+ "ROCA vulnerability": [
+  {
+   "first_why": "Named vulnerability; unclear if a failure with a story.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Named Infineon key-generation flaw; forced mass revocation of Estonian ID cards"
+  }
+ ],
  "Ryzen segfault bug": [
   {
    "outcome": "accepted",
@@ -189,6 +457,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "Named 2017 Ryzen segfault defect with documented history."
+  }
+ ],
+ "Schiaparelli EDM lander": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented software/IMU fault causing 2016 lander crash."
   }
  ],
  "Sendmail security bug": [
@@ -242,6 +519,24 @@
    "why": "Security scandal over DRM rootkit; deliberate software, not a bug failure"
   }
  ],
+ "Spirit rover flash memory anomaly": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented 2004 Mars rover flash memory software failure."
+  }
+ ],
+ "Titan IV B-32 Milstar failure": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented 1999 launch failure from software constant error."
+  }
+ ],
  "Titan IV Centaur failure": [
   {
    "outcome": "accepted",
@@ -272,6 +567,24 @@
    "why": "Welfare benefit and project, not a named software failure"
   }
  ],
+ "Vancouver Stock Exchange index error": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Famous index truncation error with a documented story."
+  }
+ ],
+ "Virtual Case File": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Famous failed FBI software project with documented story."
+  }
+ ],
  "Windows 95 49.7 day bug": [
   {
    "outcome": "accepted",
@@ -300,6 +613,56 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "2022 Exchange date-parsing bug, widely documented under the Y2K22 name."
+  }
+ ],
+ "Y2K22 bug": [
+  {
+   "of": "Microsoft Exchange Y2K22 bug",
+   "outcome": "left: alias of 'Microsoft Exchange Y2K22 bug', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Short name for the same bug."
+  }
+ ],
+ "Zenbleed": [
+  {
+   "first_why": "Named CPU vulnerability; no failure story, like other vulnerabilities.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Named AMD Zen 2 CPU defect, a named hardware flaw like FDIV"
+  }
+ ],
+ "Zune 30 leap year bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented 2008 Zune freeze leap year bug."
+  }
+ ],
+ "Zune leap year bug": [
+  {
+   "of": "Zune 30 leap year bug",
+   "outcome": "left: alias of 'Zune 30 leap year bug', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Same Zune December 31, 2008 bug."
+  }
+ ],
+ "iPhone 1 January 1970 bug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 01:03 UTC",
+   "why": "Documented iOS bug bricking devices when date set to 1970."
   }
  ]
 }

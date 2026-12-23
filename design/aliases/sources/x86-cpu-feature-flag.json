@@ -1832,6 +1832,20 @@
    "redirect": true,
    "to": "AVX-512"
   },
+  "Advanced Cryptography Engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Advanced Cryptography Engine 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Advanced Encryption Standard instruction set": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1869,6 +1883,20 @@
    "redirect": false,
    "to": null
   },
+  "Architectural Last Branch Record": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Architectural Performance Monitoring": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Bit Manipulation Instruction Set 1": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1883,6 +1911,15 @@
    "redirect": false,
    "to": null
   },
+  "Branch Trace Store": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from related words"
+   ],
+   "redirect": true,
+   "to": "Branch trace"
+  },
   "Bull Mountain": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -1893,6 +1930,29 @@
   "Bus Lock Detection": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CET user shadow stack": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "CMPXCHG8B": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "X86-64"
+  },
+  "CPL Qualified Debug Store": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1911,12 +1971,57 @@
    "redirect": true,
    "to": "F16C"
   },
+  "Cache QoS Monitoring": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Cat my new instructions": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Streaming SIMD Extensions"
+  },
+  "Collaborative Processor Performance Control": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to related topics",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Voltage and frequency scaling"
+  },
+  "Cyrix MMX": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Digital Thermal Sensor": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Energy Performance Bias": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Energy Performance Preference": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Enhanced 3DNow!": {
    "disambiguation": false,
@@ -2005,6 +2110,20 @@
    "redirect": true,
    "to": "FMA instruction set"
   },
+  "Fast System Call": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Flexible Return and Event Delivery": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Fused-multiply-add": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2039,6 +2158,23 @@
    "rcats": [],
    "redirect": false,
    "to": "HTT"
+  },
+  "Hardware Feedback Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from subtopics",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Intel Core"
+  },
+  "Hardware P-states": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Hardware execute bit": {
    "disambiguation": false,
@@ -2110,6 +2246,13 @@
    "redirect": false,
    "to": "IFMA"
   },
+  "IPI virtualization": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "ISSE": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -2178,6 +2321,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Intel Dynamic Acceleration": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Intel Dynamic Acceleration"
   },
   "Intel Enhanced SpeedStep": {
    "disambiguation": false,
@@ -2253,6 +2403,13 @@
    "redirect": true,
    "to": "Software Guard Extensions"
   },
+  "Intel Speed Shift": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Intel SpeedStep": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2311,6 +2468,27 @@
    "redirect": false,
    "to": null
   },
+  "L3 CAT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "L3 CDP": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LBR virtualization": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "LaGrande": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2327,6 +2505,34 @@
    "redirect": true,
    "to": "Trusted Execution Technology"
   },
+  "Linear Address Masking": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Linear Address Space Separation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Load Kernel GS Base": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LongRun Table Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "MWAIT": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2340,6 +2546,13 @@
    "rcats": [],
    "redirect": true,
    "to": "MMX (instruction set)"
+  },
+  "Memory Bandwidth Allocation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Merom New Instructions": {
    "disambiguation": false,
@@ -2376,6 +2589,27 @@
    "redirect": true,
    "to": "CLMUL instruction set"
   },
+  "Package Thermal Status": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PadLock Hash Engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PadLock RNG": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Page Address Extension": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2397,6 +2631,41 @@
    "redirect": false,
    "to": null
   },
+  "Pause Filter Threshold": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pause Loop Exiting": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Pending Break Enable": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PerfCtrExtCore": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Performance and Debug Capability MSR": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Physical Addressing Extension": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2410,6 +2679,27 @@
    "rcats": [],
    "redirect": true,
    "to": "Physical Address Extension"
+  },
+  "Posted Interrupts": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Power Limit Notification": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Precise Event-Based Sampling": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "RVI": {
    "disambiguation": true,
@@ -2436,12 +2726,26 @@
    "redirect": true,
    "to": "Time Stamp Counter"
   },
+  "Remote Atomic Operations": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Restricted Transactional Memory": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Transactional Synchronization Extensions"
+  },
+  "SGX Launch Control": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "SLAT": {
    "disambiguation": false,
@@ -2670,12 +2974,35 @@
    "redirect": false,
    "to": null
   },
+  "VIA ACE": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VM Permission Levels": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "VMCB clean bits": {
    "disambiguation": false,
    "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "VMCS shadowing": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "X86 virtualization"
   },
   "VPOPCNTDQ": {
    "disambiguation": false,
@@ -2764,6 +3091,13 @@
    ],
    "redirect": true,
    "to": "NX bit"
+  },
+  "Zhaoxin PadLock": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "eIBRS": {
    "disambiguation": false,

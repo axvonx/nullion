@@ -65,3 +65,15 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - Morris Chang (suggested: leak) — Wikipedia categories classify him only as Taiwanese, not Asian American.
+
+## 2026-12-23
+
+- Ching Tang (suggested: heisenbug) — OLED chemistry and physics is display materials, not computing
+- Kellee Santiago (suggested: race) — Not classified as Asian American or Pacific Islander
+- Kim Swift (suggested: race) — Not classified as Asian American or Pacific Islander
+- Kumar Patel (suggested: heisenbug) — Notable for CO2 laser physics, not computing.
+- Nasir Gebelli (suggested: heisenbug) — Iranian-born; not Asian American or Pacific Islander under scope.
+- Philip Tan (suggested: heisenbug) — Article is about a Filipino comics artist, not computing
+- Ravi Kannan (suggested: race) — Wikipedia classifies him only as an Indian mathematician
+- Robin Hunicke (suggested: race) — Not classified as Asian American or Pacific Islander
+- Yasuo Matsuyama (suggested: heisenbug) — Japanese researcher; not shown as Asian American.

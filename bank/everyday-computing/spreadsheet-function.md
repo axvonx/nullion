@@ -135,6 +135,8 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - WORKDAY (auto)
 - FALSE (auto)
 - TRUE (auto)
+- GOOGLETRANSLATE (auto)
+- SPLIT (auto)
 
 ## Memory leak
 - COLUMNS (auto)
@@ -193,6 +195,12 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - WRAPCOLS (auto)
 - WRAPROWS (auto)
 - QUERY (auto)
+- ARRAYFORMULA (auto)
+- IMPORTDATA (auto)
+- IMPORTHTML (auto)
+- IMPORTXML (auto)
+- REGEXMATCH (auto)
+- SPARKLINE (auto)
 
 ## Race condition
 - UNICHAR (auto)
@@ -310,6 +318,10 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - FORECAST.ETS.STAT (auto)
 - MULTIPLE.OPERATIONS (auto)
 - NETWORKDAYS.INTL (auto)
+- COPILOT (auto)
+- IMPORTFEED (auto)
+- ISEMAIL (auto)
+- SORTN (auto)
 
 ## Heisenbug
 - BESSELJ (auto)

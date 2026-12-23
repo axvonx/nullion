@@ -121,6 +121,28 @@
    "when": "2026-12-07"
   }
  ],
+ "ActDiag": [
+  {
+   "source": "https://kroki.io/",
+   "text": "ActDiag",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Action Code Script": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ACS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Adobe Graphics Assembly Language": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
@@ -129,12 +151,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Alda": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Alda music language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Antescofo": [
   {
    "source": "https://en.wikipedia.org/wiki/Antescofo",
    "text": "Antescofo",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Antimony": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Apple Media Tool": [
@@ -279,12 +317,74 @@
    "when": "2026-12-07"
   }
  ],
+ "Bicep": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Azure Bicep",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BioNetGen Language": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called BNGL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Biological Dynamics Markup Language": [
   {
    "source": "https://en.wikipedia.org/wiki/Biological_Dynamics_Markup_Language",
    "text": "Biological Dynamics Markup Language",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Bitcoin Script": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Script",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BlockDiag": [
+  {
+   "source": "url:https://kroki.io/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called blockdiag syntax",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://kroki.io/",
+   "text": "BlockDiag",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "BracketLang": [
@@ -301,6 +401,14 @@
    "text": "Computer programming language",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Bytefield": [
+  {
+   "source": "https://kroki.io/",
+   "text": "Bytefield",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "C/AL": [
@@ -423,6 +531,20 @@
    "when": "2026-12-07"
   }
  ],
+ "CSSL": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Continuous System Simulation Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "CWIC": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
@@ -439,12 +561,114 @@
    "when": "2026-12-07"
   }
  ],
+ "Caddyfile": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cadence": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Flow Cadence",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cairo": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called StarkNet Cairo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Calcpad": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
    "text": "Calcpad",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cedar": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Cedar policy language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ChoiceScript": [
+  {
+   "source": "url:https://www.ifwiki.org/Authoring_system",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Choice Script",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Circom": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called circom language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Clarion": [
@@ -460,6 +684,26 @@
    "under": "Wikipedia Category:Domain-specific programming languages (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Clarity": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Clarity language, Stacks Clarity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Collaborative human interpreter": [
@@ -540,6 +784,46 @@
    "when": "2026-12-06"
   }
  ],
+ "D2": [
+  {
+   "source": "url:https://kroki.io/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called D2 lang, Declarative Diagramming",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://kroki.io/",
+   "text": "D2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DBML": [
+  {
+   "source": "url:https://kroki.io/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Database Markup Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://kroki.io/",
+   "text": "DBML",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DIGITAL Command Language (DCL)": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
@@ -553,6 +837,22 @@
    "under": "Wikipedia Category:Domain-specific programming languages (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DMIS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dimensional Measuring Interface Standard",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DOT": [
+  {
+   "source": "https://kroki.io/",
+   "text": "GraphViz",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DQL (Doctrine Query Language)": [
@@ -625,6 +925,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Dynatrace Query Language": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DQL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "E-LOTOS": [
   {
    "source": "https://en.wikipedia.org/wiki/E-LOTOS",
@@ -665,6 +973,34 @@
    "when": "2026-12-07"
   }
  ],
+ "EQL": [
+  {
+   "source": "url:https://sigmahq.io/docs/digging-deeper/backends.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Event Query Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ESQL": [
+  {
+   "source": "url:https://sigmahq.io/docs/digging-deeper/backends.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ESQL, Elasticsearch Query Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ETamil": [
   {
    "source": "https://en.wikipedia.org/wiki/ETamil",
@@ -694,6 +1030,20 @@
    "under": "Wikipedia Category:Domain-specific programming languages (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Earthfile": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Earthly",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Easytrieve": [
@@ -728,6 +1078,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Erd": [
+  {
+   "source": "https://kroki.io/",
+   "text": "Entity Relationship Diagram Erd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Event Query Language": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EQL, Elastic EQL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FEEL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Friendly Enough Expression Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FML (Fuzzy Markup Language)": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Domain-specific_programming_languages",
@@ -758,12 +1132,54 @@
    "when": "2026-12-06"
   }
  ],
+ "Fe": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Fe language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FetchXML": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dynamics FetchXML",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Filetab": [
   {
    "source": "https://en.wikipedia.org/wiki/Filetab",
    "text": "Decision table-based computer programming language",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Flux": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called InfluxData Flux",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "FreeFem++": [
@@ -946,6 +1362,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Harlowe": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Twine Harlowe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HiveQL": [
   {
    "source": "model memory",
@@ -958,6 +1388,20 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Huff": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Huff language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IDEF1X": [
@@ -984,6 +1428,40 @@
    "when": "2026-12-07"
   }
  ],
+ "InfluxQL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Influx Query Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ink": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.ifwiki.org/Authoring_system",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ink script, inkle ink",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Ixi lang": [
   {
    "source": "https://en.wikipedia.org/wiki/Ixi_lang",
@@ -1006,6 +1484,14 @@
    "text": "JASS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "JQL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Jira Query Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "JSONiq": [
@@ -1045,6 +1531,18 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called just",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "KCL": [
@@ -1053,6 +1551,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Kappa": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Kappa language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Keysight VEE": [
@@ -1093,6 +1599,26 @@
    "text": "Visual programming tool to teach coding",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "LIGO": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LISA": [
@@ -1182,6 +1708,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Lini": [
+  {
+   "source": "https://kroki.io/",
+   "text": "Architecture diagram Lini",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LinkML": [
   {
    "source": "https://en.wikipedia.org/wiki/LinkML",
@@ -1206,6 +1740,28 @@
    "when": "2026-12-07"
   }
  ],
+ "LogQL": [
+  {
+   "source": "url:https://sigmahq.io/docs/digging-deeper/backends.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Loki Query Language, Loki query language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LogsQL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called VictoriaLogs LogsQL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Lola": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
@@ -1226,6 +1782,26 @@
    "under": "Wikipedia Category:Specification languages (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LookML": [
+  {
+   "source": "github:highlightjs/highlight.js SUPPORTED_LANGUAGES.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Looker Modeling Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "M#": [
@@ -1298,6 +1874,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Marlowe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cardano Marlowe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Max/MSP": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
@@ -1313,12 +1897,60 @@
    "when": "2026-12-06"
   }
  ],
+ "MetricsQL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VictoriaMetrics MetricsQL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Michelson": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tezos Michelson",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Molecular Query Language": [
   {
    "source": "https://en.wikipedia.org/wiki/Molecular_Query_Language",
    "text": "Molecular Query Language",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Move": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Move (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Move language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MyHDL": [
@@ -1341,6 +1973,14 @@
    "under": "Wikipedia Category:Specification languages (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NRQL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called New Relic Query Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "NXT-G": [
@@ -1383,12 +2023,72 @@
    "when": "2026-12-07"
   }
  ],
+ "Nextflow": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Nextflow",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Nickel": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Noir": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Aztec Noir, Noir lang",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nomnoml": [
+  {
+   "source": "url:https://kroki.io/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nomnoml syntax",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://kroki.io/",
+   "text": "Nomnoml",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "OPS5": [
@@ -1485,6 +2185,20 @@
    "when": "2026-12-07"
   }
  ],
+ "PDL2": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Robot_software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Comau PDL2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PGF/TikZ": [
   {
    "source": "https://en.wikipedia.org/wiki/PGF/TikZ",
@@ -1548,12 +2262,58 @@
    "when": "2026-12-07"
   }
  ],
+ "Papyrus": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Papyrus (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bethesda Papyrus, Papyrus script, Skyrim Papyrus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Pencil Code": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Domain-specific_programming_languages",
    "text": "Pencil Code",
    "via": "authority-finds.py (domain-specific-language.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Pikchr": [
+  {
+   "source": "url:https://kroki.io/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pikchr language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://kroki.io/",
+   "text": "Pikchr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Pixel Bender": [
@@ -1570,6 +2330,42 @@
    "text": "PlayStation Shader Language",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Polar": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Oso Polar",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Power Fx": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PowerFx",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Power Query M": [
+  {
+   "source": "github:highlightjs/highlight.js SUPPORTED_LANGUAGES.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called M language, Power Query Formula Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Praspel": [
@@ -1601,6 +2397,14 @@
    "under": "Wikipedia Category:Domain-specific programming languages (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PuzzleScript": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Puzzle Script",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Q#": [
@@ -1716,6 +2520,32 @@
    "when": "2026-12-07"
   }
  ],
+ "Ren'Py": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Ren'Py",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ren'Py script, RenPy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Rich Representation Language": [
   {
    "source": "https://en.wikipedia.org/wiki/Rich_Representation_Language",
@@ -1756,6 +2586,36 @@
    "when": "2026-12-07"
   }
  ],
+ "SCUMM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Script Creation Utility for Maniac Mansion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SIMAN": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SIMAN simulation language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SLAM II": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SLAM, Simulation Language for Alternative Modeling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SNOBOL": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
@@ -1769,6 +2629,42 @@
    "under": "pygments/pygments/pygments/lexers (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SOQL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Salesforce Object Query Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SOSL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Salesforce Object Search Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SPL": [
+  {
+   "source": "github:highlightjs/highlight.js SUPPORTED_LANGUAGES.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://sigmahq.io/docs/digging-deeper/backends.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Search Processing Language, Splunk Search Processing Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SQR": [
@@ -1827,6 +2723,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Scilla": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Zilliqa Scilla",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SecPAL": [
   {
    "source": "https://en.wikipedia.org/wiki/SecPAL",
@@ -1835,12 +2745,40 @@
    "when": "2026-12-07"
   }
  ],
+ "Sentinel": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called HashiCorp Sentinel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ShapeJS": [
   {
    "source": "https://en.wikipedia.org/wiki/ShapeJS",
    "text": "Programming language for creating 3D printable products",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Sigma": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Sigma rules",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Simulink": [
@@ -1856,6 +2794,36 @@
    "under": "Wikipedia Category:Domain-specific programming languages (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Snakemake": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Snort rules language": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Snort rules",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Splunk Search Processing Language": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SPL, Splunk SPL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Sterling/Informatics": [
@@ -1894,6 +2862,20 @@
    "text": "Programming language for programmable logic controllers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Strudel": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_audio_programming_languages",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Strudel REPL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Stylus": [
@@ -1940,6 +2922,28 @@
    "text": "Hardware description language",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Suricata rules": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Suricata rule language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sway": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SysML": [
@@ -2051,6 +3055,14 @@
    "when": "2026-12-06"
   }
  ],
+ "TraceQL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tempo Query Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Tritium": [
   {
    "source": "https://en.wikipedia.org/wiki/Tritium_%28programming_language%29",
@@ -2082,6 +3094,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Twee": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Twee notation, Twine Twee",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "UIML": [
   {
    "source": "https://en.wikipedia.org/wiki/UIML",
@@ -2096,6 +3116,14 @@
    "text": "Model-transformation language (software)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "URScript": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Universal Robots Script",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Universal Interface Language": [
@@ -2122,6 +3150,26 @@
    "when": "2026-12-06"
   }
  ],
+ "VAL": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Robot_software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Unimation VAL, V+, Variable Assembly Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "VDM": [
   {
    "source": "model memory",
@@ -2144,6 +3192,34 @@
    "text": "VEE",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vega": [
+  {
+   "source": "https://kroki.io/",
+   "text": "Vega",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Vega-Lite": [
+  {
+   "source": "url:https://kroki.io/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Vega Lite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://kroki.io/",
+   "text": "Vega-Lite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "VisSim": [
@@ -2193,6 +3269,14 @@
    "when": "2026-12-07"
   }
  ],
+ "WaveDrom": [
+  {
+   "source": "https://kroki.io/",
+   "text": "WaveDrom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "WebDNA": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
@@ -2224,6 +3308,26 @@
    "under": "Wikipedia Category:Domain-specific programming languages (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Workflow Description Language": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called WDL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Wright": [
@@ -2281,12 +3385,72 @@
    "when": "2026-12-07"
   }
  ],
+ "YARA-L": [
+  {
+   "source": "url:https://sigmahq.io/docs/digging-deeper/backends.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called YARA-L 2.0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "YAWL": [
   {
    "source": "https://en.wikipedia.org/wiki/YAWL",
    "text": "YAWL",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Yul": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://ethereum.org/en/developers/docs/smart-contracts/languages/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Solidity Yul",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ZIL": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.ifwiki.org/Authoring_system",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Zork Implementation Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ZPL": [
@@ -2303,6 +3467,14 @@
    "text": "Specialized computer programming language",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Zeek scripting language": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Bro script, Zeek script",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "bc": [
@@ -2344,6 +3516,22 @@
    "when": "2026-12-06"
   }
  ],
+ "nwdiag": [
+  {
+   "source": "https://kroki.io/",
+   "text": "NwDiag",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "packetdiag": [
+  {
+   "source": "https://kroki.io/",
+   "text": "PacketDiag",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "psake": [
   {
    "source": "https://dbpedia.org/page/Category:Domain-specific_programming_languages",
@@ -2358,6 +3546,22 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "rackdiag": [
+  {
+   "source": "https://kroki.io/",
+   "text": "RackDiag",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "seqdiag": [
+  {
+   "source": "https://kroki.io/",
+   "text": "SeqDiag",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "vvvv": [

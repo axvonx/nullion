@@ -23,6 +23,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Action Blocks": [
+  {
+   "source": "https://support.google.com/accessibility/android/answer/6006564",
+   "text": "Action Blocks",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ActiveBraille": [
+  {
+   "source": "github:nvaccess/nvda user_docs/en/userGuide.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Handy Tech Active Braille",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Aira": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Aira Explorer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AlterEgo": [
   {
    "source": "https://en.wikipedia.org/wiki/AlterEgo",
@@ -39,6 +69,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Android Accessibility Suite": [
+  {
+   "source": "https://support.google.com/accessibility/android/answer/6006564",
+   "text": "Android Accessibility Suite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Android Magnification": [
   {
    "source": "model memory",
@@ -53,6 +91,14 @@
    "text": "Electronic retinal implant",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Assistive Access": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple Assistive Access",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Audio description": [
@@ -121,6 +167,42 @@
    "when": "2026-12-07"
   }
  ],
+ "Ava": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ava captions",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Avaz": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Speech-generating_device",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Augmentative and alternative communication",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Avaz AAC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Back Tap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iPhone Back Tap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Balabolka": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
@@ -137,12 +219,36 @@
    "when": "2026-12-07"
   }
  ],
+ "BlindSquare": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Blindows": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "Blindows",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Blue2": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Braille 'n Speak": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Braille and Speak, Braille n Speak",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Braillex": [
@@ -177,12 +283,50 @@
    "when": "2026-12-21"
   }
  ],
+ "CapTel": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Captioned Telephone",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Capture Assistant": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "Capture Assistant",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Caster": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Cboard": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cboard AAC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Chameleon 20": [
+  {
+   "source": "github:nvaccess/nvda user_docs/en/userGuide.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called APH Chameleon, Chameleon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ChromeVox": [
@@ -248,6 +392,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Co:Writer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Co Writer, CoWriter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Cognitive orthotics": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
@@ -279,6 +431,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Color correction": [
+  {
+   "source": "https://support.google.com/accessibility/android/answer/6006564",
+   "text": "Color correction",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ColorADD": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
@@ -292,6 +452,22 @@
    "under": "Wikipedia Category:Assistive technology (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CoughDrop": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cough Drop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DRACULA family": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "DRACULA family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Descriptive Video Service": [
@@ -340,6 +516,14 @@
    "text": "Assistive technology for Twitter",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "EasyTutor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "EasyTutor from Dolphin Computer Access",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Enable Reader Professional Speech System": [
@@ -406,12 +590,44 @@
    "when": "2026-12-21"
   }
  ],
+ "Ghotit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ghotit Real Writer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GlassOuse": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Glassouse",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Guided Access": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called iOS Guided Access",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HAL": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "HT Reader": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "HT Reader",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Handy Tech": [
@@ -453,6 +669,20 @@
    "when": "2026-12-21"
   }
  ],
+ "Hover Text": [
+  {
+   "source": "url:https://support.google.com/accessibility/android/answer/6006564",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called macOS Hover Text",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IBM Home Page Reader": [
   {
    "source": "https://en.wikipedia.org/wiki/IBM_Home_Page_Reader",
@@ -492,12 +722,36 @@
    "when": "2026-12-06"
   }
  ],
+ "InnoCaption": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Inno Caption",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IntegraMouse": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IntelliKeys": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "JAWS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "JORDY": [
@@ -564,6 +818,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Live Listen": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Apple Live Listen",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Live Speech": [
   {
    "source": "model memory",
@@ -588,6 +850,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Mantis Q40": [
+  {
+   "source": "github:nvaccess/nvda user_docs/en/userGuide.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called APH Mantis, Mantis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Mercator": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
@@ -604,12 +880,44 @@
    "when": "2026-12-07"
   }
  ],
+ "Metalmouth": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "Metalmouth",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Microsoft Soundscape": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Soundscape",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Microsurf": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "Microsurf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Mobile Speak": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Model T Reader": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "Model T Reader",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Monarch": [
@@ -626,6 +934,14 @@
    "text": "Microsoft Narrator",
    "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "NaturalReader": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Natural Reader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Nuance Talks": [
@@ -667,6 +983,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PROVOX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "PROVOX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Penfriend": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
@@ -681,6 +1005,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Pixel Magnifier": [
+  {
+   "source": "https://support.google.com/accessibility/android/answer/6006564",
+   "text": "Use Pixel's Magnifier",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Pocket Hal": [
@@ -707,6 +1039,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Project Relate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Proloquo2Go": [
   {
    "source": "model memory",
@@ -715,12 +1055,28 @@
    "when": "2026-12-21"
   }
  ],
+ "Proloquo4Text": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Proloquo 4 Text",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Quadstick": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Quha Zono": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Zono",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ReWalk": [
@@ -771,6 +1127,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Real-Time Text (RTT)": [
+  {
+   "source": "https://support.google.com/accessibility/android/answer/6006564",
+   "text": "Real-time text",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Rear Window Captioning System": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
@@ -810,6 +1174,48 @@
    "when": "2026-12-07"
   }
  ],
+ "Select to Speak": [
+  {
+   "source": "url:https://support.google.com/accessibility/android/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://support.google.com/accessibility/android/answer/6006564",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Android Select to Speak",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://support.google.com/accessibility/android/answer/6006564",
+   "text": "Select to Speak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SerialKeys": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Serial Keys",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ShowSounds": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Show Sounds",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Simply Talker": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
@@ -842,6 +1248,22 @@
    "when": "2026-12-21"
   }
  ],
+ "Snap&Read": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Snap and Read",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Soft Vert": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "Soft Vert",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Sound Actions": [
   {
    "source": "model memory",
@@ -858,12 +1280,40 @@
    "when": "2026-12-21"
   }
  ],
+ "Sound Notifications": [
+  {
+   "source": "url:https://support.google.com/accessibility/android/answer/6006564",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Android Sound Notifications",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://support.google.com/accessibility/android/answer/6006564",
+   "text": "Sound Notifications",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Sound Recognition": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "SoundSentry": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Sound Sentry",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Speak Screen": [
@@ -906,6 +1356,14 @@
    "when": "2026-12-21"
   }
  ],
+ "TD Snap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Snap Core First, Tobii Dynavox Snap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TDD": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
@@ -927,6 +1385,14 @@
    "text": "TV Ears",
    "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "TalkBack braille keyboard": [
+  {
+   "source": "https://support.google.com/accessibility/android/answer/6006564",
+   "text": "TalkBack braille keyboard",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "TalkButton": [
@@ -968,12 +1434,36 @@
    "when": "2026-12-21"
   }
  ],
+ "TapTapSee": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tap Tap See",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Tazti": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
    "text": "Tazti",
    "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "TeleTender": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "TeleTender",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "TeleTender.org": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "TeleTender.org",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Telecommunications Relay Service": [
@@ -1036,6 +1526,26 @@
    "when": "2026-12-07"
   }
  ],
+ "Tinytalk": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tiny Talk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "Tinytalk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Tobii PCEye": [
   {
    "source": "model memory",
@@ -1084,6 +1594,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Vehicle Motion Cues": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Motion Cues",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Video relay service": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
@@ -1114,12 +1632,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Virgo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "Virgo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Virtual Magnifying Glass": [
   {
    "source": "https://en.wikipedia.org/wiki/Virtual_Magnifying_Glass",
    "text": "Open source screen magnifying tool",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Vocal-Eyes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Vocal Eyes, VocalEyes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Voice Finger": [
@@ -1168,6 +1702,30 @@
    "text": "WinVision",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WinZoom": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "WinZoom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Window Bridge": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "Window Bridge",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WordQ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WordQ SpeakQ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "WordQ+SpeakQ": [
@@ -1274,6 +1832,14 @@
    "text": "espeakup",
    "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "iZoom": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "text": "iZoom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "on-screen keyboard": [

@@ -1,0 +1,25 @@
+--- opus call, 43s, exit 0, prompt 9804 chars, stdout 7070 chars
+,
+{"name": "KISS", "aliases": ["mkiss", "AX.25 KISS"]},
+{"name": "6PACK", "aliases": ["sixpack", "6pack"]},
+{"name": "BPQ Ethernet", "aliases": ["bpqether", "BPQ", "AX.25 over Ethernet"]}
+], "sources": [
+{"kind": "github", "ref": "torvalds/linux", "path": "drivers/net/hamradio/Kconfig", "why": "ham radio device options"},
+{"kind": "github", "ref": "torvalds/linux", "path": "net/ax25/Kconfig", "why": "AX.25, NET/ROM and ROSE options"}
+]},
+{"kind": "out-of-tree and removed virtual devices", "why": "Every repository source is a current upstream tree, so modules never merged or since deleted do not appear.", "answers": [
+{"name": "venet", "aliases": ["OpenVZ venet", "virtual network device"]},
+{"name": "IMQ", "aliases": ["intermediate queueing device", "imq0"]},
+{"name": "ovpn-dco", "aliases": ["OpenVPN data channel offload", "ovpn-dco-v2"]},
+{"name": "AmneziaWG", "aliases": ["amneziawg", "awg"]},
+{"name": "KLIPS", "aliases": ["ipsec0", "KLIPS ipsec interface"]},
+{"name": "KNI", "aliases": ["DPDK KNI", "Kernel NIC Interface"]},
+{"name": "ethertap", "aliases": ["Ethertap"]},
+{"name": "CIPE", "aliases": ["cipcb", "Crypto IP Encapsulation"]}
+], "sources": [
+{"kind": "url", "ref": "https://wiki.openvz.org/Differences_between_venet_and_veth", "path": "", "why": "OpenVZ device types"},
+{"kind": "github", "ref": "OpenVPN/ovpn-dco", "path": "", "why": "ovpn-dco module"},
+{"kind": "github", "ref": "amnezia-vpn/amneziawg-linux-kernel-module", "path": "", "why": "amneziawg link type"}
+]}
+]}
+stderr: usage: 7112 in, 5316 out

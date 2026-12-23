@@ -1135,6 +1135,13 @@
    "redirect": false,
    "to": null
   },
+  "CIF": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "CIF"
+  },
   "Client server communication": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1216,6 +1223,13 @@
    "redirect": false,
    "to": "DDM"
   },
+  "DW bus architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "EBC": {
    "disambiguation": true,
    "fetched": "2026-12-20",
@@ -1260,6 +1274,13 @@
    "redirect": true,
    "to": "REST"
   },
+  "FCIS": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "FaaS": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1283,12 +1304,26 @@
    "redirect": false,
    "to": null
   },
+  "Integration database": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Kappa": {
    "disambiguation": false,
    "fetched": "2026-12-20",
    "rcats": [],
    "redirect": false,
    "to": "Kappa"
+  },
+  "Kimball bus architecture": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "LCHH": {
    "disambiguation": false,
@@ -1503,6 +1538,13 @@
    "redirect": true,
    "to": "Presentation–abstraction–control"
   },
+  "Passive replication": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Peer": {
    "disambiguation": true,
    "fetched": "2026-12-20",
@@ -1635,6 +1677,17 @@
    "redirect": true,
    "to": "Publish–subscribe pattern"
   },
+  "RAG": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Rag"
+  },
   "REST API": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1687,6 +1740,13 @@
    "redirect": true,
    "to": "REST"
   },
+  "Reactive systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Reactor design pattern": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1736,6 +1796,13 @@
    "redirect": false,
    "to": "SBA"
   },
+  "SMR": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SMR"
+  },
   "SOA Lifecycle": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1749,6 +1816,16 @@
    "rcats": [],
    "redirect": true,
    "to": "Service-oriented architecture"
+  },
+  "SPA": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Spa (disambiguation)"
   },
   "Server-client architecture": {
    "disambiguation": false,
@@ -1905,6 +1982,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Entity component system"
+  },
+  "View Interactor Presenter Entity Router": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "XForms REST XML": {
    "disambiguation": false,

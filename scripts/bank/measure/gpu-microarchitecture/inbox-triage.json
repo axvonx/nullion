@@ -1,4 +1,13 @@
 {
+ "AGX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Apple's GPU architecture name in driver sources."
+  }
+ ],
  "AMD Horus": [
   {
    "first_why": "AMD Horus is a real GPU design for Xbox 360 era or later; unclear",
@@ -31,6 +40,69 @@
    "why": "Rage Pro is a chip generation within the ATI Rage family"
   }
  ],
+ "Albiorix": [
+  {
+   "first_why": "Imagination architecture codename, but I'm not certain of the mapping.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Imagination's IMG A-Series GPU architecture codename."
+  }
+ ],
+ "Apple silicon": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Apple's SoC platform, not a GPU architecture."
+  }
+ ],
+ "Apple6": [
+  {
+   "first_why": "Metal GPU family label, not clearly an architecture name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Metal feature-set Apple GPU family name, explicitly in scope."
+  }
+ ],
+ "Apple9": [
+  {
+   "first_why": "Metal GPU family label, not clearly an architecture name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Metal feature-set Apple GPU family name, explicitly in scope."
+  }
+ ],
+ "Blackhole": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Tenstorrent Blackhole accelerator architecture."
+  }
+ ],
+ "Chunxiao": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Moore Threads second-generation GPU architecture."
+  }
+ ],
  "Fahrenheit": [
   {
    "outcome": "left: the precision guard flagged it (Fahrenheit was a Microsoft/SGI graphics API project (Fahrenheit Scene Graph), not a GPU microarchitecture; the Wikipedia hit is a namesake. Not a GPU architecture.)",
@@ -38,6 +110,22 @@
    "verdict": "accept",
    "when": "2026-12-22 05:09 UTC",
    "why": "Fahrenheit was a 3D graphics API project by Microsoft/SGI, not a GPU architecture."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Microsoft/SGI graphics API project, not hardware."
+  }
+ ],
+ "FlexGrip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Research GPU microarchitecture model of G80 (FlexGrip)."
   }
  ],
  "GCN 2": [
@@ -66,6 +154,36 @@
    "why": "GCN 4 is a named GCN generation (Polaris)."
   }
  ],
+ "GLINT": [
+  {
+   "first_why": "3Dlabs chip family; may count as architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "3Dlabs GPU family, a legacy vendor design line."
+  }
+ ],
+ "GeForce 2": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Product series, not an architecture."
+  }
+ ],
+ "GeForce 20": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Product series; architecture is Turing."
+  }
+ ],
  "GeForce 256": [
   {
    "first_why": "GeForce 256 is a product/chip; scope lists GeForce 256-era names, ambiguous.",
@@ -76,6 +194,15 @@
    "verdict": "reject",
    "when": "2026-12-22 05:09 UTC",
    "why": "Product/chip (NV10); its architecture is named Celsius."
+  }
+ ],
+ "GeForce 8": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Product series; architecture is Tesla."
   }
  ],
  "Gen 12.1": [
@@ -136,6 +263,36 @@
    "verdict": "accept",
    "when": "2026-12-22 04:43 UTC",
    "why": "Gen9.5 is a named Intel graphics architecture revision (Kaby Lake)."
+  }
+ ],
+ "GigaPixel": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Company name, not an architecture."
+  }
+ ],
+ "Glaze3D": [
+  {
+   "first_why": "Unreleased 3dfx design; unclear if it counts as a named architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Named Bitboys GPU design, unreleased but real."
+  }
+ ],
+ "Huagang": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Moore Threads fifth-generation GPU architecture."
   }
  ],
  "IMG A-Series": [
@@ -240,6 +397,22 @@
    "verdict": "accept",
    "when": "2026-12-22 05:09 UTC",
    "why": "ATI handheld GPU family, the predecessor line of Adreno"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "ATI handheld multimedia product brand, not a GPU architecture."
+  }
+ ],
+ "Instinct": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "AMD Instinct is a product line, not an architecture."
   }
  ],
  "Intel GMA Gen3": [
@@ -331,6 +504,48 @@
    "why": "MIAOW is an open-source GPU based on AMD GCN ISA, a research design."
   }
  ],
+ "MUSA": [
+  {
+   "first_why": "Moore Threads' unified system architecture; mostly a software platform.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Moore Threads compute platform, CUDA-like; its architectures have other names."
+  }
+ ],
+ "Maleoon": [
+  {
+   "first_why": "Huawei GPU family; unclear if architecture or product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Huawei mobile GPU family, analogous to Mali or Adreno."
+  }
+ ],
+ "Matrox Mystique": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Matrox Mystique is a product (SKU), not an architecture."
+  }
+ ],
+ "MediaQ": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "MediaQ is a company, not an architecture."
+  }
+ ],
  "NV2": [
   {
    "first_why": "NV2 was a cancelled NVIDIA chip; real codename but not clearly an architecture",
@@ -361,6 +576,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:09 UTC",
    "why": "NVIDIA's NV1-successor design generation, cancelled but named"
+  },
+  {
+   "first_why": "Nvidia's NV-numbered chip generation, but the NV2 was never released.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Nvidia's early NV-numbered design generation; unreleased but real."
   }
  ],
  "NV2A": [
@@ -427,6 +652,18 @@
    "why": "Navi 4x family is the RDNA 4 generation"
   }
  ],
+ "Nvidia NV1": [
+  {
+   "first_why": "NV1 is an early NVIDIA chip; architecture or single chip is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Nvidia's first GPU design generation."
+  }
+ ],
  "Nyuzi": [
   {
    "outcome": "accepted",
@@ -445,6 +682,36 @@
    "why": "PICA200 is the Nintendo 3DS GPU design, a named console GPU"
   }
  ],
+ "Permedia": [
+  {
+   "first_why": "3Dlabs chip line; generation versus product unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "3Dlabs GPU family, a legacy vendor design line."
+  }
+ ],
+ "Photon": [
+  {
+   "outcome": "left: the precision guard flagged it (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Imagination Photon GPU architecture."
+  }
+ ],
+ "Pinghu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Moore Threads fourth-generation GPU architecture."
+  }
+ ],
  "Pixel-Planes": [
   {
    "outcome": "accepted",
@@ -452,6 +719,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:09 UTC",
    "why": "Pixel-Planes is a UNC research graphics architecture series."
+  }
+ ],
+ "PixelFlow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "UNC research graphics architecture."
   }
  ],
  "Polaris (Arctic Islands)": [
@@ -475,6 +751,25 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:09 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 02:07 UTC",
+   "why": ""
+  }
+ ],
+ "PowerVR CLX2": [
+  {
+   "first_why": "Specific chip (Series2); family naming unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Dreamcast GPU (Holly), a console design like Xenos."
   }
  ],
  "PowerVR Furian": [
@@ -486,6 +781,15 @@
    "why": "Furian is a PowerVR architecture."
   }
  ],
+ "PowerVR MBX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "PowerVR MBX is a named architecture generation."
+  }
+ ],
  "PowerVR Series 2": [
   {
    "outcome": "accepted",
@@ -493,6 +797,27 @@
    "verdict": "accept",
    "when": "2026-12-22 04:43 UTC",
    "why": "PowerVR Series 2 is a named PowerVR generation."
+  }
+ ],
+ "Quyuan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Moore Threads third-generation GPU architecture."
+  }
+ ],
+ "Radeon": [
+  {
+   "first_why": "Radeon is a brand; scope lists generations R100–R500, not the bare brand.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Bare brand name; generations are R100 to R500."
   }
  ],
  "Reality Coprocessor": [
@@ -525,6 +850,37 @@
    "verdict": "accept",
    "when": "2026-12-22 05:09 UTC",
    "why": "N64's named GPU design, a legacy console GPU like Xenos or RSX"
+  },
+  {
+   "first_why": "Named N64 graphics chip; more a chip than an architecture family.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "N64 console GPU design, in scope like Xenos and Latte."
+  }
+ ],
+ "Rendition": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Rendition is a company, not an architecture."
+  }
+ ],
+ "Rendition Vérité V1000": [
+  {
+   "first_why": "Rendition's first chip and architecture; it may count as a single chip.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Rendition's first Vérité architecture generation; a legacy vendor design."
   }
  ],
  "Riva TNT2": [
@@ -557,6 +913,118 @@
    "verdict": "accept",
    "when": "2026-12-22 05:09 UTC",
    "why": "NV5-generation NVIDIA design family, a legacy vendor generation name"
+  },
+  {
+   "first_why": "Product/chip name; architecture is Riva TNT family.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "NV5 generation name, comparable to legacy Voodoo2 generation names."
+  }
+ ],
+ "S3": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "S3 is a company, not an architecture."
+  }
+ ],
+ "S3 Chrome": [
+  {
+   "first_why": "S3 Chrome is a product line with its own architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "S3 Graphics GPU family, a legacy vendor design line."
+  }
+ ],
+ "Simty": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Research GPU microarchitecture (Simty)."
+  }
+ ],
+ "Spectre 1000": [
+  {
+   "first_why": "Unreleased 3dfx design; not clearly a named architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Planned 3dfx board product on Rampage, not an architecture."
+  }
+ ],
+ "Spectre 2000": [
+  {
+   "first_why": "Unreleased 3dfx design; not clearly a named architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Planned 3dfx board product on Rampage, not an architecture."
+  }
+ ],
+ "Spectre 3000": [
+  {
+   "first_why": "Unreleased 3dfx design; not clearly a named architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Planned 3dfx board product on Rampage, not an architecture."
+  }
+ ],
+ "Stexar": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Stexar is a company, not an architecture."
+  }
+ ],
+ "Sudi": [
+  {
+   "outcome": "left: the precision guard flagged it (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Moore Threads first-generation GPU architecture."
+  }
+ ],
+ "Trident": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Trident is a company, not an architecture."
+  }
+ ],
+ "TrueGPU": [
+  {
+   "outcome": "left: the precision guard flagged it (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Lisuan's GPU architecture name."
   }
  ],
  "Utgard": [
@@ -568,6 +1036,48 @@
    "why": "Utgard is a named Mali GPU architecture."
   }
  ],
+ "VSA-100": [
+  {
+   "first_why": "Specific 3dfx chip; Voodoo-family membership unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "3dfx architecture underlying Voodoo4 and Voodoo5."
+  }
+ ],
+ "Velocity 100": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Velocity 100 is a product (card), not an architecture."
+  }
+ ],
+ "Velocity 200": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Velocity 200 is a product (card), not an architecture."
+  }
+ ],
+ "Ventus": [
+  {
+   "first_why": "Ventus GPGPU is obscure; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Open-source RISC-V GPGPU research design from Tsinghua."
+  }
+ ],
  "Vera Rubin": [
   {
    "outcome": "rejected",
@@ -575,6 +1085,142 @@
    "verdict": "reject",
    "when": "2026-12-18 01:55 UTC",
    "why": "Vera Rubin is a person; the architecture is Rubin"
+  }
+ ],
+ "VideoCore VI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Broadcom VideoCore VI GPU generation."
+  }
+ ],
+ "Vivante": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Company name, not an architecture."
+  }
+ ],
+ "Vivante GC": [
+  {
+   "first_why": "Vivante GC is a GPU core family; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Vivante GPU core family name, like Adreno."
+  }
+ ],
+ "Voodoo 4": [
+  {
+   "first_why": "Voodoo generation; unclear whether it is a separate answer or an alias of Voodoo.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VSA-100",
+   "outcome": "left: alias of 'VSA-100', which is no tiered answer",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Card line built on the VSA-100 architecture."
+  }
+ ],
+ "Voodoo 5": [
+  {
+   "first_why": "Voodoo generation; unclear whether it is a separate answer or an alias of Voodoo.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VSA-100",
+   "outcome": "left: alias of 'VSA-100', which is no tiered answer",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Card line built on the VSA-100 architecture."
+  }
+ ],
+ "Voodoo Banshee": [
+  {
+   "first_why": "Voodoo generation; unclear whether it is a separate answer or an alias of Voodoo.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Distinct 3dfx chip generation with an integrated 2D core."
+  }
+ ],
+ "Voodoo Graphics": [
+  {
+   "first_why": "Original Voodoo generation; may be the same answer as Voodoo.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Voodoo",
+   "outcome": "aliased to Voodoo",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Original 3dfx Voodoo generation (SST-1); same answer as Voodoo."
+  }
+ ],
+ "Voodoo Rush": [
+  {
+   "first_why": "Voodoo variant; unclear whether it is separate or an alias of Voodoo.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Voodoo",
+   "outcome": "aliased to Voodoo",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "alias",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Voodoo Graphics core with an added 2D chip; not a new generation."
+  }
+ ],
+ "Voodoo2": [
+  {
+   "first_why": "Product generation of Voodoo; scope lists Voodoo.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "3dfx SST-2 chip generation."
+  }
+ ],
+ "Voodoo3": [
+  {
+   "first_why": "Voodoo generation; unclear whether it is a separate answer or an alias of Voodoo.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Distinct 3dfx generation (Avenger core), Voodoo3 is the family name."
+  }
+ ],
+ "Vortex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Open-source RISC-V GPGPU research architecture."
+  }
+ ],
+ "Vérité": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (16 more, 5 more flagged); flagged (stayed in the Inbox): TrueGPU (Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.); Rendition Vérité V1000 (V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.); Photon (Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.); VSA-100 (VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.); Voodoo3 (Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.); Apple9 (This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.); Voodoo Banshee (Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.); Sudi (Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.); Voodoo2 (Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.); Ventus (Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-23 02:07 UTC",
+   "why": "Rendition Vérité architecture family."
   }
  ],
  "Xe-HP": [

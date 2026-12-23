@@ -1,10 +1,54 @@
 {
+ "ABCAST": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Isis ABCAST",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Accord": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cassandra Accord",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Alpenglow": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Solana Alpenglow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Atlas": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "github:vitorenesduarte/fantoch README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BABE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Blind Assignment for Blockchain Extension",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "BEAT0": [
@@ -97,12 +141,42 @@
    "when": "2026-12-21"
   }
  ],
+ "Bracha's randomized consensus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Bracha consensus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ByzCoin": [
   {
    "source": "https://arxiv.org/html/2407.19863v3",
    "text": "Kogias et al",
    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "CRaft": [
+  {
+   "source": "github:heidihoward/distributed-consensus-reading-list README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Coded Raft",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cachin-Kursawe-Shoup": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CKS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Canetti-Rabin": [
@@ -128,6 +202,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Clique": [
+  {
+   "source": "url:https://besu.hyperledger.org/private-networks/concepts/poa",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Clique PoA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Clock-RSM": [
   {
    "source": "model memory",
@@ -142,6 +230,28 @@
    "under": "calibration probe (claude-haiku-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Damysus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Dumbo-NG": [
+  {
+   "source": "github:fascy/Dumbo_NG README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dumbo NG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "EIG": [
@@ -167,6 +277,34 @@
    "when": "2026-12-21"
   }
  ],
+ "FaB Paxos": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FaB, Fast Byzantine Paxos",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Fast-HotStuff": [
+  {
+   "source": "github:gitferry/bamboo README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:relab/hotstuff README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Fast HotStuff",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Feldman-Micali": [
   {
    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
@@ -187,6 +325,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "FruitChains": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FruitChain",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GBCAST": [
@@ -211,6 +357,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "GRANDPA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GHOST-based Recursive Ancestor Deriving Prefix Agreement",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Garay-Moses": [
@@ -240,6 +394,28 @@
    "text": "Kotla and Dahlin",
    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "HotStuff-2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HotStuff 2, HotStuff2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HovercRaft": [
+  {
+   "source": "github:heidihoward/distributed-consensus-reading-list README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hurfin-Raynal": [
@@ -274,12 +450,36 @@
    "when": "2026-12-21"
   }
  ],
+ "Mahi-Mahi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MinBFT": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MonadBFT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Monad BFT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mostefaoui-Moumen-Raynal": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MMR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mostefaoui-Raynal": [
@@ -306,6 +506,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Narwhal and Tusk": [
+  {
+   "source": "https://decentralizedthoughts.github.io/2022-06-28-DAG-meets-BFT/",
+   "text": "Narwhal&Tusk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Oral Messages": [
   {
    "source": "https://arxiv.org/html/2204.03181v3",
@@ -322,12 +530,36 @@
    "when": "2026-12-21"
   }
  ],
+ "PaLa": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Paxos": [
   {
    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
    "text": "Basic Paxos",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Prime": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Prism": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Q/U": [
@@ -368,12 +600,28 @@
    "when": "2026-12-21"
   }
  ],
+ "Rabin's randomized Byzantine agreement": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rabin, Rabin's randomized Byzantine generals",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Rabin's randomized consensus": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Raft": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kafka Raft",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Ring Paxos": [
@@ -384,6 +632,14 @@
    "when": "2026-12-21"
   }
  ],
+ "S-Paxos": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SPECTRE": [
   {
    "source": "model memory",
@@ -392,12 +648,66 @@
    "when": "2026-12-21"
   }
  ],
+ "Sailfish": [
+  {
+   "source": "url:https://decentralizedthoughts.github.io/2022-06-28-DAG-meets-BFT/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://decentralizedthoughts.github.io/2022-06-28-DAG-meets-BFT/",
+   "text": "Sailfish",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SecureRing": [
   {
    "source": "https://arxiv.org/html/2407.19863v3",
    "text": "Kihlstrom et al",
    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Shoal": [
+  {
+   "source": "url:https://decentralizedthoughts.github.io/2022-06-28-DAG-meets-BFT/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Shoal++",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Shoal++": [
+  {
+   "source": "url:https://decentralizedthoughts.github.io/2022-06-28-DAG-meets-BFT/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Shoal plus plus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://decentralizedthoughts.github.io/2022-06-28-DAG-meets-BFT/",
+   "text": "Shoal++",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Snow White": [
@@ -414,6 +724,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Speeding Dumbo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sDumbo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Stoppable Paxos": [
@@ -440,12 +758,28 @@
    "when": "2026-12-21"
   }
  ],
+ "Totem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Totem single-ring protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TowerBFT": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Trans/Total": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Total protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Turpin-Coan": [
@@ -460,6 +794,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "VABA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Validated Asynchronous Byzantine Agreement",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "WPaxos": [

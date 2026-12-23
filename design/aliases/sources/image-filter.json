@@ -55,6 +55,43 @@
    "title": "Atkinson dithering",
    "wikidata": []
   },
+  "Band-stop filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "lead": "In signal processing, a <b>band-stop filter</b> or <b>band-rejection filter</b> is a filter that passes most frequencies unaltered, but attenuates those in a specific range to very low levels.  It is the inverse of a <i>band-pass filter</i>.  A <b>notch filter</b> is a band-stop filter with a narrow stopband (high Q factor).",
+   "missing": false,
+   "qid": "Q386022",
+   "redirects": {
+    "Anti-hum": [],
+    "Band reject": [],
+    "Band stop filter": [],
+    "Band-cut filter": [],
+    "Band-reject": [],
+    "Band-reject filter": [],
+    "Band-rejection": [],
+    "Band-rejection filter": [],
+    "Band-stop": [],
+    "Bandcut filter": [],
+    "Bandreject": [],
+    "Bandreject filter": [],
+    "Bandrejection": [],
+    "Bandrejection filter": [],
+    "Bandstop": [],
+    "Bandstop filter": [
+     "Redirects from modifications"
+    ],
+    "FM filter": [],
+    "Notch filter": [],
+    "Notch filtering": [],
+    "T-notch filter": [],
+    "Wave trap": []
+   },
+   "title": "Band-stop filter",
+   "wikidata": [
+    "BSF",
+    "notch filter"
+   ]
+  },
   "Bicubic interpolation": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -957,6 +994,13 @@
    "redirect": true,
    "to": "Anisotropic diffusion"
   },
+  "Anti-hum": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Band-stop filter"
+  },
   "Atkinson dither": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -985,12 +1029,54 @@
    "redirect": true,
    "to": "Gaussian blur"
   },
+  "BSF": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "BSF"
+  },
   "Back project": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Histogram equalization"
+  },
+  "Band reject": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Band-stop filter"
+  },
+  "Band-reject filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Band-stop filter"
+  },
+  "Band-rejection": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Band-stop filter"
+  },
+  "Band-stop": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Band-stop filter"
+  },
+  "Bandcut filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Band-stop filter"
   },
   "Bass blocker": {
    "disambiguation": false,
@@ -1087,6 +1173,13 @@
    "redirect": true,
    "to": "Butterworth filter"
   },
+  "CAS": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "CAS"
+  },
   "CRT gamma": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1165,6 +1258,27 @@
    "rcats": [],
    "redirect": true,
    "to": "Low-pass filter"
+  },
+  "FM filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Band-stop filter"
+  },
+  "FSR 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Farid-Simoncelli": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Farid-Simoncelli filter": {
    "disambiguation": false,
@@ -1253,6 +1367,13 @@
    "redirect": false,
    "to": "HPF"
   },
+  "Hanning": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Hanning"
+  },
   "Hi pass filter": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1273,6 +1394,15 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "ISEF": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from initialisms"
+   ],
+   "redirect": true,
+   "to": "International Science and Engineering Fair"
   },
   "Image gamma": {
    "disambiguation": false,
@@ -1407,6 +1537,13 @@
    "redirect": true,
    "to": "Motion blur"
   },
+  "NVIDIA Image Scaling": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Nearest neighbor interpolator": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1422,6 +1559,13 @@
    ],
    "redirect": true,
    "to": "Nearest-neighbor interpolation"
+  },
+  "Notch filtering": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Band-stop filter"
   },
   "Numerical smoothing": {
    "disambiguation": false,
@@ -1481,6 +1625,13 @@
    "redirect": false,
    "to": null
   },
+  "SNN": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SNN"
+  },
   "Savitsky-Golay": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1536,6 +1687,13 @@
    "redirect": false,
    "to": "Solarize"
   },
+  "T-notch filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Band-stop filter"
+  },
   "TV denoising": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1563,6 +1721,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Gamma correction"
+  },
+  "Wave trap": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Band-stop filter"
   },
   "Wiener filtering": {
    "disambiguation": false,
@@ -1592,6 +1757,13 @@
    "redirect": false,
    "to": null
   },
+  "band-rejection filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Band-stop filter"
+  },
   "bass-cut filter": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1616,6 +1788,13 @@
    "redirect": false,
    "to": "Closing"
   },
+  "extended difference of Gaussians": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "high-cut filter": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1637,6 +1816,22 @@
    "redirect": false,
    "to": null
   },
+  "morphological anti-aliasing": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from alternative hyphenations"
+   ],
+   "redirect": true,
+   "to": "Morphological antialiasing"
+  },
+  "new edge-directed interpolation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "point sampling": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1652,6 +1847,20 @@
    ],
    "redirect": true,
    "to": "Nearest-neighbor interpolation"
+  },
+  "subpixel morphological anti-aliasing": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "symmetric nearest neighbor": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "treble-cut filter": {
    "disambiguation": false,

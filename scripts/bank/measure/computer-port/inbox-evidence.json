@@ -1,4 +1,60 @@
 {
+ "+12 V Power Connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "+12 V Power Connector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "1 MHz bus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 1MHz bus, BBC Micro 1 MHz bus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "12V-2x6": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/12VHPWR",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/ATX",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 12V2x6",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "12V-2x6",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "12VHPWR connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "12VHPWR / 12V-2x6 connector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "13W3": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_video_connectors",
@@ -21,6 +77,22 @@
    "text": "1/8\" tip-ring-sleeve mini jack",
    "via": "authority-finds.py (computer-port.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "4-pin PWM fan connector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 4-pin fan, CPU fan header, PWM fan header",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "6-pin / 8-pin PCIe power connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ATX",
+   "text": "6- or 8-pin PCIe power connector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "6.35 mm jack": [
@@ -55,6 +127,70 @@
    "when": "2026-12-06"
   }
  ],
+ "8-pin EPS12V connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "Processor Power Connector / 8-pin EPS12V connector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ARM 20-pin JTAG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 20-pin JTAG, JTAG connector, JTAG header",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AT power connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "AT power connector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ATX auxiliary power connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "ATX Aux Power",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ATX main power connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "ATX Main Power Connector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ATX12V": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "ATX12V",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ATX12V / EPS12V power connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "ATX12V power connector / 4-pin EPS12V connector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ATX12V 4-pin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 4-pin CPU power, P4 connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "AUI": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
@@ -71,12 +207,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Amiga video port": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amiga 23-pin video, Amiga RGB port, DB-23 video",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Amphenol 50-pin": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Analog audio jack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "Analog audio jack",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Anderson Powerpole": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Powerpole",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Apple AAUI": [
@@ -87,12 +247,76 @@
    "when": "2026-12-06"
   }
  ],
+ "Apple II game I/O connector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple II game port, Apple II paddle port",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari SIO": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Commodore_bus",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Atari SIO",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Atari Serial Input/Output port, Atari serial I/O, SIO port",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Atari ST ACSI port": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ACSI, Atari DMA port, DB-19 ACSI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BBC Micro Tube": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/BBC_Micro",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Acorn Tube, Tube interface",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "BNC connector": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
    "text": "Twin BNC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BS 6312": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Registered_jack",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 431A, BT plug, BT socket, British telephone plug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Belling-Lee": [
@@ -109,12 +333,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Berg floppy connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ATX",
+   "text": "Berg floppy connector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Centronics": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
    "text": "Centronics port",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cisco Smart Serial": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 26-pin Smart Serial, Smart Serial",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CoaXPress": [
@@ -131,6 +371,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Cortex Debug connector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 10-pin Cortex Debug, SWD connector, SWD header",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "D-Sub": [
@@ -181,6 +429,22 @@
    "text": "DB-19",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DB-23": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Amiga 23-pin, Amiga video port",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DB-60": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cisco 60-pin serial, Cisco DB-60, LFH-60",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DC-37": [
@@ -235,6 +499,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Datasette port": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called C64 cassette port, Commodore cassette port",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Digital Control Bus": [
   {
    "source": "https://en.wikipedia.org/wiki/Digital_Control_Bus",
@@ -275,6 +547,64 @@
    "when": "2026-12-07"
   }
  ],
+ "Dreamcast controller port": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Maple Bus port, Maple port",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "E2000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called E-2000, LSH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EPS12V": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/ATX",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 8-pin CPU power, CPU 8-pin, EPS 8-pin, EPS connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ATX",
+   "text": "EPS12V",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ESCON connector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ESCON",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Econet port": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Acorn Econet, Econet socket",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Enhanced mini-USB": [
   {
    "source": "https://en.wikipedia.org/wiki/Enhanced_mini-USB",
@@ -312,12 +642,42 @@
    "when": "2026-12-07"
   }
  ],
+ "FDDI MIC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FDDI connector, MIC connector, Media Interface Connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FFC connector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FPC connector, flat flex connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FME": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
    "text": "FME",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FastPort": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Pop-Port",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fast Port, Sony Ericsson FastPort",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Feature connector": [
@@ -328,12 +688,40 @@
    "when": "2026-12-07"
   }
  ],
+ "FireWire 800": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "FireWire 800",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Floppy drive connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "Floppy Drive Connector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GBIC": [
   {
    "source": "https://en.wikipedia.org/wiki/Gigabit_interface_converter",
    "text": "Standard for transceivers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Small_Form-factor_Pluggable",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gigabit Interface Converter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GG45": [
@@ -378,6 +766,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Game Link port": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Game Boy link port, Game Boy serial port, Game Link Cable connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GameCube controller port": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GCN controller port, GameCube controller connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Gigabit Video Interface": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_video_connectors",
@@ -400,6 +804,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Grove connector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Grove connector, Seeed Grove",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HDI-45": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_video_connectors",
@@ -408,12 +820,28 @@
    "when": "2026-12-06"
   }
  ],
+ "HP-HIL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called HIL, Human Interface Loop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HSSI": [
   {
    "source": "https://en.wikipedia.org/wiki/High-Speed_Serial_Interface",
    "text": "High-Speed Serial Interface",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "HTC ExtUSB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ExtUSB, HTC 11-pin mini-USB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hex-Bus": [
@@ -432,6 +860,14 @@
    "when": "2026-12-06"
   }
  ],
+ "IBM data connector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IBM hermaphroditic connector, IDC/UDC, Token Ring connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "IDC": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
@@ -445,6 +881,36 @@
    "under": "Wikipedia Category:Electrical connectors (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IDC connector": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/JST_connector",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IDC header, insulation-displacement connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEC 62700": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "IEC 62700",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEC C5": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Mickey Mouse connector, cloverleaf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "IEC C7": [
@@ -461,6 +927,34 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "JST PH": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/JST_connector",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called JST-PH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "JST XH": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/JST_connector",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called JST-XH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Keystone module": [
@@ -493,6 +987,30 @@
    "when": "2026-12-06"
   }
  ],
+ "LFH-60": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called LFH60, Molex LFH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "M34": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called M/34, V.35 connector, Winchester 34-pin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MCIO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mini Cool Edge IO, SFF-TA-1016",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "MMCX": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
@@ -507,6 +1025,48 @@
    "text": "Serial port connector type",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MPO": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Optical_fiber_connector",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MPO connector, MPO/MTP, MTP, Multi-fiber Push On",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MT-RJ": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Optical_fiber_connector",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MTRJ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MU connector": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Optical_fiber_connector",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MU connector, Miniature Unit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Mini-UHF": [
@@ -529,6 +1089,22 @@
    "text": "Minijack",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Molex Mini-Fit Jr": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ATX",
+   "text": "Molex Mini-fit Jr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Molex connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "Peripheral Power Connector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Motorola connector": [
@@ -555,6 +1131,52 @@
    "when": "2026-12-06"
   }
  ],
+ "NES controller port": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NES 7-pin, NES controller connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nintendo 64 controller port": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called N64 controller connector, N64 controller port",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nintendo AV Multi Out": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Multi Out, Nintendo Multi-Out, SNES multi-out",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OCuLink": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Optical Copper Link, SFF-8611",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OSFP": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Small_Form-factor_Pluggable",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Octal Small Form-factor Pluggable",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "OpenLDI": [
   {
    "source": "https://en.wikipedia.org/wiki/OpenLDI",
@@ -575,6 +1197,50 @@
    "text": "P&D",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "P4 connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "P4 connector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "P8/P9": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AT power connector, P8 and P9",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PCIe 8-pin power connector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 6+2 pin, 8-pin PCIe, PCI Express 8-pin, PCIe power connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PDMI": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Dock_connector",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:PDMI",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Portable Digital Media Interface",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Palm Multi-Connector": [
@@ -601,12 +1267,62 @@
    "when": "2026-12-07"
   }
  ],
+ "PlayStation AV Multi Out": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PS2 AV Multi Out, Sony AV Multi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PlayStation controller port": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PS1 controller port, PS2 controller port, PSX controller port",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "PoweredUSB": [
   {
    "source": "https://en.wikipedia.org/wiki/PoweredUSB",
    "text": "Proprietary extension to the USB standard",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "QSFP": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Serial_Attached_SCSI",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Small_Form-factor_Pluggable",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called QSFP+, QSFP-DD, QSFP28, Quad SFP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Qwiic": [
+  {
+   "source": "url:https://learn.sparkfun.com/tutorials/connector-basics/all",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Qwiic connector, SparkFun Qwiic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "RJ-11": [
@@ -617,12 +1333,48 @@
    "when": "2026-12-07"
   }
  ],
+ "RJ-21": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 50-pin telco, RJ21X, Telco connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RP-TNC": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
    "text": "RP-TNC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SATA power connector": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/ATX",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 15-pin SATA power, SATA power",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SCA-80": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SCA, Single Connector Attachment",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SCSI": [
@@ -643,6 +1395,62 @@
    "text": "SCSI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SFF-8088": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Serial_Attached_SCSI",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called external Mini-SAS, external mini-SAS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SFF-8643": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Serial_Attached_SCSI",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mini-SAS HD, internal mini-SAS HD, mini-SAS HD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SFF-8644": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called external Mini-SAS HD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SFP": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Serial_Attached_SCSI",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Small_Form-factor_Pluggable",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SFP+, SFP28, Small Form-factor Pluggable, mini-GBIC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SMA": [
@@ -669,12 +1477,50 @@
    "when": "2026-12-06"
   }
  ],
+ "SNES controller port": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SNES 7-pin, Super Nintendo controller port",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "STEMMA QT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Adafruit STEMMA QT, STEMMA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Serial ATA power connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ATX",
+   "text": "Serial ATA power cable",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Shugart floppy connector": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "SlimSAS": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Serial_Attached_SCSI",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SFF-8654, Slim SAS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Small Form-factor Pluggable (SFP)": [
@@ -685,12 +1531,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Smart Connector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Apple Smart Connector, iPad Smart Connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Sony Ericsson Fast Port": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Fast Port",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SpaceWire": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
    "text": "SpaceWire networks",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sun DIN-8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Sun keyboard connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SuperMHL": [
@@ -813,6 +1683,14 @@
    "text": "Bidirectional graphics port standard",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Wii Nunchuk connector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nunchuk port, Wii Remote expansion port",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "X2 transceiver": [

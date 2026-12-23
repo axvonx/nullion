@@ -1,4 +1,44 @@
 {
+ "ACORN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ACORN-1, ACORN-gamma",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AiSAQ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KIOXIA AiSAQ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Anchor Graph Hashing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AGH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BANG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "BBAnn": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Best-Bin-First": [
   {
    "source": "https://en.wikipedia.org/wiki/Nearest_neighbor_search",
@@ -7,12 +47,74 @@
    "when": "2026-12-06"
   }
  ],
+ "C2LSH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Collision Counting LSH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CAPS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CXL-ANNS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CXL-ANN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cartesian k-means": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ck-means",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DB-LSH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DBLSH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "DPG": [
+  {
+   "source": "github:Lsyhprum/WEAVESS README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Diversified Proximity Graph, diversified proximity graph",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Dolphinn": [
   {
    "source": "https://github.com/erikbern/ann-benchmarks",
    "text": "DolphinnPy",
    "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "ELPIS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "EMVB": [
@@ -45,6 +147,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Entropy-based LSH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Entropy LSH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "FAISS IVF": [
   {
    "source": "https://ann-benchmarks.com/",
@@ -53,12 +163,36 @@
    "when": "2026-12-06"
   }
  ],
+ "FLANN": [
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  }
+ ],
  "Filtered-DiskANN": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "FilteredVamana": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Filtered Vamana",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "GANNS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GNAT": [
@@ -76,12 +210,42 @@
    "when": "2026-12-06"
   }
  ],
+ "HCNNG": [
+  {
+   "source": "github:Lsyhprum/WEAVESS README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Hierarchical Clustering-based Nearest Neighbor Graph",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HM-ANN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HMANN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HNSW": [
   {
    "source": "https://ann-benchmarks.com/",
    "text": "luceneknn",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HQANN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Hora": [
@@ -139,6 +303,14 @@
    "when": "2026-12-06"
   }
  ],
+ "K-means Hashing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KMH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Knowhere": [
   {
    "source": "https://github.com/erikbern/ann-benchmarks",
@@ -154,12 +326,28 @@
    "when": "2026-12-06"
   }
  ],
+ "LM-DiskANN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Low Memory DiskANN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LOPQ": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "LSB-tree": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LSB-forest, Locality Sensitive B-tree",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LSH": [
@@ -177,11 +365,33 @@
    "when": "2026-12-07"
   }
  ],
+ "LazyLSH": [
+  {
+   "source": "github:matchyc/vector-search-papers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lazy LSH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "LeanVec": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MI-File": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Metric Inverted File",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MRPT": [
@@ -220,6 +430,20 @@
    "when": "2026-12-07"
   }
  ],
+ "NAPP": [
+  {
+   "source": "github:nmslib/nmslib manual/methods.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Neighborhood Approximation Index",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "NGT-ONNG": [
   {
    "source": "unknown",
@@ -242,11 +466,57 @@
    "when": "2026-12-06"
   }
  ],
+ "NHQ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Native Hybrid Query",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "NearPy": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PANNG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PANNS": [
+  {
+   "source": "github:erikbern/ann-benchmarks README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called panns",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PM-LSH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PMLSH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PP-Index": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Permutation Prefix Index",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "PilotANN": [
@@ -255,6 +525,14 @@
    "text": "PilotANN",
    "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "PipeANN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Projective Clustering Product Quantization": [
@@ -281,6 +559,14 @@
    "when": "2026-12-21"
   }
  ],
+ "R2LSH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "RAFT": [
   {
    "source": "unknown",
@@ -303,6 +589,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SK-LSH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SortingKeys-LSH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SOAR": [
   {
    "source": "model memory",
@@ -319,6 +613,26 @@
    "when": "2026-12-21"
   }
  ],
+ "SRS": [
+  {
+   "source": "github:matchyc/vector-search-papers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Locality-sensitive_hashing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SW-graph": [
   {
    "source": "model memory",
@@ -333,6 +647,52 @@
    "text": "Scalar quantizer",
    "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "SeRF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Segment Graph for Range-Filtering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Semantic Hashing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Spherical Hashing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SpH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Stitched-Vamana": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Stitched Vamana",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "SymphonyQG": [
+  {
+   "source": "github:matchyc/vector-search-papers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Symphony QG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "VQLite": [
@@ -403,6 +763,22 @@
    "when": "2026-12-06"
   }
  ],
+ "iRangeGraph": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called iRange Graph",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ip-NSW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ipNSW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "nanopq": [
   {
    "source": "unknown",
@@ -418,12 +794,12 @@
    "when": "2026-12-07"
   }
  ],
- "randomized k-d trees": [
+ "τ-MNG": [
   {
    "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
+   "under": "named by claude-opus-5-6-r1; also called tau-monotonic neighborhood graph, τ-MNG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

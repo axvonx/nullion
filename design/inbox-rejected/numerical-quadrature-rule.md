@@ -43,3 +43,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - Euler–Maclaurin formula (suggested: leak) — Summation and error-expansion formula needing derivatives, not a function-sample quadrature rule.
+
+## 2026-12-22
+
+- Kahaner's rules (suggested: heisenbug) — No established quadrature rule by this name; Kahaner is known for QUADPACK codes
+- quadrature by expansion (suggested: heisenbug) — QBX is for layer potential evaluation, not a quadrature rule.
+- Numerical integration (suggested: off-by-one) — General topic name, not a specific rule.

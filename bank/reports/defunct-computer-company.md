@@ -704,3 +704,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/defunct-computer-company.md: 0.
 - Left for you in the Inbox: 19 (19 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:03 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 9/10; flagged (stayed in the Inbox): Data Domain (Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.))
+
+- Accepted into their suggested tiers as (auto), no source names them (13): AdvanSys, Beehive International, Dansk Data Elektronik, Data Technology Corporation, Didaktik, Elwro, Essential Products, LEO Computers, Momenta, Nuvia, Soft Machines, UltraStor, Zuse KG.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/defunct-computer-company.md: 0.
+- Left for you in the Inbox: 20 (20 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

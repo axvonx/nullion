@@ -38,6 +38,15 @@
    "why": "Named segmented character display type, distinct from seven-segment"
   }
  ],
+ "Active shutter": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "3D viewing glasses method, not a display technology itself"
+  }
+ ],
  "Active shutter 3D": [
   {
    "outcome": "accepted",
@@ -45,6 +54,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Active shutter 3D is a named display technology."
+  }
+ ],
+ "Additron": [
+  {
+   "of": "Additron tube",
+   "outcome": "left: alias of 'Additron tube', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Same device, shorter name"
+  }
+ ],
+ "Additron tube": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Additron is a real historic CRT-like character display tube"
   }
  ],
  "Alternate Lighting of Surfaces": [
@@ -56,6 +84,15 @@
    "why": "ALiS is a real plasma display driving technology."
   }
  ],
+ "Anaglyph": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "3D encoding method, not a display technology"
+  }
+ ],
  "Aperture grille": [
   {
    "outcome": "accepted",
@@ -63,6 +100,27 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Aperture grille is a named CRT mask technology."
+  }
+ ],
+ "Ballistic deflection transistor": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "A transistor, not a display technology."
+  }
+ ],
+ "Beam deflection tube": [
+  {
+   "first_why": "Beam deflection tube is a vacuum tube; some were used in displays, borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Frequency-mixer vacuum tube, not a display"
   }
  ],
  "Bistable LCD": [
@@ -77,6 +135,16 @@
    "why": "Real class of LCDs (cholesteric, ZBD, ferroelectric); broader than Ch-LCD alone"
   }
  ],
+ "Blue Phase": [
+  {
+   "of": "LCD",
+   "outcome": "aliased to liquid-crystal display",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Blue phase mode LCD is a liquid crystal variant."
+  }
+ ],
  "Burroughs Self-Scan": [
   {
    "outcome": "accepted",
@@ -84,6 +152,34 @@
    "verdict": "accept",
    "when": "2026-12-22 05:22 UTC",
    "why": "Burroughs Self-Scan is a real gas-discharge panel display technology."
+  }
+ ],
+ "CRT (cathode ray tube)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:52 UTC",
+   "why": ""
+  }
+ ],
+ "CSTN": [
+  {
+   "of": "STN",
+   "outcome": "aliased to STN display",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Color STN is a variant of super-twisted nematic LCD; STN likely the answer"
+  }
+ ],
+ "CT-100": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "CT-100 is a specific TV set product."
   }
  ],
  "Calligraphic projection": [
@@ -107,6 +203,27 @@
    "why": "Physical phenomenon underlying CRTs, not a display technology"
   }
  ],
+ "Cold-cathode display": [
+  {
+   "first_why": "Cold-cathode displays exist (Nixie-like); but term often means lamps.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Electrode type or generic descriptor, not a named display technology"
+  }
+ ],
+ "Computer-generated holographic display": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Holographic display is a real display technology."
+  }
+ ],
  "Computer-generated holography": [
   {
    "outcome": "accepted",
@@ -116,6 +233,39 @@
    "why": "Holographic display technique listed on Wikipedia display technology pages."
   }
  ],
+ "Computron tube": [
+  {
+   "first_why": "Computron tube is an obscure flat CRT-like display tube; real but uncertain.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Arithmetic computing tube, not a display"
+  }
+ ],
+ "CromaClear": [
+  {
+   "first_why": "NEC CRT slot-mask brand; technology or product name ambiguous",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "NEC slot-mask CRT technology, a named CRT variant like Trinitron"
+  }
+ ],
+ "Crossatron": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Crossatron is a microwave amplifier tube, not a display."
+  }
+ ],
  "Diamond Vision": [
   {
    "outcome": "accepted",
@@ -123,6 +273,18 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Diamond Vision is Mitsubishi's named LED video wall technology."
+  }
+ ],
+ "Diamondtron": [
+  {
+   "first_why": "Mitsubishi aperture-grille CRT brand; variant of Trinitron-type CRT, not clearly separate",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Mitsubishi aperture-grille CRT technology, distinct named tube family"
   }
  ],
  "Digital planar holography": [
@@ -143,6 +305,143 @@
    "why": "Displair is a named interactive water-mist display technology."
   }
  ],
+ "Dual-cell LCD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Real LCD technology with two stacked panels for contrast"
+  }
+ ],
+ "Dynamic AMOLED": [
+  {
+   "first_why": "Samsung AMOLED marketing brand; product-family name, variant of AMOLED",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "AMOLED",
+   "outcome": "aliased to OLED",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Samsung marketing name for its AMOLED panels"
+  }
+ ],
+ "E Ink Carta": [
+  {
+   "first_why": "E Ink product generation; could alias E Ink",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "E Ink",
+   "outcome": "aliased to E Ink",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "E Ink panel generation"
+  }
+ ],
+ "E Ink Gallery": [
+  {
+   "first_why": "E Ink color ACeP product line; alias or separate unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "E Ink",
+   "outcome": "aliased to E Ink",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "E Ink colour ACeP product line"
+  }
+ ],
+ "E Ink Kaleido": [
+  {
+   "first_why": "E Ink color filter product line; alias or separate unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "E Ink",
+   "outcome": "aliased to E Ink",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "E Ink colour-filter product line"
+  }
+ ],
+ "E Ink Pearl": [
+  {
+   "first_why": "E Ink generation name; likely alias of E Ink",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "E Ink",
+   "outcome": "aliased to E Ink",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "E Ink panel generation"
+  }
+ ],
+ "E Ink Spectra": [
+  {
+   "first_why": "E Ink color product line; alias or separate unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "E Ink",
+   "outcome": "aliased to E Ink",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "E Ink colour product line"
+  }
+ ],
+ "E Ink Triton": [
+  {
+   "first_why": "E Ink color product generation; alias or separate unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "E Ink",
+   "outcome": "aliased to E Ink",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "E Ink colour panel generation"
+  }
+ ],
+ "Edge rot": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Edge rot is an OLED defect, not a technology."
+  }
+ ],
+ "Eight-segment display": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Segment display type that makes characters."
+  }
+ ],
+ "Electric paper": [
+  {
+   "of": "e-ink",
+   "outcome": "aliased to E Ink",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Electric paper is a variant name for electronic paper."
+  }
+ ],
+ "Electrofluidic display": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Electrofluidic display is a real electronic paper technology"
+  }
+ ],
  "Electroluminescence": [
   {
    "outcome": "accepted",
@@ -150,6 +449,25 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Electroluminescence underlies ELD panels; listed as display technology."
+  }
+ ],
+ "Electromechanical flip-dot display": [
+  {
+   "of": "flip-dot",
+   "outcome": "aliased to flip-disc display",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Same flip-dot electromechanical display."
+  }
+ ],
+ "Electron-stimulated luminescence": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "A physical phenomenon, not a display technology."
   }
  ],
  "Electronic paper (e-paper)": [
@@ -166,6 +484,52 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:22 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:52 UTC",
+   "why": ""
+  }
+ ],
+ "Electronics on Plastic by Laser Release": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "A manufacturing process, not a display technology."
+  }
+ ],
+ "Electrostatic deflection": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "A beam steering method, not a display technology."
+  }
+ ],
+ "Emissive display": [
+  {
+   "first_why": "Generic category of displays, not a specific named technology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Generic class of displays, not a specific technology"
+  }
+ ],
+ "Etch A Sketch": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "A toy product, not a display technology."
   }
  ],
  "FD Trinitron": [
@@ -176,6 +540,16 @@
    "verdict": "alias",
    "when": "2026-12-18 01:40 UTC",
    "why": "FD Trinitron is a CRT variant."
+  }
+ ],
+ "FSTN": [
+  {
+   "of": "STN",
+   "outcome": "aliased to STN display",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Film-compensated variant of super-twisted nematic LCD"
   }
  ],
  "Field-induced polymer electroluminescent": [
@@ -194,6 +568,37 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Field-sequential color is a named display colour technique used in DLP/LCoS."
+  }
+ ],
+ "Flexible OLED (FOLED)": [
+  {
+   "of": "OLED",
+   "outcome": "aliased to OLED",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Flexible OLED is a variant of OLED."
+  }
+ ],
+ "Front projection": [
+  {
+   "first_why": "Projection arrangement rather than display technology; borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Projection arrangement or film effect, not a display technology"
+  }
+ ],
+ "Geer tube": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Geer tube is a real vacuum tube display, in Wikipedia display category."
   }
  ],
  "HR3D": [
@@ -215,6 +620,33 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Holographic display is an image-making display technology; Wikipedia's display technology template lists it"
+  }
+ ],
+ "IGZO": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "TFT backplane semiconductor material, not a display technology."
+  }
+ ],
+ "IMOD (interferometric modulator display)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 00:52 UTC",
+   "why": ""
+  }
+ ],
+ "ITFET": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "A transistor type, not a display technology."
   }
  ],
  "IZ3D": [
@@ -256,6 +688,55 @@
    "why": "Infitec is a named 3D colour-filter projection technology."
   }
  ],
+ "Ink": [
+  {
+   "of": "e-ink",
+   "outcome": "aliased to E Ink",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Ink here refers to E Ink."
+  }
+ ],
+ "Interference": [
+  {
+   "first_why": "Interferometric modulator displays exist but this is a generic term.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Generic physics term, a fragment"
+  }
+ ],
+ "Janus particle": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Particle type used in displays, not a display technology itself."
+  }
+ ],
+ "Kinescope": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "A film recording process, not a display technology."
+  }
+ ],
+ "Kyushu University's OPERA": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "A research project or lab, not a display technology."
+  }
+ ],
  "LCD rear-projection": [
   {
    "outcome": "accepted",
@@ -286,6 +767,45 @@
    "why": "Decorative lighting wallpaper product, not an image-making display"
   }
  ],
+ "LTPO": [
+  {
+   "first_why": "Backplane TFT technology rather than image-making display; borderline",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Display backplane technology, comparable to the TFT in TFT-LCD"
+  }
+ ],
+ "Laser beam scanning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Laser beam scanning is a real projection display technology"
+  }
+ ],
+ "Laser diode": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "A light source component, not a display technology."
+  }
+ ],
+ "Librié": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Librié is a specific e-reader product."
+  }
+ ],
  "Light valve": [
   {
    "outcome": "accepted",
@@ -295,6 +815,19 @@
    "why": "Light valve is a real projection display technology (e.g. Eidophor, GLV)."
   }
  ],
+ "Light-emitting capacitor": [
+  {
+   "first_why": "Electroluminescent light-emitting capacitor; related to ELD but a generic device name.",
+   "found_n": 3,
+   "judge": "opus",
+   "of": "ELD",
+   "outcome": "aliased to electroluminescent display",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Electroluminescent panel device"
+  }
+ ],
  "Liquid Fidelity": [
   {
    "outcome": "accepted",
@@ -302,6 +835,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Liquid Fidelity is a named microdisplay technology."
+  }
+ ],
+ "Lixie display": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Lixie is a real edge-lit acrylic character display"
   }
  ],
  "Low-temperature polycrystalline silicon": [
@@ -316,6 +858,55 @@
    "why": "LTPS TFT backplane panel technology, commonly named in display specs"
   }
  ],
+ "Lr-diode": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "A diode type, not a display technology."
+  }
+ ],
+ "MEMS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Generic engineering field, not a display technology."
+  }
+ ],
+ "MIT ePaper Project": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "A research project, not a display technology."
+  }
+ ],
+ "MLA OLED": [
+  {
+   "first_why": "Real LG/Samsung OLED enhancement; variant of OLED or separate",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "OLED",
+   "outcome": "aliased to OLED",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "OLED with a micro-lens array layer"
+  }
+ ],
+ "MTV-1": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "MTV-1 is a specific television product."
+  }
+ ],
  "MVA": [
   {
    "outcome": "accepted",
@@ -325,6 +916,15 @@
    "why": "MVA (multi-domain vertical alignment) is a real LCD panel technology, a VA variant."
   }
  ],
+ "Magnetic deflection": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "A beam steering method, not a display technology."
+  }
+ ],
  "Mechanical television": [
   {
    "outcome": "accepted",
@@ -332,6 +932,51 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Mechanical television is a historical display technology."
+  }
+ ],
+ "Memory LCD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Sharp Memory LCD is a real memory-in-pixel reflective display technology"
+  }
+ ],
+ "Micro-OLED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Micro-OLED (OLEDoS) is a real microdisplay technology"
+  }
+ ],
+ "Microform": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Microform is a document storage medium."
+  }
+ ],
+ "Micropup": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Micropup is a CRT product, not a technology."
+  }
+ ],
+ "Mini-LED backlit LCD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Mini-LED backlit LCD is a named display technology."
   }
  ],
  "Multi-primary color display": [
@@ -355,6 +1000,65 @@
    "why": "NXTPAPER is TCL's paper-like display technology, a named family like E Ink."
   }
  ],
+ "NanoCell": [
+  {
+   "first_why": "LG marketing brand for LCD with nano filters",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "LG nanoparticle-filter LCD technology name"
+  }
+ ],
+ "Neo QLED": [
+  {
+   "first_why": "Samsung marketing brand for mini-LED backlit LCD",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "QLED",
+   "outcome": "aliased to QLED",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Samsung mini-LED variant of its QLED line"
+  }
+ ],
+ "Neon lamp": [
+  {
+   "first_why": "Neon lamp is a gas discharge device used in neon displays; borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Gas-discharge indicator and character display element; in Wikipedia's vacuum tube displays category"
+  }
+ ],
+ "Neon sign": [
+  {
+   "first_why": "Neon sign is a product; neon segment displays are in scope.",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Signage product and lighting, not a display technology"
+  }
+ ],
+ "Nine-segment display": [
+  {
+   "of": "Eight-segment display",
+   "outcome": "left: alias of 'Eight-segment display', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Segment display variant."
+  }
+ ],
  "Nipkow disk": [
   {
    "outcome": "accepted",
@@ -371,6 +1075,41 @@
    "verdict": "accept",
    "when": "2026-12-22 05:22 UTC",
    "why": "OCB (optically compensated bend) is a real LCD mode."
+  }
+ ],
+ "OLEDoS": [
+  {
+   "of": "Micro-OLED",
+   "outcome": "left: alias of 'Micro-OLED', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "OLED on silicon is the same technology as Micro-OLED"
+  }
+ ],
+ "Optical see-through head-mounted display": [
+  {
+   "first_why": "Head-mounted display type, more a product class than a technology.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Headset device class, a product rather than an image technology"
+  }
+ ],
+ "P-OLED": [
+  {
+   "first_why": "Plastic OLED substrate variant; could alias OLED",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "OLED",
+   "outcome": "aliased to OLED",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "OLED on a plastic substrate"
   }
  ],
  "PDLC": [
@@ -401,6 +1140,15 @@
    "why": "PVA (patterned vertical alignment) is a Samsung LCD panel technology."
   }
  ],
+ "Palabella": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Palabella is a product name."
+  }
+ ],
  "Parallax barrier": [
   {
    "first_why": "3D autostereoscopic display technique; arguably a display technology, scope silent on 3D",
@@ -411,6 +1159,24 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Autostereoscopic display technology, e.g. Nintendo 3DS screen"
+  }
+ ],
+ "Passive": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Fragment of passive matrix; not a standalone answer."
+  }
+ ],
+ "Passive matrix": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Addressing scheme, not a display technology."
   }
  ],
  "Passive-matrix LCD": [
@@ -434,6 +1200,18 @@
    "why": "Named subpixel panel technology commonly cited for OLED screens"
   }
  ],
+ "Pepper's ghost": [
+  {
+   "first_why": "Optical illusion technique used for displays; not clearly a display technology",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Reflection technique used for 'hologram' display images"
+  }
+ ],
  "Perovskite light-emitting diode": [
   {
    "first_why": "Emissive LED tech, but postulated and lighting-oriented; PeLED displays exist",
@@ -444,6 +1222,57 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Emissive LED technology researched for display panels"
+  }
+ ],
+ "Persistence of vision display": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Persistence of vision displays are a real image-making technology"
+  }
+ ],
+ "Phosphor": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Material used in displays, not a display technology itself."
+  }
+ ],
+ "Photonic crystal display": [
+  {
+   "first_why": "Photonic crystal P-Ink is real but obscure e-paper-like technology",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Real reflective display technology (Opalux P-Ink)"
+  }
+ ],
+ "Plasmonic display": [
+  {
+   "first_why": "Plasmonic displays are real research tech; obscure, owner should decide.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Real reflective colour display technology using plasmonic nanostructures"
+  }
+ ],
+ "Plasmonics": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Physics field, not a display technology."
   }
  ],
  "Polarized 3D system": [
@@ -458,6 +1287,63 @@
    "why": "3D projection and display technology using polarized images"
   }
  ],
+ "QD-LCD": [
+  {
+   "first_why": "QD-LCD is a named LCD variant; may be alias of LCD.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Named LCD variant with quantum dot backlight, like the IPS or VA variants"
+  }
+ ],
+ "QNED": [
+  {
+   "first_why": "LG marketing name for quantum dot/mini-LED LCD",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "LG quantum dot mini-LED display technology, listed on Wikipedia"
+  }
+ ],
+ "Quantum dot color converters": [
+  {
+   "first_why": "Quantum dot color converter is a display approach; borderline component.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "A component of quantum dot panels, not a standalone technology"
+  }
+ ],
+ "Quantum dot color filter": [
+  {
+   "first_why": "Component layer for LCD/OLED; borderline between technology and part.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "A component layer inside QD-OLED/LCD panels, not a standalone technology"
+  }
+ ],
+ "Quantum-dot LED (QD-LED)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "QD-LED/QLED is a named emissive display technology."
+  }
+ ],
  "Quattron": [
   {
    "outcome": "accepted",
@@ -465,6 +1351,43 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Sharp Quattron is a named LCD display technology (RGBY subpixels)"
+  }
+ ],
+ "Quick Response Liquid Powder Display": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Real electronic paper technology by Bridgestone"
+  }
+ ],
+ "RGBG": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Subpixel layout, not a display technology."
+  }
+ ],
+ "RGBW": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Subpixel layout, not a display technology."
+  }
+ ],
+ "Radar CRT": [
+  {
+   "of": "CRT",
+   "outcome": "aliased to cathode ray tube",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Radar CRT is a CRT application variant."
   }
  ],
  "RealD 3D": [
@@ -477,6 +1400,28 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Named stereoscopic projection technology, projection sub-kind"
+  }
+ ],
+ "Rear-projection": [
+  {
+   "of": "Rear-projection display",
+   "outcome": "left: alias of 'Rear-projection display', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Same concept, shorter name."
+  }
+ ],
+ "Rear-projection display": [
+  {
+   "first_why": "Projection display type; scope counts projection techs but also excludes products.",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Named projection display technique, which the scope lists as a sub-kind"
   }
  ],
  "SXRD": [
@@ -507,6 +1452,27 @@
    "verdict": "accept",
    "when": "2026-12-22 05:22 UTC",
    "why": "Distinct colour CRT technology, like TN or IPS under LCD."
+  }
+ ],
+ "SiPix": [
+  {
+   "first_why": "Company name for Microcup electrophoretic displays; technology vs company",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Microcup electrophoretic e-paper technology, known by the SiPix name"
+  }
+ ],
+ "Slide projector": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "A product/device, not a display technology."
   }
  ],
  "SmartSlab": [
@@ -554,6 +1520,27 @@
    "why": "Super Fine TFT is a real Sharp/NEC LCD technology in display category"
   }
  ],
+ "Sutton tube": [
+  {
+   "first_why": "Sutton tube is an obscure historical CRT-type tube; verify.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Reflex klystron microwave tube, not a display"
+  }
+ ],
+ "TDEL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Thick-film dielectric electroluminescent display is a real ELD technology."
+  }
+ ],
  "TFEL": [
   {
    "of": "ELD",
@@ -562,6 +1549,15 @@
    "verdict": "alias",
    "when": "2026-12-22 05:22 UTC",
    "why": "TFEL (thin-film electroluminescent) display is a form of electroluminescent display."
+  }
+ ],
+ "TPD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "OLED hole-transport material abbreviation, not a display technology."
   }
  ],
  "Tactile electronic display": [
@@ -583,6 +1579,34 @@
    "why": "Refreshable braille/tactile displays form characters; listed on Wikipedia's Display device page."
   }
  ],
+ "Talaria": [
+  {
+   "of": "Talaria projector",
+   "outcome": "left: alias of 'Talaria projector', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "alias",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Talaria is the same light-valve projector"
+  }
+ ],
+ "Talaria projector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Real GE oil-film light valve projection technology"
+  }
+ ],
+ "Tandem OLED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Tandem OLED is a real stacked-emitter OLED technology"
+  }
+ ],
  "Telechrome": [
   {
    "outcome": "accepted",
@@ -590,6 +1614,33 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Telechrome was a real color CRT display system, in vacuum tube displays category"
+  }
+ ],
+ "Telescopic pixel display": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Telescopic pixel display is a real proposed display technology"
+  }
+ ],
+ "Thermally activated delayed fluorescence (TADF)": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "OLED emission mechanism, not a display technology."
+  }
+ ],
+ "Thin-film diode": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Active-matrix switching element, not a display technology."
   }
  ],
  "Time-multiplexed optical shutter": [
@@ -604,6 +1655,48 @@
    "why": "TMOS, a named Uni-Pixel display technology, not shutter glasses"
   }
  ],
+ "Timeport": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Timeport is a phone product, not a technology."
+  }
+ ],
+ "Trancitor": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Trancitor is a transistor-like device, not a display."
+  }
+ ],
+ "Transparent displays": [
+  {
+   "first_why": "Display category/feature, not clearly a specific technology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Display feature or category, not a specific technology"
+  }
+ ],
+ "Triluminos": [
+  {
+   "first_why": "Sony marketing brand for quantum-dot-like LED backlight",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Sony quantum-dot backlight display technology"
+  }
+ ],
  "Triniscope": [
   {
    "outcome": "accepted",
@@ -611,6 +1704,45 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Triniscope was a real three-tube color CRT display, in vacuum tube category"
+  }
+ ],
+ "Trivision": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Trivision is a real rotating prism display technology"
+  }
+ ],
+ "Trochotron": [
+  {
+   "first_why": "Trochotron is a real display/switching tube; obscure, owner decide.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Beam-switching counter tube; it drove displays but made no image"
+  }
+ ],
+ "VCSEL": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Laser type, not a display technology."
+  }
+ ],
+ "Vacuum tube": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "General electronic component, not a display technology."
   }
  ],
  "Vane display": [
@@ -629,6 +1761,105 @@
    "verdict": "accept",
    "when": "2026-12-18 01:40 UTC",
    "why": "Vector display is a real CRT-based display technology"
+  }
+ ],
+ "Waveguide display": [
+  {
+   "first_why": "Optical combiner for AR displays; image-making borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "accept",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "AR display technology that forms the viewed image"
+  }
+ ],
+ "Wendel": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Disambiguation namesake; not a display technology."
+  }
+ ],
+ "Williams tube": [
+  {
+   "first_why": "Williams tube is a CRT memory device; display-adjacent, owner decide.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "CRT used as computer memory, not as a display technology"
+  }
+ ],
+ "amorphous silicon": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Backplane semiconductor material, not a display technology."
+  }
+ ],
+ "delta": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "CRT electron gun/phosphor arrangement fragment, not a display technology."
+  }
+ ],
+ "head-up display": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Product/application type, not a display technology."
+  }
+ ],
+ "ink jet material deposition": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Manufacturing process, not a display technology."
+  }
+ ],
+ "quantum dot film": [
+  {
+   "first_why": "Backlight enhancement component; borderline technology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Backlight enhancement component, not a standalone display technology"
+  }
+ ],
+ "raster scan": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Scanning method, not a display technology."
+  }
+ ],
+ "rear-projection TVs": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
+   "verdict": "reject",
+   "when": "2026-12-23 00:52 UTC",
+   "why": "Finished products, not a technology."
   }
  ]
 }

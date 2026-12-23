@@ -186,3 +186,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/disassembler.md: 1.
 - Left for you in the Inbox: 4 (3 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 02:03 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (51): angr, Online Disassembler, DREAM, BeebDis, Borg Disassembler, Champollion, ChunkSpy, DCC, Ddisasm, DeDe, Flasm, GDA, Gigahorse, Heimdall, IRA, Interactive Delphi Reconstructor, LJD, LLM4Decompile, PEBrowse Professional, Panoramix, Phoenix, PyLingual, ReSource, Regenerator, Sothink SWF Decompiler, SourceGen, VB Decompiler, cuobjdump, dcc6502, dis, dumpbin, dxa, dz80, envydis, libdisasm, luadec, m2c, mgbdis, nvdisasm, oatdump, spirv-dis, unidasm, unluac, unrpyc, wasm-decompile, wasm-dis, wasm-objdump, wasm2wat, yaxpeax, z80dasm, HT Editor.
+- Folded into an existing answer as an alias (2): dnSpyEx -> dnSpy, go tool objdump -> objdump.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/disassembler.md: 1.
+- Left for you in the Inbox: 1 (0 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

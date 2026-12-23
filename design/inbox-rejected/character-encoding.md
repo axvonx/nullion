@@ -250,3 +250,32 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - TI calculator character sets (suggested: race) — Umbrella article covering many calculator sets, not one named encoding.
 - Telegraph code (suggested: leak) — Generic class of telegraph codes, not a specific named encoding.
 - Western Latin character sets (suggested: race) — Generic grouping of extended ASCII sets, not one named encoding.
+
+## 2026-12-23
+
+- 8-bit Greek (suggested: leak) — Generic description, not a named encoding.
+- 8-bit Turkish (suggested: leak) — Generic description, not a named encoding.
+- ANSI X3.64 (suggested: race) — Escape sequence standard, not a character encoding.
+- Beria Erfe (suggested: heisenbug) — A script (Zaghawa), not an encoding.
+- Braille (suggested: leak) — Braille is a writing system; ambiguous as an encoding.
+- CCSID (suggested: leak) — CCSID is an identifier concept, not an encoding.
+- ConScript Unicode Registry (suggested: race) — A registry of private-use assignments, not an encoding.
+- Cyrillic (suggested: npe) — Generic script name, not a specific encoding.
+- DEC (suggested: npe) — Vendor name fragment, not an encoding.
+- DEC MCS / NRCS (suggested: race) — Combined line naming two distinct sets.
+- GRP MARK (suggested: heisenbug) — A control character, not an encoding.
+- Georgian (suggested: race) — Generic script name, not a specific encoding.
+- Geʽez (suggested: heisenbug) — A script and language, not an encoding.
+- Hex (suggested: npe) — Ambiguous bare word, not a named character encoding.
+- ICT (suggested: race) — Company name, not a named encoding.
+- MICR code (suggested: heisenbug) — Recognition typeface and banking code, not a character encoding.
+- NEC APC (suggested: heisenbug) — Computer series, not an encoding.
+- REC MARK (suggested: heisenbug) — An individual character (record mark), not an encoding.
+- SIXBIT Character Code Reference (suggested: race) — A reference document title, not an encoding name.
+- Symbol (suggested: leak) — Bare font name; ambiguous with the generic word.
+- UTF-16/UCS-2 (suggested: npe) — Combined two-name table row; UTF-16 and UCS-2 are separate answers.
+- UTF-32/UCS-4 (suggested: npe) — Combined two-name table row; UTF-32 and UCS-4 are separate answers.
+- UTF-9 and UTF-18 (suggested: heisenbug) — Combined line naming two encodings.
+- Ukrainian Cyrillic (suggested: race) — Alphabet name, generic, not a named encoding.
+- Z-variant (suggested: heisenbug) — Unicode variant relation, not an encoding.
+- Base36 (suggested: race) — Numeral system for numbers, not character data.

@@ -1,0 +1,27 @@
+--- opus call, 23s, exit 0, prompt 8844 chars, stdout 6611 chars
+"Dat Project"]},
+{"name": "Filecoin", "aliases": []},
+{"name": "Storj", "aliases": []},
+{"name": "Sia", "aliases": ["Siacoin"]},
+{"name": "Arweave", "aliases": []},
+{"name": "Ethereum Swarm", "aliases": ["Swarm"]},
+{"name": "ZeroNet", "aliases": ["Zero Net"]},
+{"name": "LBRY", "aliases": ["Library"]},
+{"name": "Tahoe-LAFS", "aliases": ["Tahoe"]}],
+"sources": [
+{"kind": "wiki", "ref": "Category:Distributed data storage", "path": "", "why": "groups distributed storage systems"},
+{"kind": "wiki", "ref": "Category:Peer-to-peer computing", "path": "", "why": "covers P2P systems beyond file sharing"}]},
+{"kind": "Private friend-to-friend and folder-sharing programs", "why": "They were marketed as private sharing, messaging or sync software, so file-sharing network categories and distro file-sharing sections often omit them.", "answers": [
+{"name": "WASTE", "aliases": []},
+{"name": "Resilio Sync", "aliases": ["BitTorrent Sync", "BTSync"]},
+{"name": "Syncthing", "aliases": ["Sync thing"]},
+{"name": "OneSwarm", "aliases": ["One Swarm"]},
+{"name": "GigaTribe", "aliases": ["Giga Tribe"]},
+{"name": "Grouper", "aliases": []},
+{"name": "Alliance", "aliases": ["AllianceP2P"]},
+{"name": "Turtle F2F", "aliases": ["Turtle"]}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Friend-to-friend", "path": "", "why": "names friend-to-friend software"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Private_peer-to-peer", "path": "", "why": "names private P2P programs"}]}
+]}
+stderr: usage: 6703 in, 3129 out

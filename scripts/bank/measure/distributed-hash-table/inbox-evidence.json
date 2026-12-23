@@ -6,6 +6,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Beehive": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Beehive DHT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Broose": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Broose DHT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Canon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Canon DHT, Canonical Chord, Crescendo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Chimera": [
   {
    "source": "https://www.wikipedia.org/wiki/Category:Distributed_data_storage",
@@ -62,12 +86,26 @@
    "when": "2026-12-07"
   }
  ],
+ "Entangled": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Freenet": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Distributed_hash_table",
+   "text": "Freenet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "GNUnet": [
@@ -75,6 +113,20 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Distributed_hash_table",
+   "text": "GNUnet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GlusterFS DHT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gluster DHT, GlusterFS elastic hashing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GlusterFS elastic hash": [
@@ -85,12 +137,34 @@
    "when": "2026-12-21"
   }
  ],
+ "Holochain": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Holochain DHT, rrDHT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "HyperCup": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "HyperDHT": [
+  {
+   "source": "github:holepunchto/hyperdht README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Hyperswarm DHT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "HyperDex": [
@@ -132,12 +206,74 @@
    "when": "2026-12-21"
   }
  ],
+ "Khashmir": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Distributed_hash_table",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Meghdoot": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Mercury": [
+  {
+   "source": "url:https://www.rfc-editor.org/rfc/rfc4981.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Mercury (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mercury DHT, Mercury overlay",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "OneHop": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Distributed_hash_table",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called One Hop Lookups, One-hop DHT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Open Chord": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OpenChord",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "OpenStack Swift ring": [
@@ -156,12 +292,28 @@
    "when": "2026-12-06"
   }
  ],
+ "P-Ring": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PRing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Prefix hash tree": [
   {
    "source": "https://www.wikipedia.org/wiki/Category:Distributed_data_storage",
    "text": "Prefix hash tree",
    "via": "authority-finds.py (distributed-hash-table.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "RELOAD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CHORD-RELOAD, REsource LOcation And Discovery, RFC 6940",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Rainbow Skip Graph": [
@@ -188,6 +340,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Swarm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bzz, DISC, Ethereum Swarm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TON DHT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called The Open Network DHT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "TomP2P": [
   {
    "source": "unknown",
@@ -203,12 +371,42 @@
    "when": "2026-12-21"
   }
  ],
+ "Whānau": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Distributed_hash_table",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Whanau DHT, Whānau",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "ZHT": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Znet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ZNet overlay",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "rrDHT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Holochain DHT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "skip graphs": [

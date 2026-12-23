@@ -10,7 +10,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
   note: O(n log n), as conjectured. it pays off somewhere past 2^(1729^12) bits, so do tell us about your inputs.
 
 ## Null pointer exception
-- Karatsuba | Karatsuba algorithm | Karatsuba multiplication | Karatsuba method | Polynomial Karatsuba | Karatsuba-Ofman algorithm (auto)
+- Karatsuba | Karatsuba algorithm | Karatsuba multiplication | Karatsuba method | Polynomial Karatsuba | Karatsuba-Ofman algorithm | Karatsuba–Ofman multiplication over GF(2) (auto)
 - Shift-and-add multiplication | shift-add multiplication (auto)
 - Booth's algorithm | Booth's multiplication algorithm | Booth algorithm | Booth multiplication | Booth's multiplication | Booth recoding (auto)
 - Russian peasant multiplication | Russian peasant | peasant multiplication | Russian multiplication | doubling and halving (auto)
@@ -21,6 +21,10 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Schönhage–Strassen | Schönhage (auto)
 - grid method | Box method | matrix method | Box multiplication | Grid multiplication (auto)
 - Kochanski multiplication | Kochanski (auto)
+- Japanese stick multiplication (auto)
+- Logarithm multiplication (auto)
+- Nikhilam method | Nikhilam Navatashcaramam Dashatah (auto)
+- Vedic multiplier (auto)
 
 ## Race condition
 - FOIL method | First Outer Inner Last (auto)
@@ -30,6 +34,14 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Preparata–Sarwate algorithm (auto)
 - Blakley's algorithm | Blakley's method (auto)
 - Braun multiplier | Braun array multiplier (auto)
+- 4:2 compressor tree (auto)
+- Additive FFT multiplication (auto)
+- Chinese rod multiplication (auto)
+- Coarsely Integrated Operand Scanning | CIOS (auto)
+- Comb method (auto)
+- Finger multiplication (auto)
+- Separated Operand Scanning | SOS (auto)
+- Three-prime NTT multiplication | Three-prime number-theoretic transform multiplication | 3-prime NTT multiplication (auto)
 
 ## Heisenbug
 - Comba multiplication | Comba method | product scanning (auto)
@@ -49,7 +61,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Mastrovito multiplier | Mastrovito (auto)
 - Massey–Omura multiplier (auto)
 - Wallace tree | Wallace multiplier | Wallace reduction (auto)
-- Toom–Cook multiplication | Toom-Cook multiplication | Toom-Cook | Toom-3 | Mixed-level Toom–Cook | Tom-Cook multiplication | Tom-Cook multiplication algorithm | Toom multiplication (auto)
+- Toom–Cook multiplication | Toom-Cook multiplication | Toom-Cook | Toom-3 | Mixed-level Toom–Cook | Tom-Cook multiplication | Tom-Cook multiplication algorithm | Toom multiplication | Toom-6.5 | Toom-8.5 | Unbalanced Toom-Cook (auto)
 - Barrett reduction | Barrett (auto)
 - FFT-based multiplication | FFT multiplication | Fast Fourier transform multiplication (auto)
 - Dadda multiplier | Dadda | Dadda tree | Dadda reduction (auto)
@@ -87,6 +99,17 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Cantor–Kaltofen algorithm (auto)
 - De–Kurur–Saha–Saptharishi algorithm | DKSS algorithm (auto)
 - Harvey–van der Hoeven–Lecerf algorithm (auto)
+- Mulders' short product (auto)
+- Balanced delay tree (auto)
+- Berlekamp multiplier (auto)
+- Bipartite modular multiplication (auto)
+- Bull-Horrocks algorithm (auto)
+- Coarsely Integrated Hybrid Scanning | CIHS (auto)
+- Digit-serial multiplier (auto)
+- Finely Integrated Operand Scanning | FIOS (auto)
+- Finely Integrated Product Scanning | FIPS (auto)
+- Irrational base discrete weighted transform | IBDWT (auto)
+- Overturned-stairs tree (auto)
 
 ## Bit Flip
 - Genaille–Lucas rulers
@@ -94,4 +117,9 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 
 ## Inbox
 - Harvey–Hoeven algorithm (suggested: heisenbug)
-- Mulders' short product (suggested: heisenbug)
+- Bernstein's algorithm (suggested: race)
+- Line multiplication (suggested: leak)
+- Log-antilog table multiplication (suggested: race)
+- López-Dahab multiplication (suggested: heisenbug)
+- Nikhilam sutra (suggested: leak)
+- Schönhage's triadic algorithm (suggested: heisenbug)

@@ -3066,6 +3066,13 @@
    "redirect": false,
    "to": null
   },
+  "12+4-pin connector": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "1394": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3195,6 +3202,13 @@
    "redirect": true,
    "to": "Apple Attachment Unit Interface"
   },
+  "ACSI port": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "AMC": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -3228,6 +3242,13 @@
   "AMP MATE-N-LOK 1-480424-0 Power connector": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ARM 20-pin debug connector": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -3407,6 +3428,13 @@
    "redirect": true,
    "to": "Attachment Unit Interface"
   },
+  "Adafruit STEMMA QT": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Adaptaplug": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3560,6 +3588,13 @@
    "redirect": true,
    "to": "Berg connector"
   },
+  "British Standard 6312": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "C64 user port": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3587,6 +3622,13 @@
    "rcats": [],
    "redirect": true,
    "to": "RCA connector"
+  },
+  "CTIA": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "CTIA"
   },
   "Cable select": {
    "disambiguation": false,
@@ -3680,6 +3722,13 @@
    "rcats": [],
    "redirect": true,
    "to": "XLR connector"
+  },
+  "Commodore cassette port": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Console port": {
    "disambiguation": false,
@@ -4006,6 +4055,15 @@
    "redirect": true,
    "to": "VESA Enhanced Video Connector"
   },
+  "Enterprise Systems Connection": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to acronyms"
+   ],
+   "redirect": true,
+   "to": "ESCON"
+  },
   "Eric E. Winston": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4192,6 +4250,13 @@
    "redirect": true,
    "to": "FireWire"
   },
+  "Human Interface Link": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "I-PEX MHF I": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4279,6 +4344,15 @@
    ],
    "redirect": true,
    "to": "Belling-Lee connector"
+  },
+  "IEC 60320 C5": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to embedded anchors"
+   ],
+   "redirect": true,
+   "to": "IEC 60320"
   },
   "IEC 60320 C7": {
    "disambiguation": false,
@@ -4736,12 +4810,33 @@
    "redirect": true,
    "to": "MagSafe"
   },
+  "Mechanical Transfer Registered Jack": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Media Interface Connector": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Optical fiber connector"
+  },
   "Mic jack": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Phone connector (audio)"
+  },
+  "Mickey Mouse plug": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Microphone jack": {
    "disambiguation": false,
@@ -4756,6 +4851,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Phone connector (audio)"
+  },
+  "Mini Cool Edge IO": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Mini D ribbon": {
    "disambiguation": false,
@@ -4777,6 +4879,13 @@
    "rcats": [],
    "redirect": true,
    "to": "RCA connector"
+  },
+  "Mini SAS HD": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Mini phono": {
    "disambiguation": false,
@@ -4850,6 +4959,13 @@
    "redirect": true,
    "to": "DisplayPort"
   },
+  "Multi-fiber Push On": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "MyDP": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4901,6 +5017,13 @@
    "redirect": false,
    "to": null
   },
+  "Octal Small Form-factor Pluggable": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "P1394": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4914,6 +5037,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Phone connector (audio)"
+  },
+  "P8/P9 connector": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "PAL antenna connector": {
    "disambiguation": false,
@@ -5094,6 +5224,13 @@
    "redirect": false,
    "to": null
   },
+  "Quad Small Form-factor Pluggable": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Small Form-factor Pluggable"
+  },
   "RCA cable": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5158,6 +5295,13 @@
    ],
    "redirect": true,
    "to": "Serial Attached SCSI"
+  },
+  "SIO port": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Atari SIO"
   },
   "SO-239": {
    "disambiguation": false,
@@ -5290,12 +5434,28 @@
    "redirect": true,
    "to": "DisplayPort"
   },
+  "Small Computer System Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "SCSI"
+  },
   "SnapN connector": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "N connector"
+  },
+  "SparkFun Qwiic": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Stereo jack": {
    "disambiguation": false,
@@ -5884,6 +6044,13 @@
    "redirect": true,
    "to": "Phone connector (audio)"
   },
+  "insulation displacement connector": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "IDC (electrical connector)"
+  },
   "male pin header": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5904,6 +6071,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "mini-GBIC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Small Form-factor Pluggable"
   },
   "miniature ribbon": {
    "disambiguation": false,
@@ -5995,6 +6169,13 @@
   "tip connectors": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "triaxial connector": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

@@ -56,6 +56,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - 2018 TSB IT migration failure | TSB outage 2018 (auto)
 - 2010 McAfee faulty update incident | McAfee update outage 2010 (auto)
 - 2012 leap second bug | Leap second outage 2012 (auto)
+- Pac-Man kill screen (auto)
 
 ## Memory leak
 - Qantas Flight 72 | QF72 | Qantas 72 | Qantas Airlines Flight 72 | Qantas Airways Flight 72 | QFA72 (auto)
@@ -73,6 +74,14 @@ id: software-failure · domain: everyday-computing · status: approved
 - Red Ring of Death | RROD (auto)
 - Mars Global Surveyor (auto)
 - goto fail | CVE-2014-1266 (auto)
+- Donkey Kong kill screen (auto)
+- Far Lands (auto)
+- Intel Raptor Lake instability (auto)
+- Microsoft Exchange Y2K22 bug (auto)
+- Parity multisig wallet freeze (auto)
+- PlayStation 3 leap year bug | PS3 leap year bug (auto)
+- Schiaparelli EDM lander | Schiaparelli lander (auto)
+- Zune 30 leap year bug (auto)
 
 ## Race condition
 - Northeast blackout of 2003 | Northeast blackout (auto)
@@ -110,6 +119,20 @@ id: software-failure · domain: everyday-computing · status: approved
 - USS Yorktown smart ship failure (auto)
 - Windows 95 49.7 day bug | 49.7 day bug (auto)
 - Y2K22 Exchange bug (auto)
+- 2015 Seville Airbus A400M crash (auto)
+- BATS IPO failure (auto)
+- Bitcoin March 2013 chain fork (auto)
+- Boeing Starliner Orbital Flight Test | Boeing Orbital Flight Test (auto)
+- Facebook IPO Nasdaq glitch (auto)
+- Hakuto-R Mission 1 (auto)
+- Mars Global Surveyor loss (auto)
+- Novopay (auto)
+- Panama radiotherapy accident (auto)
+- Phoenix pay system (auto)
+- ROCA vulnerability (auto)
+- Spirit rover flash memory anomaly (auto)
+- Virtual Case File (auto)
+- iPhone 1 January 1970 bug (auto)
 
 ## Heisenbug
 - Hertzbleed (auto)
@@ -147,7 +170,22 @@ id: software-failure · domain: everyday-computing · status: approved
 - Intel Cougar Point SATA bug (auto)
 - Ryzen segfault bug (auto)
 - Skylake hyperthreading bug (auto)
+- AMD Phenom TLB bug (auto)
+- Boeing 787 248-day bug (auto)
+- Cloudflare leap second bug (auto)
+- Cougar Point SATA bug (auto)
+- EVE Online boot.ini bug (auto)
+- F-22 International Date Line bug (auto)
+- Intel Atom C2000 clock failure (auto)
+- Titan IV B-32 Milstar failure (auto)
+- Vancouver Stock Exchange index error (auto)
+- Zenbleed (auto)
 
 ## Bit Flip
 - Excel gene name bug
   note: Excel's automatic conversion of gene symbols such as SEPT2 and MARCH1 into dates corrupted gene lists in roughly a fifth of sampled genomics papers (2016 study), so in 2020 the HGNC renamed 27 human genes, for example SEPT1 to SEPTIN1 and MARCH1 to MARCHF1.
+
+## Inbox
+- Pac-Man level 256 glitch (suggested: npe)
+- Y2K22 bug (suggested: npe)
+- Zune leap year bug (suggested: leak)

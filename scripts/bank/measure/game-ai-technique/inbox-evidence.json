@@ -23,12 +23,42 @@
    "when": "2026-12-06"
   }
  ],
+ "AI level of detail": [
+  {
+   "source": "url:https://www.gameaipro.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AI LOD, LOD AI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Actor-critic algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_video_games",
    "text": "Actor-critic algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Alibi Generation": [
+  {
+   "source": "https://www.gameaipro.com/",
+   "text": "Alibi Generation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "All-moves-as-first": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AMAF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "AlphaStar league training": [
@@ -53,6 +83,20 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Arrive": [
+  {
+   "source": "github:libgdx/gdx-ai gdx-ai/src/com/badlogic/gdx/ai/steer/behaviors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called arrival, arrive behaviour",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Belief-Desire-Intention": [
@@ -87,6 +131,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Continuum crowds": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called continuum crowd simulation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Cooperative A*": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CA*, cooperative pathfinding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Crytek's Target Tracks Perception System": [
   {
    "source": "https://www.gameaipro.com/",
@@ -101,6 +161,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "DEPS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called describe, explain, plan and select",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Deep CFR": [
@@ -125,6 +193,14 @@
    "text": "Detour crowd",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Dijkstra's algorithm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Monte_Carlo_tree_search",
+   "text": "Uniform-cost search",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Double oracle": [
@@ -159,6 +235,20 @@
    "when": "2026-12-21"
   }
  ],
+ "Evade": [
+  {
+   "source": "github:libgdx/gdx-ai gdx-ai/src/com/badlogic/gdx/ai/steer/behaviors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called evade behaviour, evasion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Evaluation function": [
   {
    "source": "https://www.wikipedia.org/wiki/Category:Game_artificial_intelligence",
@@ -182,12 +272,34 @@
    "when": "2026-12-21"
   }
  ],
+ "Expert iteration": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ExIt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Fictitious play": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Flee": [
+  {
+   "source": "github:libgdx/gdx-ai gdx-ai/src/com/badlogic/gdx/ai/steer/behaviors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called flee behaviour, flee steering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Flow Field Tiles": [
@@ -206,12 +318,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Fringe search": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Monte_Carlo_tree_search",
+   "text": "Fringe search",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Funnel algorithm": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Futility pruning": [
+  {
+   "source": "url:https://www.chessprogramming.org/Selectivity",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called futility",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Fuzzy state machine": [
@@ -259,6 +393,50 @@
    "when": "2026-12-21"
   }
  ],
+ "Generative agents": [
+  {
+   "source": "github:git-disl/awesome-LLM-game-agent-papers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Smallville agents, generative agent architecture",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Ghost in the Minecraft (GITM)": [
+  {
+   "source": "github:git-disl/awesome-LLM-game-agent-papers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GITM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Go-Explore": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Goal-driven agent behaviour": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called goal-driven behaviour, hierarchical goals",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Helbing social force model": [
   {
    "source": "model memory",
@@ -299,6 +477,48 @@
    "when": "2026-12-07"
   }
  ],
+ "History heuristic": [
+  {
+   "source": "url:https://www.chessprogramming.org/Move_Ordering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called history tables",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hybrid reciprocal velocity obstacles (HRVO)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HRVO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HyperNEAT": [
+  {
+   "source": "wiki:Category:Evolutionary algorithms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:HyperNEAT",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Infinite Axis Utility System": [
   {
    "source": "model memory",
@@ -323,12 +543,46 @@
    "when": "2026-12-07"
   }
  ],
+ "Iterative deepening": [
+  {
+   "source": "url:https://www.chessprogramming.org/Search",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IDDFS, iterative deepening depth-first search",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Monte_Carlo_tree_search",
+   "text": "Iterative deepening",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Monte_Carlo_tree_search",
+   "text": "iterative deepening",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Kynapse": [
   {
    "source": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_video_games",
    "text": "Kynapse",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Leader following": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called follow the leader, leader follow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Lemke-Howson algorithm": [
@@ -353,6 +607,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "MA-POCA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called POCA, multi-agent posthumous credit assignment",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MTD(f)": [
@@ -385,6 +647,12 @@
    "text": "Modular Tactical Influence Maps",
    "via": "authority-finds.py (game-ai-technique.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.gameaipro.com/",
+   "text": "Modular Tactical Influence Maps",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NEAT": [
@@ -401,6 +669,54 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Nested Monte Carlo search": [
+  {
+   "source": "url:https://www.chessprogramming.org/Monte-Carlo_Tree_Search",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NMCS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Nested rollout policy adaptation": [
+  {
+   "source": "url:https://www.chessprogramming.org/Monte-Carlo_Tree_Search",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NRPA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Neural Fictitious Self-Play (NFSP)": [
+  {
+   "source": "github:deepmind/open_spiel docs/algorithms.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:google-deepmind/open_spiel docs/algorithms.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NFSP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Neural Replicator Dynamics": [
@@ -449,6 +765,12 @@
    "text": "Racing Vehicle Control Systems using PID Controllers",
    "via": "authority-finds.py (game-ai-technique.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.gameaipro.com/",
+   "text": "Racing Vehicle Control Systems using PID Controllers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "POMDP (partially observable Markov decision process)": [
@@ -457,6 +779,20 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PUCT": [
+  {
+   "source": "url:https://www.chessprogramming.org/Monte-Carlo_Tree_Search",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called predictor + UCT, predictor UCT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Paranoid algorithm": [
@@ -483,6 +819,48 @@
    "when": "2026-12-06"
   }
  ],
+ "Policy-Space Response Oracles (PSRO)": [
+  {
+   "source": "github:deepmind/open_spiel docs/algorithms.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called policy-space response oracles",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Policy-space response oracles": [
+  {
+   "source": "github:google-deepmind/open_spiel docs/algorithms.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PSRO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "ProbCut": [
+  {
+   "source": "url:https://www.chessprogramming.org/Selectivity",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Multi-ProbCut, prob cut",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Procedural Reasoning System": [
   {
    "source": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_video_games",
@@ -499,12 +877,60 @@
    "when": "2026-12-07"
   }
  ],
+ "Progressive bias": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Monte_Carlo_tree_search",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called progressive bias MCTS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Progressive widening": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called progressive unpruning",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Q-learning": [
   {
    "source": "https://github.com/404area/awesome-game-ai",
    "text": "Deep Q-learning",
    "via": "authority-finds.py (game-ai-technique.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DDQN, double deep Q-network",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RAVE": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Monte_Carlo_tree_search",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://www.chessprogramming.org/Monte-Carlo_Tree_Search",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called rapid action value estimation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Rainbow DQN": [
@@ -523,6 +949,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Reciprocal velocity obstacles": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RVO, reciprocal velocity obstacle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Regret matching": [
   {
    "source": "model memory",
@@ -537,6 +971,20 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Root parallelization": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Monte_Carlo_tree_search",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called root parallel MCTS, root parallelism",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Rubber banding": [
@@ -571,12 +1019,54 @@
    "when": "2026-12-21"
   }
  ],
+ "Safe interval path planning": [
+  {
+   "source": "github:atb033/multi_agent_path_planning README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SIPP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Seek": [
+  {
+   "source": "github:libgdx/gdx-ai gdx-ai/src/com/badlogic/gdx/ai/steer/behaviors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called seek behaviour, seek steering",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Seek and flee": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "Singular extensions": [
+  {
+   "source": "url:https://www.chessprogramming.org/Selectivity",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called singular extension",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Smart Zones": [
@@ -611,12 +1101,42 @@
    "when": "2026-12-07"
   }
  ],
+ "Static evaluation function": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Monte_Carlo_tree_search",
+   "text": "static evaluation function",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Subgoal Graphs for Fast Optimal Pathfinding": [
   {
    "source": "https://www.gameaipro.com/",
    "text": "Subgoal Graphs for Fast Optimal Pathfinding",
    "via": "authority-finds.py (game-ai-technique.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Tactical Point System": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TPS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Tactical position selection": [
+  {
+   "source": "url:https://www.gameaipro.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TPS, tactical point selection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Tactical waypoints": [
@@ -643,6 +1163,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Video PreTraining": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VPT, video pre-training",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Visibility graph": [
   {
    "source": "model memory",
@@ -659,6 +1187,20 @@
    "when": "2026-12-21"
   }
  ],
+ "Voyager": [
+  {
+   "source": "github:git-disl/awesome-LLM-game-agent-papers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Minecraft Voyager, Voyager skill library",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "Waypoint graph": [
   {
    "source": "model memory",
@@ -667,12 +1209,34 @@
    "when": "2026-12-21"
   }
  ],
+ "Windowed hierarchical cooperative A*": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WHCA*",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "behaviour tree": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "counterfactual regret minimisation": [
+  {
+   "source": "github:google-deepmind/open_spiel open_spiel/python/algorithms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DCFR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "deep reinforcement learning": [
@@ -691,12 +1255,28 @@
    "when": "2026-12-21"
   }
  ],
+ "minimax": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Monte_Carlo_tree_search",
+   "text": "minimax search",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "occupancy map": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "rtNEAT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called real-time NEAT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ]
 }

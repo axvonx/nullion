@@ -12,7 +12,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 
 ## Null pointer exception
 - iPadOS | iPadOS 27 | Apple iPadOS (auto)
-- Windows Mobile | Windows Mobile 2003 | Windows Mobile 5.0 | Windows Mobile 6.0 | Windows Mobile 6.1 | Windows Mobile 6.5 | WinMo | Windows Embedded Handheld | Windows Mobile 5 | Windows Mobile 6 | Microsoft Windows Mobile | Win Mobile | MS Windows Mobile | Pocket PC 2003 Second Edition (auto)
+- Windows Mobile | Windows Mobile 2003 | Windows Mobile 5.0 | Windows Mobile 6.0 | Windows Mobile 6.1 | Windows Mobile 6.5 | WinMo | Windows Embedded Handheld | Windows Mobile 5 | Windows Mobile 6 | Microsoft Windows Mobile | Win Mobile | MS Windows Mobile | Pocket PC 2003 Second Edition | Smartphone 2002 (auto)
 - Tizen | Samsung Tizen | Tizen OS (auto)
 - LineageOS | CyanogenMod (auto)
 - Windows Phone | Windows Phone 7 | Windows Phone 8 | Windows Phone 8.1 | Windows Phone 8.x | WP7 | Windows Phone 7.8 | WinPhone | Microsoft Windows Phone (auto)
@@ -28,13 +28,13 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - Bada | Bada (operating system) | Samsung bada (auto)
 - MeeGo | MeeGo Harmattan | MeeGo 1.2 Harmattan (auto)
 - GrapheneOS | Android Hardening project | AndroidHardening (auto)
-- Symbian | Symbian OS | Symbian^3 | Symbian platform (auto)
+- Symbian | Symbian OS | Symbian^3 | Symbian platform | Symbian Anna | Symbian Belle | S60 5th Edition | Symbian^1 | Symbian^1 models | Symbian^2 (auto)
 - Palm OS | Palm Pilot OS | Garnet OS | Palm OS Cobalt | Palm OS Garnet (auto)
 - webOS | Palm webOS | HP webOS | webOS OSE (auto)
 - Sailfish OS | Sailfish | Jolla Phone | Jolla | SFOS (auto)
 - Windows 10 Mobile | W10M | Windows Phone 10 | Microsoft Windows 10 Mobile | Windows 10 for phone | Windows 10 for Phones | Windows 10 Phone (auto)
 - Maemo | Maemo 5 | Nokia Maemo (auto)
-- Ubuntu Touch | Ubuntu Phone (auto)
+- Ubuntu Touch | Ubuntu Phone | UBports (auto)
 - Nokia X platform | Nokia X (auto)
 - Nura | Nura (operating system) (auto)
 - Series 40 | S40 | Nokia S40 | Nokia Series 40 Platform | Nokia Series 40 (auto)
@@ -65,6 +65,11 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - OpenEZX (auto)
 - QtMoko (auto)
 - Nokia X software platform | Nokia X family (auto)
+- China Operating System (auto)
+- Indus OS (auto)
+- Mobile NixOS (auto)
+- Sirin OS (auto)
+- Volla OS (auto)
 
 ## Heisenbug
 - Mer | Mer (software distribution) (auto)
@@ -78,7 +83,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - BlackBerry Tablet OS | PlayBook OS | BlackBerry PlayBook OS (auto)
 - Replicant | Replicant (operating system) (auto)
 - CopperheadOS (auto)
-- EPOC | EPOC (operating system) | EPOC32 (auto)
+- EPOC | EPOC (operating system) | EPOC32 | EPOC16 | SIBO (auto)
 - LuneOS (auto)
 - Paranoid Android | Paranoid Android (operating system) | AOSPA (auto)
 - OmniROM (auto)
@@ -88,7 +93,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - BharOS | IndOS (auto)
 - Aurora OS | Aurora OS (Russian mobile platform) | avrora os (auto)
 - Qt Extended | Qtopia (auto)
-- REX OS (auto)
+- REX OS | Real-time Executive Operating System (auto)
 - Access Linux Platform | ALP (auto)
 - Mobilinux (auto)
 - Nokia Asha platform | Asha OS | Asha Platform | Nokia Asha software platform | Nokia Asha OS (auto)
@@ -97,7 +102,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - MotoMagx | JUIX (auto)
 - SHR | SHR (operating system) | Stable Hybrid Release (auto)
 - Moblin (auto)
-- Open webOS (auto)
+- Open webOS | webOS Open Source Edition (auto)
 - PenPoint OS (auto)
 - OpenZaurus (auto)
 - Maemo Leste (auto)
@@ -114,6 +119,9 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - SavaJe (auto)
 - Uhuru Mobile (auto)
 - LiMo (auto)
+- H5OS (auto)
+- MOAP (auto)
+- MoCor (auto)
 
 ## Bit Flip
 - Magic Cap
@@ -122,3 +130,9 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 ## Inbox
 - Chai OS | Chai (suggested: heisenbug)
 - penguinphone (suggested: heisenbug)
+- GerdaOS (suggested: heisenbug)
+- Kupfer (suggested: heisenbug)
+- Kylin Mobile (suggested: race)
+- PureOS (suggested: race)
+- OS2000 (suggested: heisenbug)
+- PalmDOS (suggested: race)
