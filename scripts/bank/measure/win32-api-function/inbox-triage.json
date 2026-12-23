@@ -271,6 +271,14 @@
    "verdict": "alias",
    "when": "2026-12-22 06:13 UTC",
    "why": "A form of documented AddConsoleAlias"
+  },
+  {
+   "of": "AddConsoleAlias",
+   "outcome": "left: alias of 'AddConsoleAlias', which is no tiered answer",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "A form of documented AddConsoleAlias; scope counts A/W as one answer"
   }
  ],
  "AddConsoleAliasW": [
@@ -297,6 +305,14 @@
    "verdict": "alias",
    "when": "2026-12-22 06:13 UTC",
    "why": "W form of documented AddConsoleAlias"
+  },
+  {
+   "of": "AddConsoleAlias",
+   "outcome": "left: alias of 'AddConsoleAlias', which is no tiered answer",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "W form of documented AddConsoleAlias; scope counts A/W as one answer"
   }
  ],
  "AddFontMemResourceEx": [
@@ -350,6 +366,16 @@
    "verdict": "alias",
    "when": "2026-12-22 06:13 UTC",
    "why": "A form of documented AddLocalAlternateComputerName"
+  },
+  {
+   "first_why": "Exported by kernel32, but I can't confirm Microsoft documents it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Documented Win32 kernel32 function (winbase.h), Microsoft Learn documents AddLocalAlternateComputerName."
   }
  ],
  "AddLocalAlternateComputerNameW": [
@@ -376,6 +402,17 @@
    "verdict": "alias",
    "when": "2026-12-22 06:13 UTC",
    "why": "W form of documented AddLocalAlternateComputerName"
+  },
+  {
+   "first_why": "Exported by kernel32, but I can't confirm Microsoft documents it",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AddLocalAlternateComputerNameA",
+   "outcome": "left: alias of 'AddLocalAlternateComputerNameA', which is no tiered answer",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "W form of the same documented function."
   }
  ],
  "AddMandatoryAce": [
@@ -425,6 +462,16 @@
    "run": "precision check 7/7",
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Documented, though deprecated, NLS calendar function in Microsoft docs"
+  },
+  {
+   "first_why": "Kernel32 export; documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Documented, though deprecated, NLS calendar function in Microsoft docs"
   }
  ],
@@ -4935,6 +4982,16 @@
    "run": "precision check 7/7",
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Documented WDK kernel-mode routine in wdm.h"
+  },
+  {
+   "first_why": "ntdll export; WDK documents DbgPrompt but unclear it counts",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK kernel-mode routine in wdm.h"
   }
  ],
@@ -16013,6 +16070,17 @@
    "verdict": "alias",
    "when": "2026-12-22 06:13 UTC",
    "why": "Nt variant of the documented WDK routine ZwCreateEvent"
+  },
+  {
+   "first_why": "Nt routine; WDK page lists it, ntdll scope ambiguous",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "ZwCreateEvent",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Nt variant of the documented WDK routine ZwCreateEvent"
   }
  ],
  "NtCreateFile": [
@@ -16136,6 +16204,17 @@
    "verdict": "alias",
    "when": "2026-12-22 06:13 UTC",
    "why": "Nt entry point of the documented WDK routine ZwDuplicateObject"
+  },
+  {
+   "first_why": "Native ntdll export; documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ZwDuplicateObject",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Nt entry point of the documented WDK routine ZwDuplicateObject"
   }
  ],
  "NtEnumerateKey": [
@@ -16249,6 +16328,17 @@
    "verdict": "alias",
    "when": "2026-12-22 06:13 UTC",
    "why": "Listed on WDK NtXxx page; Nt form of ZwLockFile"
+  },
+  {
+   "first_why": "Nt form of documented ZwLockFile; scope excludes Nt exports",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "ZwLockFile",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Listed on WDK NtXxx page; Nt form of ZwLockFile"
   }
  ],
  "NtNotifyChangeKey": [
@@ -16296,6 +16386,17 @@
    "run": "precision check 7/7",
    "verdict": "alias",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Listed on WDK NtXxx page; Nt form of ZwOpenEvent"
+  },
+  {
+   "first_why": "Nt form of documented ZwOpenEvent; scope excludes Nt exports",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "ZwOpenEvent",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Listed on WDK NtXxx page; Nt form of ZwOpenEvent"
   }
  ],
@@ -16694,6 +16795,17 @@
    "run": "precision check 7/7",
    "verdict": "alias",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Listed on Microsoft's NtXxx routines page as the Nt form"
+  },
+  {
+   "first_why": "Nt form of documented ZwUnlockFile; scope excludes Nt exports",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "ZwUnlockFile",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Listed on Microsoft's NtXxx routines page as the Nt form"
   }
  ],
@@ -20183,6 +20295,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Can't confirm a WDK doc page for the Rtl audit ACE routine"
+  },
+  {
+   "first_why": "Rtl ACE routine; unclear if WDK documents it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Can't confirm a WDK doc page for the Rtl audit ACE routine"
   }
  ],
  "RtlAddAuditAccessObjectAce": [
@@ -20214,6 +20336,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Can't confirm a WDK doc page for this Rtl audit ACE routine"
+  },
+  {
+   "first_why": "Rtl ACE routine; unclear if WDK documents it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Can't confirm a WDK doc page for this Rtl audit ACE routine"
   }
  ],
@@ -20279,6 +20411,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Can't confirm Microsoft documents the Rtl form"
+  },
+  {
+   "first_why": "Unclear whether Microsoft documents the Rtl version",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Can't confirm Microsoft documents the Rtl form"
   }
  ],
@@ -20409,6 +20551,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
    "why": "Documented WDK routine behind the ASSERT macro"
+  },
+  {
+   "first_why": "Documented status unclear; usually via ASSERT macro",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Documented WDK routine behind the ASSERT macro"
   }
  ],
  "RtlCharToInteger": [
@@ -20518,6 +20670,16 @@
    "run": "precision check 7/7",
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Documented WDK string routine in ntifs.h"
+  },
+  {
+   "first_why": "Likely documented in WDK but not certain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK string routine in ntifs.h"
   }
  ],
@@ -20659,6 +20821,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Can't confirm Microsoft documents the ntdll atom-table routines"
+  },
+  {
+   "first_why": "ntdll atom table; possibly WDK-documented, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Can't confirm Microsoft documents the ntdll atom-table routines"
   }
  ],
  "RtlCreateUnicodeString": [
@@ -20730,6 +20902,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
    "why": "Documented WDK ACL routine in ntifs.h"
+  },
+  {
+   "first_why": "Possibly documented ACL routine; unsure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Documented WDK ACL routine in ntifs.h"
   }
  ],
  "RtlDeleteAtomFromAtomTable": [
@@ -20758,6 +20940,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Can't confirm Microsoft documents the ntdll atom-table routines"
+  },
+  {
+   "first_why": "ntdll atom table; possibly WDK-documented, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Can't confirm Microsoft documents the ntdll atom-table routines"
   }
  ],
@@ -20800,6 +20992,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
    "why": "Documented WDK splay-tree routine"
+  },
+  {
+   "first_why": "Splay tree routine; documentation status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Documented WDK splay-tree routine"
   }
  ],
  "RtlDeleteSecurityObject": [
@@ -20831,6 +21033,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Can't confirm Microsoft documents this Rtl security routine"
+  },
+  {
+   "first_why": "Security object routine; documentation status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Can't confirm Microsoft documents this Rtl security routine"
   }
  ],
@@ -20896,6 +21108,16 @@
    "run": "precision check 7/7",
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Documented WDK routine in ntifs.h"
+  },
+  {
+   "first_why": "Documented siblings exist; this one unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK routine in ntifs.h"
   }
  ],
@@ -20971,6 +21193,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
    "why": "Documented WDK routine"
+  },
+  {
+   "first_why": "Documented as macro/routine in WDK; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Documented WDK routine"
   }
  ],
  "RtlEthernetAddressToStringW": [
@@ -21021,6 +21253,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Cannot confirm Microsoft documentation"
+  },
+  {
+   "first_why": "May be documented in WDK; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Cannot confirm Microsoft documentation"
   }
  ],
  "RtlExpandHashTable": [
@@ -21052,6 +21294,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Hash table routines possibly documented in WDK; cannot confirm"
+  },
+  {
+   "first_why": "Hash table routine; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Hash table routines possibly documented in WDK; cannot confirm"
   }
  ],
@@ -21094,6 +21346,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Cannot confirm documentation, unlike RtlFillMemoryUlong"
+  },
+  {
+   "first_why": "Sibling of RtlFillMemoryUlong; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Cannot confirm documentation, unlike RtlFillMemoryUlong"
   }
  ],
  "RtlFindAceByType": [
@@ -21126,6 +21388,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Cannot confirm WDK documentation"
+  },
+  {
+   "first_why": "ACE lookup routine; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Cannot confirm WDK documentation"
   }
  ],
  "RtlFindCharInUnicodeString": [
@@ -21157,6 +21429,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Cannot confirm Microsoft documentation"
+  },
+  {
+   "first_why": "Unicode string routine; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Cannot confirm Microsoft documentation"
   }
  ],
@@ -21202,6 +21484,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Cannot confirm WDK documentation"
+  },
+  {
+   "first_why": "Possibly documented in WDK; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Cannot confirm WDK documentation"
   }
  ],
  "RtlFindLongestRunSet": [
@@ -21234,6 +21526,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Clear variant documented; Set variant unconfirmed"
+  },
+  {
+   "first_why": "Bitmap routine; Clear variant documented, Set unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Clear variant documented; Set variant unconfirmed"
   }
  ],
  "RtlFindRange": [
@@ -21265,6 +21567,16 @@
    "run": "precision check 7/7",
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
+   "why": "RtlFindRange is a documented WDK range-list routine."
+  },
+  {
+   "first_why": "Rtl routine; documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
    "why": "RtlFindRange is a documented WDK range-list routine."
   }
  ],
@@ -21306,6 +21618,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Cannot confirm documentation"
+  },
+  {
+   "first_why": "Possibly documented in winnt.h docs; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Cannot confirm documentation"
   }
  ],
@@ -21408,6 +21730,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Cannot confirm Microsoft documentation"
+  },
+  {
+   "first_why": "Processor number routine; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Cannot confirm Microsoft documentation"
   }
  ],
  "RtlGetCurrentProcessorNumberEx": [
@@ -21449,6 +21781,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
    "why": "Documented WDK routine in wdm.h"
+  },
+  {
+   "first_why": "Extended features routine; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Documented WDK routine in wdm.h"
   }
  ],
  "RtlGetExtendedContextLength": [
@@ -21481,6 +21823,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Cannot confirm Microsoft documentation"
+  },
+  {
+   "first_why": "Extended context routine; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Cannot confirm Microsoft documentation"
   }
  ],
  "RtlGetExtendedFeaturesMask": [
@@ -21512,6 +21864,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Cannot confirm Microsoft documentation"
+  },
+  {
+   "first_why": "Extended features mask; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Cannot confirm Microsoft documentation"
   }
  ],
@@ -21557,6 +21919,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Cannot confirm documentation"
+  },
+  {
+   "first_why": "Interrupt time routine; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Cannot confirm documentation"
   }
  ],
  "RtlGetSystemTimePrecise": [
@@ -21588,6 +21960,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Cannot confirm documentation"
+  },
+  {
+   "first_why": "Precise system time export; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Cannot confirm documentation"
   }
  ],
@@ -21697,6 +22079,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Possibly declared in WDK ntifs.h; documentation not confirmed"
+  },
+  {
+   "first_why": "Likely undocumented ntdll export.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Possibly declared in WDK ntifs.h; documentation not confirmed"
   }
  ],
  "RtlIsNormalizedString": [
@@ -21728,6 +22120,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Rtl form's WDK documentation not confirmed"
+  },
+  {
+   "first_why": "Documented API is IsNormalizedString; Rtl form unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Rtl form's WDK documentation not confirmed"
   }
  ],
@@ -21773,6 +22175,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
+  },
+  {
+   "first_why": "Legacy large-integer routine; WDK documentation status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
   }
  ],
  "RtlLargeIntegerArithmeticShift": [
@@ -21804,6 +22216,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
+  },
+  {
+   "first_why": "Legacy large-integer routine; WDK documentation status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
   }
  ],
@@ -21837,6 +22259,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
+  },
+  {
+   "first_why": "Legacy large-integer routine; WDK documentation status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
   }
  ],
  "RtlLargeIntegerNegate": [
@@ -21868,6 +22300,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
+  },
+  {
+   "first_why": "Legacy large-integer routine; WDK documentation status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
   }
  ],
@@ -21901,6 +22343,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
+  },
+  {
+   "first_why": "Legacy large-integer routine; WDK documentation status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
   }
  ],
  "RtlLargeIntegerShiftRight": [
@@ -21932,6 +22384,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
+  },
+  {
+   "first_why": "Legacy large-integer routine; WDK documentation status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
   }
  ],
@@ -21965,6 +22427,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
+  },
+  {
+   "first_why": "Legacy large-integer routine; WDK documentation status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
   }
  ],
  "RtlLargeIntegerToChar": [
@@ -21997,6 +22469,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Possibly in old ntifs.h; documentation not confirmed"
+  },
+  {
+   "first_why": "Probably undocumented ntdll export.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Possibly in old ntifs.h; documentation not confirmed"
   }
  ],
  "RtlLocateExtendedFeature": [
@@ -22028,6 +22510,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "May be a documented WDK XState routine; not confirmed"
+  },
+  {
+   "first_why": "Documented counterpart is LocateXStateFeature; Rtl form unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "May be a documented WDK XState routine; not confirmed"
   }
  ],
@@ -22085,6 +22577,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "WDK documents RtlAbsoluteToSelfRelativeSD; this form not confirmed"
+  },
+  {
+   "first_why": "Documented counterpart is MakeSelfRelativeSD; Rtl form unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "WDK documents RtlAbsoluteToSelfRelativeSD; this form not confirmed"
   }
  ],
  "RtlNewSecurityObject": [
@@ -22117,6 +22619,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Native security routine; WDK documentation not confirmed"
+  },
+  {
+   "first_why": "Native security routine; documentation status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Native security routine; WDK documentation not confirmed"
   }
  ],
  "RtlNumberOfSetBitsUlongPtr": [
@@ -22148,6 +22660,16 @@
    "run": "precision check 7/7",
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Documented WDK bitmap routine (wdm.h)"
+  },
+  {
+   "first_why": "Likely undocumented ntdll export.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK bitmap routine (wdm.h)"
   }
  ],
@@ -22202,6 +22724,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "RtlPrefixUnicodeString is documented; unsure about the ANSI RtlPrefixString"
+  },
+  {
+   "first_why": "ntdll string routine; documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "RtlPrefixUnicodeString is documented; unsure about the ANSI RtlPrefixString"
   }
  ],
  "RtlQueryDynamicTimeZoneInformation": [
@@ -22234,6 +22766,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Not known to be documented; GetDynamicTimeZoneInformation is the documented API"
+  },
+  {
+   "first_why": "ntdll export; documentation status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Not known to be documented; GetDynamicTimeZoneInformation is the documented API"
   }
  ],
  "RtlQueryEnvironmentVariable": [
@@ -22265,6 +22807,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Documentation status of this ntdll export not confirmed"
+  },
+  {
+   "first_why": "ntdll export; documentation status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Documentation status of this ntdll export not confirmed"
   }
  ],
@@ -22310,6 +22862,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "WDK heap routine documentation not confirmed"
+  },
+  {
+   "first_why": "Documented counterpart is HeapQueryInformation; Rtl form unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "WDK heap routine documentation not confirmed"
   }
  ],
  "RtlQueryInformationAcl": [
@@ -22341,6 +22903,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Declared in ntifs.h; no Microsoft doc page I can confirm"
+  },
+  {
+   "first_why": "Native ACL routine; documentation status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Declared in ntifs.h; no Microsoft doc page I can confirm"
   }
  ],
@@ -22410,6 +22982,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
    "why": "Documented WDK run-once routine"
+  },
+  {
+   "first_why": "Documented counterpart is InitOnceBeginInitialize; Rtl form unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Documented WDK run-once routine"
   }
  ],
  "RtlRunOnceComplete": [
@@ -22441,6 +23023,16 @@
    "run": "precision check 7/7",
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Documented WDK run-once routine"
+  },
+  {
+   "first_why": "Documented counterpart is InitOnceComplete; Rtl form unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK run-once routine"
   }
  ],
@@ -22474,6 +23066,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
    "why": "Documented WDK run-once routine"
+  },
+  {
+   "first_why": "Documented counterpart is InitOnceExecuteOnce; Rtl form unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Documented WDK run-once routine"
   }
  ],
  "RtlRunOnceInitialize": [
@@ -22505,6 +23107,16 @@
    "run": "precision check 7/7",
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Documented WDK run-once routine"
+  },
+  {
+   "first_why": "Documented counterpart is InitOnceInitialize; Rtl form unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK run-once routine"
   }
  ],
@@ -22538,6 +23150,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
    "why": "Documented WDK time conversion routine (ntifs.h)"
+  },
+  {
+   "first_why": "ntdll export; documentation status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Documented WDK time conversion routine (ntifs.h)"
   }
  ],
  "RtlSelfRelativeToAbsoluteSD2": [
@@ -22569,6 +23191,16 @@
    "run": "precision check 7/7",
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Documented WDK security descriptor routine (ntifs.h)"
+  },
+  {
+   "first_why": "Likely undocumented ntdll export.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK security descriptor routine (ntifs.h)"
   }
  ],
@@ -22611,6 +23243,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Win32 counterpart documented; Rtl form's WDK documentation unconfirmed"
+  },
+  {
+   "first_why": "RMControl getter may be WDK-documented; setter unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Win32 counterpart documented; Rtl form's WDK documentation unconfirmed"
   }
  ],
  "RtlSetSecurityObject": [
@@ -22652,6 +23294,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Other Rtl heap routines are WDK-documented; RtlSizeHeap unconfirmed"
+  },
+  {
+   "first_why": "RtlSizeHeap documentation status unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Other Rtl heap routines are WDK-documented; RtlSizeHeap unconfirmed"
   }
  ],
  "RtlSplay": [
@@ -22683,6 +23335,16 @@
    "run": "precision check 7/7",
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Documented WDK splay-link routine"
+  },
+  {
+   "first_why": "RtlSplay may be WDK-documented",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK splay-link routine"
   }
  ],
@@ -22724,6 +23386,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "ExSystemTimeToLocalTime is documented; Rtl form unconfirmed"
+  },
+  {
+   "first_why": "RtlSystemTimeToLocalTime documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "ExSystemTimeToLocalTime is documented; Rtl form unconfirmed"
   }
  ],
@@ -22802,6 +23474,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Sibling routines are documented; this one unconfirmed"
+  },
+  {
+   "first_why": "Documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Sibling routines are documented; this one unconfirmed"
   }
  ],
  "RtlUpcaseUnicodeStringToOemString": [
@@ -22845,6 +23527,16 @@
    "run": "precision check 7/7",
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Documented WDK string routine (ntifs.h)"
+  },
+  {
+   "first_why": "Documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK string routine (ntifs.h)"
   }
  ],
@@ -22897,6 +23589,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
    "why": "Documented WDK character routine (wdm.h)"
+  },
+  {
+   "first_why": "RtlUpperChar may be WDK-documented",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Documented WDK character routine (wdm.h)"
   }
  ],
  "RtlWakeAllConditionVariable": [
@@ -22946,6 +23648,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Backs the RtlAnsiStringToUnicodeSize macro; own doc page unconfirmed"
+  },
+  {
+   "first_why": "RtlxAnsiStringToUnicodeSize documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Backs the RtlAnsiStringToUnicodeSize macro; own doc page unconfirmed"
   }
  ],
@@ -29357,6 +30069,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Possibly WDK-documented; cannot confirm"
+  },
+  {
+   "first_why": "Documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Possibly WDK-documented; cannot confirm"
   }
  ],
  "ZwAllocateUserPhysicalPages": [
@@ -29413,6 +30135,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "NtCancelIoFileEx is documented; ZwCancelIoFile unconfirmed"
+  },
+  {
+   "first_why": "Documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "NtCancelIoFileEx is documented; ZwCancelIoFile unconfirmed"
   }
  ],
  "ZwCancelTimer": [
@@ -29445,6 +30177,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Timer Zw routine; WDK documentation status not certain"
+  },
+  {
+   "first_why": "Likely WDK-documented, not certain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Timer Zw routine; WDK documentation status not certain"
   }
  ],
  "ZwCompareObjects": [
@@ -29476,6 +30218,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Newer native call; unclear whether Microsoft documents the Zw form"
+  },
+  {
+   "first_why": "Documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Newer native call; unclear whether Microsoft documents the Zw form"
   }
  ],
@@ -29524,6 +30276,16 @@
    "run": "precision check 7/7",
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Documented WDK kernel-mode routine for symbolic link objects"
+  },
+  {
+   "first_why": "Documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK kernel-mode routine for symbolic link objects"
   }
  ],
@@ -29587,6 +30349,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
    "why": "Documented in WDK ntifs.h"
+  },
+  {
+   "first_why": "Documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Documented in WDK ntifs.h"
   }
  ],
  "ZwFindAtom": [
@@ -29631,6 +30403,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
    "why": "Documented WDK ntifs.h routine"
+  },
+  {
+   "first_why": "Documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Documented WDK ntifs.h routine"
   }
  ],
  "ZwNotifyChangeDirectoryFile": [
@@ -29662,6 +30444,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Possibly documented in ntifs.h; not certain"
+  },
+  {
+   "first_why": "Documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Possibly documented in ntifs.h; not certain"
   }
  ],
@@ -29695,6 +30487,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Nt form is in winternl docs; Zw form uncertain"
+  },
+  {
+   "first_why": "Documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Nt form is in winternl docs; Zw form uncertain"
   }
  ],
  "ZwOpenEvent": [
@@ -29726,6 +30528,16 @@
    "run": "precision check 7/7",
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Documented WDK kernel-mode routine"
+  },
+  {
+   "first_why": "Zw routine; unclear whether WDK documents it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK kernel-mode routine"
   }
  ],
@@ -29759,6 +30571,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Job object Zw routine; documentation status unknown"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Job object Zw routine; documentation status unknown"
   }
  ],
  "ZwOpenPrivateNamespace": [
@@ -29790,6 +30612,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Private namespace Zw routine; documentation status unknown"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Private namespace Zw routine; documentation status unknown"
   }
  ],
@@ -29823,6 +30655,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Semaphore Zw routine; documentation status unknown"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Semaphore Zw routine; documentation status unknown"
   }
  ],
  "ZwOpenThread": [
@@ -29855,6 +30697,16 @@
    "verdict": "accept",
    "when": "2026-12-22 06:13 UTC",
    "why": "Documented WDK ntddk.h routine"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Documented WDK ntddk.h routine"
   }
  ],
  "ZwOpenTimer": [
@@ -29886,6 +30738,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Timer Zw routine; WDK documentation status not certain"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Timer Zw routine; WDK documentation status not certain"
   }
  ],
@@ -29938,6 +30800,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "SePrivilegeCheck documented; Zw form uncertain"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "SePrivilegeCheck documented; Zw form uncertain"
   }
  ],
  "ZwPullTransaction": [
@@ -29970,6 +30842,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "KTM routine; not among KTM Zw routines I know are documented"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "KTM routine; not among KTM Zw routines I know are documented"
   }
  ],
  "ZwQueryAttributesFile": [
@@ -30001,6 +30883,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "ZwQueryFullAttributesFile documented; this one uncertain"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "ZwQueryFullAttributesFile documented; this one uncertain"
   }
  ],
@@ -30058,6 +30950,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "Object directory query; documentation status unclear"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "Object directory query; documentation status unclear"
   }
  ],
  "ZwQueryDriverEntryOrder": [
@@ -30101,6 +31003,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Event query Zw routine; documentation status unknown"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Event query Zw routine; documentation status unknown"
   }
  ],
@@ -30161,6 +31073,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "Job object query; WDK documentation status unknown"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "Job object query; WDK documentation status unknown"
   }
  ],
@@ -30230,6 +31152,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
    "why": "NtRenameKey is documented in winternl.h; Zw form likely has no WDK page."
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
+   "why": "NtRenameKey is documented in winternl.h; Zw form likely has no WDK page."
   }
  ],
  "ZwReplaceKey": [
@@ -30273,6 +31205,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-22 06:13 UTC",
+   "why": "KeResetEvent is documented; a ZwResetEvent WDK page is doubtful."
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-22 21:49 UTC",
    "why": "KeResetEvent is documented; a ZwResetEvent WDK page is doubtful."
   }
  ],
