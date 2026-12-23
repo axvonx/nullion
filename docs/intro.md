@@ -1,0 +1,58 @@
+# The first-run intro
+
+About 20 seconds, live in the game, once per browser, before a new player's first title screen (built 2026-12-23 from
+the owner's storyboard). It ends on "Ready to play?"; Ready starts the day's first prompt directly. Skip (Esc, or
+the key in the corner) goes to the title screen instead, because starting a timed round on someone who pressed Esc would
+be unfair.
+
+## Who sees it
+
+- A browser with nothing of the game's saved (`store.usage() === 'empty'`), so nobody who has played gets it.
+  `intro.seen` is written once the day has loaded, just before it plays; where storage is blocked or full it doesn't play, rather than on every visit.
+- Reduced motion gets one still page with the same words and the Ready button.
+- Debug build: Run → First-run intro, or `?intro=1`; both restart the debug day. Any other query (`?depth=`, `?endcard=1`…) suppresses it, so deep
+  links go where they point. A headless run with a fresh profile and no query does get it.
+
+## The parts (`src/ui/intro/`)
+
+| File | What it holds |
+|---|---|
+| `film.ts` | The shots, in order (`ORDER`, `SHOTS`): length, sound cues and drawing of each, as a function of time. The layout for any screen. |
+| `cells.ts` | How things move: letters as pixel cells, the Beam style, the caret, the brackets, the light. |
+| `intro.ts` | The live half: the clock, the player's keys, skipping, and what the real game does during each shot. |
+| `../../audio/intro-sounds.ts` | One sound per cue, in C major. |
+| `writing/intro.md` | The words. Both 7 lines must start with 7, the number `strlen("nullion")` prints. |
+
+## Changing it when the world changes
+
+**The intro draws none of the world.** Its canvas holds only black, words, light and brackets; where a shot shows the
+world, the canvas is clear and the real game shows through, with the real prompt panel and a real dive. New layer art,
+2D or 3D, appears in it by itself. All it asks of the world is `IntroWorld` in `intro.ts`, so a new renderer has to
+provide only these:
+
+- `markCss()`: where the cursor's brackets are on screen (the light starts there, and the brackets leave from there);
+- `sunk`: how far the world has slid up, so the two lines stay fixed to it as the cursor falls;
+- `diveTo(depth, tier, frames)` and `returnToTop()`.
+
+What is timed by hand against the world, and so worth looking at after a big change:
+
+- `fall` in `film.ts`: the screen dims from 1.2 to 2.25 s after Enter, while the Heisenbug's dive passes Runtime into
+  Libraries (its lead is `LEAD_MS`, its length `diveMs`). A slower or longer dive needs a longer shot.
+- The two lines sit above the cursor, with a black edge so any background works (`lineY`, `edged`).
+- `WARM_FRAMES`: the world draws a few frames behind the opening black, so its slow first frame isn't seen. A 3D world
+  that loads models may need to finish loading there.
+
+The world is neither drawn nor heard while the black covers it (`worldShows`).
+
+To retime or restage it, storyboard in the animatic editor first (`art/animatic/README.md`).
+
+## Picks (owner, 2026-12-22 and 23)
+
+- **Style: Beam,** over Flaps (departure boards) and Grain (pouring pixels): letters are struck by light and cool, the
+  code collapses to a line, the dark parts from a line of light. From a 1944 oscilloscope film and light painting. It
+  stays readable at every moment, even on a phone.
+- Morphs, not cuts: the printed 7 pours into the title face, the caret opens into the game's cursor, the last line's
+  letters turn over into the question. Moves wind up, overshoot a little and settle.
+- Little text at once; the player's own keys type the name (left alone it types itself after 1.6 s).
+- Ready goes straight to the first prompt; about 20 s is fine because it can be skipped.
+- The feature trailer is separate (`pins/trailer.md`).

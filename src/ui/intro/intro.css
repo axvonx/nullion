@@ -1,0 +1,21 @@
+/* The first-run intro (docs/intro.md): a canvas above the game, a skip key and the Ready button. */
+.intro { position: fixed; inset: 0; z-index: 70; overflow: hidden; cursor: default; touch-action: manipulation; user-select: none; }
+.intro:focus { outline: none; }
+.intro canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.intro.leaving { pointer-events: none; }
+
+.intro-ready { position: absolute; left: 0; right: 0; margin-inline: auto; width: fit-content; min-width: 180px; }
+.intro-ready:focus-visible { outline: none; } /* the cursor's brackets are drawn around it */
+
+.intro-skip {
+  position: absolute; right: 12px; bottom: 10px; padding: 8px 10px;
+  font-family: var(--body); font-size: 22px; line-height: 1; color: #8b8598; background: none; border: 0; cursor: pointer;
+}
+.intro-skip:hover, .intro-skip:focus-visible { color: var(--ink); }
+/* On a phone the prompt fills the bottom of the screen. */
+.intro-skip.narrow.over-prompt { visibility: hidden; }
+
+/* The game's UI waits for the film to bring it in. */
+#app.in-intro :is(.bar, .layer-stack) { opacity: var(--intro-ui, 0); }
+#app.in-intro .console { animation: none; scale: 1 var(--intro-prompt, 0); }
+#app.in-intro .notice { display: none; }

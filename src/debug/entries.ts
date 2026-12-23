@@ -115,6 +115,19 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
     },
   ];
 
+  run.push({
+    id: 'run.intro',
+    group: 'Run',
+    label: 'First-run intro',
+    kind: 'action',
+    keywords: 'onboarding opening film new player ready',
+    run: () => {
+      ui.close();
+      demos.cancel();
+      h.playIntro();
+    },
+  });
+
   const world: Entry[] = [
     {
       id: 'world.depth',

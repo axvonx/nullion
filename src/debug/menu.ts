@@ -33,6 +33,8 @@ export interface DebugHooks {
   hud: Hud;
   game(): Game;
   restart(): void;
+  /** Restart the day and play the first-run intro over it. */
+  playIntro(): void;
   stackMode(): StackChoice;
   /** Switch Daily / Endless / True Endless; restarts. */
   setStackMode(m: StackChoice): void;

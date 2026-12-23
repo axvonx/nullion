@@ -12,8 +12,8 @@ wake: when: launch is near and the features it shows are in the game
 > the little endless end "reels" in some parts, etc.)"
 
 Separate from the intro (owner, 2026-12-22): the intro is short, plays live in the game once for new players, can be
-skipped, and hands over to the real game (being storyboarded: "Ready to play?", then the day's first prompt). The trailer is a video made near launch, because the features it shows are not
-finished.
+skipped, and hands over to the day's first prompt (`docs/intro.md`). The trailer is a video made near launch, because the
+features it shows are not finished.
 
 Decided: the Void gets one unexplained flash at the very end, nothing more, since crossing from flat to 3D is its reveal
 (`docs/void.md`). Proposed, not decided: one unbroken fall with each cut landing deeper, cut to a track composed first

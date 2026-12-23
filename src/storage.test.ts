@@ -18,6 +18,18 @@ describe('storage: the one owner of saved data', () => {
     expect(mem.getItem('nullion.debug.stats')).toBe('2');
   });
 
+  it('says whether anything of this build’s is saved: a new player has nothing', () => {
+    const mem = new MemStorage();
+    const [prod, debug] = [openStore(mem, false), openStore(mem, true)];
+    mem.setItem('someone.else', '1');
+    expect([prod.usage(), debug.usage()]).toEqual(['empty', 'empty']);
+    debug.record('stats', NUM).write(2);
+    expect([prod.usage(), debug.usage()]).toEqual(['empty', 'used']);
+    prod.record('stats', NUM).write(1);
+    expect(prod.usage()).toBe('used');
+    expect(openStore(null, false).usage()).toBe('unavailable');
+  });
+
   it('absent and unavailable storage read as none; writes say why they failed', () => {
     const s = openStore(null, false);
     expect(s.record('stats', NUM).read()).toEqual({ kind: 'none' });

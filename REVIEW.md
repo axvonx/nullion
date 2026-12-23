@@ -271,6 +271,9 @@ revives, past runs as tape cartridges, "The Full Stack", the fast-dive button, a
 
 ## 4. Feel checks in the browser (can't be judged from screenshots)
 
+- First-run intro (2026-12-23): play it in a private window, or 🐞 → Run → First-run intro. Listen above all: its
+  small sounds were raised to sit with the game's by measurement, not by ear. Then the fall into Libraries, the light
+  opening after Ready, and a phone. Its words are drafts in `writing/intro.md`. How to change any of it: `docs/intro.md`.
 - Prompt desk (2026-12-07, debug build): open the 🐞, press the wide **Prompt desk** button at its foot. Search or
   Random, type answers with no clock; each says its tier and frames, or, when rejected, whether it sits in an Inbox,
   in another category, or nowhere. Copy log hands the desk's misses to Claude, like play's export. Does it work the

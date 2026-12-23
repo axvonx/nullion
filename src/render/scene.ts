@@ -1000,6 +1000,30 @@ export class Scene {
     }
   }
 
+  /**
+   * Back at the top of the stack at once and at rest: no dive, reaction, crossing or pending arrival, and no sound of
+   * going there (the first-run intro, once its fall is hidden).
+   */
+  returnToTop() {
+    this.setTarget(0, true);
+    this.lastLayer = 0;
+    sound.setLayer(layersFor(this.stackMode)[0]!.id);
+    this.lastForm = undefined;
+    this.reaction = undefined;
+    this.reactionLandedAt = -Infinity;
+    this.paint.release(performance.now());
+    this.pendingArrival = null;
+    this.pops = [];
+    this.cross = undefined;
+    this.tearUntil = 0;
+    this.landThudStart = -Infinity;
+  }
+
+  /** How far the world has slid up from the top of the stack, in scene px. */
+  get sunk(): number {
+    return worldY(this.cam, this.stackMode) - worldY(0, this.stackMode);
+  }
+
   /** Start a tier reaction now. `leakNow: false` defers the leak's screen copies to the landing (mid-dive they'd smear). */
   react(tier: TierId, leakNow = true) {
     const now = performance.now();

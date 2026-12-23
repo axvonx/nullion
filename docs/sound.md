@@ -88,6 +88,13 @@ for bit flip"). The effect calls `beat` from the same timers as the picture, so 
   its idle loop. Cancelling the name (the next reveal, unwinding) drops the beats not yet played; the voices are
   tracked, so the next reaction cuts them.
 
+## The first-run intro
+
+One short sound per moment of the film (`IntroBeat`, `src/audio/intro-sounds.ts`; the moments are listed per shot in
+`src/ui/intro/film.ts`), in C major from C5. The dive in the middle and the first round make their own usual sounds.
+The small ones are lifted by `LIFT` to sit with the game's, measured with `exportWav`. A browser stays silent until
+the player's first key or tap, so an untouched intro plays without sound.
+
 ## Seeing sound: cues
 
 Every world sound shows where it came from (owner, 2026-12-06, SFX lab round 7; `src/render/sound-cues.ts`): a small

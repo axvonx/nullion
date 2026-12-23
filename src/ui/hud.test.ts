@@ -1140,6 +1140,9 @@ describe('title screen', () => {
     expect(mount.querySelector('[data-el="tutCallout"]')!.textContent).toContain('Ready to play?');
     expect(mount.querySelector('[data-el="tutNext"]')!.textContent).toBe('Back to nullion');
     expect(mount.querySelector<HTMLElement>('[data-el="tutSkip"]')!.hidden).toBe(true);
+    // Leaving stops the line still typing, too: left running, its timer outlived this file and failed CI (2026-12-23).
+    mount.querySelector<HTMLButtonElement>('[data-el="tutNext"]')!.click();
+    expect(mount.classList.contains('in-tutorial')).toBe(false);
   });
 
   it('tutorial timeout shows standalone vignette + Okay step in the same bottom slot, then types APL and dives', async () => {

@@ -17,7 +17,8 @@ import { $, elementsOf, framesLabel, refLink, replay, setSqText, setText, sqSep 
 import { END_CARD_HTML, EndCard, rowsOf, type RecordRow , type EndlessHook } from './end-card';
 import { REVEAL_HTML, REVEAL_MS, Reveal } from './reveal';
 import { TableCheck, type TableCheckOpts } from './table-check';
-import { Tutorial } from './tutorial';
+import { TUTORIAL_QUESTION, Tutorial } from './tutorial';
+import { Intro } from './intro/intro';
 import { mountPrefsMenu } from './prefs-menu';
 import { GameMenu, type MenuRunActions } from './menu';
 import { createModal, type ModalHandle } from './modal';
@@ -211,6 +212,9 @@ export class Hud {
   private layerStack: LayerStack;
   private binder: FieldManualBinder;
   private titleOpen = false;
+  /** The first-run intro, while its layer is up; and whether it still holds the title screen back. */
+  private intro: Intro | undefined;
+  private introHoldsTitle = false;
   private titleTimer = 0;
   private topicKey = '';
   /** Cached bottom edge of the top HUD bar (CSS px), updated on resize/slot change to avoid 60Hz forced reflow. */
@@ -383,7 +387,7 @@ ${REVEAL_HTML}`;
     this.menu = new GameMenu(mount, this.els.barLeft, {
       game: () => this.game,
       clock: () => this.clock(),
-      busy: () => this.hasOpenOverlay() || this.tutorial.isActive,
+      busy: () => this.hasOpenOverlay() || this.tutorial.isActive || this.introHoldsTitle || this.intro !== undefined,
       openManual: () => this.openManual(),
       openSettings: () => prefsMenu.open(),
       runActions: () => {
@@ -951,6 +955,70 @@ ${REVEAL_HTML}`;
     }, still ? TELEPORT_STILL_MS : TELEPORT_MS);
   }
 
+  /** The intro is about to play: the UI stays hidden, and out of reach, while the day loads. */
+  expectIntro() {
+    this.introHoldsTitle = true;
+    this.root.classList.add('in-intro');
+    this.root.inert = true;
+  }
+
+  /** The intro won't play after all: on to the title. */
+  dropIntro() {
+    this.introHoldsTitle = false;
+    this.root.classList.remove('in-intro');
+    this.root.inert = false;
+    this.syncTitle();
+  }
+
+  /**
+   * The first-run intro (src/ui/intro, docs/intro.md) over a day that hasn't started: it borrows the prompt panel and
+   * the world for its middle, then starts round 1, or, skipped, leaves the player on the title screen.
+   */
+  playIntro() {
+    const g = this.game;
+    const scene = this.scene;
+    enforce(g && scene, 'Hud.playIntro before bind() and setGame()');
+    enforce(g.phase.kind === 'ready' && g.mode === 'daily' && !this.scrollMode, 'the intro plays over a daily stack that has not started');
+    enforce(!this.intro, 'the intro is already playing');
+    this.introHoldsTitle = true;
+    this.demo = true;
+    this.demoPrompt = TUTORIAL_QUESTION.prompt;
+    this.root.classList.add('demo');
+    if (this.form) this.showPrompt(this.demoPrompt, Infinity); // else the first update() shows it, with the form it picks
+    this.input.disabled = true;
+    this.syncTitle();
+    this.intro = new Intro({
+      world: scene,
+      root: this.root,
+      prompt: this.els.console,
+      input: this.input,
+      reset: () => {
+        this.endDemo();
+        this.layerStack.closeRarity(0);
+        this.layerStack.flushTo(0, g.mode);
+      },
+      toTitle: () => {
+        this.introHoldsTitle = false;
+        this.syncTitle();
+      },
+      play: () => {
+        if (this.game !== g || g.phase.kind !== 'ready') return; // the day was restarted from the debug menu meanwhile
+        g.start(this.clock());
+        this.introHoldsTitle = false;
+        this.onPhaseChange();
+      },
+      done: () => {
+        this.intro = undefined;
+        this.introHoldsTitle = false;
+      },
+    });
+  }
+
+  /** Whether the world can be seen: the intro covers it for most of its length, and then the scene need not draw. */
+  get worldShows(): boolean {
+    return this.intro?.worldShows ?? true;
+  }
+
   private startFromTitle(now: number) {
     const g = this.game;
     if (!g || g.phase.kind !== 'ready') return;
@@ -963,7 +1031,7 @@ ${REVEAL_HTML}`;
   }
 
   private syncTitle() {
-    const want = this.game?.phase.kind === 'ready' && !this.scrollMode && !this.demo && !this.teleporting;
+    const want = this.game?.phase.kind === 'ready' && !this.scrollMode && !this.demo && !this.teleporting && !this.introHoldsTitle;
     if (want) this.showTitle();
     else this.hideTitle();
   }
@@ -1030,6 +1098,7 @@ ${REVEAL_HTML}`;
   /** Per-frame refresh of the timed parts, the console's form and the panels' float. */
   update(now: number, depthShown: number, wall: number = now) {
     this.syncTitle();
+    this.intro?.update(now);
     this.menu.update(wall);
     if (this.titleOpen) this.positionTitle();
     const activeMode = this.game?.mode ?? 'daily';
@@ -1041,7 +1110,8 @@ ${REVEAL_HTML}`;
     this.layerStack.setTopOffset(this.barBottomCss > 0 ? Math.max(50, this.barBottomCss + 6) : 52);
     this.layerStack.setVisible(!this.titleOpen && look('layerStack') === 'on');
     // In active play (and the interactive tutorial), hold the RHS stack during dives so newly reached layers appear only when triggered.
-    if (!this.tutorial.isActive && (this.scrollMode || this.demo || !this.game || this.game.phase.kind === 'ready')) {
+    // The intro's fall is only a taste: its stack stays as it is.
+    if (!this.tutorial.isActive && !this.intro && (this.scrollMode || this.demo || !this.game || this.game.phase.kind === 'ready')) {
       this.layerStack.sync(depthShown, activeMode, { animate: !this.scrollMode, reduced: reducedMotion() });
     }
     if (rulesFor(activeMode).realmNav && !this.els.teNav.hidden) {

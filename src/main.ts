@@ -19,7 +19,7 @@ import { prepareSingularityScore } from './render/singularity';
 import { ENDLESS_SINGULARITY_DEPTH } from './core/modes';
 import { DEFAULT_SETTINGS, settings, type Settings } from './settings';
 import { prefs } from './prefs';
-import { requestPersistentStorage, store, type Problem } from './storage';
+import { requestPersistentStorage, sameShape, store, type Problem } from './storage';
 import { sound } from './audio/sound';
 import { startFavicon } from './ui/favicon';
 import { rowsOf } from './ui/end-card';
@@ -95,7 +95,14 @@ async function boot() {
   window.addEventListener('pointerdown', () => sound.unlock(), { once: true });
   window.addEventListener('keydown', () => sound.unlock(), { once: true });
 
+  // A new player (nothing of the game's saved in this browser) gets the intro once, over the day once it has loaded.
+  // Debug links go where they point; `?intro=1` plays it there, over a fresh day.
+  const debugQuery = DEBUG && location.search !== '';
+  const introLink = debugQuery && new URLSearchParams(location.search).has('intro');
+  const playIntro = introLink || (!debugQuery && store.usage() === 'empty');
+
   const hud = new Hud(mount);
+  if (playIntro) hud.expectIntro();
   const scene = new Scene(hud.canvasEl);
   scene.collect = (entryId, layer) => manualStore.log(entryId, layer);
   // The game in play and its saves (src/game/session.ts): one per (re)start, set by startDay().
@@ -236,7 +243,9 @@ async function boot() {
   window.addEventListener('blur', syncBackground);
   window.addEventListener('focus', syncBackground);
   syncBackground();
-  await startDay();
+  if (introLink) endlessDebugMode = 'off';
+  await startDay(introLink);
+  if (introLink) hud.setScrollMode(false);
   // Saved data that couldn't be read was reset (its text kept in a quarantine slot): say so, after the day's own
   // notices, for every record whose reader doesn't say it in its own words; later ones as they happen.
   const tellStorage = (ps: readonly Problem[]) => {
@@ -279,12 +288,19 @@ async function boot() {
   // Debug: ?perf=1 measures the scene's frame time and prints it into the page title (read by headless runs).
   if (DEBUG && new URLSearchParams(location.search).has('perf')) (await import('./debug/perf')).measureFrames(scene);
   scene.markStarted();
+  if (playIntro) {
+    // Marked as seen before it plays; where that can't be kept it doesn't play, rather than play on every visit.
+    if (introLink || store.record('intro.seen', sameShape({ on: true })).write({ on: true }) === 'ok') hud.playIntro();
+    else hud.dropIntro();
+  }
 
   const tick = (now: number) => {
     const wall = clock();
     if (game.tick(wall)) hud.onPhaseChange();
     flushSave();
-    scene.tick(now);
+    // Behind the intro's black nothing of the world shows, so it neither draws nor hums.
+    if (hud.worldShows) scene.tick(now);
+    else sound.setHum(null);
     hud.update(now, scene.displayDepth, wall);
     requestAnimationFrame(tick);
   };
@@ -346,6 +362,13 @@ async function boot() {
       hud,
       game: () => game,
       restart: () => restart(true),
+      playIntro: () => {
+        endlessDebugMode = 'off';
+        startDay(true).then(() => {
+          hud.setScrollMode(false);
+          hud.playIntro();
+        }).catch(showFatal);
+      },
       stackMode: () => endlessDebugMode,
       setStackMode: (m) => {
         endlessDebugMode = m;

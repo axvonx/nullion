@@ -1,0 +1,229 @@
+// @vitest-environment happy-dom
+import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
+import { PROMPTS_PER_DAY } from '../../core/layers';
+import { TIERS, TIER_IDS } from '../../core/tiers';
+import { Game, READ_MS } from '../../game/game';
+import { looks } from '../../looks';
+import type { Scene } from '../../render/scene';
+import { bankTestSet } from '../../test-support/bank-set';
+import { Hud } from '../hud';
+import { TUTORIAL_QUESTION, loadTutorialAnswerSet } from '../tutorial';
+import { NAME, ORDER, SHOTS, layoutFor, rowsOf } from './film';
+import { INTRO_ANSWER, introWords } from './intro';
+
+const SET = await bankTestSet();
+
+beforeAll(() => {
+  // A stand-in 2D context that inks a few pixels, so each letter has cells but draws cheaply (CI is slow).
+  const ctx = new Proxy({}, {
+    get: (_t, prop) => {
+      if (prop === 'getImageData') return (_x: number, _y: number, w: number, h: number) => ({ data: new Uint8ClampedArray(w * h * 4).fill(255, 0, 32) });
+      if (prop === 'createRadialGradient' || prop === 'createLinearGradient') return () => ({ addColorStop: () => undefined });
+      if (prop === 'measureText') return (s: string) => ({ width: s.length * 6 });
+      return () => undefined;
+    },
+    set: () => true,
+  });
+  HTMLCanvasElement.prototype.getContext = ((kind: string) => (kind === '2d' ? ctx : null)) as never;
+  HTMLCanvasElement.prototype.toDataURL = () => 'data:,';
+});
+beforeEach(() => looks.set({ motion: 'full' }));
+
+/** Only what the HUD and the intro ask of the world. */
+class FakeWorld {
+  displayDepth = 0;
+  sunk = 0;
+  diving = false;
+  fx = { jiggle: 0, freeze: false, hang: false, flip: 'none' as const };
+  dives: unknown[][] = [];
+  returns = 0;
+  markCss = () => ({ top: 250, bottom: 320, left: 490, right: 534 });
+  diveTo(...a: unknown[]) {
+    this.dives.push(a);
+    this.displayDepth = a[0] as number;
+  }
+  returnToTop() {
+    this.returns++;
+    this.displayDepth = 0;
+  }
+  setVignette() {}
+  setHold() {}
+  setLowTime() {}
+  clearTitleGlitches() {}
+  triggerTitleGlitch() {}
+  introDive() {}
+  cursorLook() {
+    return undefined;
+  }
+}
+
+function setup() {
+  document.body.innerHTML = '<div id="app"></div>';
+  const root = document.getElementById('app')!;
+  const hud = new Hud(root);
+  const world = new FakeWorld();
+  let now = 1000;
+  hud.bind(world as unknown as Scene, () => now);
+  const game = new Game(SET, 1, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'daily' });
+  hud.setGame(game, '2026-12-23');
+  hud.playIntro();
+  const step = (s: number) => {
+    for (const end = now + s * 1000; now < end; ) {
+      now += 1000 / 60;
+      game.tick(now);
+      hud.update(now, world.displayDepth, now);
+    }
+  };
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+  const key = (k: string) => document.body.dispatchEvent(new KeyboardEvent('keydown', { key: k, bubbles: true, cancelable: true }));
+  const until = (done: () => boolean, what: string) => {
+    for (let i = 0; i < 2000 && !done(); i++) step(1 / 60);
+    expect(done(), what).toBe(true);
+  };
+  const titleUp = () => !$('[data-el="titleScreen"]').hidden && root.classList.contains('on-title');
+  return { root, hud, world, game, step, $, key, until, titleUp, input: $<HTMLInputElement>('#guess'), ready: () => !$('.intro-ready').hidden };
+}
+
+describe('the first-run intro', () => {
+  it('its facts are the game’s: seven letters, prompts and tiers, and a real answer of its tier', async () => {
+    const words = introWords(false);
+    expect([NAME.length, PROMPTS_PER_DAY, TIER_IDS.length]).toEqual([7, 7, 7]);
+    expect([words.prompts[0], words.kinds[0]]).toEqual(['7', '7']);
+    const entry = (await loadTutorialAnswerSet()).entries(TUTORIAL_QUESTION.id).find((e) => e.name === INTRO_ANSWER.name);
+    expect(entry?.tier).toBe(INTRO_ANSWER.tier);
+  });
+
+  it('plays by itself, dives for real, waits on Ready, then starts the day’s first prompt without the title', () => {
+    const h = setup();
+    expect(h.root.inert).toBe(true);
+    let sawTitle = false;
+    let typed = '';
+    h.until(() => {
+      sawTitle ||= h.titleUp();
+      if (h.input.value.length > typed.length) typed = h.input.value;
+      return h.ready();
+    }, 'the Ready button shows');
+    expect(typed).toBe(INTRO_ANSWER.name);
+    const { frames } = TIERS[INTRO_ANSWER.tier];
+    expect(h.world.dives).toEqual([[frames, INTRO_ANSWER.tier, frames]]);
+    expect([h.world.returns, h.world.displayDepth]).toEqual([1, 0]);
+    h.step(5); // it waits as long as the player likes
+    expect(h.game.phase.kind).toBe('ready');
+    h.$<HTMLButtonElement>('.intro-ready').click();
+    h.until(() => h.game.phase.kind === 'reading', 'round 1 starts');
+    h.until(() => !h.$('.intro'), 'the intro leaves');
+    expect(sawTitle || h.titleUp()).toBe(false);
+    expect(h.root.inert).toBe(false);
+    expect(h.root.className).not.toMatch(/in-intro|demo/);
+    expect(h.root.style.cssText).not.toContain('--intro');
+    h.step(READ_MS / 1000);
+    expect([h.game.phase.kind, h.input.disabled, h.input.value]).toEqual(['answering', false, '']);
+  });
+
+  it('any key types the next letter, sooner than it would by itself', () => {
+    const time = (keys: string) => {
+      const h = setup();
+      h.step(0.3);
+      for (const k of keys) {
+        h.key(k);
+        h.step(0.05);
+      }
+      let s = 0;
+      h.until(() => ((s += 1 / 60), h.world.dives.length > 0), 'the dive');
+      h.key('Escape'); // done with this one: it listens on the window
+      h.step(1);
+      return s;
+    };
+    expect(time('qwertyu')).toBeLessThan(time('') - 1);
+  });
+
+  it('leaves the browser its own keys, and keeps the menu shut from the moment it is expected', () => {
+    const h = setup();
+    h.step(0.3);
+    const f5 = new KeyboardEvent('keydown', { key: 'F5', bubbles: true, cancelable: true });
+    document.body.dispatchEvent(f5);
+    expect(f5.defaultPrevented).toBe(false);
+    expect(document.activeElement).toBe(h.$('.intro')); // so a screen reader reads its label
+
+    document.body.innerHTML = '<div id="app"></div>';
+    const root = document.getElementById('app')!;
+    const hud = new Hud(root);
+    hud.expectIntro();
+    document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true }));
+    expect([root.inert, root.querySelector<HTMLElement>('.game-menu')!.hidden]).toEqual([true, true]);
+    hud.dropIntro();
+    expect([root.inert, root.classList.contains('in-intro')]).toEqual([false, false]);
+    h.key('Escape');
+    h.step(1);
+  });
+
+  // One moment inside every shot before Ready, and Ready itself.
+  it.each([0.5, 3, 4.5, 6, 7.5, 9, 10.5, 12.5, 14.5, 17, 21])('Esc at %f s goes to the title screen, with nothing left behind', (at) => {
+    const h = setup();
+    h.step(at);
+    h.key('Escape');
+    h.step(1.5);
+    expect(h.$('.intro')).toBeNull();
+    expect(h.titleUp()).toBe(true);
+    expect(h.$('.game-menu').hidden).toBe(true); // Esc was the intro's
+    expect([h.game.phase.kind, h.world.displayDepth, h.input.value, h.root.inert]).toEqual(['ready', 0, '', false]);
+    expect(h.root.className).not.toMatch(/in-intro|demo/);
+    h.$<HTMLButtonElement>('[data-el="titleStart"]').click();
+    expect(h.game.phase.kind).toBe('reading');
+  });
+
+  it('under reduced motion is one still page: no dive, nothing typed, and Ready starts round 1 at once', () => {
+    looks.set({ motion: 'reduced' });
+    const h = setup();
+    h.step(8);
+    expect(h.ready()).toBe(true);
+    expect([h.world.dives.length, h.input.value]).toEqual([0, '']);
+    h.key('Enter');
+    expect([h.game.phase.kind, h.$('.intro')]).toEqual(['reading', null]);
+    h.step(0.1);
+    expect(h.root.classList.contains('demo')).toBe(false);
+  });
+
+  it('the world draws only while some of it can show', () => {
+    const h = setup();
+    h.step(1);
+    expect(h.hud.worldShows).toBe(false);
+    h.until(() => h.world.dives.length > 0, 'the dive');
+    expect(h.hud.worldShows).toBe(true);
+    h.until(h.ready, 'Ready');
+    expect(h.hud.worldShows).toBe(false);
+  });
+});
+
+describe('the intro’s film', () => {
+  it('runs about 20 seconds when nobody touches it', () => {
+    const timed = ORDER.map((id) => SHOTS[id].sec).filter(Number.isFinite).reduce((a, b) => a + b, 0);
+    expect(timed).toBeGreaterThan(15);
+    expect(timed).toBeLessThan(18); // plus the typing and the wait on Ready
+  });
+
+  it('pairs the last line with the question letter for letter, in one row or two', () => {
+    for (const narrow of [false, true]) {
+      const rows = rowsOf('Rarer answers unwind further', 'Ready to play?', narrow);
+      expect(rows).toHaveLength(narrow ? 2 : 1);
+      for (const [a, b] of rows) expect(a).toHaveLength(b.length);
+      expect(rows.at(-1)![1].trim()).toBe('Ready to play?');
+      expect(rows.map(([a]) => a.trim()).join(' ')).toBe('Rarer answers unwind further');
+    }
+  });
+
+  it.each([[320, 568, 2], [390, 844, 2], [844, 390, 2], [820, 1180, 2], [1280, 720, 1], [1440, 900, 2], [2560, 1440, 1], [3440, 1440, 1]])('fits a %i × %i screen', (w, h, ratio) => {
+    const A = layoutFor(w, h, ratio, 2);
+    const words = introWords(false);
+    const code = A.narrow ? 'strlen("' : 'printf("%zu\\n", strlen("';
+    const name = (NAME.length * 9 - 2) * A.name;
+    const widths = {
+      name: name * A.zoom + 6 * A.name * A.zoom,
+      code: (code.length + 4 + 1) * 8 * A.code + name + 5 * A.code,
+      line: 7 * A.seven + (Math.max(words.prompts.length, words.kinds.length) + 1) * 8 * A.line,
+      last: (Math.max(...rowsOf(words.rarer, words.ready, A.narrow).map(([a]) => a.length)) + 1) * 8 * A.last,
+    };
+    for (const [what, px] of Object.entries(widths)) expect(px, what).toBeLessThanOrEqual(A.W);
+    for (const cell of [A.code, A.name, A.seven, A.line, A.last, A.hint]) expect(Number.isInteger(cell)).toBe(true);
+  });
+});

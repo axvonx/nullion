@@ -100,7 +100,7 @@ describe('main.ts wiring (B5)', () => {
   it('attaches the save triggers only after the first game exists', async () => {
     const { readFileSync } = await import('node:fs');
     const main = readFileSync('src/main.ts', 'utf8');
-    const firstGame = main.indexOf('await startDay();');
+    const firstGame = main.search(/^  await startDay\(/m);
     expect(firstGame).toBeGreaterThan(0);
     // Hiding the tab while the bank loaded used to flush a game that didn't exist yet (crash page).
     for (const trigger of ["addEventListener('pagehide', flushSave)", "if (document.visibilityState === 'hidden') flushSave();"]) {

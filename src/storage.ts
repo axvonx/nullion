@@ -30,6 +30,7 @@ export const KEY_NAMES = [
   'prefs',
   'settings',
   'looks.4',
+  'intro.seen', // the first-run intro has played (docs/intro.md)
   'void.entered', // the player has been through "Here goes Nothing" (docs/void.md); the debug build only, for now
   // Debug builds only (the inspector's own state).
   'view',
@@ -96,6 +97,8 @@ export interface Store {
   family<T>(name: FamilyName, codec: Codec<T>, opts?: ReadOpts): Family<T>;
   /** `defaults` fill fields a saved object lacks (a setting added since); the codec sees the merged object. */
   live<T extends object>(name: KeyName, codec: Codec<T>, defaults: T): Live<T>;
+  /** Whether this browser holds anything of the game's: 'empty' is a new player. */
+  usage(): 'empty' | 'used' | 'unavailable';
   /** Every unreadable record found so far, for the player-facing notice. */
   problems(): readonly Problem[];
   onProblem(fn: (p: Problem) => void): () => void;
@@ -244,6 +247,20 @@ export function openStore(backend: SaveStorage | null, debug: boolean): Store {
           return () => subs.delete(fn);
         },
       };
+    },
+    usage() {
+      if (!backend) return 'unavailable';
+      const mine = storageKey('', debug);
+      const others = debug ? null : storageKey('', true); // the debug build's keys start with production's prefix
+      try {
+        for (let i = 0; i < backend.length; i++) {
+          const k = backend.key(i);
+          if (k?.startsWith(mine) && !(others && k.startsWith(others))) return 'used';
+        }
+      } catch {
+        return 'unavailable';
+      }
+      return 'empty';
     },
     problems: () => problems,
     onProblem(fn) {

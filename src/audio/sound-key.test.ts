@@ -68,6 +68,9 @@ describe('game sound effects are in C major', () => {
     // Runs of beats walk their notes by `i`; the Heisenbug's ghosts pick at random, so play plenty.
     for (let i = 0; i < 40; i++) play(`playNameBeat ${beat} ${i}`, (s) => s.playNameBeat({ beat, i, n: 40 }));
   }
+  for (const beat of ['key', 'pull', 'code', 'enter', 'print', 'wipe', 'rise', 'land', 'split', 'settle', 'over', 'jump', 'light', 'up', 'flip', 'button', 'press', 'open', 'arrive'] as const) {
+    for (let i = 0; i < 20; i++) play(`playIntro ${beat} ${i}`, (s) => s.playIntro(beat, i));
+  }
   for (const tier of TIER_IDS) {
     play(`playTier ${tier}`, (s) => s.playTier(tier, 'kernel'));
     for (const frames of [1, 3, 8, 13]) {

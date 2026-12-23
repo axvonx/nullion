@@ -1,5 +1,6 @@
 import { makeBus, playSingularityBloom, playSingularityScore, renderScoreBed, type ScoreBed, type ScoreCues } from './singularity-score';
 import { enforce } from '../core/enforce';
+import { playIntroBeat, type IntroBeat } from './intro-sounds';
 import type { LayerId } from '../core/layers';
 import { C_MAJOR, C_PENTATONIC, hzOf, nearestInKey, sfxHz, type NoteName } from './tonal';
 import { LAYER_ART } from '../layers';
@@ -1280,6 +1281,19 @@ export class SoundEngine {
         for (let i = 0; i < 10; i++) blip(N(i % 2 ? 14 : 7), t + 0.02 + i * 0.045, 0.035, 0.035, Math.cos((i / 10) * Math.PI * 2) * 0.7);
         break;
     }
+  }
+
+  /** One sound of the first-run intro (src/audio/intro-sounds.ts); `i` counts repeats of it. */
+  playIntro(beat: IntroBeat, i: number) {
+    const ctx = this.ensureCtx();
+    if (!ctx) return;
+    const play = () => playIntroBeat(this.kit(ctx), ctx.currentTime, beat, i);
+    if (!('resume' in ctx) || ctx.state !== 'suspended') return play();
+    // The intro runs unattended, and on a stopped clock its sounds would pile up and all play at the first key: late is never.
+    const asked = performance.now();
+    void (ctx as AudioContext).resume().then(() => {
+      if (performance.now() - asked < 150) play();
+    });
   }
 
   /** End-of-day backtrace reveal: warm resolved FM + chiptune chord. */

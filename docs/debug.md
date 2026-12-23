@@ -48,6 +48,7 @@ screenshots of the old surfaces and the B × D hybrid prototypes, is in `.lavish
 - **Link** copies `?endless`, `?seed`, `?look.*` and (scroll mode) `?depth` for the current state; settings that a
   link can't carry yet are named in the notice. Clipboard writes fail on plain-http LAN addresses (a phone on the dev
   server): a prompt shows the text instead.
+- **The first-run intro:** Run → First-run intro, or `?intro=1`; any other query keeps it from playing (`docs/intro.md`).
 - **Phones** (≤ 720 px, or coarse pointer ≤ 1024 px): a bottom sheet above the keyboard, half or full height (▴/▾).
   Desktop: a dock on the right.
 
