@@ -1,0 +1,262 @@
+[
+ {
+  "id": "mm-tiles",
+  "name": "The loose floor",
+  "tagline": "Sixteen small things, or one big one.",
+  "look": "Little cream tiles with a lamp each and two stubby feet mill about on the floor. When they climb into a square they close up into one slab with one big lamp.",
+  "why": "Memory is handed out in small pages, and the system can gather many of them into one huge page that is quicker to look up. It can split it again when it has to.",
+  "source": "checked: https://docs.kernel.org/admin-guide/mm/transhuge.html (khugepaged collapses basic pages into huge pages); quicker lookup and splitting are from memory",
+  "dup": "No huge page idea found in the game. The buddy rack prop splits and joins blocks by halves, a near idea.",
+  "refs": [],
+  "took": "From swarm films: pieces that share one aim read as one being, and you can count what moved.",
+  "layers": [
+   {
+    "layer": "kernel-mm",
+    "form": "The loose floor",
+    "differs": "The tiles hop up into a square that becomes one slab and looks about, until an arm on a post flicks a corner out and the whole thing tumbles back into a crowd.",
+    "rarity": "uncommon",
+    "sketch": "mm-tiles-kernel-mm"
+   }
+  ]
+ },
+ {
+  "id": "mm-squeeze",
+  "name": "The squeeze-box",
+  "tagline": "Why throw it out when it folds so small?",
+  "look": "A walking flower press: two wooden boards for jaws, wing nuts that screw themselves down, and one eye on top. A fat page goes in and is pressed to a sliver.",
+  "why": "Before moving memory out to the slow disk, the system can squash it and keep it close by. When it is wanted again it is unsquashed.",
+  "source": "checked: https://docs.kernel.org/admin-guide/mm/zswap.html",
+  "dup": "No compression idea found in this layer. The swap tank prop is the disk this avoids.",
+  "refs": [],
+  "took": "From the faceless carpet: the whole body does the acting, here by gaping and clamping.",
+  "layers": [
+   {
+    "layer": "kernel-mm",
+    "form": "The squeeze-box",
+    "differs": "It gapes, takes the page off the tipped shelf, screws itself flat on it, waddles a few steps, then springs open and spits the page back at full size.",
+    "rarity": "common",
+    "sketch": "mm-squeeze-kernel-mm"
+   }
+  ]
+ },
+ {
+  "id": "mm-wire",
+  "name": "The empty promise",
+  "tagline": "Very big. Entirely empty.",
+  "look": "What looks like one massive golden block with a weight painted on it, four rod legs and one proud eye on a stalk. The paint is only a shell over nine empty compartments, and a compartment turns solid only when something lands in it.",
+  "why": "A program can be promised far more memory than it really gets. A real page is handed over only at the moment the program first uses it.",
+  "source": "checked: https://docs.kernel.org/admin-guide/mm/concepts.html (demand paging); \"only on first touch\" is from memory of the same mechanism",
+  "dup": "Nothing with this idea found. The read-ahead hopper prop fetches early, which is the opposite.",
+  "refs": [],
+  "took": "From line-drawn animation: an outline is enough to act with.",
+  "layers": [
+   {
+    "layer": "kernel-mm",
+    "form": "The empty promise",
+    "differs": "It struts as a huge heavy block until its painted shell drops open and it is nothing but empty frames; a ball lands in one compartment and only that one turns solid, then a second, and the other seven stay empty.",
+    "rarity": "uncommon",
+    "sketch": "mm-wire-kernel-mm"
+   }
+  ]
+ },
+ {
+  "id": "blk-parity",
+  "name": "The four that are one",
+  "tagline": "Lose one and the others remember it.",
+  "look": "Four floating cubes move together like one head. Three show dots and the fourth shows how many dots they have altogether.",
+  "why": "Data can be spread over several disks with a running total kept on the side. If any one disk dies, the others can work out what was on it.",
+  "source": "checked: https://man7.org/linux/man-pages/man4/md.4.html (RAID 4 and 5 parity); rebuilding from the rest is from memory. The pip total stands in for the real XOR.",
+  "dup": "No prop rebuilds lost data. The dot total stands in for the real sum, which works bit by bit.",
+  "refs": [],
+  "took": "From brick and swarm films: a body made of parts that can be counted can also be rebuilt.",
+  "layers": [
+   {
+    "layer": "kernel-block",
+    "form": "The four that are one",
+    "differs": "A swinging crate smashes one cube, the other three lean in, and a new cube grows in the gap with the same number of dots.",
+    "rarity": "rare",
+    "sketch": "blk-parity-kernel-block"
+   }
+  ]
+ },
+ {
+  "id": "blk-flush",
+  "name": "The early stamper",
+  "tagline": "Done! (Still here.)",
+  "look": "An open-framed chest on four legs with a stamping arm on its back and a bell on its side. Every crate it takes in stays in plain sight inside it.",
+  "why": "A disk may report that a write is finished while the data is still in its own quick memory. A flush forces it to really put the data away.",
+  "source": "checked: https://docs.kernel.org/block/writeback_cache_control.html",
+  "dup": "The plug prop holds requests before they are sent and claims nothing. This one claims to be done.",
+  "refs": [],
+  "took": "From the closet-door film: an ordinary object shows its state on the outside.",
+  "layers": [
+   {
+    "layer": "kernel-block",
+    "form": "The early stamper",
+    "differs": "It raises a green tick the moment each crate drops in, swells with pride, then the bell rings and everything falls through its floor into the hatch.",
+    "rarity": "uncommon",
+    "sketch": "blk-flush-kernel-block"
+   }
+  ]
+ },
+ {
+  "id": "blk-retry",
+  "name": "The reel that will not wait",
+  "tagline": "Hello? Hello? Right, that is three.",
+  "look": "A big fishing reel on two legs with a sand glass on its head and a long rod for an arm. It dangles a crate into a well.",
+  "why": "A request that the disk never answers is not waited on for ever. It is timed out, tried again, and in the end reported as an error.",
+  "source": "checked: https://docs.kernel.org/scsi/scsi_eh.html (timeouts and retry, SCSI below the block layer); three tries is illustrative",
+  "dup": "No timeout idea found in this layer. The watchdog prop restarts the machine instead.",
+  "refs": [],
+  "took": "From line-drawn animation: the gap in the floor is what the whole act is about.",
+  "layers": [
+   {
+    "layer": "kernel-block",
+    "form": "The reel that will not wait",
+    "differs": "It lowers the crate, leans in to listen while the sand runs out, hauls up and tries again, and after the third silence raises a red flag.",
+    "rarity": "common",
+    "sketch": "blk-retry-kernel-block"
+   }
+  ]
+ },
+ {
+  "id": "sch-livelock",
+  "name": "The polite screens",
+  "tagline": "After you. No, after you.",
+  "look": "Two folding screens with eyes, one orange and one violet, walking on the bottoms of their hinges. They meet in a passage with two lanes.",
+  "why": "Two tasks can keep stepping out of each other's way, busy all the time and getting nowhere. A pause by one of them breaks it.",
+  "source": "checked (search summary, pages not opened): https://en.wikibooks.org/wiki/Operating_System_Design/Concurrency/Livelock",
+  "dup": "No prop or critter with this idea found.",
+  "refs": [],
+  "took": "From shape animation: flat things whose bending is the acting.",
+  "layers": [
+   {
+    "layer": "kernel-sched",
+    "form": "The polite screens",
+    "differs": "They stop short of each other, bow after you, and both sidestep into the same lane, then both back, faster and faster and sweating; at last the violet one sits down and waits, and the orange one walks through.",
+    "rarity": "uncommon",
+    "sketch": "sch-livelock-kernel-sched"
+   }
+  ]
+ },
+ {
+  "id": "sch-sofa",
+  "name": "The long sofa",
+  "tagline": "Just coming. Nearly. Almost.",
+  "look": "A very long plum sofa on eight little legs, inching through a narrow door. Three small wind-up cubes hop up and down behind it.",
+  "why": "When one long job gets the processor first and keeps it, many quick jobs queue behind it and wait far longer than their own work takes. Taking turns cures this.",
+  "source": "checked (search summary): https://www.cl.cam.ac.uk/teaching/2324/OpSystems/materials/05-SchedulingAlgorithms.pdf",
+  "dup": "No prop shows the queue that builds up. The turn-taking wheel and lift are the cure.",
+  "refs": [],
+  "took": "From line-drawn animation: the obstacle is the whole story.",
+  "layers": [
+   {
+    "layer": "kernel-sched",
+    "form": "The long sofa",
+    "differs": "The sofa squeezes through bit by bit while the cubes pile up and hop, and once it is clear all three shoot past it in a blink.",
+    "rarity": "common",
+    "sketch": "sch-sofa-kernel-sched"
+   }
+  ]
+ },
+ {
+  "id": "sch-tongs",
+  "name": "The stuck pair",
+  "tagline": "I will let go when you do.",
+  "look": "Two tall pairs of tongs walking on their handles, each with one big eye at the rivet. Each holds one ball and grabs for the other.",
+  "why": "If two tasks each hold something the other needs, and neither will let go, neither ever moves again. Something from outside has to step in.",
+  "source": "checked: https://docs.kernel.org/locking/lockdep-design.html (deadlock detection); the hatch ending is a stand-in, a real kernel does not free a deadlock by itself",
+  "dup": "The signal lamp and lock props are the locks themselves, not the standoff. The hatch is a stand-in: a real system does not always rescue itself.",
+  "refs": [],
+  "took": "From the faceless carpet: posture and eyes say what is going on.",
+  "layers": [
+   {
+    "layer": "kernel-sched",
+    "form": "The stuck pair",
+    "differs": "They grab, pull and freeze while dust settles and a clock hand spins, until one drops through a hatch and the other takes both balls.",
+    "rarity": "rare",
+    "sketch": "sch-tongs-kernel-sched"
+   }
+  ]
+ },
+ {
+  "id": "arch-tumble",
+  "name": "The three nets",
+  "tagline": "Missed. Missed. Missed. Lights out.",
+  "look": "A thin blue tower with three netted hoops one above another and a lamp eye on top. It bounces a white ball in the highest net.",
+  "why": "If handling an error fails, and handling that failure fails too, the processor gives up and restarts the machine.",
+  "source": "checked (search summary; the page I tried refused me): https://en.wikipedia.org/wiki/Triple_fault",
+  "dup": "No prop with this idea found. The watchdog restarts after a timeout, not after a fault.",
+  "refs": [],
+  "took": "From the brick film: the whole body comes apart and is built again.",
+  "layers": [
+   {
+    "layer": "kernel-arch",
+    "form": "The three nets",
+    "differs": "The ball drops through the top net, the two lower nets lunge and miss, and the tower vanishes from the top down and builds itself again from the foot.",
+    "rarity": "rare",
+    "sketch": "arch-tumble-kernel-arch"
+   }
+  ]
+ },
+ {
+  "id": "arch-mosaic",
+  "name": "The bookmark face",
+  "tagline": "Where was I?",
+  "look": "A face made of nine floating blocks, with two dark ones for eyes. It can stack itself into a pole and put itself back exactly.",
+  "why": "Before dealing with an interruption the processor saves what it was holding. Afterwards it puts every value back where it was.",
+  "source": "checked: https://docs.kernel.org/core-api/entry.html (save and restore register state); the reverse order is the usual stack behaviour, from memory",
+  "dup": "The coat rack in the scheduler swaps between tasks, a near idea in another layer.",
+  "refs": [],
+  "took": "From the abstract-thought scene: a face can stay itself as plain blocks.",
+  "layers": [
+   {
+    "layer": "kernel-arch",
+    "form": "The bookmark face",
+    "differs": "Knocked at mid-blink, it files itself into a pole, a blank white stand-in shoves the caller away, and the face returns block by block, still mid-blink.",
+    "rarity": "uncommon",
+    "sketch": "arch-mosaic-kernel-arch"
+   }
+  ]
+ },
+ {
+  "id": "arch-shutter",
+  "name": "The shuttered ear",
+  "tagline": "Three knocks, one dot.",
+  "look": "A great brass ear trumpet on three legs, with a red shutter marked with a white bar and one lamp on top. Two gloved hands build a stack of blocks on a little bench beside it.",
+  "why": "While the processor is not taking interruptions, knocks have to wait. Several on the same line are remembered as just one.",
+  "source": "checked: https://docs.kernel.org/core-api/genericirq.html (a pending flag set while a handler runs); that several become one is inferred from it being a flag",
+  "dup": "No prop with this idea found. The barrier gate is about order, not interruption.",
+  "refs": [],
+  "took": "From the closet-door film and the experimental shorts: a still object whose one change of state is the acting.",
+  "layers": [
+   {
+    "layer": "kernel-arch",
+    "form": "The shuttered ear",
+    "differs": "It shuts its keep-out lid while its hands set the last block on a wobbly stack. Three little callers knock in turn and one lamp lights at the first knock, never a second; when the work is done it opens, toots once, and all three leave.",
+    "rarity": "common",
+    "sketch": "arch-shutter-kernel-arch"
+   }
+  ]
+ },
+ {
+  "id": "arch-sign",
+  "name": "The flip sign",
+  "tagline": "That came out wrong. Again.",
+  "look": "A two-digit flip sign on jointed legs, with a lamp that lights while it is changing. A camera on a stalk grows out of the same frame.",
+  "why": "A reader can look without locking anything. If the data was changing while it looked, it throws the result away and reads again.",
+  "source": "checked: https://docs.kernel.org/locking/seqlock.html",
+  "dup": "The switch prop keeps old and new copies side by side, a near idea; the padlock prop is for writers.",
+  "refs": [],
+  "took": "From the film that catches itself mid-frame: a picture of a change can be half of each.",
+  "layers": [
+   {
+    "layer": "kernel-arch",
+    "form": "The flip sign",
+    "differs": "The camera snaps mid-flip and gets half of one number and half of the other, tears the print up and takes a clean one.",
+    "rarity": "uncommon",
+    "sketch": "arch-sign-kernel-arch"
+   }
+  ]
+ }
+]

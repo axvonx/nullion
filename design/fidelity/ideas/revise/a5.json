@@ -1,0 +1,51 @@
+[
+ {
+  "sketch": "cow-kernel-mm",
+  "creature": "Cow",
+  "layer": "kernel-mm",
+  "form": "Copy-on-write cow",
+  "change": "Build the whole cow out of square tiles, which are its pages. When one head writes, only the written tile buds a second copy and the two necks share every other tile, so it never tears in half. This is also truer, since only the written page is copied."
+ },
+ {
+  "sketch": "jumping-spider-kernel-block",
+  "creature": "Jumping spider",
+  "layer": "kernel-block",
+  "form": "Write-ahead spider",
+  "change": "Its abdomen becomes a tape reel that prints a ticked strip before every jump; the strip is the safety line, and after a miss the reel winds the spider back along what it wrote. The note is now visibly written first and used for recovery."
+ },
+ {
+  "sketch": "sheep-kernel-sched",
+  "creature": "Sheep",
+  "layer": "kernel-sched",
+  "form": "Thundering herd",
+  "change": "One woolly cloud with five sleeping heads and many legs, a crowd that is one being. A tuft appears, all five necks stretch at once and knot the cloud, one mouth gets it, the other four untangle and go back to sleep."
+ },
+ {
+  "sketch": "tick-clock-kernel-arch",
+  "creature": "Alarm clock",
+  "layer": "kernel-arch",
+  "form": "Timer tick",
+  "change": "Its one hand grows out past the rim into a long sweeper arm that, on the ring, shoves whatever is sitting on the work stool off and lets the next on. With nothing waiting, the bells sink into the case and it does not ring at all."
+ },
+ {
+  "sketch": "cow-ept",
+  "creature": "Cow",
+  "layer": "ept",
+  "form": "Merged cow",
+  "change": "Keep the merge. The patches become square removable tiles. Nose to nose, matching tiles light and one of each pair is shelved; the merged cow shows one set. When one head chews a tile, only that square is copied before they part."
+ },
+ {
+  "sketch": "ostrich-cmos",
+  "creature": "Ostrich",
+  "layer": "cmos",
+  "form": "Contrary ostrich",
+  "change": "One long neck runs right through the body with a head at each end, and no tail: pushing one head into the sand forces the other up, so the lamp on one side is always answered by its opposite on the other."
+ },
+ {
+  "sketch": "hamster-cmos",
+  "creature": "Hamster",
+  "layer": "cmos",
+  "form": "Floating-gate hamster",
+  "change": "Its cheeks are two sealed glass jars with no mouth into them: the charge bolts jump through the glass wall and stay, still glowing when the plug is out."
+ }
+]

@@ -1,0 +1,282 @@
+[
+ {
+  "id": "shutting-tap",
+  "name": "Self-Shutting Tap",
+  "tagline": "Opened from outside, shut from within.",
+  "look": "A brass pipe standing on two flat feet, with a red handwheel for a head and a round dial on its neck for an eye. It stands guard over a carved stone tablet.",
+  "why": "The chip that holds a computer's startup code can be unlocked for writing. The moment anyone does, a hidden mode steps in and locks it again.",
+  "source": "checked (search summaries): https://kb.cert.org/vuls/id/766164 ; a 2013 flaw was that a second processor could sometimes beat it",
+  "dup": "No tap or valve elsewhere. Two padlock props in this place guard the hidden memory, not the startup chip.",
+  "refs": [],
+  "took": "A fitting that does a body's job, as the house in Monster House does: the wheel is the head and the gauge is the eye. Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "smram",
+    "form": "Self-Shutting Tap",
+    "differs": "A gloved hand turns its wheel open and a drop swells at the spout; the tap spins itself shut, throws the hand off and then peers down to check the tablet is dry.",
+    "rarity": "uncommon",
+    "sketch": "shutting-tap-smram"
+   }
+  ]
+ },
+ {
+  "id": "obliging-stamp",
+  "name": "Obliging Stamp",
+  "tagline": "It goes exactly where the arrow says.",
+  "look": "A fat rubber stamp with one eye, on a long jointed arm that grows out of its own ink pad. It is far too eager to help.",
+  "why": "Very private code that writes wherever an outsider points can be pointed at itself.",
+  "source": "checked (search summary): https://www.nccgroup.com/research/a-race-to-report-a-toctou-analysis-of-a-bug-collision-in-intel-smm/",
+  "dup": "No other stamp in this place.",
+  "refs": [],
+  "took": "One tool taken to its logical end, as in Yellow Submarine. Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "smram",
+    "form": "Obliging Stamp",
+    "differs": "It reads an arrow slid in from the door, sees that it points at its own foot, stamps there and flattens itself into an ink blot.",
+    "rarity": "uncommon",
+    "sketch": "obliging-stamp-smram"
+   }
+  ]
+ },
+ {
+  "id": "missing-minute",
+  "name": "Missing Minute",
+  "tagline": "Something happened, but the clock did not see it.",
+  "look": "A door frame that walks, with its door swinging open and one eye in the fanlight above. Nothing is behind it.",
+  "why": "While the hidden mode runs, the whole computer is frozen and cannot see it. It can only notice that time has gone missing.",
+  "source": "checked (search summary): https://kernel.org/doc/html/v5.10/trace/hwlat_detector.html",
+  "dup": "No walking door elsewhere. The latch prop here is the way out of the hidden mode, a different idea.",
+  "refs": [],
+  "took": "The door that gives a different answer each time it opens, from Coraline, and the quiet watcher that comes and goes, from Angel's Egg. Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "smram",
+    "form": "Missing Minute",
+    "differs": "It steps in front of a little clock and shuts its door; when it opens and walks away the hand has jumped, and the clock looks about.",
+    "rarity": "rare",
+    "sketch": "missing-minute-smram"
+   }
+  ]
+ },
+ {
+  "id": "pretend-typewriter",
+  "name": "Borrowed Typewriter",
+  "tagline": "Old manners, new insides.",
+  "look": "An old typewriter with round keys, a red cloth skirt and short legs. Under the skirt sits a squat orange gadget with one eye and two pushing rods.",
+  "why": "Old software only understands the old kind of keyboard. A hidden part of the computer can press the old keys on behalf of a new one.",
+  "source": "checked that the emulation exists (search summary): https://docs.kernel.org/6.4/arch/x86/usb-legacy-support.html ; that it runs in the hidden mode is only implied there",
+  "dup": "No typewriter or keyboard elsewhere.",
+  "refs": [],
+  "took": "A costume with something else working it, like the pantomime horse. Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "smram",
+    "form": "Borrowed Typewriter",
+    "differs": "A hand taps a tiny modern key; the typewriter hitches up its skirt while the gadget underneath types for it, then drops the skirt and looks innocent.",
+    "rarity": "common",
+    "sketch": "pretend-typewriter-smram"
+   }
+  ]
+ },
+ {
+  "id": "half-hour-house",
+  "name": "Half-Hour House",
+  "tagline": "Take out the cellar and count to thirty.",
+  "look": "A narrow house on four stilts, with two lit windows for eyes and an hourglass where the chimney should be. A little brick cellar hangs under its floor, on ropes.",
+  "why": "Strip a certain hidden processor of its program and many computers switch themselves off after half an hour.",
+  "source": "checked (search summary quoting the project): https://github.com/corna/me_cleaner",
+  "dup": "No house like it. The startup memory chip prop is near but is not about being removed.",
+  "refs": [],
+  "took": "Windows that look, from Monster House. Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "ring-3",
+    "form": "Half-Hour House",
+    "differs": "A hand turns the winch handle to wind the cellar down and carries it off; the house looks after it while the sand runs out, then its windows go dark one by one and its stilts buckle.",
+    "rarity": "rare",
+    "sketch": "half-hour-house-ring-3"
+   }
+  ]
+ },
+ {
+  "id": "quiet-snuffer",
+  "name": "The Last Snuffer",
+  "tagline": "Lights the big lamp, then puts itself out.",
+  "look": "A tall crooked pole with a bell-shaped snuffing cap for a head, a small flame under its chin and a switch on a stalk at its foot. It peers into the lamp it has lit.",
+  "why": "A little-documented switch tells a hidden processor to start the computer and then go quiet.",
+  "source": "checked (search summaries): https://global.ptsecurity.com/en/research/analytics/disabling-intel-me-11-via-undocumented-mode/",
+  "dup": "No snuffer or candle elsewhere.",
+  "refs": [],
+  "took": "A calm creature with one rule that nobody explains, from Fantastic Planet. Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "ring-3",
+    "form": "The Last Snuffer",
+    "differs": "It lights a street lamp from its own flame, checks it, flips its switch and folds down until the cap covers itself.",
+    "rarity": "uncommon",
+    "sketch": "quiet-snuffer-ring-3"
+   }
+  ]
+ },
+ {
+  "id": "other-window",
+  "name": "The Window with No Wall",
+  "tagline": "It sees your screen. Your screen does not see it.",
+  "look": "A shuttered window with no wall round it, floating in the air with one eye on a stalk. Its sill is all it has for a body.",
+  "why": "A hidden processor can read the computer's memory without the main system knowing.",
+  "source": "checked (search summary of a 34C3 talk): https://bork.cs.fau.de/CCC/34C3/slides-pdf/34c3-8782-intel_me_myths_and_reality.pdf ; some protected areas are blocked to it",
+  "dup": "No window creature like it. The network card prop is near but is about reaching in from outside.",
+  "refs": [],
+  "took": "A huge quiet watcher that only looks and then leaves, from Angel's Egg. Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "ring-3",
+    "form": "The Window with No Wall",
+    "differs": "It sneaks up behind a little computer, opens its shutters on the same picture that is on the screen, shuts and drifts away.",
+    "rarity": "common",
+    "sketch": "other-window-ring-3"
+   }
+  ]
+ },
+ {
+  "id": "rebuilding-house",
+  "name": "The House That Moves Out of Itself",
+  "tagline": "New walls, same light left on.",
+  "look": "A squat town house with a gable roof, a lamp in its window and two bent legs, carrying a stack of spare walls on its roof. It is wider and lower than the other walking house.",
+  "why": "This small system can swap a running part for a new version without stopping it.",
+  "source": "checked (search summaries of the research built on MINIX 3): https://download.vusec.net/papers/asplos-2013.pdf",
+  "dup": "A prop here restarts a part after it has crashed; this one never stops.",
+  "refs": [],
+  "took": "A house with a body, from Monster House. Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "me-minix-user",
+    "form": "The House That Moves Out of Itself",
+    "differs": "It stands up, unfolds four new walls around itself, drops the old ones, closes up and sits down in new colours while the lamp stays lit.",
+    "rarity": "rare",
+    "sketch": "rebuilding-house-me-minix-user"
+   }
+  ]
+ },
+ {
+  "id": "ghost-tray",
+  "name": "Thread Drive",
+  "tagline": "The disc is here. The disc is also very far away.",
+  "look": "A squat drive on ball feet with one eye and a tray it pokes out like a tongue. A bright thread ties the disc on the tray to another disc far away.",
+  "why": "A remote helper can make a disc that is somewhere else appear to be in this computer's own drive.",
+  "source": "checked (search summary of a 34C3 talk on device emulation): https://bork.cs.fau.de/CCC/34C3/slides-pdf/34c3-8782-intel_me_myths_and_reality.pdf",
+  "dup": "No drive or tray elsewhere. The intercom prop is about calling from far away, not borrowing a disc.",
+  "refs": [],
+  "took": "A gap or a tool as an object you can use, from Yellow Submarine. Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "me-minix-user",
+    "form": "Thread Drive",
+    "differs": "The little computer asks for a disc; the drive slides one out, blocks bead down the thread from far off and a picture appears on the screen.",
+    "rarity": "uncommon",
+    "sketch": "ghost-tray-me-minix-user"
+   }
+  ]
+ },
+ {
+  "id": "barrel-organ",
+  "name": "The Choosy Barrel Organ",
+  "tagline": "No seal, no song.",
+  "look": "A small red barrel organ on two wheels, with a fan of pipes for a crest, one round lens for an eye and a crank it turns itself. A slot under the lens is its mouth.",
+  "why": "The engine can run small extra programs sent to it, but only ones its maker has signed.",
+  "source": "checked (search summary of Intel's guide): https://www.intel.com/content/www/us/en/docs/dynamic-application-loader/developer-guide/1-0/signing-an-applet.html",
+  "dup": "No organ or music box elsewhere.",
+  "refs": [],
+  "took": "A body that is one tool, from Yellow Submarine. Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "me-minix-user",
+    "form": "The Choosy Barrel Organ",
+    "differs": "It shakes its head at a plain card and spits it out, then swallows a card with a red seal and cranks out a tune.",
+    "rarity": "uncommon",
+    "sketch": "barrel-organ-me-minix-user"
+   }
+  ]
+ },
+ {
+  "id": "bolt-press",
+  "name": "Lightning Folder",
+  "tagline": "A jolt goes in, a letter comes out.",
+  "look": "A walking fork of jagged bright rods with a ball of light and one eye for a head, beside an open press shaped like a waffle iron. Across the way a box sleeps.",
+  "why": "When a piece of hardware calls for attention, the tiny core turns that jolt into an ordinary message to the part that looks after it.",
+  "source": "checked (read): generic_handler calls mini_notify from HARDWARE, minix/kernel/system/do_irqctl.c, https://github.com/Stichting-MINIX-Research-Foundation/minix",
+  "dup": "No lightning elsewhere. The flag prop shows that something arrived, not a jolt becoming a message.",
+  "refs": [],
+  "took": "Charged like the Hattifatteners in a storm. Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "me-minix-kern",
+    "form": "Lightning Folder",
+    "differs": "It crouches and leaps into the press, the lid slams on it, and it comes out as a letter with its own eye and bolt, which hops into the sleeping box and jolts it awake.",
+    "rarity": "uncommon",
+    "sketch": "bolt-press-me-minix-kern"
+   }
+  ]
+ },
+ {
+  "id": "sandglass-runner",
+  "name": "The Hourglass That Asks",
+  "tagline": "Time is up. It goes to ask what next.",
+  "look": "An hourglass on two bent legs, holding a little red passenger out on an arm. A desk lamp waits across the room.",
+  "why": "When a program's turn runs out, the tiny core only says so. A separate program decides what it gets next.",
+  "source": "checked (read): minix/kernel/proc.c notify_scheduler, https://github.com/Stichting-MINIX-Research-Foundation/minix",
+  "dup": "No hourglass elsewhere. The ratchet prop is about who goes first, not where that is decided.",
+  "refs": [],
+  "took": "A creature with one rule, from Fantastic Planet. Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "me-minix-kern",
+    "form": "The Hourglass That Asks",
+    "differs": "The sand runs out and the passenger slumps; it runs to the desk lamp, which turns it over, and runs back so the passenger can get going.",
+    "rarity": "common",
+    "sketch": "sandglass-runner-me-minix-kern"
+   }
+  ]
+ },
+ {
+  "id": "pantograph",
+  "name": "The Pantograph",
+  "tagline": "Two drawings, no shared paper.",
+  "look": "A great eye on top of a thin wall, with two long criss-cross arms that stretch and fold. Each arm ends in a pencil.",
+  "why": "Programs never share one sheet. The core copies each message from one program's memory into the other's.",
+  "source": "checked (read): copy_msg_from_user and copy_msg_to_user in minix/kernel/proc.c",
+  "dup": "No pantograph elsewhere. The message tube prop carries the message; this copies it.",
+  "refs": [],
+  "took": "A body that is one tool, from Yellow Submarine. Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "me-minix-kern",
+    "form": "The Pantograph",
+    "differs": "One pencil draws a house on its slate while the other draws the same house on the far side of the wall.",
+    "rarity": "common",
+    "sketch": "pantograph-me-minix-kern"
+   }
+  ]
+ },
+ {
+  "id": "glove-box",
+  "name": "The Gloves in the Glass",
+  "tagline": "Hand it a note; it does the touching.",
+  "look": "A glass case on thin legs with two green rubber gloves reaching in through two round ports, which also serve as its eyes. A switch sits inside.",
+  "why": "A driver is not allowed to touch the hardware itself. It asks the core to do it.",
+  "source": "checked (search summary): https://web.fe.up.pt/~pfs/aulas/lcom2017/labs/lab2/lab2_5.html",
+  "dup": "No gloves elsewhere. The bell jar prop keeps a faulty driver apart; this is how a driver gets its work done.",
+  "refs": [],
+  "took": "Openings that make a face, from Monster House. Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "me-minix-kern",
+    "form": "The Gloves in the Glass",
+    "differs": "A little orange sender passes in a note; the gloves wake, flick the switch, a lamp lights and a tick is handed back.",
+    "rarity": "rare",
+    "sketch": "glove-box-me-minix-kern"
+   }
+  ]
+ }
+]

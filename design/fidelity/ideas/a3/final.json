@@ -3,17 +3,17 @@
   "id": "silverfish",
   "name": "Silverfish",
   "tagline": "It eats the paper your data is written on.",
-  "look": "A long silver-blue silverfish with big eyes, two sweeping feelers and three tail bristles ripples along a shelf, its whole body following its head round each bend. It stops at a row of books, turns its head and bites a notch out of a red spine.",
+  "look": "A long silver-blue silverfish with three blocks of metal type riding on its back walks along a row of books. Its letter A rolls over, and the A on the spine behind it turns upside down.",
   "why": "Stored data can slowly go bad on its own, which people call bit rot. A silverfish really does eat old books, so the damage is easy to see.",
   "source": "checked: https://en.wikipedia.org/wiki/Data_degradation (the term); https://en.wikipedia.org/wiki/Silverfish (it eats paper and book glue)",
   "dup": "No silverfish or bit rot in the manual or layer code. Unused naming-desk proposals mention both: a 'Notched Silverfish' (me-minix-kern) and a 'Bit Rot' name for cracks (smram).",
   "refs": [],
-  "took": "No reference picture: the picture library refused or returned nothing, so this one is drawn from memory.",
+  "took": "Drawn from memory for the insect; the type blocks on its back are what no silverfish has.",
   "layers": [
    {
     "layer": "libraries",
     "form": "Page Silverfish",
-    "differs": "long silver body that wriggles; nibbles a book spine and leaves a notch",
+    "differs": "One of the letters on its back rolls over, and the same letter on a book turns upside down.",
     "rarity": "uncommon",
     "sketch": "silverfish-libraries"
    }
@@ -23,7 +23,7 @@
   "id": "ant",
   "name": "Ant",
   "tagline": "Small ant, very large consequences.",
-  "look": "A small blue ant carries a tower of coloured blocks many times its height on its back. When it steps forward the whole tower tips backwards and sways, until it scurries back underneath.",
+  "look": "A small blue ant whose rear end is a wooden block, which is also the bottom piece of a tall tower. It unhooks and walks off with it, the tower comes down, and it backs in again for the pieces to stack.",
   "why": "In 2016 one tiny shared package was withdrawn and thousands of projects stopped building. The ant shows how much can rest on something nobody looks at.",
   "source": "checked: https://en.wikipedia.org/wiki/Npm_left-pad_incident",
   "dup": "No ant and no left-pad anywhere. Nearest prop is Diamond Dependency (libraries/lib-tangle), a graph shape, not this.",
@@ -36,12 +36,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:Red_Ant_-_March_2025.jpg"
    }
   ],
-  "took": "From a close photograph: a big head with eyes at the sides, bent feelers, a thread-thin waist, a round rear and long legs whose knees stand above the body.",
+  "took": "From a close photograph: a big head with eyes at the sides, bent feelers, a thread-thin waist and long legs. The round rear became a toy block.",
   "layers": [
    {
     "layer": "libraries",
     "form": "The Load-Bearing Ant",
-    "differs": "ant with a teetering tower; now and then it steps forward and the whole tower tips back, then it scurries under again",
+    "differs": "It walks away with its own rear, which was the tower's bottom piece, and the whole tower collapses.",
     "rarity": "mythic",
     "sketch": "ant-libraries"
    }
@@ -51,17 +51,17 @@
   "id": "kangaroo",
   "name": "Kangaroo",
   "tagline": "Brings its own copy.",
-  "look": "A teal kangaroo with a red book in its pouch hops up to a shelf of the very same book, where a mouse librarian holds out a copy. The kangaroo puts up a paw, shakes its head, shows its own, and hops home.",
+  "look": "A teal kangaroo with a glass-fronted cupboard built into its belly, holding its own copy of a red book. Offered the same book by a mouse librarian, it opens the brass door to show the one it has, says no and shuts it.",
   "why": "Some projects keep a private copy of a library inside themselves instead of borrowing the shared one, which is called vendoring. A pouch is the plainest picture of carrying your own.",
   "source": "checked: https://go.dev/ref/mod (go mod vendor)",
   "dup": "No kangaroo in the game. An unused naming-desk proposal 'Vendored Pile' (libraries) is a prop stack. The static binder props (libraries/lib-press, lib-ar-binder) are about binding, not keeping a private copy.",
   "refs": [],
-  "took": "No reference picture: the picture library refused or returned nothing, so this one is drawn from memory.",
+  "took": "Long ears, big feet and a heavy tail, drawn from memory; the pouch became a cupboard with a door.",
   "layers": [
    {
     "layer": "libraries",
     "form": "Vendor Kangaroo",
-    "differs": "big hind legs and tail; carries its own copy of the shelf's book in its pouch and turns the shared one down",
+    "differs": "Opens the cupboard in its belly to show its own copy and pushes the shared one away.",
     "rarity": "rare",
     "sketch": "kangaroo-libraries"
    }
@@ -71,17 +71,17 @@
   "id": "cuckoo",
   "name": "Cuckoo chick",
   "tagline": "Answers calls that were not for it.",
-  "look": "A huge downy lilac chick, eggshell still on its head, overflows a small nest and shoves the little yellow chick over the side. The small mother bird pulls up a worm and flies it into the big one's enormous mouth while her own chick watches from the floor.",
+  "look": "A huge downy lilac chick, eggshell still on its head, with a brass gramophone horn on a long neck for a beak. When a mother bird brings a worm to her tiny chick, the horn swings in between and the worm drops into it.",
   "why": "A library that is loaded first can quietly answer calls meant for another one. Cuckoos do the same thing in a nest that is not theirs.",
   "source": "checked: https://man7.org/linux/man-pages/man8/ld.so.8.html (LD_PRELOAD)",
   "dup": "No cuckoo or preload anywhere. The songbird and pigeon are different birds and ideas. Symbol Switchboard (linker/ld-switchboard) is the honest lookup this one jumps ahead of.",
   "refs": [],
-  "took": "No reference picture: the picture library refused or returned nothing, so this one is drawn from memory.",
+  "took": "Drawn from memory; the gaping mouth of a cuckoo chick became a gramophone horn.",
   "layers": [
    {
     "layer": "linker",
     "form": "Preload Cuckoo",
-    "differs": "far too big for the nest; shoves the little owner out, then takes the worm the little one's mother brings",
+    "differs": "A mother calls and holds a worm over her tiny chick; the horn swings in between, the worm drops into the bell and runs down to the big one, and the little one is left with its mouth open.",
     "rarity": "rare",
     "sketch": "cuckoo-linker"
    }
@@ -111,7 +111,7 @@
   "id": "mole",
   "name": "Mole",
   "tagline": "Never comes up in the same place twice.",
-  "look": "A plum-coloured mole with a big pink nose and pink digging paws. In one place it pops out of floor hatches; in the other it tunnels into a fence, surfaces seeing stars, slaps a red button and walks through the lifted barrier.",
+  "look": "A plum-coloured mole with a big pink nose and pink digging paws. In one place it carries its own hole about, a flat black disc it peels off the floor and slaps down somewhere else; in the other it tunnels into a fence, surfaces seeing stars and presses a button to get through.",
   "why": "Libraries are put at a random address each time a program runs, so an attacker cannot know where they are. Deeper down, a fence limits which memory a device may dig into.",
   "source": "checked: https://en.wikipedia.org/wiki/Address_space_layout_randomization | checked: https://en.wikipedia.org/wiki/DMA_attack (an IOMMU can block memory transfers that have not been allowed)",
   "dup": "No mole, ASLR or randomisation creature or prop. | No mole found. Same idea as ept prop ept-switchstand (DMA Switchstand), ring-1 prop r1-iommu (DMA Gatekeeper), vmm prop vmm-vfio (Passthrough Coupler) and drivers prop dr-dma (DMA Channel). bus-fabric also shows dr-dma.",
@@ -129,7 +129,7 @@
    {
     "layer": "linker",
     "form": "Shuffle Mole",
-    "differs": "round and upright; pops up through a floor hatch, looks about, drops out of sight and comes up at a different hatch",
+    "differs": "Peels its hole off the floor, carries it under its arm, slaps it down somewhere else and jumps in.",
     "rarity": "common",
     "sketch": "mole-linker"
    },

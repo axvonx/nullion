@@ -3,7 +3,7 @@
   "id": "hermit",
   "name": "Hermit crab",
   "tagline": "lives in whatever the layer gives it",
-  "look": "One pink crab that makes its home in whatever it finds. When something frightens it, it backs in, peeps out and comes out again. The crab keeps its colour and eyes, so you notice what it is living in this time.",
+  "look": "One pink crab whose home does half the work of its body: in one place a claw is a window's resize handle, in another its container holds a whole street, in another its back half is a monitor. When something frightens it, it goes into itself and comes out again.",
   "why": "It answers “share critters across layers in different form” most directly. Programs really do move between machines and containers and carry on.",
   "dup": "No crab or shell animal in the game. OS userspace has a shipping container prop, which the crab’s shell copies on purpose.",
   "refs": [
@@ -22,19 +22,19 @@
     "url": "https://commons.wikimedia.org/wiki/File:FMIB_32925_Group_of_Hermit_Crabs.jpeg"
    }
   ],
-  "took": "Beaded feelers, one claw much bigger than the other, eyes on stalks.",
+  "took": "Beaded feelers, eyes on stalks, one claw much bigger than the other. The claws and the home are now things no crab has.",
   "layers": [
    {
     "layer": "application",
     "form": "Window crab",
-    "differs": "Wears an app window.",
+    "differs": "Its big claw is a resize arrow that drags a window out until it fits, and its small claw is a close button that snaps at a pointer before the crab backs inside.",
     "rarity": "uncommon",
     "sketch": "hermit-window"
    },
    {
     "layer": "userspace",
     "form": "Container crab",
-    "differs": "Wears a shipping container.",
+    "differs": "Its open container holds a street of its own, with a sky, a lamp and tower number one; the crab backs in, the lamp lights and it strolls there alone.",
     "rarity": "common",
     "sketch": "hermit-container"
    },
@@ -48,7 +48,7 @@
    {
     "layer": "vmm",
     "form": "Guest crab",
-    "differs": "Carries an old computer as its shell and ducks under it when a gull swoops; the screen shows a tiny crab and a tiny gull going through the same thing a moment later.",
+    "differs": "Its back half is a monitor; when a gull swoops, its front half folds back into its own screen, where a smaller crab does the same.",
     "rarity": "common",
     "sketch": "hermit-guest"
    },
@@ -65,7 +65,7 @@
   "id": "rabbit",
   "name": "Fork rabbit",
   "tagline": "one becomes two becomes three",
-  "look": "A pale rabbit swells and an identical rabbit pops out of its back, then a third. The copies vanish in puffs and it starts again, so it never fills the room.",
+  "look": "A rabbit cut from folded paper, with a dashed seam down its side. Copies unfold out of it as a paper chain, still holding paws, then tear free and crumple away.",
   "why": "“Wabbit” is old hacker slang for a program that does nothing but copy itself. Catching it at three is a small event.",
   "dup": "No rabbit in the game. Runtime’s Heap Hopper hops too, but it is a blob that crosses the room. Userspace has a fork signpost prop for the same idea.",
   "refs": [
@@ -84,12 +84,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:Chouju_sumou.jpg"
    }
   ],
-  "took": "Ears straight up, a big haunch, a small upright chest.",
+  "took": "Ears straight up and a pale coat with pink inside the ears; the rest is a paper doll chain.",
   "layers": [
    {
     "layer": "userspace",
     "form": "Fork rabbit",
-    "differs": "Multiplies to three, then starts again.",
+    "differs": "Unfolds two copies from its side, joined at the paws, which then tear free.",
     "rarity": "rare",
     "sketch": "rabbit"
    },
@@ -147,7 +147,7 @@
   "id": "looper",
   "name": "Lattice looper",
   "tagline": "the hump moves, the chain stays the same length",
-  "look": "An inchworm made of atoms. It loops its way across the crystal, the atoms under each loop rising to it, then turns round and comes back.",
+  "look": "A creature that is a bend travelling through a crystal: atoms swing out, carry its face for a moment and go back. On flat ground it loops along as a chain of atoms, the ground rising under each hump.",
   "why": "Heat and sound cross a crystal as a ripple passed from atom to atom, called a phonon. It brings colour and a living shape to very bare places.",
   "dup": "Only the word “worm” overlaps with the Bookworm Blob in Libraries.",
   "refs": [
@@ -178,7 +178,7 @@
    {
     "layer": "litho",
     "form": "Climbing looper",
-    "differs": "Climbs a post of the lattice, upright.",
+    "differs": "No body of its own: a bend climbs the wall of atoms, and its face passes from one atom to the next.",
     "rarity": "uncommon",
     "sketch": "looper-climb"
    }
@@ -188,7 +188,7 @@
   "id": "gecko",
   "name": "Hot-plug gecko",
   "tagline": "drops its tail and grows another",
-  "look": "A cyan and magenta gecko on the wall. Startled, it darts off and leaves its tail wriggling; the tail drops out of sight and a new one grows.",
+  "look": "A cyan and magenta gecko on the wall that can swap a piece of itself while it runs. Where it is built as a part, its tail is a drive that clicks out on a latch and a fresh one slides out of its back.",
   "why": "Hardware can be pulled out while the machine runs, and the system carries on. It brings magenta and cyan back to Drivers as a creature.",
   "dup": "No lizard in the game. Close to two props: a drive bay in Drivers and a hot-plug latch in PCI Express.",
   "refs": [
@@ -207,12 +207,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:Foot_of_Hemidactylus_frenatus.jpg"
    }
   ],
-  "took": "Fan-shaped toe pads, sprawled legs, a banded tail.",
+  "took": "Sprawled legs and yellow eyes with slit pupils; the toe pads became suction plugs and the banded tail a drive sled.",
   "layers": [
    {
     "layer": "drivers",
     "form": "Hot-plug gecko",
-    "differs": "Cyan with a magenta banded tail.",
+    "differs": "A square body on suction plugs: the lamp on its drive tail turns red, the latch clicks, the drive drops away and a new one slides out of its rump.",
     "rarity": "common",
     "sketch": "gecko"
    },

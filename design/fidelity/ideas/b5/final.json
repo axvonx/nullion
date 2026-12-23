@@ -1,0 +1,170 @@
+[
+ {
+  "id": "backstep-tower",
+  "name": "The Backstep",
+  "tagline": "Builds up, then undoes it in reverse.",
+  "look": "Three blocks on little legs, a drum, a box and a white cap with one big lens, that climb on top of each other. Each one lights up when it is in place.",
+  "why": "A device is set up in steps, and one of them can fail. The program then undoes the steps already done, the last one first, so nothing is left half set up.",
+  "source": "checked: https://docs.kernel.org/process/coding-style.html (goto for shared cleanup); the reverse order is inferred from that convention",
+  "dup": "Searched writing/manual, src/layers, design/naming and the earlier final.json files. No creature or prop about undoing setup. Near: the Undo lobster in Application (user undo, a different thing).",
+  "refs": [],
+  "took": "Parts that come together and apart in an order you can watch.",
+  "layers": [
+   {
+    "layer": "drivers",
+    "form": "The Backstep",
+    "differs": "The drum settles and the box climbs on, the cap slips off the top, and the box and drum come apart again in reverse order.",
+    "rarity": "uncommon",
+    "sketch": "backstep-tower-drivers"
+   }
+  ]
+ },
+ {
+  "id": "stuck-bell",
+  "name": "The Stuck Bell",
+  "tagline": "Rings until someone puts a lid on it.",
+  "look": "A round magenta bell on two feet with a clapper sticking up like a cowlick and one eye on its belly. It hops about while it rings.",
+  "why": "A part can keep calling for attention when nobody knows what it wants. The computer then stops listening to that line altogether.",
+  "source": "checked: https://github.com/torvalds/linux/blob/master/kernel/irq/spurious.c",
+  "dup": "Searched writing/manual, src/layers, design/naming and the earlier final.json files. No interrupt-storm creature. Near: the drivers desk timer with a hammer and dome bell (similar silhouette, so give this one legs and a lid), and the Signal jack (waiting messages, another idea).",
+  "refs": [],
+  "took": "A tool that cannot stop doing its one job.",
+  "layers": [
+   {
+    "layer": "drivers",
+    "form": "The Stuck Bell",
+    "differs": "It rings harder and harder until a big lid drops over it, and it shuffles about underneath.",
+    "rarity": "rare",
+    "sketch": "stuck-bell-drivers"
+   }
+  ]
+ },
+ {
+  "id": "shim-bot",
+  "name": "The Wedger",
+  "tagline": "A wedge for every wobble.",
+  "look": "A small cart with a fan of wedges on its back and a lamp that peers at things. It flicks one wedge out and slides it under whatever wobbles.",
+  "why": "Some hardware is made slightly wrong and cannot be changed. Drivers keep a list of those parts and apply a matching fix to each.",
+  "source": "checked: https://github.com/torvalds/linux/blob/master/drivers/pci/quirks.c",
+  "dup": "Searched writing/manual, src/layers, design/naming and the earlier final.json files. Nothing on quirks or workarounds in drivers.",
+  "refs": [],
+  "took": "A one-job machine that cannot leave a fault alone.",
+  "layers": [
+   {
+    "layer": "drivers",
+    "form": "The Wedger",
+    "differs": "A box with one short leg rocks and clacks, the cart reads its label and slides a wedge thin end first into the gap, and the box stands dead still.",
+    "rarity": "common",
+    "sketch": "shim-bot-drivers"
+   }
+  ]
+ },
+ {
+  "id": "all-ones",
+  "name": "The Empty Answer",
+  "tagline": "Ask it anything and every light says yes.",
+  "look": "The empty outline of a plug-in card, walking on two legs, with a row of small lamps along the bottom. It stands exactly where a card used to be.",
+  "why": "When a computer asks a part that has been pulled out, the answer comes back with every bit switched on. That full house is how it can tell nobody is there.",
+  "source": "checked: https://docs.kernel.org/PCI/pci-error-recovery.html (reads return 0xffffffff)",
+  "dup": "Searched writing/manual, src/layers, design/naming and the earlier final.json files. Nothing on all-ones reads. Near: Hot-Plug Latch prop (the removal itself, not what reads return).",
+  "refs": [],
+  "took": "An absence you can see, and posture that listens before answering.",
+  "layers": [
+   {
+    "layer": "bus-fabric",
+    "form": "The Empty Answer",
+    "differs": "A card is lifted out, the empty frame steps into its place, lights every lamp when questioned, and gets crossed off.",
+    "rarity": "rare",
+    "sketch": "all-ones-bus-fabric"
+   }
+  ]
+ },
+ {
+  "id": "waiting-rings",
+  "name": "The Waiting Wheels",
+  "tagline": "Nobody goes until the last one arrives.",
+  "look": "Four matching wheels joined by a stretchy band, each on its own track. The band zigzags while they are out of step and snaps into a straight line when they are level.",
+  "why": "Fast links split data across several lanes, and the pieces arrive slightly out of step. The receiver waits for the slowest and lines them up before reading.",
+  "source": "checked: https://en.wikipedia.org/wiki/PCI_Express (deskew of striped data)",
+  "dup": "Searched writing/manual, src/layers, design/naming and the earlier final.json files. Nothing on lane deskew. Near: Lane centipede (losing lanes) and Lane eels (mirrored pair).",
+  "refs": [],
+  "took": "Several identical pieces acting as one being.",
+  "layers": [
+   {
+    "layer": "bus-fabric",
+    "form": "The Waiting Wheels",
+    "differs": "Three wheels wait at a line for the fourth, then all roll through together.",
+    "rarity": "uncommon",
+    "sketch": "waiting-rings-bus-fabric"
+   }
+  ]
+ },
+ {
+  "id": "replay-reel",
+  "name": "The Keep-a-Copy Reel",
+  "tagline": "Keeps a spare until it hears it arrived.",
+  "look": "A cable reel on two legs with a crank arm that it points where it is looking. A pale spare parcel sits clipped on its head.",
+  "why": "A link can damage a packet on the way. The sender holds on to a copy until the other end says it arrived whole, and sends it again if not.",
+  "source": "checked: https://en.wikipedia.org/wiki/PCI_Express (ACK and NAK with replay)",
+  "dup": "Searched writing/manual, src/layers, design/naming and the earlier final.json files. Nothing on replay at link level. Near: TLP Capsule (the packet) and MSI-X Tapper.",
+  "refs": [
+   {
+    "file": "refs/Cable_reel.jpg",
+    "title": "Steel wire reel in Finland",
+    "author": "Antti Leppänen",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Steel_wire_reel_in_Finland.jpg"
+   }
+  ],
+  "took": "A job repeated until it is confirmed; the reel shape follows the picture, two wide plank ends with bright wire wound between.",
+  "layers": [
+   {
+    "layer": "bus-fabric",
+    "form": "The Keep-a-Copy Reel",
+    "differs": "Its parcel arrives broken and a red flag goes up, so it sends the spare and throws the copy away only at the green flag.",
+    "rarity": "common",
+    "sketch": "replay-reel-bus-fabric"
+   }
+  ]
+ },
+ {
+  "id": "folding-stair",
+  "name": "The Leaving Stair",
+  "tagline": "There on the way up, gone after.",
+  "look": "A small green staircase on two feet with a lamp on a post. It walks up to a ledge, fans out its steps and folds them away again.",
+  "why": "The software built into a computer offers help while it starts. Once the operating system has taken over, that help is put away.",
+  "source": "checked: https://en.wikipedia.org/wiki/UEFI (boot services end at ExitBootServices)",
+  "dup": "Searched writing/manual, src/layers, design/naming and the earlier final.json files. Nothing on ExitBootServices in firmware. Near: Scaffold prop in Runtime (other layer).",
+  "refs": [],
+  "took": "A body that takes itself apart in order.",
+  "layers": [
+   {
+    "layer": "firmware",
+    "form": "The Leaving Stair",
+    "differs": "It unfolds for a glowing cube, and once the cube is through the door the steps fold away and it waddles off.",
+    "rarity": "uncommon",
+    "sketch": "folding-stair-firmware"
+   }
+  ]
+ },
+ {
+  "id": "quick-shadow",
+  "name": "The Fast Shadow",
+  "tagline": "The copy is quicker than the original.",
+  "look": "A sleepy chip with pins down both sides, and its flat shadow on the wall behind it. The shadow peels off, turns pale, opens two wide eyes and dashes ahead.",
+  "why": "Reading from the chip that holds the start-up software is slow. The computer often copies it into fast memory and runs the copy.",
+  "source": "checked: https://en.wikipedia.org/wiki/BIOS (ROM code is shadowed into RAM)",
+  "dup": "Searched writing/manual, src/layers, design/naming and the earlier final.json files. No shadowing idea in firmware props. 'shadow' elsewhere is the web's shadow DOM and others.",
+  "refs": [],
+  "took": "Speed shows character.",
+  "layers": [
+   {
+    "layer": "firmware",
+    "form": "The Fast Shadow",
+    "differs": "The chip strains through one slow step while its shadow dashes across three lamps, lighting them, then taps its foot and waits.",
+    "rarity": "rare",
+    "sketch": "quick-shadow-firmware"
+   }
+  ]
+ }
+]

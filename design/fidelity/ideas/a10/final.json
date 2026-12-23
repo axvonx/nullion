@@ -3,7 +3,7 @@
   "id": "tortoise",
   "name": "Tortoise",
   "tagline": "One slow face, five shells.",
-  "look": "A green tortoise with a yellow cheek patch and big sleepy eyes, the same face in every place. What changes is the shell and what the body does: it gets a crown, turns into a brick, stretches its neck, grows a second head or bites a wire.",
+  "look": "A green tortoise with a yellow cheek patch and big sleepy eyes, the same face in every place. What changes is the body around it: borrowed bird legs, a brick shell, a vault with a folding neck, a swivelling set of flippers under two heads, or a second head for a tail.",
   "why": "A tortoise is slow, patient and hard to move, which suits things that are stuck, stalled or hiding inside a shell. Everyone can tell what it is, so each new shell reads as a change to someone already known.",
   "source": "Checked: https://en.wikipedia.org/wiki/Priority_inversion ; https://en.wikipedia.org/wiki/Brick_(electronics) ; https://synacktiv.com/publications/code-checkmate-in-smm ; https://chipsec.github.io/modules/chipsec.modules.common.smm_code_chk.html ; https://en.wikipedia.org/wiki/Hyper-threading ; https://en.wikipedia.org/wiki/Latch-up (links for the first four forms come from the settled list and were not reopened).",
   "dup": "No turtle or tortoise is in the game; only unused name proposals mention one. The firmware capsule prop is the update itself, not the failed one.",
@@ -13,7 +13,7 @@
    {
     "layer": "kernel-sched",
     "form": "Priority-inheritance tortoise",
-    "differs": "A crowned bird bumps into a locked gate while a tortoise on the other side dawdles with the key. The bird throws it the crown, it hurries over and unlocks, the crown goes back and the bird runs through. It stands for a slow task borrowing an urgent one's priority until it lets go of what the urgent one needs.",
+    "differs": "A long-legged red bird is shut out by a locked gate while a tortoise on the other side creeps along with the key. The bird unscrews its own legs, they screw in under the shell, and the tortoise sprints on them to unlock the gate, then hands them back and the bird runs through. It stands for a slow task borrowing an urgent one's priority until it lets go of what the urgent one needs.",
     "rarity": "rare",
     "sketch": "tortoise-kernel-sched"
    },
@@ -27,21 +27,21 @@
    {
     "layer": "smram",
     "form": "Callout turtle",
-    "differs": "Stretches a long neck out of its room's doorway toward a strawberry; the alarm on the door goes off and it snaps back in. It stands for protected code that must never reach outside its locked room.",
+    "differs": "Its shell is a little vault with a door and a bell on the roof, and its neck is a folding lattice tied to the bell. It stretches past the striped sill toward a strawberry, and the stretched neck itself rings the bell and drags the head home. It stands for protected code that must never reach outside its locked room.",
     "rarity": "rare",
     "sketch": "tortoise-smram"
    },
    {
     "layer": "uarch",
     "form": "Two-headed turtle",
-    "differs": "A sea turtle with two heads on one shell. One head naps while the other, whose colour the flippers take, swims to its own fish; then they swap. It stands for one processor core that presents itself as two.",
+    "differs": "One set of flippers sits on a turning cog plate under a shell with two hatches, a head in each. The plate swivels the flippers round to whichever head is awake, which swims to its own fish while the other naps. It stands for one processor core that presents itself as two.",
     "rarity": "rare",
     "sketch": "tortoise-uarch"
    },
    {
     "layer": "cmos",
     "form": "Latch-up snapper",
-    "differs": "A spiked, hook-beaked snapping turtle that bites a live cable and cannot let go as it glows hotter, until a little tortoise throws the switch and the lights go out. It stands for an accidental short circuit inside a chip that stays until the power is cut.",
+    "differs": "A spiked snapping turtle whose tail is a second hooked head, fed by a cable. The two heads bite each other's necks into a loop that pulls tighter and glows hotter with every bite, until a little tortoise throws the switch and the lights go out. It stands for an accidental short circuit inside a chip that stays until the power is cut.",
     "rarity": "mythic",
     "sketch": "tortoise-cmos"
    }
@@ -51,17 +51,17 @@
   "id": "salamander",
   "name": "Salamander",
   "tagline": "Wherever it has walked, things are back in place.",
-  "look": "A black fire salamander with yellow blotches crawls over a floor of blocks knocked crooked. The blocks are straight again once it has passed over them.",
+  "look": "A black fire salamander arched like a handle over a hot iron that is its own belly, with yellow furnace doors along its back. The crooked blocks it slides over come out flat.",
   "why": "Firing atoms into silicon knocks its crystal out of order, and warming it lets the atoms settle back (annealing). The salamander is the old animal of fire, so it makes a natural mender by heat.",
   "source": "Checked: https://en.wikipedia.org/wiki/Ion_implantation",
   "dup": "No salamander and no annealing prop in the game.",
   "refs": [],
-  "took": "No reference picture: the picture site refused the download for too many requests, so this is drawn from memory.",
+  "took": "No reference picture: the picture site refused the download for too many requests, so this is drawn from memory. The arched back makes the whole animal read as the handle of the iron.",
   "layers": [
    {
     "layer": "litho",
     "form": "Annealing salamander",
-    "differs": "A shower of bright pellets knocks the blocks crooked; it walks across and they settle flat and warm behind it.",
+    "differs": "Its belly is a flat hot iron and the yellow patches on its arched back are furnace doors that open as it heats. A shower of bright pellets knocks the blocks crooked, and they settle flat under the iron as it slides across.",
     "rarity": "uncommon",
     "sketch": "salamander-litho"
    }
@@ -71,7 +71,7 @@
   "id": "firefly",
   "name": "Firefly",
   "tagline": "Carries the only light that is safe here.",
-  "look": "A plump firefly with clear wings and a big yellow lamp for a tail shines on a printed plate and sits on it. A blue-tailed cousin does the same to the plate beside it and burns the print.",
+  "look": "A dark firefly with clear wings and a huge lamp for a tail, with a round half-amber, half-blue dial across the lamp. Turning the dial changes its light from one that leaves a printed plate alone to one that burns it.",
   "why": "The coating used to print chips reacts to blue and ultraviolet light, so those rooms are lit yellow. A yellow-tailed insect can sit right on the plate and spoil nothing.",
   "source": "Checked: https://en.wikipedia.org/wiki/Safelight",
   "dup": "No firefly; the photoresist trench and mask props are about the printing itself, not the safe light.",
@@ -89,7 +89,7 @@
    {
     "layer": "litho",
     "form": "Safelight firefly",
-    "differs": "Shines a yellow light on one printed plate and sits on it, leaving the print as it was; a blue-tailed fly does the same on the other and the print burns.",
+    "differs": "One fly whose big tail lamp sits behind a turning two-colour dial. In amber it shines on a printed plate and sits by it with no harm done; the dial clicks to blue and the print burns and smokes.",
     "rarity": "rare",
     "sketch": "firefly-litho"
    }
@@ -127,7 +127,7 @@
   "id": "jellyfish",
   "name": "Jellyfish",
   "tagline": "It has never once held still.",
-  "look": "A pale blue jellyfish with round eyes and ragged violet tentacles floats calmly. Near a campfire it shakes hard, and out in the cool it grows calm again.",
+  "look": "A jellyfish whose bell is a striped electrical resistor with a stiff wire leg out of each end and ragged violet threads below. A thread draws a line under it that is flat in the cool and jagged by the campfire.",
   "why": "Anything warmer than the coldest possible temperature jitters, so even an idle wire carries a faint random signal (thermal noise). A creature that cannot keep still shows that without a word.",
   "source": "Checked: https://en.wikipedia.org/wiki/Johnson%E2%80%93Nyquist_noise",
   "dup": "No jellyfish; the thermometer prop is about temperature setting the cost of erasing, a neighbouring idea.",
@@ -145,7 +145,7 @@
    {
     "layer": "landauer",
     "form": "Noise jelly",
-    "differs": "Hangs calm far from a campfire, drifts close and rattles hard, then backs off and settles.",
+    "differs": "Its bell is a banded resistor and two of its arms are stiff wire legs, and one thread scratches a line beneath it. The line is flat far from a campfire, grows wildly jagged as it drifts close, and calms again as it leaves.",
     "rarity": "uncommon",
     "sketch": "jellyfish-landauer"
    }
@@ -155,7 +155,7 @@
   "id": "peacock",
   "name": "Peacock",
   "tagline": "The more it has to show, the longer it takes.",
-  "look": "A blue peacock flicks up one tail feather, then three together more slowly, then strains to raise the whole fan. A stopwatch for each try shows how long it took.",
+  "look": "A blue peacock with a red accordion bellows on its chest and a tail of lamps on tubes. It pumps once and one lamp pops up; it pumps and pumps and the whole fan rises slowly and lights.",
   "why": "In a chip one gate can feed several others, and each extra one it feeds slows it down (fan-out). A tail full of eyes is one bird driving many, and the word fan is already in it.",
   "source": "Checked: https://en.wikipedia.org/wiki/Fan-out",
   "dup": "No peacock and no fan-out prop or critter found in the game; the other logic-gate props do not cover it.",
@@ -173,7 +173,7 @@
    {
     "layer": "rtl",
     "form": "Fan-out peacock",
-    "differs": "Raises one feather, then three, then all nine, each try visibly slower and the last one a sweat; three stopwatches in a row keep the three times.",
+    "differs": "Its tail is nine lamps on tubes, all blown up from one bellows in its chest. One lamp springs up after a single squeeze; all nine together creep up over many squeezes, leaving the bellows wheezing and the bird sweating.",
     "rarity": "uncommon",
     "sketch": "peacock-rtl"
    }
@@ -182,9 +182,9 @@
  {
   "id": "mushroom",
   "name": "Mushroom",
-  "tagline": "Hop, press, and the same print again.",
-  "look": "A round mushroom with a red spotted cap hops one square along a row of plates, squats and presses. When it hops off, it leaves exactly the same pattern on every plate.",
-  "why": "Chips are printed by a machine that exposes one patch, steps along and exposes the next, over and over (a wafer stepper). A mushroom is known for leaving prints under its cap, and this one is calm enough to meet every day.",
+  "tagline": "Hop, flash, and the same print again.",
+  "look": "A red spotted mushroom bent over like a desk lamp, glowing down its stem, with a cut-out pattern under its cap. It hops along a row of plates and flashes the same small print onto each.",
+  "why": "Chips are printed by a machine that shines light through a pattern onto one patch, shrinking it, then steps along and does the next (a wafer stepper). A mushroom is known for leaving prints from under its cap, and this one is calm enough to meet every day.",
   "source": "Checked: https://en.wikipedia.org/wiki/Stepper",
   "dup": "No mushroom in the game, and the list of creatures already taken has none; the reticle and mask props are the pattern itself, not the step-and-repeat machine.",
   "refs": [
@@ -201,7 +201,7 @@
    {
     "layer": "litho",
     "form": "Step-and-repeat mushroom",
-    "differs": "Hops along blank squares and presses the same mushroom print onto each, then leaps back to start as the row is cleared.",
+    "differs": "A mushroom bent like a desk lamp, with a glowing stem and a big cut-out stencil under its cap. It hops along blank plates and flashes, and each plate gets the same small copy of the pattern.",
     "rarity": "common",
     "sketch": "mushroom-litho"
    }

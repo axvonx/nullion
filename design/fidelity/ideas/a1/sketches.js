@@ -9,6 +9,8 @@ const hump = (a, b, u) => (u <= a || u >= b ? 0 : sin(PI * (u - a) / (b - a)) **
 const settle = (a, b, u) => { const k = min(1, max(0, (u - a) / (b - a))); return 1 + 2.2 * (k - 1) ** 3 + 1.2 * (k - 1) ** 2; }; // overshoots, then rests
 const blink = (u, ...at) => 1 - 0.9 * at.reduce((v, c) => max(v, hump(c - 0.014, c + 0.014, u)), 0);
 const show = (o, k) => { o.visible = k > 0.004; o.scale.setScalar(max(k, 1e-3)); };
+const loose = (o) => { o.userData.detached = true; return o; };
+const L = (a, b, k) => a + (b - a) * k;
 const away = (o, v) => { o.userData.detached = v; };                                // meant to be apart just now
 // ---- key poses -------------------------------------------------------------------------------------------------------
 // kf(u, [t, v], [t, v], ...): eased from each value to the next; holds before the first and after the last.
@@ -61,242 +63,296 @@ function snakeHead(p, col) {
 const chain = (p, n, c1, c2, r) => Array.from({ length: n }, (_, i) => ball(p, floor(i / 3) % 2 ? c2 : c1, r * (i > n - 9 ? 0.45 + 0.55 * (n - 1 - i) / 8 : 1), 0, 0, 0));
 
 // ---- 1. hop mayfly -------------------------------------------------------------------------------------------------
+// the count is the body: an abdomen of three lit glass segments, and each ring keeps one
 function mayfly() {
-  const G = new THREE.Group(), body = '#e8b83c', dk = '#7a5418', grey = new THREE.Color('#8b8796'), K = 0.66;
-  const F = grp(G), fly = grp(F), skin = [];
+  const G = new THREE.Group(), body = '#e8a02c', dk = '#7a5418', grey = new THREE.Color('#77748a'), K = 0.72;
+  const fly = grp(G), skin = [];
   const paint = (mesh, col) => { own(mesh); skin.push([mesh, new THREE.Color(col)]); return mesh; };
-  // a mayfly's shape: small head, humped chest, a SLIM abdomen curving up, three very long thread tails, tall sail wings
-  paint(ball(fly, body, 0.17, 0, 0.01, 0, 1.15, 1.05, 0.9), body);
-  const hd = grp(fly, 0.23, 0.05, 0); paint(ball(hd, body, 0.13, 0, 0, 0), body); const eyes = [-1, 1].map((s) => eye(hd, 0.06, 0.05, s * 0.1, 0.085));
-  const AB = (t) => [-0.14 - 0.52 * t, -0.03 + 0.27 * t * t];
-  for (let i = 0; i < 12; i++) { const t = i / 11, c = i % 3 === 2 ? dk : body; paint(ball(fly, c, 0.11 - 0.055 * t, ...AB(t), 0), c); }
+  paint(ball(fly, body, 0.18, 0, 0.01, 0, 1.1, 1.05, 0.9), body);
+  const hd = grp(fly, 0.24, 0.05, 0); paint(ball(hd, body, 0.14, 0, 0, 0), body); const eyes = [-1, 1].map((s) => eye(hd, 0.07, 0.05, s * 0.11, 0.09));
   const legs = []; for (const s of [-1, 1]) for (const x of [-0.04, 0.12]) { const g = grp(fly, x, -0.1, s * 0.07); tube(g, dk, [[0, 0, 0], [0.09, -0.13, s * 0.07], [0.2, -0.2, s * 0.06]], 0.018); legs.push(g); }
-  const shape = new THREE.Shape(); shape.moveTo(0.12, 0); shape.quadraticCurveTo(0.14, 0.55, -0.1, 0.92); shape.quadraticCurveTo(-0.3, 0.7, -0.46, 0.3); shape.quadraticCurveTo(-0.34, 0.08, -0.12, 0); shape.lineTo(0.12, 0);
-  const wings = [-1, 1].map((s) => { const w = grp(fly, 0.02, 0.12, s * 0.06); paint(add(w, new THREE.ShapeGeometry(shape), '#cdeef8'), '#cdeef8'); for (const e of [[-0.1, 0.86], [-0.3, 0.6], [-0.4, 0.3]]) rod(w, '#4a93b8', [0, 0, s * 0.006], [e[0], e[1], s * 0.006], 0.012); return { w, s }; });
-  // three long tails, each ending in one bright bead: the hops it has left
-  const tip = AB(1), END = [[-1.28, 0.2, 0], [-1.15, 0.47, -0.12], [-1.15, -0.07, 0.12]], cols = ['#ffd83a', '#e0508c', '#ff7a3c'];
-  const tails = END.map(([x, y, z]) => { const g = grp(fly, tip[0], tip[1], 0), dx = x - tip[0], dy = y - tip[1]; tube(g, dk, [[0, 0, 0], [dx * 0.4, dy * 0.2, z * 0.4], [dx * 0.75, dy * 0.7, z * 0.8], [dx, dy, z]], 0.023); return g; });
-  const beads = END.map((e, i) => ball(G, cols[i], 0.11, 0, 0, 0));
-  const RX = [-0.8, -0.02, 0.76], RY = 1.0, green = new THREE.Color('#57d6a0'), white = new THREE.Color('#ffffff');
-  const rings = RX.map((x) => { const g = grp(G, x, 0, 0); rod(g, '#8d97b8', [0, 0, 0], [0, RY - 0.54, 0], 0.045); bx(g, '#59648c', 0.22, 0.07, 0.4, 0, 0.035, 0); const h = grp(g, 0, RY, 0); const t = own(add(h, new THREE.TorusGeometry(0.56, 0.038, 8, 36), '#57d6a0')); t.rotation.y = PI / 2; return { h, t }; });
-  const SN = [0.22, 0.4, 0.58], at = (k) => RX[k] - K * END[k][0];
-  const X = (u) => kf(u, [0.06, -1.0], [0.11, -0.9], [SN[0], at(0)], [0.28, at(0) + 0.12], [SN[1], at(1)], [0.46, at(1) + 0.1], [SN[2], at(2)], [0.66, at(2) + 0.04]);
+  const shape = new THREE.Shape(); shape.moveTo(0.12, 0); shape.quadraticCurveTo(0.14, 0.55, -0.1, 0.92); shape.quadraticCurveTo(-0.3, 0.7, -0.4, 0.3); shape.quadraticCurveTo(-0.3, 0.08, -0.12, 0); shape.lineTo(0.12, 0);
+  const wings = [-1, 1].map((s) => { const w = grp(fly, 0.02, 0.12, s * 0.06); paint(add(w, new THREE.ShapeGeometry(shape), '#cdeef8'), '#cdeef8'); for (const e of [[-0.1, 0.86], [-0.28, 0.6], [-0.34, 0.3]]) rod(w, '#4a93b8', [0, 0, s * 0.006], [e[0], e[1], s * 0.006], 0.012); return { w, s }; });
+  const SX = [-0.33, -0.65, -0.97], SY = [0.0, 0.035, 0.11];
+  const lit = new THREE.Color('#fff06a'), lit2 = new THREE.Color('#ffffff'), off = new THREE.Color('#55506a');
+  const segs = SX.map(() => { const g = grp(G); const glass = add(g, new THREE.SphereGeometry(0.2, 20, 14), '#fff06a'); glass.material = new THREE.MeshBasicMaterial({ color: lit }); glass.scale.set(0.92, 1, 1);
+    const core = add(g, new THREE.SphereGeometry(0.075, 12, 8), '#ffffff', 0.02, 0.05, 0.155); core.material = new THREE.MeshBasicMaterial({ color: lit2 });
+    for (const x of [-0.165, 0.165]) { const c = add(g, new THREE.CylinderGeometry(0.155, 0.155, 0.06, 16), dk, x, 0, 0); c.rotation.z = PI / 2; }
+    return { g, glass, core }; });
+  // two fine tail threads on whatever is now its hind end
+  const th = grp(fly); for (const s of [-1, 1]) tube(th, dk, [[0, 0, 0], [-0.18, 0.04, s * 0.05], [-0.34, 0.14, s * 0.11]], 0.018);
+  const RX = [-0.62, 0.06, 0.74], RY = 1.05, green = new THREE.Color('#57d6a0'), white = new THREE.Color('#ffffff');
+  const rings = RX.map((x) => { const g = grp(G, x, 0, 0); rod(g, '#8d97b8', [0, 0, 0], [0, RY - 0.6, 0], 0.045); bx(g, '#59648c', 0.22, 0.07, 0.4, 0, 0.035, 0); const h = grp(g, 0, RY, 0); const t = own(add(h, new THREE.TorusGeometry(0.64, 0.035, 8, 36), '#57d6a0')); t.rotation.y = PI / 2; return { h, t }; });
+  const SN = [0.2, 0.38, 0.56], at = (k) => RX[k] - K * SX[2 - k];
+  const X = (u) => kf(u, [0.05, -0.42], [SN[0], at(0)], [0.26, at(0) + 0.14], [SN[1], at(1)], [0.44, at(1) + 0.14], [SN[2], at(2)], [0.68, at(2) + 0.14]);
   const pa = puffBall(G, 9, '#d9d4e0', '#b4aec6', 0.13), pb = puffBall(G, 9, '#ffffff', '#cfeffa', 0.15);
   return { G, tick(u) {
-    const old = u < 0.9, die = old ? S(0.62, 0.7, u) : 0, born = old ? 1 : S(0.925, 0.98, u);
-    const flap = TAU * 30 * u, x = old ? X(u) : -1.0, y = 0.82 + 0.04 * sin(u * TAU * 6) - 0.14 * die;
-    const vis = old ? 1 - S(0.71, 0.76, u) : born; F.position.set(x, y, 0); F.visible = vis > 0.004; F.scale.setScalar(max(0.001, K * vis)); fly.rotation.z = 0.04 * sin(u * TAU * 6 + 1.4) - 0.25 * die;
+    const old = u < 0.9, die = old ? S(0.6, 0.66, u) : 0, born = old ? 1 : S(0.92, 0.985, u);
+    const flap = TAU * 30 * u, x = old ? X(u) : -0.42, drop = old ? S(0.66, 0.76, u) : 0, y = 0.86 + 0.04 * sin(u * TAU * 6) - 0.66 * drop * drop;
+    const vis = old ? 1 - S(0.79, 0.85, u) : born; fly.position.set(x, y, 0); fly.visible = vis > 0.004; fly.scale.setScalar(max(0.001, K * vis)); fly.rotation.z = 0.04 * sin(u * TAU * 6 + 1.4) - 0.35 * die;
     skin.forEach(([o, c]) => o.material.color.copy(c).lerp(grey, die));
-    wings.forEach(({ w, s }) => { w.rotation.x = s * (0.3 + 0.3 * sin(flap) * (1 - die)); });
-    legs.forEach((l, i) => { l.rotation.z = 0.18 * sin(u * TAU * 6 - 0.8 + i * 0.3); }); eyes.forEach((e) => { e.scale.y = min(blink(u, 0.3, 0.5), 1 - 0.8 * die); });
-    tails.forEach((g, i) => { g.rotation.z = 0.035 * sin(u * TAU * 6 - 2 - i); });
-    G.updateMatrixWorld(true);
-    beads.forEach((b, k) => { const t = SN[k], L = old ? S(t, t + 0.1, u) : 0, sc = max(0.001, K * vis), g = tails[k];
-      const on = (xx, yy) => [xx + K * END[k][0], yy + K * END[k][1], K * END[k][2]];
-      if (L > 0) { const fade = 1 - S(0.83 + 0.02 * k, 0.9 + 0.02 * k, u), p = on(X(t), 0.82); b.position.set(lerp(p[0], RX[k] - 0.2, L), lerp(p[1], 0.1, L * L) + 0.14 * sin(PI * L), p[2]); b.scale.setScalar(max(0.001, K * fade)); b.visible = fade > 0.01; }
-      else { const dx = END[k][0] - tip[0], dy = END[k][1] - tip[1]; b.position.copy(G.worldToLocal(g.localToWorld(new THREE.Vector3(dx, dy, END[k][2])))); b.scale.setScalar(sc); b.visible = vis > 0.004; }
-      away(b, L > 0.02); });
-    rings.forEach((r, k) => { const z = hump(SN[k] - 0.025, SN[k] + 0.075, u); r.t.material.color.lerpColors(green, white, z); r.h.scale.set(1, 1 - 0.06 * z, 1 - 0.06 * z); });
-    pa.set(at(2) - 0.04, 0.74, hump(0.7, 0.85, u), 0.08 + 0.18 * S(0.7, 0.85, u)); pb.set(-1.05, 0.92, hump(0.9, 0.99, u), 0.08 + 0.3 * S(0.9, 0.99, u));
+    wings.forEach(({ w, s }) => { w.rotation.x = s * (0.3 + 0.3 * sin(flap) * (1 - die) + 0.9 * drop); });
+    legs.forEach((l, i) => { l.rotation.z = 0.18 * sin(u * TAU * 6 - 0.8 + i * 0.3) * (1 - die); }); eyes.forEach((e) => { e.scale.y = min(blink(u, 0.14, 0.48), 1 - 0.85 * die); });
+    const gone = [0, 1, 2].map((k) => (old ? S(SN[k], SN[k] + 0.06, u) : 0));
+    let end = lerp(-1.12, -0.8, gone[0]); end = lerp(end, -0.48, gone[1]); end = lerp(end, -0.14, gone[2]);
+    th.position.set(end, lerp(0.11, 0.0, gone[1]), 0); th.rotation.z = 0.12 * sin(u * TAU * 6 - 2) * (1 - die);
+    segs.forEach((q, i) => { const k = 2 - i, L = gone[k];
+      const fx = X(u), px = (old ? fx : -0.42) + K * SX[i] * vis, py = (old ? 0.86 + 0.04 * sin(u * TAU * 6) : y) + K * SY[i] * vis;
+      if (L > 0) { const snap = X(SN[k]) + K * SX[i]; q.g.position.set(lerp(snap, RX[k], L), lerp(0.86 + K * SY[i], 0.54, L * L) + 0.06 * sin(PI * L), 0); q.g.rotation.z = 0.25 * sin(PI * 3 * S(SN[k], SN[k] + 0.14, u)); const sc = K * (1 - S(0.84 + 0.02 * k, 0.9 + 0.02 * k, u)); q.g.scale.setScalar(max(0.001, sc)); q.g.visible = sc > 0.01; }
+      else { q.g.position.set(px, py, 0); q.g.rotation.z = -0.12 * i; q.g.scale.setScalar(max(0.001, K * vis)); q.g.visible = vis > 0.004; }
+      away(q.g, L > 0.02);
+      const dim = L > 0 ? S(0.74 + 0.03 * k, 0.82 + 0.03 * k, u) : 0; q.glass.material.color.copy(lit).lerp(off, dim); q.core.material.color.copy(lit2).lerp(off, dim); });
+    rings.forEach((r, k) => { const z = hump(SN[k] - 0.02, SN[k] + 0.08, u); r.t.material.color.lerpColors(green, white, z); r.h.scale.set(1, 1 - 0.07 * z, 1 - 0.07 * z); });
+    pa.set(at(2) + 0.14, 0.3, hump(0.75, 0.88, u), 0.08 + 0.2 * S(0.75, 0.88, u)); pb.set(-0.5, 0.96, hump(0.9, 0.99, u), 0.08 + 0.3 * S(0.9, 0.99, u));
   } };
 }
 // ---- 2. masquerade possum ------------------------------------------------------------------------------------------
+// her side is a block of numbered pigeonholes where the young ride, behind one mouth
+function numeral(p, n, x, y, z) { const g = grp(p, x, y, z), D = { 1: [[0, 0, 1, 1, 1]], 2: [[0, 1, 1, 0, 0], [0.5, 0.5, 0, 1, 0], [0, 0, 1, 0, 0], [-0.5, -0.5, 0, 1, 0], [0, -1, 1, 0, 0]], 3: [[0, 1, 1, 0, 0], [0.5, 0.5, 0, 1, 0], [0, 0, 1, 0, 0], [0.5, -0.5, 0, 1, 0], [0, -1, 1, 0, 0]] }[n];
+  for (const [a, b, h, v, one] of D) bx(g, INK, one ? 0.035 : h ? 0.11 : 0.035, one ? 0.17 : v ? 0.1 : 0.035, 0.02, a * 0.075, b * 0.075, 0); return g; }
 function possumNat() {
-  const G = new THREE.Group(), grey = '#8e8a9c'; G.rotation.y = 0.3; const M = grp(G, -0.7, 0, 0);
-  const body = grp(M, 0, 0.42, 0); ball(body, grey, 0.33, -0.02, 0, 0, 1.55, 0.92, 0.95);
-  for (const s of [-1, 1]) for (const x of [-0.32, 0.24]) { rod(M, grey, [x, 0.34, s * 0.2], [x + 0.03, 0.05, s * 0.23], 0.08, 0.052); ball(M, '#f08ca8', 0.062, x + 0.07, 0.048, s * 0.23, 1.4, 0.7, 1); }
-  const tail = grp(body, -0.48, 0, 0); pinkTail(tail, [[0, 0, 0], [-0.24, -0.14, 0.08], [-0.3, 0.16, 0.14], [-0.12, 0.24, 0.14]]);
-  // her own face, big and clear of her back, with a small mask over the eyes only
-  const neck = grp(M, 0.42, 0.52, 0.04); rod(neck, grey, [-0.05, 0, 0], [0.3, 0.06, 0], 0.17, 0.14); const h = possumHead(neck, 0.47, 0.08, 0, 1.18);
-  const mask = grp(h.H); for (const s of [-1, 1]) { ball(mask, '#9a4fe0', 0.125, 0.2, 0.075, s * 0.25, 1.35, 0.85, 0.5); tube(mask, '#9a4fe0', [[0.09, 0.09, s * 0.29], [-0.03, 0.11, s * 0.28], [-0.15, 0.1, s * 0.22]], 0.022); }
-  tube(mask, '#9a4fe0', [[0.3, 0.1, -0.26], [0.36, 0.15, 0], [0.3, 0.1, 0.26]], 0.045); h.eyes.forEach((e, i) => { e.position.set(0.24, 0.075, (i ? 1 : -1) * 0.3); });
-  const joey = (col) => { const j = grp(G), b = grp(j); ball(b, grey, 0.13, 0, 0.12, 0, 1.05, 1, 1); ball(b, col, 0.095, 0.035, 0.19, 0, 1.35, 0.55, 1.4); const jh = possumHead(b, 0.07, 0.31, 0, 0.56); pinkTail(b, [[-0.09, 0.08, 0], [-0.2, 0.1, 0], [-0.2, 0.22, 0]], 0.028); return { j, b, jh }; };
-  const seat = [[-0.42, 0.66], [-0.08, 0.69], [0.27, 0.66]], J = ['#e8574a', '#6cc85a', '#2fb6e8'].map(joey);
-  // the outside world: a post box
-  const box = grp(G, 1.3, 0, 0); rod(box, '#6b4a3a', [0, 0, 0], [0, 0.42, 0], 0.05); bx(box, '#3f6fd8', 0.46, 0.2, 0.28, 0, 0.5, 0); const top = add(box, new THREE.CylinderGeometry(0.14, 0.14, 0.46, 16), '#3f6fd8', 0, 0.6, 0); top.rotation.z = PI / 2; bx(box, INK, 0.02, 0.2, 0.18, -0.235, 0.55, 0);
-  const lid = grp(box, 0.08, 0.56, 0.16); rod(lid, '#e8415e', [0, 0, 0], [0, 0.34, 0], 0.028); bx(lid, '#e8415e', 0.16, 0.11, 0.04, 0.07, 0.29, 0);
-  const letter = grp(G); away(letter, true); bx(letter, '#fbf7e8', 0.22, 0.15, 0.04, 0, 0, 0); bx(letter, '#2fb6e8', 0.23, 0.05, 0.05, 0, 0, 0);
-  const parcel = grp(G); away(parcel, true); bx(parcel, '#d9a860', 0.26, 0.22, 0.22, 0, 0, 0); bx(parcel, '#2fb6e8', 0.27, 0.23, 0.08, 0, 0, 0); bx(parcel, '#2fb6e8', 0.08, 0.23, 0.23, 0, 0, 0); for (const s of [-1, 1]) ball(parcel, '#2fb6e8', 0.06, s * 0.06, 0.15, 0, 1.3, 0.8, 0.8);
+  const G = new THREE.Group(), grey = '#8e8a9c'; G.rotation.y = 0.45; const M = grp(G, -0.58, 0, 0);
+  const COL = ['#e8574a', '#6cc85a', '#2fb6e8'], HX = [-0.5, 0, 0.5];
+  const body = grp(M, 0, 0.62, 0);
+  bx(body, grey, 1.56, 0.72, 0.56, 0, 0, 0); for (const s of [-1, 1]) ball(body, grey, 0.29, s * 0.76, 0, 0, 0.7, 1.13, 0.96);
+  const flags = HX.map((x, i) => { bx(body, COL[i], 0.46, 0.48, 0.03, x, -0.09, 0.29); bx(body, INK, 0.38, 0.4, 0.02, x, -0.09, 0.3125); bx(body, '#fbf7e8', 0.2, 0.2, 0.03, x, 0.24, 0.3); numeral(body, i + 1, x, 0.24, 0.325);
+    const f = grp(body, x - 0.1, 0.32, 0.12); rod(f, '#d9d4e0', [0, 0, 0], [0, 0.36, 0], 0.022); bx(f, COL[i], 0.24, 0.16, 0.04, 0.13, 0.28, 0); return f; });
+  for (const s of [-1, 1]) for (const x of [-0.6, 0.55]) { rod(M, grey, [x, 0.34, s * 0.18], [x + 0.03, 0.05, s * 0.21], 0.09, 0.06); ball(M, '#f08ca8', 0.07, x + 0.07, 0.055, s * 0.21, 1.4, 0.7, 1); }
+  const tail = grp(body, -0.92, 0.02, 0); pinkTail(tail, [[0, 0, 0], [-0.24, -0.14, 0.08], [-0.3, 0.16, 0.14], [-0.12, 0.24, 0.14]]);
+  const neck = grp(M, 0.82, 0.62, 0.02); rod(neck, grey, [-0.05, 0, 0], [0.2, 0.06, 0], 0.2, 0.17); const h = possumHead(neck, 0.34, 0.09, 0, 1.3);
+  const mask = grp(h.H); for (const s of [-1, 1]) ball(mask, '#9a4fe0', 0.125, 0.2, 0.075, s * 0.25, 1.35, 0.85, 0.5); tube(mask, '#9a4fe0', [[0.3, 0.1, -0.26], [0.36, 0.15, 0], [0.3, 0.1, 0.26]], 0.045); h.eyes.forEach((e, i) => { e.position.set(0.24, 0.075, (i ? 1 : -1) * 0.3); });
+  const J = COL.map((col, i) => { const j = grp(body, HX[i], -0.14, 0.34); ball(j, col, 0.11, 0, -0.06, 0.02, 1.25, 0.65, 0.8); const jh = possumHead(j, -0.01, 0.06, 0.04, 0.68); jh.H.rotation.y = -1.0; return { j, jh }; });
+  const box = grp(G, 1.45, 0, 0); rod(box, '#6b4a3a', [0, 0, 0], [0, 0.52, 0], 0.05); bx(box, '#3f6fd8', 0.4, 0.22, 0.28, 0, 0.62, 0); const top = add(box, new THREE.CylinderGeometry(0.14, 0.14, 0.4, 16), '#3f6fd8', 0, 0.73, 0); top.rotation.z = PI / 2;
+  const lid = grp(box, 0.06, 0.68, 0.16); rod(lid, '#e8415e', [0, 0, 0], [0, 0.34, 0], 0.028); bx(lid, '#e8415e', 0.16, 0.11, 0.04, 0.07, 0.29, 0);
+  const letter = grp(G); away(letter, true); bx(letter, '#fbf7e8', 0.3, 0.2, 0.04, 0, 0, 0); bx(letter, COL[1], 0.31, 0.07, 0.05, 0, 0, 0);
+  const parcel = grp(G); away(parcel, true); bx(parcel, '#d9a860', 0.29, 0.25, 0.24, 0, 0, 0); bx(parcel, COL[1], 0.3, 0.26, 0.09, 0, 0, 0); bx(parcel, COL[1], 0.09, 0.26, 0.25, 0, 0, 0);
+  const jaw = grp(h.H, 0.22, -0.13, 0); ball(jaw, '#7a1830', 0.09, 0.08, 0, 0, 1.4, 0.4, 1.2);
   return { G, tick(u) {
-    const br = sin(u * TAU * 3); body.scale.set(1, 1 + 0.025 * br, 1 + 0.02 * br); tail.rotation.x = 0.25 * sin(u * TAU * 2); tail.rotation.z = 0.12 * sin(u * TAU * 2 - 1);
-    h.eyes.forEach((e) => { e.scale.y = blink(u, 0.33, 0.93); });
-    J.forEach(({ j, b, jh }, i) => { const [x, y] = seat[i]; j.position.set(-0.7 + x, y + 0.012 * br, 0); j.rotation.y = -0.7; b.rotation.z = 0.07 * sin(u * TAU * 3 - 1 - i * 1.7); b.scale.set(1, 1, 1); jh.H.rotation.set(0, 0.3 * sin(u * TAU * 2 + i * 2.2), 0.1 * sin(u * TAU * 3 + i)); jh.eyes.forEach((e) => { e.scale.y = blink(u, 0.12 + i * 0.23, 0.66 + i * 0.11); }); });
-    // the blue one climbs down, walks to the post box, posts a letter, walks back and climbs up
-    const { j, b, jh } = J[2], sx = -0.7 + seat[2][0], sy = seat[2][1], out = S(0.05, 0.17, u), ret = S(0.28, 0.4, u), away1 = out * (1 - ret);
-    j.position.set(lerp(sx, 0.94, away1), lerp(sy, 0, away1) + 0.62 * sin(PI * out) * (1 - ret) + 0.62 * sin(PI * ret) + 0.07 * Math.abs(sin((out + ret) * PI * 4)) * away1, 0.55 * sin(PI * out * 0.5) * (1 - ret) + 0.04 * away1);
-    j.rotation.y = kf(u, [0.04, -0.7], [0.08, 0], [0.25, 0], [0.29, -PI], [0.39, -PI], [0.43, -0.7 - TAU * 0]);
-    away(j, away1 > 0.02); b.scale.set(1, 1 - 0.3 * hump(0.02, 0.08, u) - 0.25 * hump(0.39, 0.45, u), 1);
-    const give = S(0.18, 0.26, u); letter.position.set(lerp(j.position.x, 1.14, give), lerp(j.position.y + 0.62, 0.58, give) + 0.18 * sin(PI * give), lerp(j.position.z + 0.1, 0.0, give)); letter.scale.setScalar(1.25); show(letter, 1.25 * S(0.07, 0.11, u) * (1 - S(0.245, 0.275, u)));
-    box.rotation.z = 0.09 * hump(0.25, 0.32, u) * sin(u * TAU * 30); lid.rotation.z = -1.5 * (1 - win(0.41, 0.58, u, 0.04));
-    // the answer comes back to HER; she looks along her back and passes it to the blue one
-    const fly1 = S(0.44, 0.54, u), toss = S(0.63, 0.72, u), eat = 1 - 0.34 * S(0.79, 0.81, u) - 0.33 * S(0.84, 0.86, u) - 0.33 * S(0.89, 0.91, u);
-    neck.rotation.y = 0; neck.rotation.z = kf(u, [0.5, 0], [0.55, -0.12], [0.6, 0.1], [0.64, -0.15], [0.69, 0.45], [0.76, 0]) + 0.04 * sin(u * TAU * 2);
-    h.H.rotation.y = kf(u, [0.55, 0], [0.59, -0.9], [0.66, -0.9], [0.72, 0]);
-    M.updateMatrixWorld(true); G.updateMatrixWorld(true); const nose = G.worldToLocal(h.H.localToWorld(new THREE.Vector3(0.56, 0.08, 0)));
-    const hold = new THREE.Vector3(sx + 0.02, sy + 0.56, 0.02);
-    if (u < 0.63) { parcel.position.set(lerp(1.3, nose.x, fly1), lerp(0.5, nose.y + 0.06, fly1) + 0.55 * sin(PI * fly1), lerp(0, nose.z, fly1)); parcel.rotation.z = TAU * fly1; }
-    else { parcel.position.lerpVectors(nose, hold, toss); parcel.position.y += 0.35 * sin(PI * toss) + 0.06 * (1 - toss); parcel.position.y -= 0.09 * S(0.78, 0.8, u); parcel.rotation.z = TAU * toss; }
-    if (u > 0.7) { const joy = hump(0.71, 0.79, u); j.position.y = sy + 0.14 * joy; parcel.position.y += 0.14 * joy; jh.H.rotation.set(0, 0, 0.5 * win(0.7, 0.93, u) - 0.35 * (hump(0.78, 0.83, u) + hump(0.83, 0.88, u) + hump(0.88, 0.93, u))); }
-    show(parcel, S(0.44, 0.47, u) * max(0, eat));
+    const br = sin(u * TAU * 3); body.scale.set(1, 1 + 0.015 * br, 1 + 0.012 * br); tail.rotation.x = 0.25 * sin(u * TAU * 2); tail.rotation.z = 0.12 * sin(u * TAU * 2 - 1);
+    h.eyes.forEach((e) => { e.scale.y = blink(u, 0.33, 0.95); });
+    const give = win(0.05, 0.17, u, 0.04), joy = hump(0.74, 0.82, u) + hump(0.82, 0.9, u);
+    J.forEach(({ j, jh }, i) => { const me = i === 1; j.position.y = -0.14 + 0.012 * br + (me ? 0.06 * joy + 0.03 * give : 0); j.position.z = 0.34 + (me ? 0.08 * give + 0.06 * win(0.72, 0.93, u) : 0); jh.H.rotation.set(0, -1.0 + 0.25 * sin(u * TAU * 2 + i * 2.2) * (me ? 0 : 1), 0.1 * sin(u * TAU * 3 + i) + (me ? 0.3 * win(0.62, 0.74, u) : -0.15 * win(0.64, 0.8, u) * (i - 1))); jh.eyes.forEach((e) => { e.scale.y = blink(u, 0.12 + i * 0.23, 0.66 + i * 0.11); }); });
+    const open = max(win(0.14, 0.25, u, 0.03), win(0.45, 0.56, u, 0.03));
+    jaw.scale.setScalar(0.3 + 0.9 * open); jaw.position.y = -0.13 - 0.04 * open;
+    neck.rotation.z = -0.1 * hump(0.17, 0.25, u) + 0.16 * win(0.43, 0.55, u, 0.04) - 0.22 * hump(0.54, 0.6, u) + 0.03 * sin(u * TAU * 2);
+    G.updateMatrixWorld(true);
+    const at = (o, x, y, z) => G.worldToLocal(o.localToWorld(new THREE.Vector3(x, y, z)));
+    const mouth = at(h.H, 0.46, -0.14, 0), paw = at(body, HX[1], -0.02, 0.6), slot = new THREE.Vector3(1.3, 0.72, 0.02);
+    // the letter goes in over the young one's hole, comes out of HER mouth, and is posted
+    const a = S(0.08, 0.14, u), b = S(0.22, 0.32, u);
+    if (u < 0.17) { letter.position.lerpVectors(paw, at(body, HX[1], 0.2, 0.34), a); show(letter, 1.5 * S(0.04, 0.08, u) * (1 - S(0.11, 0.145, u))); }
+    else { letter.position.lerpVectors(mouth, slot, b); letter.position.y += 0.36 * sin(PI * b); show(letter, 1.5 * S(0.17, 0.22, u) * (1 - S(0.29, 0.33, u))); }
+    box.rotation.z = 0.09 * hump(0.31, 0.38, u) * sin(u * TAU * 30); lid.rotation.z = -1.5 * (1 - win(0.34, 0.52, u, 0.04));
+    // the reply comes to her mouth; flag 2 pops; it drops in from above that hole
+    const fly1 = S(0.39, 0.5, u), drop = S(0.64, 0.73, u);
+    if (u < 0.57) { parcel.position.lerpVectors(slot, mouth, fly1); parcel.position.y += 0.55 * sin(PI * fly1); parcel.rotation.z = TAU * fly1; show(parcel, S(0.38, 0.42, u) * (1 - S(0.51, 0.55, u))); }
+    else { const above = at(body, HX[1], 0.7, 0.42), in_ = at(body, HX[1], -0.14, 0.56); parcel.position.lerpVectors(above, in_, drop * drop); parcel.rotation.z = 0.2 * sin(PI * 2 * drop); show(parcel, S(0.58, 0.64, u) * (1 - S(0.86, 0.93, u))); }
+    flags.forEach((f, i) => { const k = i === 1 ? settle(0.55, 0.62, u) * S(0.55, 0.57, u) * (1 - S(0.88, 0.95, u)) : 0; f.rotation.z = lerp(-PI / 2 - 0.02, 0, k); f.position.y = 0.33 + 0.03 * k; });
   } };
 }
 // ---- 3. zombie possum ----------------------------------------------------------------------------------------------
+// inflatable possums: seams and a valve. The finished one lies empty under its cloakroom token until the parent, who wears the twin, takes it
 function possumZombie() {
-  const G = new THREE.Group(), grey = '#8e8a9c', PIV = 0.25, K = 0.7, PK = 1.6, LX = 0.95; G.rotation.y = 0.3;
-  // the little one: on its back, paws up, a note on its belly
-  const little = () => {
-    const Z = grp(G, LX, 0, 0.1), Zs = grp(Z), R = grp(Zs, 0, PIV, 0), B = grp(R, 0, -PIV, 0), belly = grp(B, 0, 0.25, 0); ball(belly, grey, 0.32, 0, 0, 0, 1.4, 0.75, 1); ball(belly, '#d9d4e0', 0.25, 0, 0.11, 0, 1.35, 0.55, 0.95);
-    const paws = []; for (const s of [-1, 1]) for (const x of [-0.22, 0.2]) { const g = grp(B, x, 0.4, s * 0.19); rod(g, grey, [0, 0, 0], [x > 0 ? 0.04 : -0.04, 0.34, s * 0.04], 0.075, 0.05); ball(g, '#f08ca8', 0.08, x > 0 ? 0.04 : -0.04, 0.36, s * 0.04, 1, 0.8, 1); paws.push(g); }
-    const tail = grp(B, -0.4, 0.2, 0); pinkTail(tail, [[0, 0, 0], [-0.24, -0.06, 0.1], [-0.36, 0.02, -0.04]]);
-    const h = possumHead(B, 0.54, 0.32, 0.04, 1.25);
-    const lids = [-1, 1].map((s) => rod(h.H, INK, [0.17, 0.07, s * 0.31], [0.33, 0.06, s * 0.3], 0.028));
-    const tongue = grp(h.H, 0.35, -0.13, 0.05); ball(tongue, '#f0607a', 0.075, 0.02, -0.07, 0.01, 0.8, 1.5, 0.7);
-    return { Z, Zs, R, belly, paws, tail, h, lids, tongue };
-  };
-  const A = little(), N = little();
-  const ticket = () => { const t = grp(G); bx(t, '#ffe9a8', 0.3, 0.36, 0.05, 0, -0.21, 0); for (const y of [-0.14, -0.22, -0.3]) bx(t, '#7a5418', 0.19, 0.035, 0.07, 0, y, 0); rod(t, '#e8415e', [0, 0.02, 0], [0, -0.05, 0], 0.016); away(t, true); return t; };
-  const tag = ticket(), tag2 = ticket();
-  // the parent: twice the size, in a blue apron
-  const P = grp(G), Ps = grp(P); Ps.scale.setScalar(PK); const pb = grp(Ps); ball(pb, grey, 0.24, 0, 0.57, 0, 1, 1.35, 1);
-  const plegs = [-1, 1].map((s) => { const g = grp(Ps, 0, 0.4, s * 0.12); rod(g, grey, [0, 0, 0], [0.03, -0.35, 0.01 * s], 0.085, 0.06); ball(g, '#f08ca8', 0.065, 0.08, -0.355, 0.01 * s, 1.5, 0.7, 1); return g; });
-  const arms = [-1, 1].map((s) => { const g = grp(pb, 0.06, 0.68, s * 0.21); rod(g, grey, [0, 0, 0], [0.3, -0.1, -s * 0.04], 0.06, 0.042); ball(g, '#f08ca8', 0.06, 0.31, -0.105, -s * 0.04); return g; });
-  const ph = possumHead(pb, 0.04, 1.06, 0, 1.0); ball(pb, '#3f8fe0', 0.2, 0.095, 0.47, 0, 0.82, 1.2, 1.17); bx(pb, '#3f8fe0', 0.07, 0.24, 0.17, 0.21, 0.67, 0); rod(pb, '#3f8fe0', [0.2, 0.78, 0], [0.04, 0.9, 0.12], 0.025); rod(pb, '#3f8fe0', [0.2, 0.78, 0], [0.04, 0.9, -0.12], 0.025);
-  const ptail = grp(pb, -0.14, 0.36, 0); pinkTail(ptail, [[0, 0, 0], [-0.22, -0.22, 0], [-0.2, 0.0, 0]]);
-  // a tree trunk to come from behind
-  const tr = grp(G, -1.26, 0, 0.0); add(tr, new THREE.CylinderGeometry(0.55, 0.6, 2.24, 16), '#6b4a3a', 0, 1.12, 0); add(tr, new THREE.CylinderGeometry(0.47, 0.47, 0.03, 16), '#c08a50', 0, 2.25, 0); for (const [x, z] of [[-0.2, 0.56], [0.22, 0.55]]) bx(tr, '#4a3226', 0.06, 0.8, 0.06, x, 0.9 + x, z);
-  const puff = puffBall(G, 10, '#ffffff', '#d9d4e0', 0.14), stars = puffBall(G, 9, '#ffe14a', '#ff7ab0', 0.075), dust = puffBall(G, 8, '#c9b8a0', '#a8957c', 0.09);
-  const poseLittle = (q, { up, u, dead, peek, crouch }) => { // up: 0 flat on its back, 1 the right way up
-    q.R.rotation.x = PI * up; q.R.position.y = lerp(PIV, 0.56, up);
-    q.h.H.position.y = lerp(0.32, -0.02, up); q.h.H.rotation.set(-PI * up - 0.2 * (1 - up), -0.5 * (1 - up), 0.28 * (1 - up));
-    q.Zs.scale.set(K * (1 + 0.16 * crouch), K * (1 - 0.22 * crouch), K);
-    const br = sin(u * TAU * 4); q.belly.scale.set(1, 1 + 0.02 * br, 1 + 0.015 * br);
-    q.lids.forEach((l, i) => { const open = i ? max(peek, 1 - dead) : 1 - dead, big = 1 + 0.75 * (i ? peek : 0); q.h.eyes[i].scale.set(big, max(0.06, open * big), big); l.position.y = 0.065 + 0.075 * open; l.visible = open < 0.97; l.scale.x = l.scale.z = max(0.05, 1 - open); });
-    show(q.tongue, dead); away(q.tongue, dead < 0.99);
-    q.paws.forEach((p, i) => { p.rotation.z = 0.02 * br + up * 0.3 * (i % 2 ? 1 : -1); p.rotation.x = 0.02 * sin(u * TAU * 4 + i * 1.6); });
-    q.tail.rotation.y = 0.1 * sin(u * TAU * 3);
-  };
+  const G = new THREE.Group(), vinyl = '#9b95bd', seam = '#e9e4ff', red = '#ff4a5e', PK = 1.35, LX = 0.72; G.rotation.y = 0.3; G.position.x = 0.11;
+  const ring = (p, r, x, y, z, rx = 0, ry = 0, sx = 1, sy = 1) => { const o = add(p, new THREE.TorusGeometry(r, 0.02, 6, 36), seam, x, y, z); o.rotation.set(rx, ry, 0); o.scale.set(sx, sy, 1); return o; };
+  const shine = (p, x, y, z, r) => ball(p, '#ffffff', r, x, y, z, 0.6, 1.3, 0.35);
+  // the valve: a fat red neck, and its stopper
+  const valve = (p, x, y, z) => { const g = grp(p, x, y, z); const n = add(g, new THREE.CylinderGeometry(0.075, 0.095, 0.11, 14), red, 0, 0, 0.04); n.rotation.x = PI / 2; const stop = grp(g, 0, 0, 0.12); const c = add(stop, new THREE.CylinderGeometry(0.1, 0.1, 0.07, 14), '#ffd83a'); c.rotation.x = PI / 2; return { g, stop }; };
+  const toy = () => { const kid = grp(G), kb = grp(kid); ball(kb, vinyl, 0.34, 0, 0.38, 0, 1.08, 1.02, 0.95); ring(kb, 0.343, 0, 0.38, 0, 0, 0, 1.08, 1.02);
+    for (const s of [-1, 1]) { ball(kb, vinyl, 0.13, 0.12, 0.11, s * 0.22, 1.35, 0.85, 1); ball(kb, vinyl, 0.11, 0.3, 0.45, s * 0.24, 1.5, 0.85, 0.85); }
+    ball(kb, vinyl, 0.11, -0.4, 0.3, 0, 1.6, 1, 1); ball(kb, vinyl, 0.085, -0.56, 0.42, 0, 1, 1.5, 1);
+    shine(kb, -0.14, 0.52, 0.29, 0.055);
+    const head = grp(kb, 0.14, 0.82, 0.02), kh = possumHead(head, 0, 0, 0, 1.12); ring(kh.H, 0.262, 0, 0, 0, 0, 0, 1.06, 0.96);
+    const v = valve(kb, -0.02, 0.36, 0.31); v.g.scale.setScalar(1.45); return { kid, kb, head, kh, v }; };
+  const A = toy(); A.v.g.visible = false;
+  // what it was holding, and the open bin it gives it back to
+  const loot = ['#e8574a', '#2fb6e8'].map((c) => { const b = bx(G, c, 0.2, 0.2, 0.2, 0, 0, 0); away(b, true); return b; });
+  const BX = 1.38, BZ = -0.7, bin = grp(G, BX, 0, BZ); bx(bin, '#6b4a3a', 0.46, 0.05, 0.46, 0, 0.025, 0); for (const s of [-1, 1]) { bx(bin, '#8a5a3a', 0.46, 0.4, 0.05, 0, 0.22, s * 0.21); bx(bin, '#8a5a3a', 0.05, 0.4, 0.38, s * 0.205, 0.22, 0); }
+  // the empty skin, tipped up a little so it can be seen
+  const skin = grp(G), sk = grp(skin); sk.rotation.x = 0.62; const flat = (c, r, x, z, sx, sz, y = 0) => ball(sk, c, r, x, y, z, sx, 0.08, sz);
+  flat(vinyl, 0.4, -0.08, 0, 1.3, 1.02); const rim = add(sk, new THREE.TorusGeometry(0.4, 0.02, 6, 40), seam, -0.08, 0.012, 0); rim.rotation.x = PI / 2; rim.scale.set(1.3, 1.02, 1);
+  for (const [x, z, a] of [[-0.46, 0.34, 0.8], [-0.46, -0.34, -0.8], [0.28, 0.36, -0.7], [0.28, -0.36, 0.7]]) { const g = grp(sk, x, -0.008, z); g.rotation.y = a; ball(g, vinyl, 0.15, 0, 0, 0, 1.6, 0.16, 0.85); }
+  flat(vinyl, 0.12, -0.66, 0.04, 2.0, 0.8);
+  flat(vinyl, 0.26, 0.52, 0, 1.15, 1, 0.012); flat(vinyl, 0.12, 0.82, 0, 1.6, 0.8, 0.012); flat('#f4f1ea', 0.2, 0.55, 0, 1.15, 1, 0.026); ball(sk, '#f08ca8', 0.055, 0.98, 0.022, 0, 1, 0.5, 1);
+  for (const s of [-1, 1]) { ball(sk, '#24212c', 0.11, 0.4, 0.02, s * 0.25, 1, 0.22, 1); for (const a of [-0.7, 0.7]) { const l = bx(sk, INK, 0.13, 0.015, 0.03, 0.6, 0.05, s * 0.11); l.rotation.y = a; } }
+  // its number: a brass cloakroom token, on a stand; the parent wears the twin of it
+  const token = (p, r) => { const g = grp(p), d = add(g, new THREE.CylinderGeometry(r, r, 0.07, 28), '#ffc83a'); d.rotation.x = PI / 2; add(g, new THREE.TorusGeometry(r, r * 0.11, 8, 28), '#8a5a1a'); ball(g, INK, r * 0.11, 0, r * 0.74, 0.03);
+    rod(g, INK, [-r * 0.36, r * 0.34, 0.055], [r * 0.36, r * 0.34, 0.055], r * 0.11); rod(g, INK, [r * 0.36, r * 0.34, 0.055], [-r * 0.1, -r * 0.52, 0.055], r * 0.11); return g; };
+  const mkCard = () => { const g = grp(G); g.rotation.y = 0.25; const post = rod(g, '#d9d4e0', [0, 0.04, 0], [0, 1.26, 0], 0.032); const base = add(g, new THREE.CylinderGeometry(0.15, 0.17, 0.06, 16), '#d9d4e0', 0, 0.03, 0); const t = token(g, 0.34); t.position.y = 1.58; away(g, true); g.userData.fold = (k) => { base.scale.setScalar(max(0.001, 1 - 2.5 * k)); post.visible = k < 0.9; post.scale.y = max(0.05, 1 - k); post.position.y = 0.04 + 0.61 * (1 - k); t.position.y = 1.58 - 1.22 * k; }; return g; };
+  const card = mkCard();
+  const own7 = token(G, 0.19); own7.rotation.y = 0.25; away(own7, true); const cord = [-1, 1].map(() => { const o = rod(G, '#d9d4e0', [0, 0, 0], [0, 1, 0], 0.018); away(o, true); return o; });
+  const tie = (o, a, b) => { const d = b.clone().sub(a), l = max(1e-3, d.length()); o.position.copy(a).addScaledVector(d, 0.5); o.scale.set(1, l, 1); o.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); };
+  // the parent: the same, bigger, in a blue apron, busy with a book
+  const P = grp(G), Ps = grp(P); Ps.scale.setScalar(PK); const pb = grp(Ps); ball(pb, vinyl, 0.3, 0, 0.6, 0, 1, 1.25, 1); ring(pb, 0.303, 0, 0.6, 0, 0, 0, 1, 1.25); shine(pb, -0.12, 0.76, 0.25, 0.04);
+  const plegs = [-1, 1].map((s) => { const g = grp(Ps, 0, 0.32, s * 0.15); ball(g, vinyl, 0.11, 0.02, -0.14, 0, 1, 1.5, 1); ball(g, vinyl, 0.09, 0.09, -0.26, 0, 1.5, 0.75, 1); return g; });
+  const arms = [-1, 1].map((s) => { const g = grp(pb, 0.04, 0.72, s * 0.29); ball(g, vinyl, 0.085, 0.15, -0.04, -s * 0.01, 2.2, 0.9, 0.9); ball(g, '#f08ca8', 0.065, 0.33, -0.08, -s * 0.03); return g; });
+  const ph = possumHead(pb, 0.04, 1.14, 0, 1.05); ring(ph.H, 0.262, 0, 0, 0, 0, 0, 1.06, 0.96);
+  const pv = valve(pb, -0.05, 0.62, 0.3); pv.g.visible = false;
+  const ptail = grp(pb, -0.28, 0.38, 0); ball(ptail, vinyl, 0.09, -0.08, -0.02, 0, 1.6, 1, 1); ball(ptail, vinyl, 0.07, -0.22, 0.06, 0, 1, 1.5, 1);
+  const book = grp(G); away(book, true); for (const s of [-1, 1]) { const h = grp(book); h.rotation.x = s * 0.35; bx(h, '#c8504a', 0.3, 0.03, 0.26, 0, 0, s * 0.13); bx(h, '#fbf7e8', 0.26, 0.025, 0.22, 0, 0.022, s * 0.13); }
   return { G, tick(u) {
-    // it lies stiff and peeks; the parent takes the note; it springs up and bursts where it was; a new one drops into the same place
-    const peek = win(0.08, 0.17, u, 0.02) + win(0.24, 0.33, u, 0.02) + win(0.4, 0.5, u, 0.02);
-    const crouch = hump(0.48, 0.55, u), jump = S(0.53, 0.62, u), wake = S(0.47, 0.51, u);
-    poseLittle(A, { up: S(0.53, 0.6, u), u, dead: 1 - wake, peek: min(1, peek), crouch });
-    A.Z.position.set(LX, 0.8 * sin(jump * PI / 2), 0.1); show(A.Z, u < 0.82 ? 1 - S(0.66, 0.69, u) : 0);
-    // the new one: falls flat on its back into the empty spot, its own note on its belly
-    const fall = S(0.855, 0.925, u), land = hump(0.92, 0.965, u);
-    poseLittle(N, { up: 0, u, dead: 1, peek: 0, crouch: land }); N.Z.position.set(LX, 1.55 * (1 - fall * fall), 0.1); show(N.Z, S(0.83, 0.87, u));
-    // the parent
-    const come = S(0.14, 0.34, u), leave = S(0.8, 0.945, u), there = come * (1 - leave), step = S(0.46, 0.51, u) * (1 - leave);
-    const moving = min(1, 6 * (come * (1 - come) + leave * (1 - leave)));
-    P.position.set(kf(there, [0, -1.64], [0.6, 0.06], [1, 0.02]) - 0.14 * step, -0.34 * (1 - S(0, 0.3, there)) + 0.07 * Math.abs(sin((come + leave) * PI * 3)) * moving, kf(there, [0, -1.22], [0.55, -1.08], [1, 0.22]));
-    P.rotation.y = kf(u, [0.18, 1.5], [0.24, 0.2], [0.31, -0.3], [0.79, -0.3], [0.83, PI / 2], [0.88, PI / 2], [0.91, PI], [0.945, PI], [0.985, 1.5]);
+    const br = sin(u * TAU * 5);
+    // the parent sits busy with its back to the little one; long after, it looks round, walks over and takes the token
+    const come = S(0.64, 0.72, u), leave = S(0.88, 0.94, u), there = come * (1 - leave), moving = min(1, 6 * (come * (1 - come) + leave * (1 - leave)));
+    P.position.set(lerp(-1.22, -0.78, there), 0.07 * Math.abs(sin((come + leave) * PI * 3)) * moving, 0);
+    P.rotation.y = kf(u, [0.57, PI + 0.45], [0.63, -0.25], [0.875, -0.25], [0.915, PI + 0.45]);
     plegs.forEach((l, i) => { l.rotation.z = 0.5 * sin((come + leave) * PI * 6 + i * PI) * moving; });
-    pb.rotation.z = -0.3 * win(0.34, 0.47, u, 0.05) + 0.02 * sin(u * TAU * 4 + 2); ptail.rotation.x = 0.3 * sin(u * TAU * 3 + 1);
-    ph.eyes.forEach((e) => { e.scale.y = blink(u, 0.28, 0.77) * (1 + 0.35 * win(0.56, 0.74, u, 0.03)); }); ph.H.rotation.set(0, -0.35, kf(u, [0.33, 0], [0.38, -0.3], [0.44, -0.3], [0.5, 0.1], [0.56, 0.1], [0.62, -0.05], [0.68, -0.3], [0.73, 0]));
-    const reach = kf(u, [0.33, 0], [0.38, 1], [0.43, 1], [0.48, 2], [0.8, 2], [0.85, 0.4], [0.94, 0]);
-    arms.forEach((a, i) => { a.rotation.z = -0.9 + 0.75 * min(1, reach) + 0.95 * max(0, reach - 1) + 0.03 * sin(u * TAU * 4 + i); });
+    const reading = 1 - S(0.56, 0.6, u) + S(0.93, 0.97, u);
+    pb.rotation.z = -0.3 * win(0.71, 0.79, u, 0.03) + 0.015 * sin(u * TAU * 4 + 2); ptail.rotation.x = 0.3 * sin(u * TAU * 3 + 1);
+    ph.H.rotation.set(0, -0.15 * (1 - reading), -0.42 * reading + 0.25 * hump(0.58, 0.68, u)); ph.eyes.forEach((e) => { e.scale.y = blink(u, 0.07, 0.36, 0.5) * (1 + 0.5 * win(0.6, 0.7, u, 0.02)); });
+    const reach = kf(u, [0.71, 0], [0.75, 1], [0.79, 1], [0.82, 1.5], [0.88, 1.5], [0.91, 0]);
+    arms.forEach((a, i) => { a.rotation.z = -0.9 + 1.0 * reading + (i ? 1 : 0) * (0.85 * min(1, reach) + 0.6 * max(0, reach - 1)) + 0.03 * sin(u * TAU * 4 + i); });
     G.updateMatrixWorld(true);
-    const hand = G.worldToLocal(arms[1].localToWorld(new THREE.Vector3(0.33, -0.08, 0.03)));
-    const onBelly = (q) => G.worldToLocal(q.paws[3].localToWorld(new THREE.Vector3(0.04, 0.34, 0.14)));
-    const rest = new THREE.Vector3(LX + 0.04, 0.6, 0.34), take = S(0.39, 0.44, u);
-    if (u < 0.44) { tag.position.lerpVectors(u < 0.39 ? rest : rest, hand, take); tag.position.y += 0.16 * sin(PI * take); }
-    else if (u < 0.955) tag.position.copy(hand);
-    else tag.position.copy(rest);
-    tag.rotation.z = 0.05 * sin(u * TAU * 3); show(tag, 1);
-    tag2.position.copy(rest).y += 1.55 * (1 - fall * fall); show(tag2, u > 0.955 ? 0 : S(0.83, 0.87, u));
-    puff.set(LX + 0.02, 1.08, hump(0.645, 0.775, u), 0.14 + 0.36 * S(0.645, 0.765, u)); stars.set(LX + 0.02, 1.1, hump(0.655, 0.805, u), 0.22 + 0.55 * S(0.655, 0.8, u));
-    dust.set(LX, 0.46, 0.8 * hump(0.915, 0.995, u), 0.25 + 0.18 * S(0.915, 0.995, u));
+    const at = (o, x, y, z) => G.worldToLocal(o.localToWorld(new THREE.Vector3(x, y, z)));
+    book.position.copy(at(pb, 0.42, 0.7, 0)); book.rotation.y = P.rotation.y; show(book, min(1, reading));
+    // the parent's own token hangs on its chest, turned to us
+    const front = new THREE.Vector3(sin(0.25), 0, cos(0.25)), chest = at(pb, 0.08, 0.55, 0).addScaledVector(front, 0.48); own7.position.copy(chest);
+    cord.forEach((o, i) => tie(o, at(pb, 0.05, 0.92, (i ? 1 : -1) * 0.24), chest.clone().add(new THREE.Vector3(0, 0.15, 0))));
+    // the little one: full, gives its two things back, goes flat
+    const gone = S(0.26, 0.37, u), born = u > 0.6, grow = S(0.945, 0.985, u);
+    A.kid.position.set(LX, 0, 0.05);
+    const full = born ? 1 : 1 - gone, over = born ? 0.14 * hump(0.965, 1.0, u) : 0;
+    A.kid.scale.set(max(0.001, (born ? grow : 1) * (1 + 0.2 * (1 - full) * S(0.26, 0.31, u)) + over), max(0.001, born ? grow * (1 + 0.012 * br) + over : 0.08 + 0.92 * full + 0.012 * br), max(0.001, born ? grow + over : 1));
+    A.kid.visible = born ? u > 0.945 : u < 0.365;
+    A.kb.rotation.z = born ? 0 : 0.09 * sin(u * TAU * 22) * win(0.25, 0.35, u, 0.02) + 0.02 * br;
+    A.head.rotation.z = born ? 0 : -0.7 * S(0.26, 0.34, u); A.head.position.x = 0.14 + (born ? 0 : 0.16 * S(0.27, 0.35, u));
+    A.kh.eyes.forEach((e) => { e.scale.y = born ? 1 : blink(u, 0.04) * (1 - 0.85 * S(0.24, 0.3, u)); });
+    loot.forEach((b, i) => { const t = 0.08 + i * 0.08, k = S(t, t + 0.08, u), hold = new THREE.Vector3(LX + 0.46, 0.34 + i * 0.22, 0.12), inside = new THREE.Vector3(BX + (i ? 0.05 : -0.05), 0.15 + i * 0.1, BZ);
+      if (u > 0.945) { b.position.copy(hold); b.rotation.set(0, 0, 0); show(b, grow); } else { b.position.lerpVectors(hold, inside, k); b.position.y += 0.75 * sin(PI * k); b.rotation.set(0, 0, -TAU * k); show(b, 1 - S(0.9, 0.94, u)); } });
+    // the skin: lies under the token until the parent has taken it
+    const s = S(0.29, 0.37, u) * (1 - S(0.81, 0.86, u)); skin.position.set(LX, 0.25, 0.05); skin.visible = s > 0.01; skin.scale.setScalar(max(0.001, s)); away(skin, true);
+    // the token on its stand: planted, then in the parent's hand, then filed away
+    const home = new THREE.Vector3(LX - 0.55, 0, -0.1), hand = at(arms[1], 0.34, -0.08, -0.03), held = hand.clone().add(new THREE.Vector3(0.52, -0.12, 0.3)), take = S(0.75, 0.8, u);
+    if (u < 0.75 || u > 0.945) card.position.copy(home); else { card.position.lerpVectors(home, held, take); card.position.y += 0.28 * sin(PI * take); }
+    card.userData.fold(u > 0.945 ? 0 : take);
+    card.rotation.z = -0.07 * hump(0.37, 0.43, u) + 0.04 * sin(u * TAU * 16) * win(0.37, 0.45, u);
+    show(card, u > 0.945 ? grow : 1 - S(0.9, 0.935, u));
   } };
 }
 // ---- 4. backoff marmot ---------------------------------------------------------------------------------------------
+// each head is an egg timer, and every clash makes it bigger
 function marmot() {
-  const G = new THREE.Group(), fur = '#b06a34', cream = '#f0cf98';
-  bx(G, '#59648c', 2.5, 0.62, 0.85, 0, 0.11, 0); bx(G, '#e9f1fa', 2.54, 0.09, 0.89, 0, 0.44, 0);
+  const G = new THREE.Group(), fur = '#b06a34', cream = '#f0cf98', wood = '#8a4b26', glass = '#cfeffa', sand = '#ffb018';
+  bx(G, '#59648c', 2.6, 0.62, 0.85, 0, 0.11, 0); bx(G, '#e9f1fa', 2.64, 0.09, 0.89, 0, 0.44, 0);
   for (const s of [-1, 1]) { ball(G, INK, 0.34, s * 0.68, 0.49, 0, 1, 0.06, 1); const rim = add(G, new THREE.TorusGeometry(0.35, 0.065, 8, 20), '#8a6a50', s * 0.68, 0.49, 0); rim.rotation.x = PI / 2; }
-  const mk = (band) => { const R = grp(G), L = grp(R); ball(L, fur, 0.25, 0, 0.24, 0, 0.95, 1.45, 0.95); ball(L, cream, 0.18, 0.09, 0.22, 0, 0.9, 1.4, 1); ball(L, band, 0.2, 0.01, 0.5, 0, 1.1, 0.3, 1.1);
-    const H = grp(L, 0.05, 0.72, 0); ball(H, fur, 0.23, 0, 0, 0, 1.05, 0.95, 1.05); ball(H, cream, 0.14, 0.16, -0.06, 0, 1, 0.8, 1.2); ball(H, '#3a2418', 0.06, 0.3, -0.01, 0); bx(H, '#ffffff', 0.04, 0.1, 0.1, 0.26, -0.16, 0);
-    const ears = [-1, 1].map((s) => { const e = grp(H, -0.05, 0.17, s * 0.16); ball(e, '#7a4522', 0.08, 0, 0.02, s * 0.01); return e; }), eyes = [-1, 1].map((s) => eye(H, 0.16, 0.07, s * 0.18, 0.065));
+  const GR = 0.17, GH = 0.2;
+  const mk = (band) => { const R = grp(G), L = grp(R); ball(L, fur, 0.25, 0, 0.24, 0, 0.95, 1.45, 0.95); ball(L, cream, 0.18, 0.09, 0.22, 0, 0.9, 1.4, 1); ball(L, band, 0.2, 0.01, 0.52, 0, 1.1, 0.3, 1.1);
     const arms = [-1, 1].map((s) => { const a = grp(L, 0.1, 0.36, s * 0.19); rod(a, fur, [0, 0, 0], [0.19, -0.07, -s * 0.08], 0.065, 0.045); return a; });
-    return { R, L, H, ears, eyes, arms }; };
+    const T = grp(R), Hc = grp(T, 0, 0.26, 0), In = grp(Hc);
+    add(Hc, new THREE.CylinderGeometry(0.21, 0.21, 0.08, 20), wood, 0, -0.23, 0); ball(Hc, fur, 0.23, 0.01, 0.29, 0, 1.05, 0.68, 1.05);
+    for (const s of [-1, 1]) rod(Hc, wood, [-0.12, -0.23, s * 0.16], [-0.12, 0.23, s * 0.16], 0.026);
+    const tg = cone(In, glass, GR, GH, 0, GH / 2, 0); tg.rotation.x = PI; cone(In, glass, GR, GH, 0, -GH / 2, 0);
+    const ts = cone(In, sand, GR * 1.07, GH, 0, 0, 0); ts.rotation.x = PI; const bs = cone(In, sand, GR * 1.07, GH, 0, 0, 0);
+    const stream = rod(In, sand, [0, 0.01, 0.02], [0, -0.19, 0.02], 0.02);
+    const ears = [-1, 1].map((s) => { const e = grp(Hc, -0.04, 0.4, s * 0.17); ball(e, '#7a4522', 0.09, 0, 0.04, 0); ball(e, cream, 0.048, 0.048, 0.045, 0); return e; });
+    const eyes = [-1, 1].map((s) => eye(Hc, 0.18, 0.34, s * 0.11, 0.08));
+    ball(Hc, cream, 0.11, 0.22, 0.23, 0, 1, 0.72, 1.4); ball(Hc, '#3a2418', 0.05, 0.33, 0.27, 0); bx(Hc, '#ffffff', 0.05, 0.1, 0.11, 0.28, 0.13, 0);
+    return { R, L, T, Hc, In, ts, bs, stream, ears, eyes, arms }; };
   const A = mk('#e8415e'), B = mk('#2fb6e8');
-  const star = grp(G, 0, 1.38, 0.1); away(star, true); for (let i = 0; i < 8; i++) { const a = (i / 8) * TAU, g = grp(star); g.rotation.z = a; cone(g, '#ffe14a', 0.06, 0.24, 0, 0.18, 0); } ball(star, '#ffffff', 0.1, 0, 0, 0);
-  const waits = [[0.13, 0.18, 1], [0.31, 0.4, 2], [0.54, 0.68, 4]].map(([a, b, k]) => ({ a, b, dots: Array.from({ length: k }, (_, i) => { const d = ball(G, '#ffe14a', 0.085, (i - (k - 1) / 2) * 0.24, 1.05, 0.1); away(d, true); return d; }) }));
-  // three clashes: the wait underground doubles. Then red gets through alone, and blue after.
-  const up = (u, a, b) => settle(a, a + 0.08, u) * (1 - S(b, b + 0.1, u)) - 0.06 * hump(b - 0.02, b + 0.015, u);
-  const AT = [[0.02, 0.085], [0.19, 0.255], [0.42, 0.485]];
+  const fill = (q, f, run) => { const t = max(0.001, f), b = max(0.001, 1 - f); q.ts.scale.set(t, t, t); q.ts.position.y = GH * t / 2; q.bs.scale.set(Math.cbrt(b), b, Math.cbrt(b)); q.bs.position.y = -GH + GH * b / 2; q.ts.visible = f > 0.01; q.bs.visible = f < 0.99; q.stream.visible = run; };
+  const star = grp(G, 0, 1.38, 0.2); away(star, true); for (let i = 0; i < 8; i++) { const a = (i / 8) * TAU, g = grp(star); g.rotation.z = a; cone(g, '#ffe14a', 0.075, 0.3, 0, 0.22, 0); } ball(star, '#ffffff', 0.12, 0, 0, 0);
+  // [start, end] of every wait underground, per marmot; the last one runs out at different times
+  const W1 = [0.15, 0.27], CL = [0.075, 0.335];
+  const up = (u, a, b) => settle(a, a + 0.07, u) * (1 - S(b, b + 0.06, u));
   return { G, tick(u) {
-    const clash = AT.map(([a]) => a + 0.055);
-    const a = max(0, ...AT.map(([x, y]) => up(u, x, y)), up(u, 0.69, 0.82)), b = max(0, ...AT.map(([x, y]) => up(u, x, y)), up(u, 0.83, 0.895));
-    const bonk = clash.reduce((v, t) => max(v, hump(t - 0.012, t + 0.05, u)), 0), lean = clash.reduce((v, t) => max(v, hump(t - 0.04, t + 0.035, u)), 0);
-    [[A, a, -1], [B, b, 1]].forEach(([q, p, s], k) => { const near = min(1, max(0, p)); q.R.position.set(s * 0.68, 0.46 - 0.62 * (1 - p), 0); show(q.R, 1.15 * S(0, 0.35, near)); q.R.rotation.y = s < 0 ? -0.55 : PI + 0.55;
-      const both = k === 0 || u < 0.6 ? lean : 0; q.L.rotation.z = -0.36 * both + 0.13 * bonk; q.L.scale.set(1 - 0.06 * (p - min(p, 1)), 1 + 0.5 * (p - min(p, 1)), 1);
-      q.H.rotation.z = 0.2 * bonk * sin(u * TAU * 40) * 0.6 - 0.12 * both + 0.05 * sin(u * TAU * 9 + k); q.H.rotation.y = 0.35 * sin(u * TAU * 7 + k * 2) * win(0.71, 0.82, u);
-      q.ears.forEach((e, i) => { e.rotation.x = (i ? 1 : -1) * (0.15 + 0.5 * bonk); }); q.eyes.forEach((e) => { e.scale.y = min(blink(u, 0.77, 0.89), 1 - 0.85 * bonk); }); q.arms.forEach((m2, i) => { m2.rotation.z = 0.5 * bonk + 0.6 * win(0.73, 0.82, u) * (k === 0 ? 1 : 0) * (i ? 1 : 0.6) * (1 + sin(u * TAU * 22)) * 0.5; }); });
-    waits.forEach((w) => w.dots.forEach((d, i) => { const at = w.a + (w.b - w.a) * (i / w.dots.length) * 0.75; d.position.y = 1.02 + 0.07 * sin(u * TAU * 18 - i * 0.9); show(d, settle(at, at + 0.05, u) * (1 - S(w.b, w.b + 0.03, u)) * (u > at ? 1 : 0)); }));
-    show(star, bonk); star.rotation.z = u * TAU * 3;
+    const size = kf(u, [0.13, 0.8], [0.2, 1.25], [0.39, 1.25], [0.47, 1.75], [0.9, 1.75], [0.97, 0.8]);
+    const bonk = CL.reduce((v, t) => max(v, hump(t - 0.01, t + 0.05, u)), 0);
+    const lean = CL.reduce((v, t) => max(v, S(t - 0.045, t, u) * (1 - S(t + 0.01, t + 0.06, u))), 0);
+    [[A, -1, 0.66, 0.73], [B, 1, 0.82, 0.86]].forEach(([q, s, end, rise], k) => {
+      const p = max(up(u, 0.01, 0.1), up(u, 0.27, 0.36), up(u, rise, rise + 0.09));
+      q.R.position.set(s * 0.68, 0.46, 0); q.R.rotation.y = s < 0 ? -0.3 : PI + 0.75;
+      const r = 0.3 * size, h = 0.6 + 0.26 * size, th = Math.asin(min(0.9, max(0, (0.66 - r) / h))) * lean;
+      const body = min(1, max(0, p));
+      q.L.position.y = -0.6 * (1 - p); q.L.scale.setScalar(max(0.001, S(0, 0.4, body))); q.L.visible = body > 0.01; q.L.rotation.z = -th;
+      // the timer rides on the neck; with the body down it rests on the hole
+      const nk = 0.6 * body; q.T.position.set(nk * sin(th), max(0.02 * size, nk * cos(th) - 0.6 * (1 - body) * 0.1), 0); q.T.rotation.z = -th + 0.18 * bonk * sin(u * TAU * 40); q.T.scale.setScalar(size);
+      // flip, then run
+      let flip = 0, f = 0, run = false;
+      for (const [a, b] of [W1, [0.39, end]]) { const fl = S(a - 0.04, a, u); if (u >= a - 0.04 && u < a) flip = fl * PI; if (u >= a) { f = 1 - min(1, (u - a) / (b - a)); run = f > 0.02; } }
+      q.In.rotation.z = flip; fill(q, f, run);
+      const waiting = run ? 1 : 0;
+      q.eyes.forEach((e) => { e.scale.y = min(blink(u, 0.04, 0.7 + k * 0.1), 1 - 0.85 * bonk, 1 - 0.45 * waiting * (p < 0.5 ? 1 : 0)); }); q.ears.forEach((e, i) => { e.rotation.x = (i ? 1 : -1) * (0.6 * bonk + 0.08 * sin(u * TAU * 7 + k)); });
+      const cheer = win(rise + 0.03, rise + 0.09, u, 0.02); q.arms.forEach((m2, i) => { m2.rotation.z = 0.5 * bonk + cheer * (0.9 + 0.3 * sin(u * TAU * 22)) * (i ? 1 : 0.7); });
+      q.T.position.y += 0.05 * cheer * Math.abs(sin(u * TAU * 12)); q.L.position.y += 0.05 * cheer * Math.abs(sin(u * TAU * 12));
+    });
+    show(star, bonk * (0.8 + 0.3 * size)); star.rotation.z = u * TAU * 3; star.position.y = 0.46 + 0.6 + 0.26 * size;
   } };
 }
 // ---- 5. prefetch retriever -----------------------------------------------------------------------------------------
 const DIG = { 1: [[0, 0, 0.06, 0.24], [-0.04, 0.09, 0.08, 0.06], [0, -0.13, 0.18, 0.05]], 2: [[0, 0.12, 0.2, 0.055], [0.075, 0.062, 0.055, 0.09], [0, 0.0, 0.2, 0.055], [-0.075, -0.062, 0.055, 0.09], [0, -0.12, 0.2, 0.055]] };
 const numbered = (p, n) => { const g = grp(p); bx(g, '#f6f6ff', 0.46, 0.56, 0.05, 0, 0, 0); bx(g, '#3f6fd8', 0.46, 0.1, 0.07, 0, 0.235, 0); for (const z of [-1, 1]) for (const [x, y, w, h] of DIG[n]) bx(g, INK, w * 1.15, h * 1.15, 0.02, x * 1.15, y * 1.15 - 0.05, z * 0.035); return g; };
 function retriever() {
-  const G = new THREE.Group(), skin = '#f2c49a', shirt = '#3f8f8a', pants = '#3a3f66'; G.rotation.y = 0.45;
-  const d = dog({ len: 0.72, girth: 0.28, leg: 0.3 }); G.add(d.D); d.D.scale.setScalar(0.82);
-  const HOME = -0.5, AT = -1.02, BIN = 0.32, SEAT = 1.0, DOOR = 1.74;
-  // the reader: sits on a stool reading page 1, later gets up and walks out
-  const stool = grp(G, SEAT + 0.04, 0, -0.05); rod(stool, '#59648c', [0, 0, 0], [0, 0.4, 0], 0.06); bx(stool, '#59648c', 0.34, 0.06, 0.34, 0, 0.03, 0); add(stool, new THREE.CylinderGeometry(0.2, 0.2, 0.07, 12), '#8a4b26', 0, 0.42, 0);
-  away(stool, true);
-  const R = grp(G), hips = grp(R);
-  const legs = [-1, 1].map((s) => { const th = grp(hips, 0, 0, s * 0.11); rod(th, pants, [0, 0, 0], [0, -0.32, 0], 0.075); const sh = grp(th, 0, -0.32, 0); ball(sh, pants, 0.07, 0, 0, 0); rod(sh, pants, [0, 0, 0], [0, -0.38, 0], 0.065); ball(sh, INK, 0.085, -0.05, -0.39, 0, 1.4, 0.7, 1); return { th, sh }; });
-  const torso = grp(hips, 0, 0.02, 0); rod(torso, shirt, [0, 0, 0], [0, 0.46, 0], 0.17, 0.15); ball(torso, shirt, 0.16, 0, 0.45, 0); ball(torso, pants, 0.165, 0, 0, 0);
-  const head = grp(torso, -0.02, 0.74, 0); ball(head, skin, 0.2, 0, 0, 0); ball(head, '#5a3418', 0.21, 0.05, 0.05, 0, 1, 1, 1.04); ball(head, skin, 0.05, -0.2, -0.02, 0); const reyes = [-1, 1].map((s) => { ball(head, skin, 0.05, -0.15, 0.02, s * 0.1); return ball(head, INK, 0.035, -0.19, 0.03, s * 0.09); });
-  const arms = [-1, 1].map((s) => { const a = grp(torso, 0, 0.4, s * 0.18); tube(a, shirt, [[0, 0, 0], [-0.1, -0.2, s * 0.03], [-0.3, -0.1, -s * 0.03]], 0.055); ball(a, skin, 0.06, -0.32, -0.09, -s * 0.03); return a; });
-  const p1 = numbered(torso, 1); p1.scale.setScalar(0.9);
-  // the door the reader leaves by (the reader goes behind it)
-  const door = grp(G, DOOR, 0, 0.3); bx(door, '#8a5a3a', 0.66, 2.05, 0.08, 0, 1.025, 0); for (const y of [0.55, 1.45]) bx(door, '#6b4a3a', 0.44, 0.66, 0.11, 0, y, 0); ball(door, '#ffd24a', 0.055, -0.22, 1.0, 0.08); for (const x of [-0.37, 0.37]) bx(door, '#59648c', 0.09, 2.14, 0.14, x, 1.07, 0); bx(door, '#59648c', 0.83, 0.1, 0.14, 0, 2.12, 0);
-  // where page 2 waits, and an open bin
-  const rack = grp(G, -1.68, 0, 0); bx(rack, '#59648c', 0.52, 0.6, 0.24, 0, 0.3, 0); bx(rack, '#8d97b8', 0.56, 0.06, 0.28, 0, 0.6, 0);
-  const bin = grp(G, BIN, 0, 0.06); add(bin, new THREE.CylinderGeometry(0.29, 0.24, 0.44, 20, 1, true), '#aab4d8', 0, 0.22, 0); add(bin, new THREE.CylinderGeometry(0.24, 0.24, 0.02, 20), '#3a3f66', 0, 0.02, 0); const rim = add(bin, new THREE.TorusGeometry(0.29, 0.03, 8, 28), '#59648c', 0, 0.46, 0); rim.position.y = 0.44; rim.rotation.x = PI / 2; for (let i = 0; i < 9; i++) { const a = i / 9 * TAU; rod(bin, '#59648c', [0.245 * cos(a), 0.04, 0.245 * sin(a)], [0.29 * cos(a), 0.43, 0.29 * sin(a)], 0.014); }
-  const p2 = numbered(G, 2); p2.scale.setScalar(0.85); const nxt = numbered(G, 2); nxt.scale.setScalar(0.85);
-  const bang = grp(G); away(bang, true); bx(bang, '#ffd83a', 0.09, 0.24, 0.09, 0, 0.11, 0); bx(bang, '#ffd83a', 0.09, 0.08, 0.09, 0, -0.1, 0);
-  const rackPos = new THREE.Vector3(-1.68, 0.84, 0), V = () => new THREE.Vector3();
+  const G = new THREE.Group(), skin = '#f2c49a', shirt = '#3f8f8a', pants = '#3a3f66', gold = '#e8a84a', cream = '#f6d9a0', tape = '#fff04a'; G.rotation.y = 0.55; G.position.x = 0.12;
+  const HOME = -0.9, FAR = -1.36, REAR = -0.02, PILE = -1.93, BOOK = 0.76, BY = 1.24;
+  // back half: stays beside the reader; the round case is its middle
+  const rear = grp(G, REAR, 0, 0); ball(rear, gold, 0.27, 0.08, 0.38, 0, 1.05, 1, 0.95);
+  for (const s of [-1, 1]) { ball(rear, gold, 0.15, 0.14, 0.27, s * 0.2, 1, 1.15, 0.7); rod(rear, gold, [0.16, 0.25, s * 0.2], [0.1, 0.06, s * 0.21], 0.085, 0.07); ball(rear, cream, 0.085, 0.05, 0.062, s * 0.21, 1.4, 0.7, 1); }
+  const tail = grp(rear, 0.3, 0.5, 0); tube(tail, gold, [[0, 0, 0], [0.18, 0.1, 0], [0.24, 0.34, 0]], 0.075); ball(tail, cream, 0.095, 0.25, 0.36, 0);
+  const cs = grp(rear, -0.14, 0.42, 0); const dsc = (r, c, d) => { const o = add(cs, new THREE.CylinderGeometry(r, r, d, 24), c); o.rotation.x = PI / 2; return o; }; dsc(0.3, '#d8434e', 0.42); dsc(0.19, '#f6f6ff', 0.45); const spin = grp(cs, 0, 0, 0.235); for (let i = 0; i < 3; i++) { const g = grp(spin); g.rotation.z = i * TAU / 3; bx(g, '#59648c', 0.05, 0.17, 0.03, 0, 0.085, 0); } ball(spin, '#59648c', 0.05, 0, 0, 0);
+  // front half
+  const front = grp(G); ball(front, gold, 0.22, 0, 0.42, 0, 0.95, 1.05, 0.95);
+  const legs = [-1, 1].map((s) => { const g = grp(front, -0.02, 0.36, s * 0.17); rod(g, gold, [0, 0.02, 0], [-0.03, -0.3, 0], 0.08, 0.065); ball(g, cream, 0.085, -0.04, -0.3, 0, 1.4, 0.7, 1); return g; });
+  const h = dogHead(front, -0.06, 0.78, 0, 1.18); rod(front, gold, [0, 0.5, 0], [-0.05, 0.72, 0], 0.14, 0.12);
+  // the tape between them, marked off from the front end
+  const tp = grp(G); const band = bx(tp, tape, 1, 0.22, 0.09, 0, 0, 0); const marks = Array.from({ length: 18 }, (_, i) => bx(tp, INK, 0.025, i % 4 === 3 ? 0.15 : 0.08, 0.11, 0, 0.11 - (i % 4 === 3 ? 0.075 : 0.04), 0));
+  // the pages: one has a sun, the other a tree
+  const page = (kind) => {
+    const g = loose(grp(G)); bx(g, '#3f6fd8', 0.86, 1.04, 0.035, 0, 0, -0.012); bx(g, '#fbf8ee', 0.78, 0.96, 0.05, 0, 0, 0);
+    const disc = (r, c, y, z, n = 24) => { const o = add(g, new THREE.CylinderGeometry(r, r, 0.02, n), c, 0, y, z); o.rotation.x = PI / 2; return o; };
+    if (kind === 0) { disc(0.19, '#f2702a', 0.13, 0.03); for (let k = 0; k < 8; k++) { const a = k * TAU / 8; rod(g, '#f2702a', [0.23 * cos(a), 0.13 + 0.23 * sin(a), 0.035], [0.31 * cos(a), 0.13 + 0.31 * sin(a), 0.035], 0.028); } }
+    else { rod(g, '#8a4b26', [0, -0.12, 0.035], [0, 0.08, 0.035], 0.055); for (const [x, y, r] of [[0, 0.24, 0.2], [-0.15, 0.13, 0.13], [0.15, 0.13, 0.13]]) ball(g, '#2f9a4a', r, x, y, 0.03, 1, 1, 0.12); }
+    for (const [y, w] of [[-0.24, 0.6], [-0.36, 0.45]]) bx(g, '#59648c', w, 0.045, 0.02, -(0.6 - w) / 2, y, 0.035);
+    return g;
+  };
+  const P = [page(0), page(1)];
+  // the reading stand and, far off, the box the next page waits in
+  const stand = loose(grp(G, BOOK, 0, -0.1)); rod(stand, '#8a5a3a', [0, 0, 0], [0, 0.72, 0], 0.07); bx(stand, '#8a5a3a', 0.62, 0.07, 0.4, 0, 0.035, 0); bx(stand, '#8a5a3a', 0.98, 0.08, 0.22, 0, 0.69, 0.05);
+  const box = loose(grp(G, PILE, 0, -0.05)); bx(box, '#59648c', 0.62, 0.56, 0.34, 0, 0.28, 0); bx(box, '#8d97b8', 0.7, 0.08, 0.4, 0, 0.56, 0);
+  // the reader
+  const R = grp(G, 1.66, 0, 0.05); loose(R); rod(R, '#59648c', [0.05, 0, 0], [0.05, 0.4, 0], 0.06); add(R, new THREE.CylinderGeometry(0.2, 0.2, 0.08, 12), '#8a4b26', 0.05, 0.43, 0);
+  const hips = grp(R, 0, 0.52, 0); for (const s of [-1, 1]) { rod(hips, pants, [0, 0, s * 0.11], [-0.3, 0, s * 0.11], 0.075); rod(hips, pants, [-0.3, 0, s * 0.11], [-0.3, -0.44, s * 0.11], 0.065); ball(hips, pants, 0.07, -0.3, 0, s * 0.11); ball(hips, INK, 0.085, -0.34, -0.45, s * 0.11, 1.4, 0.7, 1); }
+  const torso = grp(hips, 0, 0.02, 0); rod(torso, shirt, [0, 0, 0], [0, 0.4, 0], 0.17, 0.15); ball(torso, shirt, 0.16, 0, 0.39, 0); ball(torso, pants, 0.165, 0, 0, 0);
+  const head = grp(torso, 0, 0.66, 0), face = grp(head); face.rotation.y = 0.55; ball(face, skin, 0.24, 0, 0, 0); ball(face, '#5a3418', 0.25, 0.06, 0.07, -0.02, 1, 0.95, 1.04);
+  const reyes = [-1, 1].map((s) => ball(face, INK, 0.042, -0.21, 0.04, 0.02 + s * 0.11)); const mouth = ball(face, '#7a2a30', 0.06, -0.21, -0.1, 0.03, 0.5, 0.6, 1.2);
+  const arms = [-1, 1].map((s) => { const g = grp(torso, -0.02, 0.33, s * 0.19); rod(g, shirt, [0, 0, 0], [-0.34, 0, s * 0.03], 0.065, 0.055); ball(g, skin, 0.07, -0.37, 0, s * 0.03); return { g, s }; });
+  // the line being read, and the joy when the next page is simply there
+  const mark = loose(grp(G)); bx(mark, '#ffd23a', 0.86, 0.06, 0.02, 0, 0, 0);
+  const sparks = [0, 1, 2, 3, 4, 5].map((k) => { const g = loose(grp(G, BOOK, BY, 0.25)); g.rotation.z = [0.35, 0.95, 1.57, 2.2, 2.8, -0.35][k]; rod(g, '#fff6a8', [0.62, 0, 0], [0.82, 0, 0], 0.04); return g; });
+  const V = () => new THREE.Vector3();
   return { G, tick(u) {
-    // reading; the dog runs off unasked and brings page 2; the reader gets up and leaves; the dog drops page 2 in the bin
-    const perk = win(0.06, 0.15, u, 0.03), out = S(0.11, 0.22, u), back = S(0.29, 0.41, u);
-    const x = HOME + (AT - HOME) * out * (1 - back), run = min(1, 5 * max(out * (1 - out), back * (1 - back)));
-    const sit = kf(u, [0.07, 1], [0.11, 0], [0.4, 0], [0.45, 1]), sad = S(0.62, 0.68, u) * (1 - S(0.9, 0.96, u));
-    const turn = kf(u, [0.09, 0], [0.13, PI], [0.27, PI], [0.31, TAU]);
-    d.D.position.set(x, 0.14 * Math.abs(sin((out + back) * PI * 3)) * run, 0.02); d.D.rotation.y = turn;
-    const moving = max(run, hump(0.09, 0.13, u), hump(0.27, 0.31, u));
-    d.gait((out + back) * 2.6, 0.75, moving);
-    const nod = hump(0.715, 0.81, u);
-    d.B.position.y = 0.468 - 0.11 * sit - 0.07 * hump(0.06, 0.11, u) - 0.03 * sad + 0.01 * sin(u * TAU * 8) * (1 - moving); d.B.rotation.z = 0.36 * sit - 0.1 * run * sin((out + back) * PI * 6) + 0.1 * nod;
-    d.legs.forEach((l) => { if (l.f < 0) { l.g.rotation.z = lerp(l.g.rotation.z, 1.4, sit); l.g.position.y = lerp(l.g.position.y, 0.13, sit); } l.g.position.z = l.z * (l.f < 0 ? 1 + 0.6 * sit : 1); });
-    const happy = win(0.42, 0.53, u);
-    d.tail.rotation.x = 0.8 * sin(u * TAU * 22) * happy + 0.2 * sin(u * TAU * 8) * (1 - sad); d.tail.rotation.z = -0.45 * sit + 0.85 * sad;
-    d.h.ears.forEach((e, i) => { e.rotation.x = (i ? -1 : 1) * (0.08 + 0.7 * perk + 0.6 * run); e.rotation.z = -0.6 * sad; });
-    const peer = S(0.82, 0.86, u) * (1 - S(0.9, 0.94, u));
-    d.h.H.rotation.z = 0.12 * happy + 0.2 * perk - 0.25 * sad * (1 - nod) + 0.6 * nod - 0.7 * peer + 0.03 * sin(u * TAU * 8);
-    d.h.eyes.forEach((e) => { e.scale.y = min(blink(u, 0.04, 0.47, 0.95), 1 - 0.45 * sad * (1 - peer)); }); d.h.tongue.scale.set(1, max(0.02, happy) * (1 + 0.3 * sin(u * TAU * 26)), 1); d.h.tongue.visible = happy > 0.05;
-    // the reader: stand up, turn, walk out; comes back at the very end
-    const up = S(0.5, 0.55, u) * (1 - S(0.965, 0.998, u)), go = S(0.56, 0.69, u), ret = S(0.905, 0.975, u), gone = go * (1 - ret);
-    const face = S(0.53, 0.58, u) * (1 - S(0.96, 0.995, u));
-    const wk = min(1, 6 * max(go * (1 - go), ret * (1 - ret)));
-    R.position.set(lerp(SEAT, DOOR - 0.12, gone), 0.035 * Math.abs(sin((go + ret) * PI * 4)) * wk, lerp(-0.05, -0.42, up));
-    R.rotation.y = face * (PI + 0.25) - (ret > 0 ? PI * 0.25 * hump(0.87, 0.97, u) * 0 : 0); hips.position.y = lerp(0.5, 0.79, up);
-    legs.forEach((l, i) => { const sw = 0.55 * sin((go + ret) * PI * 4 + i * PI) * wk; l.th.rotation.z = lerp(-PI / 2, 0, up) - sw; l.sh.rotation.z = lerp(PI / 2, 0, up) + max(0, sw) * 0.3; });
-    arms.forEach((a, i) => { const s = i ? 1 : -1; a.rotation.z = 1.05 * up + 0.4 * sin((go + ret) * PI * 4 + i * PI) * wk * (i ? 0 : 1); a.rotation.x = -s * 0.12 * up; });
-    p1.position.set(lerp(-0.36, 0.02, up), lerp(0.36, 0.06, up), lerp(0.14, 0.27, up)); p1.rotation.y = lerp(-0.35, 0, up);
-    head.rotation.z = lerp(0.14, -0.05, up); head.rotation.y = 0.14 * sin(u * TAU * 5) * (1 - up); reyes.forEach((e) => { e.scale.y = blink(u, 0.2, 0.44, 0.98); });
-    bang.position.set(d.D.position.x + 0.15, 1.5, 0); show(bang, win(0.065, 0.14, u, 0.025));
-    G.updateMatrixWorld(true); const jaw = G.worldToLocal(d.h.H.localToWorld(new THREE.Vector3(0.55, -0.2, 0)));
-    // it holds page 2 up by the bottom edge; when the reader has gone it flicks it high, and the page falls into the bin
-    const grab = S(0.245, 0.285, u), toss = S(0.73, 0.795, u), fall = S(0.79, 0.895, u);
-    const held = jaw.clone().add(V().set(0.04 * Math.cos(turn), 0.17, 0)), high = V().set(BIN, 1.5, 0.06), inBin = V().set(BIN, 0.17, 0.06);
-    if (u < 0.73) { p2.position.lerpVectors(rackPos, held, grab); p2.position.y += 0.2 * sin(PI * grab) + 0.06 * win(0.45, 0.55, u, 0.03); p2.rotation.set(0, turn * grab, 0.06 * sin(u * TAU * 10) * run); p2.scale.setScalar(0.85); }
-    else if (u < 0.79) { p2.position.lerpVectors(held, high, toss); p2.rotation.set(0, 0, -TAU * toss); p2.scale.setScalar(0.85); }
-    else { p2.position.lerpVectors(high, inBin, fall * fall); p2.rotation.set(0, 0, 0.25 * sin(PI * 2 * fall)); p2.scale.setScalar(0.85 * (1 - 0.3 * S(0.6, 0.95, fall))); }
-    away(p2, u < 0.29 || u > 0.725); p2.visible = u < 0.897;
-    nxt.position.set(-1.68, lerp(0.3, 0.84, S(0.91, 0.99, u)), 0); nxt.visible = u > 0.9;
+    // the same five seconds twice, with the two pages changing places: read; dog looks, reaches, brings; waits; turned, and it is there
+    const half = u < 0.5 ? 0 : 1, v = (u * 2) % 1, now = P[half], next = P[1 - half];
+    const out = S(0.14, 0.28, v), home = S(0.33, 0.48, v), x = HOME + (FAR - HOME) * out * (1 - home) - 0.03 * hump(0.1, 0.16, v), run = min(1, 4 * (out * (1 - out) + home * (1 - home)));
+    front.position.set(x, 0.05 * Math.abs(sin((out + home) * PI * 3)) * run, 0);
+    legs.forEach((l, i) => { l.rotation.z = 0.6 * sin((out + home) * PI * 5 + i * PI) * run; });
+    const a = x + 0.2, b = REAR - 0.14, len = max(0.001, b - a); tp.position.set(0, 0.42, 0); band.scale.x = len; band.position.x = a + len / 2;
+    marks.forEach((q, i) => { const at = a + 0.08 + i * 0.1; q.position.x = at; q.visible = at < b - 0.26; });
+    spin.rotation.z = (x - HOME) * 6;
+    // the head watches the reader, swings to the far box, swings back with the page
+    const left = S(0.09, 0.16, v) * (1 - S(0.3, 0.38, v)), joy = S(0.73, 0.78, v) * (1 - S(0.93, 0.98, v)), holding = S(0.28, 0.32, v) * (1 - S(0.69, 0.73, v));
+    h.H.rotation.y = -PI * left; h.H.rotation.z = 0.12 * holding + 0.18 * hump(0.04, 0.1, v) + 0.1 * joy * sin(u * TAU * 20);
+    h.ears.forEach((e, i) => { e.rotation.x = (i ? -1 : 1) * (0.08 + 0.6 * run + 0.5 * hump(0.04, 0.12, v)); });
+    h.eyes.forEach((e) => { e.scale.y = blink(v, 0.03, 0.57) * (1 - 0.6 * joy); e.scale.x = e.scale.z = 1 + 0.25 * hump(0.04, 0.13, v); });
+    h.tongue.visible = true; h.tongue.scale.set(1, max(0.05, joy + 0.6 * S(0.5, 0.55, v) * (1 - S(0.68, 0.72, v))), 1);
+    tail.rotation.x = 0.7 * sin(u * TAU * 34) * S(0.46, 0.52, v) + 0.12 * sin(u * TAU * 10);
+    // pages: the next one stands in the box, travels in the dog's mouth, waits, then takes the old one's place at once
+    G.updateMatrixWorld(true); const held = G.worldToLocal(h.H.localToWorld(V().set(0.43, -0.06, 0))).add(V().set(0, 0.45, 0.02));
+    const grab = S(0.27, 0.32, v), put = S(0.7, 0.745, v), fold = S(0.69, 0.75, v);
+    const inBox = V().set(PILE, 0.92, -0.05), onStand = V().set(BOOK, BY, -0.06);
+    next.position.lerpVectors(inBox, held, grab); next.position.lerp(onStand, put); next.position.y += 0.22 * sin(PI * put);
+    const k = L(L(0.66, 0.72, grab), 1, put); next.scale.set(k, k, k); next.rotation.set(0, 0, 0.05 * sin(u * TAU * 24) * run); next.visible = true;
+    // the read page swings shut and drops behind the stand; then it comes up again in the far box
+    const rise = S(0.8, 0.94, v);
+    if (v < 0.78) { now.position.set(BOOK + 0.3 * fold, BY - 0.55 * fold, -0.06 - 0.12 * fold); now.scale.set(max(0.001, 1 - fold), 1 - 0.5 * fold, 1); now.visible = fold < 0.98; }
+    else { now.position.set(PILE, L(0.3, 0.92, rise), -0.05); now.scale.setScalar(0.66 * max(0.001, S(0.8, 0.86, v))); now.visible = rise > 0.02; }
+    now.rotation.set(0, 0, 0);
+    // the reading line creeps down the page; at the bottom the page is turned
+    const read = S(0.0, 0.66, v); mark.position.set(BOOK, L(BY + 0.4, BY - 0.38, read), 0.075); mark.scale.setScalar(max(0.001, S(0.0, 0.04, v) * (1 - S(0.67, 0.71, v)) + S(0.95, 1, v) * 0)); mark.visible = v < 0.71;
+    const flick = hump(0.66, 0.76, v), glee = S(0.74, 0.79, v) * (1 - S(0.92, 0.99, v));
+    arms.forEach(({ g, s }) => { g.rotation.z = -2.2 * glee * 1 + 0.25 - 0.55 * flick * (s > 0 ? 1 : 0); g.rotation.x = -s * 0.25 * glee; });
+    head.rotation.z = L(0.05, 0.32, read) * (1 - glee) - 0.2 * glee; hips.position.y = 0.52 + 0.1 * glee * Math.abs(sin(v * TAU * 7));
+    reyes.forEach((e) => { e.scale.y = blink(v, 0.2, 0.5) * (1 - 0.65 * glee); }); mouth.scale.set(0.5, 0.25 + 1.0 * glee, 1.2);
+    sparks.forEach((g, i) => { const q = S(0.73, 0.77, v) * (1 - S(0.86, 0.92, v)); g.scale.setScalar(max(0.001, q * (1 + 0.15 * sin(u * TAU * 30 + i)))); g.visible = q > 0.02; });
   } };
 }
 // ---- 6. eager dog (guesses the throw) ------------------------------------------------------------------------------
@@ -414,65 +470,74 @@ function pup() {
   } };
 }
 // ---- 8. phishing angler --------------------------------------------------------------------------------------------
+// a flat painted stall front: shutters for jaws, nothing behind it
 function angler() {
-  const G = new THREE.Group(), A = grp(G, -0.45, 0.95, 0), skin = '#4b2f73', belly = '#6a4596';
-  const hemi = (p, c, r, top, sx, sy, sz) => { const o = add(p, new THREE.SphereGeometry(r, 24, 12, 0, TAU, top ? 0 : PI / 2, PI / 2), c); o.scale.set(sx, sy, sz); return o; };
-  const Up = grp(A, -0.45, 0, 0); hemi(Up, skin, 0.6, 1, 1.05, 0.95, 0.85).position.x = 0.45;
-  const Lo = grp(A, -0.45, 0, 0); hemi(Lo, belly, 0.6, 0, 1.12, 0.85, 0.86).position.x = 0.47;
-  for (const [g, y] of [[Up, 0.005], [Lo, -0.005]]) { const q = add(g, new THREE.CircleGeometry(0.58, 24), '#160a1c', 0.45, y, 0); q.rotation.x = PI / 2; q.scale.set(1.04, 0.83, 1); }
-  for (let i = -5; i <= 5; i++) { const a = i * 0.26, x = 0.45 + 0.6 * cos(a), z = 0.49 * sin(a), hh = i % 2 ? 0.2 : 0.13; cone(Up, '#fbf7e8', 0.045, hh, x, -hh / 2, z).rotation.x = PI; if (i < 5) { const b = a + 0.13; cone(Lo, '#fbf7e8', 0.045, hh + 0.03, 0.47 + 0.64 * cos(b), hh / 2, 0.49 * sin(b)); } }
-  const eyes = [-1, 1].map((s) => { const e = grp(Up, 0.73, 0.32, s * 0.38); ball(e, '#d8ff6a', 0.135, 0, 0, 0); ball(e, INK, 0.065, 0.07, -0.01, s * 0.09); return e; }); [-1, 1].forEach((s) => rod(Up, skin, [0.59, 0.49, s * 0.4], [0.87, 0.4, s * 0.43], 0.045));
-  const dors = Array.from({ length: 5 }, (_, i) => { const g = grp(Up, 0.36 - i * 0.14, 0.53 - i * i * 0.012, 0); rod(g, '#c85ad0', [0, -0.03, 0], [-0.15, 0.27 - i * 0.02, 0], 0.04, 0.012); return g; });
-  const tail = grp(A, -0.5, 0, 0); ball(tail, skin, 0.22, -0.07, 0, 0, 1.4, 0.8, 0.6); const fin = grp(tail, -0.3, 0, 0); for (const y of [-0.3, -0.1, 0.1, 0.3]) rod(fin, '#c85ad0', [0, 0, 0], [-0.3, y, 0], 0.055, 0.02);
-  const fins = [-1, 1].map((s) => { const f = grp(A, -0.1, -0.2, s * 0.46); for (const d of [-0.16, 0, 0.14]) rod(f, '#c85ad0', [0, 0, 0], [-0.28, d - 0.05, s * 0.14], 0.045, 0.015); return { f, s }; });
-  // the lure: a big padlock, gold body, tall grey shackle, keyhole, facing us
-  const stalk = grp(G), lure = grp(G), lk = grp(lure); lk.rotation.y = 0.55;
-  bx(lk, '#ffc31e', 0.5, 0.4, 0.14, 0, -0.1, 0); bx(lk, '#ffe27a', 0.5, 0.06, 0.16, 0, 0.08, 0);
-  for (const s of [-1, 1]) rod(lk, '#dfe6f8', [s * 0.15, 0.08, 0], [s * 0.15, 0.27, 0], 0.048); add(lk, new THREE.TorusGeometry(0.15, 0.048, 8, 20, PI), '#dfe6f8', 0, 0.27, 0);
-  ball(lk, INK, 0.062, 0, -0.07, 0.07, 1, 1, 0.4); bx(lk, INK, 0.048, 0.13, 0.03, 0, -0.16, 0.074);
-  const cur = grp(G); away(cur, true); const sp = new THREE.Shape(); sp.moveTo(0, 0); sp.lineTo(0, -0.36); sp.lineTo(0.09, -0.27); sp.lineTo(0.15, -0.4); sp.lineTo(0.22, -0.37); sp.lineTo(0.16, -0.24); sp.lineTo(0.27, -0.23); sp.lineTo(0, 0); add(cur, new THREE.ExtrudeGeometry(sp, { depth: 0.06, bevelEnabled: false }), '#ffffff');
-  const click = grp(G); away(click, true); for (const an of [1.6, 2.5, 3.4]) rod(click, '#fff6c0', [0.1 * cos(an), 0.1 * sin(an), 0], [0.22 * cos(an), 0.22 * sin(an), 0], 0.025);
-  const drops = Array.from({ length: 7 }, () => { const b = ball(G, '#8fe0ff', 0.055, 0, 0, 0); away(b, true); return b; });
-  const HANG = [0.92, 1.3], P0 = new THREE.Vector3(1.4, 0.55, 0.22), BAIT = new THREE.Vector3(1.05, 1.17, 0.22);
+  const G = new THREE.Group(), A = grp(G, -0.3, 0, 0), skin = '#4b2f73', belly = '#6a4596', D = 0.05;
+  const flat = (p, pts, c, z, d = D) => { const s = new THREE.Shape(); pts.forEach(([x, y], i) => (i ? s.lineTo(x, y) : s.moveTo(x, y))); return add(p, new THREE.ExtrudeGeometry(s, { depth: d, bevelEnabled: false }), c, 0, 0, z - d / 2); };
+  // the front, in four boards round the hatch
+  bx(A, skin, 1.4, 0.62, D, 0, 1.43, 0); bx(A, skin, 1.4, 0.34, D, 0, 0.29, 0); for (const s of [-1, 1]) bx(A, skin, 0.18, 0.66, D, s * 0.61, 0.79, 0);
+  bx(A, '#160a1c', 1.04, 0.66, 0.015, 0, 0.79, -0.018);
+  for (const s of [-1, 1]) for (const y of [0.46, 1.12]) ball(A, '#efe9d6', 0.05, s * 0.52, y, 0.04);
+  // scalloped awning edge and legs
+  for (let i = 0; i < 7; i++) { const x = -0.6 + i * 0.2, c = i % 2 ? '#c85ad0' : '#efe9d6'; bx(A, c, 0.2, 0.17, D, x, 1.82, 0); const h = add(A, new THREE.CylinderGeometry(0.1, 0.1, D, 16), c, x, 1.735, 0.004); h.rotation.x = PI / 2; }
+  for (const s of [-1, 1]) bx(A, '#6b4a3a', 0.09, 0.3, D, s * 0.56, 0.08, 0);
+  for (const y of [0.2, 0.36]) bx(A, belly, 1.3, 0.045, D, 0, y, 0.012);
+  const eyes = [-1, 1].map((s) => { const e = grp(A, s * 0.34, 1.42, 0.04); const disc = (r, c, x, y, z) => { const o = add(e, new THREE.CylinderGeometry(r, r, 0.012, 24), c, x, y, z); o.rotation.x = PI / 2; return o; }; disc(0.19, '#d8ff6a', 0, 0, 0); disc(0.09, INK, 0.05, -0.02, 0.012); disc(0.03, '#ffffff', 0.08, 0.02, 0.02); return e; });
+  // the shutters: the top one lifts into an awning, the bottom one drops like a counter
+  const jawUp = grp(A, 0, 1.12, 0.06), jawLo = grp(A, 0, 0.46, 0.06);
+  for (const [g, dir] of [[jawUp, -1], [jawLo, 1]]) { bx(g, dir < 0 ? belly : '#7d55ad', 1.06, 0.33, D, 0, dir * 0.165, 0); for (let i = 0; i < 6; i++) { const x = -0.44 + i * 0.176 + (dir > 0 ? 0.044 : -0.044); flat(g, [[x - 0.075, dir * 0.31], [x + 0.075, dir * 0.31], [x, dir * 0.47]], '#fbf7e8', 0.028 + (dir > 0 ? 0.004 : 0), 0.02); } }
+  // the pole and the padlock
+  const lure = grp(G), lk = grp(lure); tube(A, '#c85ad0', [[0.45, 1.84, 0], [0.75, 2.22, 0], [1.14, 2.05, 0.02]], 0.035);
+  const cord = rod(G, '#c85ad0', [0, 0, 0], [0, 1, 0], 0.018);
+  bx(lk, '#ffc31e', 0.48, 0.38, 0.12, 0, -0.1, 0); bx(lk, '#ffe27a', 0.48, 0.06, 0.14, 0, 0.07, 0); for (const s of [-1, 1]) rod(lk, '#dfe6f8', [s * 0.14, 0.07, 0], [s * 0.14, 0.25, 0], 0.046); add(lk, new THREE.TorusGeometry(0.14, 0.046, 8, 20, PI), '#dfe6f8', 0, 0.25, 0); ball(lk, INK, 0.06, 0, -0.07, 0.065, 1, 1, 0.4); bx(lk, INK, 0.046, 0.12, 0.03, 0, -0.155, 0.068);
+  const cur = grp(G); away(cur, true); const ci = grp(cur, -0.11, 0.2, 0); flat(ci, [[0, 0], [0, -0.36], [0.09, -0.27], [0.15, -0.4], [0.22, -0.37], [0.16, -0.24], [0.27, -0.23]], '#ffffff', 0, 0.06);
+  const click = grp(G); away(click, true); for (const an of [1.6, 2.5, 3.4]) rod(click, '#fff6c0', [0.13 * cos(an), 0.13 * sin(an), 0], [0.28 * cos(an), 0.28 * sin(an), 0], 0.028);
+  const FACE = 0.42, EDGE = 0.55 - PI / 2, P0 = new THREE.Vector3(1.35, 0.38, 0.5), BAIT = new THREE.Vector3(0.93, 1.22, 0.3), M = new THREE.Vector3();
   return { G, tick(u) {
-    // the pointer goes to the padlock and clicks it; the fish gulps the pointer; chews; spits it back out
-    const come = S(0.07, 0.27, u), tap = hump(0.29, 0.35, u) + hump(0.35, 0.41, u);
-    const open = S(0.41, 0.49, u) * (1 - S(0.575, 0.61, u)), back = hump(0.41, 0.53, u), lunge = S(0.495, 0.575, u) * (1 - S(0.66, 0.76, u));
-    const chew = hump(0.63, 0.675, u) + hump(0.68, 0.725, u), spit = S(0.755, 0.795, u) * (1 - S(0.87, 0.92, u)), gag = hump(0.72, 0.775, u);
-    const y = 0.95 + 0.05 * sin(u * TAU * 3) + 0.14 * lunge; A.position.set(-0.45 - 0.14 * back + 0.92 * lunge - 0.12 * spit, y, 0); A.rotation.z = 0.04 * sin(u * TAU * 3 + 1) + 0.09 * back + 0.08 * spit; A.scale.set(1 + 0.05 * gag, 1 + 0.1 * gag, 1 + 0.08 * gag);
-    Up.rotation.z = 0.06 + 0.46 * max(open, spit) + 0.14 * chew; Lo.rotation.z = -0.06 - 0.66 * max(open, spit) - 0.16 * chew;
-    tail.rotation.y = 0.45 * sin(u * TAU * 6); fin.rotation.y = 0.4 * sin(u * TAU * 6 - 1); fins.forEach(({ f, s }) => { f.rotation.x = s * 0.4 * sin(u * TAU * 9 - 0.5); f.rotation.y = s * 0.15 * sin(u * TAU * 6 - 2); });
-    dors.forEach((g, i) => { g.rotation.z = 0.14 * sin(u * TAU * 6 - 1.6 - i * 0.5) - 0.3 * lunge; });
-    eyes.forEach((e) => { e.scale.y = blink(u, 0.2, 0.96) * (1 - 0.55 * win(0.61, 0.72, u, 0.03)) * (1 + 0.2 * spit); });
-    const whisk = S(0.43, 0.53, u) * (1 - S(0.67, 0.8, u));
-    const lx = HANG[0] + 0.38 * whisk, ly = HANG[1] + 0.02 * sin(u * TAU * 4) + 0.34 * whisk - 0.04 * tap; lure.position.set(lx, ly, 0); lure.rotation.z = 0.03 * sin(u * TAU * 4 - 1.2) - 0.1 * tap;
-    G.updateMatrixWorld(true); const root = G.worldToLocal(Up.localToWorld(new THREE.Vector3(0.66, 0.5, 0))), top = G.worldToLocal(lk.localToWorld(new THREE.Vector3(0, 0.42, 0)));
-    stalk.clear(); tube(stalk, '#c85ad0', [root.toArray(), [root.x + 0.05, root.y + 0.42, 0], [lx - 0.14, ly + 0.58, 0], top.toArray()], 0.028);
-    const mouth = new THREE.Vector3(A.position.x + 0.14, A.position.y + 0.02, 0.05), caught = S(0.52, 0.585, u), out = S(0.775, 0.915, u);
-    if (u < 0.52) { cur.position.lerpVectors(P0, BAIT, come); cur.position.x += 0.04 * tap; cur.position.y += 0.05 * tap; cur.rotation.z = 0; }
-    else if (u < 0.775) { cur.position.lerpVectors(BAIT, mouth, caught); cur.rotation.z = 0.9 * caught; }
-    else { cur.position.lerpVectors(mouth, P0, out); cur.position.y += 0.3 * sin(PI * out); cur.rotation.z = 0.9 * (1 - out) - TAU * out; }
-    const size = 1.3 * (1 - 0.45 * caught * (1 - S(0.0, 0.3, out))); cur.scale.setScalar(size); cur.visible = !(u > 0.6 && u < 0.772);
-    click.position.set(BAIT.x - 0.0, BAIT.y + 0.02, 0.3); show(click, win(0.29, 0.43, u, 0.03));
-    drops.forEach((b, i) => { const t = 0.775 + i * 0.012, k = S(t, t + 0.12, u); b.position.set(lerp(-0.2, 0.55 + 0.13 * i, k), 0.93 + (0.25 + 0.09 * (i % 4)) * sin(PI * k) - 0.75 * k * k + 0.05 * (i % 3), 0.35); show(b, win(t, t + 0.13, u, 0.02)); });
+    const come = S(0.06, 0.25, u), tap = hump(0.27, 0.32, u) + hump(0.32, 0.37, u);
+    const open = settle(0.37, 0.43, u) * S(0.37, 0.39, u) * (1 - S(0.54, 0.575, u));
+    const chew = hump(0.62, 0.66, u) + hump(0.66, 0.7, u);
+    const turn = S(0.71, 0.79, u) * (1 - S(0.86, 0.94, u));
+    G.rotation.y = lerp(FACE, EDGE, turn);
+    A.rotation.z = 0.025 * sin(u * TAU * 3) + 0.06 * hump(0.55, 0.61, u) * sin(u * TAU * 30); A.scale.y = 1 + 0.02 * sin(u * TAU * 4) + 0.05 * chew;
+    jawUp.rotation.x = -1.95 * open - 0.14 * chew; jawLo.rotation.x = 1.95 * open + 0.14 * chew;
+    eyes.forEach((e) => { e.scale.y = blink(u, 0.17, 0.97) * (1 - 0.8 * win(0.6, 0.71, u, 0.02)); e.position.x = Math.sign(e.position.x) * 0.34; });
+    const lx = 1.14, ly = 1.45 + 0.02 * sin(u * TAU * 4) - 0.05 * tap; lure.position.set(lx - 0.3, ly, 0.1); lure.rotation.z = 0.04 * sin(u * TAU * 4 - 1.2) - 0.12 * tap;
+    G.updateMatrixWorld(true); const a = G.worldToLocal(A.localToWorld(new THREE.Vector3(1.14, 2.05, 0.02))), b = G.worldToLocal(lk.localToWorld(new THREE.Vector3(0, 0.4, 0)));
+    const dv = b.clone().sub(a); cord.position.copy(a).addScaledVector(dv, 0.5); cord.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dv.clone().normalize()); cord.scale.y = dv.length();
+    // the pointer: in through the hatch, its tail caught between the teeth, then slurped
+    M.set(-0.3, 0.79, 0.12); const in_ = S(0.43, 0.54, u), slurp = S(0.6, 0.66, u), back = S(0.9, 0.99, u);
+    if (u < 0.43) { cur.position.lerpVectors(P0, BAIT, come); cur.position.x += 0.04 * tap; cur.position.y += 0.05 * tap; cur.rotation.z = 0; show(cur, 1.35); }
+    else if (u < 0.8) { cur.position.lerpVectors(BAIT, M, in_); cur.position.y += 0.2 * sin(PI * in_); cur.position.z += 0.35 * sin(PI * in_); cur.position.z += 0.06 * S(0.54, 0.57, u); cur.position.y -= 0.02 * in_; cur.rotation.z = 2.5 * in_ + 0.35 * sin(u * TAU * 34) * win(0.555, 0.61, u, 0.015); show(cur, 1.35 * (1 - slurp)); }
+    else { cur.position.copy(P0); cur.position.x += 0.12 * (1 - back); cur.rotation.z = 0; show(cur, 1.35 * S(0.9, 0.96, u)); }
+    click.position.set(BAIT.x - 0.12, BAIT.y + 0.16, 0.42); show(click, win(0.27, 0.39, u, 0.025));
   } };
 }
-// ---- 9. redirect hoop snake: one snake, rolls, lets go, sits dizzy -------------------------------------------------
+// ---- 9. redirect hoop snake: a ring of arrows, each pointing at the next; a plug goes into its own socket ----------
 function hoop() {
-  const G = new THREE.Group(), n = 54, seg = chain(G, n, '#3fbf5a', '#f7e27a', 0.13), h = snakeHead(G, '#3fbf5a');
+  const G = new THREE.Group(), n = 11, COL = ['#3fbf5a', '#f7e27a'];
+  const seg = Array.from({ length: n }, (_, i) => { const g = grp(G), c = COL[(i + 1) % 2]; const st = add(g, new THREE.CylinderGeometry(0.062, 0.062, 0.32, 10), c, -0.13, 0, 0); st.rotation.z = -PI / 2; const tip = add(g, new THREE.ConeGeometry(0.2, 0.28, 4), c, 0.07, 0, 0); tip.rotation.z = -PI / 2; tip.scale.z = 0.8; return g; });
+  const h = snakeHead(G, '#3fbf5a');
+  // the socket it has for a mouth, and the plug it has for a tail
+  bx(h.H, '#dfe6f8', 0.09, 0.25, 0.27, 0.29, 0, 0); for (const s of [-1, 1]) bx(h.H, INK, 0.02, 0.11, 0.05, 0.34, 0, s * 0.06);
+  const plug = grp(G); bx(plug, '#dfe6f8', 0.16, 0.22, 0.24, -0.04, 0, 0); for (const s of [-1, 1]) bx(plug, '#ffc31e', 0.17, 0.08, 0.04, 0.12, 0, s * 0.06);
+  h.tg.visible = false;
   const stars = grp(G); away(stars, true); for (let i = 0; i < 3; i++) { const a = (i / 3) * TAU; const s = grp(stars, cos(a) * 0.34, 0, sin(a) * 0.34); ball(s, '#ffe14a', 0.075, 0, 0, 0); for (const k of [0, 1]) rod(s, '#ffe14a', k ? [0, -0.12, 0] : [-0.12, 0, 0], k ? [0, 0.12, 0] : [0.12, 0, 0], 0.022); }
-  const R = 0.66, cy = R + 0.14;
+  const R = 0.7, cy = R + 0.2;
   return { G, tick(u) {
-    // rolls out and back without slipping, wobbles, lets go, flops, weaves about, then curls up again
-    const go = S(0.02, 0.52, u), roll = 0.5 * sin(go * TAU), open = S(0.46, 0.82, u) * (1 - S(0.86, 0.998, u)), wob = hump(0.43, 0.57, u) * sin(u * TAU * 16), a0 = 0.55 - roll / R + 0.18 * wob;
-    const flat = (f, i) => { const sway = 0.07 * sin(u * TAU * 9) * win(0.7, 0.88, u);
-      return f < 0.2 ? [0.55 - f * 0.8 + sway * (1 - f / 0.2), 0.13 + 0.7 * (1 - f / 0.2), 0] : [0.39 - (f - 0.2) * 1.8, 0.13, 0.34 * sin((f - 0.2) * 11 + 0.5 * sin(u * TAU * 6)) * S(0.2, 0.32, f)]; };
-    const pos = (i) => { const f = i / (n - 1), a = a0 - f * (TAU - 0.34), k = S(0, 1, open * 1.5 - 0.5 * f), c = [roll + R * cos(a), cy + R * sin(a), 0], g = flat(f, i); return [lerp(c[0], g[0], k), lerp(c[1], g[1], k), g[2] * k]; };
-    seg.forEach((s, i) => s.position.set(...pos((i + 1.6) * (n - 1) / (n + 0.6))));
-    const p = pos(0), q = pos(2.5); h.H.position.set(...p); const ang = Math.atan2(p[1] - q[1], p[0] - q[0]), tau = ((ang % TAU) + TAU + PI) % TAU - PI;
+    const go = S(0.02, 0.52, u), roll = 0.5 * sin(go * TAU), open = S(0.46, 0.8, u) * (1 - S(0.86, 0.998, u)), wob = hump(0.43, 0.57, u) * sin(u * TAU * 16), a0 = 0.55 - roll / R + 0.18 * wob;
+    // f: 0 at the head, 1 at the tail
+    const flat = (f) => { const sway = 0.07 * sin(u * TAU * 9) * win(0.7, 0.88, u);
+      return f < 0.17 ? [0.75 - f * 1.2 + sway * (1 - f / 0.17), 0.17 + 0.65 * (1 - f / 0.17), 0] : [0.55 - (f - 0.17) * 2.45, 0.17, 0.2 * sin((f - 0.17) * 9 + 0.5 * sin(u * TAU * 6)) * S(0.17, 0.3, f)]; };
+    const pos = (f) => { const a = a0 - f * (TAU - 0.02), k = S(0, 1, open * 1.15 - 0.15 * f), c = [roll + R * cos(a), cy + R * sin(a), 0], g = flat(f); return [lerp(c[0], g[0], k), lerp(c[1], g[1], k), g[2] * k]; };
+    const aim = (o, f) => { const p = pos(f), ahead = pos(f - 0.025), behind = pos(f + 0.025); o.position.set(...p); const t = new THREE.Vector3(ahead[0] - behind[0], ahead[1] - behind[1], ahead[2] - behind[2]).normalize(); o.quaternion.setFromUnitVectors(new THREE.Vector3(1, 0, 0), t); return p; };
+    seg.forEach((s, i) => aim(s, (i + 1.35) / (n + 1.35)));
+    aim(plug, (n + 1.1) / (n + 1.35));
+    const p = pos(0.012), q = pos(0.05); h.H.position.set(...p); const ang = Math.atan2(p[1] - q[1], p[0] - q[0]);
     h.H.quaternion.setFromEuler(new THREE.Euler(0, 0, ang)).slerp(new THREE.Quaternion().setFromEuler(new THREE.Euler(0, -0.35 + 0.4 * sin(u * TAU * 8), 0.2 * sin(u * TAU * 11))), S(0.2, 0.9, open)); h.H.scale.setScalar(1.15);
-    const out = S(0.5, 1, open); show(h.tg, out * (1 + 0.25 * sin(u * TAU * 30))); h.tg.scale.z = max(0.001, out); h.eyes.forEach((e, i) => { e.scale.y = min(blink(u, 0.14, 0.4), 1 - 0.45 * out * (0.5 + 0.5 * sin(u * TAU * 10 + i * PI))); });
-    show(stars, settle(0.77, 0.82, u) * S(0.77, 0.79, u) * (1 - S(0.86, 0.91, u))); stars.position.set(p[0], p[1] + 0.42, 0); stars.rotation.y = u * TAU * 7;
+    const out = S(0.5, 1, open); h.eyes.forEach((e, i) => { e.scale.y = min(blink(u, 0.14, 0.4), 1 - 0.45 * out * (0.5 + 0.5 * sin(u * TAU * 10 + i * PI))); });
+    away(plug, out > 0.02); seg.forEach((s) => away(s, false));
+    show(stars, settle(0.75, 0.8, u) * S(0.75, 0.77, u) * (1 - S(0.85, 0.9, u))); stars.position.set(p[0], p[1] + 0.42, 0); stars.rotation.y = u * TAU * 7;
   } };
 }
 // ---- 10. two snakes, each holding the other's tail, along the gallery ----------------------------------------------
@@ -490,54 +555,55 @@ function twins() {
   } };
 }
 // ---- 11. long haul giraffe -----------------------------------------------------------------------------------------
+// the neck is a ribbed hose off a drum in its shoulder; mouthfuls are bulges in the hose's own skin
 function giraffe() {
   const G = new THREE.Group(), tan = '#f0b23e', spot = '#9a5320', cream = '#fbe2ac';
-  const B = grp(G, -1.0, 0, 0); const trunk = grp(B, 0, 0.92, 0); ball(trunk, tan, 0.3, 0, 0, 0, 1.45, 0.95, 0.85); ball(trunk, tan, 0.23, 0.24, 0.07, 0, 1, 1.05, 0.95);
-  for (const s of [-1, 1]) for (const [x, y, r] of [[-0.24, 0.05, 0.11], [0.0, -0.08, 0.1], [0.02, 0.14, 0.085], [0.25, -0.04, 0.095]]) ball(trunk, spot, r, x, y, s * (0.232 - Math.abs(x) * 0.07), 1.1, 1, 0.3);
-  for (const s of [-1, 1]) for (const [x, i] of [[-0.3, 0], [0.28, 1]]) { rod(B, tan, [x, 0.9, s * 0.15], [x + (i ? 0.05 : -0.05), 0.09, s * 0.19], 0.085, 0.045); ball(B, '#5a3418', 0.068, x + (i ? 0.06 : -0.04), 0.055, s * 0.19, 1.1, 0.8, 1); ball(B, spot, 0.05, x, 0.62, s * 0.2, 1, 1.4, 0.7); }
-  const tail = grp(trunk, -0.42, 0.04, 0); tube(tail, tan, [[0, 0, 0], [-0.12, -0.12, 0], [-0.14, -0.38, 0]], 0.035); ball(tail, '#5a3418', 0.075, -0.14, -0.42, 0, 0.9, 1.4, 0.9);
-  // a thin neck, so that each mouthful stands out on it by itself
-  const N = 44, rad = (i) => 0.095 - 0.028 * i / (N - 1), neck = Array.from({ length: N }, (_, i) => ball(G, tan, rad(i), 0, 0, 0)), patches = [];
-  for (const i of [5, 16, 27, 38]) for (const s of [-1, 1]) patches.push([ball(G, spot, 0.042, 0, 0, 0, 1, 1.1, 0.45), i, s]);
-  const lumps = [0, 1, 2, 3].map(() => ball(G, '#8fd44a', 0.155, 0, 0, 0));
-  const H = grp(G); ball(H, tan, 0.19, 0.02, 0, 0, 1.15, 0.95, 0.95); ball(H, cream, 0.13, 0.22, -0.05, 0, 1.3, 0.9, 1); for (const s of [-1, 1]) ball(H, '#5a3418', 0.028, 0.37, -0.01, s * 0.06);
-  const horns = [-1, 1].map((s) => { const g = grp(H, -0.03, 0.14, s * 0.08); rod(g, tan, [0, 0, 0], [-0.02, 0.17, s * 0.02], 0.033); ball(g, '#4a2a12', 0.055, -0.02, 0.19, s * 0.02); return g; });
-  const ears = [-1, 1].map((s) => { const g = grp(H, -0.1, 0.08, s * 0.14); ball(g, tan, 0.08, -0.04, 0.01, s * 0.08, 0.8, 0.6, 1.7); return g; });
-  const eyes = [-1, 1].map((s) => eye(H, 0.1, 0.07, s * 0.165, 0.068));
-  const jaw = grp(H, 0.12, -0.11, 0); ball(jaw, cream, 0.085, 0.1, -0.01, 0, 1.6, 0.55, 1);
-  // four bunches of leaves, well apart: each snap takes one whole bunch
-  rod(G, '#6b4a3a', [1.78, 0, -0.2], [1.78, 2.2, -0.2], 0.09, 0.05);
-  const AT = [[1.18, 2.45], [1.6, 2.05], [1.02, 1.68], [1.52, 1.3]];
-  const leaves = AT.map(([x, y], i) => { rod(G, '#6b4a3a', [1.78, y - 0.24, -0.2], [x + 0.02, y, -0.13], 0.032, 0.02); const g = grp(G, x, y, 0); for (const [a, b, c, r] of [[0, 0, 0, 0.14], [-0.09, 0.04, 0.06, 0.09], [0.09, 0.02, -0.05, 0.09], [0, -0.06, 0.06, 0.08]]) ball(g, '#8fd44a', r, a, b, c); away(g, true); return g; });
+  const BX = -1.35, B = grp(G, BX, 0, 0); const trunk = grp(B, 0, 0.82, 0); ball(trunk, tan, 0.3, 0, 0, 0, 1.4, 0.95, 0.85);
+  for (const s of [-1, 1]) for (const [x, y, r] of [[-0.24, 0.02, 0.11], [0.0, -0.09, 0.1], [0.25, -0.04, 0.095]]) ball(trunk, spot, r, x, y, s * (0.232 - Math.abs(x) * 0.07), 1.1, 1, 0.3);
+  for (const s of [-1, 1]) for (const [x, i] of [[-0.29, 0], [0.27, 1]]) { rod(B, tan, [x, 0.8, s * 0.15], [x + (i ? 0.05 : -0.05), 0.09, s * 0.19], 0.085, 0.045); ball(B, '#5a3418', 0.068, x + (i ? 0.06 : -0.04), 0.055, s * 0.19, 1.1, 0.8, 1); }
+  const tail = grp(trunk, -0.4, 0.04, 0); tube(tail, tan, [[0, 0, 0], [-0.12, -0.12, 0], [-0.14, -0.38, 0]], 0.035); ball(tail, '#5a3418', 0.075, -0.14, -0.42, 0, 0.9, 1.4, 0.9);
+  // the drum in its shoulder: hose colour wound on it, spoked cheeks that turn
+  const DR = 0.37, drum = grp(G, BX + 0.14, 1.24, 0); const cyl = (p, r, d, c, z) => { const o = add(p, new THREE.CylinderGeometry(r, r, d, 28), c, 0, 0, z); o.rotation.x = PI / 2; return o; };
+  const coil = cyl(drum, 0.3, 0.3, tan, 0);
+  const cheeks = [-1, 1].map((s) => { const g = grp(drum, 0, 0, s * 0.19); const t = add(g, new THREE.TorusGeometry(DR, 0.045, 8, 32), spot); for (let i = 0; i < 4; i++) { const q = grp(g); q.rotation.z = i * PI / 2; bx(q, cream, 0.06, DR, 0.04, 0, DR / 2, s * 0.012); } cyl(g, DR - 0.02, 0.03, '#b8651f', 0); cyl(g, 0.085, 0.06, cream, 0); return g; });
+  const N = 110, R0 = 0.085, neck = Array.from({ length: N }, () => ball(G, tan, R0, 0, 0, 0)), ribs = Array.from({ length: 26 }, () => add(G, new THREE.TorusGeometry(R0, 0.028, 8, 18), spot));
+  const H = grp(G); ball(H, tan, 0.21, 0.02, 0, 0, 1.15, 0.95, 0.95); ball(H, cream, 0.14, 0.24, -0.05, 0, 1.3, 0.9, 1); for (const s of [-1, 1]) ball(H, '#5a3418', 0.03, 0.41, -0.01, s * 0.065);
+  const horns = [-1, 1].map((s) => { const g = grp(H, -0.03, 0.15, s * 0.09); rod(g, tan, [0, 0, 0], [-0.02, 0.19, s * 0.02], 0.036); ball(g, '#4a2a12', 0.062, -0.02, 0.21, s * 0.02); return g; });
+  const ears = [-1, 1].map((s) => { const g = grp(H, -0.1, 0.08, s * 0.16); ball(g, tan, 0.085, -0.04, 0.01, s * 0.08, 0.8, 0.6, 1.7); return g; });
+  const eyes = [-1, 1].map((s) => eye(H, 0.11, 0.08, s * 0.18, 0.075));
+  const jaw = grp(H, 0.13, -0.12, 0); ball(jaw, cream, 0.09, 0.11, -0.01, 0, 1.6, 0.55, 1);
+  rod(G, '#6b4a3a', [1.92, 0, -0.2], [1.92, 2.15, -0.2], 0.09, 0.05);
+  const AT = [[1.6, 2.1], [1.68, 1.68], [1.55, 1.28], [1.7, 0.86]];
+  const leaves = AT.map(([x, y]) => { rod(G, '#6b4a3a', [1.92, y - 0.2, -0.2], [x + 0.02, y, -0.13], 0.032, 0.02); const g = grp(G, x, y, 0); for (const [a, b, c, r] of [[0, 0, 0, 0.15], [-0.09, 0.05, 0.06, 0.1], [0.09, 0.02, -0.05, 0.1], [0, -0.07, 0.06, 0.09]]) ball(g, '#8fd44a', r, a, b, c); away(g, true); return g; });
   const tick = grp(G); away(tick, true); const disc = add(tick, new THREE.CylinderGeometry(0.27, 0.27, 0.06, 28), '#ffffff'); disc.rotation.x = PI / 2; rod(tick, '#1f9e4a', [-0.16, 0.01, 0.05], [-0.045, -0.11, 0.05], 0.052); rod(tick, '#1f9e4a', [-0.055, -0.11, 0.05], [0.17, 0.14, 0.05], 0.052);
-  const T = [0.08, 0.17, 0.26, 0.35], SLOT = [0.13, 0.37, 0.61, 0.85], REST = [0.34, 2.28];
-  const HEAD = AT.map(([x, y]) => [x - 0.33, y + 0.03]);
-  const keys = (k) => [[0.01, REST[k]], ...T.flatMap((t, i) => [[t - 0.015, HEAD[i][k] - (k ? 0 : 0.2)], [t + 0.012, HEAD[i][k]], [t + 0.03, HEAD[i][k]], [t + 0.055, HEAD[i][k] - (k ? 0.02 : 0.22)]]), [0.45, REST[k]]];
-  const KX = keys(0), KY = keys(1);
+  const T = [0.08, 0.21, 0.34, 0.47], REST = [-0.45, 1.92], HEAD = AT.map(([x, y]) => [x - 0.35, y + 0.03]);
+  const keys = (k) => [[0.01, REST[k]], ...T.flatMap((t, i) => [[t - 0.012, HEAD[i][k] - (k ? 0 : 0.16)], [t + 0.01, HEAD[i][k]], [t + 0.03, HEAD[i][k]]]), [0.57, k ? 1.95 : 1.15], [0.86, k ? 1.95 : 1.15], [0.96, REST[k]]];
+  const KX = keys(0), KY = keys(1), A0 = new THREE.Vector3(BX + 0.14, 1.53, 0), X = new THREE.Vector3(0, 0, 1);
   return { G, tick(u) {
-    const slide = S(0.49, 0.67, u), happy = win(0.82, 0.92, u, 0.03);
-    const bites = T.reduce((v, t) => max(v, hump(t + 0.008, t + 0.05, u)), 0);
-    const hx = kf(u, ...KX), hy = kf(u, ...KY) + 0.012 * sin(u * TAU * 4) - 0.2 * (hump(0.83, 0.875, u) + hump(0.875, 0.92, u));
-    const a = [-0.72, 1.0], c = [hx - 0.08, hy - 0.04], mid = [lerp(a[0], c[0], 0.3) - 0.02, lerp(a[1], c[1], 0.66) + 0.05];
-    const at = (f) => f >= 0 ? [0, 1].map((k) => (1 - f) * (1 - f) * a[k] + 2 * f * (1 - f) * mid[k] + f * f * c[k]) : [a[0] + f * 1.2, a[1] + f * 0.5];
-    neck.forEach((s, i) => s.position.set(...at(i / (N - 1)), 0));
-    patches.forEach(([p, i, s]) => { const q = at(i / (N - 1)); p.position.set(q[0] + 0.01, q[1], s * rad(i) * 0.86); });
-    // lump k appears with bite k at the top; each later bite pushes it one place down; then all travel to the body together
+    const happy = win(0.82, 0.91, u, 0.03), bites = T.reduce((v, t) => max(v, hump(t + 0.008, t + 0.05, u)), 0);
+    const hx = kf(u, ...KX), hy = kf(u, ...KY) + 0.012 * sin(u * TAU * 4) - 0.14 * (hump(0.83, 0.865, u) + hump(0.865, 0.9, u));
+    const P3 = new THREE.Vector3(hx - 0.1, hy - 0.03, 0), span = max(0.1, P3.x - A0.x);
+    const curve = new THREE.CubicBezierCurve3(A0, new THREE.Vector3(A0.x + 0.3 * span, A0.y + 0.42, 0), new THREE.Vector3(P3.x - 0.4 * span, P3.y + 0.2, 0), P3);
+    const len = curve.getLength();
+    // one long soft swelling per mouthful, from the mouth down into the belly; never more than two on the way
+    const TRIP = 0.22;
     let swell = 0;
-    lumps.forEach((l, k) => {
-      let f = 0.97; const born = T[k] + 0.014; f = lerp(f, SLOT[3], S(born, born + 0.045, u)); for (let j = k + 1; j < 4; j++) f = lerp(f, SLOT[3 - (j - k)], S(T[j] + 0.014, T[j] + 0.059, u));
-      f -= 0.98 * slide; const q = at(max(f, -0.22)); l.position.set(q[0], q[1], 0); const gone = S(-0.02, -0.18, -(-f)) ; const inside = f < 0 ? S(0, 0.2, -f) : 0;
-      l.scale.setScalar(max(0.001, S(born, born + 0.025, u) * (1 - inside))); l.visible = u > born && inside < 0.98; swell += max(0, 1 - Math.abs(f + 0.02) / 0.1) * (u > born ? 1 : 0); away(l, f < 0); });
-    const br = sin(u * TAU * 4); trunk.scale.set(1 + 0.08 * min(1, swell), 1 + 0.02 * br + 0.2 * min(1, swell), 1 + 0.015 * br + 0.12 * min(1, swell));
-    H.position.set(hx, hy, 0); H.rotation.set(0, -0.25 * happy, -0.1 * bites - 0.5 * (hump(0.83, 0.875, u) + hump(0.875, 0.92, u)) + 0.03 * sin(u * TAU * 4 - 0.8));
-    jaw.rotation.z = -0.95 * T.reduce((v, t) => max(v, win(t - 0.035, t + 0.022, u, 0.014)), 0) - 0.14 * win(0.39, 0.48, u) * (0.5 + 0.5 * sin(u * TAU * 22));
+    const bulge = T.map((t) => { const born = t + 0.012, q = min(1, max(0, (u - born) / TRIP)); const w = S(born, born + 0.035, u) * (1 - S(born + TRIP - 0.01, born + TRIP + 0.012, u)); swell += 0.3 * S(born + TRIP - 0.02, born + TRIP + 0.02, u) * (1 - S(0.8, 0.9, u)) + hump(born + TRIP - 0.035, born + TRIP + 0.055, u); return [q, w]; });
+    const fat = (s) => min(1, bulge.reduce((v, [q, w]) => { const at = 0.12 + q * len; return v + w * Math.exp(-(((s - at) / 0.19) ** 2)); }, 0));
+    const along = (s) => curve.getPointAt(min(1, max(0, 1 - s / len)));
+    neck.forEach((o, i) => { const s = i / (N - 1) * len; o.position.copy(along(s)); o.scale.setScalar(1 + 1.25 * fat(s)); });
+    ribs.forEach((o, i) => { const s = 0.17 + i * 0.13; o.visible = s < len - 0.02; o.position.copy(along(s)); o.quaternion.setFromUnitVectors(X, curve.getTangentAt(min(1, max(0, 1 - s / len)))); o.scale.setScalar(S(0, 0.08, len - s)); o.scale.z = 1; });
+    const turnAng = -(len - 0.7) / 0.17; cheeks.forEach((c) => { c.rotation.z = turnAng; }); const full = max(0.001, 1 - 0.3 * S(0.6, 2.8, len)); coil.scale.set(full, 1, full);
+    const br = sin(u * TAU * 4), sw = min(1.4, swell); trunk.scale.set(1 + 0.12 * sw, 1 + 0.02 * br + 0.32 * sw, 1 + 0.015 * br + 0.25 * sw);
+    H.position.set(hx, hy, 0); H.rotation.set(0, -0.3 * happy, -0.1 * bites - 0.4 * (hump(0.83, 0.865, u) + hump(0.865, 0.9, u)) + 0.03 * sin(u * TAU * 4 - 0.8));
+    jaw.rotation.z = -0.95 * T.reduce((v, t) => max(v, win(t - 0.033, t + 0.022, u, 0.014)), 0) - 0.14 * win(0.5, 0.58, u) * (0.5 + 0.5 * sin(u * TAU * 22));
     horns.forEach((g, i) => { g.rotation.z = 0.12 * sin(u * TAU * 4 - 1.6 + i); }); ears.forEach((g, i) => { g.rotation.x = (i ? -1 : 1) * (0.1 + 0.12 * sin(u * TAU * 4 - 1.2) - 0.45 * happy); });
-    eyes.forEach((e) => { e.scale.y = min(blink(u, 0.44, 0.97), 1 - 0.7 * happy); }); tail.rotation.x = 0.4 * sin(u * TAU * 3) + 0.4 * happy * sin(u * TAU * 14);
-    leaves.forEach((g, i) => { const t = T[i], eat = S(t + 0.008, t + 0.032, u), grow = S(0.9 + 0.012 * i, 0.955 + 0.012 * i, u), [x, y] = AT[i];
-      g.position.set(lerp(x, x - 0.14, eat * (1 - grow)), y, 0); show(g, u < 0.89 ? 1 - eat : grow); });
-    // only now: one tick, from the far end all the way back to the head
-    const r = S(0.71, 0.81, u), q = at(S(0, 1, r)), out = S(0.92, 0.945, u);
-    const sit = S(0.5, 1, r); tick.position.set(lerp(q[0] - 0.05, hx - 0.34, sit), lerp(q[1], hy + 0.38, sit), lerp(0.42, 0.1, sit)); show(tick, settle(0.68, 0.715, u) * S(0.68, 0.695, u) * (1 - out) * (1 + 0.15 * hump(0.81, 0.85, u)));
+    eyes.forEach((e) => { e.scale.y = min(blink(u, 0.63, 0.97), 1 - 0.7 * happy); }); tail.rotation.x = 0.4 * sin(u * TAU * 3) + 0.4 * happy * sin(u * TAU * 14);
+    leaves.forEach((g, i) => { const t = T[i], eat = S(t + 0.008, t + 0.032, u), grow = S(0.92 + 0.01 * i, 0.965 + 0.01 * i, u), [x, y] = AT[i];
+      g.position.set(lerp(x, x - 0.14, eat * (1 - grow)), y, 0); show(g, u < 0.91 ? 1 - eat : grow); });
+    // only when all are down: one tick, from the far end back up the hose to the head
+    const r = S(0.73, 0.82, u), q = curve.getPointAt(S(0, 1, r)), sit = S(0.6, 1, r), out = S(0.91, 0.94, u);
+    tick.position.set(lerp(q.x, hx - 0.3, sit), lerp(q.y, hy + 0.4, sit), lerp(0.42, 0.15, sit)); show(tick, settle(0.71, 0.745, u) * S(0.71, 0.725, u) * (1 - out) * (1 + 0.15 * hump(0.82, 0.86, u)));
   } };
 }
 // ---- 12. web worker bee --------------------------------------------------------------------------------------------
@@ -591,15 +657,15 @@ function bee() {
     lines.forEach((l, i) => { const p = (i / 4 + u * 4) % 1; l.position.y = 0.45 + 0.72 * p; l.scale.x = max(0.001, S(0, 0.15, p) * (1 - S(0.85, 1, p))); });
   } };
 }
-sketch('mayfly-internet', mayfly, 1.4, 0.85, 0, 8);
-sketch('possum-internet', possumNat, 1.42, 0.72, 0, 9);
-sketch('possum-userspace', possumZombie, 1.82, 1.04, 0, 10);
-sketch('marmot-internet', marmot, 1.2, 0.62, 0, 8);
-sketch('fetch-dog-browser', retriever, 1.76, 0.9, 0, 10);
+sketch('mayfly-internet', mayfly, 1.32, 0.86, 0, 8);
+sketch('possum-internet', possumNat, 1.57, 0.75, 0, 9);
+sketch('possum-userspace', possumZombie, 1.62, 0.98, 0, 10);
+sketch('marmot-internet', marmot, 1.72, 0.98, 0, 9);
+sketch('fetch-dog-browser', retriever, 1.8, 0.85, 0, 10);
 sketch('fetch-dog-uarch', eager, 1.9, 0.66, 0, 10);
 sketch('fetch-dog-kernel-arch', pup, 1.3, 0.65, 0, 9);
-sketch('angler-browser', angler, 1.34, 1.02, 0, 8);
-sketch('hoop-snake-browser', hoop, 1.12, 0.8, 0, 8);
+sketch('angler-browser', angler, 1.4, 1.1, 0, 9);
+sketch('hoop-snake-browser', hoop, 1.3, 0.88, 0, 8);
 sketch('hoop-snake-runtime', twins, 1.18, 0.75, 0, 6);
-sketch('giraffe-internet', giraffe, 1.7, 1.25, 0, 9);
+sketch('giraffe-internet', giraffe, 1.7, 1.15, 0, 10);
 sketch('bee-browser', bee, 1.38, 0.92, 0, 8);

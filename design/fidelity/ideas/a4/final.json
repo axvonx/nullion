@@ -3,7 +3,7 @@
   "id": "cat",
   "name": "Cat",
   "tagline": "Fits where it sits, and never quite decides.",
-  "look": "A cream cat with bright green eyes, plum ears and a ringed tail. The face and tail stay the same everywhere, while its shape and habits change with the place.",
+  "look": "A cat with bright green eyes, plum ears and a ringed tail, usually cream. The face and tail stay the same everywhere, while what the body is made of and how it holds together change with the place: hollow glass in one, two halves on a spring in another.",
   "why": "A cat is read at a glance by anyone, and cats are famous for filling containers, walking through ink and hovering on fences. Each of those habits matches something a computer really does.",
   "source": "checked: https://en.wikipedia.org/wiki/Responsive_web_design ; https://docs.kernel.org/admin-guide/tainted-kernels.html ; https://en.wikipedia.org/wiki/Metastability_(electronics) ; https://en.wikipedia.org/wiki/Landauer%27s_principle",
   "dup": "No cat among the current critters or props (the Card Catalogue is a cabinet). An unbuilt \"taint indicators\" lamp panel was once suggested for the kernel.",
@@ -16,7 +16,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg"
    }
   ],
-  "took": "From the picture: big upright ears and a tail that darkens to the tip, so the tail now ends in plum. The round head and banded tail are drawn to read at small size.",
+  "took": "From the picture: big upright ears and a tail that darkens to the tip, so the tail ends in plum. From toys and glassware: a body you can see the level in, and a cat that stretches apart on a coil.",
   "layers": [
    {
     "layer": "application",
@@ -28,14 +28,14 @@
    {
     "layer": "kernel",
     "form": "Tainted cat",
-    "differs": "One paw is inked violet. It sits and licks the paw over and over, but the ink stays, and when it walks on it leaves violet paw prints: once the kernel loads code it cannot vouch for, it stays marked until restart.",
+    "differs": "A hollow glass cat dips a paw in violet ink, and the ink climbs into its body to a level line. It licks and licks, the line only sloshes and never drops, and it leaves prints as it walks: once the kernel loads code it cannot vouch for, it stays marked until restart.",
     "rarity": "uncommon",
     "sketch": "cat-kernel"
    },
    {
     "layer": "rtl",
     "form": "Fence Cat",
-    "differs": "It sits on a fence between a big 0 and a big 1, teeters with its paws out, hangs there, then drops to one side and hops back: a circuit asked to decide at the wrong moment can hang in between for an unbounded time.",
+    "differs": "Asked to choose between 0 and 1, it comes apart in the middle: the front half reaches for the 1 and the back half for the 0 on a stretched spring, until after a wait the spring snaps it together and it drops to one side. A circuit asked to decide at the wrong moment can hang in between for an unbounded time.",
     "rarity": "rare",
     "sketch": "cat-rtl"
    },
@@ -51,18 +51,18 @@
  {
   "id": "heron",
   "name": "Heron",
-  "tagline": "Stands very still until there is no room left.",
-  "look": "A tall blue-grey heron on one leg, with a long striped neck and a yellow dagger beak. It looks over a row of parcels, spears only the fattest and swallows it as a lump that slides down its neck.",
+  "tagline": "Weighs everything, and eats the heaviest.",
+  "look": "A blue-grey heron on one leg whose neck is a long steel spring, with a big scale dial set in its chest and a hook on its beak. It hangs each parcel from the hook, the needle swings, and the one that pulls furthest goes down the coil of its neck.",
   "why": "When memory runs out and nothing can be freed, the kernel picks one program and kills it to save the rest, usually a big one. A patient hunter that takes one large catch shows that in a single movement.",
   "source": "checked: https://docs.kernel.org/admin-guide/mm/concepts.html",
   "dup": "No heron, stork or crane bird among the current critters or props. The crash-report stone in the kernel is a different idea.",
   "refs": [],
-  "took": "No reference picture: Wikimedia Commons refused the requests, so this is drawn from memory. Long thin legs, a curved neck and a beak longer than the head are what make it a heron.",
+  "took": "Long thin legs and a beak longer than the head are what keep it a heron; the neck and chest come from a hanging kitchen scale. Drawn from memory, as picture requests were refused.",
   "layers": [
    {
     "layer": "kernel",
     "form": "Reaper heron",
-    "differs": "It stands on one leg, then reaches out, spears the fattest parcel and gulps it down.",
+    "differs": "It hooks up each parcel in turn, watches the dial on its own chest, then goes back for the heaviest and swallows it down its spring neck.",
     "rarity": "mythic",
     "sketch": "heron-kernel"
    }
@@ -91,18 +91,18 @@
  {
   "id": "ring-lizard",
   "name": "Ring lizard",
-  "tagline": "Bites its tail and delivers without stopping.",
-  "look": "A spiny sand-and-brown lizard curled into a wheel with its tail in its mouth. It rolls back and forth between two boxes on four stubby legs, dropping the beads of one colour and picking up the other.",
+  "tagline": "Bites its tail and never stops delivering.",
+  "look": "A sand-and-brown lizard curled into a standing wheel with its tail in its mouth, with a belt of little cups running round its back. It stands between two boxes while blue balls ride over the top one way and green balls ride home underneath.",
   "why": "Modern Linux lets a program and the kernel pass work through two shared ring-shaped queues, one for requests and one for results, without a separate call for each item. The armadillo lizard really does bite its tail to make a ring.",
   "source": "checked: https://man7.org/linux/man-pages/man7/io_uring.7.html (the lizard habit is from memory)",
   "dup": "No rolling or armoured lizard among the current critters; the gecko is a different shape.",
   "refs": [],
-  "took": "No reference picture: Wikimedia Commons refused the requests, so this is drawn from memory. The closed ring, the spikes on the outside and the head clamped on the tail.",
+  "took": "The closed ring and the head clamped on the tail, joined to the cups of a water wheel. Drawn from memory, as picture requests were refused.",
   "layers": [
    {
     "layer": "kernel-entry",
     "form": "Ring lizard",
-    "differs": "It carries blue beads to one box and brings green ones back, and never stops rolling.",
+    "differs": "The cups on its back run round without a pause, taking blue requests out on top and bringing green answers home underneath, both at once.",
     "rarity": "uncommon",
     "sketch": "ring-lizard-kernel-entry"
    }
@@ -160,17 +160,17 @@
   "id": "puffer",
   "name": "Pufferfish",
   "tagline": "Round, yellow and held by strings.",
-  "look": "A yellow pufferfish with big white eyes and orange fins. In one place it is a spiny ball on tagged strings held by crabs, in the other a pleated bellows hanging from puppet strings.",
+  "look": "A yellow pufferfish with big white eyes and orange fins. In one place it is a paper balloon with its own name ribbons, held down by crabs; in the other a pleated bellows hanging from puppet strings.",
   "why": "A file can have several names and lasts until the last name is gone and nothing still holds it open. In a virtual machine, a driver can swell up to claim memory so the real machine can hand it elsewhere.",
   "source": "checked: https://man7.org/linux/man-pages/man2/unlink.2.html ; https://en.wikipedia.org/wiki/Memory_ballooning",
   "dup": "No pufferfish among the current critters. The memory balloon idea already has two props (Balloon Pump in the virtual machine monitor, Balloon Compactor one ring down).",
   "refs": [],
-  "took": "No reference picture: Wikimedia Commons refused the requests, so this is drawn from memory. Round body, outsized eyes, small fluttering fins and short spines.",
+  "took": "Round body, outsized eyes and small fluttering fins, built as a paper lantern with luggage tags in one place and as accordion folds in the other. Drawn from memory, as picture requests were refused.",
   "layers": [
    {
     "layer": "kernel-vfs",
     "form": "Tethered pufferfish",
-    "differs": "Three crabs hold its name strings and let go one by one. It stays while even one holds on; only then does it float off and go flat.",
+    "differs": "Three crabs snip its name ribbons one by one, and each cut lets out a puff of air. It stays up while one name is left; the last snip flattens it and it drifts away.",
     "rarity": "uncommon",
     "sketch": "puffer-kernel-vfs"
    },
@@ -186,9 +186,9 @@
  {
   "id": "raccoon",
   "name": "Raccoon",
-  "tagline": "Washes every page before passing it on.",
-  "look": "A grey raccoon with a black mask and a ringed tail, sitting at a small wooden tub. It takes a scribbled page, scrubs it until it is blank, holds it up to check and lays it on the clean pile.",
-  "why": "Before the kernel hands a program a fresh piece of memory, it wipes it, so nothing left by the last user can be read. Raccoons are known for dunking things in water, so washing is the one job everybody will believe.",
+  "tagline": "Wipes every page before passing it on.",
+  "look": "A grey raccoon with a black mask whose ringed tail ends in a long felt board eraser. It draws a scribbled page onto its little desk, swings the tail down to wipe it in a cloud of chalk dust, and lays the blank page on the clean pile.",
+  "why": "Before the kernel hands a program a fresh piece of memory, it wipes it, so nothing left by the last user can be read. A raccoon is known for washing things, and a tail that ends in a board eraser leaves no doubt what this one does.",
   "source": "checked: https://man7.org/linux/man-pages/man2/mmap.2.html (fresh anonymous memory starts as all zeros) ; https://en.wikipedia.org/wiki/Raccoon (dousing)",
   "dup": "No raccoon among the current critters or the other ideas, and no prop about wiping memory.",
   "refs": [
@@ -200,12 +200,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg"
    }
   ],
-  "took": "From the picture: the pale brows above the black mask, white-edged ears, dark hands and a thick tail with clear rings.",
+  "took": "From the picture: the pale brows above the black mask, white-edged ears, dark hands and a thick tail with clear rings. The tail ends in a blackboard eraser.",
   "layers": [
    {
     "layer": "kernel",
     "form": "Washing raccoon",
-    "differs": "It sits at its tub between a used pile and a clean one, one page at a time.",
+    "differs": "Its own tail swings over its head and wipes each page blank before the page is passed on, one page at a time.",
     "rarity": "common",
     "sketch": "raccoon-kernel"
    }

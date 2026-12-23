@@ -1,0 +1,171 @@
+{
+ "new": {
+  "b0": {
+   "squeezebox": {},
+   "dotted-route": {},
+   "full-windsock": {},
+   "late-frame": {},
+   "teapot-418": {},
+   "endless-roll": {},
+   "bouncing-slab": {},
+   "unsaved-door": {},
+   "drag-trunk": {}
+  },
+  "b1": {
+   "peephole-frame": {},
+   "comment-mangle": {},
+   "sum-nutcracker": {
+    "rarity": "rare"
+   },
+   "loop-unroller": {},
+   "errand-smith": {},
+   "stencil-walker": {
+    "rarity": "rare"
+   },
+   "one-key": {},
+   "lazy-parcel": {},
+   "self-ladder": {}
+  },
+  "b2": {
+   "book-gap": {},
+   "runaway-quill": {},
+   "tear-calendar": {},
+   "stand-in": {},
+   "section-needle": {},
+   "sweep-shears": {},
+   "hangup-umbrella": {},
+   "dangling-shadow": {},
+   "core-cast": {}
+  },
+  "b3": {
+   "stone-sleeper": {},
+   "patch-walker": {},
+   "two-part-porter": {},
+   "card-swapper": {},
+   "two-face-post": {},
+   "slip-mouth": {},
+   "long-shadow": {},
+   "lost-found-sack": {},
+   "made-on-look": {
+    "rarity": "common"
+   }
+  },
+  "b4": {
+   "mm-tiles": {},
+   "mm-squeeze": {
+    "note": "Not a concertina: three other critters fold like one. Give it a different squashing body, such as a walking flower press whose two boards are its jaws and whose screw turns itself."
+   },
+   "mm-wire": {},
+   "blk-parity": {},
+   "blk-flush": {},
+   "blk-retry": {
+    "rarity": "common"
+   },
+   "sch-livelock": {},
+   "sch-sofa": {},
+   "sch-tongs": {},
+   "arch-tumble": {},
+   "arch-mosaic": {},
+   "arch-shutter": {},
+   "arch-sign": {}
+  },
+  "b5": {
+   "backstep-tower": {},
+   "stuck-bell": {},
+   "shim-bot": {},
+   "all-ones": {},
+   "waiting-rings": {},
+   "replay-reel": {},
+   "folding-stair": {},
+   "quick-shadow": {}
+  },
+  "b6": {
+   "b6-vmm-cuckoo": {},
+   "b6-vmm-jack": {},
+   "b6-vmm-costume": {},
+   "b6-r1-knocker": {
+    "note": "Not a folding ruler: Microarchitecture has one. Try a door knocker: a brass fist on a long spring stalk, with the stopwatch as its other end."
+   },
+   "b6-r1-key": {},
+   "b6-r1-disguise": {},
+   "b6-ept-drawers": {},
+   "b6-ept-screen": {},
+   "b6-ept-chalk": {},
+   "b6-r2-padlock": {},
+   "b6-r2-stride": {},
+   "b6-r2-press": {}
+  },
+  "b7": {
+   "shutting-tap": {},
+   "obliging-stamp": {},
+   "missing-minute": {},
+   "pretend-typewriter": {},
+   "half-hour-house": {},
+   "quiet-snuffer": {
+    "rarity": "uncommon"
+   },
+   "other-window": {
+    "rarity": "common"
+   },
+   "rebuilding-house": {},
+   "ghost-tray": {},
+   "barrel-organ": {},
+   "bolt-press": {},
+   "sandglass-runner": {},
+   "pantograph": {},
+   "glove-box": {}
+  },
+  "b8": {
+   "fine-work-cabinet": {},
+   "three-dial-porter": {
+    "rarity": "common"
+   },
+   "finish-first-door": {
+    "note": "Not a door: Application and SMRAM have walking doors. Make it a level-crossing barrier that walks and plants itself, or something better."
+   },
+   "hollow-bubble": {},
+   "unbuilder": {},
+   "shortcut-tube": {},
+   "fever-haze": {},
+   "glitch-spike": {},
+   "three-no-wheel": {},
+   "unknown-stain": {}
+  },
+  "b9": {
+   "cm-leak": {
+    "note": "Not a tap: SMRAM has a walking tap. Give the leak another tightly shut body, for example a corked jug that keeps pushing its own cork in deeper."
+   },
+   "cm-antenna": {},
+   "cm-darkblock": {},
+   "li-opc": {},
+   "li-droplet": {},
+   "li-etcher": {},
+   "bg-sidestep": {},
+   "bg-bloch": {},
+   "bg-dots": {},
+   "bg-wide": {},
+   "la-hide": {},
+   "la-ratchet": {
+    "rarity": "common"
+   },
+   "la-tweezer": {}
+  }
+ },
+ "existing": {
+  "horse-vmm": {
+   "verdict": "keep"
+  },
+  "giraffe-internet": {
+   "how": "The neck becomes a ribbed hose that reels out of a drum in its shoulder and winds back in, so it stretches the whole ridge. The owner has just asked for the mouthfuls to be clearly swallowed: they must stay bulges in the hose's own skin that run down into the body, never balls on or instead of the neck."
+  },
+  "walrus-runtime": {
+   "how": "Its tusks are one wide pusher bar and its middle is a telescope of three sleeves: it stretches to the far end of the floor and shortens again, sweeping every crate into one tight row."
+  },
+  "cat-rtl": {
+   "how": "While it dithers it comes apart in the middle: the front half leans to the 1, the back half to the 0, joined only by a stretched spring, both halves flickering; after an unpredictable wait the spring snaps it together on one side. The stretch is the in-between state."
+  },
+  "barnacle-firmware": {
+   "how": "Its cone is a socketed chip with legs soldered through the board and a round quartz window as the eye; the brush slides off because it is part of the board. At most two other growths, so the layer stays calm."
+  }
+ }
+}

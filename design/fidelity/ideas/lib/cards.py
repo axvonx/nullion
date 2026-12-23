@@ -3,7 +3,9 @@
 import sys, json, random, pathlib
 from PIL import Image, ImageDraw
 R = pathlib.Path(__file__).resolve().parent.parent; out = pathlib.Path(sys.argv[1]); only = set(sys.argv[3].split(',')) if len(sys.argv) > 3 else None
-L = [(d, l['sketch']) for d in sorted(R.glob('a*/')) if (d / 'final.json').exists() for c in json.loads((d / 'final.json').read_text()) for l in c['layers'] if not only or l['sketch'] in only]
+GONE = json.loads((R / 'replaced.json').read_text()) # sketches that left the page
+L = [(d, l['sketch']) for d in sorted(R.glob('[ab]*/')) if (d / 'final.json').exists() for c in json.loads((d / 'final.json').read_text()) for l in c['layers'] if (l['sketch'] in only if only else l['sketch'] not in GONE)]
+if only and (m := only - {s for _, s in L}): sys.exit(f'no such sketch: {m}')
 random.Random(int(sys.argv[2])).shuffle(L); out.mkdir(parents=True, exist_ok=True); key = {}
 for n, (d, s) in enumerate(L, 1):
     im = Image.open(d / (s + '.webp')); N = im.n_frames; o = Image.new('RGB', (1200, 960), (43, 48, 66)); g = ImageDraw.Draw(o)

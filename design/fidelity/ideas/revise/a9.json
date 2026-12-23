@@ -1,0 +1,58 @@
+[
+ {
+  "sketch": "dormouse-kernel",
+  "creature": "Dormouse",
+  "layer": "kernel",
+  "form": "Hibernating dormouse",
+  "change": "Its belly is a trunk with a clasp: it packs acorns, scarf and finally its own eyes and ears inside, goes flat and dark under the snow, then unpacks each to the same place. At present the still is a white mound only."
+ },
+ {
+  "sketch": "dormouse-kernel-sched",
+  "creature": "Dormouse",
+  "layer": "kernel-sched",
+  "form": "Blocked dormouse",
+  "change": "While asleep it is only a pale wire outline that takes no breath, since a waiting task uses no processor time. Its tail runs up the mailbox post as the wake cord, and when the letter lands colour pours down the tail and fills it in. Keep it clearly apart from the deep sleeper (sch-bell), which nothing else can wake."
+ },
+ {
+  "sketch": "dormouse-firmware",
+  "creature": "Dormouse",
+  "layer": "firmware",
+  "form": "Suspend dormouse",
+  "change": "It sleeps on a row of memory sticks with its long tail plugged into them; in suspend everything goes dark except the tail and sticks. Keep the single slow lamp."
+ },
+ {
+  "sketch": "dormouse-me-minix-user",
+  "creature": "Dormouse",
+  "layer": "me-minix-user",
+  "form": "One-eye dormouse",
+  "change": "Its tail becomes the mains cord, ending in a plug that stays in the wall, and the one eye winds out on a tube like a periscope. The switch kills the lamp but not the plug, so the eye still has power."
+ },
+ {
+  "sketch": "cricket-me-minix-user",
+  "creature": "Cricket",
+  "layer": "me-minix-user",
+  "form": "Stowaway cricket",
+  "change": "Make it out of the matches themselves: the sticks in the box stand up, joint into a singer that strikes its own leg on the box, then lie back in a row. Open the box and there are only matches."
+ },
+ {
+  "sketch": "coelacanth-microcode",
+  "creature": "Coelacanth",
+  "layer": "microcode",
+  "form": "Undocumented coelacanth",
+  "change": "Its scales become a grid of square keys, many blank. The searchlight tries keys one by one along its flank; a blank one that was never labelled sinks in and a hidden hatch opens with a small gear working inside. The finding is done by its body, not just by lighting it up."
+ },
+ {
+  "sketch": "pelican-uarch",
+  "creature": "Pelican",
+  "layer": "uarch",
+  "form": "Cache-line pelican",
+  "change": "The lower bill becomes a rigid slotted tray with exactly eight wells, like an egg box on a hinge. It physically cannot pick up one: it closes on the whole row, and the gold one pops up in its well."
+ },
+ {
+  "sketch": "dormouse-ring-1",
+  "creature": "Dormouse",
+  "layer": "ring-1",
+  "form": "Parked dormouse",
+  "change": "Drawn again so that all five dormice share the plug tail; first marked replaced, then kept because two fresh readers understood it at once."
+ }
+]

@@ -3,17 +3,17 @@
   "id": "newt",
   "name": "Newt",
   "tagline": "At home on the boards and in the millrace.",
-  "look": "A teal newt with an orange belly and two big eyes on top of its head walks the floorboards on four short legs. It goes down a ramp into the water, raises its tail fin and swims round before climbing back out.",
+  "look": "A teal newt with an orange belly and two big eyes on top of its head has two wooden paddle wheels, with spokes for toes, where its legs should be. It rolls down the boards, churns round the millrace on the same wheels and rolls back out.",
   "why": "Bytecode is written once and runs on any machine that has a virtual machine for it, much as a newt gets along both on land and in water. It also suits a layer built around a water mill.",
   "source": "checked: https://en.wikipedia.org/wiki/Java_bytecode ; https://webassembly.org/",
   "dup": "No newt, axolotl, salamander or frog found in writing/manual, src/layers or design/naming; no portability idea found.",
   "refs": [],
-  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. Aimed for: a flat paddle tail, a broad head with high eyes and a bright belly.",
+  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. A broad head with high eyes and a bright belly; the wheels are built like the mill's own.",
   "layers": [
    {
     "layer": "bytecode",
     "form": "Mill Newt",
-    "differs": "Walks its round on the boards, goes down the ramp into the millrace with a splash, swims with a raised tail fin and climbs out again.",
+    "differs": "Rolls along the boards on two paddle wheels, goes down the ramp into the millrace with a splash, paddles on the same wheels and rolls home.",
     "rarity": "uncommon",
     "sketch": "newt-bytecode"
    }
@@ -23,17 +23,17 @@
   "id": "hound",
   "name": "Hound",
   "tagline": "Nothing gets past without a good sniff.",
-  "look": "A cream dog with a slate-blue saddle, a white blaze and a big black nose, in three builds: a low sniffer, a tall one on a chain and a big shaggy guard. Each one checks what arrives before letting it through.",
+  "look": "A dog with a slate-blue back, a white blaze and a big black nose, in three builds: one whose body is an open ribbed gauge, a tall one on a chain and a guard whose middle is a row of loose slices, each with a shaped hole in its side. Each one checks what arrives before letting it through.",
   "why": "Before code is allowed to run, something checks that it is safe, and the deeper the place the more that check matters. The guard at the bottom remembers a real flaw where an empty password was accepted.",
   "source": "checked: https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html (4.10) ; https://docs.kernel.org/bpf/verifier.html | checked: https://en.wikipedia.org/wiki/Intel_Active_Management_Technology ('Silent Bob is Silent', CVE-2017-5689) ; https://svn.nmap.org/nmap-releases/nmap-7.94/scripts/http-vuln-cve2017-5689.nse (blank digest response)",
   "dup": "No dog as a critter; the two watchdog props (me-minix) are a bell and a clock about restarting, not checking. No guard dog in the game (checked: kernel.ts notes a literal watchdog dog was replaced by a timer rack; a 'hound' is only a naming proposal).",
   "refs": [],
-  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. Aimed for: long ears and short legs for the sniffer, pricked ears and long legs for the gate dog, a thick ruff for the guard.",
+  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. Long ears for the checker, pricked ears and long legs for the gate dog, floppy ears and a big black nose for the guard; the gauge ribs and the guard's loose slices stand in for ordinary dog parts.",
   "layers": [
    {
     "layer": "bytecode",
     "form": "Proof Hound",
-    "differs": "Low and long with floppy ears: sniffs each block on a belt, lets the good one through with a tick and barks the spiky one off.",
+    "differs": "Its body is a tunnel of notched ribs: a good block goes in at the mouth and out under the tail with the ribs green, a spiky one jams, the ribs turn red and it is coughed back out.",
     "rarity": "common",
     "sketch": "hound-bytecode"
    },
@@ -47,7 +47,7 @@
    {
     "layer": "ring-3",
     "form": "Silent Bob's Guard Dog",
-    "differs": "Big and shaggy with a white ruff, guarding a door: barks at a hooded visitor whose speech bubble is full of stars, then flops belly up and lets it in when the bubble is empty.",
+    "differs": "It checks one shape in each slice of its middle and barks the wrong ones back; offered nothing, its middle vanishes, it finds nothing wrong and the visitor walks past the stub of a dog through the door.",
     "rarity": "mythic",
     "sketch": "hound-ring-3"
    }
@@ -57,17 +57,17 @@
   "id": "sloth",
   "name": "Sloth",
   "tagline": "In no hurry, on purpose.",
-  "look": "A sloth with a pale face and dark eye stripes, hanging either upright from a window's title bar or flat beneath a mill beam. One waits for the noise to stop before pressing a button, and the other is woken, yawns and goes back to sleep.",
+  "look": "A sloth with a pale face and dark eye stripes, one of them with a furry hoop for a middle and a sand timer swinging inside it, the other hanging flat beneath a mill beam. One waits for the clicking to stop before pressing a button, and the other is woken, yawns and goes back to sleep.",
   "why": "Programs often wait for a burst of events to end before acting once, which is called debouncing. Machines also have an instruction that does nothing at all, called a no-op.",
   "source": "checked: https://developer.mozilla.org/en-US/docs/Glossary/Debounce (debouncing in programming) | checked: https://en.wikipedia.org/wiki/NOP_(code)",
   "dup": "No sloth or debounce item found. drivers has Key Matrix and DIP Switch props; this is the waiting, not the switch. No sloth and no NOP found; other agents' microcode or security ideas may overlap on NOP.",
   "refs": [],
-  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. Aimed for: the eye stripes, long arms with three hooked claws and a slow sway.",
+  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. The eye stripes, long hooked arms and slow sway, with a sand timer where a belly should be.",
   "layers": [
    {
     "layer": "application",
     "form": "Debounce sloth",
-    "differs": "Hangs upright from a title bar; flinches while pointer arrows click the button, waits until all is still, then presses it once and a tick appears.",
+    "differs": "Every click swings the sand timer in its middle over to full again; only when the clicking stops and the sand runs out does the long arm drop and press the button.",
     "rarity": "uncommon",
     "sketch": "sloth-application"
    },
@@ -84,17 +84,17 @@
   "id": "chameleon",
   "name": "Chameleon",
   "tagline": "Guesses what comes next and dresses for it.",
-  "look": "A bright green chameleon with yellow stripes, turret eyes and a curled tail sits on a branch. When a box arrives it turns itself into an orange box to match, and when a ball arrives instead it springs back in surprise.",
-  "why": "A just-in-time compiler guesses that a spot in the program will keep seeing the same kind of value and shapes the code to fit it. When the guess is wrong it has to change back.",
+  "look": "A green and yellow chameleon whose skin is hinged flat tiles on a bare rod frame, with big turret eyes and a curled tail. The tiles fold out into a box to fit what it expects, and fly off when something else turns up.",
+  "why": "A just-in-time compiler guesses that a spot in the program will keep seeing the same kind of thing and shapes the code to fit it. When the guess is wrong it has to take that shape apart again.",
   "source": "checked: https://en.wikipedia.org/wiki/Inline_caching (objects at a call site are often the same type)",
   "dup": "No chameleon found. Related props: Uncommon Trap (jit-deopt, the bail-out) and Hot Key Hook (jit-inline-cache, the remembered lookup).",
   "refs": [],
-  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. Aimed for: independently turning eyes, a coiled tail, a back crest and a flicking tongue.",
+  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. Turret eyes, a coiled tail and a head crest, on a body made of loose tiles.",
   "layers": [
    {
     "layer": "jit",
     "form": "Guessing Chameleon",
-    "differs": "Turns square and orange to match a box, guesses a box again when a ball rolls up, and jumps back to a green lizard.",
+    "differs": "Folds its tiles into a box-shaped mould and a box slides in and fits; it keeps the shape, a ball hits it, the tiles burst off and click back into a lizard.",
     "rarity": "rare",
     "sketch": "chameleon-jit"
    }
@@ -104,17 +104,17 @@
   "id": "pack-rat",
   "name": "Pack rat",
   "tagline": "Might need that later.",
-  "look": "A grey rat with big pink ears stuffs boxes into a patched sack. The sack swells until the rat can barely hold it, then bursts and scatters everything.",
+  "look": "A grey rat whose whole back half is an open string net, with its tail as the drawstring. Every box it swallows shows through the mesh, and the net swells until its feet leave the floor.",
   "why": "A program leaks memory when it keeps hold of things it will never use again, so the cleaner is not allowed to take them. The pile only grows.",
   "source": "checked: https://en.wikipedia.org/wiki/Memory_leak (reachable memory cannot be freed)",
   "dup": "No rat or mouse animal (dr-mouse is a computer mouse); no leak prop found. 'Memory leak' is also a tier name.",
   "refs": [],
-  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. Aimed for: large round ears, a pointed snout, whiskers and a long bare tail.",
+  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. Large round ears, a pointed snout and whiskers in front, with a drawstring bag where the rest of a rat should be.",
   "layers": [
    {
     "layer": "runtime",
     "form": "Pack Rat",
-    "differs": "Stuffs three boxes into its sack until it can hardly drag it; the sack bursts, the boxes fly back and it starts again.",
+    "differs": "Swallows box after box into its net; a cleaning hook tugs at one, the drawstring tail holds on and it will not come, until the rat bursts, boxes fly and the net is small and empty again.",
     "rarity": "common",
     "sketch": "pack-rat-runtime"
    }
@@ -123,18 +123,18 @@
  {
   "id": "fern",
   "name": "Fern",
-  "tagline": "Curled up, brown and not finished yet.",
-  "look": "A potted fern rides the belt towards the furnace as a dry brown ball. Just short of the fire it bursts open into green fronds, blinks two eyes and walks back the way it came on its roots.",
+  "tagline": "Saved by being held again.",
+  "look": "A potted fern with coiled cords for fronds, each ending in a hook, rides the belt towards the furnace brown and limp. Just short of the fire one cord shoots out, hooks a ring, turns green and reels the pot back.",
   "why": "In some languages an object that is being cleaned up can make itself reachable again during its last moments, and survive. The resurrection fern is a real plant that looks dead when dry and greens again.",
   "source": "checked: https://en.wikipedia.org/wiki/Object_resurrection",
   "dup": "No fern and no resurrection found. Prop Finalizer Queue (rt-finalizer) is where it happens.",
   "refs": [],
-  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. Aimed for: fronds curled into a ball when dry and spread with paired leaflets when open.",
+  "took": "No reference picture: Wikimedia Commons refused or found nothing on two tries, so this is drawn from memory. Curled, dry fronds that green again, turned into coiled cords with hooks.",
   "layers": [
    {
     "layer": "runtime",
     "form": "Lazarus Fern",
-    "differs": "Rides towards the furnace as a curled brown ball, bursts open in fright, walks back on its roots and dries up again.",
+    "differs": "Rides towards the furnace limp and brown, throws a hooked cord onto a ring at the last moment, greens and reels itself back.",
     "rarity": "mythic",
     "sketch": "fern-runtime"
    }
@@ -164,17 +164,17 @@
   "id": "walrus",
   "name": "Walrus",
   "tagline": "Shoves everything up to one end.",
-  "look": "A big brown walrus with white tusks and bristly whiskers heaves three scattered crates into one tight row, leaving a wide clear floor behind it. Then it winds up an enormous sneeze that scatters them again.",
+  "look": "A big brown walrus whose middle is a telescope of three sleeves and whose tusks are joined into one wide pusher bar. It stretches the length of the floor, packs the crates into a tight row and draws back.",
   "why": "When a program's memory is full of small gaps, some cleaners move everything still in use together so the free space is one large piece, which is called compaction. The gaps open up again as the program carries on.",
   "source": "checked: https://en.wikipedia.org/wiki/Mark%E2%80%93compact_algorithm (shifts the live objects together so fragmentation is eliminated)",
   "dup": "No walrus and no compaction item found in writing/manual, src/layers or design/naming; claimed in ideas/claims/walrus. Prop The Collector (gc-sweeper) covers mark and sweep, not moving things together. Another agent's vmm puffer is about a balloon driver, a different idea.",
   "refs": [],
-  "took": "No reference picture: Wikimedia refused the request on both tries, so this is drawn from memory. Aimed for: a heavy front and tapering rear, two long tusks, a thick bristled muzzle, flat flippers.",
+  "took": "No reference picture: Wikimedia refused the request on both tries, so this is drawn from memory. A heavy front, a bristled muzzle and tusks, rebuilt as a machine for pushing.",
   "layers": [
    {
     "layer": "runtime",
     "form": "Compacting Walrus",
-    "differs": "Shoves three crates into one tight row against the wall, backs off and sits up over the clear floor, then sneezes them apart.",
+    "differs": "Stretches its telescope middle to shove three crates into one tight row against the wall, shortens back over the clear floor, then sneezes them apart.",
     "rarity": "uncommon",
     "sketch": "walrus-runtime"
    }

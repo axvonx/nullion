@@ -1,0 +1,44 @@
+[
+ {
+  "sketch": "frog-drivers",
+  "creature": "Frog",
+  "layer": "drivers",
+  "form": "Bounce frog",
+  "change": "Its back is the button cap and its hind legs are one coil spring, so its own body bounces and settles; the head lamp blinks 1 only when the spring is still."
+ },
+ {
+  "sketch": "bat-bus-fabric",
+  "creature": "Bat",
+  "layer": "bus-fabric",
+  "form": "Pipe bat",
+  "change": "Keep the snooping: ears become two listening cups clamped on the pipe, and its belly is an open card frame; the old card drops out of the bottom as the new one is pushed in from the top."
+ },
+ {
+  "sketch": "eels-bus-fabric",
+  "creature": "Eels",
+  "layer": "bus-fabric",
+  "form": "Lane eels",
+  "change": "Make them one twisted pair of cords with mirrored plug heads; the measuring gauge is a band they grow between them, and lightning bends both while the band stays the same length."
+ },
+ {
+  "sketch": "centipede-bus-fabric",
+  "creature": "Centipede",
+  "layer": "bus-fabric",
+  "form": "Lane centipede",
+  "change": "Segments are detachable contact carts with no animal head: the front half unhooks the dead half and carries on at half the width, which is what the link does."
+ },
+ {
+  "sketch": "barnacle-firmware",
+  "creature": "Barnacle",
+  "layer": "firmware",
+  "form": "Flash barnacle",
+  "change": "Its cone is a socketed chip with legs soldered through the board and a round quartz window as the eye; the brush slides off because it is part of the board. At most two other growths, so the layer stays calm."
+ },
+ {
+  "sketch": "centipede-ept",
+  "creature": "Centipede",
+  "layer": "ept",
+  "form": "Nested centipede",
+  "change": "No legs and no face: a chain of 24 little card-index drawers in five groups (5, 5, 5, 5, 4). Each drawer opens, holds a lit arrow card pointing to the next, and the chain can only advance drawer by drawer. The drawers do the lookups."
+ }
+]

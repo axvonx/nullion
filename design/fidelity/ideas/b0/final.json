@@ -1,0 +1,214 @@
+[
+ {
+  "id": "squeezebox",
+  "name": "Squeezebox walker",
+  "tagline": "Grow a little, grow a little, snap.",
+  "look": "A red concertina that walks on its own wooden end plates, adding a fold with every step. When it gets too long a brass button flies off and it snaps back short.",
+  "why": "Sending data works like this: speed up a little at a time, and halve your speed the moment something is lost. The body's length is the speed.",
+  "source": "checked: https://en.wikipedia.org/wiki/Additive_increase/multiplicative_decrease",
+  "dup": "Searched a*/final.json, the manual and the three layer files for 'congestion': no hit. Near: the Long-haul giraffe (data in flight) and the Lattice looper (a hump that moves).",
+  "refs": [
+   {
+    "file": "refs/concertina.jpg",
+    "title": "Wheatstone_English_Concertina.jpg",
+    "author": "The original uploader was DannyChapman at English Wikipedia.",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Wheatstone_English_Concertina.jpg"
+   }
+  ],
+  "took": "The six-sided end plates covered in buttons and the sharp zigzag folds. A household thing with a habit of its own.",
+  "layers": [
+   {
+    "layer": "internet",
+    "form": "Squeezebox walker",
+    "differs": "It inchworms through the snow growing longer each step, until a button pops and it springs back to half.",
+    "rarity": "uncommon",
+    "sketch": "squeezebox-internet"
+   }
+  ]
+ },
+ {
+  "id": "dotted-route",
+  "name": "The dashed line",
+  "tagline": "Broken road, new road.",
+  "look": "A thick orange dashed line lying on the snow, with a blue dot riding along it. Its loose end can lift, feel about and lay a new stretch.",
+  "why": "A network has many paths, so when one breaks the data goes another way. The dot never has to know.",
+  "source": "checked: https://en.wikipedia.org/wiki/Packet_switching",
+  "dup": "Searched 'around': no hit for this idea. Near: the BGP Signpost prop (choosing a path between networks); this is the healing after a break.",
+  "refs": [],
+  "took": "A line that is both the body and the ground it travels on.",
+  "layers": [
+   {
+    "layer": "internet",
+    "form": "The dashed line",
+    "differs": "An icicle cuts the line, the loose end gropes around, arches over the ice, and the dot carries on.",
+    "rarity": "uncommon",
+    "sketch": "dotted-route-internet"
+   }
+  ]
+ },
+ {
+  "id": "full-windsock",
+  "name": "The stuffed windsock",
+  "tagline": "It never says no.",
+  "look": "A striped windsock walking on a forked pole, with cloth thin enough to see what it has swallowed. A full one drags along the snow.",
+  "why": "A box in the network that holds on to everything makes every message wait, even the small urgent one. Here the urgent one is the red ball, stuck behind all the others.",
+  "source": "checked: https://en.wikipedia.org/wiki/Bufferbloat",
+  "dup": "Searched 'bufferbloat': no hit. Near: Hamster (cheeks) and Pack rat hoard memory; neither is about delay.",
+  "refs": [],
+  "took": "What shows inside a body tells you how it feels.",
+  "layers": [
+   {
+    "layer": "internet",
+    "form": "The stuffed windsock",
+    "differs": "It gulps every ball the wind brings, sags, and lets them out one by one with the red one last.",
+    "rarity": "rare",
+    "sketch": "full-windsock-internet"
+   }
+  ]
+ },
+ {
+  "id": "late-frame",
+  "name": "The late picture",
+  "tagline": "Just as you were about to click.",
+  "look": "An empty gilt picture frame on two stubby legs that hides behind a market stall. Its picture only appears once it has barged into place.",
+  "why": "A page that loads something late can push everything else down and make you press the wrong thing. Almost everyone has been caught by it.",
+  "source": "checked: https://web.dev/articles/cls",
+  "dup": "Searched 'layout': only address randomisation and the viewport prop (what fits on screen). No idea about things jumping.",
+  "refs": [
+   {
+    "file": "refs/frame.jpg",
+    "title": "Carved_frame_01_(27133614537).jpg",
+    "author": "Tim Evanson from Cleveland Heights, Ohio, USA",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Carved_frame_01_(27133614537).jpg"
+   }
+  ],
+  "took": "The heavy gold border with rounded corners. Furniture that spoils your move at the very last moment.",
+  "layers": [
+   {
+    "layer": "browser",
+    "form": "The late picture",
+    "differs": "It peeks, runs, jumps onto two buttons and shoves them down, so the pointer aimed at yes presses no.",
+    "rarity": "common",
+    "sketch": "late-frame-browser"
+   }
+  ]
+ },
+ {
+  "id": "teapot-418",
+  "name": "Error 418",
+  "tagline": "Short, stout and not a coffee pot.",
+  "look": "A round blue and white china teapot with no face, on three little feet. Its spout points like a nose and its lid clacks when it objects.",
+  "why": "One of the replies a web server can give is a joke from an April Fools' day: I'm a teapot, asked here to brew coffee. It is real enough that people fought to keep it.",
+  "source": "checked: https://en.wikipedia.org/wiki/Hyper_Text_Coffee_Pot_Control_Protocol",
+  "dup": "Searched 'teapot', '418': no hit.",
+  "refs": [
+   {
+    "file": "refs/teapot.jpg",
+    "title": "Black_tea_pot_cropped.jpg",
+    "author": "Mendhak",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Black_tea_pot_cropped.jpg"
+   }
+  ],
+  "took": "The round belly, small domed lid and looping handle. An object that lives through the parts it already has.",
+  "layers": [
+   {
+    "layer": "browser",
+    "form": "Error 418",
+    "differs": "It turns its back on a coffee cup, holds up 418, and happily pours for a tea cup instead.",
+    "rarity": "rare",
+    "sketch": "teapot-418-browser"
+   }
+  ]
+ },
+ {
+  "id": "endless-roll",
+  "name": "The endless roll",
+  "tagline": "There is always a bit more.",
+  "look": "A fat roll of printed cloth up on a wooden stand, with a flag reading END sewn to the cloth's bottom edge. However much it lets down, it stays just as fat.",
+  "why": "Some pages add more just as you reach the end, so the end never comes. The roll staying the same size is the whole trick.",
+  "source": "checked: https://en.wikipedia.org/wiki/Scrolling",
+  "dup": "Searched 'infinite scroll': no hit. Near: Fetching dog (prefetch) also loads early; this one is about never ending.",
+  "refs": [],
+  "took": "One try repeated, each time almost there. A roll that shows its mood by tipping, bouncing and puffing itself up.",
+  "layers": [
+   {
+    "layer": "browser",
+    "form": "The endless roll",
+    "differs": "Each time the pointer nearly reaches the flag, the roll lets down another length of pictures, until the pointer wilts and the pleased roll reels itself back up.",
+    "rarity": "uncommon",
+    "sketch": "endless-roll-browser"
+   }
+  ]
+ },
+ {
+  "id": "bouncing-slab",
+  "name": "The corner waiter",
+  "tagline": "Come on, the corner.",
+  "look": "A single thick slab of bright colour with no features at all, drifting about a dark screen. It squashes against each wall and changes colour.",
+  "why": "A screen saver keeps the picture moving while nobody is there, at first to stop old screens keeping a ghost of a still picture. Waiting for it to hit the corner is a pastime of its own.",
+  "source": "checked: https://en.wikipedia.org/wiki/Screensaver",
+  "dup": "Searched 'screensaver': no hit. The shape is a well-known one on disc players: use no logo or lettering.",
+  "refs": [],
+  "took": "A plain shape can have a will: it hesitates, then dashes.",
+  "layers": [
+   {
+    "layer": "application",
+    "form": "The corner waiter",
+    "differs": "It keeps just missing the corners, then hits one dead on and the whole screen celebrates.",
+    "rarity": "rare",
+    "sketch": "bouncing-slab-application"
+   }
+  ]
+ },
+ {
+  "id": "unsaved-door",
+  "name": "The door that will not shut",
+  "tagline": "Are you sure?",
+  "look": "A free-standing door with a lamp over its lintel for an eye, which frowns when pushed. It has a big yellow foot it can stick into its own doorway.",
+  "why": "A program asks before closing when you have work you haven't saved. The lit lamp is the unsaved mark.",
+  "source": "checked: https://developer.mozilla.org/en-US/docs/Web/API/Window/beforeunload_event",
+  "dup": "Searched 'unsaved': no hit. Near: the Modal Dialog and Save Icon Relic props; neither is about refusing to close.",
+  "refs": [],
+  "took": "An object refuses its one job until it is given what it wants.",
+  "layers": [
+   {
+    "layer": "application",
+    "form": "The door that will not shut",
+    "differs": "The pointer pushes it nearly shut twice and each time the foot shoots into the gap and it bounces open; a written sheet goes into its letter slot, the lamp goes dark, the foot draws back and it swings shut.",
+    "rarity": "common",
+    "sketch": "unsaved-door-application"
+   }
+  ]
+ },
+ {
+  "id": "drag-trunk",
+  "name": "The dragged trunk",
+  "tagline": "The ghost goes first.",
+  "look": "An old leather luggage trunk with brass corners and a lid it peeps out from under. A dashed outline of itself can be pulled away from it.",
+  "why": "When you drag something on a screen, you move a faint copy of it, and the real thing moves only when you let go.",
+  "source": "partly guessed: https://en.wikipedia.org/wiki/Drag_and_drop (the gesture; the page says nothing about the ghost image)",
+  "dup": "Searched 'drag': only the pack rat and centipede dragging things. None about drag and drop.",
+  "refs": [
+   {
+    "file": "refs/trunk.jpg",
+    "title": "Trunk_1.jpg",
+    "author": "No machine-readable author provided. Edward assumed (based on copyright claims).",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Trunk_1.jpg"
+   }
+  ],
+  "took": "Straps, brass corners and a humped lid. The outline is part of the creature.",
+  "layers": [
+   {
+    "layer": "application",
+    "form": "The dragged trunk",
+    "differs": "The pointer drags its outline across the platform while it watches, then lets go and the trunk leaps into place.",
+    "rarity": "common",
+    "sketch": "drag-trunk-application"
+   }
+  ]
+ }
+]

@@ -59,7 +59,7 @@
   "id": "woodlouse",
   "name": "Woodlouse",
   "tagline": "It moved your house while you slept",
-  "look": "A violet woodlouse creeps up to a sleeping house, heaves it over its head onto its back and carries it off. When it thinks it is watched, it rolls into a ball, then puts the house back.",
+  "look": "A violet woodlouse whose back is a flat tile painted like the icy floor backs under a sleeping house without waking it. Then it stands up on long legs, walks away with house and floor on its back, brings them back and slips out.",
   "why": "A famous experiment called Blue Pill slid a hidden layer underneath a running computer, which carried on without noticing. Real woodlice turn blue when a virus takes hold of them.",
   "source": "checked (web search summary, pages not opened): https://en.wikipedia.org/wiki/Blue_Pill_(software) ; real blue woodlice: https://en.wikipedia.org/wiki/Invertebrate_iridescent_virus_31",
   "dup": "No woodlouse, pill bug or Blue Pill found. Silhouette is nearer the bus-beetle than the rest of this list. Its blue has to lean violet or it vanishes into the ice-blue hall.",
@@ -72,12 +72,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:Porcellio_scaber_(AU)-left_01.jpg"
    }
   ],
-  "took": "From the reference (a rough woodlouse seen from above and the side): overlapping armour plates that shrink toward both ends, bent feelers, short legs tucked under and two small prongs at the tail.",
+  "took": "From the reference (a rough woodlouse seen from above and the side): ringed armour, bent feelers, many short legs and two small prongs at the tail. The armoured back became a floor tile.",
   "layers": [
    {
     "layer": "ring-1",
     "form": "Blue pill louse",
-    "differs": "Ringed violet armour, many small legs and stalked eyes; carries a house, or rolls into a capsule.",
+    "differs": "Its tile back slides under the house, which hardly moves; it then carries the house off on its own piece of floor and brings it back.",
     "rarity": "mythic",
     "sketch": "woodlouse-ring-1"
    }
@@ -192,7 +192,7 @@
   "id": "penguin",
   "name": "Emperor penguins",
   "tagline": "After you. No, after you.",
-  "look": "Two emperor penguins meet at a narrow ice bridge and bow to let each other go first, both at once, again and again. A chick swings down a stop sign in front of one, which turns back, and the other walks across.",
+  "look": "Two emperor penguins whose necks are long hinged arms with hooks meet at a narrow ice bridge and hook each other into a closed ring that cannot move. A chick reaches down, lifts one head out, the ring falls open and that one turns back so the other can cross.",
   "why": "Two programs can each sit waiting for the other for ever. The MINIX kernel spots this and turns one of them away, so the other can go on.",
   "source": "checked: the deadlock check that returns ELOCKED, https://raw.githubusercontent.com/Stichting-MINIX-Research-Foundation/minix/master/minix/kernel/proc.c (fetched and read)",
   "dup": "No penguin found in writing/manual, src/layers or design/naming, and no deadlock creature among the ideas used in the two MINIX layers. Same layer props Endpoint Jack, Pneumatic Tube and Grant Token are also about messages and permission.",
@@ -205,12 +205,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg"
    }
   ],
-  "took": "From the reference (emperor penguins with a chick): tall upright bodies, black backs, white fronts turning pale yellow at the chest, an orange patch behind the eye, a thin dark bill with an orange stripe and long flat flippers.",
+  "took": "From the reference (emperor penguins with a chick): tall upright bodies, black backs, white fronts turning pale yellow at the chest. The necks became jointed arms with orange hooks.",
   "layers": [
    {
     "layer": "me-minix-kern",
     "form": "After-you penguins",
-    "differs": "Two penguins meet at a narrow ice bridge and bow each other across, both at once, three times; a chick lowers a stop sign in front of one, which turns back, and the other crosses.",
+    "differs": "Each hooks the other's neck, making a closed ring that only shakes; the chick unhooks one, which turns back, and the other goes across.",
     "rarity": "rare",
     "sketch": "penguin-me-minix-kern"
    }

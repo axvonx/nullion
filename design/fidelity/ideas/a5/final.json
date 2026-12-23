@@ -3,24 +3,24 @@
   "id": "cow",
   "name": "Cow",
   "tagline": "Shares everything until one of you changes it.",
-  "look": "A cream cow with black patches, yellow horns and a pink muzzle, built as one long body with a head at each end. It pulls apart into two cows when one head changes something, and the same animals walk back into each other elsewhere.",
+  "look": "A cow built out of square tiles, cream and black, with a square head, yellow horns and a pink muzzle at each end of one body. It never tears in two: only the one square that somebody changes is made twice.",
   "why": "Computers let two programs share one copy of memory and only make a second copy when one of them writes to it. You can watch that happen without knowing the word, and the initials spell cow.",
   "source": "checked: https://en.wikipedia.org/wiki/Copy-on-write (shared until a write) and https://docs.kernel.org/mm/ksm.html (identical pages merged into one)",
   "dup": "No cow, and no copy-on-write creature or prop, found in the game.",
   "refs": [],
-  "took": "The one picture fetched showed no clear cow, so it was not used; drawn from memory (patches, muzzle, horns, tail tuft).",
+  "took": "Drawn from memory (muzzle, horns, patches). The square tiles are the cow's pages: the pieces memory is shared and copied in.",
   "layers": [
    {
     "layer": "kernel-mm",
     "form": "Copy-on-write cow",
-    "differs": "One body, two heads. One head goes for a tuft of grass, the cow stretches like dough and tears into two full cows, the grazer gains a big orange patch, then they close up again.",
+    "differs": "Both heads look at the one big square on its back; one licks it, it becomes two side by side, the licked copy turns orange and goes to that head, and the other head keeps the white one.",
     "rarity": "rare",
     "sketch": "cow-kernel-mm"
    },
    {
     "layer": "ept",
     "form": "Merged cow",
-    "differs": "Two identical cows walk up until their noses meet, turn to face you cheek to cheek, and the two faces slide into one on a single cow with a tail at each end. Then they part.",
+    "differs": "Two tile cows meet nose to nose, their matching squares light up, one set goes on a shelf and they slide into one cow; it chews one square, only that one is copied, and they part.",
     "rarity": "rare",
     "sketch": "cow-ept"
    }
@@ -50,7 +50,7 @@
   "id": "jumping-spider",
   "name": "Jumping spider",
   "tagline": "Ties the line first, then jumps.",
-  "look": "A fat bright green spider with two enormous front eyes, on a ledge across a gap from a yellow berry. It fastens a thread, leaps, falls short, swings below the edge and climbs back up to try again.",
+  "look": "A bright green spider with two enormous front eyes, whose back half is a tape reel. It pins the end of a ticked paper strip, writes it out along the ledge, jumps for a yellow berry, falls short and is wound home along what it wrote.",
   "why": "Databases and file systems write down what they are about to do before doing it, so a crash halfway can be recovered from. Real jumping spiders really do lay a safety line before they leap.",
   "source": "checked: https://en.wikipedia.org/wiki/Write-ahead_logging and https://en.wikipedia.org/wiki/Jumping_spider",
   "dup": "No spider found. The userspace layer has a journal printer prop on a related idea; this form lives in another layer.",
@@ -63,12 +63,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:PlatycryptusUndatusFemale.jpg"
    }
   ],
-  "took": "From the photo: two very large front eyes with small ones beside them, short thick legs spread low, pale mouth parts in front.",
+  "took": "From the photo: two very large front eyes with small ones beside them, short thick legs spread low. The reel in place of the abdomen is invented.",
   "layers": [
    {
     "layer": "kernel-block",
     "form": "Write-ahead spider",
-    "differs": "Ties a thread, then jumps; a missed jump leaves it hanging and it climbs back to where it started.",
+    "differs": "Writes a ticked strip behind it before jumping; the miss leaves it hanging from the strip, and the reel winds it back up and along to where it began.",
     "rarity": "uncommon",
     "sketch": "jumping-spider-kernel-block"
    }
@@ -77,18 +77,18 @@
  {
   "id": "sheep",
   "name": "Sheep",
-  "tagline": "Everyone up. There is one tuft of grass.",
-  "look": "Five small woolly sheep in different pale colours doze in a ring. A tuft of grass springs up, all five leap and pile into it, one eats it, and the other four trudge back to sleep.",
-  "why": "A computer can wake many waiting workers for one job that only one of them can take, wasting everyone’s effort. This is known as the thundering herd, so the animals name the problem.",
+  "tagline": "Five heads wake. There is one tuft of grass.",
+  "look": "One woolly cloud on a dozen thin legs, with five sleeping heads on long necks, each neck its own colour. A tuft of grass appears, all five necks lunge at once and knot across the cloud, one mouth gets it and the rest untangle.",
+  "why": "A computer can wake many waiting workers for one job that only one of them can take, wasting everyone’s effort. This is known as the thundering herd, and here the whole herd is one animal.",
   "source": "checked: https://en.wikipedia.org/wiki/Thundering_herd_problem",
   "dup": "No sheep or herd creature found.",
   "refs": [],
-  "took": "Drawn from memory. No reference picture: the picture archive refused the requests, so it is drawn from memory.",
+  "took": "Drawn from memory; a crowd that is one being, so one creature does all the waking.",
   "layers": [
    {
     "layer": "kernel-sched",
     "form": "Thundering herd",
-    "differs": "Doze with eyes shut, leap and collide over one tuft, one chews, four lie down again.",
+    "differs": "All five heads wake and dive for one tuft, their necks cross into a knot, one head chews it and the other four unpick themselves and doze off.",
     "rarity": "uncommon",
     "sketch": "sheep-kernel-sched"
    }
@@ -125,7 +125,7 @@
   "id": "tick-clock",
   "name": "Alarm clock",
   "tagline": "Ring, ring, your turn is over.",
-  "look": "A round teal alarm clock with eyes at the top of its dial, two brass bells, an arched handle and stubby legs. It rocks from foot to foot, then rings wildly with its hammer and hands flying, and afterwards sits down and nods off.",
+  "look": "A round teal alarm clock on stubby legs, with one red hand that grows far past its rim. While only one worker is there it dozes with its bells sunk into its head; when another waits, the bells pop up and the hand sweeps the first off its stool.",
   "why": "A timer interrupts the processor at a steady beat so the system gets control back. When there is nothing to do, it can stop ticking and let the processor rest.",
   "source": "checked: https://docs.kernel.org/timers/no_hz.html",
   "dup": "No clock creature found. Watchdog timers are props elsewhere and the scheduler’s scene has a time-slice clock.",
@@ -138,12 +138,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:2010-07-20_Black_windup_alarm_clock_face.jpg"
    }
   ],
-  "took": "From the photo: two domed bells on short stalks, an arched handle over them and a small hammer between, added to the sketch.",
+  "took": "From the photo: two domed bells. The hand that reaches out to move the workers is invented.",
   "layers": [
    {
     "layer": "kernel-arch",
     "form": "Timer tick",
-    "differs": "Tick-tocks, squats, rings with its whole body, then dozes, silent.",
+    "differs": "Dozes while nobody waits; when a second worker queues, its bells pop up, its long hand sweeps round, rings and shoves the sitter off the stool so the next can sit.",
     "rarity": "common",
     "sketch": "tick-clock-kernel-arch"
    }
@@ -153,7 +153,7 @@
   "id": "hamster",
   "name": "Hamster",
   "tagline": "Always a little more in the cheeks.",
-  "look": "A ginger and cream hamster with a pink nose and big black eyes, the same face everywhere. It runs a wheel with a rocket in one place, stuffs pages into its cheeks in another, and sleeps on an unplugged chip with glowing charge stowed away in a third.",
+  "look": "A ginger and cream hamster with a pink nose and big black eyes, the same face everywhere. It runs a wheel with a rocket in one place, stuffs pages into its cheeks in another, and in a third its cheeks are two sealed glass jars that hold charge while it sleeps on an unplugged chip.",
   "why": "Each home shows a different way a computer works ahead or holds on: speeding up code that runs often, reading pages before they are asked for, and keeping data with the power off. A hamster’s habit of running and hoarding covers all three.",
   "source": "checked: https://en.wikipedia.org/wiki/Tracing_just-in-time_compilation (counting loop rounds), https://en.wikipedia.org/wiki/Page_cache, https://en.wikipedia.org/wiki/Floating-gate_MOSFET (an isolated gate that holds charge for long periods without power). Read-ahead itself is named in the memory layer’s own code.",
   "dup": "No hamster found. Related props: the just-in-time layer’s heating-up hearth and bellows, the memory layer’s read-ahead hopper and page shelves.",
@@ -185,7 +185,7 @@
    {
     "layer": "cmos",
     "form": "Floating-gate hamster",
-    "differs": "Sits on a chip and catches four bolts of charge in its cheeks; a hand pulls the plug, it sleeps in the dark with its cheeks still glowing, and lets the same four out once power is back.",
+    "differs": "Four bolts of charge jump through the glass of its two sealed cheek jars; a hand pulls the plug, it sleeps in the dark with the jars still lit, and the same four jump out once power is back.",
     "rarity": "uncommon",
     "sketch": "hamster-cmos"
    }
@@ -195,8 +195,8 @@
   "id": "ostrich",
   "name": "Ostrich",
   "tagline": "Whatever you say, the opposite.",
-  "look": "A tall brown ostrich with cream wing tips, a long pink neck and big eyes, standing between a lamp on a post and a heap of sand. While the lamp is dark it stands tall; the moment it lights, the head goes into the sand, and springs back up when it goes dark.",
-  "why": "The smallest useful circuit on a chip gives out the opposite of what goes in: on becomes off and off becomes on. It is built from two transistors of which one is always shut, so it mostly uses power only while it changes over.",
+  "look": "A round brown bird with no tail: one long pink neck runs right through it, with a head at each end. One head holds the pull cord of a lamp on the far side; the other watches the lamp on the near side.",
+  "why": "The smallest useful circuit on a chip gives out the opposite of what goes in: on becomes off and off becomes on. Here one neck is a seesaw, so when one lamp lights and that head dives into the sand, the other head rises and lets the far lamp go out.",
   "source": "checked: https://en.wikipedia.org/wiki/CMOS (one transistor of the pair is always off; power drawn mainly while switching). That the pair forms an inverter is from memory.",
   "dup": "No ostrich and no inverter creature or prop found. The layer’s complementary tub and FinFET props are about the transistors themselves.",
   "refs": [
@@ -208,12 +208,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_(3).jpg"
    }
   ],
-  "took": "From the photo: a very long bare neck with a small head, long bare legs planted apart, a fluffy brown body with pale tufts.",
+  "took": "From the photo: a long bare neck with a small head, long bare legs, a fluffy brown body with pale tufts. The second head is invented.",
   "layers": [
    {
     "layer": "cmos",
     "form": "Contrary ostrich",
-    "differs": "Stands tall in the dark, buries its head in the sand when the lamp lights, and springs up again when it goes out.",
+    "differs": "When the left lamp lights, that head dives into the sand, which lifts the other head and puts the right lamp out; when the left lamp goes dark, the reverse.",
     "rarity": "common",
     "sketch": "ostrich-cmos"
    }

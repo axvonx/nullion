@@ -1,0 +1,202 @@
+[
+ {
+  "id": "fine-work-cabinet",
+  "name": "Fine-work cabinet",
+  "tagline": "Everything waits for the fiddly one.",
+  "look": "A squat wooden chest dozing behind a rail of passing blocks. It unfolds into a tall brass stand of magnifying glasses and tweezers, then packs itself away again.",
+  "why": "A few awkward numbers are too fiddly for the chip's fast circuits. It halts the line and works them through a slow routine built into it.",
+  "source": "https://arxiv.org/pdf/2406.06034 ; https://www.intel.com/content/www/us/en/docs/onemkl/developer-guide-linux/2023-2/operating-on-denormals.html",
+  "dup": "No other idea in the game tells the rare slow path.",
+  "refs": [],
+  "took": "A body that is the job it does: the whole animal is its own workbench.",
+  "layers": [
+   {
+    "layer": "microcode",
+    "form": "Fine-work cabinet",
+    "differs": "A tiny speck stops the line; the chest unfolds, magnifies it, turns it into a proper block and folds shut.",
+    "rarity": "rare",
+    "sketch": "fine-work-cabinet-microcode"
+   }
+  ]
+ },
+ {
+  "id": "three-dial-porter",
+  "name": "Three-dial porter",
+  "tagline": "It never loses its place.",
+  "look": "A one-wheeled cart whose chest is a big rolling counter, with two small dials for eyes. It ferries blocks one at a time with a little scoop.",
+  "why": "One instruction can copy a long run of memory in many small steps. It can be interrupted halfway and carry on, because how far it got is written down.",
+  "source": "https://www.felixcloutier.com/x86/rep:repe:repz:repne:repnz",
+  "dup": "The only idea here about pausing and resuming one instruction.",
+  "refs": [],
+  "took": "A creature built from the tool it works with, its face being the numbers it keeps.",
+  "layers": [
+   {
+    "layer": "microcode",
+    "form": "Three-dial porter",
+    "differs": "A bell rings mid-trip, it sits and lets a red cart rush past, then carries on from the same number.",
+    "rarity": "common",
+    "sketch": "three-dial-porter-microcode"
+   }
+  ]
+ },
+ {
+  "id": "finish-first-door",
+  "name": "Finish-first crossing",
+  "tagline": "Nobody new until the road is clear.",
+  "look": "A level crossing barrier on two stubby feet, with a pair of red lamps for eyes. It walks into the road and lowers its striped arm.",
+  "why": "Some instructions make the processor finish everything already started before it may begin anything newer.",
+  "source": "https://www.felixcloutier.com/x86/cpuid",
+  "dup": "Other sets wait for many cores; this is one queue of instructions.",
+  "refs": [],
+  "took": "A break in the road that halts traffic, given a body that decides when.",
+  "layers": [
+   {
+    "layer": "microcode",
+    "form": "Finish-first crossing",
+    "differs": "It holds the newer carts back, watches the older ones leave, then turns its lamps green and steps aside.",
+    "rarity": "uncommon",
+    "sketch": "finish-first-door-microcode"
+   }
+  ]
+ },
+ {
+  "id": "hollow-bubble",
+  "name": "Bubble",
+  "tagline": "A place in the queue with nothing in it.",
+  "look": "A hollow ring with one eye, riding the conveyor where a block should be. The claws reach into it with their parts and have nowhere to put them.",
+  "why": "When one step has to wait, an empty slot travels down the processor's assembly line and each stage does nothing in turn.",
+  "source": "https://en.wikipedia.org/wiki/Bubble_(computing)",
+  "dup": "The conveyor prop shows the line; this is the stall.",
+  "refs": [],
+  "took": "A bare shape that shows its mood by how it swells and wobbles.",
+  "layers": [
+   {
+    "layer": "uarch",
+    "form": "Bubble",
+    "differs": "It is blown into a block's place on the line and rides past both claws, which come down inside it, find nothing to fit their part to and go back up with it. Then it pops and the blocks go on.",
+    "rarity": "common",
+    "sketch": "hollow-bubble-uarch"
+   }
+  ]
+ },
+ {
+  "id": "unbuilder",
+  "name": "Unbuilder",
+  "tagline": "It builds the bridge before it is asked.",
+  "look": "A yellow folding rule with a spirit level for a head and two eyes on it. It stretches toward where it guesses it will be sent, laying planks as it goes.",
+  "why": "A processor runs ahead on a guess and throws the work away if it guessed wrong. Traces left behind in its fast memory can give secrets away.",
+  "source": "https://en.wikipedia.org/wiki/Spectre_(security_vulnerability)",
+  "dup": "The switch lever prop is the guess; this is the undoing and what is left behind.",
+  "refs": [],
+  "took": "A body that makes and unmakes its own path.",
+  "layers": [
+   {
+    "layer": "uarch",
+    "form": "Unbuilder",
+    "differs": "The sign still asks; it builds left and switches the lamp on. The sign says right: it takes every plank back, but not the lamp. A hooded one notes it and grins.",
+    "rarity": "rare",
+    "sketch": "unbuilder-uarch"
+   }
+  ]
+ },
+ {
+  "id": "shortcut-tube",
+  "name": "Shortcut tube",
+  "tagline": "Why put it away when someone is waiting?",
+  "look": "A fat pink spring with a funnel mouth and two eyes at each end. It flips across and arches from the maker to the one waiting.",
+  "why": "A result can be passed straight to the next step that needs it, without being written away and read back first.",
+  "source": "https://en.wikipedia.org/wiki/Operand_forwarding",
+  "dup": "The tag rack prop is the shelf it skips.",
+  "refs": [],
+  "took": "A tool whose own shape is the shortcut.",
+  "layers": [
+   {
+    "layer": "uarch",
+    "form": "Shortcut tube",
+    "differs": "The result shoots up into one mouth, travels round the arch past the shelves and drops into the waiting cup.",
+    "rarity": "uncommon",
+    "sketch": "shortcut-tube-uarch"
+   }
+  ]
+ },
+ {
+  "id": "fever-haze",
+  "name": "Fever",
+  "tagline": "It sits on whoever works hardest.",
+  "look": "A round heat cloud of glowing hoops with two white eyes and heat shimmering off its top. It watches the busy machine, then plonks itself on top.",
+  "why": "A chip that gets too hot slows itself down until it has cooled.",
+  "source": "https://en.wikipedia.org/wiki/Thermal_throttling",
+  "dup": "Heat appears elsewhere as scenery; the slowing down is the event here.",
+  "refs": [],
+  "took": "A force with a temper and a body.",
+  "layers": [
+   {
+    "layer": "uarch",
+    "form": "Fever",
+    "differs": "The machine spins faster and turns red, the haze sits on it, it slows to a crawl and cools, and the haze lifts.",
+    "rarity": "common",
+    "sketch": "fever-haze-uarch"
+   }
+  ]
+ },
+ {
+  "id": "glitch-spike",
+  "name": "Glitch",
+  "tagline": "Alive only while two messages disagree.",
+  "look": "A jagged pink bolt with one eye and a red flag. It leaps out of a gate and vanishes back into it.",
+  "why": "When two paths to a gate take different times, its answer can be briefly wrong before it settles.",
+  "source": "https://en.wikipedia.org/wiki/Hazard_(logic)",
+  "dup": "The fence cat is one signal caught halfway; this is two arriving apart.",
+  "refs": [],
+  "took": "A creature made of the same stroke as the wires around it.",
+  "layers": [
+   {
+    "layer": "rtl",
+    "form": "Glitch",
+    "differs": "One bead arrives by the short wire, the spark springs up waving a wrong flag, and drops dead when the slow bead lands.",
+    "rarity": "uncommon",
+    "sketch": "glitch-spike-rtl"
+   }
+  ]
+ },
+ {
+  "id": "three-no-wheel",
+  "name": "Never-settles",
+  "tagline": "Three of them, and one is always wrong.",
+  "look": "Three two-faced tiles with faces of their own, held in a blue hoop that rocks like a clock. Each wants to show the opposite of its neighbour, and with three of them that can never work.",
+  "why": "An odd number of flippers joined in a circle can never come to rest, so it swings for ever and can be used as a clock.",
+  "source": "https://en.wikipedia.org/wiki/Ring_oscillator",
+  "dup": "No other round or looping creature carries this idea.",
+  "refs": [],
+  "took": "Plain shapes that come alive through how they fail to line up.",
+  "layers": [
+   {
+    "layer": "rtl",
+    "form": "Never-settles",
+    "differs": "Two neighbouring tiles always show the same face and scowl, with a red bar buzzing between them. One flips to fix it, which starts the same quarrel with the next, round and round without ever stopping.",
+    "rarity": "common",
+    "sketch": "three-no-wheel-rtl"
+   }
+  ]
+ },
+ {
+  "id": "unknown-stain",
+  "name": "Unknown",
+  "tagline": "Nobody said what this one was.",
+  "look": "A dark blot with a pink X in its middle, seeping from the one square that was never set. Every square it covers turns grey and loses its mark.",
+  "why": "In a simulation of a chip, a value nobody ever set is marked unknown, and everything worked out from it becomes unknown too.",
+  "source": "https://dvcon-proceedings.org/wp-content/uploads/x-propagation-woes-masking-bugs-at-rtl-and-unnecessary-debug-at-the-netlist.pdf",
+  "dup": "No other spreading shadow is in the game.",
+  "refs": [],
+  "took": "A shape that behaves: it creeps, leans toward its next square and is chased off.",
+  "layers": [
+   {
+    "layer": "rtl",
+    "form": "Unknown",
+    "differs": "The blot spreads square by square until a bright reset bar sweeps it away, leaving the unset square behind.",
+    "rarity": "rare",
+    "sketch": "unknown-stain-rtl"
+   }
+  ]
+ }
+]

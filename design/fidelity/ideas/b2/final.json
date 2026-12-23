@@ -1,0 +1,182 @@
+[
+ {
+  "id": "book-gap",
+  "name": "The Gap",
+  "tagline": "All that room, and none of it big enough.",
+  "look": "A book-shaped hole in a brass frame, walking on two little feet with a fat red book in its arms. It lives beside a shelf whose free spaces are all narrow dark slots.",
+  "why": "A computer's memory can have plenty of free room in total and still no single piece big enough for what you want to put in it. This is called fragmentation.",
+  "source": "checked: https://en.wikipedia.org/wiki/Fragmentation_(computing)",
+  "dup": "No other creature or prop here is about free space in pieces.",
+  "refs": [],
+  "took": "From a puppet film about a hand: a thing with no face can be alive through what it insists on.",
+  "layers": [
+   {
+    "layer": "libraries",
+    "form": "Fragmented gap",
+    "differs": "It tries its book at one narrow space after another, then sits down still holding it.",
+    "rarity": "uncommon",
+    "sketch": "book-gap-libraries"
+   }
+  ]
+ },
+ {
+  "id": "runaway-quill",
+  "name": "The Quill That Won't Stop",
+  "tagline": "It was only given one card.",
+  "look": "A tall white feather worked by a brass arm from an inkpot on wheels. It writes along a row of little cards and never looks up.",
+  "why": "Some old pieces of code write as much as they are handed, past the space set aside, and damage whatever is next door. This is called a buffer overflow.",
+  "source": "checked: https://man7.org/linux/man-pages/man3/gets.3.html (never use gets)",
+  "dup": "The inkwell prop stands for the standard library; this one walks and writes.",
+  "refs": [],
+  "took": "From the tale of the enchanted brooms: a tool with one job and no way to stop.",
+  "layers": [
+   {
+    "layer": "libraries",
+    "form": "Overflowing quill",
+    "differs": "It writes off the end of its card and across the neighbours until they fall over.",
+    "rarity": "common",
+    "sketch": "runaway-quill-libraries"
+   }
+  ]
+ },
+ {
+  "id": "tear-calendar",
+  "name": "The Last Page",
+  "tagline": "Tomorrow is 1901.",
+  "look": "A tear-off wall calendar that walks on its two binding rings, with little brass arms and a clock hand for a tail. It rips off its own pages.",
+  "why": "Many old programs count seconds in a box that fills up on 19 January 2038, and the count then jumps back to 1901.",
+  "source": "checked: https://en.wikipedia.org/wiki/Year_2038_problem",
+  "dup": "The hourglass prop is about sharing out time, not running out of it.",
+  "refs": [],
+  "took": "From old Japanese tales of tools that wake: the object acts with its own parts.",
+  "layers": [
+   {
+    "layer": "libraries",
+    "form": "Year 2038 calendar",
+    "differs": "It tears off its last pages, finds 1901 underneath and topples over backwards.",
+    "rarity": "mythic",
+    "sketch": "tear-calendar-libraries"
+   }
+  ]
+ },
+ {
+  "id": "stand-in",
+  "name": "The Cardboard Stand-In",
+  "tagline": "Happy to step aside.",
+  "look": "A flat cardboard copy of a lever, with a folding leg behind it, holding the lever's place. The real one is brass, red-knobbed and on wheels.",
+  "why": "A program can carry a fill-in version of something that gives way, without complaint, when the real one is there. It is called a weak symbol.",
+  "source": "checked: https://man7.org/linux/man-pages/man1/nm.1.html",
+  "dup": "The cuckoo takes a place by force; this one gives it up politely.",
+  "refs": [],
+  "took": "From the umbrella spook of Japanese tales: one fold of the object does the acting.",
+  "layers": [
+   {
+    "layer": "linker",
+    "form": "Weak stand-in",
+    "differs": "The real lever rolls out, and the cardboard one bows, folds and hops down off the desk.",
+    "rarity": "common",
+    "sketch": "stand-in-linker"
+   }
+  ]
+ },
+ {
+  "id": "section-needle",
+  "name": "The Gathering Needle",
+  "tagline": "All the reds together.",
+  "look": "A big brass needle that walks on its point and looks through its own eye. It trails a long red thread past a rail of coats.",
+  "why": "The linker, which joins a program's files together, takes the same kind of piece from every file and packs them side by side.",
+  "source": "checked: https://sourceware.org/binutils/docs/ld/Input-Section-Basics.html",
+  "dup": "The loom and splicer props join things; neither sorts like with like.",
+  "refs": [],
+  "took": "From a clay and object film where many parts are rebuilt into one body.",
+  "layers": [
+   {
+    "layer": "linker",
+    "form": "Section needle",
+    "differs": "It takes the red pocket off every coat and draws them into one red cloth.",
+    "rarity": "uncommon",
+    "sketch": "section-needle-linker"
+   }
+  ]
+ },
+ {
+  "id": "sweep-shears",
+  "name": "The Pruning Shears",
+  "tagline": "Tied to nothing, so off it goes.",
+  "look": "A tall pair of shears that walks on its red handles with its blades held up like a beak. It minds a hanging mobile of paper shapes.",
+  "why": "The linker can throw away any code that nothing reachable from the start of the program ever uses.",
+  "source": "checked: https://man7.org/linux/man-pages/man1/ld.1.html (--gc-sections)",
+  "dup": "The garbage collector does a like job while a program runs; this happens when it is built.",
+  "refs": [],
+  "took": "From a film about figures on a tilting platform: losing a weight changes everything else.",
+  "layers": [
+   {
+    "layer": "linker",
+    "form": "Dead code shears",
+    "differs": "It taps the strings that lead to the brass ring, then snips down the one bunch that does not.",
+    "rarity": "uncommon",
+    "sketch": "sweep-shears-linker"
+   }
+  ]
+ },
+ {
+  "id": "hangup-umbrella",
+  "name": "The Stay-Behind Umbrella",
+  "tagline": "The call ended. It did not.",
+  "look": "A striped umbrella standing in one old boot, with a small flame burning under its ribs. It waits beside a street phone.",
+  "why": "When you close the window you started a program from, the program is told to hang up and usually stops. One started with nohup ignores that and keeps running.",
+  "source": "checked: https://man7.org/linux/man-pages/man1/nohup.1.html",
+  "dup": "The signal flag delivers messages; this one is about outliving one.",
+  "refs": [],
+  "took": "From the umbrella spook of Japanese tales: one leg and a canopy do all the acting.",
+  "layers": [
+   {
+    "layer": "userspace",
+    "form": "Nohup umbrella",
+    "differs": "The phone slams down and a gust puts out every other lamp; it snaps open and hops on, still lit.",
+    "rarity": "uncommon",
+    "sketch": "hangup-umbrella-userspace"
+   }
+  ]
+ },
+ {
+  "id": "dangling-shadow",
+  "name": "The Shadow That Still Points",
+  "tagline": "It only ever knew the way.",
+  "look": "A black angled arrow cast on a wall, ending in a white gloved finger. Nothing casts it.",
+  "why": "A shortcut file (a symbolic link) stores only the way to something. Move the thing and the shortcut still points at the empty place.",
+  "source": "checked: https://man7.org/linux/man-pages/man7/symlink.7.html",
+  "dup": "The fork signpost is a sign and the loop prop goes round in circles; neither is a broken shortcut.",
+  "refs": [],
+  "took": "From a film about a boy and a balloon: simply following reads as loyalty.",
+  "layers": [
+   {
+    "layer": "userspace",
+    "form": "Dangling link",
+    "differs": "It taps a mailbox; the mailbox is wheeled into a van, and it goes on tapping the bare pavement.",
+    "rarity": "uncommon",
+    "sketch": "dangling-shadow-userspace"
+   }
+  ]
+ },
+ {
+  "id": "core-cast",
+  "name": "The Plaster Double",
+  "tagline": "Kept exactly as it fell, for later.",
+  "look": "A faceless wind-up tin drummer standing between the two halves of a plaster mould. The mould waits open.",
+  "why": "When a program crashes, the computer can save a copy of everything it was holding at that moment, so someone can study it. This is called a core dump.",
+  "source": "checked: https://man7.org/linux/man-pages/man5/core.5.html",
+  "dup": "No prop here keeps a copy of a crash.",
+  "refs": [],
+  "took": "From a hand-drawn film where one tiny jam sets off everything that follows.",
+  "layers": [
+   {
+    "layer": "userspace",
+    "form": "Core dump mould",
+    "differs": "The drummer jams and falls, the mould shuts and opens on a white copy, and a lens looks it over.",
+    "rarity": "rare",
+    "sketch": "core-cast-userspace"
+   }
+  ]
+ }
+]

@@ -3,7 +3,7 @@
   "id": "meerkats",
   "name": "Roll-Call Meerkats",
   "tagline": "Nobody starts until everybody is up.",
-  "look": "Meerkats pop out of their burrows one at a time and stand stock still. When the last one is up they all turn to look, then duck together.",
+  "look": "Meerkats on telescopes: each one is a brass-coloured tube that rises out of a floor socket with a meerkat-eared lamp for a head. All four beams have to meet on one shutter before it will open.",
   "why": "When a computer drops into its hidden mode, it usually waits for every processor core to arrive before the work starts. A roll call is the same thing: the early ones can only stand and wait.",
   "source": "checked (search summary, not the full page): https://www.nccgroup.com/research/a-rendezvous-with-system-management-interrupts/ ; how long it waits varies between machines",
   "dup": "No meerkat found in writing/manual, src/layers or design/naming. No rendezvous prop in ring-2; the 'Sendrec Bridge' naming proposal in me-minix-kern is a different rendezvous.",
@@ -16,12 +16,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:Meerkat_standing_on_a_rock.jpg"
    }
   ],
-  "took": "From the photo: the upright stance, paws hanging in front of a pale chest, the dark eye patches, small dark ears and pointed snout.",
+  "took": "From the photo: the upright stance, the dark eye patches and small dark ears, now on lamp heads that look before they shine.",
   "layers": [
    {
     "layer": "ring-2",
     "form": "Roll-Call Meerkats",
-    "differs": "Four burrows in a row; heads rise one by one, hold, turn, and drop together.",
+    "differs": "Four lamps rise one at a time, look about and shine at one shutter; each beam lights a quarter, and only with all four does it slide open before they sink together.",
     "rarity": "common",
     "sketch": "meerkats-ring-2"
    }
@@ -31,17 +31,17 @@
   "id": "magpie",
   "name": "Tick Thief",
   "tagline": "Your clock is missing a few.",
-  "look": "A magpie struts along the foot of a dial, plucks off one of the gold minute marks and tucks it under its wing. Then it struts off looking innocent.",
+  "look": "A magpie with watchmaker's tweezers for a beak and an open glass watch case for a belly. It picks the gold minute marks off a dial, drops them into itself where you can see them pile up, and snaps the lid shut.",
   "why": "The hidden mode takes time away from the operating system without telling it. All that shows afterwards is a gap in the clock.",
   "source": "checked (search summary): https://kernel.org/doc/html/v5.10/trace/hwlat_detector.html",
   "dup": "No magpie found. Shares the idea of time you cannot see with the Frozen TSC prop (r2-stopwatch) in ring-2.",
   "refs": [],
-  "took": "Drawn from memory, without a reference picture: the picture sites refused the requests as too frequent.",
+  "took": "A watchmaker's tools built into the bird: the beak does the plucking and the belly keeps what was taken.",
   "layers": [
    {
     "layer": "ring-2",
     "form": "Tick Thief",
-    "differs": "Black and white with blue wings and a long tail; walks, plucks a mark, raises a wing to stow it, walks back.",
+    "differs": "Three marks go one by one from the dial into the case in its belly, the lid shuts on them, and the bird looks pleased.",
     "rarity": "rare",
     "sketch": "magpie-ring-2"
    }
@@ -118,31 +118,31 @@
   "id": "snail",
   "name": "Snail",
   "tagline": "Same snail, a different house on every floor.",
-  "look": "A butter-yellow snail with a coral stripe and two big eyes on stalks. Its shell changes with where it lives: a molten coil with a mouth on top, a patched coil or a tall glittering spire.",
-  "why": "Each shell carries one idea: code that is filled or run but never both at once, a fix that has to be stuck on again at every start, and work tidied away by running it backwards. A snail takes its house with it and leaves a trail, which suits all three.",
+  "look": "A butter-yellow snail with a coral stripe and two big eyes on stalks. Where it lives changes what it is made of: a shell that turns over between a mouth and a foot, a music-box drum with a bent pin, or a spire that pays out its body as a zip.",
+  "why": "Each shell carries one idea: code that is filled or run but never both at once, a fix that has to be stuck on again at every start, and work tidied away by running it backwards. A snail takes its house with it, so what the house is made of can carry the idea.",
   "source": "from the settled list, not rechecked by me: https://en.wikipedia.org/wiki/W%5EX ; https://wiki.debian.org/Microcode ; https://en.wikipedia.org/wiki/Uncomputation",
   "dup": "No snail animal in the game (an unused 'Flux Snail' name proposal in rtl). No patch or writable-or-runnable prop found; the Ballistic Pendulum and Phase Bellows props (la-pendulum, la-bellows) touch reversibility.",
   "refs": [],
-  "took": "Drawn from memory, without a reference picture: the picture sites refused the requests as too frequent.",
+  "took": "Drawn from memory: a revolving door, a music box and a zip fastener, each built into the snail.",
   "layers": [
    {
     "layer": "jit",
     "form": "Either-Or Snail",
-    "differs": "Spiral shell with a mouth on top: glowing and soft while a tap pours into it, then closed over, grey, hard and crawling.",
+    "differs": "Its shell is a turning drum with a pouring mouth on one side and its walking foot on the other: it fills under a tap with its foot in the air, claps the lid, turns over and runs off, then turns back to be filled.",
     "rarity": "uncommon",
     "sketch": "snail-jit"
    },
    {
     "layer": "microcode",
     "form": "Patched Snail",
-    "differs": "Flat coiled shell with a crack: a crossed plaster flies on from a box and it crawls towards a desk lamp; the lamp is switched off and the plaster drops; when the light returns it goes back for a new one.",
+    "differs": "Its shell is a music-box drum with one bent pin: a clip-on sleeve from the lamp makes that pin play true; with the lamp off the sleeve falls away and the pin plays a sour note.",
     "rarity": "uncommon",
     "sketch": "snail-microcode"
    },
    {
     "layer": "landauer",
     "form": "Uncompute Snail",
-    "differs": "Tall pointed spire shell; draws a long glittering trail, pushes out one bright bead that stays, then slides all the way back and takes the trail in again.",
+    "differs": "Its body is one long zip that unwinds from the spire as it goes; it leaves one bright bead at the far end, then winds all of itself back in.",
     "rarity": "mythic",
     "sketch": "snail-landauer"
    }
@@ -152,17 +152,17 @@
   "id": "goat",
   "name": "Barge-In Goat",
   "tagline": "No sign has ever stopped him.",
-  "look": "A rust-red goat with long golden horns swept back, floppy ears and a long beard paws the ground before a striped barrier. He lowers his head, charges and smashes through it, rails flying, then does it again on the way back.",
+  "look": "A goat made of a wooden sawhorse on hinged legs, with big curled ring horns and an iron-capped battering log for a head slung between them. It draws the log back, swings it through a striped barrier and steps into the gap.",
   "why": "The signal that starts the hidden mode cannot be blocked or refused by the operating system. It goes through whatever the system was doing, just as he does.",
   "source": "checked (search summary; secondary sources, not the Intel manual itself): https://wiki.linuxfoundation.org/realtime/documentation/howto/debugging/smi-latency/smi",
   "dup": "No goat found in writing/manual, src/layers or design/naming, and not on the taken list. Near the Trap Hook (r2-hook) and SMI Pin Latch (r2-smi-latch) props, which are about the signal itself, not about it being unstoppable.",
   "refs": [],
-  "took": "Drawn from memory, without a reference picture: the picture sites refused the requests as too frequent.",
+  "took": "A siege ram and a carpenter's trestle: the head is the thing that does the barging.",
   "layers": [
    {
     "layer": "ring-2",
     "form": "Barge-In Goat",
-    "differs": "Four legs, swept-back horns, charges a barrier and smashes through it, in both directions.",
+    "differs": "Draws its log head far back, holds, swings it through the barrier so the rails fly, and backs away as the barrier is put up again.",
     "rarity": "uncommon",
     "sketch": "goat-ring-2"
    }
@@ -192,17 +192,17 @@
   "id": "elephant",
   "name": "Fan-Ear Elephant",
   "tagline": "Keeps things cool and never mentions it.",
-  "look": "A big lilac elephant with pink ears fans herself and reaches her trunk to a red-hot chip. A few cool puffs turn it blue, she nods, and the heat slowly creeps back.",
+  "look": "A big lilac elephant with two spinning fans for ears, a ribbed hose for a trunk and a chimney on her back. She sucks the heat off a red-hot chip and sends it up out of the chimney.",
   "why": "The hidden mode quietly does chores such as looking after temperature sensors and fans. The operating system is not told, so the work just seems to happen.",
   "source": "checked (search summary): https://kernel.org/doc/html/v5.10/trace/hwlat_detector.html (names thermal sensors and fans as such events)",
   "dup": "No elephant found in writing/manual, src/layers, design/naming or the other lists; claimed. No thermal prop in ring-2; the Thermal Diode prop (r3-thermal) is in ring-3 and measures heat, not fans.",
   "refs": [],
-  "took": "Drawn from memory, without a reference picture: the picture sites refused the requests as too frequent.",
+  "took": "Cooling parts used as anatomy: fans where ears flap, a vent hose where the trunk is, a chimney where the hot air leaves.",
   "layers": [
    {
     "layer": "ring-2",
     "form": "Fan-Ear Elephant",
-    "differs": "Very big, four thick legs, flapping ears and a long trunk; cools a chip from red to blue.",
+    "differs": "The fans speed up, the hose draws the heat off the chip, hot air rises out of the chimney on her back, and the chip turns blue.",
     "rarity": "rare",
     "sketch": "elephant-ring-2"
    }

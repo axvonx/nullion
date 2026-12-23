@@ -1,0 +1,242 @@
+[
+ {
+  "id": "b6-vmm-cuckoo",
+  "name": "The catch-up clock",
+  "tagline": "It dozed off and now owes a lot of cuckoos.",
+  "look": "A cuckoo clock on two little legs stands beside a clock that keeps the right time. It pulls its curtain and nods off, then wakes, stares, and cuckoos madly while its hands race to catch up.",
+  "why": "A virtual machine that was paused misses ticks of the clock. When it runs again it has to hurry to get back to the right time.",
+  "source": "checked (page read): https://docs.kernel.org/virt/kvm/x86/timekeeping.html",
+  "dup": "Searched writing/manual, layer files and ideas/*.json for cuckoo and tick: a cuckoo appears in ideas/a3 (another creature). Watchdog Bell is a different idea (hang detection); ring-2 tick thief is time stolen, not caught up.",
+  "refs": [],
+  "took": "Clockwork that performs on its own hour, and a thing that is still while it is not being run.",
+  "layers": [
+   {
+    "layer": "vmm",
+    "form": "The catch-up clock",
+    "differs": "It sleeps behind its curtain, sees it is late, and fires out cuckoos until its hand matches the other clock.",
+    "rarity": "common",
+    "sketch": "b6-vmm-cuckoo-vmm"
+   }
+  ]
+ },
+ {
+  "id": "b6-vmm-jack",
+  "name": "The way out",
+  "tagline": "Even a toy floppy drive can have a hole in it.",
+  "look": "A fat floppy disk on four feet peeks out through its sliding shutter and tiptoes toward a painted stage flat. A boxing glove on a long spring bursts from its lid and punches a ragged hole right through it.",
+  "why": "Virtual machines are given pretend devices, and a bug in one can let a program break out into the real computer. It happened with a pretend floppy drive.",
+  "source": "checked (search summary, page not opened): https://www.crowdstrike.com/en-us/blog/venom-vulnerability-details/",
+  "dup": "Searched for VENOM, jack-in and escape: nothing in this layer; escape in ideas/a2 and a9 is other material; jack-in in a4 is another thing.",
+  "refs": [],
+  "took": "Insides that burst out of an everyday object.",
+  "layers": [
+   {
+    "layer": "vmm",
+    "form": "The way out",
+    "differs": "It looks both ways, creeps up, winds back and smashes through the painted flat, and a puppet on strings behind it leaps up with its arms in the air.",
+    "rarity": "mythic",
+    "sketch": "b6-vmm-jack-vmm"
+   }
+  ]
+ },
+ {
+  "id": "b6-vmm-costume",
+  "name": "Grandpa suit",
+  "tagline": "Dressed as something everyone already knows.",
+  "look": "A dusty cardboard front made up as a chunky old network card, with a grey moustache and round spectacles, takes a big old-fashioned plug from a puppet. Behind the front sits a sleek new little machine, pedalling hard.",
+  "why": "A virtual machine is often shown an old, well-known device, so that the system inside is likely to know how to use it already. What does the work underneath is modern.",
+  "source": "checked (search summary, page not opened): https://qemu.googlesource.com/qemu/+/90fd9746689e865525ddb18cfec925f56159c740/docs/system/target-i386-desc.rst.inc (old hardware is emulated; the reason given here is an inference)",
+  "dup": "VMM Mimic and Emulated gecko say the device is imitated; this says why it is an old one. Null-Modem and Machine Emulator props are near in subject.",
+  "refs": [],
+  "took": "A costume that gives the performer its whole shape, with something else inside.",
+  "layers": [
+   {
+    "layer": "vmm",
+    "form": "Grandpa suit",
+    "differs": "The puppet plugs its old plug into something it knows and is delighted; then the front swings open like a cupboard door, on our side only, and a sleek new box inside is pedalling away doing all the work.",
+    "rarity": "uncommon",
+    "sketch": "b6-vmm-costume-vmm"
+   }
+  ]
+ },
+ {
+  "id": "b6-r1-knocker",
+  "name": "The wall knocker",
+  "tagline": "Knock, knock, and time the answer.",
+  "look": "A big stopwatch on two feet has a brass fist on a long spring. It knocks on two blocks of floor, and when the second answer takes far too long it leaps back as someone peeks out from underneath.",
+  "why": "A program can suspect it is inside a virtual machine when something takes suspiciously long, because a hidden layer had to step in.",
+  "source": "checked (search summary, page not opened): https://i.blackhat.com/eu-20/Thursday/eu-20-DElia-My-Ticks-Dont-Lie-New-Timing-Attacks-For-Hypervisor-Detection.pdf",
+  "dup": "Searched knock: used for other things in other layers. Blue pill louse is the hider; this is the finder.",
+  "refs": [],
+  "took": "A tool with one stubborn habit.",
+  "layers": [
+   {
+    "layer": "ring-1",
+    "form": "The wall knocker",
+    "differs": "A quick answer lights two dots on its face; a slow one lights them all, and the floor block opens.",
+    "rarity": "rare",
+    "sketch": "b6-r1-knocker-ring-1"
+   }
+  ]
+ },
+ {
+  "id": "b6-r1-key",
+  "name": "The key keeper",
+  "tagline": "Nobody moves until the one with the key comes back.",
+  "look": "Four spinning tops share a turntable and one big key. A crane lifts away the top that has the key, and the others spin themselves into a steaming wobble until it comes back and passes the key on.",
+  "why": "When a hidden layer pauses a virtual processor that holds a lock, the others burn time spinning while they wait for it.",
+  "source": "checked (search summary, page not opened): https://lwn.net/Articles/268978",
+  "dup": "Searched overcommit and key: b4 has overcommit ideas in kernel layers. vCPU Cartridge prop is the processor itself; this is the harm of parking one.",
+  "refs": [],
+  "took": "Something stopped by a hand from outside that it cannot see coming.",
+  "layers": [
+   {
+    "layer": "ring-1",
+    "form": "The key keeper",
+    "differs": "The key holder is lifted away, the rest spin frantically and get nowhere, then the key moves on.",
+    "rarity": "common",
+    "sketch": "b6-r1-key-ring-1"
+   }
+  ]
+ },
+ {
+  "id": "b6-r1-disguise",
+  "name": "The plain chip",
+  "tagline": "Show less, and you can go anywhere.",
+  "look": "A chip covered in fans, lamps and gadgets admires them, sighs, and lowers a plain grey box over the lot. Then it rides along and parks beside another box that looks exactly the same.",
+  "why": "A hidden layer can hide the newest features of a processor, so that a virtual machine can move to an older computer without breaking.",
+  "source": "checked (search summary, page not opened): https://man.archlinux.org/man/qemu-cpu-models.7.en",
+  "dup": "Live-State Transfer prop is the move itself; this is what makes it safe. No CPU masking found in this layer.",
+  "refs": [],
+  "took": "A plain solid costume that changes what the body can show.",
+  "layers": [
+   {
+    "layer": "ring-1",
+    "form": "The plain chip",
+    "differs": "It covers its gadgets and becomes indistinguishable from its neighbour.",
+    "rarity": "uncommon",
+    "sketch": "b6-r1-disguise-ring-1"
+   }
+  ]
+ },
+ {
+  "id": "b6-ept-drawers",
+  "name": "The tidy chest",
+  "tagline": "Very neat from the front.",
+  "look": "A chest of drawers with dots counting down its front catches a ball in its top drawer. Round the back, that drawer travels off on a long arm and hides the ball under a table, while the front stays perfectly in order.",
+  "why": "A virtual machine sees its memory as one neat numbered block. The real pieces are wherever there happened to be room.",
+  "source": "checked (search summary, page not opened): https://patents.google.com/patent/US7428626",
+  "dup": "Two-Level Mail Sorter and Translation Matrix props show the lookup; this shows the illusion of neatness. Searched drawer: only a Save-State Drawer in smram.",
+  "refs": [],
+  "took": "Drawers with a life of their own.",
+  "layers": [
+   {
+    "layer": "ept",
+    "form": "The tidy chest",
+    "differs": "The ball goes in at the front, is stored across the room, and is right there again when the drawer is next opened.",
+    "rarity": "common",
+    "sketch": "b6-ept-drawers-ept"
+   }
+  ]
+ },
+ {
+  "id": "b6-ept-screen",
+  "name": "Two-faced screen",
+  "tagline": "Only flowers, officer.",
+  "look": "A folding screen shows a flower to a magnifying glass that comes to check. As soon as the glass leaves it spins round, saws a block with the blade on its back, and flips again before the glass returns.",
+  "why": "A hidden layer can show one version of a piece of memory to anything that reads it, and run a different one.",
+  "source": "checked (search summary, page not opened): https://xenproject.org/blog/stealthy-monitoring-with-xen-altp2m/",
+  "dup": "Searched execute-only: nothing. b4 kernel-arch has a flip sign for a torn read, a different idea.",
+  "refs": [],
+  "took": "A stage flat with two sides, and a thing that is different when unwatched.",
+  "layers": [
+   {
+    "layer": "ept",
+    "form": "Two-faced screen",
+    "differs": "Looked at, it is a flower; unwatched, it is a saw.",
+    "rarity": "rare",
+    "sketch": "b6-ept-screen-ept"
+   }
+  ]
+ },
+ {
+  "id": "b6-ept-chalk",
+  "name": "The toe marker",
+  "tagline": "Only copy what has been stepped on.",
+  "look": "A tin can on three legs trots after a bouncing ball and stamps a pink dot on each tile it lands on. A little cart then takes a copy of the dotted tiles only and wipes the dots.",
+  "why": "The processor can note which pieces of memory have been written to, so that only those need to be copied.",
+  "source": "checked (search summary, page not opened): https://arxiv.org/pdf/2001.09991",
+  "dup": "Searched dirty: b4 kernel-mm mentions dirty pages. No EPT prop does it.",
+  "refs": [],
+  "took": "A small machine with exactly one job.",
+  "layers": [
+   {
+    "layer": "ept",
+    "form": "The toe marker",
+    "differs": "It stamps where the ball lands, and the cart collects just those tiles.",
+    "rarity": "common",
+    "sketch": "b6-ept-chalk-ept"
+   }
+  ]
+ },
+ {
+  "id": "b6-r2-padlock",
+  "name": "The lock that eats its key",
+  "tagline": "Locked until the lights go out.",
+  "look": "A fat padlock shuts a little hatch, locks it and swallows the key. A crowbar tries its luck and bounces off, and only after the light goes out and comes back does the padlock cough the key up.",
+  "why": "The hidden memory is locked when the computer starts, and nothing can open it again until the machine is reset.",
+  "source": "checked (search summary, page not opened): https://arxiv.org/html/2405.04355v3",
+  "dup": "TSEG Barricade is the boundary fence; this is the one-way lock. padlock appears as props in firmware and an ept layer file, not in ring-2.",
+  "refs": [],
+  "took": "An object that does something with its body.",
+  "layers": [
+   {
+    "layer": "ring-2",
+    "form": "The lock that eats its key",
+    "differs": "It eats the key, sees off the crowbar, and gives the key back only after a blackout.",
+    "rarity": "uncommon",
+    "sketch": "b6-r2-padlock-ring-2"
+   }
+  ]
+ },
+ {
+  "id": "b6-r2-stride",
+  "name": "The pacer",
+  "tagline": "Every step the same, until one is not.",
+  "look": "A drawing compass walks along leaving evenly spaced marks. After a blind drops and lifts it finds a gap, walks back, stretches its legs across to measure it, and raises a flag.",
+  "why": "The hidden mode stops everything without saying so. A program can catch it by reading the clock over and over and looking for a jump.",
+  "source": "checked (search summary, page not opened): https://docs.kernel.org/trace/hwlat_detector.html",
+  "dup": "Searched divider and hwlat: nothing. Meerkats and goat tell entry, not detection; magpie tells stolen time, so its event must not look like this gap.",
+  "refs": [],
+  "took": "Small doubts and double takes.",
+  "layers": [
+   {
+    "layer": "ring-2",
+    "form": "The pacer",
+    "differs": "It discovers a gap in its own footsteps after a moment of dark.",
+    "rarity": "uncommon",
+    "sketch": "b6-r2-stride-ring-2"
+   }
+  ]
+ },
+ {
+  "id": "b6-r2-press",
+  "name": "The sealed pen",
+  "tagline": "No mark, no entry.",
+  "look": "A press on two feet, with a one-eyed lamp for a head and one long arm, stands over a strongbox. It throws out a slip with no seal, and for the sealed one it brings the stone up out of the box and stamps a new line on it while the clock is paused.",
+  "why": "On many computers, a change to the saved start-up settings is passed to the hidden mode, which checks it and writes it.",
+  "source": "checked (search summary, page not opened): https://mail.coreboot.org/hyperkitty/list/coreboot-gerrit@coreboot.org/thread/JJF7UYGMIBYGOLHU3XC6X424ANPVUVS6 and https://michaeltien8901.github.io/uefi-guide-tutorial/part4/16-smm.html",
+  "dup": "SMRAM Ledger is saved processor state; this is the settings store. Searched variable and quill: nothing.",
+  "refs": [],
+  "took": "A machine whose body is its own process.",
+  "layers": [
+   {
+    "layer": "ring-2",
+    "form": "The sealed pen",
+    "differs": "It looks at a blank slip, shakes its head, crosses it out and flings it back; it takes a slip with a big red seal, the clock stops, a stone rises from the box, the stamp comes down on it and leaves a new line, and the clock starts again.",
+    "rarity": "rare",
+    "sketch": "b6-r2-press-ring-2"
+   }
+  ]
+ }
+]

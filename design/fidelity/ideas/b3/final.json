@@ -1,0 +1,198 @@
+[
+ {
+  "id": "stone-sleeper",
+  "name": "The one that will not wake",
+  "tagline": "Nothing wakes it but what it is waiting for",
+  "look": "A squat grey stone lantern, sound asleep under a heavy roof, while stop signs bounce off it and pile at its foot. An arm slowly brings it a brown parcel tied with string.",
+  "why": "A program waiting on a disk can fall into a sleep that even an order to quit cannot interrupt. The order is held until the disk answers, and then the program ends.",
+  "source": "https://man7.org/linux/man-pages/man1/ps.1.html ; https://lwn.net/Articles/288056/",
+  "dup": "Nothing in the game or the earlier proposals is about this kind of sleep. Near it: the signal jack-in-the-box and the two sleeping dormice.",
+  "refs": [],
+  "took": "A stone body that is still waiting inside, and a lid that works as a brow once it wakes. Drawn from memory of garden stone lanterns.",
+  "layers": [
+   {
+    "layer": "kernel",
+    "form": "The one that will not wake",
+    "differs": "Stop signs bounce off it as it sleeps; when the parcel it was waiting for goes into its mouth it wakes, looks down at the signs, and only then falls to pieces.",
+    "rarity": "rare",
+    "sketch": "stone-sleeper-kernel"
+   }
+  ]
+ },
+ {
+  "id": "patch-walker",
+  "name": "The stride-mender",
+  "tagline": "Changes a leg without breaking stride",
+  "look": "A tall open walking frame with a lamp hung from a crane arm for a head, four jointed legs and one of them rusted and cracked. A new bright green leg rides folded on its back.",
+  "why": "A running Linux system can have a faulty piece of its core swapped for a fixed one without restarting. The work it was doing carries on meanwhile.",
+  "source": "https://docs.kernel.org/livepatch/livepatch.html",
+  "dup": "Nothing else is about fixing the running core. Near it: the plug-swapping gecko and the patched snail.",
+  "refs": [],
+  "took": "A machine whose body shows its own process: it looks at the fault with its lamp and fixes itself while it goes. No reference picture.",
+  "layers": [
+   {
+    "layer": "kernel",
+    "form": "The stride-mender",
+    "differs": "It peers at the bad leg, swings the spare down beside it, shifts its weight over and leaves the old one behind without stopping.",
+    "rarity": "uncommon",
+    "sketch": "patch-walker-kernel"
+   }
+  ]
+ },
+ {
+  "id": "two-part-porter",
+  "name": "The snatch-and-sack",
+  "tagline": "Grabs first, unpacks later",
+  "look": "A small quick diamond-shaped mask in a purple cape sits on a huge slow patched sack. The top half can leap off; the bottom half takes its time.",
+  "why": "When a device calls for attention, the system does only the urgent bit straight away. The long job is left for a slower part to finish a moment later.",
+  "source": "https://en.wikipedia.org/wiki/Interrupt_handler ; https://docs.kernel.org/core-api/workqueue.html",
+  "dup": "Nothing else splits the job in two. Near it: the interrupt bell prop, which is only the call, and the two-part stage horse.",
+  "refs": [
+   {
+    "file": "refs/two-part-porter.jpg",
+    "title": "Fashion Plate Manteau 1823.jpg",
+    "author": "Unknown",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Fashion_Plate_Manteau_1823.jpg"
+   }
+  ],
+  "took": "The cape gave the top half its flared cone; the films gave a mask that does one job on a sack body that does another.",
+  "layers": [
+   {
+    "layer": "kernel",
+    "form": "The snatch-and-sack",
+    "differs": "The bell rings, the mask leaps off, stuffs the glowing ball into the sack and stays behind on watch; only after a pause does the sack wake, waddle away and unpack it block by block.",
+    "rarity": "common",
+    "sketch": "two-part-porter-kernel"
+   }
+  ]
+ },
+ {
+  "id": "card-swapper",
+  "name": "The inspector and its shadow",
+  "tagline": "Stamps what it read a moment ago",
+  "look": "A tall robed inspector with a white round face, a monocle and a rubber stamp. Behind it, its own shadow on the wall grins and has long fingers.",
+  "why": "If a system checks a request and then goes back to read it again, the asker can change it in between. The fix is to take one copy and use only that.",
+  "source": "https://en.wikipedia.org/wiki/Time-of-check_to_time-of-use",
+  "dup": "Nothing else is about a change between checking and using. Near it: the inspection desk prop for copying across the line.",
+  "refs": [],
+  "took": "A shadow that acts on its own half a beat behind, and a copy with one thing wrong. No reference picture.",
+  "layers": [
+   {
+    "layer": "kernel-entry",
+    "form": "The inspector and its shadow",
+    "differs": "It reads a cup, looks away, the shadow turns the card to a bomb and the stamp sets it off; the second time it copies the card first and the swap fails.",
+    "rarity": "rare",
+    "sketch": "card-swapper-kernel-entry"
+   }
+  ]
+ },
+ {
+  "id": "two-face-post",
+  "name": "The turncoat post",
+  "tagline": "Two faces, and only one shows you the map",
+  "look": "A striped gate post with a big drum for a head. One side is a sleepy face with a single shuttered window; the other has three wide eyes and a lit map.",
+  "why": "Some processors leaked secrets, so the system keeps two maps of its memory. A program sees the nearly empty one, and the full one appears only while the system is working.",
+  "source": "https://docs.kernel.org/arch/x86/pti.html",
+  "dup": "Nothing else is about keeping two maps. Near it: the filing cabinet prop for the maps themselves.",
+  "refs": [],
+  "took": "A head that changes its mind by turning, with a wind-up before each turn. No reference picture.",
+  "layers": [
+   {
+    "layer": "kernel-entry",
+    "form": "The turncoat post",
+    "differs": "A visitor walks up, the head swings round to its full face and the floor lights; the visitor leaves and it swings back into the dark.",
+    "rarity": "uncommon",
+    "sketch": "two-face-post-kernel-entry"
+   }
+  ]
+ },
+ {
+  "id": "slip-mouth",
+  "name": "The slip-giver",
+  "tagline": "A no is still an answer",
+  "look": "A squat red post box with one round dial for an eye, a flap for a mouth and two thin arms. Its belly is a little cupboard of numbered tags.",
+  "why": "When a program asks the system for something it cannot do, it does not crash. It gets back a minus number that says what went wrong.",
+  "source": "https://man7.org/linux/man-pages/man3/errno.3.html",
+  "dup": "Nothing else shows a refused request. Near it: the signal jack, also a box, and the crash tombstone prop.",
+  "refs": [
+   {
+    "file": "refs/slip-mouth.jpg",
+    "title": "Post box on Wellington Road, Birkenhead.jpg",
+    "author": "Rodhullandemu",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Post_box_on_Wellington_Road,_Birkenhead.jpg"
+   }
+  ],
+  "took": "The wide overhanging cap, the dark foot and the slot came from a real post box; the films gave feeling carried by the whole body round one fixed eye.",
+  "layers": [
+   {
+    "layer": "kernel-entry",
+    "form": "The slip-giver",
+    "differs": "Asked for a book it does not have, it rummages, shrugs its lid off and hands back a minus two tag, and the asker walks away to look elsewhere.",
+    "rarity": "common",
+    "sketch": "slip-mouth-kernel-entry"
+   }
+  ]
+ },
+ {
+  "id": "long-shadow",
+  "name": "The mostly-gap giant",
+  "tagline": "Enormous, and lighter than a pebble",
+  "look": "A very tall lilac giant that is only an outline, with two small solid lumps and empty space everywhere else. A small dark visitor keeps it company beside a seesaw with a rock on it.",
+  "why": "A file can claim to be huge while taking very little room on the disk. Its empty stretches are never stored, and reading them gives zeros.",
+  "source": "https://man7.org/linux/man-pages/man2/lseek.2.html",
+  "dup": "Nothing else is about files with holes in them.",
+  "refs": [],
+  "took": "A body you can see through, drawn as an outline alone. No reference picture.",
+  "layers": [
+   {
+    "layer": "kernel-vfs",
+    "form": "The mostly-gap giant",
+    "differs": "It jumps onto the high end of a seesaw, twice, and cannot lift a single rock; then a hole opens in its empty middle, the visitor hops in and comes out holding a big nought.",
+    "rarity": "uncommon",
+    "sketch": "long-shadow-kernel-vfs"
+   }
+  ]
+ },
+ {
+  "id": "lost-found-sack",
+  "name": "Old Nameless-Keeper",
+  "tagline": "Finds what lost its name and gives it a number",
+  "look": "A huge patched sack with a stitched mouth, one button eye, thin legs and a long hooked arm. Spare boxes poke out of its seams.",
+  "why": "After a crash, a disk checker can find files that no folder points to any more. It puts them in a folder called lost+found and names each one by its number.",
+  "source": "https://man7.org/linux/man-pages/man8/e2fsck.8.html ; https://raw.githubusercontent.com/tytso/e2fsprogs/master/e2fsck/pass3.c",
+  "dup": "Nothing else is about lost files. Near it: the lost puzzle piece in the linker.",
+  "refs": [],
+  "took": "A sack with things inside, turned from menacing to helpful. No reference picture.",
+  "layers": [
+   {
+    "layer": "kernel-vfs",
+    "form": "Old Nameless-Keeper",
+    "differs": "A jolt blows the name tags off three boxes; it hooks them one by one, numbers them and lines them up under its lamp.",
+    "rarity": "rare",
+    "sketch": "lost-found-sack-kernel-vfs"
+   }
+  ]
+ },
+ {
+  "id": "made-on-look",
+  "name": "The empty book",
+  "tagline": "Blank until you look",
+  "look": "A walking lectern with a fat closed book for a head and two sleeping eyes on its covers. The spine reads zero.",
+  "why": "Some files in Linux are not stored anywhere. The system writes them at the moment you read them, so they always show how things are now.",
+  "source": "https://man7.org/linux/man-pages/man5/proc.5.html",
+  "dup": "Nothing else is about files written as you read them. Near it: the log tape prop, which is a stored record.",
+  "refs": [],
+  "took": "A thing of the place that wakes only when watched. Drawn from memory of lecterns and books.",
+  "layers": [
+   {
+    "layer": "kernel-vfs",
+    "form": "The empty book",
+    "differs": "A visitor peers in, the covers swing open and draw its portrait and the time; it steps back and the page wipes, and the next look shows a later time.",
+    "rarity": "common",
+    "sketch": "made-on-look-kernel-vfs"
+   }
+  ]
+ }
+]

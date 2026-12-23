@@ -377,63 +377,58 @@ function spider() {
   } };
 }
 
-// ---- woodlouse: violet armour, stalked eyes, a sleeping house, and a pill
-const V1 = '#8b4fe0', V2 = '#5b2fae', V3 = '#d9b8ff';
+// ---- woodlouse: its back is a flat tile painted like the floor. It backs under a sleeping house, then walks off with house and floor
+const V1 = '#8b4fe0', V2 = '#5b2fae', V3 = '#d9b8ff', ICE = ['#cfeefa', '#7fb4d8'];
 function louse() {
-  const G = new THREE.Group(), W = grp(G), House = grp(G), Z = grp(G); House.userData.detached = true; Z.userData.detached = true;
-  // house: walls, red roof, a lit window and a shut door, on a base board as wide as the stilts
-  bx(House, '#9a7a55', 0.82, 0.07, 0.76, 0, 0.035, 0); bx(House, '#efe2c0', 0.6, 0.38, 0.5, 0, 0.26, 0);
-  const roof = add(House, new THREE.ConeGeometry(0.5, 0.34, 4), '#e0483c', 0, 0.62, 0); roof.rotation.y = Math.PI / 4;
-  bx(House, '#ffd84a', 0.16, 0.14, 0.03, 0.13, 0.29, 0.26); bx(House, '#7a4a30', 0.13, 0.24, 0.03, -0.14, 0.2, 0.26); bx(House, '#ffd84a', 0.03, 0.13, 0.16, 0.31, 0.29, 0); bx(House, '#59606c', 0.1, 0.2, 0.1, -0.2, 0.62, -0.08);
+  const G = new THREE.Group(), W = grp(G), House = grp(G), Z = grp(G), Floor = grp(G); G.rotation.y = 0; House.userData.detached = true; Z.userData.detached = true; Floor.userData.detached = true;
+  // the floor: a checker of ice slabs
+  for (let i = -7; i < 7; i++) for (let k = -3; k < 3; k++) bx(Floor, ICE[(i + k + 40) % 2], 0.25, 0.06, 0.25, i * 0.25 + 0.125, -0.03, k * 0.25 + 0.125);
+  bx(House, '#efe2c0', 0.6, 0.38, 0.5, 0, 0.19, 0);
+  const roof = add(House, new THREE.ConeGeometry(0.5, 0.34, 4), '#e0483c', 0, 0.55, 0); roof.rotation.y = Math.PI / 4;
+  bx(House, '#ffd84a', 0.16, 0.14, 0.03, 0.13, 0.22, 0.26); bx(House, '#7a4a30', 0.13, 0.24, 0.03, -0.14, 0.13, 0.26); bx(House, '#ffd84a', 0.03, 0.13, 0.16, 0.31, 0.22, 0); bx(House, '#59606c', 0.1, 0.2, 0.1, -0.2, 0.55, -0.08);
   const zz = (p, s) => { const g = grp(p); bx(g, PALE, s, s * 0.22, 0.03, 0, s / 2, 0); bx(g, PALE, s, s * 0.22, 0.03, 0, -s / 2, 0); const d = bx(g, PALE, s * 1.25, s * 0.22, 0.03, 0, 0, 0); d.rotation.z = 0.75; return g; };
-  const zs = [zz(Z, 0.12), zz(Z, 0.16)];
-  // the louse: segments strung along a spine that can curl into a ball
-  const radii = [0.22, 0.3, 0.37, 0.4, 0.38, 0.32, 0.24];
-  const seg = radii.map((r, i) => { const g = grp(W); const dome = add(g, new THREE.SphereGeometry(r, 16, 10, 0, TAU, 0, Math.PI * 0.56), i % 2 ? V1 : V2); dome.scale.set(0.55, 1, 1.08); const rim = add(g, new THREE.TorusGeometry(r * 0.99, 0.028, 6, 24, Math.PI), V3, -0.07, 0, 0); rim.rotation.y = Math.PI / 2; rim.scale.x = 1.08; return g; });
-  for (const k of [-1, 1]) rod(seg[0], V3, [-0.05, 0.04, k * 0.1], [-0.27, -0.02, k * 0.17], 0.045, 0.012); // the two tail prongs
-  const legs = []; for (let i = 0; i < 6; i++) for (const k of [-1, 1]) { const g = grp(W); legs.push({ a: link(g, V3, 0.035), b: link(g, V3, 0.028), i, k }); }
-  const head = grp(W); ball(head, V1, 0.2, 0, 0, 0, 0.95, 0.85, 1.15);
-  const eyes = [], feel = [];
-  for (const k of [-1, 1]) { rod(head, V1, [0.06, 0.08, k * 0.12], [0.2, 0.26, k * 0.2], 0.035); eyes.push(eye(head, [0.22, 0.29, k * 0.21], 0.095, [0.85, 0, k * 0.5])); const f = grp(head, 0.14, 0, k * 0.1); tube(f, V3, [[0, 0, 0], [0.2, 0.12, k * 0.16], [0.32, -0.08, k * 0.26]], 0.025); feel.push(f); }
-  const X0 = -1.0, X1 = -0.68, HX = 1.02, STEP = 0.19;
-  const hoist = [-1, 1].map(() => link(G, V3, 0.035)); // the feelers stretch out to take the house up and set it down
+  const zs = [zz(Z, 0.12), zz(Z, 0.17)];
+  // its back: the same slabs, four by four
+  const back = grp(W);
+  for (let i = 0; i < 4; i++) for (let k = 0; k < 4; k++) bx(back, ICE[(i + k) % 2], 0.25, 0.08, 0.25, -0.375 + i * 0.25, -0.04, -0.375 + k * 0.25);
+  // its own colour shows all round the edge
+  for (const e of [-1, 1]) { bx(back, V2, 1.06, 0.07, 0.05, 0, -0.085, e * 0.5); bx(back, V2, 0.05, 0.07, 1.06, e * 0.5, -0.085, 0); }
+  // under it: ringed violet belly
+  const segs = [...Array(6)].map((_, i) => { const g = grp(W), r = 0.2 + 0.07 * sin(Math.PI * (i + 0.5) / 6); ball(g, i % 2 ? V1 : V2, r, 0, 0, 0, 0.62, 1, 1.75); const rim = add(g, new THREE.TorusGeometry(r, 0.025, 6, 24), V3, -0.075, 0, 0); rim.rotation.y = Math.PI / 2; rim.scale.x = 1.75; return g; });
+  const prongs = grp(W); for (const k of [-1, 1]) rod(prongs, V3, [0, 0, k * 0.12], [-0.24, -0.02, k * 0.22], 0.05, 0.012);
+  const legs = []; for (let i = 0; i < 5; i++) for (const k of [-1, 1]) { const g = grp(W); legs.push({ a: link(g, V1, 0.052), b: link(g, V2, 0.042), knee: ball(g, V1, 0.056, 0, 0, 0), i, k }); }
+  const head = grp(W); ball(head, V1, 0.22, 0, 0, 0, 0.95, 0.85, 1.2);
+  const stalks = [-1, 1].map((k) => { const s = link(head, V1, 0.042), e = eye(head, [0.2, 0.3, k * 0.22], 0.11, [0.75, 0, k * 0.6]); const f = grp(head, 0.16, 0, k * 0.1); tube(f, V3, [[0, 0, 0], [0.22, 0.12, k * 0.18], [0.36, -0.06, k * 0.3]], 0.028); return { s, e, f, k }; });
+  const HX = -0.65, XS = 0.75;
   return { G, tick(u) {
-    // creep up, heave the sleeping house over its head, make off with it; watched: roll into a ball; then put it back
-    const go = S(0.02, 0.16, u), carry = S(0.33, 0.49, u), ret = S(0.79, 0.85, u), away = S(0.955, 0.998, u);
-    const c = env(u, 0.5, 0.6, 0.71, 0.79);
-    const x = X0 + (X1 - X0) * (go - carry + ret - away), d = x - X0;
-    const rock = sin(S(0.6, 0.72, u) * TAU * 2) * env(u, 0.58, 0.61, 0.69, 0.74);
-    const lift = S(0.18, 0.31, u) - S(0.855, 0.95, u), heave = bump(u, 0.17, 0.32) + bump(u, 0.85, 0.955);
-    const LEN = 1.62, R = LEN / TAU, k = c / R, cy = L(0.14, 2 * R + 0.2, c);
-    const at = (q) => (k < 1e-3 ? [q, cy, 0] : [sin(k * q) / k, cy - (1 - cos(k * q)) / k, -k * q]);
-    const moving = max(env(u, 0.02, 0.04, 0.14, 0.16), env(u, 0.33, 0.35, 0.47, 0.49), env(u, 0.79, 0.8, 0.84, 0.85), env(u, 0.955, 0.965, 0.99, 0.998));
-    W.position.set(x + 0.14 * rock, 0, 0);
-    const turn = -0.4 * rock, ct = cos(turn), st = sin(turn), mid = cy - R * c;
-    const spin = (q) => [q[0] * ct - (q[1] - mid) * st, mid + q[0] * st + (q[1] - mid) * ct, q[2] + turn];
-    seg.forEach((g, i) => { const q = spin(at(-0.66 + i * STEP)); g.position.set(q[0], q[1] + 0.022 * moving * sin(d * 22 - i * 0.9) + 0.008 * sin(u * TAU * 6 - i * 0.5) * (1 - c), 0); g.rotation.z = q[2]; g.scale.set(1 + 0.45 * c, 1 + 0.12 * c, 1 + 0.12 * c); });
-    const h = spin(at(0.66)); head.position.set(L(h[0], 0.05, c), L(h[1] + 0.06, mid, c), 0); head.rotation.z = h[2] * (1 - c) + 0.12 * sin(u * TAU * 4) * (1 - c) * (1 - moving) + 0.3 * heave; head.scale.setScalar(1 - 0.55 * c);
-    eyes.forEach((e) => { e.scale.y = blink(u, 7.5, 0.165, 0.52, 0.985); });
-    feel.forEach((f, i) => { f.rotation.z = 0.22 * sin(u * TAU * 9 + i * 2) * (1 - c) + 0.9 * heave; f.rotation.y = 0.2 * sin(u * TAU * 7 + i * 3) * (1 - c); f.scale.setScalar(max(0.01, 1 - c)); });
-    legs.forEach(({ a, b, i, k: side }) => {
-      const sx = -0.56 + i * STEP, q = spin(at(sx)), ang = q[2], inx = -sin(ang), iny = cos(ang);
-      const g = tread(d, 0.2, i * 0.34 + (side > 0 ? 0.5 : 0), 0.55);
-      const hip = [q[0] + 0.02 * inx, q[1] + 0.02 * iny, side * 0.3 * (1 - c)];
-      const foot0 = [sx + g.x, 0.02 + 0.09 * g.y, side * 0.51], foot1 = [q[0] + 0.05 * inx, q[1] + 0.05 * iny, 0], foot = L3(foot0, foot1, c);
-      const knee = L3(hip, foot, 0.5); knee[2] += side * 0.08 * (1 - c); knee[1] += 0.05 * (1 - c);
-      place(a, hip, knee); place(b, knee, foot);
+    // where the middle of the back is: back under the house, hold, stand, walk off to the right, come in from the left, set down, slide out
+    let x = XS;
+    if (u < 0.44) x = L(XS, HX, S(0.04, 0.25, u));
+    else if (u < 0.63) x = L(HX, XS, S(0.44, 0.62, u));
+    else if (u < 0.86) x = L(XS, HX, S(0.66, 0.8, u));
+    else x = L(HX, XS, S(0.87, 0.98, u));
+    const up = S(0.34, 0.42, u) * (1 - S(0.81, 0.86, u)), squat = bump(u, 0.31, 0.35) + bump(u, 0.415, 0.46);
+    const moving = max(win(0.04, 0.25), win(0.44, 0.62), win(0.66, 0.8), win(0.87, 0.98)); function win(a, b) { return S(a, a + 0.02, u) * (1 - S(b - 0.02, b, u)); }
+    const top = 0.17 + 0.72 * up - 0.05 * squat + 0.02 * moving * up * sin(x * 24);
+    W.position.set(x, 0, 0); back.position.y = top; back.rotation.z = 0.03 * up * moving * sin(x * 12);
+    const th = L(0.34, 1, up), by = top - 0.08 - 0.2 * th;
+    segs.forEach((g, i) => { g.position.set(-0.42 + i * 0.165, max(0.07, by) + 0.012 * sin(u * TAU * 6 - i), 0); g.scale.set(1, th, 1); });
+    prongs.position.set(-0.5, max(0.07, by), 0);
+    legs.forEach(({ a, b, knee, i, k }) => {
+      const sx = -0.4 + i * 0.2, g = tread(x, 0.3, i * 0.34 + (k > 0 ? 0.5 : 0), 0.55);
+      const hip = [sx, max(0.07, by), k * 0.3], foot = [sx + g.x * moving, 0.035 + 0.1 * g.y * moving, k * L(0.66, 0.58, up)];
+      const kn = [(hip[0] + foot[0]) / 2, L(0.11, hip[1] * 0.75 + 0.06, up), k * L(0.58, 0.68, up)];
+      place(a, hip, kn); place(b, kn, foot); knee.position.set(...kn);
     });
-    // the house: on the ground, up and over, or riding behind the eyes
-    const seat = [x + 0.14 * rock - 0.14 * (1 - c), L(0.56, 2 * R + 0.66, c)];
-    const p = bez([[HX, 0, 0], [HX + 0.1, 1.55, 0], [seat[0] + 0.25, 1.75, 0], [seat[0], seat[1], 0]], lift);
-    House.position.set(p[0], p[1] + 0.01 * sin(u * TAU * 5) * lift, 0);
-    House.rotation.z = 0.22 * sin(Math.PI * lift) + 0.035 * sin(d * 14) * lift * moving + 0.07 * rock;
-    const grab = env(u, 0.14, 0.18, 0.265, 0.3) + env(u, 0.825, 0.86, 0.95, 0.975);
-    hoist.forEach((q, i) => {
-      const side = i ? 1 : -1, from = [W.position.x + head.position.x + 0.14, head.position.y, side * 0.1];
-      const rest = [from[0] + 0.3, from[1] - 0.06, side * 0.3], hold = [House.position.x - 0.12, House.position.y + 0.02, side * 0.3];
-      q.visible = grab > 0.01; place(q, from, L3(rest, hold, min(1, grab)));
-    });
-    zs.forEach((z, i) => { const f = (u * 4 + i * 0.5) % 1; z.position.set(House.position.x + 0.3 + 0.22 * f + 0.08 * i, House.position.y + 0.66 + 0.4 * f, 0.1); z.scale.setScalar(max(0.001, S(0, 0.2, f) * (1 - S(0.75, 1, f)))); });
+    // the head stays out in front, clear of the house
+    const peek = win(0.25, 0.34) ;
+    head.position.set(0.68, max(0.17, top - 0.12), 0); head.rotation.y = -1.0 * peek + 0.25 * sin(u * TAU * 3) * (1 - moving) * (1 - peek); head.rotation.z = 0.06 * sin(u * TAU * 4) + 0.25 * bump(u, 0.43, 0.5);
+    stalks.forEach(({ s, e, f, k }, i) => { const tall = 0.34 + 0.22 * (1 - up) + 0.06 * sin(u * TAU * 5 + i * 2) * peek; e.position.set(0.18, tall, k * 0.23); place(s, [0.03, 0.06, k * 0.1], [0.16, tall - 0.04, k * 0.22]);
+      e.scale.y = blink(u, 8, 0.02, 0.29, 0.86); f.rotation.z = 0.2 * sin(u * TAU * 9 + i * 2); });
+    // the house does not move while the tile slides in under it, only rises by the thickness of the tile
+    const riding = u >= 0.25 && u < 0.87, on = u < 0.44 ? S(HX + 0.95, HX + 0.7, x) : u < 0.86 ? 1 : 1 - S(HX + 0.7, HX + 0.95, x);
+    House.position.set(u >= 0.44 && u < 0.86 ? x : HX, top * on, 0); House.rotation.z = 0.04 * up * moving * sin(x * 12);
+    zs.forEach((z, i) => { const f = (u * 5 + i * 0.5) % 1; z.position.set(House.position.x + 0.32 + 0.24 * f + 0.08 * i, House.position.y + 0.6 + 0.4 * f, 0.1); z.scale.setScalar(max(0.001, S(0, 0.2, f) * (1 - S(0.75, 1, f)))); });
   } };
 }
 
@@ -583,65 +578,79 @@ function chick() {
   return { g, B, H, eyes };
 }
 function penguin() {
-  const Root = new THREE.Group(), G = grp(Root), P = [penguinBody(), penguinBody()]; G.rotation.y = 0.55; // square on to the eye: x is screen right
+  const Root = new THREE.Group(), G = grp(Root), P = [penguinBody(), penguinBody()]; G.rotation.y = 0.55;
   const Y = 0.42, set = grp(G); set.userData.detached = true;
-  // two floes, dark water between, and one narrow bridge of ice: room for one at a time
   bx(set, '#1c4a86', 1.7, 0.1, 1.5, 0, 0.05, 0.15);
   for (const s of [-1, 1]) { bx(set, '#8fd0ec', 1.75, Y - 0.08, 2.3, s * 1.66, (Y - 0.08) / 2, -0.05); bx(set, '#e8fbff', 1.75, 0.08, 2.3, s * 1.66, Y - 0.04, -0.05); }
   bx(set, '#c4ecfb', 1.66, 0.11, 0.55, 0, Y - 0.055, 0);
   // a tall berg at each side to come out from behind; the chick has the right one to itself
   const BH = 2.02;
-  for (const s of [-1, 1]) { bx(set, '#a6dcf2', 1.06, BH, 0.36, s * 2.03, Y + BH / 2, 0.82); bx(set, '#e8fbff', 1.1, 0.1, 0.42, s * 2.03, Y + BH, 0.82); for (const [x, y, z] of [[-0.2, 1.4, 1.01], [0.18, 0.75, 1.01]]) bx(set, '#d5f3fd', 0.07, 0.5, 0.02, s * 2.03 + x, Y + y, z); }
-  for (const [x, h] of [[-2.25, 0.42], [-1.88, 0.25]]) add(set, new THREE.ConeGeometry(0.24, h, 4), '#e8fbff', x, Y + BH + h / 2, 0.82);
-  P.forEach((p) => G.add(p.g));
-  const C = chick(); G.add(C.g); const TOP = Y + BH + 0.05; C.g.position.set(1.95, TOP, 0.8);
-  const arm = link(G, '#8d93a8', 0.075), mitt = ball(G, '#8d93a8', 0.1, 0, 0, 0), sign = grp(G), stick = link(sign, '#c98a45', 0.04);
-  const disc = add(sign, new THREE.CylinderGeometry(0.34, 0.34, 0.07, 8), '#e8332f'); disc.rotation.set(Math.PI / 2, Math.PI / 8, 0); bx(sign, '#ffffff', 0.42, 0.11, 0.1, 0, 0, 0);
-  const LEN = 1.5; place(stick, [0.2, 0, 0], [LEN, 0, 0]); const face = grp(sign); face.add(disc, ...sign.children.filter((o) => o !== stick && o !== disc && o !== face)); // the stick runs from the sign to the chick's mitten
-  const NEAR = 1.16, FAR = 2.03;
-  const A = [[0.0, 0.13, [-NEAR, 0], 4], [0.68, 0.93, [FAR, 0], 9]];
-  const Bq = [[0.0, 0.13, [NEAR, 0], 4], [0.69, 0.79, [FAR, -0.85], 4]];
+  for (const s of [-1, 1]) { bx(set, '#a6dcf2', 1.06, BH, 0.36, s * 2.03, Y + BH / 2, 0.82); bx(set, '#e8fbff', 1.1, 0.1, 0.42, s * 2.03, Y + BH, 0.82); }
+  // each bird: the head comes off its shoulders on one long hinged arm-neck that ends in a hook
+  const K = '#232a40', J = '#ffc23d', O = '#ff8a3d', N = 6;
+  const arms = P.map((p, i) => {
+    G.add(p.g); p.B.remove(p.H); G.add(p.H);
+    const rods = [...Array(N - 1)].map(() => link(G, K, 0.095)), joints = [...Array(N - 1)].map((_, j) => ball(G, j ? J : K, j ? 0.125 : 0.15, 0, 0, 0));
+    const hook = add(p.H, new THREE.TorusGeometry(0.19, 0.06, 10, 22, Math.PI * 1.55), O, 0.55, 0, 0);
+    return { rods, joints, hook };
+  });
+  const C = chick(); G.add(C.g); const TOP = Y + 0.02; C.g.position.set(1.95, TOP + BH + 0.03, 0.8);
+  // its reach: one long thin arm of its own, with a mitten
+  const reachA = link(G, '#8d93a8', 0.06), reachB = link(G, '#8d93a8', 0.06), mitt = ball(G, '#8d93a8', 0.11, 0, 0, 0), elbow = ball(G, '#8d93a8', 0.075, 0, 0, 0);
+  // the closed ring, as joints measured from the middle of the bridge: the left bird's goes over the top, the right one's under
+  const CY = Y + 1.3;
+  const RING = [[[-0.85, 0.02], [-0.6, 0.55], [-0.15, 0.8], [0.35, 0.74], [0.72, 0.42], [0.72, 0.02]], [[0.85, -0.02], [0.6, -0.5], [0.15, -0.68], [-0.35, -0.64], [-0.7, -0.38], [-0.7, 0.02]]];
+  const A = [[0.0, 0.13, [-1.05, 0], 3], [0.74, 0.79, [-1.2, -0.85], 2], [0.79, 0.93, [-2.03, -0.85], 3]];
+  const Bq = [[0.0, 0.13, [1.05, 0], 3], [0.79, 0.93, [-2.03, 0], 9]];
   return { G: Root, tick(u) {
-    const paths = [route(u, [-FAR, 0], A), route(u, [FAR, 0], Bq)];
+    const paths = [route(u, [-2.03, 0], A), route(u, [2.03, 0], Bq)];
+    const reach = S(0.13, 0.27, u), pull = win(0.3, 0.6), tug = sin(u * TAU * 22) * pull;
+    function win(a, b) { return S(a, a + 0.04, u) * (1 - S(b - 0.04, b, u)); }
+    const grab = S(0.53, 0.62, u) * (1 - S(0.76, 0.83, u)), lift = S(0.63, 0.69, u) * (1 - S(0.76, 0.83, u)), drop = S(0.66, 0.73, u);
     P.forEach((p, i) => {
-      const { body, feet, lift } = paths[i];
-      // the right one turns its back and goes; both turn inward again out of sight
-      const yaw = i ? Math.PI * (1 - S(0.65, 0.7, u) + S(0.94, 0.99, u)) : Math.PI * (S(0.935, 0.965, u) - S(0.965, 0.995, u));
-      const c = cos(yaw), sn = sin(yaw), turning = i ? bump(u, 0.65, 0.7) : 0;
+      const { body, feet, lift: lf } = paths[i];
+      // the left one is sent back; it turns about. Both face inward again where they are hidden
+      const yaw = i ? Math.PI * (1 - S(0.94, 0.99, u)) : Math.PI * S(0.735, 0.775, u);
+      const c = cos(yaw), sn = sin(yaw), rock = lf[0] - lf[1], lean = (0.22 + 0.05 * tug) * S(0.28, 0.32, u) * (1 - S(0.64, 0.68, u));
       p.g.position.set(body[0], Y, body[1]); p.g.rotation.y = yaw;
-      const rock = lift[0] - lift[1], br = sin(u * TAU * 7);
-      // "after you": three deep bows, both at the very same moment, a flipper sweeping toward the bridge
-      const bow = [0.15, 0.275, 0.4].reduce((a, t) => a + S(t, t + 0.045, u) * (1 - S(t + 0.075, t + 0.115, u)), 0);
-      const flinch = i ? bump(u, 0.6, 0.67) : 0, joy = i ? 0 : bump(u, 0.67, 0.72);
-      p.B.rotation.set(0.12 * rock, 0, -0.6 * bow + 0.3 * flinch - 0.1 * (lift[0] + lift[1]));
-      p.B.position.set(-0.04 * bow, 0.012 * br + 0.04 * (lift[0] + lift[1]) + 0.2 * joy + 0.08 * flinch, 0);
-      p.H.rotation.set(0, 0, -0.3 * bow + 0.25 * flinch + 0.2 * joy);
-      p.eyes.forEach((e) => { e.scale.y = blink(u, 10, 0.135, 0.265, 0.39, 0.53) * (1 + 0.3 * flinch); });
-      p.wings.forEach(({ w: q, k }) => {
-        const near = k === (i ? -1 : 1);
-        q.rotation.set(-k * (0.14 + (near ? 0.25 : 0.1) * bow + 0.8 * flinch + 0.9 * joy + 0.12 * (lift[0] + lift[1]) + 0.03 * br), 0, (near ? 1.9 : 0.5) * bow + 0.12 * rock);
-      });
-      p.feet.forEach((f, j) => {
-        const k = f.k, wx = feet[j][0] - body[0], wz = feet[j][1] - body[1];
-        const fx = wx * c - wz * sn, fz = wx * sn + wz * c + k * 0.17, up = 0.13 * lift[j] + 0.08 * turning * (j ? 1 : 0.4);
-        f.f.position.set(fx, up, fz); place(f.leg, [-0.03, 0.34, k * 0.17], [fx + 0.05, 0.07 + up, fz]);
-      });
+      const br = sin(u * TAU * 7);
+      p.B.rotation.set(0.1 * rock, 0, lean); p.B.position.set(0, 0.012 * br + 0.04 * (lf[0] + lf[1]) + (i ? 0.14 * bump(u, 0.69, 0.75) : 0), 0);
+      p.wings.forEach(({ w: q, k }) => q.rotation.set(-k * (0.16 + 0.5 * pull + 0.15 * tug * k + 0.12 * (lf[0] + lf[1]) + 0.03 * br), 0, 0.12 * rock));
+      p.feet.forEach((f, j) => { const k = f.k, wx = feet[j][0] - body[0], wz = feet[j][1] - body[1], fx = wx * c - wz * sn, fz = wx * sn + wz * c + k * 0.17, up = 0.13 * lf[j];
+        f.f.position.set(fx, up, fz); place(f.leg, [-0.03, 0.34, k * 0.17], [fx + 0.05, 0.07 + up, fz]); });
+      // the arm-neck: folded it is an upright neck; reaching it goes out along its half of the ring
+      const s = i ? -1 : 1, bob = [0, 0.012 * br, 0];
+      const folded = [[0, 1.05], [-0.14, 1.27], [0.02, 1.43], [-0.12, 1.58], [0.0, 1.72], [0.1, 1.86]].map(([dx, dy]) => [body[0] + (c * dx), Y + dy + 0.012 * br + 0.04 * (lf[0] + lf[1]), body[1] - sn * dx]);
+      const kk = reach * (1 - (i ? S(0.69, 0.76, u) : S(0.68, 0.75, u)));
+      const limp = drop * (1 - S(0.72, 0.8, u));
+      const pts = folded.map((f, j) => { const [rx, ry] = RING[i][j], w = j / (N - 1); const t = [rx + 0.04 * tug * (j > 0 && j < 5 ? 1 : 0) * s - 0.0, CY + ry - (i ? 0.0 : 0), (i ? 0.14 : -0.14) * (j ? 1 : 0.3)];
+        const q = L3(f, t, j ? S(0, 1, kk) : 0); q[1] += 0.35 * sin(Math.PI * kk) * w * (i ? -0.3 : 1);
+        if (j === 0) return q; q[1] -= (i ? 0.15 : 0.45) * limp * w * (1 - w) * 4; return q; });
+      // the chick takes the left one's head and lifts it out of the ring
+      if (!i && lift > 0) for (let j = 2; j < N; j++) { const w = (j - 1) / (N - 2); pts[j][1] += 0.62 * lift * w * (1 - 0.4 * S(0.7, 0.76, u)); pts[j][0] += 0.12 * lift * w; }
+      arms[i].rods.forEach((r, j) => place(r, pts[j], pts[j + 1])); arms[i].joints.forEach((o, j) => o.position.set(...pts[j]));
+      const end = pts[N - 1], prev = pts[N - 2];
+      p.H.position.set(...end);
+      // folded it looks ahead; hooked its beak points down the last link, so the hook closes round the other's arm
+      const fwd = yaw, aim = i ? Math.PI / 2 : -Math.PI / 2, on = S(0.6, 1, kk) * (1 - (i ? 0 : lift));
+      p.H.rotation.set(0, on > 0.5 ? 0 : fwd, on > 0.5 ? aim * S(0.5, 1, on) : 0.15 * sin(u * TAU * 4));
+      arms[i].hook.position.set(L(0.3, 0.42, kk), 0, 0); arms[i].hook.scale.setScalar(L(0.55, 1, kk)); arms[i].hook.rotation.z = -Math.PI * 0.78;
+      p.eyes.forEach((e) => { e.scale.y = blink(u, 10, 0.1, 0.29, 0.5, 0.9) * (1 + 0.35 * pull + 0.3 * bump(u, 0.69, 0.76)); });
     });
-    // the chick on its berg watches one bow, then the other; then up comes the sign, into the right one's face
-    const stop = S(0.53, 0.61, u) * (1 - S(0.68, 0.75, u)), hop = bump(u, 0.52, 0.57);
-    C.g.position.y = TOP + 0.18 * hop; C.B.scale.set(1, 1 + 0.02 * sin(u * TAU * 9) - 0.1 * bump(u, 0.5, 0.53), 1); C.B.rotation.z = 0.2 * stop;
-    C.H.rotation.set(0.16, -0.45 - 0.45 * sin(u * TAU * 8) * env(u, 0.12, 0.16, 0.47, 0.5) - 0.25 * stop, 0.12 * stop);
-    C.eyes.forEach((e) => { e.scale.y = blink(u, 10, 0.08, 0.5, 0.95); });
-    // it swings the sign round its mitten, from hanging out of sight behind the berg up into the face
-    const hand = [1.9, C.g.position.y + 0.3, 0.5], swing = L(-Math.PI / 2, -2.62, stop) + 0.08 * sin(u * TAU * 22) * env(u, 0.61, 0.62, 0.65, 0.67);
-    sign.position.set(hand[0] + LEN * cos(swing), hand[1] + LEN * sin(swing), hand[2]); sign.rotation.set(0, 0, swing + Math.PI); face.rotation.z = -sign.rotation.z; // the bar stays level
-    place(arm, [1.9, C.g.position.y + 0.4, 0.72], hand); mitt.position.set(...hand);
+    // the chick on its berg watches them pull, then reaches down, takes hold and hauls one head up
+    const hop = bump(u, 0.5, 0.55) + bump(u, 0.73, 0.78);
+    C.g.position.y = TOP + BH + 0.03 + 0.12 * hop; C.B.scale.set(1, 1 + 0.02 * sin(u * TAU * 9) - 0.1 * bump(u, 0.47, 0.5), 1);
+    C.H.rotation.set(0.25, -0.5 - 0.4 * sin(u * TAU * 7) * win(0.3, 0.5), 0);
+    C.eyes.forEach((e) => { e.scale.y = blink(u, 10, 0.08, 0.4, 0.95); });
+    const from = [1.83, C.g.position.y + 0.32, 0.7], head = P[0].H.position, hold = [head.x + 0.14, head.y + 0.2, head.z];
+    const hand = L3([1.72, C.g.position.y + 0.24, 0.72], hold, grab), mid = L3(from, hand, 0.5); mid[1] += 0.3;
+    place(reachA, from, mid); place(reachB, mid, hand); elbow.position.set(...mid); mitt.position.set(...hand);
   } };
 }
 
 sketch('horse-vmm', horse, 1.7, 0.95, 0, 6);
 sketch('trapdoor-spider-ring-1', spider, 1.45, 0.95, 0, 7);
-sketch('woodlouse-ring-1', louse, 1.6, 0.8, 0, 7.5);
+sketch('woodlouse-ring-1', louse, 1.65, 0.82, 0, 8);
 sketch('octopus-drivers', octoDrivers, 1.62, 0.8, 0, 6);
 sketch('octopus-kernel-block', octoBlock, 1.65, 1.02, 0, 7);
 sketch('octopus-ring-3', octoRing3, 1.4, 0.55, 0, 7);

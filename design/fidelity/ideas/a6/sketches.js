@@ -31,45 +31,56 @@ function batWing(p, s) {
     clear(bones); const up = (q) => [q.x + 0.025, q.y, q.z];
     for (const [a, b, r] of [['A', 'E', 0.045], ['E', 'W', 0.038], ['W', 'F1', 0.022], ['W', 'F2', 0.022], ['W', 'F3', 0.022]]) rod(bones, '#d995bd', up(P[a]), up(P[b]), r, r * 0.6);
     ball(bones, '#efe9d6', 0.04, ...up(P.W));
-    const k = min(1, max(0, o)); rod(bones, '#d995bd', up(P.W), [lerp(0.45, P.W.x + 0.1, k), lerp(-0.42, P.W.y, k), lerp(s * 0.14, P.W.z + s * 0.06, k)], 0.03, 0.02); // the thumb that holds the copy
   };
 }
+// ---- bat: hangs by its ears, which are two listening cups clamped on the pipe; its belly is an open card slot, so a newer card
+// pushed in from the top knocks the old one out of the bottom
 function bat() {
-  const G = new THREE.Group(), W = grp(G), a = '#c9864a', b = '#4a2742', p = '#f2a0b0', Y = '#ffd23f', MG = '#ff55ff'; W.rotation.y = 0.45;
-  rod(W, '#3d6f78', [-1.35, 1.62, 0], [1.35, 1.62, 0], 0.1); for (const x of [-0.7, 0.7]) rod(W, '#8fbac0', [x - 0.04, 1.62, 0], [x + 0.04, 1.62, 0], 0.13);
-  for (const x of [-1.38, 1.38]) { bx(W, '#56707c', 0.46, 0.66, 0.54, x, 1.84, 0); bx(W, '#8fbac0', 0.5, 0.07, 0.58, x, 2.19, 0); }
-  // the waste bin the old copy goes into
-  const bin = grp(W, -0.9, 0, 0.46); add(bin, new THREE.CylinderGeometry(0.33, 0.27, 0.56, 20, 1, true), '#8d93a6', 0, 0.28, 0); add(bin, new THREE.TorusGeometry(0.33, 0.04, 8, 24), '#c6cbdb', 0, 0.56, 0).rotation.x = PI / 2; add(bin, new THREE.CircleGeometry(0.27, 20), '#4a4f62', 0, 0.01, 0).rotation.x = -PI / 2;
-  const B = grp(W, 0, 1.52, 0.02);
-  for (const s of [-1, 1]) rod(B, b, [0, 0.03, s * 0.1], [0, -0.24, s * 0.12], 0.045);
-  const chest = ball(B, a, 0.22, 0, -0.42, 0, 0.95, 1.25, 1);
-  const wings = [-1, 1].map((s) => batWing(B, s));
-  const H = grp(B, 0.1, -0.8, 0); ball(H, a, 0.24, 0, 0, 0);
-  ball(H, '#dca878', 0.1, 0.19, 0.07, 0, 1, 0.8, 1.1); ball(H, INK, 0.035, 0.29, 0.07, 0);
-  const eyes = [-1, 1].map((s) => eye(H, 0.18, -0.05, s * 0.12, 0.085));
-  const ears = [-1, 1].map((s) => { const e = grp(H, -0.02, -0.14, s * 0.14); const o = add(e, new THREE.ConeGeometry(0.14, 0.42, 14), a, 0, -0.18, 0); o.rotation.x = PI; o.scale.x = 0.6; const q = add(e, new THREE.ConeGeometry(0.09, 0.32, 12), p, 0.05, -0.16, 0); q.rotation.x = PI; q.scale.x = 0.5; return e; });
-  // the two cards: the same shape and the same marks, only the colour says which version
-  const card = () => { const g = flat(grp(W)), mat = tint(Y); bx(g, '#ffffff', 0.4, 0.4, 0.05, 0, 0, 0); bx(g, Y, 0.33, 0.33, 0.07, 0, 0, 0).material = mat; for (const y of [0.06, -0.06]) bx(g, '#3a2410', 0.2, 0.055, 0.09, 0, y, 0); return { g, mat }; };
+  const G = new THREE.Group(), W = grp(G), a = '#c9864a', b = '#4a2742', p = '#f2a0b0', Y = '#ffd23f', MG = '#ff55ff'; W.rotation.y = 0.3;
+  const PY = 2.14;
+  flat(rod(W, '#3d6f78', [-1.3, PY, -0.02], [1.3, PY, -0.02], 0.09)); for (const x of [-1.3, 1.3]) flat(bx(W, '#56707c', 0.2, 0.4, 0.4, x, PY, -0.02));
+  const bin = flat(grp(W, 0, 0, 0.14)); add(bin, new THREE.CylinderGeometry(0.34, 0.27, 0.48, 20, 1, true), '#8d93a6', 0, 0.24, 0); add(bin, new THREE.TorusGeometry(0.34, 0.04, 8, 24), '#c6cbdb', 0, 0.48, 0).rotation.x = PI / 2; add(bin, new THREE.CircleGeometry(0.27, 20), '#4a4f62', 0, 0.01, 0).rotation.x = -PI / 2;
+  const B = grp(W);
+  // the belly: two grooved sides and four little lips, open at the top and the bottom
+  for (const s of [-1, 1]) { bx(B, a, 0.11, 0.66, 0.16, s * 0.33, 0.98, 0.12); bx(B, '#fff0d8', 0.035, 0.66, 0.18, s * 0.265, 0.98, 0.12); for (const y of [0.69, 1.27]) bx(B, '#fff0d8', 0.07, 0.06, 0.2, s * 0.235, y, 0.12);
+    for (const k of [-1, 0, 1]) rod(B, b, [s * 0.33, 0.66, 0.12], [s * 0.33 + k * 0.07, 0.56, 0.16], 0.028, 0.008); }
+  const H = grp(W, 0, 1.5, -0.24); ball(H, a, 0.28, 0, 0, 0);
+  for (const s of [-1, 1]) rod(B, a, [s * 0.33, 1.27, 0.1], [s * 0.1, 1.48, -0.22], 0.09, 0.11);
+  ball(H, '#dca878', 0.12, 0, -0.07, 0.23, 1.1, 0.8, 0.8); ball(H, INK, 0.045, 0, -0.04, 0.33);
+  const eyes = [-1, 1].map((s) => { const g = eye(H, s * 0.13, 0.08, 0.22, 0.095, '#ffffff'); g.rotation.y = -PI / 2; return g; });
+  const fangs = [-1, 1].map((s) => rod(H, '#ffffff', [s * 0.05, -0.13, 0.27], [s * 0.05, -0.22, 0.27], 0.022, 0.003));
+  // the ears: two long stalks ending in big cups that sit round the pipe
+  const cups = [-1, 1].map((s) => { const g = grp(W, s * 0.62, PY, -0.02); const bell = add(g, new THREE.CylinderGeometry(0.12, 0.26, 0.26, 18, 1, true), a, 0, -0.14, 0); add(g, new THREE.TorusGeometry(0.25, 0.045, 8, 22), p, 0, -0.27, 0).rotation.x = PI / 2; add(g, new THREE.TorusGeometry(0.11, 0.055, 8, 18), b, 0, 0, 0).rotation.y = PI / 2; return { g, s }; });
+  for (const s of [-1, 1]) { tube(W, a, [[s * 0.17, 1.66, -0.24], [s * 0.5, 1.7, -0.16], [s * 0.62, 1.9, -0.04]], 0.075); tube(W, p, [[s * 0.2, 1.68, -0.18], [s * 0.5, 1.72, -0.09], [s * 0.6, 1.88, 0.03]], 0.035); }
+  const wave = [-1, 1].map((s) => [0, 1].map((i) => { const g = flat(grp(W, s * 0.62, PY - 0.14, 0.05)); const q = tube(g, '#9fe8ff', [-0.8, -0.4, 0, 0.4, 0.8].map((t) => [s * (0.36 + 0.16 * i) * cos(t), (0.36 + 0.16 * i) * sin(t), 0]), 0.028); q.material = new THREE.MeshBasicMaterial({ color: '#9fe8ff' }); return g; }));
+  // two wings of the same make as before, behind the card slot
+  const wings = [-1, 1].map((s) => { const g = grp(B, -s * 0.2, 1.3, -0.2); for (const y of [1.18, 0.82]) rod(B, b, [-s * 0.33, y, 0.08], [-s * 0.3, y, -0.17], 0.045); g.rotation.y = -PI / 2; return batWing(g, s); });
+  const card = () => { const g = flat(grp(W)), mat = tint(Y); bx(g, '#ffffff', 0.38, 0.38, 0.05, 0, 0, 0); bx(g, Y, 0.3, 0.3, 0.07, 0, 0, 0).material = mat; for (const y of [0.07, -0.07]) bx(g, '#3a2410', 0.22, 0.06, 0.09, 0, y, 0); return { g, mat }; };
   const mine = card(), news = card();
-  const cross = grp(mine.g, 0, 0, 0.08); for (const s of [-1, 1]) rod(cross, '#e8283c', [-0.19, -0.19 * s, 0], [0.19, 0.19 * s, 0], 0.045);
-  const clip = flat(grp(W)); add(clip, new THREE.TorusGeometry(0.13, 0.035, 8, 20), '#c6cbdb', 0, 1.62, 0).rotation.y = PI / 2; bx(clip, '#c6cbdb', 0.24, 0.05, 0.1, 0, 1.76, 0);
-  const CHEST = [0, 1.08, 0.5];
+  const cross = grp(mine.g, 0, 0, 0.08); for (const s of [-1, 1]) rod(cross, '#e8283c', [-0.19, -0.19 * s, 0], [0.19, 0.19 * s, 0], 0.05);
+  const clip = flat(grp(W)); add(clip, new THREE.TorusGeometry(0.12, 0.035, 8, 20), '#c6cbdb', 0, PY, 0.04).rotation.y = PI / 2; bx(clip, '#c6cbdb', 0.1, 0.12, 0.2, 0, PY - 0.1, 0.22); rod(clip, '#c6cbdb', [0, PY - 0.1, 0.32], [0, PY - 0.22, 0.36], 0.035);
+  const HY = 1.7;
   return { G, tick(u) {
     const half = u < 0.5 ? 0 : 1, h = (u * 2) % 1, old = half ? MG : Y, nw = half ? Y : MG;
     mine.mat.color.set(old); news.mat.color.set(nw);
-    const come = S(0.06, 0.27, h), go = S(0.66, 0.9, h); clip.position.x = lerp(-1.38, 0, come) + 1.38 * go;
-    const fwd = S(0.57, 0.64, h), down = S(0.62, 0.74, h); news.g.position.set(h < 0.57 ? clip.position.x : 0, lerp(1.97, CHEST[1], down), CHEST[2] * fwd); news.g.scale.setScalar(1 + 0.12 * bump(h, 0.3, 0.05) + 0.12 * bump(h, 0.76, 0.04));
-    const kx = S(0.43, 0.58, h), ky = max(0, min(1, (h - 0.43) / 0.24)); mine.g.position.set(lerp(CHEST[0], -0.9, kx), CHEST[1] + 0.3 * sin(PI * min(1, ky * 2)) * (ky < 0.5 ? 1 : 0) - (CHEST[1] - 0.22) * max(0, (ky - 0.35) / 0.65) ** 2, lerp(CHEST[2], 0.46, kx)); mine.g.rotation.z = TAU * S(0.43, 0.66, h) * 0.5;
-    cross.scale.setScalar(max(0.001, S(0.32, 0.38, h) * (1 + 0.3 * bump(h, 0.39, 0.04)))); cross.visible = cross.scale.x > 0.02;
-    const hear = win(h, 0.14, 0.62, 0.07), open = 0.8 * (S(0.39, 0.46, h) * (1 - S(0.72, 0.82, h))) - 0.1 * bump(h, 0.37, 0.035);
-    B.rotation.y = -PI / 2 + 0.05; B.rotation.z = 0.04 * sin(u * TAU * 4) * (1 - hear);
-    chest.scale.set(0.95 + 0.04 * sin(u * TAU * 8), 1.25, 1 + 0.04 * sin(u * TAU * 8));
-    const track = max(-1, min(1, (clip.position.x) / 0.8)) * hear;
-    H.rotation.y = 0.45 * track - 0.35 * win(h, 0.43, 0.56); H.rotation.x = 0.12 * sin(u * TAU * 24) * win(h, 0.33, 0.42, 0.03); H.scale.setScalar(1 + 0.12 * bump(h, 0.22, 0.08));
-    const wide = 0.4 * win(h, 0.16, 0.42), happy = win(h, 0.78, 0.95);
-    eyes.forEach((e) => e.scale.set(1 + wide, (1 + wide) * blink(h, 0.04, 0.68) * (1 - 0.7 * happy), 1 + wide));
-    ears.forEach((e, i) => { const s = i ? 1 : -1; e.rotation.x = -s * (0.75 - 0.5 * hear) + 0.08 * s * sin(u * TAU * 10) * (1 - hear); e.rotation.z = 0.5 * track; e.scale.setScalar(1 + 0.25 * win(h, 0.14, 0.34, 0.05)); });
-    wings.forEach((w) => w(open));
+    const come = S(0.04, 0.26, h), over = S(0.47, 0.54, h), back = S(0.68, 0.94, h); clip.position.x = -1.1 * (1 - come) - 0.62 * come * (1 - over) - 1.1 * back;
+    const fwd = S(0.47, 0.54, h), down = S(0.55, 0.69, h);
+    news.g.position.set(h < 0.55 ? clip.position.x : 0, lerp(HY, 0.98, down), lerp(0.36, 0.13, fwd)); news.g.scale.setScalar(max(0.001, S(0.02, 0.09, h)) * (1 + 0.14 * bump(h, 0.3, 0.05)));
+    const out = max(0, min(1, (h - 0.58) / 0.22)), pushed = max(0, 0.45 - (lerp(HY, 0.98, down) - 0.98)) * (h > 0.5 ? 1 : 0);
+    mine.g.position.set(0, 0.98 - pushed - (0.53 - 0.2) * S(0, 1, out), 0.13); mine.g.rotation.z = 0.5 * sin(PI * out) * (half ? -1 : 1) * 0.6; size(mine.g, 1 - S(0.8, 0.9, h)); if (h <= 0.8) mine.g.position.x = 0;
+    if (h > 0.9) mine.g.scale.setScalar(0.001);
+    cross.scale.setScalar(max(0.001, S(0.34, 0.4, h) * (1 + 0.3 * bump(h, 0.41, 0.04)))); cross.visible = cross.scale.x > 0.02;
+    const hear = win(h, 0.08, 0.6, 0.07);
+    cups.forEach(({ g }, i) => g.scale.setScalar(1 + 0.14 * bump(h, 0.14, 0.04) + 0.14 * bump(h, 0.24, 0.04)));
+    wave.forEach((w) => w.forEach((g, i) => size(g, bump(h, 0.13 + 0.07 * i, 0.06) + bump(h, 0.25 + 0.05 * i, 0.05))));
+    wave.forEach((w, j) => w.forEach((g) => { if (g.scale.x >= 0.01) g.position.x = (j ? 1 : -1) * 0.62; }));
+    const shove = bump(h, 0.6, 0.06);
+    B.position.y = 0.012 * sin(u * TAU * 8) - 0.04 * shove; H.position.y = 1.5 + 0.012 * sin(u * TAU * 8);
+    const track = max(-1, min(1, clip.position.x / 0.8)) * hear;
+    H.rotation.y = 0.5 * track; H.rotation.z = 0.1 * sin(u * TAU * 24) * win(h, 0.34, 0.45, 0.03); H.rotation.x = 0.3 * win(h, 0.55, 0.78);
+    const wide = 0.4 * win(h, 0.16, 0.45), happy = win(h, 0.82, 0.97);
+    eyes.forEach((e) => e.scale.set(1 + wide, (1 + wide) * blink(h, 0.02, 0.72) * (1 - 0.7 * happy), 1 + wide));
+    wings.forEach((w) => w(0.15 + 0.65 * (S(0.4, 0.5, h) * (1 - S(0.68, 0.82, h))) - 0.1 * bump(h, 0.39, 0.035)));
   } };
 }
 
@@ -102,32 +113,42 @@ function eel(G, tone, r) {
   };
   return { head, eyes, update };
 }
-// bus fabric: exact mirror images with a gauge across their noses; a strike from the cloud throws both far down and the gauge rides along unchanged
+// ---- eels: a twisted pair of cords with mirrored plug heads and a band grown between their necks
+function plug(G, tone, s) { // s = 1 the upper, -1 the lower: the lower one is the upper one's mirror image
+  const [c, spot] = EEL[tone], H = grp(G), M = grp(H); M.scale.y = s;
+  bx(M, c, 0.36, 0.3, 0.34, 0.06, 0, 0); ball(M, c, 0.18, -0.1, 0, 0, 1, 0.85, 0.95); bx(M, spot, 0.07, 0.34, 0.38, 0.2, 0, 0);
+  for (const z of [-0.09, 0.09]) { bx(M, '#d8dde8', 0.26, 0.07, 0.07, 0.36, -0.02, z); ball(M, '#d8dde8', 0.045, 0.49, -0.02, z); }
+  const eyes = [-1, 1].map((k) => { const g = grp(M, 0.06, 0.155, k * 0.11); ball(g, '#ffffff', 0.095, 0, 0, 0); const i = ball(g, INK, 0.055, 0.06, 0.01, k * 0.035); return g; });
+  return { H, eyes };
+}
 function eelsLane() {
-  const G = new THREE.Group(), W = grp(G), E = [eel(W, 'dark', 0.13), eel(W, 'pale', 0.13)], HI = 1.3, LO = 0.56, D = 0.38; W.rotation.y = 0.55;
-  const gauge = flat(grp(W, 1.3, 0, 0)), GC = '#7dffb0';
-  rod(gauge, GC, [0, -D + 0.08, 0], [0, D - 0.08, 0], 0.045); for (const s of [-1, 1]) { rod(gauge, GC, [0, s * (D - 0.14), 0], [0, s * D, 0], 0.11, 0.004); rod(gauge, GC, [-0.2, s * (D + 0.02), 0], [0.12, s * (D + 0.02), 0], 0.035); }
-  const tick = flat(grp(W, 1.3, 1.7, 0.1)); rod(tick, GC, [-0.19, 0.02, 0], [-0.05, -0.13, 0], 0.06); rod(tick, GC, [-0.05, -0.13, 0], [0.22, 0.18, 0], 0.06); ball(tick, GC, 0.06, -0.05, -0.13, 0);
-  // the storm cloud that does it, and a sea bed that stays where it is
+  const G = new THREE.Group(), W = grp(G), tones = ['dark', 'pale'], HI = 1.3, LO = 0.58, D = 0.42, GC = '#7dffb0'; W.rotation.y = 0.5;
+  const cords = tones.map(() => grp(W)), heads = tones.map((t, j) => plug(W, t, j ? -1 : 1));
+  const band = grp(W, 0.42, 0, 0), strip = bx(band, GC, 0.2, 2 * D - 0.12, 0.09, 0, 0, 0), mat = new THREE.MeshBasicMaterial({ color: GC }); strip.material = mat;
+  for (let i = -3; i <= 3; i++) bx(band, '#10402c', i % 3 === 0 ? 0.16 : 0.09, 0.028, 0.11, 0, i * 0.09, 0);
+  for (const s of [-1, 1]) add(band, new THREE.TorusGeometry(0.13, 0.05, 8, 18), GC, 0, s * D, 0).rotation.y = PI / 2;
+  const tie = grp(W, -1.3, 0, 0); add(tie, new THREE.CylinderGeometry(0.24, 0.24, 0.22, 16), '#59606c', 0, 0, 0).rotation.z = PI / 2; bx(tie, '#c6cbdb', 0.05, 0.5, 0.5, 0, 0, 0);
   const cloud = flat(grp(W, -0.3, 2.45, 0.1)); for (const [x, y, r] of [[-0.42, -0.03, 0.2], [-0.16, 0.08, 0.27], [0.16, 0.06, 0.25], [0.43, -0.04, 0.19], [0.02, -0.07, 0.24]]) ball(cloud, '#8b90a8', r, x, y, 0, 1, 0.85, 0.8);
-  const bed = flat(grp(W)); bx(bed, '#9a8660', 2.7, 0.1, 0.7, 0, -0.46, 0); for (const [x, r] of [[-1.1, 0.1], [-0.25, 0.07], [0.55, 0.12], [1.05, 0.06]]) ball(bed, '#c9b586', r, x, -0.41, 0.15, 1.3, 0.7, 1); for (const [x, h] of [[-1.25, 0.34], [-0.62, 0.24], [0.2, 0.3], [0.86, 0.22]]) tube(bed, '#4f9a5a', [[x, -0.42, -0.2], [x + 0.07, -0.42 + h * 0.5, -0.2], [x - 0.03, -0.42 + h, -0.2]], 0.035);
-  const bolt = flat(grp(W, -0.25, 2.25, 0.3)), pts = [[0.1, 0], [-0.16, -0.45], [0.12, -0.5], [-0.16, -1.0], [0.12, -1.05], [-0.04, -1.6]];
+  flat(bx(W, '#9a8660', 2.7, 0.1, 0.7, 0, -0.32, 0));
+  const bolt = flat(grp(W, -0.25, 2.25, 0.3)), pts = [[0.1, 0], [-0.16, -0.45], [0.12, -0.5], [-0.16, -1.0], [0.12, -1.05], [-0.04, -1.5]];
   for (let i = 0; i < 5; i++) { const q = rod(bolt, '#ffffff', [...pts[i], 0], [...pts[i + 1], 0], 0.11 - i * 0.014, 0.096 - i * 0.014); q.material = new THREE.MeshBasicMaterial({ color: i % 2 ? '#fff7a0' : '#ffffff' }); }
-  // fall streaks above the upper eel
-  const streaks = [-0.75, -0.3, 0.25, 0.7].map((x, i) => { const g = flat(grp(W, x, 0, 0.1)); const q = rod(g, '#cfe4ff', [0, 0, 0], [0, 0.34 + 0.08 * (i % 2), 0], 0.028, 0.006); q.material = new THREE.MeshBasicMaterial({ color: '#cfe4ff' }); return g; });
-  const bubbles = [...Array(6)].map((_, i) => flat(ball(W, '#6fb8c4', 0.035 + 0.012 * (i % 3), 0, [1.9, -0.2, 2.0, -0.26, 1.85, -0.16][i], -0.45)));
   return { G, tick(u) {
-    const drop = S(0.375, 0.46, u) * (1 - S(0.72, 0.92, u)), zap = win(u, 0.37, 0.54, 0.035), shake = bump(u, 0.46, 0.1);
-    const Y = lerp(HI, LO, drop) - 0.1 * bump(u, 0.47, 0.03) + 0.05 * sin(u * TAU * 34) * shake;
-    const zk = win(u, 0.31, 0.45, 0.035); bolt.scale.set(max(0.001, zk), max(0.001, S(0.31, 0.37, u) * (1 - S(0.42, 0.45, u))), 1); bolt.position.x = zk < 0.01 ? 90 : -0.25;
-    cloud.scale.setScalar(1 + 0.18 * bump(u, 0.34, 0.07));
-    E.forEach((e, j) => { const s = j ? -1 : 1;
-      // the kick is added to both alike, so the gap between them is the same everywhere
-      e.update((t) => [0.82 - 1.9 * t, Y + 0.17 * sin(t * 13) * zap + s * (D + 0.18 * sin(t * 8.5 - u * TAU * 5) * S(0, 0.4, t) * (1 - 0.55 * win(u, 0.44, 0.7, 0.05))), 0], () => [0, s, 0]);
-      const shut = win(u, 0.39, 0.66, 0.035); e.eyes.forEach((q) => q((1 - shut) * blink(u, 0.2, 0.95))); });
-    gauge.position.y = Y; const show = win(u, 0.54, 0.74, 0.05); tick.position.y = Y + D + 0.34; size(tick, show * (1 + 0.35 * bump(u, 0.59, 0.04))); if (show >= 0.01) tick.position.x = 1.3;
-    const fall = win(u, 0.385, 0.5, 0.03); streaks.forEach((q, i) => { q.position.y = Y + D + 0.34 + 0.06 * (i % 2); q.position.x = fall < 0.01 ? 90 : [-0.75, -0.3, 0.25, 0.7][i]; q.scale.set(1, max(0.001, fall), 1); });
-    bubbles.forEach((b, i) => { const x = -1.3 + (((i * 0.44 - u * 2.64 * 2) % 2.64) + 2.64) % 2.64; b.position.x = x; size(b, S(-1.3, -1.05, x) * (1 - S(1.0, 1.25, x))); });
+    const drop = S(0.36, 0.45, u) * (1 - S(0.72, 0.9, u)), zap = win(u, 0.355, 0.56, 0.035), shake = bump(u, 0.45, 0.1);
+    const Y = lerp(HI, LO, drop) - 0.1 * bump(u, 0.46, 0.03) + 0.05 * sin(u * TAU * 34) * shake;
+    const zk = win(u, 0.295, 0.43, 0.035); bolt.scale.set(max(0.001, zk), max(0.001, S(0.295, 0.355, u) * (1 - S(0.4, 0.43, u))), 1); bolt.position.x = zk < 0.01 ? 90 : -0.25;
+    cloud.scale.setScalar(1 + 0.18 * bump(u, 0.33, 0.07));
+    // the kick is added to both alike, so the gap between their necks is the same everywhere
+    const kick = (t) => Y + 0.3 * sin(t * 11 + 0.6) * zap * S(0.05, 0.3, t);
+    cords.forEach((g, j) => { const s = j ? -1 : 1, [c, spot] = EEL[tones[j]]; clear(g);
+      const at = (t) => { const k = S(0.24, 0.45, t), ph = t * 17 - u * TAU * 4, r = 0.21 * (1 - 0.55 * S(0.82, 1, t));
+        return [0.72 - 2.0 * t, kick(t) + s * lerp(D, r * cos(ph), k), s * r * sin(ph) * k]; };
+      const P = [...Array(27)].map((_, i) => at(i / 26)); tube(g, c, P, 0.095).geometry.dispose;
+      const o = g.children[0]; o.geometry.dispose(); o.geometry = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(P.map((q) => new THREE.Vector3(...q))), 90, 0.095, 8);
+      for (const i of [3, 9, 13, 17, 21]) flat(ball(g, spot, 0.055, P[i][0], P[i][1], P[i][2] + 0.075));
+      heads[j].H.position.set(0.8, P[0][1], 0); heads[j].H.rotation.z = 0.25 * sin(u * TAU * 34) * shake * s;
+      const shut = win(u, 0.38, 0.64, 0.035); heads[j].eyes.forEach((e) => e.scale.y = max(0.08, (1 - shut) * blink(u, 0.2, 0.93)) * (1 + 0.3 * win(u, 0.27, 0.37))); });
+    tie.position.y = kick(1);
+    band.position.y = kick(0.15); const show = bump(u, 0.55, 0.07) + bump(u, 0.67, 0.06); band.scale.set(1 + 0.45 * show, 1, 1 + 0.45 * show); mix(mat, GC, '#ffffff', min(1, show));
   } };
 }
 // cmos: in an upright wheel; it winds up and flips, so the one on top wakes and the one below shuts its eyes; then back
@@ -151,68 +172,78 @@ function chead(p, r) {
   return { H, f, eyes };
 }
 function leg(p, s, r, len, col = CL) { const g = grp(p, 0, -r * 0.3, s * r * 0.7); const a = rod(g, col, [0, 0, 0], [0, 0.04, s * len * 0.7], 0.035); const b = rod(g, col, [0, 0.04, s * len * 0.7], [0.03, -len * 0.75, s * len], 0.035, 0.022); return { g, a, b }; }
-// bus fabric: lightning hits its back half, which goes grey and limp; the front half drags it along until it wakes
+// ---- centipede on the bus: a train of contact carts. Lightning kills the rear half; the front unhooks it and goes on at half the width
 function centiLane() {
-  const G = new THREE.Group(), N = 16, segs = [], C = grp(G, 0.12, 0, 0);
-  for (let i = 0; i < N; i++) { const g = grp(C), lit = ball(g, CA, 0.165, 0, 0, 0, 0.66, 1, 1.1); lit.material = tint(i % 2 ? CA : CB); const legs = [-1, 1].map((s) => { const l = { s, ...leg(g, s, 0.16, 0.34) }; l.g.rotation.order = 'YXZ'; return l; }); const mat = tint(CL); legs.forEach((l) => { l.a.material = l.b.material = mat; }); segs.push({ g, lit, legs, mat }); }
-  const head = chead(C, 0.25);
-  flat(bx(G, '#2f5a68', 3.1, 0.08, 1.1, 0, -0.05, 0));
-  const L = 3.2, pebbles = [0, 1, 2, 3].map((i) => ({ i, o: flat(ball(G, '#b9a98c', 0.085, 0, 0.02, i % 2 ? 0.1 : -0.12, 1.3, 0.9, 1.2)) }));
-  const ticks = [...Array(8)].map(() => flat(bx(G, '#1d3b46', 0.07, 0.012, 1.1, 0, -0.008, 0)));
-  // the two furrows its limp half scrapes in the ground
-  const furrow = [-0.3, 0.3].map((z) => flat(bx(G, '#e9d9ae', 1, 0.02, 0.11, 0, -0.004, z)));
-  const bolt = flat(grp(C, -0.72, 1.45, 0.25)), bp = [[0.14, 0], [-0.12, -0.38], [0.12, -0.42], [-0.1, -0.76], [0.1, -0.8], [0, -1.18]];
-  for (let i = 0; i < 5; i++) { const q = rod(bolt, '#ffffff', [...bp[i], 0], [...bp[i + 1], 0], 0.1 - i * 0.012, 0.088 - i * 0.012); q.material = new THREE.MeshBasicMaterial({ color: i % 2 ? '#fff7a0' : '#ffffff' }); }
-  const star = flat(grp(C, -0.72, 0.45, 0.3)); for (let i = 0; i < 8; i++) { const t = i * TAU / 8; const q = rod(star, '#fff7a0', [0.1 * cos(t), 0.1 * sin(t), 0], [0.42 * cos(t), 0.42 * sin(t), 0], 0.06, 0.008); q.material = new THREE.MeshBasicMaterial({ color: '#fff7a0' }); }
-  const dust = [...Array(6)].map(() => flat(ball(G, '#e6dcc4', 0.09, 0, 0, 0))), sweat = [0, 1, 2].map(() => flat(ball(G, '#9fe8ff', 0.08, 0, 0, 0, 0.8, 1.25, 0.8)));
+  const G = new THREE.Group(), N = 8, STEP = 0.34, X0 = 1.1, C = grp(G, 0, 0, 0), gold = '#ffd23f';
+  const carts = [...Array(N)].map((_, i) => { const g = grp(C), mat = tint(i % 2 ? CA : CB), low = tint(CL);
+    bx(g, CA, 0.27, 0.22, 0.42, 0, 0.3, 0).material = mat; bx(g, CL, 0.29, 0.07, 0.44, 0, 0.18, 0).material = low;
+    for (const x of [-0.075, 0, 0.075]) bx(g, gold, 0.04, 0.1, 0.34, x, 0.45, 0);
+    const wheels = [-1, 1].map((s) => { const w = grp(g, 0, 0.11, s * 0.25); add(w, new THREE.CylinderGeometry(0.11, 0.11, 0.08, 16), '#4a1f22', 0, 0, 0).rotation.x = PI / 2; bx(w, CB, 0.15, 0.035, 0.1, 0, 0, 0); return w; });
+    if (i && i !== 4) rod(g, '#c6cbdb', [0.11, 0.24, 0], [0.23, 0.24, 0], 0.045);
+    return { g, mat, low, wheels, i }; });
+  // the one big coupling in the middle: a hook on the fourth cart over a ring on the fifth
+  const ringm = add(carts[4].g, new THREE.TorusGeometry(0.075, 0.03, 8, 16), '#c6cbdb', 0.2, 0.36, 0); ringm.rotation.x = PI / 2; rod(carts[4].g, '#c6cbdb', [0.12, 0.36, 0], [0.14, 0.36, 0], 0.035);
+  const hook = flat(grp(carts[3].g, -0.12, 0.42, 0)); flat(ringm); tube(hook, '#7dffb0', [[0, 0, 0], [-0.07, 0.1, 0], [-0.19, 0.07, 0], [-0.22, -0.08, 0]], 0.042); ball(hook, '#7dffb0', 0.065, 0, 0, 0);
+  // the front cart looks with a lamp on a stalk; no head, no legs
+  const lamp = grp(carts[0].g, 0.05, 0.46, 0); rod(lamp, CL, [0, 0, 0], [0.08, 0.22, 0], 0.04);
+  const eyeg = grp(lamp, 0.1, 0.3, 0); add(eyeg, new THREE.CylinderGeometry(0.15, 0.11, 0.18, 18), CA, 0, 0, 0).rotation.z = -PI / 2; glow(eyeg, '#fff7a0', 0.11, 0.08, 0, 0); ball(eyeg, INK, 0.045, 0.18, 0, 0.02);
+  const feel = [-1, 1].map((s) => { const g = grp(eyeg, -0.03, 0.1, s * 0.07); tube(g, CL, [[0, 0, 0], [0.04, 0.16, s * 0.07], [0.17, 0.22, s * 0.14]], 0.022); ball(g, CB, 0.055, 0.17, 0.22, s * 0.14); return g; });
+  flat(bx(G, '#2f5a68', 3.3, 0.08, 1.0, 0, -0.05, 0));
+  const ticks = [...Array(8)].map(() => flat(bx(G, '#1d3b46', 0.07, 0.012, 1.0, 0, -0.004, 0)));
+  const bolt = flat(grp(G, -0.5, 1.75, 0.2)), bp = [[0.14, 0], [-0.12, -0.34], [0.12, -0.38], [-0.1, -0.68], [0.1, -0.72], [0, -1.15]];
+  for (let i = 0; i < 5; i++) { const q = rod(bolt, '#ffffff', [...bp[i], 0], [...bp[i + 1], 0], 0.11 - i * 0.012, 0.098 - i * 0.012); q.material = new THREE.MeshBasicMaterial({ color: i % 2 ? '#fff7a0' : '#ffffff' }); }
+  const star = flat(grp(G, -0.5, 0.52, 0.3)); for (let i = 0; i < 8; i++) { const t = i * TAU / 8; const q = rod(star, '#fff7a0', [0.1 * cos(t), 0.1 * sin(t), 0], [0.42 * cos(t), 0.42 * sin(t), 0], 0.06, 0.008); q.material = new THREE.MeshBasicMaterial({ color: '#fff7a0' }); }
+  const sweat = [0, 1, 2].map(() => flat(ball(G, '#9fe8ff', 0.07, 0, 0, 0, 0.8, 1.25, 0.8)));
   return { G, tick(u) {
-    const strain = win(u, 0.3, 0.78, 0.06), beat = sin(u * TAU * 13), surge = 0.11 * strain * beat;
-    const d = 6.4 * u - 0.035 * strain * cos(u * TAU * 13);
-    const wrap = (x0) => -1.6 + (((x0 - d) % L) + L) % L;
-    const pb = pebbles.map(({ i, o }) => { const x = wrap(i * L / 4); o.position.x = x; o.scale.set(1.3, 0.9, 1.2).multiplyScalar(max(0.001, S(-1.58, -1.4, x) * (1 - S(1.35, 1.55, x)))); return x; });
-    ticks.forEach((o, i) => { const x = wrap(i * L / 8); o.position.x = x; const k = S(-1.55, -1.4, x) * (1 - S(1.35, 1.5, x)); o.scale.x = max(0.001, k); o.visible = k > 0.1; });
-    let grey = 0;
-    segs.forEach((q, i) => { const dead = i >= 8 ? S(0.22 + (i - 8) * 0.008, 0.27 + (i - 8) * 0.008, u) * (1 - S(0.79 + (i - 8) * 0.012, 0.83 + (i - 8) * 0.012, u)) : 0;
-      const live = i < 8 ? strain : 0, ph = u * TAU * 8 - i * 0.8, x = 0.98 - (i + 1) * 0.14 + surge * (i < 8 ? 1 : 0.55 + 0.45 * S(15, 8, i));
-      const over = dead * pb.reduce((v, p) => v + 0.1 * bump(x + 0.12, p, 0.22), 0);
-      const slope = i < 8 ? S(5, 8, i) : 0, stiff = S(0.22, 0.3, u) * (1 - S(0.8, 0.88, u));
-      q.g.position.set(x, lerp(0.34 - 0.08 * slope * stiff + 0.02 * sin(ph) * (1 - dead), 0.165, dead) + over + 0.16 * bump(u, 0.82 + (i - 8) * 0.012, 0.04) * (i >= 8), 0.04 * sin(u * TAU * 4 - i * 0.45) * (1 - dead));
-      mix(q.lit.material, i % 2 ? CA : CB, i % 2 ? '#6f7488' : '#d6dae6', dead); mix(q.mat, CL, '#868da3', dead); q.legs.forEach((l) => l.g.scale.setScalar(1 - 0.15 * dead));
-      q.legs.forEach((l) => { const sw = ph + (l.s > 0 ? PI : 0);
-        l.g.rotation.y = lerp((0.5 + 0.35 * live) * sin(sw), -l.s * 1.35, dead); l.g.rotation.x = lerp(-l.s * max(0, cos(sw)) * (0.3 + 0.25 * live), -l.s * 0.5, dead); });
-      grey += dead / 8; });
-    // the head leads: low and leaning into it while it hauls
-    head.H.position.set(1.08 + surge * 1.15, 0.42 - 0.1 * strain + 0.015 * sin(u * TAU * 8) + 0.14 * bump(u, 0.9, 0.045), 0); head.H.rotation.z = -0.3 * strain + 0.25 * bump(u, 0.9, 0.06);
-    const look = win(u, 0.23, 0.31, 0.025); head.H.rotation.y = -1.9 * look;
-    head.eyes.forEach((e) => { e.scale.setScalar(1 + 0.35 * look + 0.15 * bump(u, 0.9, 0.06)); e.scale.y *= blink(u, 0.08, 0.95) * (1 - 0.55 * strain); });
-    head.f.forEach((f, i) => { f.rotation.z = 0.2 * sin(u * TAU * 8 + i * 2 - 1) - 0.55 * strain + 0.3 * look; });
-    const zk = win(u, 0.165, 0.27, 0.025); bolt.scale.set(max(0.001, zk), max(0.001, S(0.165, 0.21, u)), 1); bolt.position.x = zk < 0.01 ? 90 : -0.72;
-    size(star, win(u, 0.195, 0.3, 0.025) * (1 + 0.2 * sin(u * TAU * 25))); if (star.scale.x >= 0.01) star.position.x = -0.72;
-    const len = 0.7 * S(0.32, 0.5, u), gone = 1 - S(0.8, 0.86, u), tail = 0.12 + 0.98 - N * 0.14;
-    furrow.forEach((o) => { o.scale.x = max(0.001, len * gone); o.position.x = len * gone < 0.01 ? 90 : tail - len * gone / 2 + 0.1; });
-    dust.forEach((o, i) => { const p = (u * 13 + i / 6) % 1, k = strain * sin(PI * p) * grey; o.position.set(tail - 0.02 - 0.3 * p, 0.05 + 0.16 * p, 0.17 * (i - 2.5)); size(o, k); });
-    sweat.forEach((o, i) => { const p = (u * 9 + i / 3) % 1, k = strain * sin(PI * p); o.position.set(1.0 - 0.4 * p + 0.16 * i, 0.68 + 0.42 * p - 0.3 * p * p, (i - 1) * 0.3); size(o, k); });
+    const strain = win(u, 0.2, 0.47, 0.04), dead = S(0.17, 0.22, u) * (1 - S(0.72, 0.8, u));
+    const free = S(0.45, 0.54, u) * (1 - S(0.86, 0.95, u)), behind = S(0.46, 0.66, u) * (1 - S(0.77, 0.93, u));
+    const roll = 8 * 3.3 / 8 * (u * 1) ;
+    ticks.forEach((o, i) => { const x = -1.65 + (((i * 3.3 / 8 - roll * 2) % 3.3) + 3.3) % 3.3; o.position.x = x; const k = S(-1.65, -1.5, x) * (1 - S(1.5, 1.65, x)); o.scale.x = max(0.001, k); o.visible = k > 0.1; });
+    carts.forEach((q) => { const rear = q.i >= 4; const x = X0 - q.i * STEP + (rear ? -0.5 * behind : 0.22 * free) - (rear ? 0 : 0.06 * strain * (1 + sin(u * TAU * 22))) - (rear ? 0 : 0.04 * bump(u, 0.45, 0.03));
+      q.g.position.set(x, rear ? -0.02 * dead : 0.02 * Math.abs(sin(u * TAU * 16 - q.i * 0.8)) * (1 - strain) + 0.09 * bump(u, 0.53 + q.i * 0.012, 0.035), 0);
+      q.g.rotation.z = rear ? dead * 0.09 * (q.i % 2 ? 1 : -1) : 0.07 * strain;
+      const d = rear ? dead : 0; mix(q.mat, q.i % 2 ? CA : CB, q.i % 2 ? '#6f7488' : '#cdd1dc', d); mix(q.low, CL, '#868da3', d);
+      q.wheels.forEach((w) => w.rotation.z = -(rear ? u * TAU * 8 * (1 - 0.0 * d) + 0.0 : u * TAU * 10)); });
+    hook.rotation.z = -2.0 * (S(0.41, 0.47, u) * (1 - S(0.92, 0.96, u))) + 0.12 * sin(u * TAU * 22) * strain;
+    const look = win(u, 0.23, 0.4, 0.04); lamp.rotation.y = PI * look * 0.93; lamp.rotation.z = 0.25 * strain - 0.3 * bump(u, 0.55, 0.05);
+    eyeg.scale.setScalar(1 + 0.25 * look + 0.2 * bump(u, 0.56, 0.05));
+    feel.forEach((f, i) => { f.rotation.z = 0.18 * sin(u * TAU * 8 + i * 2) + 0.3 * free; });
+    const zk = win(u, 0.11, 0.22, 0.025); bolt.scale.set(max(0.001, zk), max(0.001, S(0.11, 0.16, u)), 1); bolt.position.x = zk < 0.01 ? 90 : -0.5;
+    size(star, win(u, 0.15, 0.26, 0.025) * (1 + 0.2 * sin(u * TAU * 25))); if (star.scale.x >= 0.01) star.position.x = -0.5;
+    sweat.forEach((o, i) => { const p = (u * 9 + i / 3) % 1, k = strain * sin(PI * p); o.position.set(1.15 - 0.45 * p + 0.14 * i, 0.82 + 0.4 * p - 0.3 * p * p, (i - 1) * 0.28); size(o, k); });
   } };
 }
-// extended page tables: coiled up, it counts its twenty four legs one kick at a time; five lamps fill
+// ---- extended page tables: twenty four card-index drawers in five stacks (5, 5, 5, 5, 4); each opens to show where the next one is
 function centiNest() {
-  const G = new THREE.Group(), N = 12, segs = [], R = 0.72;
-  for (let i = 0; i < N; i++) { const t = -i * (TAU * 0.86 / N), g = grp(G, R * cos(t), 0.27, -R * sin(t)); g.rotation.y = t + PI / 2; const body = ball(g, i % 2 ? CA : CB, 0.19, 0, 0, 0, 1.15, 0.95, 1); const legs = [1, -1].map((s) => { const l = { s, ...leg(g, s, 0.19, 0.24), mat: tint(CL) }; l.a.material = l.b.material = l.mat; return l; }); segs.push({ g, body, legs, t }); }
-  const head = chead(G, 0.23), H = head.H, neck = [0.35, 0.65].map((k) => ({ k, o: ball(G, CA, 0.17, 0, 0, 0) }));
-  // one pip per leg, stacked in columns of five (the last has four); a lit dot hops from each counted leg into its place
-  const slot = (c) => [-0.62 + Math.floor(c / 5) * 0.31, 0.84 + (c % 5) * 0.125, -0.2];
-  const pips = [...Array(24)].map((_, c) => { flat(ball(G, '#4a5064', 0.035, ...slot(c))); const o = flat(ball(G, '#7dffb0', 0.058, ...slot(c))); o.material = new THREE.MeshBasicMaterial({ color: '#7dffb0' }); return o; });
-  return { G, tick(u) { const t = max(0, min(24, (u - 0.04) / 0.76 * 24)), keep = 1 - S(0.92, 0.99, u);
-    let c = 0; segs.forEach((q, i) => { let up = 0; q.legs.forEach((l) => { const done = S(c, c + 0.9, t) * keep, now = bump(t, c + 0.5, 1.1) * win(u, 0.04, 0.82, 0.02);
-      mix(l.mat, CL, '#7dffb0', done); l.g.rotation.x = -l.s * 0.35 * now; l.g.scale.setScalar(1 + 0.3 * now); up = max(up, now);
-        const fly = S(c + 0.2, c + 1.9, t), from = [R * cos(q.t) * (1 + l.s * 0.25), 0.22, -R * sin(q.t) * (1 + l.s * 0.25)], to = slot(c), o = pips[c];
-        o.position.set(...from.map((v, k) => lerp(v, to[k], fly))); o.position.y += 0.3 * sin(PI * fly); size(o, S(c, c + 0.4, t) * keep * (1 + 0.5 * bump(t, c + 2.1, 0.7))); c++; });
-      q.g.position.y = 0.27 + 0.09 * up + 0.008 * sin(u * TAU * 8 - i * 0.6); });
-    const a = TAU * 0.86 / N, party = bump(u, 0.87, 0.055), dip = bump(u, 0.815, 0.025);
-    H.position.set(R * cos(a), 0.37 + 0.34 * party - 0.08 * dip, -R * sin(a)); H.rotation.y = -0.6 + 0.5 * sin(u * TAU * 3); H.scale.setScalar(1 + 0.15 * party);
-    neck.forEach(({ k, o }) => o.position.lerpVectors(segs[0].g.position, H.position, k));
-    head.eyes.forEach((e) => e.scale.y = blink(u, 0.2, 0.6) * (1 - 0.7 * party));
-    head.f.forEach((f, i) => { f.rotation.z = 0.3 * sin(u * TAU * 6 + i * 2) + 0.5 * party; });
+  const G = new THREE.Group(), W = grp(G), GR = [5, 5, 5, 5, 4], X = (c) => -0.96 + c * 0.48, Yr = (r) => 0.24 + r * 0.29; W.rotation.y = 0.28;
+  const cells = []; GR.forEach((n, c) => { for (let k = 0; k < n; k++) cells.push({ c, r: c % 2 ? 4 - k : k, k }); });
+  const stacks = GR.map((n, c) => grp(W, X(c), 0, 0));
+  const drawers = cells.map((q, i) => { const st = stacks[q.c], col = q.c % 2 ? CB : CA, y = Yr(q.r);
+    bx(st, CL, 0.4, 0.29, 0.26, 0, y, -0.1);
+    const t = grp(st, 0, y, 0.04); bx(t, col, 0.36, 0.25, 0.1, 0, 0, 0);
+    const bar = bx(t, CL, 0.3, 0.12, 0.3, 0, -0.04, -0.14);
+    const knob = ball(t, '#4a2410', 0.035, 0, 0, 0.06);
+    // the card: a dark window with a lit arrow to the next drawer
+    const card = grp(t, 0, 0, 0.065); bx(card, '#14222e', 0.29, 0.2, 0.02, 0, 0, 0);
+    const nx = cells[i + 1], dir = !nx ? 0 : nx.c !== q.c ? 0 : nx.r > q.r ? PI / 2 : -PI / 2;
+    const arr = grp(card, 0, 0, 0.025); arr.rotation.z = dir;
+    if (nx) for (const [p0, p1] of [[[-0.085, 0], [0.075, 0]], [[0.085, 0], [0.01, 0.07]], [[0.085, 0], [0.01, -0.07]]]) { const s = rod(arr, '#7dffb0', [...p0, 0], [...p1, 0], 0.025); s.material = new THREE.MeshBasicMaterial({ color: '#7dffb0' }); }
+    else glow(arr, '#ffd23f', 0.07, 0, 0, 0);
+    return { t, card, knob, i }; });
+  // the spine that joins one stack to the next: over the top, under the bottom
+  GR.forEach((n, c) => { if (c === 4) return; const y = c % 2 ? Yr(0) - 0.14 : Yr(4) + 0.14, d = c % 2 ? -0.13 : 0.15; tube(W, CL, [[X(c), y, -0.1], [X(c) + 0.06, y + d, -0.1], [X(c) + 0.42, y + d, -0.1], [X(c + 1), y, -0.1]], 0.06); });
+  for (let c = 0; c < 5; c++) ball(stacks[c], '#4a2410', 0.09, 0, 0.06, 0, 1.6, 0.7, 1.4);
+  const prize = grp(W, X(4), Yr(3), 0.3); glow(prize, '#ffd23f', 0.13, 0, 0, 0); for (let i = 0; i < 8; i++) { const a = i * TAU / 8; const s = rod(prize, '#fff7a0', [0.17 * cos(a), 0.17 * sin(a), 0], [0.3 * cos(a), 0.3 * sin(a), 0], 0.035, 0.006); s.material = new THREE.MeshBasicMaterial({ color: '#fff7a0' }); }
+  return { G, tick(u) {
+    const at = (i) => 0.08 + i * 0.027;
+    drawers.forEach((d) => { const shut = S(0.86 + d.i * 0.0035, 0.89 + d.i * 0.0035, u), o = S(at(d.i), at(d.i) + 0.025, u) * (1 - shut);
+      const peek = d.i ? 0 : bump(u, 0.02, 0.02) + bump(u, 0.055, 0.02);
+      const now = bump(u, at(d.i) + 0.022, 0.026);
+      d.t.position.z = 0.04 + 0.13 * o + 0.09 * now + 0.07 * peek; d.t.scale.setScalar(1 + 0.2 * now);
+      d.card.scale.setScalar(max(0.001, S(0.2, 0.9, o))); d.card.visible = o > 0.05; });
+    W.position.y = 0.16 * bump(u, 0.81, 0.05); W.scale.y = 1 - 0.08 * bump(u, 0.765, 0.025) - 0.06 * bump(u, 0.87, 0.025); stacks.forEach((s, c) => { const busy = win(u, at(c * 5) - 0.02, at(min(23, c * 5 + 4)) + 0.04, 0.025), joy = bump(u, 0.79 + c * 0.018, 0.035); s.position.y = 0.012 * sin(u * TAU * 6 - c * 0.9) + 0.03 * busy; s.rotation.z = 0.02 * sin(u * TAU * 5 - c * 1.1) - 0.05 * busy * (c % 2 ? -1 : 1) * sin(u * TAU * 12); });
+    const found = S(at(23), at(23) + 0.05, u) * (1 - S(0.9, 0.95, u));
+    prize.position.set(X(4), Yr(3) + 0.42 * found + 0.03 * sin(u * TAU * 16), 0.34); prize.rotation.z = u * TAU * 3; size(prize, found * (1 + 0.3 * bump(u, 0.77, 0.04))); if (found < 0.01) prize.position.x = 90;
   } };
 }
 // logic gates: it waits at a flag with its front feet in the air while a ball rolls up its back; when the ball lands, stamp, and a big step past the flag
@@ -254,62 +285,65 @@ function milli() {
   } };
 }
 
-// ---- barnacle: the wall gets scrubbed clean; it clamps shut, everything else is wiped off, and it opens again
+// ---- barnacle: a chip soldered through the board, with a round quartz window for an eye; the brush skates off it
 function barnacle() {
-  const G = new THREE.Group(), a = '#e8dcc0', b = '#b7a58a', f = '#ff6f8f';
+  const G = new THREE.Group(), a = '#e8dcc0', b = '#b7a58a', f = '#ff6f8f', Au = '#ffc23d', Ag = '#d5dae8';
   bx(G, '#1d3b2a', 2.7, 2.1, 0.08, 0, 0, -0.1); for (const x of [-1.15, 1.15]) for (const y of [-0.82, 0.82]) ball(G, '#3f7a55', 0.07, x, y, -0.05);
-  const B = grp(G, -0.15, -0.1, -0.04), turn = grp(B); turn.rotation.set(-0.18, 0.22, 0);
-  const cone = add(turn, new THREE.CylinderGeometry(0.34, 0.66, 0.5, 8, 1, true), a, 0, 0, 0.22); cone.rotation.x = PI / 2;
-  for (let i = 0; i < 7; i++) { const t = i * TAU / 7 + 0.2, k = i % 2 ? 1 : 0.7; rod(turn, b, [0.64 * cos(t), 0.64 * sin(t), 0.02], [0.36 * cos(t), 0.36 * sin(t), 0.48], 0.09, 0.045); rod(turn, i % 2 ? a : b, [0.38 * cos(t), 0.38 * sin(t), 0.42], [0.37 * cos(t), 0.37 * sin(t), 0.47 + 0.2 * k], 0.11, 0.004); }
-  // everything else that has grown on the board: weeds, lumps, a starfish, a mussel, a snail
-  const lump = (g) => { for (const [x, y, r, c] of [[0, 0, 0.13, '#a88a3c'], [0.13, 0.05, 0.09, '#c4a54c'], [-0.09, -0.06, 0.08, '#7c6128']]) ball(g, c, r, x, y, 0.04, 1, 1, 0.7); };
-  const weed = (g) => { for (const [x, y] of [[-0.14, 0.2], [0.0, 0.27], [0.15, 0.18]]) tube(g, '#6fbf4a', [[0, -0.1, 0.04], [x * 0.3, 0.04, 0.08], [x, y, 0.06]], 0.038); ball(g, '#4f9a38', 0.08, 0, -0.1, 0.04, 1.3, 0.7, 1); };
-  const star5 = (g) => { for (let k = 0; k < 5; k++) { const t = k * TAU / 5 + PI / 2; rod(g, '#b06ad8', [0, 0, 0.05], [0.22 * cos(t), 0.22 * sin(t), 0.04], 0.07, 0.022); } ball(g, '#d79bf0', 0.06, 0, 0, 0.09); };
-  const mussel = (g) => { const q = ball(g, '#4a5fb8', 0.13, 0, 0, 0.05, 0.7, 1.35, 0.6); q.rotation.z = 0.7; const r = ball(g, '#4a5fb8', 0.1, 0.12, -0.08, 0.05, 0.7, 1.35, 0.6); r.rotation.z = -0.3; };
-  const snail = (g) => { ball(g, '#e07a5f', 0.14, -0.02, 0.03, 0.05, 1, 1, 0.7); ball(g, '#a84a3a', 0.07, -0.02, 0.03, 0.14); ball(g, '#e8c9a0', 0.07, 0.08, -0.09, 0.05, 1.9, 0.8, 1); };
-  const grime = [[0.85, 0.66, weed], [0.2, 0.82, lump], [-0.7, 0.7, star5], [-1.02, 0.14, weed], [0.8, 0.1, mussel], [0.72, -0.56, snail], [-0.02, -0.82, lump], [-0.9, -0.55, mussel], [-0.4, 0.66, lump]].map(([x, y, make], i) => { const g = flat(grp(G, x, y, -0.03)); make(g); return { g, x, y, i }; });
-  add(turn, new THREE.CircleGeometry(0.33, 16), '#23101c', 0, 0, 0.4);
-  const lids = [-1, 1].map((s) => { const h = grp(turn, s * 0.34, 0, 0.47); const sh = new THREE.Shape(); sh.moveTo(0, -0.3); sh.quadraticCurveTo(-s * 0.1, -0.36, -s * 0.345, 0); sh.quadraticCurveTo(-s * 0.1, 0.36, 0, 0.3); sh.lineTo(0, -0.3); add(h, new THREE.ExtrudeGeometry(sh, { depth: 0.05, bevelEnabled: false }), '#8d7a66'); return h; });
-  const E = grp(turn, 0, 0, 0.3); const stalk = rod(E, f, [0, 0, -0.22], [0, 0, 0.2], 0.07); ball(E, '#fff6d8', 0.19, 0, 0, 0.25); const iris = grp(E, 0, 0, 0.25); ball(iris, '#ff9a2e', 0.12, 0, 0, 0.17, 1, 1, 0.5); ball(iris, INK, 0.07, 0, 0, 0.22, 1, 1, 0.5); ball(iris, '#ffffff', 0.028, 0.045, 0.045, 0.27);
-  const arm = grp(turn, 0.1, 0.1, 0.34);
-  const fr = [-1, 0, 1].map((k) => { const g = grp(arm), pts = [[0, 0, 0], [0.05, 0.07 + k * 0.03, 0.46], [0.46, 0.4 + k * 0.2, 0.56], [0.76, 0.3 + k * 0.4, 0.52]]; tube(g, f, pts, 0.035); const c = new THREE.CatmullRomCurve3(pts.map((q) => new THREE.Vector3(...q))); for (let i = 3; i <= 9; i++) { const p = c.getPoint(i / 9.4), t = c.getTangent(i / 9.4); for (const s of [-1, 1]) rod(g, '#ffc4d0', p.toArray(), [p.x - t.y * s * 0.12 + t.x * 0.05, p.y + t.x * s * 0.12 + t.y * 0.05, p.z], 0.02, 0.008); } return { g, k }; });
-  // smug: an upper eyelid that slides half way down
-  const lid = add(E, new THREE.SphereGeometry(0.205, 18, 8, 0, TAU, 0, PI / 2), '#b7a58a', 0, 0, 0.25);
-  // the cleaner: a small robot at the corner, its long arm and a big scrubbing brush, bristles down
-  const bot = flat(grp(G, 1.52, -1.02, 0.25)); bx(bot, '#9aa3b8', 0.34, 0.34, 0.3, 0, 0, 0); ball(bot, '#9aa3b8', 0.17, 0, 0.17, 0, 1, 0.8, 0.85); for (const x of [-0.07, 0.07]) { ball(bot, '#ffffff', 0.055, x, 0.2, 0.15); ball(bot, INK, 0.028, x - 0.012, 0.22, 0.2); }
-  const boom = flat(grp(G)), sleeve = rod(boom, '#7d869e', [0, 0, 0], [0, 1, 0], 0.085), inner = rod(boom, '#c6cbdb', [0, 0, 0], [0, 1, 0], 0.045);
-  const br = flat(grp(G)); bx(br, '#d88a3a', 0.7, 0.2, 0.24, 0, 0, 0); bx(br, '#f0ab58', 0.7, 0.05, 0.25, 0, 0.11, 0); for (let i = 0; i < 9; i++) for (const dz of [-0.07, 0.07]) rod(br, '#f4f7ff', [-0.3 + i * 0.075, -0.09, dz], [-0.33 + i * 0.0825, -0.34, dz * 1.2], 0.032, 0.022); ball(br, '#7d869e', 0.1, 0.12, 0.17, 0);
-  const foam = [...Array(9)].map((_, i) => flat(ball(G, '#dff4ff', 0.06 + 0.022 * (i % 3), 0, 0, 0)));
-  const shine = [[-0.85, 0.55], [0.85, 0.55], [-0.8, -0.6], [0.7, -0.45]].map(([x, y]) => { const g = flat(grp(G, x, y, 0)); for (const [dx, dy] of [[0.17, 0], [-0.17, 0], [0, 0.17], [0, -0.17]]) { const q = rod(g, '#ffffff', [0, 0, 0], [dx, dy, 0], 0.035, 0.002); q.material = new THREE.MeshBasicMaterial({ color: '#ffffff' }); } return g; });
+  const B = grp(G, -0.2, -0.08, 0);
+  bx(B, '#2a2f3f', 1.04, 1.04, 0.1, 0, 0, -0.01);
+  const body = add(B, new THREE.CylinderGeometry(0.56, 0.68, 0.36, 4), a, 0, 0, 0.21); body.rotation.set(PI / 2, PI / 4, 0);
+  for (const s of [-1, 1]) for (const y of [-0.28, 0, 0.28]) { rod(B, Ag, [s * 0.4, y, 0.2], [s * 0.72, y, 0.2], 0.065); ball(B, Ag, 0.066, s * 0.72, y, 0.2); rod(B, Ag, [s * 0.72, y, 0.2], [s * 0.72, y, -0.05], 0.065); ball(B, '#aab2c4', 0.12, s * 0.72, y, -0.05, 1, 1, 0.6); }
+  add(B, new THREE.CircleGeometry(0.29, 24), '#23101c', 0, 0, 0.4);
+  const E = grp(B, 0, 0, 0.3); ball(E, '#fff6d8', 0.2, 0, 0, 0.12); const iris = grp(E, 0, 0, 0.12); ball(iris, '#ff9a2e', 0.12, 0, 0, 0.17, 1, 1, 0.5); ball(iris, INK, 0.07, 0, 0, 0.22, 1, 1, 0.5); ball(iris, '#ffffff', 0.028, 0.045, 0.045, 0.27);
+  const lid = add(E, new THREE.SphereGeometry(0.215, 18, 8, 0, TAU, 0, PI / 2), b, 0, 0, 0.12);
+  add(B, new THREE.TorusGeometry(0.29, 0.055, 10, 32), Au, 0, 0, 0.46);
+  const arm = grp(B, 0.12, 0.2, 0.42);
+  const fr = [-1, 0, 1].map((k) => { const g = grp(arm), pts = [[0, 0, 0], [0.05, 0.16 + k * 0.03, 0.2], [0.3 + k * 0.05, 0.56 + k * 0.1, 0.24], [0.62, 0.55 + k * 0.3, 0.22]]; tube(g, f, pts, 0.035); const c = new THREE.CatmullRomCurve3(pts.map((q) => new THREE.Vector3(...q))); for (let i = 3; i <= 9; i++) { const p = c.getPoint(i / 9.4), t = c.getTangent(i / 9.4); for (const s of [-1, 1]) rod(g, '#ffc4d0', p.toArray(), [p.x - t.y * s * 0.11 + t.x * 0.05, p.y + t.x * s * 0.11 + t.y * 0.05, p.z], 0.02, 0.008); } return { g, k }; });
+  const weed = (g) => { for (const [x, y] of [[-0.14, 0.2], [0.0, 0.27], [0.15, 0.18]]) tube(g, '#6fbf4a', [[0, -0.1, 0.04], [x * 0.3, 0.04, 0.08], [x, y, 0.06]], 0.045); ball(g, '#4f9a38', 0.1, 0, -0.1, 0.04, 1.3, 0.7, 1); };
+  const mussel = (g) => { const q = ball(g, '#4a5fb8', 0.15, 0, 0, 0.05, 0.7, 1.35, 0.6); q.rotation.z = 0.7; const r = ball(g, '#4a5fb8', 0.11, 0.13, -0.09, 0.05, 0.7, 1.35, 0.6); r.rotation.z = -0.3; };
+  const grime = [[-1.0, 0.58, weed, 0.13], [-0.98, -0.55, mussel, 0.22]].map(([x, y, make, t], i) => { const g = flat(grp(G, x, y, -0.02)); make(g); return { g, x, y, i, t }; });
+  // the cleaner: bigger now, with a frown
+  const bot = flat(grp(G, 1.34, -0.95, 0.3)); bx(bot, '#9aa3b8', 0.46, 0.44, 0.34, 0, 0, 0); ball(bot, '#9aa3b8', 0.23, 0, 0.22, 0, 1, 0.8, 0.75);
+  for (const s of [-1, 1]) { ball(bot, '#ffffff', 0.085, s * 0.11, 0.22, 0.17); ball(bot, INK, 0.04, s * 0.11 - 0.02, 0.23, 0.25); }
+  const brows = [-1, 1].map((s) => bx(bot, '#e8332f', 0.18, 0.05, 0.05, s * 0.11, 0.34, 0.24));
+  const boom = flat(grp(G)), sleeve = rod(boom, '#7d869e', [0, 0, 0], [0, 1, 0], 0.095), inner = rod(boom, '#c6cbdb', [0, 0, 0], [0, 1, 0], 0.05);
+  const br = flat(grp(G)); bx(br, '#d88a3a', 0.68, 0.2, 0.24, 0, 0, 0); bx(br, '#f0ab58', 0.68, 0.05, 0.25, 0, 0.11, 0); const bristles = grp(br, 0, -0.09, 0); for (let i = 0; i < 9; i++) for (const dz of [-0.07, 0.07]) rod(bristles, '#f4f7ff', [-0.3 + i * 0.075, 0, dz], [-0.33 + i * 0.0825, -0.24, dz * 1.2], 0.032, 0.022); ball(br, '#7d869e', 0.1, 0.12, 0.17, 0);
+  const lost = [...Array(6)].map((_, i) => { const g = flat(grp(G)); rod(g, '#f4f7ff', [0, 0, 0], [0.05, -0.2, 0], 0.035, 0.02); return g; });
+  const sparks = [...Array(8)].map((_, i) => { const g = flat(grp(G)); const q = rod(g, '#fff27a', [0.07, 0, 0], [0.25, 0, 0], 0.035, 0.008); q.material = new THREE.MeshBasicMaterial({ color: '#fff27a' }); g.rotation.z = i * TAU / 8 + 0.2; return g; });
+  const foam = [...Array(7)].map((_, i) => flat(ball(G, '#dff4ff', 0.055 + 0.02 * (i % 3), 0, 0, 0)));
+  const puffs = [0, 1, 2].map(() => flat(ball(G, '#c6cbdb', 0.11, 0, 0, 0)));
   flat(bx(G, '#4a5064', 2.9, 0.06, 0.5, 0, -1.29, 0.05));
-  const PATH = [[0, 1.3, -0.55], [0.13, 1.3, -0.55], [0.19, 0.95, 0.82], [0.31, -0.95, 0.84], [0.36, -1.02, 0.26], [0.46, 0.9, 0.24], [0.51, 0.95, -0.36], [0.6, -0.95, -0.38], [0.645, -0.15, 0.2], [0.74, -0.15, 0.2], [0.82, 1.3, -0.55], [1, 1.3, -0.55]];
+  const cx = -0.2, cy = -0.08;
+  // rest, the weed, the mussel, then four slams at the chip itself, skating off each time, and give up
+  const PATH = [[0, 0.95, -0.5], [0.07, 0.95, -0.5], [0.13, -0.95, 0.85], [0.17, -1.0, 0.8], [0.22, -0.98, -0.25], [0.26, -0.75, -0.2], [0.31, cx, 0.95], [0.345, cx, 0.42], [0.4, cx - 0.85, 0.75], [0.44, cx, 0.95], [0.475, cx, 0.42], [0.53, cx + 0.85, 0.8], [0.57, cx, 1.0], [0.6, cx, 0.4], [0.7, cx, 0.4], [0.735, 0.95, 0.35], [0.84, 0.95, -0.55], [1, 0.95, -0.5]];
   const at = (u) => { let i = 0; while (i < PATH.length - 2 && u > PATH[i + 1][0]) i++; const [a0, x0, y0] = PATH[i], [a1, x1, y1] = PATH[i + 1], k = S(a0, a1, u); return [lerp(x0, x1, k), lerp(y0, y1, k)]; };
-  // each growth comes off the first time the brush reaches it
-  for (const q of grime) { let t = 0.14; while (t < 0.66 && Math.hypot(at(t)[0] - q.x, at(t)[1] - 0.2 - q.y) > 0.42) t += 0.004; if (t >= 0.66) throw new Error('the brush misses growth ' + q.i); q.t = t; }
   return { G, tick(u) {
-    const scrub = win(u, 0.17, 0.75, 0.03), onIt = win(u, 0.635, 0.755, 0.02);
-    const [px, py] = at(u), x = px + 0.07 * sin(u * TAU * 36) * scrub + 0.26 * sin(u * TAU * 27) * onIt, y = py + 0.04 * sin(u * TAU * 54) * scrub;
-    br.position.set(x, y, 0.95); br.rotation.z = 0.08 * sin(u * TAU * 36) * scrub;
-    const from = new THREE.Vector3(1.52, -0.9, 0.3), to = new THREE.Vector3(x + 0.12, y + 0.17, 0.95), v = to.clone().sub(from), len = v.length(), dir = v.normalize(), q0 = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir);
-    for (const [o, a, b] of [[sleeve, 0, len * 0.55], [inner, len * 0.45, len]]) { o.position.copy(from).addScaledVector(dir, (a + b) / 2); o.quaternion.copy(q0); o.scale.y = max(0.001, b - a); }
-    bot.position.y = -1.02 + 0.03 * sin(u * TAU * 18) * scrub;
-    const gone = 1 - S(0.945, 0.968, u), fresh = S(0.972, 0.996, u);
-    for (const q of grime) { const k = u > 0.97 ? 0 : min(1, max(0, (u - q.t) / 0.1)); const hx = [1.05, 0.62, -0.62, -1.15, 0.86, 0.38, -0.1, -0.86, -0.36][q.i];
-      q.g.position.set(lerp(q.x, hx, k), lerp(q.y, -1.13 + 0.02 * (q.i % 3), k * k) + 0.2 * sin(PI * min(1, k * 2)) * (1 - k), lerp(-0.03, 0.12, k)); q.g.rotation.z = k * (q.i % 2 ? 2.4 : -2.4); q.g.scale.setScalar(max(0.001, u > 0.97 ? fresh : gone)); }
-    foam.forEach((o, i) => { const p = (u * 16 + i / 9) % 1, k = scrub * sin(PI * p); o.position.set(x - 0.34 + 0.085 * i, y - 0.3 + 0.2 * p * (i % 2 ? 1 : -0.4), 1.1); size(o, k); });
-    shine.forEach((g, i) => { const k = win(u, 0.8 + i * 0.015, 0.93, 0.03); g.position.x = k < 0.01 ? 90 : [-0.85, 0.85, -0.8, 0.7][i]; g.scale.setScalar(max(0.001, k * (0.75 + 0.25 * sin(u * TAU * 12 + i * 2)))); });
-    lids.forEach((l, i) => { l.rotation.y = (i ? 1 : -1) * 2.0 * (1 - 0.06 * sin(u * TAU * 3)); });
-    // the eye stays where it is, squeezed shut while the brush is at work, then opens wide and turns smug
-    const squeeze = S(0.16, 0.2, u) * (1 - S(0.79, 0.83, u)), smug = win(u, 0.86, 0.95, 0.03);
-    E.position.z = 0.34; E.scale.set(1 + 0.15 * bump(u, 0.84, 0.035), max(0.12, 1 - 0.88 * squeeze) + 0.2 * bump(u, 0.84, 0.035), 1);
-    lid.rotation.x = lerp(-1.3, 0.45, smug);
-    iris.position.set(0.08 * win(u, 0.06, 0.16) + 0.09 * smug, -0.02 * smug, 0.25);
-    const reach = max(1 - S(0.14, 0.18, u), S(0.84, 0.9, u)); arm.scale.setScalar(max(0.001, reach)); arm.visible = reach > 0.02; arm.rotation.z = 0.35 * sin(u * TAU * 6 + 0.6 * win(u, 0.84, 1)) * reach;
-    fr.forEach(({ g, k }) => { g.rotation.z = 0.2 * k * sin(u * TAU * 10); });
-    const rattle = onIt * sin(u * TAU * 27); turn.position.x = 0.025 * rattle; turn.scale.set(1 + 0.03 * onIt, 1 + 0.03 * onIt, 1 - 0.08 * onIt);
+    const grind = win(u, 0.6, 0.71, 0.015), scrub = max(win(u, 0.1, 0.27, 0.02), win(u, 0.34, 0.39, 0.012), win(u, 0.47, 0.52, 0.012), grind);
+    const [px, py] = at(u), x = px + 0.06 * sin(u * TAU * 40) * scrub + 0.3 * sin(u * TAU * 30) * grind, y = py;
+    const hit = bump(u, 0.35, 0.025) + bump(u, 0.48, 0.025) + bump(u, 0.605, 0.025);
+    br.position.set(x, y, 0.95); br.rotation.z = 0.08 * sin(u * TAU * 40) * scrub - 0.5 * bump(u, 0.385, 0.04) + 0.5 * bump(u, 0.515, 0.04);
+    const worn = S(0.64, 0.72, u) * (1 - S(0.92, 0.97, u));
+    bristles.scale.set(1 - 0.35 * worn, max(0.15, 1 - 0.55 * hit - 0.45 * grind - 0.5 * worn), 1);
+    const from = new THREE.Vector3(1.34, -0.78, 0.35), to = new THREE.Vector3(x + 0.12, y + 0.17, 0.95), v = to.clone().sub(from), len = v.length(), dir = v.normalize(), q0 = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir);
+    for (const [o, s, e] of [[sleeve, 0, len * 0.55], [inner, len * 0.45, len]]) { o.position.copy(from).addScaledVector(dir, (s + e) / 2); o.quaternion.copy(q0); o.scale.y = max(0.001, e - s); }
+    const angry = win(u, 0.28, 0.72, 0.03), sag = win(u, 0.74, 0.95, 0.04);
+    bot.position.set(1.34 + 0.035 * sin(u * TAU * 45) * grind, -0.95 - 0.1 * sag + 0.07 * hit, 0.3); bot.rotation.z = 0.18 * angry - 0.2 * sag;
+    brows.forEach((q, i) => { q.rotation.z = (i ? 1 : -1) * (0.55 * angry - 0.45 * sag); });
+    lost.forEach((g, i) => { const k = max(0, min(1, (u - 0.63 - i * 0.012) / 0.12)); g.position.set(cx - 0.3 + i * 0.13 + (i - 2.5) * 0.22 * k, 0.2 + 0.3 * sin(PI * min(1, k * 2)) - 1.4 * k * k, 1.15); g.rotation.z = k * (i % 2 ? 5 : -5); size(g, win(u, 0.63 + i * 0.012, 0.86, 0.02)); if (g.scale.x < 0.01) g.position.x = 90; });
+    sparks.forEach((g, i) => { const k = hit + grind * (0.6 + 0.4 * sin(u * TAU * 30 + i)); g.position.set(cx + 0.02, 0.22, 1.15); size(g, k * 1.5); if (k < 0.01) g.position.x = 90; });
+    puffs.forEach((o, i) => { const p = (u * 9 + i / 3) % 1, k = sag * sin(PI * p); o.position.set(1.2 - 0.25 * p, -0.5 + 0.6 * p, 0.55 + 0.1 * i); size(o, k); });
+    const gone = 1 - S(0.94, 0.965, u), fresh = S(0.968, 0.995, u);
+    for (const q of grime) { const k = u > 0.968 ? 0 : min(1, max(0, (u - q.t) / 0.1)); q.g.position.set(lerp(q.x, q.i ? -0.62 : -1.15, k), lerp(q.y, -1.13, k * k) + 0.15 * sin(PI * min(1, k * 2)) * (1 - k), lerp(-0.02, 0.12, k)); q.g.rotation.z = k * (q.i ? -2.4 : 2.4); q.g.scale.setScalar(max(0.001, u > 0.968 ? fresh : gone)); }
+    foam.forEach((o, i) => { const p = (u * 16 + i / 7) % 1, k = scrub * sin(PI * p); o.position.set(x - 0.3 + 0.1 * i, y - 0.32 + 0.2 * p * (i % 2 ? 1 : -0.4), 1.15); size(o, k); });
+    // the window shutter comes down while it is attacked, then the eye opens wide and looks down at the cleaner
+    const squeeze = S(0.28, 0.33, u) * (1 - S(0.73, 0.78, u)), smug = win(u, 0.82, 0.94, 0.03);
+    lid.rotation.x = lerp(-1.6, 1.35, squeeze) * (1 - smug) + smug * 0.1;
+    E.scale.setScalar(1 + 0.12 * bump(u, 0.79, 0.035));
+    iris.position.set(0.09 * win(u, 0.14, 0.28) * -1 + 0.08 * smug, -0.06 * smug, 0.12);
+    const reach = max(1 - S(0.27, 0.31, u), S(0.77, 0.83, u)); arm.scale.setScalar(max(0.001, reach)); arm.visible = reach > 0.02; arm.rotation.z = 0.35 * sin(u * TAU * 6 + 0.6 * win(u, 0.82, 1)) * reach - 0.3 * win(u, 0.8, 0.95);
+    fr.forEach(({ g, k }) => { g.rotation.z = 0.18 * k * sin(u * TAU * 10); });
   } };
 }
-
 // ---- frog: the same gold eyes and three back spots in both forms
 function froghead(p, skin, spot, r) {
   const H = grp(p); ball(H, skin, r, 0, 0, 0, 1.05, 0.72, 1.15);
@@ -318,37 +352,46 @@ function froghead(p, skin, spot, r) {
   return { H, eyes };
 }
 const spots = (p, spot, x, y) => { for (const [dx, dz, k] of [[0.08, 0.1, 1], [-0.1, -0.08, 1.2], [-0.24, 0.08, 0.8]]) ball(p, spot, 0.07 * k, x + dx, y - Math.abs(dx) * 0.12, dz, 1, 0.45, 1); };
-// drivers: it lands on a big push button and cannot stop bouncing; only when it sits still does the one lamp light
+// drivers: its back is a push button and its hind legs are one spring. One poke and it bounces and bounces; it counts 1 when still
 function frogBounce() {
-  const G = new THREE.Group(), a = '#2fd6dc', b = '#1a8fa6', c = '#ff55ff', belly = '#d8fbf4';
-  const F = grp(G), B = grp(F, 0, 0.27, 0); const trunk = ball(B, a, 0.3, -0.06, 0.02, 0, 1.25, 0.85, 1.05); ball(B, belly, 0.24, 0.06, -0.06, 0, 1.15, 0.7, 1); spots(B, c, -0.04, 0.27);
-  const hd = froghead(B, a, c, 0.25); hd.H.position.set(0.31, 0.13, 0);
-  const hind = [-1, 1].map((s) => { const hip = grp(B, -0.2, -0.06, s * 0.27); const th = grp(hip); ball(th, b, 0.14, 0.13, 0, 0, 1.6, 0.85, 0.75); const kn = grp(th, 0.3, 0.02, s * 0.04); rod(kn, a, [0, 0, 0], [-0.3, -0.04, s * 0.05], 0.07, 0.05); ball(kn, a, 0.075, 0, 0, 0); const ft = grp(kn, -0.3, -0.04, s * 0.05); ball(ft, a, 0.055, 0, 0, 0); for (const k of [-1, 0, 1]) { rod(ft, a, [0, 0, 0], [0.22, -0.01, k * 0.1 + s * 0.04], 0.035, 0.022); ball(ft, c, 0.042, 0.22, -0.01, k * 0.1 + s * 0.04); } return { th, kn, ft }; });
-  for (const s of [-1, 1]) { rod(B, a, [0.22, -0.02, s * 0.22], [0.36, -0.23, s * 0.32], 0.065, 0.045); for (const k of [-1, 0, 1]) { rod(B, a, [0.36, -0.23, s * 0.32], [0.45, -0.235, s * 0.32 + k * 0.07], 0.025); ball(B, c, 0.038, 0.45, -0.235, s * 0.32 + k * 0.07); } }
-  // the button: a base on the floor and a cap that sinks under the frog
-  add(G, new THREE.CylinderGeometry(0.92, 0.98, 0.14, 28), '#5b5f66', -0.02, -0.27, 0); const cap = add(G, new THREE.CylinderGeometry(0.74, 0.74, 0.4, 28), '#e8503f', -0.02, -0.06, 0);
-  // click marks each side of the cap, a sign under the lamp that takes the count
-  const clicks = [-1, 1].map((s) => { const g = flat(grp(G, -0.02 + s * 0.99 * cos(0.55), 0.06, -s * 0.99 * sin(0.55))); for (const dy of [-0.14, 0.04, 0.22]) { const q = rod(g, '#ffffff', [0, dy, 0], [s * 0.2 * cos(0.55), dy * 1.7, -s * 0.2 * sin(0.55)], 0.03); q.material = new THREE.MeshBasicMaterial({ color: '#ffffff' }); } return g; });
-  const sign = grp(G, 1.18, 0.34, -0.3); sign.rotation.y = 0.55; bx(sign, '#23283c', 0.36, 0.44, 0.08, 0, 0, 0);
-  const one = grp(sign, 0, 0, 0); for (const [p0, p1] of [[[0.02, -0.14, 0], [0.02, 0.15, 0]], [[0.02, 0.15, 0], [-0.08, 0.06, 0]], [[-0.07, -0.14, 0], [0.11, -0.14, 0]]]) { const q = rod(one, '#fff27a', p0, p1, 0.032); q.material = new THREE.MeshBasicMaterial({ color: '#fff27a' }); }
-  rod(G, '#8d929c', [1.18, -0.3, -0.35], [1.18, 0.75, -0.35], 0.05); const bulb = flat(ball(G, '#3a3d44', 0.2, 1.18, 0.9, -0.35)); bulb.material = new THREE.MeshBasicMaterial();
-  const rays = [0, 1, 2, 3, 4, 5].map((i) => { const g = flat(grp(G, 1.18, 0.9, -0.35)); const q = rod(g, '#fff7a0', [0.25 * cos(i * TAU / 6 + 0.5), 0.25 * sin(i * TAU / 6 + 0.5), 0], [0.4 * cos(i * TAU / 6 + 0.5), 0.4 * sin(i * TAU / 6 + 0.5), 0], 0.03); q.material = new THREE.MeshBasicMaterial({ color: '#fff7a0' }); return g; });
-  const HOPS = [[0.09, 0.33, 1.0], [0.37, 0.53, 0.48], [0.57, 0.67, 0.2]];
+  const G = new THREE.Group(), W = grp(G), a = '#2fd6dc', b = '#1a8fa6', c = '#ff55ff', belly = '#d8fbf4', red = '#e8503f', H0 = 0.72;
+  const foot = grp(W, -0.1, 0, 0); ball(foot, a, 0.36, 0, 0.06, 0, 1.3, 0.22, 1.1); for (const k of [-1, 0, 1]) { rod(foot, a, [0.3, 0.05, k * 0.18], [0.68, 0.04, k * 0.3], 0.055, 0.035); ball(foot, c, 0.065, 0.68, 0.045, k * 0.3); }
+  const coil = grp(foot, 0, 0.1, 0); tube(coil, b, [...Array(73)].map((_, i) => { const t = i / 72, an = t * TAU * 4; return [0.3 * cos(an), t, 0.3 * sin(an)]; }), 0.065);
+  const sp = coil.children[0]; sp.geometry.dispose(); sp.geometry = new THREE.TubeGeometry(new THREE.CatmullRomCurve3([...Array(73)].map((_, i) => { const t = i / 72, an = t * TAU * 4; return new THREE.Vector3(0.3 * cos(an), t, 0.3 * sin(an)); })), 180, 0.065, 8);
+  const B = grp(W, -0.1, 0, 0);
+  ball(B, a, 0.42, 0, 0.14, 0, 1.25, 0.7, 1.1); ball(B, belly, 0.3, 0.16, 0.06, 0, 1.15, 0.6, 1);
+  // the back: the cap of a push button
+  add(B, new THREE.CylinderGeometry(0.62, 0.66, 0.1, 28), '#5b5f66', -0.1, 0.34, 0); add(B, new THREE.CylinderGeometry(0.54, 0.57, 0.22, 28), red, -0.1, 0.5, 0); ball(B, red, 0.54, -0.1, 0.61, 0, 1, 0.2, 1);
+  for (const [x, z, k] of [[0.12, 0.2, 1], [-0.22, -0.14, 1.2], [-0.34, 0.24, 0.8]]) ball(B, c, 0.09 * k, x - 0.02, 0.69, z, 1, 0.4, 1);
+  const hd = froghead(B, a, c, 0.3); hd.H.position.set(0.62, 0.14, 0);
+  for (const s of [-1, 1]) { rod(B, a, [0.3, 0.02, s * 0.36], [0.58, -0.17, s * 0.48], 0.075, 0.05); for (const k of [-1, 0, 1]) { rod(B, a, [0.58, -0.17, s * 0.48], [0.69, -0.2, s * 0.48 + k * 0.08], 0.028); ball(B, c, 0.042, 0.69, -0.2, s * 0.48 + k * 0.08); } }
+  // the head lamp: dark until the spring is still
+  const lamp = grp(B, 1.08, 0.66, 0.05); tube(B, b, [[0.72, 0.3, 0], [0.86, 0.62, 0.02], [1.08, 0.62, 0.05]], 0.04); const face = grp(lamp); face.rotation.y = 0.55;
+  const disc = add(face, new THREE.CylinderGeometry(0.23, 0.23, 0.09, 24), '#3a3d44', 0, 0.1, 0); disc.rotation.x = PI / 2; disc.material = new THREE.MeshBasicMaterial({ color: '#3a3d44' });
+  const one = grp(face, 0, 0.1, 0.02); for (const [p0, p1] of [[[0.02, -0.12, 0], [0.02, 0.13, 0]], [[0.02, 0.13, 0], [-0.07, 0.05, 0]], [[-0.07, -0.12, 0], [0.1, -0.12, 0]]]) rod(one, INK, p0, p1, 0.036);
+  const rays = [...Array(7)].map((_, i) => { const t = i * TAU / 7 + 0.3, g = flat(grp(face, 0, 0.1, 0)); const q = rod(g, '#fff7a0', [0.3 * cos(t), 0.3 * sin(t), 0], [0.47 * cos(t), 0.47 * sin(t), 0], 0.035); q.material = new THREE.MeshBasicMaterial({ color: '#fff7a0' }); return g; });
+  // the one finger that presses it
+  const hand = flat(grp(W, -0.22, 3, 0)); rod(hand, PALE, [0, 0.07, 0], [0, 0.42, 0], 0.09); ball(hand, PALE, 0.09, 0, 0.07, 0); ball(hand, PALE, 0.2, 0, 0.55, 0, 1.1, 0.95, 1); for (const z of [-0.12, 0.02, 0.14]) ball(hand, PALE, 0.09, 0.13, 0.5, z); add(hand, new THREE.CylinderGeometry(0.17, 0.19, 0.2, 18), c, 0, 0.77, 0);
+  const marks = [-1, 1].map((s) => { const g = flat(grp(W, -0.2 + s * 0.85, 0.35, 0)); for (const dy of [-0.14, 0.04, 0.22]) { const q = rod(g, '#ffffff', [0, dy, 0], [s * 0.22, dy * 1.7, 0], 0.03); q.material = new THREE.MeshBasicMaterial({ color: '#ffffff' }); } return g; });
   return { G, tick(u) {
-    let y = 0, air = 0, sq = 0; for (const [a0, a1, h] of HOPS) { if (u >= a0 && u < a1) { const k = (u - a0) / (a1 - a0); y = h * 4 * k * (1 - k); air = max(air, min(1, h * 2.2) * sin(PI * k)); } sq = max(sq, (0.25 + h * 0.75) * bump(u, a1 + 0.008, 0.028)); }
-    sq += 0.45 * bump(u, 0.055, 0.04);
-    const on = 1 - min(1, y * 8), press = on * (0.17 + 0.07 * sq), lift = 0.14;
-    cap.position.y = -0.06 - press; F.position.set(-0.12, y + lift - press, 0);
-    clicks.forEach((g) => g.scale.setScalar(max(0.001, bump(u, 0.345, 0.04) + 0.85 * bump(u, 0.545, 0.035) + 0.7 * bump(u, 0.685, 0.03))));
-    F.scale.set(1 + 0.3 * sq, 1 - 0.36 * sq, 1 + 0.22 * sq); B.rotation.z = 0.14 + 0.3 * air * lerp(1, -0.4, S(0.17, 0.29, u));
-    B.position.y = 0.27 + 0.03 * sq;
-    trunk.scale.set(1.25, 0.85 + 0.05 * sin(u * TAU * 6), 1.05);
-    hind.forEach((l) => { l.th.rotation.z = lerp(0.3, -0.75, air); l.kn.rotation.z = lerp(0.72, 1.0, air); l.ft.rotation.z = lerp(-1.16, -0.7, air) - B.rotation.z * (1 - air); });
-    hd.eyes.forEach((e) => e.scale.y = blink(u, 0.04, 0.78));
-    const lit = S(0.77, 0.8, u) * (1 - S(0.94, 0.98, u)); one.position.z = lerp(-0.035, 0.075, lit); one.scale.setScalar(1 + 0.3 * bump(u, 0.82, 0.04)); mix(bulb.material, '#3a3d44', '#fff27a', lit); bulb.scale.setScalar(1 + 0.3 * lit + 0.25 * bump(u, 0.81, 0.04));
+    let h = H0, v = 0;
+    if (u >= 0.14 && u < 0.2) h = lerp(H0, 0.24, S(0.14, 0.2, u));
+    else if (u >= 0.2 && u < 0.74) { const t = (u - 0.2) / 0.54; v = Math.exp(-2.1 * t) * (1 - S(0.75, 1, t)); h = H0 - (H0 - 0.24) * v * cos(t * TAU * 4); }
+    h += 0.018 * sin(u * TAU * 6) * (1 - S(0.08, 0.13, u) + S(0.76, 0.8, u));
+    const hop = max(0, h - H0) * 0.75; foot.position.y = hop; coil.scale.y = h;
+    B.position.set(-0.1, hop + 0.1 + h + 0.02, 0); B.rotation.z = 0.2 * v * sin((u - 0.2) / 0.54 * TAU * 4); B.rotation.x = 0.1 * v * sin((u - 0.2) / 0.54 * TAU * 2);
+    // it presses, then whips off to the left before the spring throws the cap back up
+    const off = S(0.2, 0.245, u), down = B.position.y + 0.72;
+    hand.position.set(-0.22 - 1.1 * off, u < 0.14 ? lerp(1.86, down, S(0.07, 0.14, u)) : u < 0.2 ? down : lerp(1.08, 1.75, off), 0); hand.rotation.z = 0.7 * off;
+    size(hand, S(0.02, 0.07, u) * (1 - S(0.23, 0.29, u))); if (hand.scale.x < 0.01) hand.position.x = 90;
+    marks.forEach((g) => size(g, 1.2 * bump(u, 0.2, 0.035) + 1.1 * bump(u, 0.337, 0.035) + 0.9 * bump(u, 0.472, 0.035) + 0.7 * bump(u, 0.607, 0.035))); marks.forEach((g, i) => { if (g.scale.x >= 0.01) g.position.x = -0.2 + (i ? 0.85 : -0.85); });
+    const lit = S(0.75, 0.78, u) * (1 - S(0.94, 0.98, u)); mix(disc.material, '#3a3d44', '#fff27a', lit); one.scale.setScalar(max(0.001, lit)); one.visible = lit > 0.02; lamp.scale.setScalar(1 + 0.45 * bump(u, 0.79, 0.045) + 0.2 * lit);
     rays.forEach((r) => r.scale.setScalar(max(0.001, lit)));
+    const see = win(u, 0.03, 0.18, 0.03), dizzy = v;
+    hd.H.rotation.z = 0.45 * see; hd.eyes.forEach((e) => { e.scale.setScalar(1 + 0.4 * see + 0.35 * bump(u, 0.22, 0.04)); e.scale.y *= blink(u, 0.7, 0.9) * (1 - 0.5 * win(u, 0.8, 0.95)); });
   } };
 }
+
 // band gap: a weak beam from the lamp does nothing; a strong one throws it clean up to the top ledge; it drops back and gives off light
 function frogGap() {
   const G = new THREE.Group(), W = grp(G), a = '#ff9a3c', b = '#c65a22', c = '#7a2f3f', st = '#4a6c9a'; W.rotation.y = 0.15;
@@ -440,13 +483,13 @@ function anteater() {
   } };
 }
 
-sketch('bat-bus-fabric', bat, 1.4, 1.12, 0, 10);
+sketch('bat-bus-fabric', bat, 1.4, 1.2, 0, 9);
 sketch('eels-bus-fabric', eelsLane, 1.7, 1.08, 0, 8);
 sketch('eels-cmos', eelsRing, 1.25, 0.7, 0, 6);
-sketch('centipede-bus-fabric', centiLane, 1.45, 0.38, 0, 9);
-sketch('centipede-ept', centiNest, 1.22, 0.52, 0, 8);
+sketch('centipede-bus-fabric', centiLane, 1.55, 0.55, 0, 9);
+sketch('centipede-ept', centiNest, 1.15, 0.92, 0, 8);
 sketch('centipede-rtl', milli, 1.45, 0.55, 0, 9);
 sketch('barnacle-firmware', barnacle, 1.55, -0.04, 1, 9);
-sketch('frog-drivers', frogBounce, 1.48, 0.68, 0, 6);
+sketch('frog-drivers', frogBounce, 1.75, 1.48, 0, 6);
 sketch('frog-bandgap', frogGap, 2.15, 1.65, 0, 9);
 sketch('anteater-bus-fabric', anteater, 1.8, 0.55, 0, 10);

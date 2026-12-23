@@ -16,3 +16,10 @@ nothing in the game. `ideas/a0` to `a10` each hold `sketches.js` (the drawings) 
 checks, reference credits); `ideas/lib/shoot.mjs` renders the sprites, `ideas/lib/build.py` checks the set and writes the
 page, `ideas/lib/pagecheck.mjs` tests the page. `BRIEF-IDEAS.md` is the brief they were drawn from. Every sketch was then read blind by agents who had not seen it (`ideas/BRIEF-READERS.md`; `ideas/lib/cards.py` makes the cards) and the misread ones reworked by an agent who had not drawn them (`BRIEF-REWORK.md`), twice; `ideas/misread.json` lists the 24 at least one of two readers still got wrong. Sprites and reference
 pictures are not stored here.
+
+Refreshed 2026-12-22 (critters, evening): the owner found the proposals "too literally animals". `BRIEF-ABSTRACT.md` is the brief for
+this round. `ideas/b0` to `b9` hold 106 new beings that are not animals; 72 of the first round's sketches were redrawn with
+bodies no animal has (`ideas/revise/`), 42 left the page (`ideas/replaced.json`, still in `ideas/a*`), 10 stayed as they were.
+The page now shows 167 creatures in 188 forms, four to seven per layer. New and redrawn sketches were each read by two agents who had not
+seen them; `ideas/rework-b.json` and `rework-c.json` are the notes for those redrawn after that, and `ideas/misread.json` lists
+the 25 whose point was still missed.

@@ -1,0 +1,58 @@
+[
+ {
+  "sketch": "sloth-application",
+  "creature": "Sloth",
+  "layer": "application",
+  "form": "Debounce sloth",
+  "change": "Its belly is a clear sand timer that flips back to full at every click; only when it runs empty does the long arm drop and press. The waiting rule is then inside the body."
+ },
+ {
+  "sketch": "hound-bytecode",
+  "creature": "Hound",
+  "layer": "bytecode",
+  "form": "Proof Hound",
+  "change": "Its long low body becomes a hollow gauge tunnel with notched ribs: blocks go in at the mouth and come out under the tail only if they fit the notches; the spiky one jams, the ribs light red and it coughs it back. The body is the check."
+ },
+ {
+  "sketch": "newt-bytecode",
+  "creature": "Newt",
+  "layer": "bytecode",
+  "form": "Mill Newt",
+  "change": "Legs become two little paddle wheels with spoke toes. It rolls on the boards and the same wheels drive it in the race, matching the mill: one body, any ground. Drop the tail fin."
+ },
+ {
+  "sketch": "chameleon-jit",
+  "creature": "Chameleon",
+  "layer": "jit",
+  "form": "Guessing Chameleon",
+  "change": "Its skin is hinged flat tiles on a bare rod frame: the tiles fold out into a box-shaped mould to match the guess, and on a wrong guess they all fly off and click back into the lizard. No colour change needed."
+ },
+ {
+  "sketch": "pack-rat-runtime",
+  "creature": "Pack rat",
+  "layer": "runtime",
+  "form": "Pack Rat",
+  "change": "The tail is a bunch of long strings, one tied to every box it ever picked up, so they all drag behind it. The cleaning hook tugs each box, finds it still tied and leaves it, until the rat cannot move."
+ },
+ {
+  "sketch": "walrus-runtime",
+  "creature": "Walrus",
+  "layer": "runtime",
+  "form": "Compacting Walrus",
+  "change": "Its tusks are one wide pusher bar and its middle is a telescope of three sleeves: it stretches to the far end of the floor and shortens again, sweeping every crate into one tight row."
+ },
+ {
+  "sketch": "fern-runtime",
+  "creature": "Fern",
+  "layer": "runtime",
+  "form": "Lazarus Fern",
+  "change": "No eyes. Its fronds are coiled cords with hooks: near the fire one frond shoots out and hooks a post, and it reels itself back. Being held again is why it survives."
+ },
+ {
+  "sketch": "hound-ring-3",
+  "creature": "Hound",
+  "layer": "ring-3",
+  "form": "Silent Bob's Guard Dog",
+  "change": "Give it a muzzle that is a folding comb of pegs. It lays one peg on each of the visitor's stars and compares only that many; with no stars it lays none, finds nothing wrong and rolls over. The anatomy is the flaw."
+ }
+]

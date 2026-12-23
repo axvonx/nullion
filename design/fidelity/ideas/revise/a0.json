@@ -1,0 +1,44 @@
+[
+ {
+  "sketch": "hermit-window",
+  "creature": "Hermit crab",
+  "layer": "application",
+  "form": "Window crab",
+  "change": "The big claw is the window's resize handle: it drags the corner of the new shell out to fit before backing in. The small claw is a close button that snaps when frightened."
+ },
+ {
+  "sketch": "hermit-container",
+  "creature": "Hermit crab",
+  "layer": "userspace",
+  "form": "Container crab",
+  "change": "When the crab backs in, the container door stays open on a whole tiny copy of the avenue inside, with its own lamp, sky and tower number one. It lives in its own private street, which is what a container gives a program."
+ },
+ {
+  "sketch": "rabbit",
+  "creature": "Fork rabbit",
+  "layer": "userspace",
+  "form": "Fork rabbit",
+  "change": "The rabbit is folded paper with a perforated seam: copies unfold out of its side as a paper chain, still joined at the paws, then each tears free. The fold is how one makes many."
+ },
+ {
+  "sketch": "gecko",
+  "creature": "Hot-plug gecko",
+  "layer": "drivers",
+  "form": "Hot-plug gecko",
+  "change": "Make it a part, not a reptile: its tail is a drive sled with a latch handle that clicks out, and a new sled slides out of a slot in its rump. Feet are suction plugs. If the scene's drive-bay hot-plug stays, replace it with the Turret Hand."
+ },
+ {
+  "sketch": "hermit-guest",
+  "creature": "Hermit crab",
+  "layer": "vmm",
+  "form": "Guest crab",
+  "change": "Same crab. It no longer carries a computer: its back half is a monitor, growing out of it. When the gull swoops it folds its front half backwards into its own screen, where a smaller crab does the same. This also answers the reader who saw a crab sitting in a computer."
+ },
+ {
+  "sketch": "looper-climb",
+  "creature": "Lattice looper",
+  "layer": "litho",
+  "form": "Climbing looper",
+  "change": "No head, no worm: just a hump of the floor’s own atoms that rises, travels as a loop and lies flat again, so the body is visibly passed from atom to atom."
+ }
+]

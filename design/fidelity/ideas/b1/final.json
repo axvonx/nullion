@@ -1,0 +1,198 @@
+[
+ {
+  "id": "peephole-frame",
+  "name": "The two-tile window",
+  "tagline": "Looks at two things, fixes what is silly.",
+  "look": "A brass window walking on two compass legs, with a lashed eyelid that lowers over the glass. It is just wide enough to see two tiles at once.",
+  "why": "Before code runs, a tidying pass looks at a few instructions at a time and throws out pairs that undo each other. An up straight followed by a down gets you nowhere, so both can go.",
+  "source": "checked: https://en.wikipedia.org/wiki/Peephole_optimization",
+  "dup": "Nothing in the game looks at a few instructions at a time. The branch switch and the token guillotine are near in subject, not in idea.",
+  "refs": [],
+  "took": "A shape can be a character by what it does with its own outline, and the part that looks can do all the acting. Drawn without a reference picture.",
+  "layers": [
+   {
+    "layer": "bytecode",
+    "form": "The two-tile window",
+    "differs": "It squints along a row of arrows, stops at an up next to a down, shuts its eyelid on them, and they are gone.",
+    "rarity": "common",
+    "sketch": "peephole-frame-bytecode"
+   }
+  ]
+ },
+ {
+  "id": "comment-mangle",
+  "name": "The note wringer",
+  "tagline": "Squeezes your notes out before anything else sees the page.",
+  "look": "A walking laundry mangle with two fat rollers and a red crank wheel. A long scribbled ribbon goes in at the front.",
+  "why": "The notes people write in code are thrown away before the machine ever sees it. Only the short, plain part goes on.",
+  "source": "checked: https://docs.python.org/3/reference/lexical_analysis.html (comments are ignored by the syntax)",
+  "dup": "Nothing in the game shows notes being thrown away. The token guillotine cuts text into pieces; this drops part of it.",
+  "refs": [
+   {
+    "file": "refs/mangle.jpg",
+    "title": "The_Auxiliary_Territorial_Service_in_Britain_during_the_Second_World_War_TR2599.jpg",
+    "author": "Ministry of Information official photographer",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Auxiliary_Territorial_Service_in_Britain_during_the_Second_World_War_TR2599.jpg"
+   }
+  ],
+  "took": "From the photograph: the big spoked crank wheel on the side and cloth hanging from the rollers. From contraption films: one thing goes in and a visibly different thing comes out.",
+  "layers": [
+   {
+    "layer": "bytecode",
+    "form": "The note wringer",
+    "differs": "It sniffs a scrawled ribbon, winds it through while ink drips into a puddle, gets a short clean strip out the back and shakes itself.",
+    "rarity": "common",
+    "sketch": "comment-mangle-bytecode"
+   }
+  ]
+ },
+ {
+  "id": "sum-nutcracker",
+  "name": "The early adder",
+  "tagline": "Why add it up every time?",
+  "look": "A tall pair of wooden tongs that walks on its two handles, with square cups for feet and a small lamp on the hinge. The lamp leans in to read before it bites.",
+  "why": "A sum whose answer can never change is worked out once, before the program runs. After that only the answer is kept.",
+  "source": "checked: https://en.wikipedia.org/wiki/Constant_folding",
+  "dup": "The constant cubbies keep constants; nothing in the game works one out early.",
+  "refs": [],
+  "took": "A tool with exactly one job is alive through how steadily it does it. Drawn without a reference picture.",
+  "layers": [
+   {
+    "layer": "bytecode",
+    "form": "The early adder",
+    "differs": "It reads a two, a plus and a three, claps them between its cups and stands back from a five.",
+    "rarity": "rare",
+    "sketch": "sum-nutcracker-bytecode"
+   }
+  ]
+ },
+ {
+  "id": "loop-unroller",
+  "name": "The unrolling drum",
+  "tagline": "Four at once, and only one look up.",
+  "look": "A drum of iron links with a heavy stamp on every other one and a chequered flag on its hub. It can uncoil into a long flat bar.",
+  "why": "A repeated step can be rewritten to do several rounds in one go. Then the program stops far less often to ask whether it is done.",
+  "source": "checked: https://en.wikipedia.org/wiki/Loop_unrolling",
+  "dup": "The spark reel records a loop; nothing in the game reshapes one.",
+  "refs": [],
+  "took": "A frame of linked parts that is its own body, and a shape that changes what it can do by bending. Drawn without a reference picture.",
+  "layers": [
+   {
+    "layer": "jit",
+    "form": "The unrolling drum",
+    "differs": "It hops along stamping one slab at a time with a flag check after each, then uncoils and brands all four in one blow.",
+    "rarity": "common",
+    "sketch": "loop-unroller-jit"
+   }
+  ]
+ },
+ {
+  "id": "errand-smith",
+  "name": "The errand arm",
+  "tagline": "Tired of fetching it, so it grew it.",
+  "look": "A tall box of a smith on one fat wheel, with two big eyes and a socket low on its side. Its hammer rests on a red stand across the floor.",
+  "why": "A small routine that is called again and again can be copied into the place that calls it. That saves the trip there and back.",
+  "source": "checked: https://en.wikipedia.org/wiki/Inline_expansion",
+  "dup": "The hot key hook is a remembered lookup, a different idea despite the name.",
+  "refs": [],
+  "took": "A part that should stay put ends up carried off and made part of the worker. Drawn without a reference picture.",
+  "layers": [
+   {
+    "layer": "jit",
+    "form": "The errand arm",
+    "differs": "It rolls across to its stand for the hammer, rolls back for one strike and rolls over again to put it away. Then it takes the whole stand, screws it into its shoulder and hammers fast without moving, leaving an empty patch where the stand was.",
+    "rarity": "common",
+    "sketch": "errand-smith-jit"
+   }
+  ]
+ },
+ {
+  "id": "stencil-walker",
+  "name": "The punch-out",
+  "tagline": "Lie down, fill the holes, stand up.",
+  "look": "A thick rusty iron plate with four square holes, two eyes and two feet, with a sack of orange plugs on its head. You can see straight through it.",
+  "why": "One kind of fast compiler keeps ready-made pieces of machine code with gaps in them. It copies a piece out and fills the gaps.",
+  "source": "checked: https://peps.python.org/pep-0744/ (copy-and-patch, templates)",
+  "dup": "Nothing in the game fills ready-made code with gaps.",
+  "refs": [
+   {
+    "file": "refs/stencil.jpg",
+    "title": "PartsOfStencil.png",
+    "author": "StencilTemplate.gif: —\nderivative work: TheRealNightRider (talk)",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:PartsOfStencil.png"
+   }
+  ],
+  "took": "From the picture of a stencil: open shapes held together by bars. From films: a flat thing that clearly has a will.",
+  "layers": [
+   {
+    "layer": "jit",
+    "form": "The punch-out",
+    "differs": "It flops flat on the sand and flicks a glowing plug from its sack into each of its four holes. When it stands up it leaves a finished block with the four plugs set in it, which slides away.",
+    "rarity": "rare",
+    "sketch": "stencil-walker-jit"
+   }
+  ]
+ },
+ {
+  "id": "one-key",
+  "name": "The only key",
+  "tagline": "Only one of you gets to move.",
+  "look": "A big brass key that walks on the two loops of its own handle. Three tin drummers stand waiting for it.",
+  "why": "In the usual Python, many threads share one lock, so only one of them runs the program's code at any moment. The others wait their turn.",
+  "source": "checked: https://docs.python.org/3/glossary.html (global interpreter lock)",
+  "dup": "The safepoint whistle stops everyone; this lets exactly one go.",
+  "refs": [],
+  "took": "A tool that knows one job, and a visible reason for why something else moves. Drawn without a reference picture.",
+  "layers": [
+   {
+    "layer": "runtime",
+    "form": "The only key",
+    "differs": "It chooses a drummer, plugs in and turns; that one spins and drums while the other two stand frozen, then it moves to the next.",
+    "rarity": "common",
+    "sketch": "one-key-runtime"
+   }
+  ]
+ },
+ {
+  "id": "lazy-parcel",
+  "name": "The unopened parcel",
+  "tagline": "Not until somebody actually asks.",
+  "look": "A brown paper parcel tied with string, with a bow that perks like feelers, shuffling on its four corners. It stays shut until a lamp turns on it.",
+  "why": "Some programs put off working out a value until something needs it. Once it has been worked out, the answer is kept.",
+  "source": "checked: https://en.wikipedia.org/wiki/Thunk (delaying a calculation until needed; lazy evaluation)",
+  "dup": "The async promise is a value still on its way; this one has not been started.",
+  "refs": [],
+  "took": "The posture can do the looking, without a face. Drawn without a reference picture.",
+  "layers": [
+   {
+    "layer": "runtime",
+    "form": "The unopened parcel",
+    "differs": "A lamp swings onto it, it bursts open, whirls and holds up a ball; next time the lamp comes it just holds the ball straight up.",
+    "rarity": "uncommon",
+    "sketch": "lazy-parcel-runtime"
+   }
+  ]
+ },
+ {
+  "id": "self-ladder",
+  "name": "The ladder that asks itself",
+  "tagline": "It asks itself, and asks itself, and asks.",
+  "look": "A short wooden ladder on its own two feet, whose red top rung opens like a jaw. A smaller ladder is inside it, so to speak.",
+  "why": "A routine that keeps calling itself with no way to stop uses up the space kept for calls. Then the program crashes.",
+  "source": "checked: https://en.wikipedia.org/wiki/Stack_overflow (infinite recursion)",
+  "dup": "The frame runner is the ordinary stack of calls; this is the stack running out.",
+  "refs": [],
+  "took": "A thing with one job that cannot stop, where more of it makes trouble. Drawn without a reference picture.",
+  "layers": [
+   {
+    "layer": "runtime",
+    "form": "The ladder that asks itself",
+    "differs": "It opens its top rung and a smaller ladder climbs out, which does the same, until the pile bumps the beam and clatters down.",
+    "rarity": "rare",
+    "sketch": "self-ladder-runtime"
+   }
+  ]
+ }
+]

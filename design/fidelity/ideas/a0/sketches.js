@@ -32,8 +32,6 @@ function fright(u) {
   return { peep, walk, fear: bump(0.31, 0.44, u), tuck: S(0.4, 0.54, u) * (1 - S(0.82, 0.96, u)) * (1 - 0.34 * peep), shiver: S(0.55, 0.58, u) * (1 - S(0.62, 0.65, u)) * sin(u * TAU * 46) };
 }
 const HOMES = {
-  window(s) { hollow(s, '#4a78c8'); bx(s, '#eef2fa', 0.9, 0.66, 0.02, 0, 0.46, 0.465); bx(s, '#2f5597', 1.05, 0.2, 0.96, 0, 0.94, 0); for (const [i, c] of ['#e0604f', '#e6b84a', '#6cc06a'].entries()) ball(s, c, 0.06, -0.36 + i * 0.17, 0.94, 0.485); for (const [i, y] of [0.64, 0.46, 0.28].entries()) bx(s, '#7f95c0', [0.62, 0.72, 0.45][i], 0.07, 0.02, [-0.07, -0.02, -0.15][i], y, 0.48); },
-  container(s) { hollow(s, '#3f8a5c'); for (let i = 0; i < 7; i++) { bx(s, '#2d6a45', 0.07, 0.86, 0.03, -0.42 + i * 0.14, 0.52, 0.472); bx(s, '#2d6a45', 0.07, 0.03, 0.9, -0.42 + i * 0.14, 1.06, 0); } for (const y of [0.04, 1.03]) bx(s, '#9fada6', 1.11, 0.09, 0.99, 0, y, 0); for (const x of [-0.52, 0.52]) for (const z of [-0.45, 0.45]) bx(s, '#9fada6', 0.09, 1.02, 0.09, x, 0.53, z); bx(s, PALE, 0.34, 0.2, 0.02, 0.05, 0.58, 0.5); },
   // a wad of loose sheets, each one a little out of line, with the top one curling up off the pile
   page(s) { const sheets = [], paper = (i) => (i % 2 ? '#d5d0c0' : '#fbf8ee'), J = [0.03, -0.05, 0.01, 0.06, -0.03, 0.04, -0.06, 0.02, 0.05, -0.02];
     for (let i = 0; i < 13; i++) { const y = 0.025 + i * 0.08, g = grp(s, J[i % 10] * 1.2, y, 0), c = paper(i), o = Math.abs(J[(i + 3) % 10]); sheets.push(g);
@@ -102,28 +100,39 @@ function swoop(G, u, perch, land, t, pecks) {
   const peck = pecks.reduce((n, q) => n + bump(q - 0.035, q + 0.035, u), 0), caw = bump(t[0] - 0.08, t[0], u) + bump(t[2] - 0.05, t[2], u);
   g.pose(u, lift, peck, caw); return peck;
 }
-// home 1: an old computer carried on its back; the screen shows the very same scene, a moment later
-const PERCH = [1.06, 0.42, -0.45];
-function computerScene(G, inner) {
-  const W0 = grp(G, ...P(-0.68, 0, 0)); W0.rotation.y = -0.72;
-  const sh = grp(W0), case_ = '#c9ceb8', dark = '#8b917c';
-  hollow(sh, case_, 0.8, { top: 1.72, d: 1.18, dz: 0.5, lintel: 0.94 });
-  for (const y of [0.98, 1.68]) bx(sh, dark, 0.05, 0.08, 1.14, 0.405, y, 0); for (const z of [-0.54, 0.54]) bx(sh, dark, 0.05, 0.78, 0.08, 0.405, 1.33, z);
-  bx(sh, inner ? '#1d3358' : '#5fd38a', 0.02, 0.66, 1.0, 0.4, 1.33, 0); bx(sh, '#5fd38a', 0.03, 0.05, 0.06, 0.41, 0.95, 0.46); for (let i = 0; i < 3; i++) bx(sh, dark, 0.4, 0.05, 0.02, -0.08, 1.0 + i * 0.14, 0.595);
-  tube(sh, '#3b3f4c', [[-0.38, 1.2, 0], [-0.58, 0.9, 0.05], [-0.56, 0.35, 0.18], [-0.7, 0.03, 0.3], [-0.95, 0.03, 0.2]], 0.035); bx(sh, '#3b3f4c', 0.16, 0.08, 0.14, -0.98, 0.04, 0.2);
-  const C = grp(sh), me = crabW(C); rock(G, 1.06, -0.45); G.userData.gull = gull(G);
-  let M = null, mini = null;
-  if (inner) { M = loose0(grp(sh, 0.425, 1.02, 0)); M.rotation.y = Math.PI / 2; M.scale.set(0.34, 0.34, 0.012); const T = grp(M, -0.06, 0, 0); T.rotation.y = -0.55; mini = new THREE.Group(); T.add(mini); mini = computerScene(mini, false); }
+// home 1: the crab's back half is a monitor. Its front half folds back into its own screen, where a smaller crab does the same a moment later.
+function monitorScene(R, depth) {
+  const case_ = '#c9ceb8', dark = '#8b917c', leg = '#c4567c', leg2 = '#8e3a60';
+  const M = grp(R, -0.66, 0, -0.1);
+  bx(M, case_, 1.66, 1.42, 0.5, 0, 1.03, -0.22); bx(M, dark, 1.2, 1.05, 0.22, 0, 1.0, -0.55);
+  bx(M, depth ? '#1d3358' : '#5fd38a', 1.42, 1.14, 0.02, 0, 1.08, 0.035);
+  for (const y of [0.45, 1.71]) bx(M, case_, 1.66, 0.14, 0.1, 0, y, 0.08); for (const x of [-0.77, 0.77]) bx(M, case_, 0.13, 1.34, 0.1, x, 1.08, 0.08);
+  ball(M, '#5fd38a', 0.045, -0.58, 0.45, 0.14);
+  const legs = []; for (const k of [-1, 1]) for (let i = 0; i < 2; i++) { const g = grp(M, k * (0.55 - i * 0.12), 0.36, -0.05 - i * 0.42); rod(g, leg, [0, 0, 0], [k * 0.3, 0.02, 0], 0.085, 0.07); ball(g, leg2, 0.085, k * 0.3, 0.02, 0); rod(g, leg, [k * 0.3, 0.02, 0], [k * 0.42, -0.34, 0.02], 0.07, 0.025); legs.push({ g, k, i }); }
+  // the front half: the same crab, without legs or tail, joined to the case by a ringed waist
+  const F = grp(R), C = grp(F); C.rotation.y = -Math.PI / 2 + 0.25; C.scale.setScalar(1.12); const me = crabW(C); me.tail.visible = false; me.legs.forEach(({ g }) => { g.visible = false; }); me.B.position.set(0, 0, 0);
+  const waist = loose0(grp(R)), rings = [0, 1, 2, 3].map((i) => ball(waist, i % 2 ? leg2 : leg, 0.17 - i * 0.008, 0, 0, 0));
+  rock(R.parent, 1.25, -0.25); R.parent.userData.gull = gull(R.parent);
+  let mini = null;
+  if (depth) { const scr = loose0(grp(M, -0.1, 0.6, 0.075)); scr.scale.set(0.46, 0.46, 0.012); const T = grp(scr); T.rotation.set(0.3, -0.55, 0); mini = monitorScene(grp(grp(T), 0, 0, 0), depth - 1); mini.root.rotation.y = 0.55; }
   const tick = (u) => {
-    const tuck = S(0.19, 0.29, u) * (1 - S(0.76, 0.88, u)), fear = S(0.15, 0.2, u) * (1 - S(0.66, 0.74, u)), peep = S(0.64, 0.68, u) * (1 - S(0.74, 0.78, u)), thud = bump(0.27, 0.33, u);
-    const pk = swoop(G, u, P(...PERCH), P(0.42, 0, 0.45), [0.13, 0.3, 0.54, 0.68], [0.36, 0.46]);
-    sh.position.y = 0.24 * (1 - tuck) + 0.015 * sin(u * TAU * 8) * (1 - tuck); me.tail.position.y = 0.16 * (1 - tuck); sh.rotation.z = -0.03 * pk; sh.position.x = -0.03 * pk; sh.scale.set(1 + 0.03 * thud, 1 - 0.05 * thud, 1 + 0.03 * thud);
-    C.position.y = 0.07 * tuck; me.pose(u, tuck, fear, peep, -0.25 * fear * (1 - tuck) + 0.3 * sin(u * TAU * 5) * peep);
-    me.B.position.x = 0.78 - 0.68 * tuck + 0.12 * peep; mini?.((u + 0.93) % 1);
+    const fear = S(0.12, 0.17, u) * (1 - S(0.68, 0.74, u)), fold = S(0.2, 0.34, u) * (1 - S(0.7, 0.84, u)), thud = bump(0.32, 0.4, u);
+    const pk = swoop(R.parent, u, P(1.25, 0.42, -0.25), P(0.98, 0, 0.62), [0.1, 0.27, 0.5, 0.66], [0.33, 0.43]); R.parent.userData.gull.O.rotation.y = 0.55 + Math.PI + 0.3;
+    const br = sin(u * TAU * 6);
+    M.position.y = -0.05 * thud; M.scale.set(1 + 0.03 * thud, 1 - 0.04 * thud, 1);
+    legs.forEach(({ g, k, i }) => { g.rotation.z = k * (0.03 * sin(u * TAU * 4 + i * 2) + 0.04 * thud); });
+    const k = fold, out = [0.34, 0.42, 0.45], inn = [-0.66, 0.95, -0.02], at = out.map((v, i) => lerp(v, inn[i], k));
+    at[1] += 0.55 * sin(Math.PI * k) + 0.012 * sin(u * TAU * 5) * (1 - k);
+    F.position.set(...at); F.scale.setScalar(max(0.001, 1 - 0.99 * S(0.45, 1, k))); F.rotation.x = -1.25 * sin(Math.PI * min(1, k * 0.85));
+    me.pose(u, 0.2 * k, fear, 0, -0.35 * fear * (1 - k)); me.B.position.set(0, 0, 0);
+    const a = [-0.66 + 0.62, 0.5, 0.02];
+    rings.forEach((o, i) => { const f = (i + 0.3) / 4; o.position.set(lerp(a[0], at[0] - 0.12, f), lerp(a[1], at[1] - 0.03, f) + 0.1 * sin(Math.PI * f), lerp(a[2], at[2] - 0.08, f)); o.scale.setScalar(max(0.001, 1 - S(0.6, 0.95, k))); });
+    mini?.((u + 0.86) % 1);
   };
+  tick.root = R;
   return tick;
 }
-function hermitGuest() { const G = new THREE.Group(), tick = computerScene(G, true); return { G, tick }; }
+function hermitGuest() { const G = new THREE.Group(), R = grp(G); R.rotation.y = 0.55; const tick = monitorScene(R, 1); return { G, tick }; }
 // home 2: a box in a box: it hides in its small box, then the small box backs into the big one and the door shuts
 function hermitNested() {
   const G = new THREE.Group(), W0 = grp(G, ...P(-0.98, 0, 0)); W0.rotation.y = -0.12;
@@ -141,7 +150,7 @@ function hermitNested() {
     C.position.y = 0.07 * tuck; me.pose(u, tuck, fear, peep, -0.2 * fear * (1 - tuck)); me.B.position.x = 0.7 - 0.64 * tuck + 0.12 * peep;
   } };
 }
-sketch('hermit-guest', hermitGuest, 1.45, 0.92, 0, 8); sketch('hermit-nested', hermitNested, 1.58, 0.74, 0, 8.5);
+sketch('hermit-guest', hermitGuest, 1.55, 0.95, 0, 8); sketch('hermit-nested', hermitNested, 1.58, 0.74, 0, 8.5);
 // ---- 2. rabbit: one becomes two becomes three, the oldest fades to an outline and goes
 function bunny() {
   const G = new THREE.Group(), R = grp(G), a = '#e6e2ee', b = '#b9b0cf', p = '#e79ab0';
@@ -154,17 +163,49 @@ function bunny() {
   return { G, R, H, ears };
 }
 const ears = (b, lift, u, i) => b.ears.forEach((e, s) => { e.rotation.z = 0.24 + 0.07 * sin(u * TAU * 3 + s * 2 + i) + lift; e.rotation.x = (s ? 1 : -1) * 0.16; });
-function rabbit() { // it swells, and a second pops out of its back; that swells, and a third; then the two copies burst into puffs
-  const G = new THREE.Group(), N = [0, 1, 2].map(() => { const b = bunny(); G.add(b.G); return b; }), X = [0, 1.36, -1.36], T0 = [0, 0.13, 0.43];
-  for (const b of N.slice(1)) b.G.userData.detached = true;
-  const puffs = [1, 2].map((i) => { const g = grp(G, X[i], 0.5, 0.12); g.userData.detached = true; return Array.from({ length: 7 }, (_, j) => ball(g, '#d8d2ee', 0.13, 0, 0, 0)); });
-  return { G, tick(u) { N.forEach((b, i) => {
-    const a = T0[i], k = i ? S(a, a + 0.17, u) : 0, hop = i ? 4 * k * (1 - k) * 0.95 : 0, t0 = 0.8 + 0.04 * i, gone = i ? S(t0, t0 + 0.08, u) : 0;
-    const swell = i === 0 ? S(0.02, 0.11, u) * (1 - S(0.13, 0.19, u)) + S(0.32, 0.41, u) * (1 - S(0.43, 0.49, u)) : 0, shake = swell * 0.05 * sin(u * TAU * 40), land = i ? bump(a + 0.16, a + 0.26, u) : 0, born = i ? S(a - 0.01, a + 0.12, u) : 1, z = max(1e-3, born * (1 - gone) * (1 + 0.3 * bump(t0 - 0.04, t0 + 0.04, u) * (i ? 1 : 0)));
-    b.G.position.set(X[i] * S(0, 0.85, k) + shake, hop + (i ? 0.42 * S(a - 0.01, a + 0.05, u) * (1 - S(a + 0.05, a + 0.17, u)) : 0), i ? 0.12 * k : 0); b.G.scale.set(z * (1 + 0.42 * swell + 0.16 * land), z * (1 + 0.1 * swell - 0.2 * land), z * (1 + 0.3 * swell + 0.12 * land));
-    b.G.rotation.z = i ? (i === 1 ? -0.3 : 0.3) * sin(TAU * k) : 0; ears(b, 0.75 * (i ? bump(a + 0.01, a + 0.22, u) : 0) + 0.25 * swell, u, i); b.H.rotation.z = 0.05 * sin(u * TAU * 2 + i) - 0.1 * land; b.H.rotation.y = i ? 0 : 0.5 * (bump(0.62, 0.8, u)) * sin((u - 0.62) * TAU * 5);
-  });
-  puffs.forEach((P, n) => { const t0 = 0.8 + 0.04 * (n + 1), q = S(t0 + 0.02, t0 + 0.14, u), size = bump(t0 + 0.01, t0 + 0.15, u); P.forEach((p, j) => { const an = (j / 7) * TAU; p.position.set(cos(an) * 0.55 * q, sin(an) * 0.45 * q + 0.2 * q, 0.1 * sin(j * 2)); p.scale.setScalar(max(1e-3, size * (1 + 0.3 * sin(j * 3)))); }); }); } };
+// one folded-paper rabbit: a flat cut-out, its halves two shades like a crease, arms out so the copies stay joined at the paws
+function paperRabbit(p) {
+  const g = grp(p), pale = '#f1eef8', shade = '#c9c2de', pink = '#e79ab0';
+  const half = (k, c) => { const s = new THREE.Shape(); const pt = (x, y) => [k * x, y];
+    s.moveTo(...pt(0, 0.06)); s.lineTo(...pt(0.14, 0.06)); s.lineTo(...pt(0.16, 0)); s.lineTo(...pt(0.38, 0)); s.quadraticCurveTo(...pt(0.42, 0.12), ...pt(0.3, 0.2)); s.lineTo(...pt(0.24, 0.5));
+    s.lineTo(...pt(0.5, 0.56)); s.quadraticCurveTo(...pt(0.58, 0.66), ...pt(0.5, 0.74)); s.lineTo(...pt(0.18, 0.75)); s.quadraticCurveTo(...pt(0.36, 0.86), ...pt(0.32, 1.04)); s.quadraticCurveTo(...pt(0.3, 1.18), ...pt(0.2, 1.22));
+    s.quadraticCurveTo(...pt(0.38, 1.6), ...pt(0.26, 1.8)); s.quadraticCurveTo(...pt(0.14, 1.88), ...pt(0.07, 1.68)); s.lineTo(...pt(0.03, 1.28)); s.lineTo(...pt(0, 1.28)); s.lineTo(...pt(0, 0.06));
+    const geo = new THREE.ExtrudeGeometry(s, { depth: 0.05, bevelEnabled: false, curveSegments: 8 }); geo.translate(0, 0, -0.025); add(g, geo, c);
+    const e = new THREE.Shape(); e.moveTo(k * 0.09, 1.35); e.quadraticCurveTo(k * 0.09, 1.7, k * 0.18, 1.72); e.quadraticCurveTo(k * 0.28, 1.66, k * 0.17, 1.34); const eg = new THREE.ExtrudeGeometry(e, { depth: 0.07, bevelEnabled: false }); eg.translate(0, 0, -0.035); add(g, eg, pink); };
+  half(-1, pale); half(1, shade);
+  const eyes = [-1, 1].map((k) => { const e = grp(g, k * 0.14, 1.03, 0); ball(e, INK, 0.07, 0, 0, 0, 1, 1.15, 0.55); ball(e, '#ffffff', 0.022, 0.022, 0.028, 0.038); return e; });
+  ball(g, pink, 0.05, 0, 0.9, 0.02, 1.3, 0.9, 0.5); ball(g, pink, 0.02, 0, 0.83, 0.02, 1, 2, 0.6);
+  return { g, eyes };
+}
+function rabbit() { // the folds in its side open: one copy, then another, held by the paws like a paper chain; they tear free and crumple away
+  const G = new THREE.Group(), W = 1.05, X0 = -1.13;
+  const A = paperRabbit(G), links = [1, 2].map((i) => { const hinge = loose0(grp(G)), flap = grp(hinge), b = paperRabbit(flap); b.g.position.x = W / 2; return { hinge, flap, b, i }; });
+  // the perforations: a dashed line wherever two are joined
+  const seam = (k) => { const g = loose0(grp(G)); for (let j = 0; j < 6; j++) bx(g, '#3a3560', 0.028, 0.07, 0.1, 0, 0.3 + j * 0.13, 0); return g; }, seams = [seam(), seam()];
+  const bits = loose0(grp(G)), scraps = Array.from({ length: 12 }, () => bx(bits, '#f1eef8', 0.08, 0.055, 0.02, 0, 0, 0));
+  return { G, tick(u) {
+    const br = sin(u * TAU * 5), wind = [bump(0.04, 0.15, u), bump(0.25, 0.37, u)], tear = S(0.6, 0.66, u), gone = [S(0.76, 0.92, u), S(0.72, 0.88, u)];
+    A.g.position.set(X0 + 0.02 * sin(u * TAU * 50) * (wind[0] + bump(0.56, 0.62, u)), 0, 0); A.g.scale.set(1 + 0.08 * wind[0], 1 - 0.07 * wind[0] + 0.008 * br, 1); A.g.rotation.z = -0.05 * bump(0.9, 0.98, u);
+    let x = X0 + W / 2;
+    links.forEach(({ hinge, flap, b, i }, n) => {
+      const a = [0.13, 0.34][n], open = S(a, a + 0.17, u), over = 0.16 * bump(a + 0.17, a + 0.25, u), g = gone[n];
+      const theta = Math.PI * (1 - open) - over, away = tear * 0.08 * i, hop = bump(0.62 + 0.03 * n, 0.74 + 0.03 * n, u) * 0.22;
+      // the folded copies lie just behind, a sliver showing at the side: that is where the next one comes from
+      const folded = 1 - open, px = X0 + W / 2 + n * W;
+      hinge.position.set(px + away + 0.07 * i * folded * (n ? 0 : 1), hop - 0.02 * g, -0.07 * i * folded);
+      flap.rotation.y = theta * (n ? 1 : 1);
+      const parentFold = n ? S(0.13, 0.3, u) : 1;
+      if (n) hinge.position.x = lerp(X0 - W / 2 + W + 0.14, px + away, parentFold);
+      const fresh = S(0.93, 0.99, u), size = u < 0.93 ? 1 - g : fresh;
+      // after crumpling, a new fold grows back in its side
+      if (u >= 0.93) { flap.rotation.y = Math.PI; hinge.position.set(n ? X0 - W / 2 + W + 0.14 : X0 + W / 2 + 0.07, 0, -0.07 * i); }
+      const th = u < 0.93 ? (n ? -1 : 1) * 3.4 * g : 0; b.g.position.set(W / 2 + 0.9 * size * sin(th), u < 0.93 ? 0.9 - 0.9 * size * cos(th) - 0.45 * g : 0, 0); b.g.scale.setScalar(max(0.001, size)); b.g.rotation.z = th;
+      b.eyes.forEach((e) => { e.scale.y = blink(u, a + 0.19, 0.72); });
+    });
+    seams.forEach((s, n) => { const k = n ? S(0.46, 0.52, u) * (1 - S(0.6, 0.63, u)) : (1 - S(0.6, 0.63, u)) + S(0.95, 1, u); s.position.set(X0 + W / 2 + n * W, 0, 0.06); s.scale.set(max(0.001, k), max(0.001, k), max(0.001, k)); });
+    scraps.forEach((o, j) => { const q = S(0.6, 0.74, u), n = j % 2; o.position.set(X0 + W / 2 + n * W + (j % 3 - 1) * 0.16 * q + 0.05 * sin(j), 0.45 + (j % 6) * 0.1 + 0.5 * q * (1 - q) - 0.35 * q * q, 0.12); o.rotation.z = j + 7 * q; o.scale.setScalar(max(0.001, bump(0.6, 0.76, u))); });
+    A.eyes.forEach((e) => { e.scale.y = blink(u, 0.02, 0.55, 0.9); });
+  } };
 }
 // ---- 3. boot: it lifts itself off the floor by its own laces
 function boot() {
@@ -261,20 +302,150 @@ function bootee() { // squat and wide: it strains and strains, manages one littl
   return { G, tick(u) { const strain = S(0.08, 0.34, u) * (1 - S(0.5, 0.56, u)), tremble = S(0.2, 0.42, u) * (1 - S(0.44, 0.48, u)), k = min(1, max(0, (u - 0.46) / 0.16)), k2 = min(1, max(0, (u - 0.655) / 0.08));
     b.pose(u, strain, 4 * k * (1 - k) * 0.62 + 4 * k2 * (1 - k2) * 0.1, tremble * 0.05 * sin(u * TAU * 26) - 0.22 * sin(TAU * k) * (k < 1 ? 1 : 0), 0.7 * bump(0.38, 0.48, u) + bump(0.61, 0.67, u) + 0.4 * bump(0.73, 0.82, u) + 0.12 * bump(0.84, 1, u), strain); } };
 }
-function looperClimb() { // the same chain going up the edge of a crystal, which slides down past it; everything of the crystal stays behind it
-  const G = new THREE.Group(), Q = grp(G, 0.14, 1, 0), N = grp(G, -0.2, 1, -0.3), gap = 0.6, span = gap * 5;
-  rod(N, '#56659c', [0, -1.6, 0], [0, 1.6, 0], 0.045);
-  const rungs = [0, 1, 2, 3, 4].map(() => { const g = grp(N); for (const [x, z] of [[-0.42, 0], [0, -0.42]]) { rod(g, '#56659c', [0, 0, 0], [x, 0, z], 0.032); add(g, new THREE.OctahedronGeometry(0.11, 0), '#7f9cf0', x, 0, z); } add(g, new THREE.OctahedronGeometry(0.12, 0), '#7f9cf0', 0, 0, 0); return g; });
-  const w = worm(Q), D = 0.6, span0 = 1.14; Q.rotation.z = Math.PI / 2; w.face.scale.set(1.15, 1.1, 1.7);
-  return { G, tick(u) { const t = u * 2, f = t % 1, k = floor(t), pull = S(0.02, 0.46, f), reach = S(0.52, 0.96, f), went = D * t, tail = -span0 / 2 + D * (k + pull) - went, head = span0 / 2 + D * (k + reach) - went;
-    w.shape(tail, head - tail, 0.45 * bump(0.45, 1, f) - 0.2 * bump(0, 0.45, f));
-    rungs.forEach((g, i) => { const y = ((((i * gap - went) % span) + span) % span) - span / 2; g.position.y = y; g.scale.setScalar(max(1e-3, S(0, 0.4, span / 2 - Math.abs(y)))); }); } };
+function looperClimb() { // no worm: a bend that travels up the crystal's own atoms. Each one swings out, wears the face for a moment, and goes back
+  const G = new THREE.Group(), R = grp(G); R.rotation.y = 0.55;
+  const rows = 10, gy = 0.25, X = [-0.78, -0.5, -0.22], amp = [0.1, 0.4, 1.0], blue = new THREE.Color('#7f9cf0'), stripe = ['#4fc3a8', '#8a7ae6'].map((c) => new THREE.Color(c)), amber = new THREE.Color('#f0b35a');
+  const at = X.map((x, c) => Array.from({ length: rows }, (_, i) => { const o = ball(R, '#7f9cf0', c === 2 ? 0.12 : 0.09, x, 0.08 + i * gy, 0); o.material = o.material.clone(); return o; }));
+  const bonds = []; at.forEach((col, c) => col.forEach((o, i) => { if (col[i + 1]) bonds.push([stick(R, '#56659c', c === 2 ? 0.05 : 0.03), o, col[i + 1]]); if (at[c + 1]) bonds.push([stick(R, '#56659c', 0.026), o, at[c + 1][i]]); }));
+  const face = grp(R); ball(face, '#f0b35a', 0.23, 0, 0, 0);
+  const eyes = [-1, 1].map((s) => { const e = grp(face, 0.11, 0.06, s * 0.14); ball(e, PALE, 0.1, 0, 0, 0); ball(e, INK, 0.055, 0.07, 0.01, s * 0.03); return e; });
+  const horns = [-1, 1].map((s) => { const h = grp(face, 0, 0.18, s * 0.08); rod(h, '#f0b35a', [0, 0, 0], [0.1, 0.24, s * 0.08], 0.026); ball(h, '#ffe2a8', 0.055, 0.1, 0.24, s * 0.08); return h; });
+  return { G, tick(u) {
+    const t = (u + 0.42) % 1, c = -0.35 + 2.95 * t, env = S(0, 0.09, t) * (1 - S(0.91, 1, t)), A = 1.15 * env;
+    const w = (y) => { const d = (y - c) / 0.5; return Math.abs(d) < 1 ? cos(d * Math.PI / 2) ** 2 : 0; };
+    at.forEach((col, k) => col.forEach((o, i) => { const y0 = 0.08 + i * gy, h = w(y0), pinch = -0.14 * sin(Math.PI * max(-1, min(1, (y0 - c) / 0.5))) * env;
+      o.position.set(X[k] + A * amp[k] * h, max(0.08, y0 + (k === 2 ? pinch : pinch * 0.4)), 0);
+      if (k === 2) { o.material.color.copy(blue).lerp(stripe[i % 2], min(1, h * env * 2.4)).lerp(amber, S(0.75, 1, h) * env); o.scale.setScalar(1 + 0.45 * h * env); } }));
+    bonds.forEach(([r, a, b]) => stretch(r, a.position, b.position));
+    face.position.set(X[2] + A + 0.09 * env, max(0.2, c), 0.02); face.scale.setScalar(max(0.001, S(0, 0.11, t) * (1 - S(0.89, 1, t)))); face.rotation.z = 0.12 * sin(u * TAU * 3); face.rotation.y = -0.55;
+    eyes.forEach((e) => { e.scale.y = blink(u, 0.22, 0.7); }); horns.forEach((h, i) => { h.rotation.z = 0.22 * sin(u * TAU * 4 + i); });
+  } };
 }
 function geckoWire() { // an emulated device: only the outline of one
   const g = gecko(), line = new THREE.LineBasicMaterial({ color: '#6fe08f' }), swap = []; g.G.traverse((o) => { if (o.isMesh) swap.push(o); });
   for (const o of swap) { if (o.material.color.getHexString() === 'ffd23e') continue; if (o.position.z === 0.42) { o.material = m('#10201a'); o.add(new THREE.LineSegments(new THREE.EdgesGeometry(o.geometry, 1), line)); continue; } const q = o.geometry.parameters, small = o.geometry.type === 'SphereGeometry' && q.radius < 0.07; if (o.position.z === -0.1 && o.geometry.type === 'BoxGeometry') { o.material = m('#10201a'); continue; } if (small) { o.material = new THREE.MeshBasicMaterial({ visible: false }); continue; } const geo = o.geometry.type === 'SphereGeometry' ? new THREE.SphereGeometry(q.radius, 6, 4) : o.geometry; const e = new THREE.LineSegments(new THREE.EdgesGeometry(geo, 1), line); o.material = new THREE.MeshBasicMaterial({ visible: false }); o.add(e); }
   return g;
 }
+// ---- hermit crab: the two homes redrawn so that the home itself does the story
+const stage = () => { const G = new THREE.Group(), R = grp(G); R.rotation.y = 0.55; return { G, R }; };
+const kf = (u, k) => { if (u <= k[0][0]) return k[0][1]; for (let i = 1; i < k.length; i++) if (u < k[i][0]) return lerp(k[i - 1][1], k[i][1], S(k[i - 1][0], k[i][0], u)); return k[k.length - 1][1]; };
+const link = (o, a, b) => stretch(o, new THREE.Vector3(...a), new THREE.Vector3(...b));
+const own = (o) => { o.material = o.material.clone(); return o; };
+const slab = (p, c) => bx(p, c, 1, 1, 1, 0, 0, 0);
+const fit = (o, x0, x1, y0, y1, z0, z1) => { o.position.set((x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2); o.scale.set(x1 - x0, y1 - y0, z1 - z0); };
+function frontCrab(R, k) { const C = grp(R); C.rotation.y = -Math.PI / 2; C.scale.setScalar(k); const me = crabW(C); me.claws.forEach(({ g }) => { g.visible = false; }); return { C, me }; }
+// a thick pink arm with an elbow, from shoulder to hand
+function arm(R) { const a = stick(R, '#8e3a60', 0.085), b = stick(R, '#c4567c', 0.07), e = ball(R, '#c4567c', 0.095, 0, 0, 0), s = ball(R, '#8e3a60', 0.095, 0, 0, 0);
+  return (from, to, bow) => { const m_ = from.map((v, i) => (v + to[i]) / 2 + bow[i]); link(a, from, m_); link(b, m_, to); e.position.set(...m_); s.position.set(...from); }; }
+function windowCrab() {
+  const { G, R } = stage(), AX = -1.45, blue = '#4a78c8', navy = '#2f5597';
+  const W = grp(R), back = slab(W, '#e4eaf6'), sill = slab(W, blue), left = slab(W, blue), right = slab(W, blue), bar = slab(W, navy), lines = [0, 1].map(() => slab(W, '#8fa3cc'));
+  const dots = ['#e0604f', '#e6b84a', '#6cc06a'].map((c) => ball(W, c, 0.055, 0, 0, 0));
+  const { C, me } = frontCrab(R, 1.12);
+  // the big claw: the two-headed arrow that drags a window's corner
+  const big = arm(R), grip = grp(R); { const c = '#ffe9a8'; rod(grip, c, [-0.14, -0.14, 0], [0.14, 0.14, 0], 0.075); for (const k of [-1, 1]) { const h = add(grip, new THREE.ConeGeometry(0.2, 0.24, 4), c, k * 0.21, k * 0.21, 0); h.rotation.z = (k > 0 ? -1 : 3) * Math.PI / 4; h.scale.z = 0.6; } ball(grip, '#c4567c', 0.11, 0, 0, 0.03); }
+  // the small claw: a close button that opens and snaps
+  const small = arm(R), btn = grp(R), jaws = [1, -1].map((k) => { const h = grp(btn, -0.23, 0, 0), j = grp(h, 0.23, 0, 0); bx(j, '#e8434f', 0.46, 0.22, 0.2, 0, k * 0.11, 0); for (const s of [-1, 1]) rod(j, '#ffffff', [0, k * 0.012, 0.115], [s * 0.13, k * 0.15, 0.115], 0.036); return h; });
+  const ptr = loose0(grp(R)); { const s = new THREE.Shape(); [[0, 0], [0, -0.5], [0.12, -0.38], [0.2, -0.56], [0.3, -0.51], [0.22, -0.34], [0.37, -0.33]].forEach(([x, y], i) => s[i ? 'lineTo' : 'moveTo'](x, y)); add(ptr, new THREE.ExtrudeGeometry(s, { depth: 0.07, bevelEnabled: false }), '#ffffff'); }
+  const hey = bang(R, 0.3, 1.45, 0.8);
+  return { G, tick(u) {
+    const k = kf(u, [[0, 0], [0.11, 0], [0.16, -0.05], [0.31, 1.04], [0.35, 1], [0.88, 1], [0.985, 0]]), w = lerp(0.72, 1.68, k), h = lerp(0.62, 1.58, k), x1 = AX + w, pull = bump(0.11, 0.31, u) + bump(0.88, 0.985, u);
+    const thud = bump(0.63, 0.69, u);
+    fit(back, AX, x1, 0, h, -0.6, -0.55); fit(sill, AX, x1, 0, 0.09, -0.55, 0.22); fit(left, AX, AX + 0.09, 0.09, h - 0.2, -0.55, 0.22); fit(right, x1 - 0.09, x1, 0.09, h - 0.2, -0.55, 0.22); fit(bar, AX, x1, h - 0.2, h, -0.55, 0.22);
+    lines.forEach((o, i) => fit(o, AX + 0.18, AX + 0.18 + (w - 0.36) * (i ? 0.6 : 0.9), h - 0.36 - i * 0.17, h - 0.29 - i * 0.17, -0.55, -0.52));
+    dots.forEach((d, i) => d.position.set(AX + 0.12 + i * 0.13, h - 0.1, 0.23));
+    W.scale.y = 1 - 0.04 * thud;
+    const fright = S(0.45, 0.48, u) * (1 - S(0.72, 0.78, u)), inside = S(0.57, 0.65, u) * (1 - S(0.74, 0.8, u));
+    const x = kf(u, [[0, 0.72], [0.48, 0.72], [0.52, 0.86], [0.61, -0.62], [0.77, -0.62], [0.86, 0.72]]), z = 0.82 - 0.98 * inside, walk = bump(0.52, 0.63, u) + bump(0.76, 0.87, u);
+    const y = 0.09 * inside + 0.05 * walk * Math.abs(sin(u * TAU * 18)) + 0.08 * bump(0.45, 0.5, u);
+    C.position.set(x, y, z); C.rotation.z = -0.05 * pull; me.pose(u, 0, fright * (1 - inside), 0, -0.3 * bump(0.02, 0.1, u) + 0.35 * bump(0.34, 0.43, u) + 0.25 * sin(u * TAU * 10) * bump(0.66, 0.76, u));
+    // big claw: on the corner while dragging, tucked against its side otherwise
+    const hold = 1 - S(0.36, 0.43, u) + S(0.82, 0.88, u), corner = [x1, h, 0.34], rest = [x - 0.46 + 0.1 * inside, y + 0.42, z + 0.34];
+    const hand = rest.map((v, i) => lerp(v, corner[i], hold)); hand[1] += 0.25 * sin(Math.PI * hold);
+    big([x - 0.24, y + 0.3, z + 0.1], hand, [0, 0.16, 0.12]); grip.position.set(hand[0], hand[1], hand[2] + 0.02); grip.scale.setScalar(1 - 0.12 * inside);
+    // small claw: up and snapping when the pointer comes
+    const up = S(0.43, 0.47, u) * (1 - S(0.53, 0.57, u)), snap = up * max(0, sin((u - 0.43) * TAU * 17)), idle = 0.2 + 0.15 * sin(u * TAU * 6);
+    const sh = [x + 0.24, y + 0.3, z + 0.1], to = [x + 0.48 - 0.1 * inside + 0.08 * up, y + 0.42 + 0.5 * up, z + 0.34];
+    small(sh, to, [0.12, 0.05, 0.1]); btn.position.set(...to); btn.position.z += 0.03; btn.scale.setScalar(1 - 0.12 * inside + 0.08 * up);
+    jaws.forEach((j, i) => { j.rotation.z = (i ? -1 : 1) * (0.6 * up * (1 - snap) + 0.06 * idle * (1 - up)); });
+    const come = S(0.38, 0.46, u), flee = S(0.56, 0.68, u), bite = bump(0.5, 0.56, u);
+    ptr.position.set(1.08 - 0.06 * come + 0.1 * flee + 0.1 * bite, 2.02 - 0.6 * come + 0.6 * flee + 0.12 * bite, 1.0); ptr.rotation.z = 0.25 * sin(u * TAU * 14) * bite; ptr.scale.setScalar(max(0.001, S(0.37, 0.41, u) * (1 - S(0.62, 0.68, u))));
+    hey(pop(0.45, 0.5, u) * (1 - S(0.56, 0.6, u)));
+  } };
+}
+function containerCrab() {
+  const { G, R } = stage(), green = '#3f8a5c', deep = '#2d6a45', steel = '#9fada6', x0 = -1.5, x1 = 0.5, zb = -0.78, zf = 0.08, H = 1.62;
+  // the container, open along its whole side, its door let down as a ramp
+  bx(R, green, x1 - x0, 0.12, zf - zb, (x0 + x1) / 2, H - 0.06, (zf + zb) / 2); bx(R, green, x1 - x0, 0.09, zf - zb, (x0 + x1) / 2, 0.045, (zf + zb) / 2);
+  for (const x of [x0 + 0.05, x1 - 0.05]) bx(R, green, 0.1, H, zf - zb, x, H / 2, (zf + zb) / 2);
+  for (const x of [x0 + 0.05, x1 - 0.05]) bx(R, steel, 0.13, H + 0.02, 0.09, x, H / 2, zf); for (const y of [0.04, H - 0.04]) bx(R, steel, x1 - x0, 0.09, 0.09, (x0 + x1) / 2, y, zf);
+  for (let i = 0; i < 12; i++) bx(R, deep, 0.07, 0.04, zf - zb, x0 + 0.15 + i * 0.155, H + 0.01, (zf + zb) / 2);
+  const ramp = bx(R, steel, x1 - x0, 0.05, 0.42, (x0 + x1) / 2, 0.04, zf + 0.22); ramp.rotation.x = 0.17;
+  // inside: its own street
+  const sky = own(bx(R, '#8fd0f5', x1 - x0 - 0.2, H - 0.2, 0.04, (x0 + x1) / 2, H / 2, zb + 0.02));
+  const sun = ball(R, '#ffe27a', 0.14, -0.55, 1.28, zb + 0.07, 1, 1, 0.3); for (const [dx, r] of [[0, 0.1], [0.12, 0.075], [-0.12, 0.07]]) ball(R, '#ffffff', r, -0.05 + dx, 1.3, zb + 0.07, 1, 0.8, 0.3);
+  bx(R, '#4a5070', x1 - x0 - 0.2, 0.02, 0.7, (x0 + x1) / 2, 0.1, -0.33); for (let i = 0; i < 5; i++) bx(R, '#ffd23e', 0.18, 0.012, 0.07, x0 + 0.3 + i * 0.38, 0.116, -0.2);
+  const T = grp(R, -1.13, 0.09, -0.6); bx(T, '#efe3c2', 0.42, 1.15, 0.2, 0, 0.575, 0); bx(T, '#c4567c', 0.52, 0.1, 0.26, 0, 1.19, 0);
+  rod(T, INK, [0.02, 0.56, 0.115], [0.02, 1.05, 0.115], 0.045); rod(T, INK, [0.02, 1.05, 0.115], [-0.11, 0.92, 0.115], 0.038); rod(T, INK, [-0.09, 0.56, 0.115], [0.13, 0.56, 0.115], 0.038);
+  const wins = [-1, 1].map((k) => own(bx(T, '#4a5070', 0.11, 0.14, 0.02, k * 0.1, 0.28, 0.105)));
+  const post = grp(R, 0.28, 0.09, -0.64); rod(post, '#2b3044', [0, 0, 0], [0, 1.02, 0], 0.035); rod(post, '#2b3044', [0, 1.02, 0], [-0.2, 1.06, 0.06], 0.03); const lamp = own(ball(post, '#8b917c', 0.11, -0.22, 0.98, 0.07));
+  const glow = grp(post, -0.22, 0.98, 0.07); for (let i = 0; i < 6; i++) { const a = -0.15 - i * (Math.PI - 0.3) / 5; rod(glow, '#fff3a8', [cos(a) * 0.16, sin(a) * 0.16, 0], [cos(a) * 0.27, sin(a) * 0.27, 0], 0.022); }
+  const { C, me } = frontCrab(R, 0.92);
+  const claws = [-1, 1].map((k) => ({ k, set: arm(R), hand: grp(R) })); claws.forEach(({ hand, k }) => { const r = k < 0 ? 0.19 : 0.13; ball(hand, '#f29bb0', r, 0, 0, 0, 0.8, 1, 0.8); for (const s of [-1, 1]) tube(hand, '#f29bb0', [[0, r * 0.4, 0], [s * r * 0.8, r * 1.2, 0], [s * r * 0.25, r * 1.85, 0]], r * 0.28); });
+  const hey = bang(R, 1.05, 1.25, 0.75), col = (o, a, b, t) => o.material.color.set(a).lerp(new THREE.Color(b), t);
+  return { G, tick(u) {
+    const fright = S(0.12, 0.16, u) * (1 - S(0.3, 0.36, u)), inx = S(0.17, 0.33, u) * (1 - S(0.78, 0.94, u)), home = S(0.33, 0.4, u) * (1 - S(0.74, 0.8, u));
+    const x = kf(u, [[0, 1.02], [0.17, 1.02], [0.33, -0.17], [0.44, -0.17], [0.56, -0.3], [0.68, -0.3], [0.77, -0.17], [0.8, -0.17], [0.93, 1.02]]), z = lerp(0.68, -0.27, S(0, 1, inx));
+    const walking = bump(0.17, 0.34, u) + bump(0.44, 0.57, u) + bump(0.67, 0.78, u) + bump(0.79, 0.95, u);
+    const y = 0.11 * S(0.2, 0.75, inx) + 0.04 * walking * Math.abs(sin(u * TAU * 22));
+    C.position.set(x, y, z); me.pose(u, 0.15 * bump(0.2, 0.34, u), fright, 0, -0.5 * bump(0.55, 0.69, u) + 0.2 * bump(0.01, 0.1, u));
+    const cheer = bump(0.56, 0.7, u);
+    claws.forEach(({ k, set, hand }) => { const to = [x + k * (0.42 - 0.04 * home), y + 0.32 + 0.1 * fright + (k < 0 ? 0.38 * cheer : 0) + 0.015 * sin(u * TAU * 6 + k), z + 0.22]; set([x + k * 0.18, y + 0.26, z + 0.08], to, [k * 0.08, -0.04, 0.08]); hand.position.set(...to); hand.rotation.z = -k * 0.2 + (k < 0 ? 0.3 * sin(u * TAU * 24) * cheer : 0); });
+    col(lamp, '#8b917c', '#fff3a8', home); glow.scale.setScalar(max(0.001, home * (1 + 0.1 * sin(u * TAU * 20)))); wins.forEach((o, i) => col(o, '#4a5070', '#ffd23e', S(0.38 + i * 0.03, 0.43 + i * 0.03, u) * (1 - S(0.74, 0.8, u))));
+    sun.position.x = -0.55 + 0.1 * sin(u * TAU); col(sky, '#8fd0f5', '#f7b98a', home);
+    hey(pop(0.11, 0.16, u) * (1 - S(0.22, 0.26, u)));
+  } };
+}
+// ---- hot-plug gecko: a part, not a reptile. Its tail is a drive sled that clicks out, and a fresh one slides out of its rump
+function geckoPlug() {
+  const G = new THREE.Group(), a = '#3cc3cf', b = '#22808f', p = '#e04fa8', q = '#f6a6d6', own_ = (o) => { o.material = o.material.clone(); return o; };
+  bx(G, '#262b3c', 3.4, 2.3, 0.08, 0, 0, -0.14); for (const [x, y, w, h] of [[-0.9, 0.9, 1.5, 0.05], [0.95, -0.66, 1.2, 0.05], [1.65, 0.2, 0.05, 1.5]]) bx(G, '#4a4f78', w, h, 0.03, x, y, -0.09);
+  const duct = bx(G, '#4a4f78', 3.4, 0.6, 0.1, 0, -1.14, 0.42); bx(G, '#6a70a0', 3.4, 0.07, 0.14, 0, -0.84, 0.42); duct.userData.detached = true;
+  const B = grp(G, 0.45, 0.1, 0.1);
+  // the body: a square housing with a slot in its rump
+  bx(B, a, 0.74, 0.66, 0.26, 0, 0, 0); for (const x of [-0.3, 0.3]) bx(B, b, 0.08, 0.7, 0.28, x, 0, 0);
+  bx(B, INK, 0.07, 0.56, 0.2, -0.37, 0, 0.05); for (const y of [-0.32, 0.32]) bx(B, q, 0.14, 0.09, 0.3, -0.38, y, 0.01);
+  for (const [x, y] of [[-0.1, 0.12], [0.1, -0.1], [0.12, 0.16]]) ball(B, p, 0.06, x, y, 0.135, 1, 1, 0.4);
+  const H = grp(B, 0.55, 0, 0.02); ball(H, a, 0.3, 0, 0, 0, 1.2, 1.05, 0.6); ball(H, a, 0.17, 0.27, 0, 0, 1.2, 1, 0.65);
+  const eyes = [-1, 1].map((s) => { const e = grp(H, 0.02, s * 0.23, 0.14); ball(e, '#ffe07a', 0.13, 0, 0, 0, 1, 1, 0.7); ball(e, INK, 0.065, 0, 0, 0.085, 0.65, 1.35, 0.6); return e; });
+  // legs end in suction plugs
+  const legs = [[0.28, 1], [0.28, -1], [-0.22, 1], [-0.22, -1]].map(([x, s], i) => { const g = grp(B, x, s * 0.3, -0.04), f = x > 0 ? 1 : -1; rod(g, a, [0, 0, 0], [0.18 * f, s * 0.24, 0], 0.09); ball(g, b, 0.09, 0.18 * f, s * 0.24, 0); rod(g, b, [0.18 * f, s * 0.24, 0], [0.22 * f, s * 0.46, -0.01], 0.07);
+    const foot = grp(g, 0.22 * f, s * 0.46, -0.02), cup = add(foot, new THREE.CylinderGeometry(0.17, 0.17, 0.07, 18), p); cup.rotation.x = Math.PI / 2; const lip = add(foot, new THREE.TorusGeometry(0.17, 0.035, 8, 18), q, 0, 0, 0.035); ball(foot, q, 0.06, 0, 0, 0.05, 1, 1, 0.7); return { g, s, i }; });
+  // a sled: metal caddy, rows of vent holes, a status lamp and a latch handle. Its inner end is at x 0
+  const sled = (par) => { const g = grp(par); bx(g, '#c9cfd8', 0.96, 0.5, 0.18, -0.48, 0, 0); bx(g, '#8d97b4', 0.11, 0.56, 0.22, -0.95, 0, 0); for (let i = 0; i < 4; i++) for (const y of [-0.12, 0.02]) bx(g, '#3b3f4c', 0.07, 0.08, 0.02, -0.72 + i * 0.13, y, 0.095);
+    const lamp = own_(ball(g, '#6cf06a', 0.085, -0.18, 0.12, 0.1, 1, 1, 0.6)); const latch = grp(g, -0.96, 0.25, 0.14); bx(latch, p, 0.1, 0.46, 0.08, -0.01, -0.22, 0); ball(latch, q, 0.075, -0.01, -0.42, 0.02); ball(latch, INK, 0.035, 0, 0, 0.045);
+    return { g, lamp, latch }; };
+  const old = sled(G), fresh = sled(B); old.g.userData.detached = true;
+  const click = grp(G); click.userData.detached = true; for (let i = 0; i < 6; i++) { const an = 0.5 + i * TAU / 6; rod(click, '#ffd23e', [cos(an) * 0.13, sin(an) * 0.13, 0], [cos(an) * 0.27, sin(an) * 0.27, 0], 0.025); }
+  const red = new THREE.Color('#ff3b4e'), green = new THREE.Color('#6cf06a'), off = new THREE.Color('#3b3f4c');
+  return { G, tick(u) {
+    const bad = S(0.1, 0.16, u), open = S(0.27, 0.32, u), out = S(0.33, 0.46, u), drop = max(0, (u - 0.47) / 0.15), grow = S(0.56, 0.72, u), shut = S(0.73, 0.78, u), happy = bump(0.8, 0.97, u);
+    const X = 0.45 - 0.35, gone = u >= 0.66;
+    B.position.set(0.45 + 0.05 * bump(0.3, 0.4, u) - 0.06 * bump(0.68, 0.74, u) + 0.03 * sin(u * TAU * 16) * happy, 0.1 + 0.01 * sin(u * TAU * 5), 0.1); B.scale.set(1 + 0.05 * bump(0.55, 0.64, u), 1 + 0.07 * bump(0.55, 0.64, u), 1);
+    // it looks back at its own tail when the lamp turns red, and again to admire the new one
+    H.rotation.z = 0.55 * (S(0.14, 0.2, u) - S(0.3, 0.36, u)) * sin(u * TAU * 6) * 0.5 + 0.12 * sin(u * TAU * 2); eyes.forEach((e) => { e.children[1].position.x = -0.06 * (S(0.13, 0.18, u) - S(0.42, 0.48, u)) - 0.06 * bump(0.76, 0.86, u); e.scale.y = blink(u, 0.07, 0.62, 0.9) * (1 + 0.15 * bump(0.14, 0.34, u)); });
+    legs.forEach(({ g, s, i }) => { g.rotation.z = 0.09 * sin(u * TAU * 3 + (i === 0 || i === 3 ? 0 : Math.PI)) + 0.18 * sin(u * TAU * 12 + i * 2) * happy; });
+    if (!gone) { old.g.visible = true; old.g.position.set(X - 0.42 * out, 0.1 - 1.25 * min(1, drop * drop), 0.15); old.g.rotation.z = -0.12 * drop; old.latch.rotation.z = -1.25 * open; } else old.g.visible = false;
+    old.lamp.material.color.copy(green).lerp(red, bad).lerp(off, bad * max(0, sin(u * TAU * 22)) * (1 - out));
+    fresh.g.position.set(-0.35, 0, 0.05); fresh.g.scale.set(max(0.001, grow), grow > 0.01 ? 1 : 0.001, grow > 0.01 ? 1 : 0.001); fresh.g.visible = u > 0.56;
+    fresh.latch.rotation.z = -1.25 * (1 - shut); fresh.lamp.material.color.copy(off).lerp(green, shut);
+    // the latch clicks: a spark at its hinge, going out and coming in
+    const c1 = bump(0.27, 0.35, u), c2 = bump(0.74, 0.82, u); click.scale.setScalar(max(0.001, c1 + c2)); click.position.set(B.position.x - 1.31, B.position.y + 0.25, 0.4);
+    // at the end of the loop the new sled is where the old one was at the start
+
+  } };
+}
 for (const k of Object.keys(HOMES)) sketch('hermit-' + k, () => hermit(k), 1.18, 0.68, 0, 7);
-sketch('rabbit', rabbit, 1.9, 0.95, 0, 6); sketch('rabbit-queue', rabbitQueue, 1.9, 0.95, 0, 5); sketch('boot', boot, 1.7, 1.2, 0, 6); sketch('boot-small', bootee, 1.25, 0.72, 0, 5);
-sketch('looper', looper, 1.75, 0.4, 0, 4); sketch('looper-climb', looperClimb, 1.85, 1.0, 0, 4); sketch('gecko', gecko, 1.54, 0, 1, 7); sketch('gecko-card', () => gecko('card'), 1.54, 0, 1, 7); sketch('gecko-wire', geckoWire, 1.54, 0, 1, 7);
+sketch('hermit-window', windowCrab, 1.4, 0.98, 0, 8); sketch('hermit-container', containerCrab, 1.32, 0.86, 0, 8);
+sketch('rabbit', rabbit, 1.46, 0.95, 1, 7); sketch('rabbit-queue', rabbitQueue, 1.9, 0.95, 0, 5); sketch('boot', boot, 1.7, 1.2, 0, 6); sketch('boot-small', bootee, 1.25, 0.72, 0, 5);
+sketch('looper', looper, 1.75, 0.4, 0, 4); sketch('looper-climb', looperClimb, 1.56, 1.28, 0, 4); sketch('gecko', geckoPlug, 1.64, 0, 1, 7); sketch('gecko-card', () => gecko('card'), 1.54, 0, 1, 7); sketch('gecko-wire', geckoWire, 1.54, 0, 1, 7);

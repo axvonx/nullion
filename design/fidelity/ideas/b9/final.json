@@ -1,0 +1,262 @@
+[
+ {
+  "id": "cm-leak",
+  "name": "Leaky jug",
+  "tagline": "Corked as tight as it goes, and still losing.",
+  "look": "A round clay jug sitting flat on its base, with a window in its belly full of glowing blue beads. It rams its cork home, but beads burst out through cracks in its sides; it claps a hand over one place and then another, more break out lower down, and it watches its window run empty.",
+  "why": "A transistor that is switched off still lets a little current through. Billions of them add up to real wasted power.",
+  "source": "https://en.wikipedia.org/wiki/Subthreshold_conduction",
+  "dup": "No jug or leak creature in the game. The nearest scenery shows metal wearing away, which is a different fault.",
+  "refs": [],
+  "took": "The body is a vessel, so its fault is losing what it holds.",
+  "layers": [
+   {
+    "layer": "cmos",
+    "form": "Leaky jug",
+    "differs": "The beads slip out through its walls faster than it can plug the places.",
+    "rarity": "common",
+    "sketch": "cm-leak-cmos"
+   }
+  ]
+ },
+ {
+  "id": "cm-antenna",
+  "name": "Long-tail lantern",
+  "tagline": "Its tail is so long that it catches trouble.",
+  "look": "A small orange lantern on stubby legs with a flame that has eyes, trailing a very long wire that curls up high. Violet sparks land on the curl and run down the wire into it until its pane cracks; the next time it stamps a yellow spike into the floor first and the sparks drain away.",
+  "why": "While a chip is being made, a long loose wire can collect electric charge and punch through the very thin insulation of a transistor. Giving the charge another way out protects it.",
+  "source": "https://en.wikipedia.org/wiki/Antenna_effect",
+  "dup": "Nothing in the game shows this. Two other sketches use lightning for other ideas.",
+  "refs": [],
+  "took": "A flame that is also its face, so its state shows in its size and colour.",
+  "layers": [
+   {
+    "layer": "cmos",
+    "form": "Long-tail lantern",
+    "differs": "Sparks run down its tail and crack it, until it grounds itself.",
+    "rarity": "rare",
+    "sketch": "cm-antenna-cmos"
+   }
+  ]
+ },
+ {
+  "id": "cm-darkblock",
+  "name": "Too-hot tower",
+  "tagline": "It can never wake all of itself at once.",
+  "look": "A walking apartment block on two brick legs, whose lit windows are open eyes and dark windows are shut ones, with a thermometer on the roof. It opens one eye, then another, then another; at the fourth it turns red and steams, and one has to close again.",
+  "why": "A chip holds more transistors than it can power at once without overheating. Part of it is always kept dark.",
+  "source": "https://en.wikipedia.org/wiki/Dark_silicon",
+  "dup": "No creature or scenery in this place shows it.",
+  "refs": [],
+  "took": "A body that is a window onto its inner state.",
+  "layers": [
+   {
+    "layer": "cmos",
+    "form": "Too-hot tower",
+    "differs": "Opening a fourth window overheats it, so another must shut.",
+    "rarity": "uncommon",
+    "sketch": "cm-darkblock-cmos"
+   }
+  ]
+ },
+ {
+  "id": "li-opc",
+  "name": "Lumpy stencil",
+  "tagline": "Drawn wrong on purpose, to come out right.",
+  "look": "A golden frame walking on its own corner knobs, with a lamp on a jointed stalk, beside a small screen. Its square hole throws a lumpy blob, so it pushes little square bites into every corner and the shape on the screen turns into a crisp square.",
+  "why": "Chip patterns are printed smaller than light likes to draw. So the mask is deliberately drawn wrong for the print to come out right.",
+  "source": "https://en.wikipedia.org/wiki/Optical_proximity_correction",
+  "dup": "The layer has mask scenery, but none of it shows the correcting.",
+  "refs": [],
+  "took": "The gap in the body does the acting.",
+  "layers": [
+   {
+    "layer": "litho",
+    "form": "Lumpy stencil",
+    "differs": "It deforms its own hole until the print is square.",
+    "rarity": "uncommon",
+    "sketch": "li-opc-litho"
+   }
+  ]
+ },
+ {
+  "id": "li-droplet",
+  "name": "Flattened drop",
+  "tagline": "Squashed, burst and caught, then born again.",
+  "look": "A silver drop wearing its nozzle as a hat, between two dish mirrors on stick legs. A small gun taps it flat like a plate, a second shot bursts it into a violet star, the dishes bounce the light down, and a new drop grows under the hat.",
+  "why": "The newest chip printers make their light by hitting falling droplets of tin twice with a laser. The light is then steered with mirrors.",
+  "source": "https://en.wikipedia.org/wiki/Extreme_ultraviolet_lithography",
+  "dup": "The layer has a stray speck of light as a critter, which is a different idea.",
+  "refs": [],
+  "took": "Each shape arrives on its beat and leaves.",
+  "layers": [
+   {
+    "layer": "litho",
+    "form": "Flattened drop",
+    "differs": "It is flattened, then burst into light that its mirrors catch.",
+    "rarity": "rare",
+    "sketch": "li-droplet-litho"
+   }
+  ]
+ },
+ {
+  "id": "li-etcher",
+  "name": "Pyramid top",
+  "tagline": "However it tries, it leaves the same hole.",
+  "look": "A green glass pyramid, point down, spinning under a single eye above a block of crystal. It dives in once, leans over to try a different angle, and leaves a second hole with exactly the same slopes.",
+  "why": "Some etching liquids eat a silicon crystal much faster along some faces than others. So the crystal, not the tool, decides the shape of the hole.",
+  "source": "https://en.wikipedia.org/wiki/Etching_(microfabrication)",
+  "dup": "The layer has a scenery of straight-walled trenches, the other kind of etching.",
+  "refs": [],
+  "took": "One shape that can only make one shape.",
+  "layers": [
+   {
+    "layer": "litho",
+    "form": "Pyramid top",
+    "differs": "Its holes always have the same slanted sides.",
+    "rarity": "common",
+    "sketch": "li-etcher-litho"
+   }
+  ]
+ },
+ {
+  "id": "bg-sidestep",
+  "name": "Sidestep lantern",
+  "tagline": "It can only fall straight, and the landing is off to one side.",
+  "look": "A yellow lantern with a flame for a face and a little propeller, on a high ledge with a lower ledge off to the right. It drops, misses and only gives off warmth; on its second try a passing wave of blue beads shoves it sideways, it lands and blazes.",
+  "why": "Silicon is bad at making light because its electrons need a sideways kick at the same moment as they drop. Without the kick the energy mostly ends up as heat.",
+  "source": "https://en.wikipedia.org/wiki/Direct_and_indirect_band_gaps",
+  "dup": "A diode in the scenery shows light from a drop, but not why silicon is poor at it.",
+  "refs": [],
+  "took": "Wanting something, shown only by movement.",
+  "layers": [
+   {
+    "layer": "bandgap",
+    "form": "Sidestep lantern",
+    "differs": "Only a sideways shove lets it land and light up.",
+    "rarity": "rare",
+    "sketch": "bg-sidestep-bandgap"
+   }
+  ]
+ },
+ {
+  "id": "bg-bloch",
+  "name": "Ghost ring",
+  "tagline": "Slips through order, breaks on a flaw.",
+  "look": "A hoop of blue beads with two eyes, pinching and swelling as it glides along a straight row of atoms. When one atom jolts out of line it smashes into it, scatters, gathers itself and carries on.",
+  "why": "An electron slips through a perfectly regular crystal without bumping. It is the flaws and the shaking that get in its way.",
+  "source": "https://en.wikipedia.org/wiki/Electrical_resistivity_and_conductivity",
+  "dup": "A ripple tank and a wall-passing drifter are near, but neither is about moving through a crystal.",
+  "refs": [],
+  "took": "A shape that keeps time with its setting.",
+  "layers": [
+   {
+    "layer": "bandgap",
+    "form": "Ghost ring",
+    "differs": "It passes every atom but the crooked one.",
+    "rarity": "uncommon",
+    "sketch": "bg-bloch-bandgap"
+   }
+  ]
+ },
+ {
+  "id": "bg-dots",
+  "name": "Nest of glass balls",
+  "tagline": "Same stuff, four sizes, four colours.",
+  "look": "Four hollow wire globes stacked from big to tiny, with a bead rattling in each and eyes on top. A small lamp sweeps one white beam over it, and the globes answer in turn in red, amber, green and blue.",
+  "why": "In a tiny enough speck of semiconductor, size alone sets the colour of the light it gives back. The smaller the speck, the bluer the light.",
+  "source": "https://en.wikipedia.org/wiki/Quantum_dot",
+  "dup": "Light going in and out is in the scenery already, but nothing about size setting colour.",
+  "refs": [],
+  "took": "Each shape has its own note.",
+  "layers": [
+   {
+    "layer": "bandgap",
+    "form": "Nest of glass balls",
+    "differs": "One beam, and every size answers in another colour.",
+    "rarity": "uncommon",
+    "sketch": "bg-dots-bandgap"
+   }
+  ]
+ },
+ {
+  "id": "bg-wide",
+  "name": "Tall-step stool",
+  "tagline": "The floor is burning and it has hardly noticed.",
+  "look": "A tall teal stool with one big eye and a marble on its low step, next to a squat brown stool with its own marble, both on a hot plate. The plate glows, the squat one’s marble leaps up and it hops about wildly, while the tall one only glances across.",
+  "why": "Materials with a wider band gap keep working at temperatures where silicon starts to conduct on its own.",
+  "source": "https://en.wikipedia.org/wiki/Wide-bandgap_semiconductor",
+  "dup": "Scenery shows the gap itself, not what a bigger one is for.",
+  "refs": [],
+  "took": "The same heat on a different material gives different behaviour.",
+  "layers": [
+   {
+    "layer": "bandgap",
+    "form": "Tall-step stool",
+    "differs": "Heat sends the low step’s marble up, and leaves the tall one alone.",
+    "rarity": "common",
+    "sketch": "bg-wide-bandgap"
+   }
+  ]
+ },
+ {
+  "id": "la-hide",
+  "name": "Tiled bubble",
+  "tagline": "What it swallows is written on its skin.",
+  "look": "A dark floating ball covered in little tiles marked 0 and 1, with one eye. It swallows a glowing bit, swells and sprouts one bright new tile; later it gives off a spark, sheds a tile and shrinks.",
+  "why": "The most information a region can hold grows with the area of its surface, not its volume, and black holes reach that limit. Black holes are also expected to shrink slowly by giving off radiation.",
+  "source": "https://en.wikipedia.org/wiki/Bekenstein_bound",
+  "dup": "A ring in the scenery marks the limit of the place, not this rule.",
+  "refs": [],
+  "took": "The surface does everything and the inside is absence.",
+  "layers": [
+   {
+    "layer": "landauer",
+    "form": "Tiled bubble",
+    "differs": "Each thing swallowed adds one tile of skin.",
+    "rarity": "rare",
+    "sketch": "la-hide-landauer"
+   }
+  ]
+ },
+ {
+  "id": "la-ratchet",
+  "name": "Stuck winch",
+  "tagline": "Only climbs while it keeps a cool head.",
+  "look": "A toothed wheel with paddles winds a gold weight up on a rope, held by a catch with one big eye. Hot specks batter the paddles the whole time: while the catch is frosty blue the weight climbs click by click, and when it turns as red as the specks it rattles loose and the weight sinks back down.",
+  "why": "Random jiggling cannot be turned into work when everything is at the same temperature. It can once one part is colder than another.",
+  "source": "https://en.wikipedia.org/wiki/Brownian_ratchet",
+  "dup": "Other places have ordinary ratchets; none is about heat.",
+  "refs": [],
+  "took": "Two parts answering each other.",
+  "layers": [
+   {
+    "layer": "landauer",
+    "form": "Stuck winch",
+    "differs": "The wheel winds the weight up while its catch is cold; the catch heats to the colour of the specks, the wheel slips and the weight sinks to the floor and stays; cooled again, it climbs.",
+    "rarity": "common",
+    "sketch": "la-ratchet-landauer"
+   }
+  ]
+ },
+ {
+  "id": "la-tweezer",
+  "name": "Light hands",
+  "tagline": "Forgetting one bit warms the room.",
+  "look": "Two hands made of light hold a glass bead with one eye over a saddle with two hollows, marked 0 and 1. They press the ridge flat, tip the bead into the 0 side, and rings of warmth rise from it.",
+  "why": "In 2012 a laboratory held a tiny bead with laser light, erased the one bit it stood for and measured the heat that had to come out.",
+  "source": "https://en.wikipedia.org/wiki/Landauer%27s_principle",
+  "dup": "A bellows in the scenery also shows erasing; this one shows the experiment that measured it.",
+  "refs": [],
+  "took": "Plain shapes of light moving in step.",
+  "layers": [
+   {
+    "layer": "landauer",
+    "form": "Light hands",
+    "differs": "Whatever side the bead was on, it ends on 0, and gives off warmth.",
+    "rarity": "uncommon",
+    "sketch": "la-tweezer-landauer"
+   }
+  ]
+ }
+]

@@ -3,7 +3,7 @@
   "id": "mayfly",
   "name": "Mayfly",
   "tagline": "Every hop costs it a piece of tail.",
-  "look": "A golden mayfly with tall clear wings and three long tail threads, a bright bead on each. It flies through a row of relay rings and each one takes a bead; when none are left it turns grey and pops, and a fresh one appears.",
+  "look": "A golden mayfly with tall clear wings, whose tail is a stack of three lit glass pieces. Each relay ring it flies through keeps one piece, and when the last is gone it goes grey, drops and pops, and a fresh one appears.",
   "why": "Every piece of data crossing the internet carries a count of how many more stops it may make. Each router takes one off, so a lost packet cannot wander forever.",
   "source": "https://en.wikipedia.org/wiki/Time_to_live",
   "dup": "No mayfly or hop-limit item found in the game. The bird on this layer is the pigeon-like carrier.",
@@ -16,12 +16,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:Callibaetis_pictus_male_imago_side.jpg"
    }
   ],
-  "took": "Large eyes, upright see-through wings, a curved banded abdomen and very long tail threads.",
+  "took": "Large eyes, upright see-through wings and two fine tail threads. The tail was swapped for something that can only be counted.",
   "layers": [
    {
     "layer": "internet",
     "form": "Hop mayfly",
-    "differs": "Flies through three relay rings, losing one of the three beads on its long tail threads at each, then greys and pops; a new one appears.",
+    "differs": "Flies through three relay rings, leaving one lit piece of its own body in each, getting shorter every time, then goes dark and falls.",
     "rarity": "common",
     "sketch": "mayfly-internet"
    }
@@ -31,7 +31,7 @@
   "id": "possum",
   "name": "Possum",
   "tagline": "One face out front, many riding behind.",
-  "look": "A grey possum with a white face, black eye patches and a long pink tail. On the internet she wears a small purple mask and carries her young; deeper down a young one lies on its back with a ticket until its parent takes it.",
+  "look": "A grey possum with a white face and black eye patches. On the internet she wears a purple mask and her side is a block of numbered pigeonholes where her young ride; deeper down parent and little one are inflatable with seams, wear matching numbered brass tokens, and a finished little one lies flat under its token.",
   "why": "A home router shows the world a single address for every device behind it and remembers who asked for what. A finished program stays on the books, neither running nor gone, until its parent picks up the result.",
   "source": "https://en.wikipedia.org/wiki/Network_address_translation and https://man7.org/linux/man-pages/man2/wait.2.html",
   "dup": "No possum or zombie found in the game. The Horned Daemon is a running background program, the opposite state.",
@@ -51,19 +51,19 @@
     "url": "https://commons.wikimedia.org/wiki/File:PlayingPossum.jpg"
    }
   ],
-  "took": "The young ride in a row along the mother's back. The white face, pointed snout and thin bare tail carry the animal even when it is flopped on the ground.",
+  "took": "The white face, pointed snout and black ears carry the animal, even on a flat skin. One mother became the sorting cabinet for her young; deeper down the whole family became blow-up toys.",
   "layers": [
    {
     "layer": "internet",
     "form": "Masquerade opossum",
-    "differs": "One young one posts a letter; the parcel that comes out of the mailbox reaches her nose and she passes it back to that same one.",
+    "differs": "A letter from the young one in hole 2 goes out through her one mouth; the parcel comes back to the same mouth, a flag pops over hole 2 and the parcel drops in there.",
     "rarity": "uncommon",
     "sketch": "possum-internet"
    },
    {
     "layer": "userspace",
     "form": "Zombie Possum",
-    "differs": "Lies stiff, peeking with one eye; a parent twice its size, in an apron, comes from behind a stump and takes the ticket, the little one springs up and bursts, and a new one drops into its place.",
+    "differs": "The little one gives its things back and goes flat, but its numbered token stays standing while the parent, who wears the same number, is busy; only when the parent looks round and takes the token does the empty skin vanish.",
     "rarity": "rare",
     "sketch": "possum-userspace"
    }
@@ -73,7 +73,7 @@
   "id": "marmot",
   "name": "Marmot",
   "tagline": "Bonk, wait, wait longer.",
-  "look": "A plump brown marmot with buck teeth and a red collar, sharing a ledge with a neighbour in a blue one. They pop up together, knock heads and duck, waiting longer underground each time until each gets through alone.",
+  "look": "A plump brown marmot whose neck is an egg timer, with its furry head sitting on top, and a neighbour built the same way. After each head-bump they sink into their burrows until only the timers show, and each timer is bigger than the last.",
   "why": "When two machines talk at once on a shared line, each pauses a random while before trying again. The pause range doubles after every new clash, which soon lets one of them through.",
   "source": "https://en.wikipedia.org/wiki/Exponential_backoff",
   "dup": "No marmot or backoff item found in the game. Not the rabbit already proposed.",
@@ -86,12 +86,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:Yellow-bellied_Marmot_on_Tundra_Rocks_(52350661431).jpg"
    }
   ],
-  "took": "Rust-brown coat, pale muzzle, small round ears and the upright lookout pose over a ledge.",
+  "took": "Rust-brown coat, pale muzzle, small round ears and buck teeth, with an egg timer where the neck should be.",
   "layers": [
    {
     "layer": "internet",
     "form": "Backoff marmot",
-    "differs": "Two heads pop from two burrows and collide; dots count the growing wait.",
+    "differs": "Two bump heads, turn their timers over and wait for the sand; after the next bump the timers are about twice the size, one runs out first and that marmot gets up alone.",
     "rarity": "rare",
     "sketch": "marmot-internet"
    }
@@ -101,7 +101,7 @@
   "id": "fetch-dog",
   "name": "Fetching dog",
   "tagline": "Already fetching what you have not asked for.",
-  "look": "A golden dog with floppy brown ears and a brown patch over one eye, always the same face. It is a plump retriever with a page in its mouth, a long-legged racer on a forked jetty, or a round puppy chasing its own tail.",
+  "look": "A golden dog with floppy brown ears and a brown patch over one eye, always the same face. In the browser its middle is a tape measure; elsewhere it is a long-legged racer on a forked jetty, or a round puppy chasing its own tail.",
   "why": "Computers like to get ahead of you: a browser loads the next page early, and a processor guesses which way a program will go. Waiting can look just as busy, as when a processor spins in a loop asking whether it may go yet.",
   "source": "https://en.wikipedia.org/wiki/Link_prefetching, https://en.wikipedia.org/wiki/Speculative_execution, https://en.wikipedia.org/wiki/Spectre_(security_vulnerability) and https://en.wikipedia.org/wiki/Spinlock",
   "dup": "No dog creature found in the game. The guessing idea is close to the Switchman's Lever prop, and the spinning puppy shares its idea with the Busy Wheel prop.",
@@ -114,12 +114,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:Happy_2.jpg"
    }
   ],
-  "took": "Ears flying, tongue out and a front paw lifted mid-run.",
+  "took": "Ears flying, tongue out and a paw lifted mid-run. The long reach for the next page became a middle that unrolls like a tape.",
   "layers": [
    {
     "layer": "browser",
     "form": "Prefetch retriever",
-    "differs": "Dashes off unasked for page 2 while its reader is still on page 1; the reader gets up and leaves, and the dog flicks the page into the bin.",
+    "differs": "While its back half stays beside a reader, its front half reels out, brings the next page before the reader has finished this one and holds it ready, so it is there the moment the page is turned.",
     "rarity": "common",
     "sketch": "fetch-dog-browser"
    },
@@ -143,7 +143,7 @@
   "id": "angler",
   "name": "Anglerfish",
   "tagline": "That padlock is not on your side.",
-  "look": "A deep-purple anglerfish swimming through the air, with bright eyes, a mouth full of teeth and a big padlock dangling in front. A mouse pointer drifts up to the padlock and the jaws swing open.",
+  "look": "A flat painted stall front with bright eyes, a striped awning, two toothed shutters for jaws and a padlock dangling from a pole. It eats the mouse pointer that clicks the padlock, then turns side on and is as thin as card.",
   "why": "A fake page copies the signs you trust so that you hand over your password. A padlock alone does not tell you who is behind it.",
   "source": "https://en.wikipedia.org/wiki/Phishing",
   "dup": "No anglerfish or phishing item found in the game.",
@@ -156,12 +156,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:Hal_-_Melanocetus_johnsonii_-_4.jpg"
    }
   ],
-  "took": "The huge underslung jaw with needle teeth, the small eye, the back fin and the single stalk on the forehead.",
+  "took": "The needle teeth, the lure on a stalk and the deep purple of the fish, painted on a board with nothing behind it.",
   "layers": [
    {
     "layer": "browser",
     "form": "Phishing angler",
-    "differs": "Dangles a padlock lure, swallows the pointer that comes to click it, then spits it out.",
+    "differs": "A pointer clicks the padlock, the shutters fly open and snap shut on it, and the front turns side on to show there is nothing there.",
     "rarity": "rare",
     "sketch": "angler-browser"
    }
@@ -171,7 +171,7 @@
   "id": "hoop-snake",
   "name": "Hoop snake",
   "tagline": "Round and round, with no way out.",
-  "look": "A banded snake with big amber eyes that holds a tail in its mouth and rolls like a hoop. On its own it finally lets go and sits dizzy; as a pair, each holds the other's tail and they never stop.",
+  "look": "A snake with big amber eyes. In the browser it is a chain of arrows with a socket for a mouth and a plug for a tail, rolling as a hoop; as a pair of banded snakes, each holds the other's tail and they never stop.",
   "why": "A web page that keeps sending you back to itself goes round until the browser gives up. Two objects that point at each other can keep each other alive for a computer that only counts who is pointing.",
   "source": "https://en.wikipedia.org/wiki/URL_redirection, https://docs.python.org/3/library/gc.html and https://doc.rust-lang.org/book/ch15-06-reference-cycles.html",
   "dup": "No snake found in the game. The Reference Counter and Weak Reference props cover neighbouring ideas but do not show the loop.",
@@ -184,12 +184,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:Ouroboros_on_a_cemetery_door_(cropped).jpg"
    }
   ],
-  "took": "A closed ring with the head resting over the tail, the body thinning towards it.",
+  "took": "A closed ring with the head resting over the tail. The bands became arrows, so each piece sends you on to the next.",
   "layers": [
    {
     "layer": "browser",
     "form": "Redirect hoop snake",
-    "differs": "One snake rolls to and fro, lets go of its tail, flops and sees stars.",
+    "differs": "A ring of arrows rolls to and fro, pulls its plug out of its own mouth, flops and sees stars, then plugs back in.",
     "rarity": "mythic",
     "sketch": "hoop-snake-browser"
    },
@@ -206,7 +206,7 @@
   "id": "giraffe",
   "name": "Long-haul giraffe",
   "tagline": "Plenty on the way before the first bite lands.",
-  "look": "A tall orange giraffe with brown patches and dark-tipped horns, nibbling from a little tree. Mouthful after mouthful travels down its long neck until the tree is bare, and only when they have all arrived does a single tick travel back up.",
+  "look": "An orange giraffe with brown patches whose neck is a ribbed hose wound on a reel in its shoulder. The hose unrolls all the way to a tree, each mouthful swells it on the way down to the belly, and only when all have arrived does a single tick travel back up.",
   "why": "On a long, fast connection a lot of data is on its way before the first word comes back to say it arrived. A sender that waits for each reply before sending more would leave that long road nearly empty.",
   "source": "https://en.wikipedia.org/wiki/Bandwidth-delay_product",
   "dup": "No giraffe or idea about data in flight found in the game.",
@@ -219,12 +219,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:Giraffe_standing.jpg"
    }
   ],
-  "took": "A sloping back, a very long neck with a mane, patchwork coat, two knobbed horns and a tufted tail.",
+  "took": "Patchwork coat, knobbed horns and tufted tail on a neck that pays out and winds back like a hose.",
   "layers": [
    {
     "layer": "internet",
     "form": "Long-haul giraffe",
-    "differs": "Bites four times in a row, four lumps slide down the neck, and only then does one tick come back.",
+    "differs": "Reels its neck out to the tree and bites four times; each mouthful slides down the hose as a long swelling into a bulging belly, one tick comes back, and the neck winds in.",
     "rarity": "rare",
     "sketch": "giraffe-internet"
    }

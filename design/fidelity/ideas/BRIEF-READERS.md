@@ -13,6 +13,7 @@ For each card write one JSON object:
 
 - `card`: its number
 - `is`: what the creature or thing looks like, in the first words that come to you
+- `sort`: what sort of being or thing it is, in your own words, as you would explain it to someone who can't see it; say what its body is made of
 - `happens`: what happens from start to end, in one or two plain sentences, as you would tell a friend
 - `point`: what you take the joke or the point to be; "none that I can see" is a good answer
 - `saw`: what in the pictures made you say so (shapes, colours, which stills)
