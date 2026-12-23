@@ -974,5 +974,753 @@
    "faraday fa526",
    null
   ]
+ ],
+ "Cortex-A12": [
+  [
+   "cortex-a12",
+   null
+  ]
+ ],
+ "ARM1156T2F-S": [
+  [
+   "arm1156t2f-s",
+   null
+  ],
+  [
+   "arm1156t2f",
+   null
+  ]
+ ],
+ "Apple Zephyr": [
+  [
+   "zephyr",
+   "apple"
+  ],
+  [
+   "apple zephyr",
+   null
+  ]
+ ],
+ "Cortex-M52": [
+  [
+   "cortex-m52",
+   null
+  ]
+ ],
+ "Apple Vortex": [
+  [
+   "vortex",
+   "apple"
+  ],
+  [
+   "apple vortex",
+   null
+  ]
+ ],
+ "Falkor": [
+  [
+   "falkor",
+   "qualcomm"
+  ],
+  [
+   "qualcomm falkor",
+   null
+  ]
+ ],
+ "Sheeva": [
+  [
+   "sheeva",
+   "marvell"
+  ],
+  [
+   "sheeva",
+   "cpu"
+  ],
+  [
+   "sheeva",
+   "arm"
+  ]
+ ],
+ "Blizzard": [
+  [
+   "blizzard",
+   "apple"
+  ],
+  [
+   "apple blizzard",
+   null
+  ]
+ ],
+ "ARM7EJ-S": [
+  [
+   "arm7ej-s",
+   null
+  ],
+  [
+   "arm7ej",
+   null
+  ]
+ ],
+ "ARM710T": [
+  [
+   "arm710t",
+   null
+  ]
+ ],
+ "ARM966E-S": [
+  [
+   "arm966e-s",
+   null
+  ]
+ ],
+ "Hurricane": [
+  [
+   "hurricane",
+   "apple"
+  ],
+  [
+   "apple hurricane",
+   null
+  ]
+ ],
+ "Cavium ThunderX": [
+  [
+   "thunderx",
+   null
+  ],
+  [
+   "cavium thunderx",
+   null
+  ]
+ ],
+ "Samsung M2": [
+  [
+   "samsung m2",
+   "exynos"
+  ],
+  [
+   "exynos m2",
+   null
+  ]
+ ],
+ "ARM Cortex-A12": [
+  [
+   "arm cortex-a12",
+   null
+  ],
+  [
+   "cortex-a12",
+   null
+  ]
+ ],
+ "ARM600": [
+  [
+   "arm600",
+   null
+  ]
+ ],
+ "Saphira": [
+  [
+   "saphira",
+   "qualcomm"
+  ],
+  [
+   "qualcomm saphira",
+   null
+  ]
+ ],
+ "ARM710": [
+  [
+   "arm710",
+   null
+  ]
+ ],
+ "Mongoose": [
+  [
+   "mongoose",
+   "samsung"
+  ],
+  [
+   "samsung mongoose",
+   null
+  ],
+  [
+   "mongoose",
+   "exynos"
+  ]
+ ],
+ "ARM968E-S": [
+  [
+   "arm968e-s",
+   null
+  ]
+ ],
+ "ARM9E-S": [
+  [
+   "arm9e-s",
+   null
+  ]
+ ],
+ "FA726TE": [
+  [
+   "fa726te",
+   null
+  ]
+ ],
+ "Marvell PJ4": [
+  [
+   "marvell pj4",
+   null
+  ],
+  [
+   "pj4",
+   "marvell"
+  ],
+  [
+   "marvell p4j",
+   null
+  ]
+ ],
+ "SC210": [
+  [
+   "sc210",
+   "arm"
+  ]
+ ],
+ "A64FX": [
+  [
+   "a64fx",
+   null
+  ],
+  [
+   "fujitsu a64fx",
+   null
+  ]
+ ],
+ "Qualcomm Scorpion": [
+  [
+   "qualcomm scorpion",
+   null
+  ],
+  [
+   "scorpion",
+   "snapdragon"
+  ]
+ ],
+ "ARM Cortex-A17": [
+  [
+   "arm cortex-a17",
+   null
+  ],
+  [
+   "cortex-a17",
+   null
+  ]
+ ],
+ "Neoverse E2": [
+  [
+   "neoverse e2",
+   null
+  ]
+ ],
+ "Marvell Sheeva": [
+  [
+   "marvell sheeva",
+   null
+  ],
+  [
+   "sheeva",
+   "marvell"
+  ]
+ ],
+ "Apple Everest": [
+  [
+   "everest",
+   "apple"
+  ],
+  [
+   "apple everest",
+   null
+  ]
+ ],
+ "Apple Thunder": [
+  [
+   "thunder",
+   "apple"
+  ],
+  [
+   "apple thunder",
+   null
+  ]
+ ],
+ "X-Gene": [
+  [
+   "x-gene",
+   null
+  ],
+  [
+   "applied micro x-gene",
+   null
+  ]
+ ],
+ "PJ4B": [
+  [
+   "pj4b",
+   null
+  ],
+  [
+   "marvell pj4b",
+   null
+  ]
+ ],
+ "Marvell ThunderX3": [
+  [
+   "thunderx3",
+   null
+  ],
+  [
+   "marvell thunderx3",
+   null
+  ]
+ ],
+ "Apple Sawtooth": [
+  [
+   "sawtooth",
+   "apple"
+  ],
+  [
+   "apple sawtooth",
+   null
+  ]
+ ],
+ "ARM7DI": [
+  [
+   "arm7di",
+   null
+  ]
+ ],
+ "ARM9EJ-S": [
+  [
+   "arm9ej-s",
+   null
+  ]
+ ],
+ "SC200": [
+  [
+   "sc200",
+   "arm"
+  ]
+ ],
+ "Cortex-R82": [
+  [
+   "cortex-r82",
+   null
+  ]
+ ],
+ "ARM1156": [
+  [
+   "arm1156",
+   null
+  ]
+ ],
+ "K12": [
+  [
+   "amd k12",
+   null
+  ],
+  [
+   "k12",
+   "amd"
+  ]
+ ],
+ "Krait": [
+  [
+   "krait",
+   "qualcomm"
+  ],
+  [
+   "krait",
+   "cpu"
+  ]
+ ],
+ "Denver 2": [
+  [
+   "denver 2",
+   "nvidia"
+  ],
+  [
+   "nvidia denver 2",
+   null
+  ]
+ ],
+ "Apple Mistral": [
+  [
+   "mistral",
+   "apple"
+  ],
+  [
+   "apple mistral",
+   null
+  ]
+ ],
+ "SC110": [
+  [
+   "sc110",
+   "arm"
+  ]
+ ],
+ "Samsung M1": [
+  [
+   "samsung m1",
+   "core"
+  ],
+  [
+   "samsung m1",
+   "exynos"
+  ],
+  [
+   "exynos m1",
+   "core"
+  ]
+ ],
+ "FA626": [
+  [
+   "fa626",
+   null
+  ]
+ ],
+ "Scorpion": [
+  [
+   "scorpion",
+   "qualcomm"
+  ],
+  [
+   "scorpion",
+   "cpu"
+  ]
+ ],
+ "FA606TE": [
+  [
+   "fa606te",
+   null
+  ]
+ ],
+ "ARM11MPCore": [
+  [
+   "arm11mpcore",
+   null
+  ],
+  [
+   "arm11 mpcore",
+   null
+  ]
+ ],
+ "Cortex-A17": [
+  [
+   "cortex-a17",
+   null
+  ],
+  [
+   "arm cortex-a17 mpcore",
+   null
+  ]
+ ],
+ "FA626TE": [
+  [
+   "fa626te",
+   null
+  ]
+ ],
+ "Cortex-X1C": [
+  [
+   "cortex-x1c",
+   null
+  ]
+ ],
+ "ARM610": [
+  [
+   "arm610",
+   null
+  ]
+ ],
+ "Broadcom Brahma-B15": [
+  [
+   "brahma-b15",
+   null
+  ],
+  [
+   "broadcom brahma-b15",
+   null
+  ],
+  [
+   "brahma b15",
+   null
+  ]
+ ],
+ "ARM7DMI": [
+  [
+   "arm7dmi",
+   null
+  ]
+ ],
+ "Avalanche": [
+  [
+   "avalanche",
+   "apple"
+  ],
+  [
+   "apple avalanche",
+   null
+  ]
+ ],
+ "ARM8": [
+  [
+   "arm8",
+   "core"
+  ],
+  [
+   "arm8",
+   "risc"
+  ]
+ ],
+ "Samsung M3": [
+  [
+   "samsung m3",
+   "exynos"
+  ],
+  [
+   "exynos m3",
+   null
+  ]
+ ],
+ "ARM810": [
+  [
+   "arm810",
+   null
+  ]
+ ],
+ "ARM60": [
+  [
+   "arm60",
+   null
+  ]
+ ],
+ "Qualcomm Krait": [
+  [
+   "qualcomm krait",
+   null
+  ],
+  [
+   "krait cpu",
+   null
+  ]
+ ],
+ "Exynos M1": [
+  [
+   "exynos m1",
+   null
+  ],
+  [
+   "samsung exynos m1",
+   null
+  ]
+ ],
+ "HiSilicon TaiShan v110": [
+  [
+   "taishan v110",
+   null
+  ],
+  [
+   "hisilicon taishan v110",
+   null
+  ]
+ ],
+ "Lightning": [
+  [
+   "lightning",
+   "apple"
+  ],
+  [
+   "apple lightning",
+   null
+  ]
+ ],
+ "Samsung M4": [
+  [
+   "samsung m4",
+   "exynos"
+  ],
+  [
+   "exynos m4",
+   null
+  ]
+ ],
+ "FTC662": [
+  [
+   "ftc662",
+   null
+  ]
+ ],
+ "ARM700": [
+  [
+   "arm700",
+   null
+  ]
+ ],
+ "ARM7TDI": [
+  [
+   "arm7tdi",
+   null
+  ]
+ ],
+ "Qualcomm Oryon": [
+  [
+   "oryon",
+   "qualcomm"
+  ],
+  [
+   "oryon",
+   "cpu"
+  ]
+ ],
+ "Arm C1": [
+  [
+   "arm c1",
+   "cpu"
+  ],
+  [
+   "c1-pro",
+   "arm"
+  ],
+  [
+   "c1-ultra",
+   null
+  ]
+ ],
+ "SC100": [
+  [
+   "sc100",
+   "arm"
+  ]
+ ],
+ "ARM250": [
+  [
+   "arm250",
+   null
+  ]
+ ],
+ "Apple Typhoon": [
+  [
+   "typhoon",
+   "apple"
+  ],
+  [
+   "apple typhoon",
+   null
+  ]
+ ],
+ "Exynos M3": [
+  [
+   "exynos m3",
+   null
+  ],
+  [
+   "samsung exynos m3",
+   null
+  ]
+ ],
+ "Cavium ThunderX2": [
+  [
+   "thunderx2",
+   null
+  ],
+  [
+   "cavium thunderx2",
+   null
+  ],
+  [
+   "vulcan",
+   "cavium"
+  ]
+ ],
+ "FMP626TE": [
+  [
+   "fmp626te",
+   null
+  ]
+ ],
+ "Applied Micro Helix": [
+  [
+   "applied micro helix",
+   null
+  ],
+  [
+   "helix",
+   "applied"
+  ]
+ ],
+ "Samsung M5": [
+  [
+   "samsung m5",
+   "exynos"
+  ],
+  [
+   "exynos m5",
+   null
+  ]
+ ],
+ "ARM710a": [
+  [
+   "arm710a",
+   null
+  ]
+ ],
+ "Apple Tempest": [
+  [
+   "tempest",
+   "apple"
+  ],
+  [
+   "apple tempest",
+   null
+  ]
+ ],
+ "ARM996HS": [
+  [
+   "arm996hs",
+   null
+  ]
+ ],
+ "Cortex-R52+": [
+  [
+   "cortex-r52+",
+   null
+  ],
+  [
+   "cortex-r52 plus",
+   null
+  ]
+ ],
+ "Cortex-A34": [
+  [
+   "cortex-a34",
+   null
+  ]
+ ],
+ "Cortex-R82AE": [
+  [
+   "cortex-r82ae",
+   null
+  ]
+ ],
+ "Apple Twister": [
+  [
+   "twister",
+   "apple"
+  ],
+  [
+   "apple twister",
+   null
+  ]
  ]
 }

@@ -1,0 +1,540 @@
+{
+ "cid": "multiplication-algorithm",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Hardware multiplier architectures",
+   "why": "The category collects arithmetic and maths articles, while multiplier circuits are filed under digital electronics or described only inside a general article.",
+   "answers": [
+    {
+     "name": "Dadda multiplier",
+     "aliases": [
+      "Dadda tree"
+     ]
+    },
+    {
+     "name": "Wallace tree",
+     "aliases": [
+      "Wallace multiplier",
+      "Wallace tree multiplier"
+     ]
+    },
+    {
+     "name": "Baugh–Wooley",
+     "aliases": [
+      "Baugh-Wooley multiplier",
+      "Baugh-Wooley algorithm"
+     ]
+    },
+    {
+     "name": "array multiplier",
+     "aliases": [
+      "parallel array multiplier"
+     ]
+    },
+    {
+     "name": "Braun multiplier",
+     "aliases": [
+      "Braun array multiplier"
+     ]
+    },
+    {
+     "name": "carry-save multiplier",
+     "aliases": [
+      "carry-save array multiplier"
+     ]
+    },
+    {
+     "name": "modified Booth",
+     "aliases": [
+      "radix-4 Booth",
+      "modified Booth encoding",
+      "Booth-MacSorley"
+     ]
+    },
+    {
+     "name": "bit-serial multiplier",
+     "aliases": [
+      "serial multiplier",
+      "bit-serial multiplication"
+     ]
+    },
+    {
+     "name": "Booth-encoded Wallace tree",
+     "aliases": [
+      "Booth-Wallace multiplier"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Binary_multiplier",
+     "path": "",
+     "why": "surveys multiplier circuits"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer arithmetic algorithms",
+     "path": "",
+     "why": "algorithms used in arithmetic hardware"
+    }
+   ]
+  },
+  {
+   "kind": "Modular multiplication methods",
+   "why": "These are filed under modular arithmetic and cryptography, and the variants appear only in papers.",
+   "answers": [
+    {
+     "name": "Montgomery multiplication",
+     "aliases": [
+      "Montgomery modular multiplication",
+      "Montgomery reduction",
+      "REDC"
+     ]
+    },
+    {
+     "name": "Barrett reduction",
+     "aliases": [
+      "Barrett multiplication",
+      "Barrett modular multiplication"
+     ]
+    },
+    {
+     "name": "Coarsely Integrated Operand Scanning",
+     "aliases": [
+      "CIOS",
+      "CIOS Montgomery multiplication"
+     ]
+    },
+    {
+     "name": "Separated Operand Scanning",
+     "aliases": [
+      "SOS",
+      "SOS Montgomery multiplication"
+     ]
+    },
+    {
+     "name": "Finely Integrated Product Scanning",
+     "aliases": [
+      "FIPS Montgomery multiplication"
+     ]
+    },
+    {
+     "name": "Blakley's algorithm",
+     "aliases": [
+      "Blakley multiplication",
+      "interleaved modular multiplication"
+     ]
+    },
+    {
+     "name": "Plantard multiplication",
+     "aliases": [
+      "Plantard reduction",
+      "Plantard's algorithm"
+     ]
+    },
+    {
+     "name": "Shoup multiplication",
+     "aliases": [
+      "Shoup's trick",
+      "Shoup modular multiplication"
+     ]
+    },
+    {
+     "name": "bipartite modular multiplication",
+     "aliases": [
+      "bipartite multiplication"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Modular arithmetic",
+     "path": "",
+     "why": "holds the Montgomery and Barrett articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Montgomery_modular_multiplication",
+     "path": "",
+     "why": "covers Montgomery forms and references to variants"
+    }
+   ]
+  },
+  {
+   "kind": "Transform-based and record asymptotic algorithms",
+   "why": "A category lists article titles, so recent results and numbered variants without their own article are missed.",
+   "answers": [
+    {
+     "name": "Harvey–van der Hoeven",
+     "aliases": [
+      "Harvey-van der Hoeven algorithm",
+      "n log n multiplication"
+     ]
+    },
+    {
+     "name": "Fürer's algorithm",
+     "aliases": [
+      "Furer's algorithm",
+      "Fürer multiplication"
+     ]
+    },
+    {
+     "name": "Harvey–van der Hoeven–Lecerf",
+     "aliases": [
+      "Harvey-van der Hoeven-Lecerf algorithm"
+     ]
+    },
+    {
+     "name": "De–Kurur–Saha–Saptharishi",
+     "aliases": [
+      "DKSS",
+      "DKSS multiplication"
+     ]
+    },
+    {
+     "name": "Covanov–Thomé",
+     "aliases": [
+      "Covanov-Thome algorithm"
+     ]
+    },
+    {
+     "name": "NTT multiplication",
+     "aliases": [
+      "number-theoretic transform multiplication",
+      "NTT-based multiplication"
+     ]
+    },
+    {
+     "name": "FFT multiplication",
+     "aliases": [
+      "fast Fourier transform multiplication"
+     ]
+    },
+    {
+     "name": "Toom-4",
+     "aliases": [
+      "Toom-Cook 4-way",
+      "Toom-44"
+     ]
+    },
+    {
+     "name": "Toom-6.5",
+     "aliases": [
+      "Toom-6h",
+      "Toom-Cook 6.5-way"
+     ]
+    },
+    {
+     "name": "Toom-8.5",
+     "aliases": [
+      "Toom-8h",
+      "Toom-Cook 8.5-way"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gmplib.org/manual/Multiplication-Algorithms",
+     "path": "",
+     "why": "indexes GMP's Toom and FFT methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Multiplication_algorithm",
+     "path": "",
+     "why": "covers the asymptotic history"
+    }
+   ]
+  },
+  {
+   "kind": "Historical, mental and school hand methods",
+   "why": "Many are filed under mental calculation, history or calculating tools, or are only sections of a larger article.",
+   "answers": [
+    {
+     "name": "Trachtenberg system",
+     "aliases": [
+      "Trachtenberg method"
+     ]
+    },
+    {
+     "name": "Urdhva Tiryagbhyam",
+     "aliases": [
+      "Vedic multiplication",
+      "vertically and crosswise"
+     ]
+    },
+    {
+     "name": "quarter-square multiplication",
+     "aliases": [
+      "quarter squares",
+      "quarter square method"
+     ]
+    },
+    {
+     "name": "prosthaphaeresis",
+     "aliases": []
+    },
+    {
+     "name": "Genaille–Lucas rulers",
+     "aliases": [
+      "Genaille-Lucas rods",
+      "Genaille's rods"
+     ]
+    },
+    {
+     "name": "Japanese stick multiplication",
+     "aliases": [
+      "line multiplication",
+      "Japanese multiplication",
+      "stick multiplication"
+     ]
+    },
+    {
+     "name": "grid method",
+     "aliases": [
+      "box method",
+      "area model",
+      "grid multiplication"
+     ]
+    },
+    {
+     "name": "Nikhilam",
+     "aliases": [
+      "Nikhilam sutra",
+      "base method"
+     ]
+    },
+    {
+     "name": "finger multiplication",
+     "aliases": [
+      "finger reckoning multiplication"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mental calculation",
+     "path": "",
+     "why": "mental arithmetic systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Multiplication_algorithm",
+     "path": "",
+     "why": "describes the hand methods in sections"
+    }
+   ]
+  },
+  {
+   "kind": "Polynomial and finite-field multiplication",
+   "why": "The category centres on multiplying numbers, while these come from computer algebra, coding theory and elliptic-curve cryptography.",
+   "answers": [
+    {
+     "name": "Kronecker substitution",
+     "aliases": [
+      "Kronecker's trick"
+     ]
+    },
+    {
+     "name": "Nussbaumer multiplication",
+     "aliases": [
+      "Nussbaumer convolution",
+      "Nussbaumer's algorithm"
+     ]
+    },
+    {
+     "name": "Mastrovito multiplier",
+     "aliases": [
+      "Mastrovito multiplication"
+     ]
+    },
+    {
+     "name": "Massey–Omura multiplier",
+     "aliases": [
+      "Massey-Omura multiplication"
+     ]
+    },
+    {
+     "name": "López–Dahab multiplication",
+     "aliases": [
+      "Lopez-Dahab comb method",
+      "left-to-right comb method"
+     ]
+    },
+    {
+     "name": "Cantor–Kaltofen",
+     "aliases": [
+      "Cantor-Kaltofen algorithm"
+     ]
+    },
+    {
+     "name": "log table multiplication",
+     "aliases": [
+      "log/antilog multiplication",
+      "logarithm table multiplication"
+     ]
+    },
+    {
+     "name": "carry-less multiplication",
+     "aliases": [
+      "carryless multiplication",
+      "XOR multiplication"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Finite_field_arithmetic",
+     "path": "",
+     "why": "covers field multiplication methods"
+    },
+    {
+     "kind": "github",
+     "ref": "flintlib/flint",
+     "path": "doc/source",
+     "why": "docs name the polynomial multiplication algorithms"
+    }
+   ]
+  },
+  {
+   "kind": "Multi-precision software scheduling methods",
+   "why": "These arrange the schoolbook partial products for real processors and are named in cryptographic engineering papers, not encyclopedia titles.",
+   "answers": [
+    {
+     "name": "Comba multiplication",
+     "aliases": [
+      "Comba's method",
+      "Comba"
+     ]
+    },
+    {
+     "name": "product scanning",
+     "aliases": [
+      "column-wise multiplication",
+      "product-scanning method"
+     ]
+    },
+    {
+     "name": "operand scanning",
+     "aliases": [
+      "row-wise multiplication",
+      "operand-scanning method"
+     ]
+    },
+    {
+     "name": "hybrid multiplication",
+     "aliases": [
+      "hybrid method",
+      "Gura hybrid multiplication"
+     ]
+    },
+    {
+     "name": "operand caching",
+     "aliases": [
+      "operand-caching multiplication",
+      "Hutter-Wenger multiplication"
+     ]
+    },
+    {
+     "name": "consecutive operand caching",
+     "aliases": [
+      "consecutive operand-caching multiplication"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://eprint.iacr.org/search?q=operand+caching+multiplication",
+     "path": "",
+     "why": "papers comparing these methods"
+    },
+    {
+     "kind": "github",
+     "ref": "libtom/libtommath",
+     "path": "",
+     "why": "implements Comba and baseline multipliers"
+    }
+   ]
+  },
+  {
+   "kind": "Constant, table-based and partial-product methods",
+   "why": "These specialised methods come from DSP, FPGA and compiler work, so a general multiplication category has little reason to list them.",
+   "answers": [
+    {
+     "name": "shift-and-add multiplication",
+     "aliases": [
+      "shift and add",
+      "add-and-shift multiplication"
+     ]
+    },
+    {
+     "name": "canonical signed digit multiplication",
+     "aliases": [
+      "CSD multiplication",
+      "canonical signed digit recoding"
+     ]
+    },
+    {
+     "name": "distributed arithmetic",
+     "aliases": [
+      "DA multiplication"
+     ]
+    },
+    {
+     "name": "multiple constant multiplication",
+     "aliases": [
+      "MCM"
+     ]
+    },
+    {
+     "name": "lookup table multiplication",
+     "aliases": [
+      "table lookup multiplication",
+      "LUT multiplication"
+     ]
+    },
+    {
+     "name": "truncated multiplication",
+     "aliases": [
+      "truncated multiplier"
+     ]
+    },
+    {
+     "name": "Mulders' short product",
+     "aliases": [
+      "short product",
+      "Mulders' algorithm"
+     ]
+    },
+    {
+     "name": "middle product",
+     "aliases": [
+      "middle product algorithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer arithmetic",
+     "path": "",
+     "why": "signed-digit and arithmetic techniques"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Canonical_signed_digit",
+     "path": "",
+     "why": "describes recoding used in constant multipliers"
+    }
+   ]
+  }
+ ]
+}

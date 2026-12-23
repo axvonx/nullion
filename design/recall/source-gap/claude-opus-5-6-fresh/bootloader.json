@@ -1,0 +1,575 @@
+{
+ "cid": "bootloader",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Phone and tablet boot chain loaders (Android and iOS)",
+   "why": "They ship inside vendor device images, so desktop Linux package repos and OS source trees never list them.",
+   "answers": [
+    {
+     "name": "iBoot",
+     "aliases": [
+      "Apple iBoot"
+     ]
+    },
+    {
+     "name": "LLB",
+     "aliases": [
+      "Low-Level Bootloader",
+      "Low Level Bootloader"
+     ]
+    },
+    {
+     "name": "iBSS",
+     "aliases": [
+      "iBoot Single Stage"
+     ]
+    },
+    {
+     "name": "iBEC",
+     "aliases": [
+      "iBoot Epoch Change"
+     ]
+    },
+    {
+     "name": "Little Kernel",
+     "aliases": [
+      "LK",
+      "LK bootloader",
+      "littlekernel"
+     ]
+    },
+    {
+     "name": "lk2nd",
+     "aliases": []
+    },
+    {
+     "name": "HBOOT",
+     "aliases": [
+      "HTC HBOOT"
+     ]
+    },
+    {
+     "name": "S-Boot",
+     "aliases": [
+      "SBOOT",
+      "Samsung S-Boot"
+     ]
+    },
+    {
+     "name": "XBL",
+     "aliases": [
+      "eXtensible Boot Loader",
+      "Qualcomm XBL"
+     ]
+    },
+    {
+     "name": "EFIDroid",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://theapplewiki.com/wiki/Bootchain",
+     "path": "",
+     "why": "lists the Apple boot stages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.postmarketos.org/wiki/Bootloader",
+     "path": "",
+     "why": "phone bootloaders by vendor"
+    },
+    {
+     "kind": "github",
+     "ref": "msm8916-mainline/lk2nd",
+     "path": "README.md",
+     "why": "lk2nd and the LK loaders it chains from"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary and freeware PC boot managers",
+   "why": "Commercial, DOS-era and Windows-side products were never packaged by Linux distributions.",
+   "answers": [
+    {
+     "name": "System Commander",
+     "aliases": [
+      "V Communications System Commander"
+     ]
+    },
+    {
+     "name": "BootMagic",
+     "aliases": [
+      "PowerQuest BootMagic",
+      "Boot Magic"
+     ]
+    },
+    {
+     "name": "OS/2 Boot Manager",
+     "aliases": [
+      "IBM Boot Manager"
+     ]
+    },
+    {
+     "name": "BootIt Next Generation",
+     "aliases": [
+      "BootIt NG",
+      "BootIt",
+      "BootIt Bare Metal"
+     ]
+    },
+    {
+     "name": "Acronis OS Selector",
+     "aliases": [
+      "OS Selector"
+     ]
+    },
+    {
+     "name": "XOSL",
+     "aliases": [
+      "Extended Operating System Loader"
+     ]
+    },
+    {
+     "name": "GAG",
+     "aliases": [
+      "Gestor de Arranque Gráfico",
+      "Graphical Boot Manager"
+     ]
+    },
+    {
+     "name": "Plop Boot Manager",
+     "aliases": [
+      "PLoP",
+      "PlopKexec"
+     ]
+    },
+    {
+     "name": "GRUB4DOS",
+     "aliases": [
+      "grub4dos",
+      "grldr"
+     ]
+    },
+    {
+     "name": "AiR-BOOT",
+     "aliases": [
+      "Air Boot",
+      "airboot"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_boot_loaders",
+     "path": "",
+     "why": "table includes proprietary boot managers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Boot loaders",
+     "path": "",
+     "why": "articles on individual loaders"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded board and SoC first-stage loaders",
+   "why": "They are cross-built for boards by embedded build systems, not installed as packages on a desktop distribution.",
+   "answers": [
+    {
+     "name": "AT91Bootstrap",
+     "aliases": [
+      "at91bootstrap3"
+     ]
+    },
+    {
+     "name": "X-Loader",
+     "aliases": [
+      "xloader",
+      "MLO"
+     ]
+    },
+    {
+     "name": "U-Boot SPL",
+     "aliases": [
+      "SPL",
+      "Secondary Program Loader"
+     ]
+    },
+    {
+     "name": "PPCBoot",
+     "aliases": []
+    },
+    {
+     "name": "ARMboot",
+     "aliases": []
+    },
+    {
+     "name": "CFE",
+     "aliases": [
+      "Common Firmware Environment",
+      "Broadcom CFE"
+     ]
+    },
+    {
+     "name": "PMON",
+     "aliases": [
+      "PMON2000"
+     ]
+    },
+    {
+     "name": "YAMON",
+     "aliases": []
+    },
+    {
+     "name": "AFBoot-STM32",
+     "aliases": [
+      "afboot"
+     ]
+    },
+    {
+     "name": "MXS Bootlets",
+     "aliases": [
+      "imx-bootlets"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "buildroot/buildroot",
+     "path": "boot",
+     "why": "one directory per embedded loader"
+    },
+    {
+     "kind": "github",
+     "ref": "openwrt/openwrt",
+     "path": "package/boot",
+     "why": "router and board loaders"
+    }
+   ]
+  },
+  {
+   "kind": "Microcontroller bootloaders",
+   "why": "They live in MCU vendor SDKs and maker firmware repos, outside the OS-centred sources.",
+   "answers": [
+    {
+     "name": "MCUboot",
+     "aliases": [
+      "mcu boot"
+     ]
+    },
+    {
+     "name": "wolfBoot",
+     "aliases": []
+    },
+    {
+     "name": "Optiboot",
+     "aliases": [
+      "Arduino bootloader"
+     ]
+    },
+    {
+     "name": "Caterina",
+     "aliases": [
+      "Arduino Leonardo bootloader"
+     ]
+    },
+    {
+     "name": "TinyUF2",
+     "aliases": [
+      "UF2 bootloader"
+     ]
+    },
+    {
+     "name": "HalfKay",
+     "aliases": [
+      "Teensy bootloader"
+     ]
+    },
+    {
+     "name": "Micronucleus",
+     "aliases": []
+    },
+    {
+     "name": "USBaspLoader",
+     "aliases": []
+    },
+    {
+     "name": "BootloadHID",
+     "aliases": []
+    },
+    {
+     "name": "OpenBLT",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "qmk/qmk_firmware",
+     "path": "docs/flashing.md",
+     "why": "section per keyboard MCU bootloader"
+    },
+    {
+     "kind": "github",
+     "ref": "arduino/ArduinoCore-avr",
+     "path": "bootloaders",
+     "why": "directory of Arduino bootloaders"
+    }
+   ]
+  },
+  {
+   "kind": "Game console boot loaders",
+   "why": "Console homebrew is distributed on scene sites and GitHub, never in distro boot categories.",
+   "answers": [
+    {
+     "name": "Hekate",
+     "aliases": [
+      "hekate Switch bootloader"
+     ]
+    },
+    {
+     "name": "Fusée",
+     "aliases": [
+      "fusee",
+      "fusee-primary",
+      "Atmosphère fusée"
+     ]
+    },
+    {
+     "name": "BootMii",
+     "aliases": []
+    },
+    {
+     "name": "boot9strap",
+     "aliases": [
+      "b9s"
+     ]
+    },
+    {
+     "name": "XeLL",
+     "aliases": [
+      "XeLL Reloaded",
+      "Xenon Linux Loader"
+     ]
+    },
+    {
+     "name": "Free McBoot",
+     "aliases": [
+      "FMCB",
+      "FreeMcBoot"
+     ]
+    },
+    {
+     "name": "arm9loaderhax",
+     "aliases": [
+      "a9lh"
+     ]
+    },
+    {
+     "name": "kboot",
+     "aliases": [
+      "PS3 kboot"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://switchbrew.org/wiki/Homebrew_applications",
+     "path": "",
+     "why": "Switch homebrew including loaders"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiibrew.org/wiki/BootMii",
+     "path": "",
+     "why": "Wii boot loader and related stages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.3dbrew.org/wiki/Bootloader",
+     "path": "",
+     "why": "3DS boot chain"
+    }
+   ]
+  },
+  {
+   "kind": "Linux loaders for non-x86 workstations, servers and mainframes",
+   "why": "Current repos are x86- and ARM-centred, so loaders for dropped or niche architectures have no package or hide inside another one.",
+   "answers": [
+    {
+     "name": "PALO",
+     "aliases": [
+      "PA-RISC Linux loader"
+     ]
+    },
+    {
+     "name": "zipl",
+     "aliases": [
+      "z/IPL",
+      "s390 boot loader"
+     ]
+    },
+    {
+     "name": "Arcboot",
+     "aliases": [
+      "arcload"
+     ]
+    },
+    {
+     "name": "EMILE",
+     "aliases": [
+      "Early Macintosh Image LoadEr"
+     ]
+    },
+    {
+     "name": "CoLo",
+     "aliases": [
+      "Cobalt boot loader"
+     ]
+    },
+    {
+     "name": "DELO",
+     "aliases": [
+      "DECstation Linux loader"
+     ]
+    },
+    {
+     "name": "Amiboot",
+     "aliases": [
+      "amiboot-5.6"
+     ]
+    },
+    {
+     "name": "SIBYL",
+     "aliases": [
+      "SiByl"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_boot_loaders",
+     "path": "",
+     "why": "covers non-x86 loaders"
+    },
+    {
+     "kind": "github",
+     "ref": "ibm-s390-linux/s390-tools",
+     "path": "zipl",
+     "why": "zipl source and docs"
+    }
+   ]
+  },
+  {
+   "kind": "Mac and Hackintosh loaders",
+   "why": "They are built for macOS users and spread through forums and GitHub, while the xnu tree holds only the kernel.",
+   "answers": [
+    {
+     "name": "Chameleon",
+     "aliases": [
+      "Chameleon bootloader"
+     ]
+    },
+    {
+     "name": "Chimera",
+     "aliases": [
+      "tonymacx86 Chimera"
+     ]
+    },
+    {
+     "name": "Boot-132",
+     "aliases": [
+      "boot132"
+     ]
+    },
+    {
+     "name": "Ozmosis",
+     "aliases": [
+      "Ozmosis bootloader"
+     ]
+    },
+    {
+     "name": "m1n1",
+     "aliases": [
+      "Asahi m1n1"
+     ]
+    },
+    {
+     "name": "rEFIt",
+     "aliases": [
+      "refit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hackintosh",
+     "path": "",
+     "why": "history of Hackintosh loaders"
+    },
+    {
+     "kind": "github",
+     "ref": "AsahiLinux/m1n1",
+     "path": "README.md",
+     "why": "Apple silicon loader"
+    }
+   ]
+  },
+  {
+   "kind": "Hobby OS and boot-protocol loaders",
+   "why": "They are small GitHub or GitLab projects for OS developers, mostly unpackaged and often recent.",
+   "answers": [
+    {
+     "name": "BOOTBOOT",
+     "aliases": [
+      "BOOTBOOT protocol loader"
+     ]
+    },
+    {
+     "name": "Easyboot",
+     "aliases": []
+    },
+    {
+     "name": "Simpleboot",
+     "aliases": []
+    },
+    {
+     "name": "Pure64",
+     "aliases": []
+    },
+    {
+     "name": "TomatBoot",
+     "aliases": []
+    },
+    {
+     "name": "towboot",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.osdev.org/Bootloader",
+     "path": "",
+     "why": "links loaders used by hobby OSes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.osdev.org/Boot_Loaders",
+     "path": "",
+     "why": "comparison of loaders for OS developers"
+    }
+   ]
+  }
+ ]
+}

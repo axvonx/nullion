@@ -720,5 +720,1107 @@
    "pcm",
    "clustering"
   ]
+ ],
+ "Rough k-means": [
+  [
+   "rough k-means",
+   null
+  ]
+ ],
+ "Hartigan-Wong": [
+  [
+   "hartigan-wong",
+   null
+  ],
+  [
+   "hartigan and wong",
+   null
+  ]
+ ],
+ "HPStream": [
+  [
+   "hpstream",
+   null
+  ]
+ ],
+ "ORCLUS": [
+  [
+   "orclus",
+   null
+  ]
+ ],
+ "Gath–Geva": [
+  [
+   "gath-geva",
+   null
+  ],
+  [
+   "gath geva",
+   null
+  ]
+ ],
+ "Bayesian Hierarchical Clustering": [
+  [
+   "bayesian hierarchical clustering",
+   null
+  ],
+  [
+   "bhc",
+   "clustering"
+  ]
+ ],
+ "SAMBA": [
+  [
+   "samba",
+   "bicluster"
+  ]
+ ],
+ "SC3": [
+  [
+   "sc3",
+   "clustering"
+  ],
+  [
+   "single-cell consensus clustering",
+   null
+  ]
+ ],
+ "StreamKM++": [
+  [
+   "streamkm++",
+   null
+  ],
+  [
+   "streamkm",
+   null
+  ]
+ ],
+ "COOLCAT": [
+  [
+   "coolcat",
+   null
+  ]
+ ],
+ "ClusterGAN": [
+  [
+   "clustergan",
+   null
+  ]
+ ],
+ "CLICK": [
+  [
+   "click",
+   "gene"
+  ],
+  [
+   "click",
+   "clustering"
+  ]
+ ],
+ "TwoStep cluster": [
+  [
+   "twostep cluster",
+   null
+  ],
+  [
+   "two-step cluster",
+   "spss"
+  ]
+ ],
+ "BLASTClust": [
+  [
+   "blastclust",
+   null
+  ]
+ ],
+ "KHOPCA": [
+  [
+   "khopca",
+   null
+  ]
+ ],
+ "Cheng and Church": [
+  [
+   "cheng and church",
+   "biclustering"
+  ],
+  [
+   "cheng church",
+   "bicluster"
+  ]
+ ],
+ "FlowSOM": [
+  [
+   "flowsom",
+   null
+  ]
+ ],
+ "PhenoGraph": [
+  [
+   "phenograph",
+   null
+  ]
+ ],
+ "Quick Shift": [
+  [
+   "quick shift",
+   "clustering"
+  ],
+  [
+   "quickshift",
+   "segmentation"
+  ]
+ ],
+ "FastMSC": [
+  [
+   "fastmsc",
+   null
+  ]
+ ],
+ "Ckmeans": [
+  [
+   "ckmeans",
+   "clustering"
+  ],
+  [
+   "ckmeans.1d.dp",
+   null
+  ]
+ ],
+ "HiSC": [
+  [
+   "hisc",
+   "subspace"
+  ]
+ ],
+ "FABIA": [
+  [
+   "fabia",
+   "biclustering"
+  ],
+  [
+   "fabia",
+   "factor"
+  ]
+ ],
+ "Linclust": [
+  [
+   "linclust",
+   null
+  ]
+ ],
+ "FastOPTICS": [
+  [
+   "fastoptics",
+   null
+  ]
+ ],
+ "MCODE": [
+  [
+   "mcode",
+   "network"
+  ],
+  [
+   "molecular complex detection",
+   null
+  ]
+ ],
+ "Hybrid Kohonen self-organizing map": [
+  [
+   "hybrid kohonen",
+   null
+  ]
+ ],
+ "CACTUS": [
+  [
+   "cactus",
+   "categorical"
+  ]
+ ],
+ "PreDeCon": [
+  [
+   "predecon",
+   null
+  ]
+ ],
+ "Consensus clustering": [
+  [
+   "consensus clustering",
+   null
+  ],
+  [
+   "ensemble clustering",
+   null
+  ],
+  [
+   "cluster ensembles",
+   null
+  ]
+ ],
+ "X-shift": [
+  [
+   "x-shift",
+   "cytometry"
+  ]
+ ],
+ "FastPAM": [
+  [
+   "fastpam",
+   null
+  ]
+ ],
+ "Leiden algorithm": [
+  [
+   "leiden algorithm",
+   null
+  ],
+  [
+   "leiden",
+   "clustering"
+  ]
+ ],
+ "LIMBO": [
+  [
+   "limbo",
+   "clustering"
+  ]
+ ],
+ "Louvain method": [
+  [
+   "louvain method",
+   null
+  ],
+  [
+   "louvain algorithm",
+   null
+  ],
+  [
+   "louvain",
+   "community"
+  ]
+ ],
+ "CLOPE": [
+  [
+   "clope",
+   "clustering"
+  ]
+ ],
+ "ClusTree": [
+  [
+   "clustree",
+   "stream"
+  ]
+ ],
+ "HCS clustering algorithm": [
+  [
+   "hcs clustering",
+   null
+  ],
+  [
+   "highly connected subgraphs",
+   null
+  ]
+ ],
+ "Lingo": [
+  [
+   "lingo",
+   "clustering"
+  ]
+ ],
+ "OPSM": [
+  [
+   "opsm",
+   "biclustering"
+  ],
+  [
+   "order-preserving submatrix",
+   null
+  ]
+ ],
+ "ENCLUS": [
+  [
+   "enclus",
+   "subspace"
+  ]
+ ],
+ "LMCLUS": [
+  [
+   "lmclus",
+   null
+  ]
+ ],
+ "CD-HIT": [
+  [
+   "cd-hit",
+   null
+  ],
+  [
+   "cdhit",
+   null
+  ]
+ ],
+ "Medoid Linkage Clustering": [
+  [
+   "medoid linkage",
+   null
+  ]
+ ],
+ "SNN clustering": [
+  [
+   "snn clustering",
+   null
+  ],
+  [
+   "shared nearest neighbor clustering",
+   null
+  ]
+ ],
+ "FastCLARA": [
+  [
+   "fastclara",
+   null
+  ]
+ ],
+ "Anderberg": [
+  [
+   "anderberg",
+   "cluster"
+  ]
+ ],
+ "SPICi": [
+  [
+   "spici",
+   null
+  ]
+ ],
+ "Web-scale k-means clustering": [
+  [
+   "web-scale k-means",
+   null
+  ]
+ ],
+ "Suffix tree clustering": [
+  [
+   "suffix tree clustering",
+   null
+  ],
+  [
+   "stc",
+   "clustering"
+  ]
+ ],
+ "LEACH": [
+  [
+   "low-energy adaptive clustering hierarchy",
+   null
+  ],
+  [
+   "leach",
+   "sensor"
+  ]
+ ],
+ "Contrastive Clustering": [
+  [
+   "contrastive clustering",
+   null
+  ]
+ ],
+ "FastDOC": [
+  [
+   "fastdoc",
+   null
+  ]
+ ],
+ "STREAM": [
+  [
+   "stream",
+   "clustering"
+  ]
+ ],
+ "Information bottleneck method": [
+  [
+   "information bottleneck",
+   null
+  ],
+  [
+   "ib method",
+   "information"
+  ]
+ ],
+ "DeLiClu": [
+  [
+   "deliclu",
+   null
+  ]
+ ],
+ "DBSTREAM": [
+  [
+   "dbstream",
+   null
+  ]
+ ],
+ "BETULA k-Means": [
+  [
+   "betula",
+   "birch"
+  ],
+  [
+   "betula",
+   "clustering"
+  ]
+ ],
+ "UCLUST": [
+  [
+   "uclust",
+   null
+  ]
+ ],
+ "COPAC": [
+  [
+   "copac",
+   "correlation"
+  ]
+ ],
+ "Minimax clustering": [
+  [
+   "minimax clustering",
+   null
+  ]
+ ],
+ "SpectralNet": [
+  [
+   "spectralnet",
+   null
+  ]
+ ],
+ "Alternating k-medoids": [
+  [
+   "alternating k-medoids",
+   null
+  ]
+ ],
+ "Iterative Signature Algorithm": [
+  [
+   "iterative signature algorithm",
+   null
+  ],
+  [
+   "isa",
+   "signature"
+  ]
+ ],
+ "Expectation–maximization algorithm": [
+  [
+   "expectation-maximization",
+   null
+  ],
+  [
+   "expectation-maximisation",
+   null
+  ],
+  [
+   "em algorithm",
+   "mixture"
+  ]
+ ],
+ "Buckshot": [
+  [
+   "buckshot",
+   "clustering"
+  ]
+ ],
+ "FastCLARANS": [
+  [
+   "fastclarans",
+   null
+  ]
+ ],
+ "Invariant Information Clustering": [
+  [
+   "invariant information clustering",
+   null
+  ],
+  [
+   "iic",
+   "clustering"
+  ]
+ ],
+ "Fractionation": [
+  [
+   "fractionation",
+   "scatter"
+  ]
+ ],
+ "D-Stream": [
+  [
+   "d-stream",
+   "clustering"
+  ]
+ ],
+ "Gustafson–Kessel": [
+  [
+   "gustafson-kessel",
+   null
+  ],
+  [
+   "gustafson kessel",
+   null
+  ]
+ ],
+ "MAFIA": [
+  [
+   "mafia",
+   "clustering"
+  ],
+  [
+   "merging adaptive finite intervals",
+   null
+  ]
+ ],
+ "Correlation clustering": [
+  [
+   "correlation clustering",
+   null
+  ]
+ ],
+ "DeepCluster": [
+  [
+   "deepcluster",
+   null
+  ]
+ ],
+ "DOC": [
+  [
+   "doc",
+   "subspace"
+  ],
+  [
+   "doc",
+   "projected"
+  ]
+ ],
+ "QUBIC": [
+  [
+   "qubic",
+   "biclustering"
+  ]
+ ],
+ "SPADE": [
+  [
+   "spade",
+   "cytometry"
+  ]
+ ],
+ "DNACLUST": [
+  [
+   "dnaclust",
+   null
+  ]
+ ],
+ "DenStream": [
+  [
+   "denstream",
+   null
+  ]
+ ],
+ "DiSH": [
+  [
+   "dish",
+   "subspace"
+  ]
+ ],
+ "Deep Embedded Clustering": [
+  [
+   "deep embedded clustering",
+   null
+  ],
+  [
+   "dec",
+   "clustering"
+  ]
+ ],
+ "GDBSCAN": [
+  [
+   "gdbscan",
+   null
+  ],
+  [
+   "generalized dbscan",
+   null
+  ]
+ ],
+ "WaveCluster": [
+  [
+   "wavecluster",
+   null
+  ]
+ ],
+ "DBCLASD": [
+  [
+   "dbclasd",
+   null
+  ]
+ ],
+ "DBSCAN++": [
+  [
+   "dbscan++",
+   null
+  ],
+  [
+   "dbscanpp",
+   null
+  ]
+ ],
+ "Genie": [
+  [
+   "genie",
+   "hierarchical"
+  ],
+  [
+   "genie",
+   "clustering"
+  ]
+ ],
+ "JULE": [
+  [
+   "jule",
+   "clustering"
+  ],
+  [
+   "joint unsupervised learning",
+   null
+  ]
+ ],
+ "K-harmonic means": [
+  [
+   "k-harmonic means",
+   null
+  ],
+  [
+   "khm",
+   "clustering"
+  ]
+ ],
+ "FasterPAM": [
+  [
+   "fasterpam",
+   null
+  ]
+ ],
+ "BICO": [
+  [
+   "bico",
+   "coreset"
+  ],
+  [
+   "bico",
+   "birch"
+  ]
+ ],
+ "Evidential c-means": [
+  [
+   "evidential c-means",
+   null
+  ],
+  [
+   "ecm",
+   "evidential"
+  ]
+ ],
+ "Squeezer": [
+  [
+   "squeezer",
+   "clustering"
+  ]
+ ],
+ "OPTICS-Xi": [
+  [
+   "optics-xi",
+   null
+  ],
+  [
+   "optics xi",
+   "clustering"
+  ]
+ ],
+ "PAMSIL": [
+  [
+   "pamsil",
+   null
+  ]
+ ],
+ "STIRR": [
+  [
+   "stirr",
+   "clustering"
+  ]
+ ],
+ "Plaid model": [
+  [
+   "plaid model",
+   null
+  ]
+ ],
+ "ERiC": [
+  [
+   "eric",
+   "clustering"
+  ]
+ ],
+ "Improved Deep Embedded Clustering": [
+  [
+   "improved deep embedded clustering",
+   null
+  ],
+  [
+   "idec",
+   "clustering"
+  ]
+ ],
+ "Support Vector Clustering": [
+  [
+   "support vector clustering",
+   null
+  ],
+  [
+   "svc",
+   "clustering"
+  ]
+ ],
+ "Scatter/Gather": [
+  [
+   "scatter/gather",
+   null
+  ]
+ ],
+ "Normalized cut": [
+  [
+   "normalized cut",
+   null
+  ],
+  [
+   "normalized cuts",
+   null
+  ],
+  [
+   "ncut",
+   "segmentation"
+  ]
+ ],
+ "Swarm": [
+  [
+   "swarm",
+   "amplicon"
+  ]
+ ],
+ "BiMax": [
+  [
+   "bimax",
+   "biclustering"
+  ]
+ ],
+ "AutoClass": [
+  [
+   "autoclass",
+   "clustering"
+  ]
+ ],
+ "Adaptive Resonance Theory": [
+  [
+   "adaptive resonance theory",
+   null
+  ],
+  [
+   "art",
+   "resonance"
+  ]
+ ],
+ "Nearest-neighbor chain algorithm": [
+  [
+   "nearest-neighbor chain",
+   null
+  ],
+  [
+   "nn-chain",
+   null
+  ]
+ ],
+ "FDBSCAN": [
+  [
+   "fdbscan",
+   null
+  ]
+ ],
+ "4C": [
+  [
+   "4c clustering",
+   null
+  ],
+  [
+   "4c algorithm",
+   null
+  ],
+  [
+   "computing correlation connected clusters",
+   null
+  ]
+ ],
+ "Kernel fuzzy c-means": [
+  [
+   "kernel fuzzy c-means",
+   null
+  ],
+  [
+   "kfcm",
+   "clustering"
+  ]
+ ],
+ "Spectral Co-clustering": [
+  [
+   "spectral co-clustering",
+   null
+  ],
+  [
+   "spectral coclustering",
+   null
+  ]
+ ],
+ "Trimmed k-means": [
+  [
+   "trimmed k-means",
+   null
+  ]
+ ],
+ "CluStream": [
+  [
+   "clustream",
+   null
+  ]
+ ],
+ "PAMMEDSIL": [
+  [
+   "pammedsil",
+   null
+  ]
+ ],
+ "UK-means": [
+  [
+   "uk-means",
+   null
+  ]
+ ],
+ "Possibilistic fuzzy c-means": [
+  [
+   "possibilistic fuzzy c-means",
+   null
+  ],
+  [
+   "pfcm",
+   "clustering"
+  ]
+ ],
+ "FANNY": [
+  [
+   "fanny",
+   "fuzzy"
+  ]
+ ],
+ "SCAN": [
+  [
+   "structural clustering algorithm for networks",
+   null
+  ],
+  [
+   "scan",
+   "structural"
+  ]
+ ],
+ "P3C": [
+  [
+   "p3c",
+   "clustering"
+  ]
+ ],
+ "ISODATA": [
+  [
+   "isodata",
+   null
+  ],
+  [
+   "iterative self-organizing data analysis technique",
+   null
+  ]
+ ],
+ "Deep Clustering Network": [
+  [
+   "deep clustering network",
+   null
+  ],
+  [
+   "dcn",
+   "clustering"
+  ]
+ ],
+ "Exponion": [
+  [
+   "exponion",
+   "k-means"
+  ]
+ ],
+ "HACAM": [
+  [
+   "hacam",
+   "clustering"
+  ]
+ ],
+ "FasterCLARA": [
+  [
+   "fasterclara",
+   null
+  ],
+  [
+   "faster clara",
+   "clustering"
+  ]
+ ],
+ "RepresentativeUncertainClustering": [
+  [
+   "representativeuncertainclustering",
+   null
+  ],
+  [
+   "representative uncertain clustering",
+   null
+  ]
+ ],
+ "Yinyang k-means": [
+  [
+   "yinyang k-means",
+   null
+  ],
+  [
+   "yinyang kmeans",
+   null
+  ]
+ ],
+ "evoStream": [
+  [
+   "evostream",
+   "clustering"
+  ]
+ ],
+ "EagerPAM": [
+  [
+   "eagerpam",
+   null
+  ],
+  [
+   "eager pam",
+   "clustering"
+  ]
+ ],
+ "LSDBC": [
+  [
+   "lsdbc",
+   null
+  ],
+  [
+   "local sparsity dbscan",
+   null
+  ]
+ ],
+ "Shallot": [
+  [
+   "shallot",
+   "clustering"
+  ],
+  [
+   "shallot",
+   "medoids"
+  ]
+ ],
+ "TextClust": [
+  [
+   "textclust",
+   null
+  ],
+  [
+   "textclust",
+   "stream"
+  ]
+ ],
+ "Hamerly's k-means": [
+  [
+   "hamerly",
+   "k-means"
+  ],
+  [
+   "hamerly's k-means",
+   null
+  ],
+  [
+   "hamerly's algorithm",
+   "k-means"
+  ]
+ ],
+ "GriDBSCAN": [
+  [
+   "gridbscan",
+   null
+  ],
+  [
+   "gri-dbscan",
+   null
+  ]
+ ],
+ "Variational Deep Embedding": [
+  [
+   "variational deep embedding",
+   null
+  ],
+  [
+   "vade",
+   "clustering"
+  ]
+ ],
+ "HiCO": [
+  [
+   "hico",
+   "correlation"
+  ],
+  [
+   "hico",
+   "clustering"
+  ]
+ ],
+ "CASH": [
+  [
+   "cash",
+   "subspace"
+  ],
+  [
+   "cash",
+   "clustering"
+  ]
+ ],
+ "xMOTIFs": [
+  [
+   "xmotifs",
+   null
+  ],
+  [
+   "xmotif",
+   "clustering"
+  ]
+ ],
+ "FasterMSC": [
+  [
+   "fastermsc",
+   null
+  ],
+  [
+   "faster msc",
+   "clustering"
+  ]
  ]
 }

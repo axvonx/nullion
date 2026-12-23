@@ -566,5 +566,413 @@
    "dobkin-kirkpatrick",
    "polyhedra"
   ]
+ ],
+ "OPCODE": [
+  [
+   "opcode",
+   "collision"
+  ],
+  [
+   "optimized collision detection",
+   null
+  ]
+ ],
+ "Dynamic Plane Shifting BSP Traversal": [
+  [
+   "dynamic plane shifting",
+   null
+  ]
+ ],
+ "Bernstein sign classification": [
+  [
+   "bernstein sign classification",
+   null
+  ]
+ ],
+ "BVTT front tracking": [
+  [
+   "bvtt front tracking",
+   null
+  ],
+  [
+   "bvtt front",
+   "collision"
+  ]
+ ],
+ "CInDeR": [
+  [
+   "cinder",
+   "collision"
+  ]
+ ],
+ "Automatic box pruning": [
+  [
+   "automatic box pruning",
+   null
+  ]
+ ],
+ "Signed distance field collision": [
+  [
+   "sdf collision",
+   null
+  ],
+  [
+   "signed distance field collision",
+   null
+  ],
+  [
+   "sdf",
+   "collision"
+  ]
+ ],
+ "Devillers–Guigue triangle test": [
+  [
+   "devillers-guigue",
+   null
+  ],
+  [
+   "devillers guigue",
+   "triangle"
+  ]
+ ],
+ "Muller–Preparata algorithm": [
+  [
+   "muller-preparata",
+   null
+  ],
+  [
+   "muller preparata",
+   "collision"
+  ]
+ ],
+ "DCOL": [
+  [
+   "dcol",
+   "collision"
+  ]
+ ],
+ "Normal cone culling": [
+  [
+   "normal cone culling",
+   null
+  ],
+  [
+   "normal cone",
+   "collision"
+  ]
+ ],
+ "Growth distance": [
+  [
+   "growth distance",
+   "collision"
+  ]
+ ],
+ "Box pruning": [
+  [
+   "box pruning",
+   "collision"
+  ]
+ ],
+ "SWIFT++": [
+  [
+   "swift++",
+   "collision"
+  ],
+  [
+   "swift++",
+   null
+  ]
+ ],
+ "Q-Collide": [
+  [
+   "q-collide",
+   null
+  ],
+  [
+   "qcollide",
+   null
+  ]
+ ],
+ "RECODE": [
+  [
+   "recode",
+   "collision"
+  ]
+ ],
+ "TightCCD": [
+  [
+   "tightccd",
+   null
+  ],
+  [
+   "tight ccd",
+   "collision"
+  ]
+ ],
+ "Speculative contacts": [
+  [
+   "speculative contacts",
+   null
+  ],
+  [
+   "speculative contact",
+   "collision"
+  ]
+ ],
+ "IMMPACT": [
+  [
+   "immpact",
+   "collision"
+  ],
+  [
+   "immpact",
+   null
+  ]
+ ],
+ "NBS contact detection": [
+  [
+   "nbs",
+   "collision"
+  ]
+ ],
+ "Quick-CULLIDE": [
+  [
+   "quick-cullide",
+   null
+  ],
+  [
+   "quick cullide",
+   null
+  ]
+ ],
+ "Self-CCD": [
+  [
+   "self-ccd",
+   null
+  ],
+  [
+   "self ccd",
+   "collision"
+  ]
+ ],
+ "H-Walk": [
+  [
+   "h-walk",
+   "collision"
+  ],
+  [
+   "hwalk",
+   "collision"
+  ]
+ ],
+ "QuickCD": [
+  [
+   "quickcd",
+   null
+  ],
+  [
+   "quick-cd",
+   "collision"
+  ]
+ ],
+ "Inner sphere tree": [
+  [
+   "inner sphere tree",
+   null
+  ],
+  [
+   "inner sphere trees",
+   null
+  ]
+ ],
+ "Multi box pruning": [
+  [
+   "multi box pruning",
+   null
+  ]
+ ],
+ "Multi-SAP": [
+  [
+   "multi-sap",
+   "collision"
+  ],
+  [
+   "multisap",
+   "collision"
+  ]
+ ],
+ "PIVOT": [
+  [
+   "pivot",
+   "collision"
+  ]
+ ],
+ "BoxTree": [
+  [
+   "boxtree",
+   "collision"
+  ]
+ ],
+ "Discrete Voronoi Diagrams (DVD)": [
+  [
+   "discrete voronoi diagrams",
+   "collision"
+  ],
+  [
+   "fast proximity computation using discrete voronoi diagrams",
+   null
+  ]
+ ],
+ "Bridson continuous collision detection": [
+  [
+   "bridson continuous collision detection",
+   null
+  ],
+  [
+   "bridson",
+   "collision"
+  ]
+ ],
+ "RSS tree": [
+  [
+   "rss tree",
+   "collision"
+  ],
+  [
+   "rectangle swept sphere",
+   null
+  ]
+ ],
+ "Gilbert–Johnson–Keerthi distance algorithm": [
+  [
+   "gilbert-johnson-keerthi",
+   null
+  ],
+  [
+   "gjk",
+   "collision"
+  ],
+  [
+   "gjk algorithm",
+   null
+  ]
+ ],
+ "O'Rourke convex polygon intersection": [
+  [
+   "o'rourke",
+   "polygon"
+  ],
+  [
+   "orourke",
+   "polygon"
+  ]
+ ],
+ "Interval root finder": [
+  [
+   "interval root finder",
+   "collision"
+  ],
+  [
+   "interval root finding",
+   "collision"
+  ]
+ ],
+ "Representative triangles": [
+  [
+   "representative triangles",
+   null
+  ]
+ ],
+ "Additive CCD": [
+  [
+   "additive ccd",
+   null
+  ],
+  [
+   "additive continuous collision detection",
+   null
+  ]
+ ],
+ "Voxmap-PointShell": [
+  [
+   "voxmap-pointshell",
+   null
+  ],
+  [
+   "voxmap pointshell",
+   null
+  ]
+ ],
+ "gProximity": [
+  [
+   "gproximity",
+   null
+  ]
+ ],
+ "Image-space collision detection": [
+  [
+   "image-space collision detection",
+   null
+  ],
+  [
+   "image space collision detection",
+   null
+  ]
+ ],
+ "H-COLLIDE": [
+  [
+   "h-collide",
+   null
+  ]
+ ],
+ "Signed volumes method": [
+  [
+   "signed volumes method",
+   null
+  ],
+  [
+   "signed volumes",
+   "gjk"
+  ]
+ ],
+ "HPCCD": [
+  [
+   "hpccd",
+   null
+  ],
+  [
+   "hybrid parallel continuous collision detection",
+   null
+  ]
+ ],
+ "Provot's cubic CCD": [
+  [
+   "provot",
+   "collision"
+  ]
+ ],
+ "C2A": [
+  [
+   "c2a",
+   "collision"
+  ]
+ ],
+ "DEFORMCD": [
+  [
+   "deformcd",
+   null
+  ]
+ ],
+ "openGJK": [
+  [
+   "opengjk",
+   null
+  ]
+ ],
+ "SOLID": [
+  [
+   "solid",
+   "collision"
+  ]
  ]
 }

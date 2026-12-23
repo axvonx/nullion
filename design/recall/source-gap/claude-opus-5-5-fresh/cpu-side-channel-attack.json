@@ -1,0 +1,449 @@
+{
+ "cid": "cpu-side-channel-attack",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Cache-attack primitives from academic papers",
+   "why": "The Wikipedia categories list only attacks that have their own article, and the kernel docs list only flaws that need a kernel mitigation, so paper-only cache techniques never appear.",
+   "answers": [
+    {
+     "name": "Evict+Reload",
+     "aliases": [
+      "Evict and Reload"
+     ]
+    },
+    {
+     "name": "Prime+Abort",
+     "aliases": [
+      "Prime and Abort"
+     ]
+    },
+    {
+     "name": "Reload+Refresh",
+     "aliases": [
+      "Reload and Refresh"
+     ]
+    },
+    {
+     "name": "Prime+Scope",
+     "aliases": [
+      "Prime and Scope"
+     ]
+    },
+    {
+     "name": "Prefetch+Reload",
+     "aliases": [
+      "Prefetch and Reload"
+     ]
+    },
+    {
+     "name": "Prefetch+Prefetch",
+     "aliases": [
+      "Prefetch and Prefetch"
+     ]
+    },
+    {
+     "name": "Flush+Prefetch",
+     "aliases": [
+      "Flush and Prefetch"
+     ]
+    },
+    {
+     "name": "Collide+Probe",
+     "aliases": [
+      "Take A Way"
+     ]
+    },
+    {
+     "name": "Load+Reload",
+     "aliases": [
+      "Load and Reload"
+     ]
+    },
+    {
+     "name": "CacheBleed",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Side-channel_attack",
+     "path": "",
+     "why": "body text names cache attack primitives"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gruss.cc/files/phd_thesis.pdf",
+     "path": "",
+     "why": "Gruss's thesis surveys the cache attack primitives"
+    }
+   ]
+  },
+  {
+   "kind": "Apple Silicon and ARM attacks",
+   "why": "The kernel docs track x86 server flaws, and recent Apple and ARM attacks mostly lack Wikipedia articles.",
+   "answers": [
+    {
+     "name": "GoFetch",
+     "aliases": []
+    },
+    {
+     "name": "Augury",
+     "aliases": []
+    },
+    {
+     "name": "PACMAN",
+     "aliases": [
+      "Pacman attack"
+     ]
+    },
+    {
+     "name": "iLeakage",
+     "aliases": []
+    },
+    {
+     "name": "SLAP",
+     "aliases": [
+      "Speculation Attacks via Load Address Prediction"
+     ]
+    },
+    {
+     "name": "FLOP",
+     "aliases": [
+      "False Load Output Predictions"
+     ]
+    },
+    {
+     "name": "ARMageddon",
+     "aliases": []
+    },
+    {
+     "name": "TikTag",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://predictors.fail",
+     "path": "",
+     "why": "SLAP and FLOP disclosure site"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Transient_execution_CPU_vulnerability.json",
+     "path": "",
+     "why": "the timeline table includes ARM and Apple entries"
+    }
+   ]
+  },
+  {
+   "kind": "SGX and enclave attacks",
+   "why": "SGX was dropped from Linux client concerns, so the kernel docs cover few attacks aimed at enclaves, and most have no Wikipedia article.",
+   "answers": [
+    {
+     "name": "SgxPectre",
+     "aliases": [
+      "SgxSpectre"
+     ]
+    },
+    {
+     "name": "SGAxe",
+     "aliases": []
+    },
+    {
+     "name": "CacheOut",
+     "aliases": [
+      "L1D Eviction Sampling"
+     ]
+    },
+    {
+     "name": "Branch Shadowing",
+     "aliases": []
+    },
+    {
+     "name": "Nemesis",
+     "aliases": [
+      "interrupt latency attack"
+     ]
+    },
+    {
+     "name": "CopyCat",
+     "aliases": []
+    },
+    {
+     "name": "MemJam",
+     "aliases": []
+    },
+    {
+     "name": "CacheZoom",
+     "aliases": []
+    },
+    {
+     "name": "Load Value Injection",
+     "aliases": [
+      "LVI"
+     ]
+    },
+    {
+     "name": "Controlled-channel attack",
+     "aliases": [
+      "page-fault side channel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jovanbulck/sgx-step",
+     "path": "README.md",
+     "why": "lists the attack papers built on SGX-Step"
+    },
+    {
+     "kind": "url",
+     "ref": "https://sgaxe.com",
+     "path": "",
+     "why": "SGAxe and CacheOut disclosure"
+    }
+   ]
+  },
+  {
+   "kind": "Recent transient-execution variants (2023–2026)",
+   "why": "Recent attacks often lack Wikipedia articles, and the kernel docs list a flaw under its mitigation class instead of the paper's attack name.",
+   "answers": [
+    {
+     "name": "GhostRace",
+     "aliases": [
+      "Speculative Race Conditions"
+     ]
+    },
+    {
+     "name": "Indirector",
+     "aliases": []
+    },
+    {
+     "name": "SLAM",
+     "aliases": [
+      "Spectre based on Linear Address Masking"
+     ]
+    },
+    {
+     "name": "Phantom",
+     "aliases": [
+      "Phantom speculation"
+     ]
+    },
+    {
+     "name": "Training Solo",
+     "aliases": []
+    },
+    {
+     "name": "Branch Privilege Injection",
+     "aliases": [
+      "BPI"
+     ]
+    },
+    {
+     "name": "Pathfinder",
+     "aliases": []
+    },
+    {
+     "name": "InSpectre Gadget",
+     "aliases": [
+      "Native BHI"
+     ]
+    },
+    {
+     "name": "Spectre-RSB",
+     "aliases": [
+      "ret2spec",
+      "SpectreRSB"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Transient_execution_CPU_vulnerability.json",
+     "path": "",
+     "why": "the table lists variants that have no article"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.vusec.net/projects/",
+     "path": "",
+     "why": "VUSec project index"
+    }
+   ]
+  },
+  {
+   "kind": "Software power, frequency and contention channels",
+   "why": "The categories hold only a few famous names, and these channels need no kernel mitigation document.",
+   "answers": [
+    {
+     "name": "PLATYPUS",
+     "aliases": []
+    },
+    {
+     "name": "Hot Pixels",
+     "aliases": []
+    },
+    {
+     "name": "IChannels",
+     "aliases": []
+    },
+    {
+     "name": "SQUIP",
+     "aliases": [
+      "Scheduler Queue Usage via Interference Probing"
+     ]
+    },
+    {
+     "name": "Lord of the Ring(s)",
+     "aliases": [
+      "ring interconnect contention"
+     ]
+    },
+    {
+     "name": "MemJam",
+     "aliases": []
+    },
+    {
+     "name": "Leaky Way",
+     "aliases": []
+    },
+    {
+     "name": "AMD Prefetch Attacks via Power and Time",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://platypusattack.com",
+     "path": "",
+     "why": "PLATYPUS disclosure"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.hertzbleed.com",
+     "path": "",
+     "why": "lists related frequency channels"
+    }
+   ]
+  },
+  {
+   "kind": "Browser and remote microarchitectural attacks",
+   "why": "Attacks from JavaScript or over a network rarely get Wikipedia articles and are not kernel concerns.",
+   "answers": [
+    {
+     "name": "NetSpectre",
+     "aliases": []
+    },
+    {
+     "name": "Spook.js",
+     "aliases": []
+    },
+    {
+     "name": "The Spy in the Sandbox",
+     "aliases": [
+      "JavaScript Prime+Probe"
+     ]
+    },
+    {
+     "name": "Leaky.page",
+     "aliases": []
+    },
+    {
+     "name": "Prime+Probe 1, JavaScript 0",
+     "aliases": []
+    },
+    {
+     "name": "Rowhammer.js",
+     "aliases": []
+    },
+    {
+     "name": "AnC",
+     "aliases": [
+      "ASLR⊕Cache"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.spookjs.com",
+     "path": "",
+     "why": "Spook.js disclosure"
+    },
+    {
+     "kind": "url",
+     "ref": "https://leaky.page",
+     "path": "",
+     "why": "Google's browser Spectre proof of concept"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-Spectre crypto and predictor attacks",
+   "why": "Attacks from before 2018 predate the transient-execution naming wave and the kernel hw-vuln docs.",
+   "answers": [
+    {
+     "name": "Simple Branch Prediction Analysis",
+     "aliases": [
+      "SBPA",
+      "Branch Prediction Analysis"
+     ]
+    },
+    {
+     "name": "Percival's hyper-threading cache attack",
+     "aliases": [
+      "Cache Missing for Fun and Profit"
+     ]
+    },
+    {
+     "name": "Osvik-Shamir-Tromer attack",
+     "aliases": [
+      "Evict+Time AES attack"
+     ]
+    },
+    {
+     "name": "DROWN of TLB",
+     "aliases": []
+    },
+    {
+     "name": "Prefetch side-channel attack",
+     "aliases": [
+      "Prefetch attack"
+     ]
+    },
+    {
+     "name": "Double Page Fault attack",
+     "aliases": []
+    },
+    {
+     "name": "DrK",
+     "aliases": [
+      "Breaking KASLR with Intel TSX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timing_attack",
+     "path": "",
+     "why": "names historical timing attacks"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Timeline_of_cryptography.json",
+     "path": "",
+     "why": "lists early side-channel milestones"
+    }
+   ]
+  }
+ ]
+}

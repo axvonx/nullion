@@ -1,0 +1,26 @@
+--- opus call, 38s, exit 0, prompt 11803 chars, stdout 8319 chars
+, "Execute Disable", "No-execute"]},
+{"name": "Hyper-Threading", "aliases": ["HTT", "ht", "Hyper-Threading Technology"]},
+{"name": "Enhanced SpeedStep", "aliases": ["EIST", "est", "SpeedStep"]},
+{"name": "Trusted Execution Technology", "aliases": ["Intel TXT", "TXT", "smx"]},
+{"name": "Control-flow Enforcement Technology", "aliases": ["CET", "Intel CET"]},
+{"name": "Resource Director Technology", "aliases": ["RDT", "Intel RDT"]}
+], "sources": [
+{"kind": "wiki", "ref": "Category:X86 architecture", "path": "", "why": "articles on named technologies"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/CPUID", "path": "", "why": "flags with full names"}
+]},
+{"kind": "Linux-defined synthetic flags", "why": "The kernel invents these names for /proc/cpuinfo, so vendor manuals, LLVM and FreeBSD do not have them and a CPUID-focused harvest drops them.", "answers": [
+{"name": "rep_good", "aliases": ["REP_GOOD"]},
+{"name": "nonstop_tsc", "aliases": ["NONSTOP_TSC"]},
+{"name": "tsc_known_freq", "aliases": ["TSC_KNOWN_FREQ"]},
+{"name": "tsc_reliable", "aliases": ["TSC_RELIABLE"]},
+{"name": "arch_perfmon", "aliases": ["architectural perfmon"]},
+{"name": "xtopology", "aliases": ["XTOPOLOGY"]},
+{"name": "extd_apicid", "aliases": ["extended APIC ID"]},
+{"name": "amd_dcm", "aliases": ["AMD multi-node processor"]},
+{"name": "nopl", "aliases": ["NOPL"]}
+], "sources": [
+{"kind": "github", "ref": "torvalds/linux", "path": "arch/x86/include/asm/cpufeatures.h", "why": "Linux-defined words"}
+]}
+]}
+stderr: usage: 8374 in, 5530 out

@@ -1,0 +1,469 @@
+{
+ "cid": "code-smell",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Design smells (Suryanarayana–Samarthyam–Sharma taxonomy)",
+   "why": "Luzkan/smells follows Fowler-style code smells, so it misses the separate book catalogue of design-level smells named after the abstraction, encapsulation, modularization and hierarchy principles they break.",
+   "answers": [
+    {
+     "name": "Missing Abstraction",
+     "aliases": []
+    },
+    {
+     "name": "Multifaceted Abstraction",
+     "aliases": []
+    },
+    {
+     "name": "Unnecessary Abstraction",
+     "aliases": []
+    },
+    {
+     "name": "Deficient Encapsulation",
+     "aliases": []
+    },
+    {
+     "name": "Unexploited Encapsulation",
+     "aliases": []
+    },
+    {
+     "name": "Broken Modularization",
+     "aliases": []
+    },
+    {
+     "name": "Insufficient Modularization",
+     "aliases": []
+    },
+    {
+     "name": "Cyclically-dependent Modularization",
+     "aliases": [
+      "Cyclic Dependency"
+     ]
+    },
+    {
+     "name": "Rebellious Hierarchy",
+     "aliases": []
+    },
+    {
+     "name": "Wide Hierarchy",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.tusharma.in/smells/",
+     "path": "",
+     "why": "Sharma's smell catalogue lists every design smell"
+    },
+    {
+     "kind": "github",
+     "ref": "tushartushar/awesome-code-smells",
+     "path": "README.md",
+     "why": "links the design-smell taxonomy and tools"
+    }
+   ]
+  },
+  {
+   "kind": "Architecture smells",
+   "why": "Code-level and anti-pattern sources stop at the class level, so smells named for components and dependency structure are absent.",
+   "answers": [
+    {
+     "name": "Hub-like Dependency",
+     "aliases": [
+      "Hub-like Modularization"
+     ]
+    },
+    {
+     "name": "Unstable Dependency",
+     "aliases": []
+    },
+    {
+     "name": "God Component",
+     "aliases": []
+    },
+    {
+     "name": "Dense Structure",
+     "aliases": []
+    },
+    {
+     "name": "Scattered Functionality",
+     "aliases": []
+    },
+    {
+     "name": "Feature Concentration",
+     "aliases": []
+    },
+    {
+     "name": "Ambiguous Interface",
+     "aliases": []
+    },
+    {
+     "name": "Cyclic Dependency",
+     "aliases": [
+      "Dependency Cycle"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.tusharma.in/smells/",
+     "path": "",
+     "why": "architecture smell section"
+    },
+    {
+     "kind": "github",
+     "ref": "tushartushar/awesome-code-smells",
+     "path": "README.md",
+     "why": "architecture smell papers and tools"
+    }
+   ]
+  },
+  {
+   "kind": "Microservice smells",
+   "why": "The sources predate microservices or skip them, so the smells catalogued for service architectures after 2017 are missing.",
+   "answers": [
+    {
+     "name": "Shared Persistence",
+     "aliases": [
+      "Shared Database"
+     ]
+    },
+    {
+     "name": "Hardcoded Endpoints",
+     "aliases": []
+    },
+    {
+     "name": "Megaservice",
+     "aliases": []
+    },
+    {
+     "name": "Nanoservice",
+     "aliases": []
+    },
+    {
+     "name": "Inappropriate Service Intimacy",
+     "aliases": []
+    },
+    {
+     "name": "Too Many Standards",
+     "aliases": []
+    },
+    {
+     "name": "No API Gateway",
+     "aliases": [
+      "Not Having an API Gateway"
+     ]
+    },
+    {
+     "name": "Distributed Monolith",
+     "aliases": []
+    },
+    {
+     "name": "Wobbly Service Interaction",
+     "aliases": []
+    },
+    {
+     "name": "No API Versioning",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tushartushar/awesome-code-smells",
+     "path": "README.md",
+     "why": "microservice smell catalogues"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.tusharma.in/smells/",
+     "path": "",
+     "why": "lists the microservice smells"
+    }
+   ]
+  },
+  {
+   "kind": "Test smells beyond Meszaros (tsDetect / van Deursen)",
+   "why": "The local xUnit file only covers Meszaros's book, so the test smells named by research tools like tsDetect are missing.",
+   "answers": [
+    {
+     "name": "Conditional Test Logic",
+     "aliases": []
+    },
+    {
+     "name": "Constructor Initialization",
+     "aliases": []
+    },
+    {
+     "name": "Duplicate Assert",
+     "aliases": []
+    },
+    {
+     "name": "Empty Test",
+     "aliases": []
+    },
+    {
+     "name": "Ignored Test",
+     "aliases": []
+    },
+    {
+     "name": "Magic Number Test",
+     "aliases": []
+    },
+    {
+     "name": "Redundant Print",
+     "aliases": []
+    },
+    {
+     "name": "Sleepy Test",
+     "aliases": []
+    },
+    {
+     "name": "Sensitive Equality",
+     "aliases": []
+    },
+    {
+     "name": "Resource Optimism",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://testsmells.org/pages/testsmells.html",
+     "path": "",
+     "why": "tsDetect's test smell list"
+    },
+    {
+     "kind": "github",
+     "ref": "TestSmells/TestSmellDetector",
+     "path": "README.md",
+     "why": "the detector's smell names"
+    }
+   ]
+  },
+  {
+   "kind": "SQL antipatterns (Karwin)",
+   "why": "Database smells live in Karwin's book, not in the code-smell repo or the Wikipedia anti-pattern category.",
+   "answers": [
+    {
+     "name": "Jaywalking",
+     "aliases": []
+    },
+    {
+     "name": "Naive Trees",
+     "aliases": [
+      "Adjacency List"
+     ]
+    },
+    {
+     "name": "Keyless Entry",
+     "aliases": []
+    },
+    {
+     "name": "Entity-Attribute-Value",
+     "aliases": [
+      "EAV"
+     ]
+    },
+    {
+     "name": "Polymorphic Associations",
+     "aliases": []
+    },
+    {
+     "name": "Multicolumn Attributes",
+     "aliases": []
+    },
+    {
+     "name": "Metadata Tribbles",
+     "aliases": []
+    },
+    {
+     "name": "31 Flavors",
+     "aliases": []
+    },
+    {
+     "name": "Spaghetti Query",
+     "aliases": []
+    },
+    {
+     "name": "Poor Man's Search Engine",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://pragprog.com/titles/bksap1/sql-antipatterns-volume-1/",
+     "path": "",
+     "why": "book contents list the antipatterns"
+    }
+   ]
+  },
+  {
+   "kind": "Infrastructure-as-code smells",
+   "why": "IaC smells are named in recent papers on Puppet, Ansible and Chef that none of the sources index.",
+   "answers": [
+    {
+     "name": "Hard-coded Secret",
+     "aliases": []
+    },
+    {
+     "name": "Admin by Default",
+     "aliases": []
+    },
+    {
+     "name": "Empty Password",
+     "aliases": []
+    },
+    {
+     "name": "Suspicious Comment",
+     "aliases": []
+    },
+    {
+     "name": "Invalid IP Address Binding",
+     "aliases": []
+    },
+    {
+     "name": "Use of HTTP without TLS",
+     "aliases": []
+    },
+    {
+     "name": "Missing Default Case",
+     "aliases": []
+    },
+    {
+     "name": "Unguarded Variable",
+     "aliases": []
+    },
+    {
+     "name": "Misplaced Attribute",
+     "aliases": []
+    },
+    {
+     "name": "Duplicate Entity",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tushartushar/awesome-code-smells",
+     "path": "README.md",
+     "why": "configuration and IaC smell papers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.tusharma.in/smells/",
+     "path": "",
+     "why": "configuration smell section"
+    }
+   ]
+  },
+  {
+   "kind": "Android and mobile smells",
+   "why": "Platform smells from mobile performance and energy papers are named only in those papers and tools, not in general catalogues.",
+   "answers": [
+    {
+     "name": "Leaking Inner Class",
+     "aliases": []
+    },
+    {
+     "name": "Member Ignoring Method",
+     "aliases": []
+    },
+    {
+     "name": "Internal Getter/Setter",
+     "aliases": []
+    },
+    {
+     "name": "No Low Memory Resolver",
+     "aliases": []
+    },
+    {
+     "name": "Heavy AsyncTask",
+     "aliases": []
+    },
+    {
+     "name": "Init OnDraw",
+     "aliases": []
+    },
+    {
+     "name": "UI Overdraw",
+     "aliases": []
+    },
+    {
+     "name": "HashMap Usage",
+     "aliases": []
+    },
+    {
+     "name": "Durable Wakelock",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "GeoffreyHecht/paprika",
+     "path": "README.md",
+     "why": "Paprika's Android smell list"
+    },
+    {
+     "kind": "github",
+     "ref": "tushartushar/awesome-code-smells",
+     "path": "README.md",
+     "why": "Android smell catalogues"
+    }
+   ]
+  },
+  {
+   "kind": "Machine-learning code smells",
+   "why": "ML-specific smells were named in 2022 papers, after these catalogues were compiled.",
+   "answers": [
+    {
+     "name": "Chain Indexing",
+     "aliases": []
+    },
+    {
+     "name": "NaN Equivalence Comparison Misused",
+     "aliases": []
+    },
+    {
+     "name": "Unnecessary Iteration",
+     "aliases": []
+    },
+    {
+     "name": "Gradients Not Cleared before Backward Propagation",
+     "aliases": []
+    },
+    {
+     "name": "Randomness Uncontrolled",
+     "aliases": []
+    },
+    {
+     "name": "Hyperparameter Not Explicitly Set",
+     "aliases": []
+    },
+    {
+     "name": "Columns and DataType Not Explicitly Set",
+     "aliases": []
+    },
+    {
+     "name": "In-Place APIs Misused",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2203.13746",
+     "path": "",
+     "why": "Zhang et al. ML code smell catalogue"
+    }
+   ]
+  }
+ ]
+}

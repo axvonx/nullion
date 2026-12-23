@@ -1,0 +1,303 @@
+{
+ "cid": "conflict-free-replicated-data-type",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Sequence and text CRDTs from collaborative-editing research",
+   "why": "The sources are data-type wiki categories and the Redis tree, and none of them lists the editing-algorithm literature (CSCW, PaPoC, arXiv), where most named sequence CRDTs and their recent variants appear.",
+   "answers": [
+    {
+     "name": "Fugue",
+     "aliases": [
+      "Fugue CRDT"
+     ]
+    },
+    {
+     "name": "FugueMax",
+     "aliases": []
+    },
+    {
+     "name": "WOOTO",
+     "aliases": [
+      "WOOTo"
+     ]
+    },
+    {
+     "name": "WOOTH",
+     "aliases": [
+      "WOOTh"
+     ]
+    },
+    {
+     "name": "LogootSplit",
+     "aliases": [
+      "Logoot-Split"
+     ]
+    },
+    {
+     "name": "Logoot-Undo",
+     "aliases": [
+      "LogootUndo"
+     ]
+    },
+    {
+     "name": "RGASplit",
+     "aliases": [
+      "RGA-Split"
+     ]
+    },
+    {
+     "name": "LSEQ",
+     "aliases": [
+      "L-SEQ"
+     ]
+    },
+    {
+     "name": "Treedoc",
+     "aliases": [
+      "TreeDoc"
+     ]
+    },
+    {
+     "name": "Causal Tree",
+     "aliases": [
+      "CT",
+      "Causal Trees"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://crdt.tech/papers.html",
+     "path": "",
+     "why": "Curated bibliography of CRDT papers, grouped by type"
+    },
+    {
+     "kind": "github",
+     "ref": "alangibson/awesome-crdt",
+     "path": "README.md",
+     "why": "Lists named sequence CRDT algorithms with their papers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arxiv.org/abs/2305.00583",
+     "path": "",
+     "why": "Fugue paper; compares RGA, YATA, Logoot, LSEQ, Treedoc"
+    }
+   ]
+  },
+  {
+   "kind": "Catalogue counters, registers and sets from the CRDT specification papers",
+   "why": "Generic data-type categories stop at 'set' and 'counter' and miss the named merge-semantics variants that are defined only in Shapiro et al.'s catalogue and the papers that followed it.",
+   "answers": [
+    {
+     "name": "Add-wins set",
+     "aliases": [
+      "AW-Set",
+      "AWSet",
+      "add-wins OR-Set"
+     ]
+    },
+    {
+     "name": "Remove-wins set",
+     "aliases": [
+      "RW-Set",
+      "RWSet"
+     ]
+    },
+    {
+     "name": "U-Set",
+     "aliases": [
+      "USet",
+      "unique set"
+     ]
+    },
+    {
+     "name": "C-Set",
+     "aliases": [
+      "CSet",
+      "counter set"
+     ]
+    },
+    {
+     "name": "Optimized OR-Set",
+     "aliases": [
+      "Optimised OR-Set",
+      "OR-Set without tombstones"
+     ]
+    },
+    {
+     "name": "Non-negative counter",
+     "aliases": [
+      "nonnegative counter"
+     ]
+    },
+    {
+     "name": "Handoff counter",
+     "aliases": [
+      "Handoff Counters"
+     ]
+    },
+    {
+     "name": "MV-Register",
+     "aliases": [
+      "Multi-value register",
+      "MVR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://hal.inria.fr/inria-00555588",
+     "path": "",
+     "why": "Shapiro et al. comprehensive study, the canonical catalogue of named CRDTs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+     "path": "",
+     "why": "Lists the known CRDT types by name"
+    }
+   ]
+  },
+  {
+   "kind": "CRDT types named in database engine codebases (Riak DT, AntidoteDB)",
+   "why": "The only code tree in the sources is Redis, so types that are defined and named in Erlang CRDT engines are never seen.",
+   "answers": [
+    {
+     "name": "ORSWOT",
+     "aliases": [
+      "OR-SWOT",
+      "Observed-Remove Set Without Tombstones"
+     ]
+    },
+    {
+     "name": "Enable-wins flag",
+     "aliases": [
+      "EW-Flag",
+      "flag_ew"
+     ]
+    },
+    {
+     "name": "Disable-wins flag",
+     "aliases": [
+      "DW-Flag",
+      "flag_dw",
+      "od_flag"
+     ]
+    },
+    {
+     "name": "Fat counter",
+     "aliases": [
+      "counter_fat"
+     ]
+    },
+    {
+     "name": "Remove-resets map",
+     "aliases": [
+      "RR-Map",
+      "map_rr"
+     ]
+    },
+    {
+     "name": "Grow-only map",
+     "aliases": [
+      "GO-Map",
+      "map_go"
+     ]
+    },
+    {
+     "name": "Bounded counter",
+     "aliases": [
+      "BCounter",
+      "counter_b"
+     ]
+    },
+    {
+     "name": "Riak DT map",
+     "aliases": [
+      "riak_dt_map",
+      "Riak map"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "riak/riak_dt",
+     "path": "src",
+     "why": "One module per named Riak CRDT type"
+    },
+    {
+     "kind": "github",
+     "ref": "AntidoteDB/antidote_crdt",
+     "path": "src",
+     "why": "One module per named Antidote CRDT type"
+    }
+   ]
+  },
+  {
+   "kind": "Graph, tree and nested-document CRDTs",
+   "why": "Wiki data-type categories hold flat containers, and Redis has no replicated graphs, trees or JSON documents, so the structured types are missing.",
+   "answers": [
+    {
+     "name": "2P2P-Graph",
+     "aliases": [
+      "2P2P Graph"
+     ]
+    },
+    {
+     "name": "Add-only monotonic DAG",
+     "aliases": [
+      "monotonic DAG"
+     ]
+    },
+    {
+     "name": "Add-remove partial order",
+     "aliases": []
+    },
+    {
+     "name": "Kleppmann's replicated tree",
+     "aliases": [
+      "move-operation tree CRDT",
+      "replicated tree with move"
+     ]
+    },
+    {
+     "name": "OR-Map",
+     "aliases": [
+      "ORMap",
+      "observed-remove map"
+     ]
+    },
+    {
+     "name": "JSON CRDT",
+     "aliases": [
+      "JSON CRDT (Kleppmann and Beresford)"
+     ]
+    },
+    {
+     "name": "Peritext",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://hal.inria.fr/inria-00555588",
+     "path": "",
+     "why": "Defines 2P2P-Graph, monotonic DAG and add-remove partial order"
+    },
+    {
+     "kind": "url",
+     "ref": "https://crdt.tech/papers.html",
+     "path": "",
+     "why": "Lists the tree, JSON and rich-text CRDT papers"
+    }
+   ]
+  }
+ ]
+}

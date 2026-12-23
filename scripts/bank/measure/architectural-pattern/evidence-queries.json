@@ -656,5 +656,981 @@
    "adr",
    "pattern"
   ]
+ ],
+ "Exokernel": [
+  [
+   "exokernel",
+   null
+  ]
+ ],
+ "Federated Identity": [
+  [
+   "federated identity",
+   null
+  ]
+ ],
+ "Health Endpoint Monitoring": [
+  [
+   "health endpoint monitoring",
+   null
+  ]
+ ],
+ "Service instance per VM": [
+  [
+   "service instance per vm",
+   null
+  ]
+ ],
+ "Unikernel": [
+  [
+   "unikernel",
+   null
+  ]
+ ],
+ "Hybrid kernel": [
+  [
+   "hybrid kernel",
+   null
+  ]
+ ],
+ "Intercepting Filter": [
+  [
+   "intercepting filter",
+   null
+  ]
+ ],
+ "Sidecar proxy": [
+  [
+   "sidecar proxy",
+   null
+  ]
+ ],
+ "Compute Resource Consolidation": [
+  [
+   "compute resource consolidation",
+   null
+  ]
+ ],
+ "3rd Party Registration": [
+  [
+   "3rd party registration",
+   null
+  ],
+  [
+   "third-party registration",
+   "service"
+  ]
+ ],
+ "Client-side UI composition": [
+  [
+   "client-side ui composition",
+   null
+  ]
+ ],
+ "Shared database": [
+  [
+   "shared database",
+   "microservices"
+  ],
+  [
+   "integration database",
+   null
+  ]
+ ],
+ "Service deployment platform": [
+  [
+   "service deployment platform",
+   null
+  ]
+ ],
+ "Sequential Convoy": [
+  [
+   "sequential convoy",
+   null
+  ]
+ ],
+ "Data warehouse bus architecture": [
+  [
+   "data warehouse bus architecture",
+   null
+  ],
+  [
+   "bus architecture",
+   "warehouse"
+  ]
+ ],
+ "Geode": [
+  [
+   "apache geode",
+   null
+  ],
+  [
+   "geode",
+   "gemfire"
+  ]
+ ],
+ "Software bus": [
+  [
+   "software bus",
+   null
+  ]
+ ],
+ "Transactional outbox": [
+  [
+   "transactional outbox",
+   null
+  ],
+  [
+   "outbox pattern",
+   null
+  ]
+ ],
+ "Group chat orchestration": [
+  [
+   "group chat orchestration",
+   null
+  ]
+ ],
+ "Presentation Model": [
+  [
+   "presentation model",
+   "fowler"
+  ]
+ ],
+ "Cache-Aside": [
+  [
+   "cache-aside",
+   null
+  ],
+  [
+   "cache aside",
+   null
+  ]
+ ],
+ "Sidecar": [
+  [
+   "sidecar",
+   "container"
+  ],
+  [
+   "sidecar pattern",
+   null
+  ]
+ ],
+ "Service mesh": [
+  [
+   "service mesh",
+   null
+  ]
+ ],
+ "Client-queue-client": [
+  [
+   "client-queue-client",
+   null
+  ]
+ ],
+ "Bulkhead": [
+  [
+   "bulkhead",
+   "pattern"
+  ],
+  [
+   "bulkhead",
+   "resilience"
+  ]
+ ],
+ "Queue-Based Load Leveling": [
+  [
+   "queue-based load leveling",
+   null
+  ],
+  [
+   "queue-based load levelling",
+   null
+  ]
+ ],
+ "Shared-everything architecture": [
+  [
+   "shared-everything architecture",
+   null
+  ],
+  [
+   "shared everything",
+   "architecture"
+  ]
+ ],
+ "Reactive architecture": [
+  [
+   "reactive architecture",
+   null
+  ]
+ ],
+ "Subsumption architecture": [
+  [
+   "subsumption architecture",
+   null
+  ]
+ ],
+ "Sharding": [
+  [
+   "sharding",
+   null
+  ]
+ ],
+ "VIPER": [
+  [
+   "viper",
+   "ios"
+  ],
+  [
+   "view interactor presenter entity router",
+   null
+  ]
+ ],
+ "Gateway Routing": [
+  [
+   "gateway routing",
+   null
+  ]
+ ],
+ "Data, Context and Interaction": [
+  [
+   "data, context and interaction",
+   null
+  ],
+  [
+   "dci",
+   "trygve"
+  ]
+ ],
+ "Asynchronous Request-Reply": [
+  [
+   "asynchronous request-reply",
+   null
+  ],
+  [
+   "async request-reply",
+   null
+  ],
+  [
+   "async request reply",
+   null
+  ]
+ ],
+ "Time-Triggered Architecture": [
+  [
+   "time-triggered architecture",
+   null
+  ],
+  [
+   "time-triggered system",
+   null
+  ]
+ ],
+ "Valet Key": [
+  [
+   "valet key",
+   "pattern"
+  ]
+ ],
+ "Distributed Relational Database Architecture": [
+  [
+   "distributed relational database architecture",
+   null
+  ],
+  [
+   "drda",
+   "db2"
+  ]
+ ],
+ "Active Record": [
+  [
+   "active record",
+   "rails"
+  ],
+  [
+   "active record",
+   "pattern"
+  ]
+ ],
+ "Federated architecture": [
+  [
+   "federated architecture",
+   null
+  ]
+ ],
+ "XRX": [
+  [
+   "xrx",
+   "xforms"
+  ],
+  [
+   "xforms rest xml",
+   null
+  ]
+ ],
+ "Static Content Hosting": [
+  [
+   "static content hosting",
+   null
+  ]
+ ],
+ "Compensating Transaction": [
+  [
+   "compensating transaction",
+   null
+  ]
+ ],
+ "Backend for Frontends": [
+  [
+   "backend for frontends",
+   null
+  ],
+  [
+   "backend for frontend",
+   null
+  ],
+  [
+   "bff",
+   "frontend"
+  ]
+ ],
+ "Scheduler Agent Supervisor": [
+  [
+   "scheduler agent supervisor",
+   null
+  ]
+ ],
+ "Corporate Information Factory": [
+  [
+   "corporate information factory",
+   null
+  ]
+ ],
+ "Islands architecture": [
+  [
+   "islands architecture",
+   null
+  ],
+  [
+   "island architecture",
+   "astro"
+  ]
+ ],
+ "Hybrid transactional/analytical processing": [
+  [
+   "hybrid transactional/analytical processing",
+   null
+  ],
+  [
+   "htap",
+   null
+  ]
+ ],
+ "Component Configurator": [
+  [
+   "component configurator",
+   null
+  ]
+ ],
+ "Transaction log tailing": [
+  [
+   "transaction log tailing",
+   null
+  ]
+ ],
+ "Resource-oriented computing": [
+  [
+   "resource-oriented computing",
+   null
+  ]
+ ],
+ "App shell": [
+  [
+   "app shell",
+   "pwa"
+  ],
+  [
+   "application shell",
+   "pwa"
+  ]
+ ],
+ "Primary-backup": [
+  [
+   "primary-backup",
+   null
+  ],
+  [
+   "passive replication",
+   null
+  ]
+ ],
+ "Decompose by business capability": [
+  [
+   "decompose by business capability",
+   null
+  ]
+ ],
+ "Service normalization pattern": [
+  [
+   "service normalization pattern",
+   null
+  ],
+  [
+   "service normalization",
+   "soa"
+  ]
+ ],
+ "Resource-oriented architecture": [
+  [
+   "resource-oriented architecture",
+   null
+  ]
+ ],
+ "Naked Objects": [
+  [
+   "naked objects",
+   null
+  ]
+ ],
+ "Database-centric architecture": [
+  [
+   "database-centric architecture",
+   null
+  ],
+  [
+   "database centric architecture",
+   null
+  ]
+ ],
+ "Service instance per host": [
+  [
+   "service instance per host",
+   null
+  ]
+ ],
+ "Service layer": [
+  [
+   "service layer",
+   null
+  ]
+ ],
+ "State machine replication": [
+  [
+   "state machine replication",
+   null
+  ]
+ ],
+ "Zeta architecture": [
+  [
+   "zeta architecture",
+   null
+  ]
+ ],
+ "Client-side discovery": [
+  [
+   "client-side discovery",
+   null
+  ]
+ ],
+ "delta architecture": [
+  [
+   "delta architecture",
+   null
+  ]
+ ],
+ "Serverless deployment": [
+  [
+   "serverless deployment",
+   null
+  ]
+ ],
+ "Interceptor": [
+  [
+   "interceptor",
+   "pattern"
+  ]
+ ],
+ "Competing Consumers": [
+  [
+   "competing consumers",
+   null
+  ]
+ ],
+ "Retrieval-augmented generation": [
+  [
+   "retrieval-augmented generation",
+   null
+  ],
+  [
+   "retrieval augmented generation",
+   null
+  ],
+  [
+   "rag",
+   "llm"
+  ]
+ ],
+ "Circuit Breaker": [
+  [
+   "circuit breaker",
+   "pattern"
+  ],
+  [
+   "circuit breaker",
+   "microservices"
+  ]
+ ],
+ "Server-side page fragment composition": [
+  [
+   "server-side page fragment composition",
+   null
+  ]
+ ],
+ "Repository architecture": [
+  [
+   "repository architecture",
+   null
+  ]
+ ],
+ "JSP Model 1 architecture": [
+  [
+   "jsp model 1",
+   null
+  ],
+  [
+   "model 1",
+   "jsp"
+  ]
+ ],
+ "Self registration": [
+  [
+   "self registration",
+   "service"
+  ],
+  [
+   "self-registration",
+   "service"
+  ]
+ ],
+ "Primary-replica": [
+  [
+   "primary-replica",
+   null
+  ],
+  [
+   "primary-secondary",
+   null
+  ],
+  [
+   "primary replica",
+   null
+  ]
+ ],
+ "Message broker": [
+  [
+   "message broker",
+   null
+  ]
+ ],
+ "Mediator topology": [
+  [
+   "mediator topology",
+   null
+  ]
+ ],
+ "Functional core, imperative shell": [
+  [
+   "functional core, imperative shell",
+   null
+  ],
+  [
+   "functional core imperative shell",
+   null
+  ]
+ ],
+ "Node graph architecture": [
+  [
+   "node graph architecture",
+   null
+  ]
+ ],
+ "Unidirectional data flow": [
+  [
+   "unidirectional data flow",
+   null
+  ],
+  [
+   "one-way data flow",
+   null
+  ]
+ ],
+ "Gateway Aggregation": [
+  [
+   "gateway aggregation",
+   null
+  ]
+ ],
+ "Data lakehouse": [
+  [
+   "data lakehouse",
+   null
+  ],
+  [
+   "lakehouse",
+   "databricks"
+  ]
+ ],
+ "Multiple service instances per host": [
+  [
+   "multiple service instances per host",
+   null
+  ]
+ ],
+ "System prevalence": [
+  [
+   "system prevalence",
+   null
+  ],
+  [
+   "prevayler",
+   null
+  ]
+ ],
+ "Claim Check": [
+  [
+   "claim check",
+   "pattern"
+  ],
+  [
+   "claim check",
+   "message"
+  ]
+ ],
+ "ANSI-SPARC architecture": [
+  [
+   "ansi-sparc",
+   null
+  ],
+  [
+   "three-schema architecture",
+   null
+  ]
+ ],
+ "Command-side replica": [
+  [
+   "command-side replica",
+   null
+  ]
+ ],
+ "Enterprise inventory": [
+  [
+   "enterprise inventory",
+   null
+  ]
+ ],
+ "Separation kernel": [
+  [
+   "separation kernel",
+   null
+  ]
+ ],
+ "Data fabric": [
+  [
+   "data fabric",
+   null
+  ]
+ ],
+ "External Configuration Store": [
+  [
+   "external configuration store",
+   null
+  ]
+ ],
+ "Distributed Data Management Architecture": [
+  [
+   "distributed data management architecture",
+   null
+  ]
+ ],
+ "Front controller": [
+  [
+   "front controller",
+   null
+  ]
+ ],
+ "Medallion architecture": [
+  [
+   "medallion architecture",
+   null
+  ]
+ ],
+ "Service instance per Container": [
+  [
+   "service instance per container",
+   null
+  ]
+ ],
+ "Dataflow architecture": [
+  [
+   "dataflow architecture",
+   null
+  ],
+  [
+   "data flow architecture",
+   null
+  ]
+ ],
+ "Service Template": [
+  [
+   "service template",
+   "microservices"
+  ]
+ ],
+ "JSP Model 2 architecture": [
+  [
+   "jsp model 2",
+   null
+  ],
+  [
+   "model 2",
+   "jsp"
+  ]
+ ],
+ "Web-oriented architecture": [
+  [
+   "web-oriented architecture",
+   null
+  ]
+ ],
+ "Broker": [
+  [
+   "broker pattern",
+   null
+  ],
+  [
+   "broker architecture",
+   null
+  ]
+ ],
+ "API Gateway": [
+  [
+   "api gateway",
+   null
+  ]
+ ],
+ "Microservice chassis": [
+  [
+   "microservice chassis",
+   null
+  ]
+ ],
+ "Saga": [
+  [
+   "saga",
+   "microservices"
+  ],
+  [
+   "saga pattern",
+   null
+  ]
+ ],
+ "Component-based architecture": [
+  [
+   "component-based architecture",
+   null
+  ],
+  [
+   "component based architecture",
+   null
+  ]
+ ],
+ "Gateway Offloading": [
+  [
+   "gateway offloading",
+   null
+  ]
+ ],
+ "Remote Procedure Invocation": [
+  [
+   "remote procedure invocation",
+   null
+  ]
+ ],
+ "Ambassador": [
+  [
+   "ambassador",
+   "pattern"
+  ],
+  [
+   "ambassador",
+   "proxy"
+  ]
+ ],
+ "Hub-and-spoke architecture": [
+  [
+   "hub-and-spoke architecture",
+   null
+  ],
+  [
+   "hub and spoke",
+   "architecture"
+  ]
+ ],
+ "Orchestrator-workers": [
+  [
+   "orchestrator-workers",
+   null
+  ],
+  [
+   "orchestrator-worker",
+   null
+  ]
+ ],
+ "Domain inventory": [
+  [
+   "domain inventory",
+   null
+  ]
+ ],
+ "Single-page application": [
+  [
+   "single-page application",
+   null
+  ],
+  [
+   "single page application",
+   null
+  ],
+  [
+   "spa",
+   "javascript"
+  ]
+ ],
+ "Decompose by subdomain": [
+  [
+   "decompose by subdomain",
+   null
+  ]
+ ],
+ "Monolithic kernel": [
+  [
+   "monolithic kernel",
+   null
+  ]
+ ],
+ "Deployment Stamps": [
+  [
+   "deployment stamps",
+   null
+  ]
+ ],
+ "Choreography": [
+  [
+   "choreography",
+   "saga"
+  ],
+  [
+   "choreography",
+   "microservices"
+  ]
+ ],
+ "JAMstack": [
+  [
+   "jamstack",
+   null
+  ]
+ ],
+ "Hierarchical control system": [
+  [
+   "hierarchical control system",
+   null
+  ]
+ ],
+ "Database per Service": [
+  [
+   "database per service",
+   null
+  ],
+  [
+   "database-per-service",
+   null
+  ]
+ ],
+ "Transactional inbox and outbox": [
+  [
+   "inbox and outbox",
+   null
+  ],
+  [
+   "transactional inbox",
+   null
+  ]
+ ],
+ "Server-side discovery": [
+  [
+   "server-side discovery",
+   null
+  ]
+ ],
+ "Polyglot persistence": [
+  [
+   "polyglot persistence",
+   null
+  ]
+ ],
+ "Gatekeeper": [
+  [
+   "gatekeeper",
+   "pattern"
+  ]
+ ],
+ "Table Module": [
+  [
+   "table module",
+   "pattern"
+  ],
+  [
+   "table module",
+   "fowler"
+  ],
+  [
+   "table module",
+   "domain"
+  ]
+ ],
+ "Nanokernel": [
+  [
+   "nanokernel",
+   null
+  ],
+  [
+   "nano-kernel",
+   null
+  ],
+  [
+   "nanokernel",
+   "kernel"
+  ]
+ ],
+ "Handoff orchestration": [
+  [
+   "handoff orchestration",
+   null
+  ],
+  [
+   "handoff pattern",
+   "agent"
+  ]
+ ],
+ "Multikernel": [
+  [
+   "multikernel",
+   null
+  ],
+  [
+   "multikernel",
+   "operating"
+  ]
  ]
 }

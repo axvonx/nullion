@@ -590,5 +590,561 @@
    "shim",
    "bootloader"
   ]
+ ],
+ "BootIt Next Generation": [
+  [
+   "bootit ng",
+   null
+  ],
+  [
+   "bootit next generation",
+   null
+  ]
+ ],
+ "TomatBoot": [
+  [
+   "tomatboot",
+   null
+  ]
+ ],
+ "OpenBLT": [
+  [
+   "openblt",
+   null
+  ]
+ ],
+ "TinyUF2": [
+  [
+   "tinyuf2",
+   null
+  ]
+ ],
+ "Hekate": [
+  [
+   "hekate",
+   "switch"
+  ],
+  [
+   "hekate",
+   "nintendo"
+  ]
+ ],
+ "Hyper": [
+  [
+   "hyper",
+   "bootloader"
+  ],
+  [
+   "hyper",
+   "limine"
+  ]
+ ],
+ "EMILE": [
+  [
+   "emile",
+   "bootloader"
+  ],
+  [
+   "emile",
+   "m68k"
+  ]
+ ],
+ "LLB": [
+  [
+   "llb",
+   "iboot"
+  ],
+  [
+   "low level bootloader",
+   "ios"
+  ]
+ ],
+ "lk2nd": [
+  [
+   "lk2nd",
+   null
+  ]
+ ],
+ "kboot": [
+  [
+   "kboot",
+   "bootloader"
+  ],
+  [
+   "kboot",
+   "powerpc"
+  ]
+ ],
+ "System Commander": [
+  [
+   "system commander",
+   "boot"
+  ],
+  [
+   "system commander",
+   "partition"
+  ]
+ ],
+ "MLO": [
+  [
+   "mlo",
+   "u-boot"
+  ],
+  [
+   "mlo",
+   "spl"
+  ]
+ ],
+ "zipl": [
+  [
+   "zipl",
+   null
+  ]
+ ],
+ "OpeniBoot": [
+  [
+   "openiboot",
+   null
+  ]
+ ],
+ "9load": [
+  [
+   "9load",
+   null
+  ]
+ ],
+ "S-Boot": [
+  [
+   "s-boot",
+   "samsung"
+  ],
+  [
+   "sboot",
+   "samsung"
+  ]
+ ],
+ "TILO": [
+  [
+   "tilo",
+   "bootloader"
+  ],
+  [
+   "tilo",
+   "sparc"
+  ]
+ ],
+ "VMB": [
+  [
+   "vmb",
+   "vms"
+  ],
+  [
+   "vmb",
+   "openvms"
+  ]
+ ],
+ "Sprout": [
+  [
+   "sprout",
+   "bootloader"
+  ],
+  [
+   "sprout",
+   "uefi"
+  ]
+ ],
+ "9boot": [
+  [
+   "9boot",
+   null
+  ]
+ ],
+ "ABL": [
+  [
+   "abl",
+   "bootloader"
+  ],
+  [
+   "android bootloader",
+   "abl"
+  ]
+ ],
+ "Enoch": [
+  [
+   "enoch",
+   "chameleon"
+  ],
+  [
+   "enoch",
+   "bootloader"
+  ]
+ ],
+ "iBEC": [
+  [
+   "ibec",
+   "iboot"
+  ],
+  [
+   "ibec",
+   "ios"
+  ]
+ ],
+ "Easyboot": [
+  [
+   "easyboot",
+   "bootloader"
+  ],
+  [
+   "easyboot",
+   "boot"
+  ]
+ ],
+ "Lanzaboote": [
+  [
+   "lanzaboote",
+   null
+  ]
+ ],
+ "Pure64": [
+  [
+   "pure64",
+   null
+  ]
+ ],
+ "boot-132": [
+  [
+   "boot-132",
+   null
+  ],
+  [
+   "boot132",
+   null
+  ]
+ ],
+ "BOOTBOOT": [
+  [
+   "bootboot",
+   null
+  ]
+ ],
+ "CoLo": [
+  [
+   "colo",
+   "bootloader"
+  ],
+  [
+   "colo",
+   "cobalt"
+  ]
+ ],
+ "Caterina": [
+  [
+   "caterina",
+   "bootloader"
+  ],
+  [
+   "caterina",
+   "arduino"
+  ]
+ ],
+ "HBOOT": [
+  [
+   "hboot",
+   null
+  ],
+  [
+   "htc bootloader",
+   null
+  ]
+ ],
+ "Optiboot": [
+  [
+   "optiboot",
+   null
+  ]
+ ],
+ "iBSS": [
+  [
+   "ibss",
+   "iboot"
+  ],
+  [
+   "ibss",
+   "ios"
+  ]
+ ],
+ "Air-Boot": [
+  [
+   "air-boot",
+   null
+  ]
+ ],
+ "AT91Bootstrap": [
+  [
+   "at91bootstrap",
+   null
+  ]
+ ],
+ "XPC Bootloader": [
+  [
+   "xpc bootloader",
+   null
+  ],
+  [
+   "xpc",
+   "bootloader"
+  ]
+ ],
+ "FreeBSD loader": [
+  [
+   "freebsd loader",
+   null
+  ],
+  [
+   "loader.efi",
+   "freebsd"
+  ]
+ ],
+ "XeLL": [
+  [
+   "xell",
+   "xbox"
+  ],
+  [
+   "xell",
+   "360"
+  ]
+ ],
+ "Acronis OS Selector": [
+  [
+   "acronis os selector",
+   null
+  ]
+ ],
+ "Simpleboot": [
+  [
+   "simpleboot",
+   "bootloader"
+  ],
+  [
+   "simpleboot",
+   "bootboot"
+  ]
+ ],
+ "XBL": [
+  [
+   "xbl",
+   "qualcomm"
+  ],
+  [
+   "extensible bootloader",
+   "qualcomm"
+  ]
+ ],
+ "Amiboot": [
+  [
+   "amiboot",
+   null
+  ]
+ ],
+ "OS2LDR": [
+  [
+   "os2ldr",
+   null
+  ],
+  [
+   "os/2 loader",
+   null
+  ]
+ ],
+ "zfsboot": [
+  [
+   "zfsboot",
+   null
+  ]
+ ],
+ "kexecboot": [
+  [
+   "kexecboot",
+   null
+  ]
+ ],
+ "winresume.exe": [
+  [
+   "winresume.exe",
+   null
+  ],
+  [
+   "winresume",
+   "hibernate"
+  ]
+ ],
+ "Katapult": [
+  [
+   "katapult",
+   "klipper"
+  ],
+  [
+   "katapult",
+   "bootloader"
+  ]
+ ],
+ "Grub2Win": [
+  [
+   "grub2win",
+   null
+  ]
+ ],
+ "CBoot": [
+  [
+   "cboot",
+   "nvidia"
+  ],
+  [
+   "cboot",
+   "tegra"
+  ]
+ ],
+ "nvtboot": [
+  [
+   "nvtboot",
+   null
+  ]
+ ],
+ "MINIX boot monitor": [
+  [
+   "minix boot monitor",
+   null
+  ],
+  [
+   "boot monitor",
+   "minix"
+  ]
+ ],
+ "fusée": [
+  [
+   "fusée",
+   null
+  ],
+  [
+   "fusee",
+   "switch"
+  ],
+  [
+   "fusee gelee",
+   null
+  ]
+ ],
+ "FSBL": [
+  [
+   "fsbl",
+   null
+  ],
+  [
+   "first stage bootloader",
+   "zynq"
+  ]
+ ],
+ "haiku_loader": [
+  [
+   "haiku_loader",
+   null
+  ]
+ ],
+ "USBaspLoader": [
+  [
+   "usbasploader",
+   null
+  ]
+ ],
+ "wolfBoot": [
+  [
+   "wolfboot",
+   null
+  ]
+ ],
+ "GAG": [
+  [
+   "gag",
+   "boot"
+  ],
+  [
+   "gag",
+   "bootloader"
+  ]
+ ],
+ "BootMii": [
+  [
+   "bootmii",
+   null
+  ]
+ ],
+ "Chimera": [
+  [
+   "chimera",
+   "bootloader"
+  ],
+  [
+   "chimera",
+   "darwin"
+  ]
+ ],
+ "Little Kernel": [
+  [
+   "little kernel",
+   "bootloader"
+  ],
+  [
+   "little kernel",
+   "lk"
+  ]
+ ],
+ "APB": [
+  [
+   "apb",
+   "bootloader"
+  ],
+  [
+   "apb",
+   "boot"
+  ]
+ ],
+ "EFIDroid": [
+  [
+   "efidroid",
+   null
+  ]
+ ],
+ "PMON": [
+  [
+   "pmon",
+   "bootloader"
+  ],
+  [
+   "pmon",
+   "mips"
+  ]
+ ],
+ "tboot": [
+  [
+   "tboot",
+   "intel"
+  ],
+  [
+   "tboot",
+   "txt"
+  ]
+ ],
+ "Micronucleus": [
+  [
+   "micronucleus",
+   "bootloader"
+  ]
+ ],
+ "hpux.efi": [
+  [
+   "hpux.efi",
+   null
+  ]
  ]
 }

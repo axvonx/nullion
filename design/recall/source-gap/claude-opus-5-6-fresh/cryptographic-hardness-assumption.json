@@ -1,0 +1,595 @@
+{
+ "cid": "cryptographic-hardness-assumption",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Structured and recent lattice assumptions",
+   "why": "Wikipedia's categories only have pages for the base problems (SVP, SIS, LWE), while variants are named in papers and PQC specs.",
+   "answers": [
+    {
+     "name": "Module-SIS",
+     "aliases": [
+      "MSIS",
+      "Module Short Integer Solution"
+     ]
+    },
+    {
+     "name": "Ring-SIS",
+     "aliases": [
+      "RSIS",
+      "Ring Short Integer Solution"
+     ]
+    },
+    {
+     "name": "Learning With Rounding",
+     "aliases": [
+      "LWR"
+     ]
+    },
+    {
+     "name": "SelfTargetMSIS",
+     "aliases": [
+      "Self-Target Module-SIS"
+     ]
+    },
+    {
+     "name": "k-SIS",
+     "aliases": [
+      "k-Short Integer Solution"
+     ]
+    },
+    {
+     "name": "BASIS assumption",
+     "aliases": [
+      "BASIS"
+     ]
+    },
+    {
+     "name": "One-more-ISIS",
+     "aliases": [
+      "one-more inhomogeneous short integer solution"
+     ]
+    },
+    {
+     "name": "Evasive LWE",
+     "aliases": [
+      "evasive learning with errors"
+     ]
+    },
+    {
+     "name": "Middle-Product LWE",
+     "aliases": [
+      "MP-LWE",
+      "middle-product learning with errors"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://malb.io/sis-with-hints.html",
+     "path": "",
+     "why": "zoo of SIS-with-hints assumptions"
+    },
+    {
+     "kind": "github",
+     "ref": "malb/lattice-estimator",
+     "path": "README.rst",
+     "why": "estimator for LWE, SIS and NTRU variants"
+    }
+   ]
+  },
+  {
+   "kind": "Pairing-group assumptions, including q-type",
+   "why": "The pairing category lists schemes and a few headline assumptions, not the many defined inside individual papers.",
+   "answers": [
+    {
+     "name": "Decisional bilinear Diffie-Hellman",
+     "aliases": [
+      "DBDH",
+      "decisional BDH"
+     ]
+    },
+    {
+     "name": "Bilinear Diffie-Hellman exponent",
+     "aliases": [
+      "BDHE",
+      "q-BDHE"
+     ]
+    },
+    {
+     "name": "Bilinear Diffie-Hellman inversion",
+     "aliases": [
+      "BDHI",
+      "q-BDHI"
+     ]
+    },
+    {
+     "name": "LRSW assumption",
+     "aliases": [
+      "LRSW",
+      "Lysyanskaya-Rivest-Sahai-Wolf assumption"
+     ]
+    },
+    {
+     "name": "k-Linear assumption",
+     "aliases": [
+      "k-Lin",
+      "k-LIN"
+     ]
+    },
+    {
+     "name": "Matrix Diffie-Hellman",
+     "aliases": [
+      "MDDH",
+      "matrix DDH"
+     ]
+    },
+    {
+     "name": "Subgroup decision problem",
+     "aliases": [
+      "subgroup decision assumption",
+      "SDP"
+     ]
+    },
+    {
+     "name": "Gap bilinear Diffie-Hellman",
+     "aliases": [
+      "gap BDH",
+      "GBDH"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.ecrypt.eu.org/ecrypt2/documents/D.MAYA.6.pdf",
+     "path": "",
+     "why": "ECRYPT II report cataloguing computational assumptions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://eprint.iacr.org/2013/377",
+     "path": "",
+     "why": "matrix Diffie-Hellman paper covering k-Lin and relatives"
+    }
+   ]
+  },
+  {
+   "kind": "Discrete-log and Diffie-Hellman variants, including interactive ones",
+   "why": "The sources give the textbook DL, CDH and DDH, but variants made for one proof rarely get an article or appear in kernel and OpenSSL file names.",
+   "answers": [
+    {
+     "name": "One-more discrete logarithm",
+     "aliases": [
+      "OMDL",
+      "one-more DL"
+     ]
+    },
+    {
+     "name": "Algebraic one-more discrete logarithm",
+     "aliases": [
+      "AOMDL"
+     ]
+    },
+    {
+     "name": "Strong Diffie-Hellman (oracle)",
+     "aliases": [
+      "strong DH",
+      "SDH"
+     ]
+    },
+    {
+     "name": "Oracle Diffie-Hellman",
+     "aliases": [
+      "ODH",
+      "oracle DH"
+     ]
+    },
+    {
+     "name": "PRF-ODH",
+     "aliases": [
+      "PRF oracle Diffie-Hellman"
+     ]
+    },
+    {
+     "name": "Square Diffie-Hellman",
+     "aliases": [
+      "square CDH",
+      "SDH problem"
+     ]
+    },
+    {
+     "name": "Inverse Diffie-Hellman",
+     "aliases": [
+      "inverse CDH",
+      "InvCDH"
+     ]
+    },
+    {
+     "name": "Twin Diffie-Hellman",
+     "aliases": [
+      "twin DH",
+      "strong twin Diffie-Hellman"
+     ]
+    },
+    {
+     "name": "Static Diffie-Hellman problem",
+     "aliases": [
+      "static DH",
+      "SDHP"
+     ]
+    },
+    {
+     "name": "Representation problem",
+     "aliases": [
+      "discrete log representation problem",
+      "DLREP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.ecrypt.eu.org/ecrypt2/documents/D.MAYA.6.pdf",
+     "path": "",
+     "why": "has a section on discrete-log assumptions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://eprint.iacr.org/2017/517",
+     "path": "",
+     "why": "PRF-ODH variants and relations"
+    }
+   ]
+  },
+  {
+   "kind": "Equivalence, rank-metric and other NIST signature problems",
+   "why": "These gained prominence with NIST's additional-signature call from 2023, and the listed categories hold few pages on them.",
+   "answers": [
+    {
+     "name": "MinRank problem",
+     "aliases": [
+      "MinRank"
+     ]
+    },
+    {
+     "name": "Permuted kernel problem",
+     "aliases": [
+      "PKP"
+     ]
+    },
+    {
+     "name": "Rank syndrome decoding",
+     "aliases": [
+      "RSD",
+      "rank decoding problem"
+     ]
+    },
+    {
+     "name": "Linear code equivalence",
+     "aliases": [
+      "LCE",
+      "linear equivalence problem",
+      "LEP"
+     ]
+    },
+    {
+     "name": "Permutation code equivalence",
+     "aliases": [
+      "permutation equivalence problem",
+      "PEP"
+     ]
+    },
+    {
+     "name": "Matrix code equivalence",
+     "aliases": [
+      "MCE"
+     ]
+    },
+    {
+     "name": "Alternating trilinear form equivalence",
+     "aliases": [
+      "ATFE"
+     ]
+    },
+    {
+     "name": "Lattice isomorphism problem",
+     "aliases": [
+      "LIP"
+     ]
+    },
+    {
+     "name": "Restricted syndrome decoding",
+     "aliases": [
+      "restricted decoding problem",
+      "R-SDP"
+     ]
+    },
+    {
+     "name": "Isomorphism of polynomials",
+     "aliases": [
+      "IP problem",
+      "polynomial isomorphism"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Crypto-TII/CryptographicEstimators",
+     "path": "README.md",
+     "why": "estimators organised by hard problem"
+    },
+    {
+     "kind": "url",
+     "ref": "https://csrc.nist.gov/projects/pqc-dig-sig/round-1-additional-signatures",
+     "path": "",
+     "why": "candidate list linking specs that name each problem"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pqshield.github.io/nist-sigs-zoo/",
+     "path": "",
+     "why": "candidate signatures grouped by family"
+    }
+   ]
+  },
+  {
+   "kind": "Isogeny and group-action problems",
+   "why": "Wikipedia covers isogeny schemes rather than their problems, and the field's names come from recent papers.",
+   "answers": [
+    {
+     "name": "Supersingular endomorphism ring problem",
+     "aliases": [
+      "endomorphism ring problem",
+      "EndRing"
+     ]
+    },
+    {
+     "name": "One endomorphism problem",
+     "aliases": [
+      "OneEnd"
+     ]
+    },
+    {
+     "name": "Supersingular isogeny path problem",
+     "aliases": [
+      "isogeny path problem",
+      "IsogenyPath"
+     ]
+    },
+    {
+     "name": "Supersingular computational Diffie-Hellman",
+     "aliases": [
+      "SSCDH"
+     ]
+    },
+    {
+     "name": "Supersingular decisional Diffie-Hellman",
+     "aliases": [
+      "SSDDH"
+     ]
+    },
+    {
+     "name": "Group action inverse problem",
+     "aliases": [
+      "GAIP",
+      "vectorization problem"
+     ]
+    },
+    {
+     "name": "Parallelization problem",
+     "aliases": [
+      "group action CDH",
+      "computational Diffie-Hellman for group actions"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://issikebrokenyet.github.io/",
+     "path": "",
+     "why": "database of isogeny assumptions, schemes and attacks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://eprint.iacr.org/2006/291",
+     "path": "",
+     "why": "Couveignes' hard homogeneous spaces: vectorization and parallelization"
+    }
+   ]
+  },
+  {
+   "kind": "Hidden-order group and residuosity assumptions",
+   "why": "The sources stop at classic RSA-era problems and miss those from accumulators, delay functions, class groups and homomorphic schemes.",
+   "answers": [
+    {
+     "name": "Adaptive root assumption",
+     "aliases": [
+      "adaptive root problem"
+     ]
+    },
+    {
+     "name": "Low order assumption",
+     "aliases": [
+      "low order problem"
+     ]
+    },
+    {
+     "name": "Repeated squaring assumption",
+     "aliases": [
+      "sequential squaring assumption",
+      "RSW assumption",
+      "time-lock puzzle assumption"
+     ]
+    },
+    {
+     "name": "Class group discrete logarithm problem",
+     "aliases": [
+      "CL-DLP",
+      "discrete logarithm in class groups"
+     ]
+    },
+    {
+     "name": "Hard subgroup membership",
+     "aliases": [
+      "HSM assumption",
+      "HSM"
+     ]
+    },
+    {
+     "name": "p-subgroup assumption",
+     "aliases": [
+      "p-subgroup problem"
+     ]
+    },
+    {
+     "name": "One-more RSA",
+     "aliases": [
+      "one-more RSA inversion",
+      "RSA known-target inversion"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://eprint.iacr.org/2018/712",
+     "path": "",
+     "why": "VDF survey defining low order and adaptive root"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.ecrypt.eu.org/ecrypt2/documents/D.MAYA.6.pdf",
+     "path": "",
+     "why": "has a section on factoring-based assumptions"
+    }
+   ]
+  },
+  {
+   "kind": "Homomorphic encryption and multilinear map assumptions",
+   "why": "These were introduced in FHE and obfuscation papers after 2009 and are usually mentioned only inside scheme articles.",
+   "answers": [
+    {
+     "name": "Approximate GCD problem",
+     "aliases": [
+      "AGCD",
+      "approximate greatest common divisor",
+      "approximate common divisor problem",
+      "ACD"
+     ]
+    },
+    {
+     "name": "Sparse subset sum problem",
+     "aliases": [
+      "SSSP",
+      "sparse subset sum"
+     ]
+    },
+    {
+     "name": "Decisional small polynomial ratio",
+     "aliases": [
+      "DSPR"
+     ]
+    },
+    {
+     "name": "Graded decisional Diffie-Hellman",
+     "aliases": [
+      "GDDH",
+      "graded DDH"
+     ]
+    },
+    {
+     "name": "Multilinear decisional Diffie-Hellman",
+     "aliases": [
+      "multilinear DDH",
+      "MDDH"
+     ]
+    },
+    {
+     "name": "Ideal coset problem",
+     "aliases": [
+      "ICP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://eprint.iacr.org/2009/616",
+     "path": "",
+     "why": "FHE over the integers: approximate GCD and sparse subset sum"
+    },
+    {
+     "kind": "url",
+     "ref": "https://eprint.iacr.org/2012/610",
+     "path": "",
+     "why": "GGH graded encodings and their DDH analogues"
+    }
+   ]
+  },
+  {
+   "kind": "Non-commutative group problems",
+   "why": "Braid-group and other non-abelian cryptography sits in group-theory categories, outside the four Wikipedia categories searched.",
+   "answers": [
+    {
+     "name": "Conjugacy search problem",
+     "aliases": [
+      "CSP",
+      "conjugator search problem"
+     ]
+    },
+    {
+     "name": "Simultaneous conjugacy search problem",
+     "aliases": [
+      "multiple conjugacy search problem",
+      "SCSP"
+     ]
+    },
+    {
+     "name": "Decomposition search problem",
+     "aliases": [
+      "decomposition problem"
+     ]
+    },
+    {
+     "name": "Factorization search problem",
+     "aliases": [
+      "group factorization search problem"
+     ]
+    },
+    {
+     "name": "Braid Diffie-Hellman problem",
+     "aliases": [
+      "Diffie-Hellman conjugacy problem",
+      "Ko-Lee problem"
+     ]
+    },
+    {
+     "name": "Semidirect discrete logarithm problem",
+     "aliases": [
+      "SDLP",
+      "semidirect product discrete logarithm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Non-commutative_cryptography",
+     "path": "",
+     "why": "overview of non-commutative protocols and their problems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Group-based_cryptography",
+     "path": "",
+     "why": "links to group-based schemes and problems"
+    }
+   ]
+  }
+ ]
+}

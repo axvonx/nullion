@@ -1,0 +1,599 @@
+{
+ "cid": "sigint-codename",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "JTRIG tools and techniques (GCHQ online covert action)",
+   "why": "The names come from one leaked GCHQ catalogue page, and Wikipedia categories list only the unit or a few tools with their own article.",
+   "answers": [
+    {
+     "name": "ANGRY PIRATE",
+     "aliases": [
+      "ANGRYPIRATE"
+     ]
+    },
+    {
+     "name": "ROLLING THUNDER",
+     "aliases": [
+      "ROLLINGTHUNDER"
+     ]
+    },
+    {
+     "name": "UNDERPASS",
+     "aliases": []
+    },
+    {
+     "name": "WARPATH",
+     "aliases": [
+      "WAR PATH"
+     ]
+    },
+    {
+     "name": "GATEWAY",
+     "aliases": []
+    },
+    {
+     "name": "SILVERLORD",
+     "aliases": [
+      "SILVER LORD"
+     ]
+    },
+    {
+     "name": "ASTRAL PROJECTION",
+     "aliases": [
+      "ASTRALPROJECTION"
+     ]
+    },
+    {
+     "name": "PREDATORS FACE",
+     "aliases": [
+      "PREDATOR'S FACE",
+      "PREDATORSFACE"
+     ]
+    },
+    {
+     "name": "CONCRETE DONKEY",
+     "aliases": [
+      "CONCRETEDONKEY"
+     ]
+    },
+    {
+     "name": "IMPERIAL BARGE",
+     "aliases": [
+      "IMPERIALBARGE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://theintercept.com/2014/07/14/manipulating-online-polls-ways-british-spies-seek-control-internet/",
+     "path": "",
+     "why": "Reports and embeds the leaked JTRIG catalogue"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Joint_Threat_Research_Intelligence_Group",
+     "path": "",
+     "why": "Article covering JTRIG operations and tools"
+    }
+   ]
+  },
+  {
+   "kind": "Shadow Brokers Windows exploits and frameworks (2017)",
+   "why": "Wikipedia gives articles to EternalBlue and DoublePulsar, while the rest of the toolkit is named only in the dump's files.",
+   "answers": [
+    {
+     "name": "EternalSynergy",
+     "aliases": [
+      "ETERNAL SYNERGY"
+     ]
+    },
+    {
+     "name": "EternalChampion",
+     "aliases": [
+      "ETERNAL CHAMPION"
+     ]
+    },
+    {
+     "name": "EskimoRoll",
+     "aliases": [
+      "ESKIMO ROLL"
+     ]
+    },
+    {
+     "name": "EmeraldThread",
+     "aliases": [
+      "EMERALD THREAD"
+     ]
+    },
+    {
+     "name": "ErraticGopher",
+     "aliases": [
+      "ERRATIC GOPHER"
+     ]
+    },
+    {
+     "name": "EducatedScholar",
+     "aliases": [
+      "EDUCATED SCHOLAR"
+     ]
+    },
+    {
+     "name": "ExplodingCan",
+     "aliases": [
+      "EXPLODING CAN"
+     ]
+    },
+    {
+     "name": "EsteemAudit",
+     "aliases": [
+      "ESTEEM AUDIT"
+     ]
+    },
+    {
+     "name": "EnglishmansDentist",
+     "aliases": [
+      "ENGLISHMANSDENTIST",
+      "ENGLISHMAN'S DENTIST"
+     ]
+    },
+    {
+     "name": "DanderSpritz",
+     "aliases": [
+      "DANDERSPRITZ",
+      "DANDER SPRITZ"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "misterch0c/shadowbroker",
+     "path": "windows",
+     "why": "Mirror of the Windows dump, with tools named in files"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/The_Shadow_Brokers",
+     "path": "",
+     "why": "Describes each leak and names its tools"
+    }
+   ]
+  },
+  {
+   "kind": "Shadow Brokers firewall exploits and implants (2016)",
+   "why": "These router and firewall tools are documented in the dump and vendor advisories, not as Wikipedia articles.",
+   "answers": [
+    {
+     "name": "EXTRABACON",
+     "aliases": [
+      "EXTRA BACON"
+     ]
+    },
+    {
+     "name": "EPICBANANA",
+     "aliases": [
+      "EPIC BANANA"
+     ]
+    },
+    {
+     "name": "EGREGIOUSBLUNDER",
+     "aliases": [
+      "EGREGIOUS BLUNDER"
+     ]
+    },
+    {
+     "name": "ELIGIBLEBACHELOR",
+     "aliases": [
+      "ELIGIBLE BACHELOR"
+     ]
+    },
+    {
+     "name": "ELIGIBLEBOMBSHELL",
+     "aliases": [
+      "ELIGIBLE BOMBSHELL"
+     ]
+    },
+    {
+     "name": "ESCALATEPLOWMAN",
+     "aliases": [
+      "ESCALATE PLOWMAN"
+     ]
+    },
+    {
+     "name": "BENIGNCERTAIN",
+     "aliases": [
+      "BENIGN CERTAIN"
+     ]
+    },
+    {
+     "name": "BANANAGLEE",
+     "aliases": [
+      "BANANA GLEE"
+     ]
+    },
+    {
+     "name": "BLATSTING",
+     "aliases": []
+    },
+    {
+     "name": "BUZZDIRECTION",
+     "aliases": [
+      "BUZZ DIRECTION"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "adamcaudill/EquationGroupLeak",
+     "path": "Firewall",
+     "why": "Mirror of the 2016 firewall dump"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/The_Shadow_Brokers",
+     "path": "",
+     "why": "Summarises the 2016 leak"
+    }
+   ]
+  },
+  {
+   "kind": "Shadow Brokers Unix and Solaris tools",
+   "why": "The Unix part of the dump drew little press, so its names survive mainly as file names in repository mirrors.",
+   "answers": [
+    {
+     "name": "EBBISLAND",
+     "aliases": [
+      "EBB ISLAND"
+     ]
+    },
+    {
+     "name": "EXTREMEPARR",
+     "aliases": [
+      "EXTREME PARR"
+     ]
+    },
+    {
+     "name": "ENVOYTOMATO",
+     "aliases": [
+      "ENVOY TOMATO"
+     ]
+    },
+    {
+     "name": "ELECTRICSLIDE",
+     "aliases": [
+      "ELECTRIC SLIDE"
+     ]
+    },
+    {
+     "name": "STOICSURGEON",
+     "aliases": [
+      "STOIC SURGEON"
+     ]
+    },
+    {
+     "name": "DEWDROP",
+     "aliases": [
+      "DEW DROP"
+     ]
+    },
+    {
+     "name": "NOPEN",
+     "aliases": []
+    },
+    {
+     "name": "PITCHIMPAIR",
+     "aliases": [
+      "PITCH IMPAIR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "x0rz/EQGRP",
+     "path": "Linux",
+     "why": "Decrypted Unix archive, with tools named in files"
+    }
+   ]
+  },
+  {
+   "kind": "NSA metadata, content and call-record databases",
+   "why": "These internal repositories appear as labels on leaked slides and rarely have their own article for a category to list.",
+   "answers": [
+    {
+     "name": "MARINA",
+     "aliases": []
+    },
+    {
+     "name": "NUCLEON",
+     "aliases": []
+    },
+    {
+     "name": "ANCHORY",
+     "aliases": []
+    },
+    {
+     "name": "TRAFFICTHIEF",
+     "aliases": [
+      "TRAFFIC THIEF"
+     ]
+    },
+    {
+     "name": "FASCIA",
+     "aliases": []
+    },
+    {
+     "name": "OCTAVE",
+     "aliases": []
+    },
+    {
+     "name": "CONTRAOCTAVE",
+     "aliases": [
+      "CONTRA OCTAVE"
+     ]
+    },
+    {
+     "name": "BANYAN",
+     "aliases": []
+    },
+    {
+     "name": "ASSOCIATION",
+     "aliases": []
+    },
+    {
+     "name": "PROTON",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+     "path": "",
+     "why": "Long alphabetical list of NSA nicknames and codewords"
+    }
+   ]
+  },
+  {
+   "kind": "GCHQ web-profiling stores and smartphone tools",
+   "why": "Wikipedia covers the parent programs, while these component names appear only in leaked GCHQ papers and press reports.",
+   "answers": [
+    {
+     "name": "BLACK HOLE",
+     "aliases": [
+      "BLACKHOLE"
+     ]
+    },
+    {
+     "name": "MUTANT BROTH",
+     "aliases": [
+      "MUTANTBROTH"
+     ]
+    },
+    {
+     "name": "SAMUEL PEPYS",
+     "aliases": [
+      "SAMUELPEPYS"
+     ]
+    },
+    {
+     "name": "INFINITE MONKEYS",
+     "aliases": [
+      "INFINITEMONKEYS"
+     ]
+    },
+    {
+     "name": "MEMORY HOLE",
+     "aliases": [
+      "MEMORYHOLE"
+     ]
+    },
+    {
+     "name": "MARBLED GECKO",
+     "aliases": [
+      "MARBLEDGECKO"
+     ]
+    },
+    {
+     "name": "SOCIAL ANIMAL",
+     "aliases": [
+      "SOCIALANIMAL"
+     ]
+    },
+    {
+     "name": "NOSEY SMURF",
+     "aliases": [
+      "NOSY SMURF"
+     ]
+    },
+    {
+     "name": "DREAMY SMURF",
+     "aliases": [
+      "DREAMYSMURF"
+     ]
+    },
+    {
+     "name": "TRACKER SMURF",
+     "aliases": [
+      "TRACKERSMURF"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://theintercept.com/2015/09/25/gchq-radio-porn-spies-track-web-users-online-identities/",
+     "path": "",
+     "why": "Names the Karma Police component systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.theguardian.com/world/2014/jan/27/nsa-gchq-smartphone-app-angry-birds-personal-data",
+     "path": "",
+     "why": "Names the Smurf phone tools"
+    }
+   ]
+  },
+  {
+   "kind": "QUANTUM variants and TAO implant plug-ins",
+   "why": "The sources list the umbrella systems and the ANT catalog, but these sub-components come from separate leaked TAO slides.",
+   "answers": [
+    {
+     "name": "QUANTUMSQUIRREL",
+     "aliases": [
+      "QUANTUM SQUIRREL"
+     ]
+    },
+    {
+     "name": "QUANTUMBISCUIT",
+     "aliases": [
+      "QUANTUM BISCUIT"
+     ]
+    },
+    {
+     "name": "QUANTUMBOT",
+     "aliases": [
+      "QUANTUM BOT"
+     ]
+    },
+    {
+     "name": "QUANTUMCOPPER",
+     "aliases": [
+      "QUANTUM COPPER"
+     ]
+    },
+    {
+     "name": "QUANTUMSKY",
+     "aliases": [
+      "QUANTUM SKY"
+     ]
+    },
+    {
+     "name": "UNITEDRAKE",
+     "aliases": [
+      "UNITED RAKE"
+     ]
+    },
+    {
+     "name": "SALVAGERABBIT",
+     "aliases": [
+      "SALVAGE RABBIT"
+     ]
+    },
+    {
+     "name": "FOGGYBOTTOM",
+     "aliases": [
+      "FOGGY BOTTOM"
+     ]
+    },
+    {
+     "name": "WILLOWVIXEN",
+     "aliases": [
+      "WILLOW VIXEN"
+     ]
+    },
+    {
+     "name": "HAMMERCHANT",
+     "aliases": [
+      "HAMMER CHANT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://theintercept.com/2014/03/12/nsa-plans-infect-millions-computers-malware/",
+     "path": "",
+     "why": "Names the implants, plug-ins and QUANTUM variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+     "path": "",
+     "why": "Alphabetical codeword list including TAO names"
+    }
+   ]
+  },
+  {
+   "kind": "Cable-access sub-programs and foreign-partner collection",
+   "why": "Wikipedia has articles on the umbrella programs, but their component accesses appear only on leaked slides.",
+   "answers": [
+    {
+     "name": "RAMPART-A",
+     "aliases": [
+      "RAMPART A",
+      "RAMPARTA"
+     ]
+    },
+    {
+     "name": "WINDSTOP",
+     "aliases": [
+      "WIND STOP"
+     ]
+    },
+    {
+     "name": "INCENSER",
+     "aliases": []
+    },
+    {
+     "name": "DANCINGOASIS",
+     "aliases": [
+      "DANCING OASIS"
+     ]
+    },
+    {
+     "name": "SPINNERET",
+     "aliases": []
+    },
+    {
+     "name": "MOONLIGHTPATH",
+     "aliases": [
+      "MOONLIGHT PATH"
+     ]
+    },
+    {
+     "name": "SILVERZEPHYR",
+     "aliases": [
+      "SILVER ZEPHYR"
+     ]
+    },
+    {
+     "name": "MONKEYROCKET",
+     "aliases": [
+      "MONKEY ROCKET"
+     ]
+    },
+    {
+     "name": "SHIFTINGSHADOW",
+     "aliases": [
+      "SHIFTING SHADOW"
+     ]
+    },
+    {
+     "name": "ORANGECRUSH",
+     "aliases": [
+      "ORANGE CRUSH"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+     "path": "",
+     "why": "Lists cable-access and partner program names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Upstream_collection",
+     "path": "",
+     "why": "Covers the umbrella programs and their components"
+    }
+   ]
+  }
+ ]
+}

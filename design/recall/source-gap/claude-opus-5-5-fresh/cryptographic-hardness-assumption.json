@@ -1,0 +1,494 @@
+{
+ "cid": "cryptographic-hardness-assumption",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Post-quantum assumptions from NIST rounds and newer schemes",
+   "why": "The harvested wiki categories and kernel/OpenSSL crypto trees mostly predate or omit the code-, rank-, isomorphism- and isogeny problems that NIST PQC specs (2017 onward) and additional-signature submissions name.",
+   "answers": [
+    {
+     "name": "Module-SIS",
+     "aliases": [
+      "MSIS",
+      "Module Short Integer Solution"
+     ]
+    },
+    {
+     "name": "Learning With Rounding",
+     "aliases": [
+      "LWR",
+      "Module-LWR",
+      "MLWR"
+     ]
+    },
+    {
+     "name": "Rank syndrome decoding",
+     "aliases": [
+      "RSD",
+      "rank decoding problem"
+     ]
+    },
+    {
+     "name": "Quasi-cyclic syndrome decoding",
+     "aliases": [
+      "QCSD",
+      "QC-MDPC decoding"
+     ]
+    },
+    {
+     "name": "MinRank problem",
+     "aliases": [
+      "MinRank"
+     ]
+    },
+    {
+     "name": "Permuted kernel problem",
+     "aliases": [
+      "PKP"
+     ]
+    },
+    {
+     "name": "Restricted syndrome decoding",
+     "aliases": [
+      "R-SDP",
+      "restricted SDP"
+     ]
+    },
+    {
+     "name": "Linear code equivalence problem",
+     "aliases": [
+      "LEP",
+      "code equivalence problem"
+     ]
+    },
+    {
+     "name": "Lattice isomorphism problem",
+     "aliases": [
+      "LIP"
+     ]
+    },
+    {
+     "name": "Supersingular endomorphism ring problem",
+     "aliases": [
+      "endomorphism ring problem",
+      "EndRing",
+      "one endomorphism problem"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Post-quantum_cryptography.json",
+     "path": "",
+     "why": "lists PQC families and their underlying problems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Post-quantum cryptography",
+     "path": "",
+     "why": "articles on PQC problems and schemes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://csrc.nist.gov/projects/pqc-dig-sig/round-2-additional-signatures",
+     "path": "",
+     "why": "enumerates additional-signature candidates and their hardness bases"
+    }
+   ]
+  },
+  {
+   "kind": "Paper-only pairing and q-type assumptions",
+   "why": "Pairing assumptions are named in IACR papers rather than as Wikipedia articles or library code, so a category crawl catches only the few that have their own pages.",
+   "answers": [
+    {
+     "name": "Decisional bilinear Diffie-Hellman",
+     "aliases": [
+      "DBDH",
+      "DBDH assumption"
+     ]
+    },
+    {
+     "name": "q-Bilinear Diffie-Hellman exponent",
+     "aliases": [
+      "q-BDHE",
+      "BDHE"
+     ]
+    },
+    {
+     "name": "q-Bilinear Diffie-Hellman inversion",
+     "aliases": [
+      "q-BDHI",
+      "BDHI"
+     ]
+    },
+    {
+     "name": "LRSW assumption",
+     "aliases": [
+      "LRSW"
+     ]
+    },
+    {
+     "name": "Matrix Diffie-Hellman",
+     "aliases": [
+      "MDDH",
+      "Matrix DDH"
+     ]
+    },
+    {
+     "name": "k-Linear assumption",
+     "aliases": [
+      "k-Lin",
+      "k-linear"
+     ]
+    },
+    {
+     "name": "Subgroup decision assumption",
+     "aliases": [
+      "subgroup hiding",
+      "SGD"
+     ]
+    },
+    {
+     "name": "Symmetric external Diffie-Hellman",
+     "aliases": [
+      "SXDH"
+     ]
+    },
+    {
+     "name": "External Diffie-Hellman",
+     "aliases": [
+      "XDH",
+      "XDH assumption"
+     ]
+    },
+    {
+     "name": "Diffie-Hellman inversion",
+     "aliases": [
+      "DHI",
+      "q-DHI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Computational_hardness_assumption",
+     "path": "",
+     "why": "list section of named assumptions incl. pairing ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pairing-based_cryptography",
+     "path": "",
+     "why": "names pairing assumptions used in schemes"
+    }
+   ]
+  },
+  {
+   "kind": "Unknown-order group and VDF assumptions",
+   "why": "Verifiable delay functions, time-lock puzzles and accumulators appeared mostly after 2018 in blockchain papers, which none of the sources cover.",
+   "answers": [
+    {
+     "name": "Adaptive root assumption",
+     "aliases": [
+      "adaptive root"
+     ]
+    },
+    {
+     "name": "Low order assumption",
+     "aliases": [
+      "low-order assumption"
+     ]
+    },
+    {
+     "name": "Sequential squaring assumption",
+     "aliases": [
+      "repeated squaring assumption",
+      "time-lock assumption",
+      "iterated squaring"
+     ]
+    },
+    {
+     "name": "Fractional root assumption",
+     "aliases": [
+      "fractional root"
+     ]
+    },
+    {
+     "name": "Strong RSA in class groups",
+     "aliases": [
+      "class group strong RSA"
+     ]
+    },
+    {
+     "name": "Order assumption",
+     "aliases": [
+      "group order problem"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://eprint.iacr.org/2018/712",
+     "path": "",
+     "why": "VDF survey naming adaptive root and related assumptions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://eprint.iacr.org/2018/1188",
+     "path": "",
+     "why": "accumulator paper defining unknown-order assumptions"
+    }
+   ]
+  },
+  {
+   "kind": "Interactive one-more and knowledge assumptions",
+   "why": "These non-falsifiable or oracle-based assumptions live in theory papers (blind signatures, SNARKs) and have no articles in Wikipedia categories or library code.",
+   "answers": [
+    {
+     "name": "One-more RSA inversion",
+     "aliases": [
+      "one-more RSA",
+      "RSA-KTI"
+     ]
+    },
+    {
+     "name": "One-more discrete logarithm",
+     "aliases": [
+      "OMDL",
+      "one-more DL"
+     ]
+    },
+    {
+     "name": "One-more CDH",
+     "aliases": [
+      "one-more Diffie-Hellman",
+      "OM-CDH"
+     ]
+    },
+    {
+     "name": "Knowledge of exponent assumption",
+     "aliases": [
+      "KEA",
+      "KEA1",
+      "KEA3"
+     ]
+    },
+    {
+     "name": "Power knowledge of exponent",
+     "aliases": [
+      "PKE",
+      "q-PKE"
+     ]
+    },
+    {
+     "name": "Gap Diffie-Hellman",
+     "aliases": [
+      "GDH",
+      "gap DH"
+     ]
+    },
+    {
+     "name": "Strong Diffie-Hellman",
+     "aliases": [
+      "strong DH",
+      "SDH"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Computational_hardness_assumption",
+     "path": "",
+     "why": "covers non-standard and interactive assumptions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Knowledge_of_exponent_assumption",
+     "path": "",
+     "why": "KEA variants (may not exist; verify on open)"
+    }
+   ]
+  },
+  {
+   "kind": "Group-theoretic non-commutative assumptions",
+   "why": "Braid and group-based cryptography is a 1999-2010 research niche that sits outside the pairing, ECC and lattice categories and is absent from implementation trees.",
+   "answers": [
+    {
+     "name": "Conjugacy search problem",
+     "aliases": [
+      "CSP",
+      "braid conjugacy problem"
+     ]
+    },
+    {
+     "name": "Simultaneous conjugacy search problem",
+     "aliases": [
+      "SCSP"
+     ]
+    },
+    {
+     "name": "Decomposition problem",
+     "aliases": [
+      "decomposition search problem"
+     ]
+    },
+    {
+     "name": "Root problem",
+     "aliases": [
+      "braid root problem"
+     ]
+    },
+    {
+     "name": "Twisted conjugacy problem",
+     "aliases": [
+      "twisted conjugacy"
+     ]
+    },
+    {
+     "name": "Semigroup action problem",
+     "aliases": [
+      "SAP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Non-commutative_cryptography",
+     "path": "",
+     "why": "names the underlying group problems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Group-based_cryptography",
+     "path": "",
+     "why": "group-based problem list"
+    }
+   ]
+  },
+  {
+   "kind": "Average-case combinatorial and noise assumptions",
+   "why": "Theory-crypto assumptions (iO, PCGs, local PRGs) are named only in papers, not in standards, code or the harvested categories.",
+   "answers": [
+    {
+     "name": "Planted clique",
+     "aliases": [
+      "hidden clique"
+     ]
+    },
+    {
+     "name": "Goldreich's one-way function",
+     "aliases": [
+      "Goldreich PRG assumption",
+      "local PRG assumption"
+     ]
+    },
+    {
+     "name": "Sparse LPN",
+     "aliases": [
+      "sparse learning parity with noise"
+     ]
+    },
+    {
+     "name": "Ring-LPN",
+     "aliases": [
+      "ring learning parity with noise"
+     ]
+    },
+    {
+     "name": "Learning subspace with noise",
+     "aliases": [
+      "LSN"
+     ]
+    },
+    {
+     "name": "Dual LPN",
+     "aliases": [
+      "dual learning parity with noise"
+     ]
+    },
+    {
+     "name": "Learning with errors with rounding over fields",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/complexity-zoology",
+     "path": "",
+     "why": "average-case problems referenced in the complexity zoo"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Learning_parity_with_noise",
+     "path": "",
+     "why": "LPN variants"
+    }
+   ]
+  },
+  {
+   "kind": "Historical and broken assumptions",
+   "why": "Assumptions behind abandoned schemes drop out of current library code and maintained categories, so only a timeline-style source still names them.",
+   "answers": [
+    {
+     "name": "Merkle-Hellman knapsack problem",
+     "aliases": [
+      "Merkle-Hellman assumption"
+     ]
+    },
+    {
+     "name": "Chor-Rivest knapsack problem",
+     "aliases": [
+      "Chor-Rivest"
+     ]
+    },
+    {
+     "name": "Hidden field equations problem",
+     "aliases": [
+      "HFE problem",
+      "HFE"
+     ]
+    },
+    {
+     "name": "Matsumoto-Imai problem",
+     "aliases": [
+      "C* problem"
+     ]
+    },
+    {
+     "name": "Supersingular isogeny Diffie-Hellman problem",
+     "aliases": [
+      "SSDDH",
+      "SIDH problem"
+     ]
+    },
+    {
+     "name": "Rainbow problem",
+     "aliases": [
+      "Rainbow MQ"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Timeline_of_cryptography.json",
+     "path": "",
+     "why": "timeline including broken schemes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Broken cryptography algorithms",
+     "path": "",
+     "why": "broken schemes whose assumptions failed"
+    }
+   ]
+  }
+ ]
+}

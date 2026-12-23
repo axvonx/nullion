@@ -780,5 +780,635 @@
    "ioc",
    "dependency"
   ]
+ ],
+ "Everything is a file": [
+  [
+   "everything is a file",
+   "unix"
+  ],
+  [
+   "everything is a file",
+   "linux"
+  ]
+ ],
+ "Fundamental theorem of software engineering": [
+  [
+   "fundamental theorem of software engineering",
+   null
+  ]
+ ],
+ "Rule of Three": [
+  [
+   "rule of three",
+   "refactoring"
+  ],
+  [
+   "rule of three",
+   "duplication"
+  ]
+ ],
+ "GRASP": [
+  [
+   "grasp",
+   "patterns"
+  ],
+  [
+   "general responsibility assignment software patterns",
+   null
+  ],
+  [
+   "grasp",
+   "responsibility"
+  ]
+ ],
+ "Separation of Privilege": [
+  [
+   "separation of privilege",
+   null
+  ]
+ ],
+ "Service reusability principle": [
+  [
+   "service reusability",
+   null
+  ],
+  [
+   "service reusability principle",
+   null
+  ]
+ ],
+ "Service composability principle": [
+  [
+   "service composability",
+   null
+  ],
+  [
+   "service composability principle",
+   null
+  ]
+ ],
+ "Favor composition over inheritance": [
+  [
+   "favor composition over inheritance",
+   null
+  ],
+  [
+   "composition over inheritance",
+   null
+  ],
+  [
+   "prefer composition over inheritance",
+   null
+  ]
+ ],
+ "Abstraction principle": [
+  [
+   "abstraction principle",
+   "programming"
+  ]
+ ],
+ "Fate-sharing": [
+  [
+   "fate-sharing",
+   null
+  ],
+  [
+   "fate sharing",
+   "network"
+  ]
+ ],
+ "Parse, don't validate": [
+  [
+   "parse, don't validate",
+   null
+  ],
+  [
+   "parse don't validate",
+   null
+  ],
+  [
+   "parse dont validate",
+   null
+  ]
+ ],
+ "Boy Scout Rule": [
+  [
+   "boy scout rule",
+   null
+  ],
+  [
+   "boy scout principle",
+   null
+  ],
+  [
+   "boyscout rule",
+   null
+  ]
+ ],
+ "Handle text streams": [
+  [
+   "handle text streams",
+   null
+  ],
+  [
+   "text streams",
+   "unix"
+  ]
+ ],
+ "Encapsulate What Varies": [
+  [
+   "encapsulate what varies",
+   null
+  ],
+  [
+   "encapsulate what changes",
+   null
+  ]
+ ],
+ "Let it crash": [
+  [
+   "let it crash",
+   null
+  ],
+  [
+   "let-it-crash",
+   null
+  ]
+ ],
+ "Rule of silence": [
+  [
+   "rule of silence",
+   null
+  ]
+ ],
+ "Design by contract": [
+  [
+   "design by contract",
+   null
+  ],
+  [
+   "programming by contract",
+   null
+  ],
+  [
+   "dbc",
+   "contract"
+  ]
+ ],
+ "Zero-overhead principle": [
+  [
+   "zero-overhead principle",
+   null
+  ],
+  [
+   "zero overhead principle",
+   null
+  ]
+ ],
+ "Open implementation": [
+  [
+   "open implementation",
+   "design"
+  ],
+  [
+   "open implementation",
+   "modularity"
+  ]
+ ],
+ "Single choice principle": [
+  [
+   "single choice principle",
+   null
+  ]
+ ],
+ "Locality of behaviour": [
+  [
+   "locality of behaviour",
+   null
+  ],
+  [
+   "locality of behavior",
+   null
+  ]
+ ],
+ "Crash-only software": [
+  [
+   "crash-only software",
+   null
+  ],
+  [
+   "crash-only design",
+   null
+  ],
+  [
+   "crash only software",
+   null
+  ]
+ ],
+ "Make it work, make it right, make it fast": [
+  [
+   "make it work, make it right, make it fast",
+   null
+  ],
+  [
+   "make it work make it right make it fast",
+   null
+  ]
+ ],
+ "Law of Common Region": [
+  [
+   "law of common region",
+   null
+  ]
+ ],
+ "Doherty Threshold": [
+  [
+   "doherty threshold",
+   null
+  ]
+ ],
+ "Rule of clarity": [
+  [
+   "rule of clarity",
+   null
+  ]
+ ],
+ "Rule of Transparency": [
+  [
+   "rule of transparency",
+   null
+  ]
+ ],
+ "Rule of parsimony": [
+  [
+   "rule of parsimony",
+   null
+  ]
+ ],
+ "Zero trust": [
+  [
+   "zero trust",
+   null
+  ],
+  [
+   "zero-trust",
+   null
+  ]
+ ],
+ "Offensive programming": [
+  [
+   "offensive programming",
+   null
+  ]
+ ],
+ "Minimize the accessibility of classes and members": [
+  [
+   "minimize the accessibility of classes and members",
+   null
+  ],
+  [
+   "minimize accessibility of classes and members",
+   null
+  ]
+ ],
+ "Service abstraction": [
+  [
+   "service abstraction",
+   "soa"
+  ],
+  [
+   "service abstraction principle",
+   null
+  ]
+ ],
+ "Amplification principle": [
+  [
+   "amplification principle",
+   null
+  ]
+ ],
+ "The Zen of Python": [
+  [
+   "zen of python",
+   null
+  ],
+  [
+   "pep 20",
+   null
+  ],
+  [
+   "import this",
+   "python"
+  ]
+ ],
+ "Rule of modularity": [
+  [
+   "rule of modularity",
+   null
+  ]
+ ],
+ "Paradox of the Active User": [
+  [
+   "paradox of the active user",
+   null
+  ]
+ ],
+ "Local-first software": [
+  [
+   "local-first software",
+   null
+  ],
+  [
+   "local first software",
+   null
+  ],
+  [
+   "local-first",
+   null
+  ]
+ ],
+ "Rule of Generation": [
+  [
+   "rule of generation",
+   "unix"
+  ]
+ ],
+ "Deutsch limit": [
+  [
+   "deutsch limit",
+   null
+  ],
+  [
+   "deutsch's limit",
+   null
+  ]
+ ],
+ "Fitts's Law": [
+  [
+   "fitts's law",
+   null
+  ],
+  [
+   "fitts law",
+   null
+  ],
+  [
+   "fitts' law",
+   null
+  ]
+ ],
+ "Service statelessness principle": [
+  [
+   "service statelessness",
+   null
+  ],
+  [
+   "service statelessness principle",
+   null
+  ]
+ ],
+ "Service autonomy principle": [
+  [
+   "service autonomy",
+   null
+  ],
+  [
+   "service autonomy principle",
+   null
+  ]
+ ],
+ "Make illegal states unrepresentable": [
+  [
+   "make illegal states unrepresentable",
+   null
+  ],
+  [
+   "make invalid states unrepresentable",
+   null
+  ]
+ ],
+ "Service granularity principle": [
+  [
+   "service granularity principle",
+   null
+  ],
+  [
+   "service granularity",
+   "soa"
+  ]
+ ],
+ "Do One Thing and Do It Well": [
+  [
+   "do one thing and do it well",
+   null
+  ],
+  [
+   "do one thing well",
+   null
+  ]
+ ],
+ "Tolerant Reader": [
+  [
+   "tolerant reader",
+   null
+  ]
+ ],
+ "Rule of economy": [
+  [
+   "rule of economy",
+   null
+  ]
+ ],
+ "Visibility of system status": [
+  [
+   "visibility of system status",
+   null
+  ]
+ ],
+ "High cohesion": [
+  [
+   "high cohesion",
+   null
+  ],
+  [
+   "cohesion",
+   "coupling"
+  ]
+ ],
+ "Secure by design": [
+  [
+   "secure by design",
+   null
+  ],
+  [
+   "secure-by-design",
+   null
+  ]
+ ],
+ "Secure by default": [
+  [
+   "secure by default",
+   null
+  ],
+  [
+   "secure-by-default",
+   null
+  ],
+  [
+   "secure defaults",
+   null
+  ]
+ ],
+ "Separation of mechanism and policy": [
+  [
+   "separation of mechanism and policy",
+   null
+  ],
+  [
+   "separation of mechanism from policy",
+   null
+  ],
+  [
+   "mechanism and policy",
+   "separation"
+  ]
+ ],
+ "Horton principle": [
+  [
+   "horton principle",
+   null
+  ]
+ ],
+ "Lehman's laws of software evolution": [
+  [
+   "lehman's laws",
+   null
+  ],
+  [
+   "laws of software evolution",
+   null
+  ],
+  [
+   "lehman's law",
+   null
+  ]
+ ],
+ "Mooers's law": [
+  [
+   "mooers's law",
+   null
+  ],
+  [
+   "mooers' law",
+   null
+  ],
+  [
+   "mooers law",
+   null
+  ]
+ ],
+ "Recognition rather than recall": [
+  [
+   "recognition rather than recall",
+   null
+  ],
+  [
+   "recognition over recall",
+   null
+  ]
+ ],
+ "Do The Simplest Thing That Could Possibly Work": [
+  [
+   "do the simplest thing that could possibly work",
+   null
+  ],
+  [
+   "simplest thing that could possibly work",
+   null
+  ]
+ ],
+ "Low Coupling": [
+  [
+   "low coupling",
+   null
+  ],
+  [
+   "loose coupling",
+   null
+  ],
+  [
+   "coupling",
+   "cohesion"
+  ]
+ ],
+ "Rule of repair": [
+  [
+   "rule of repair",
+   null
+  ]
+ ],
+ "Kernighan's Law": [
+  [
+   "kernighan's law",
+   null
+  ],
+  [
+   "kernighans law",
+   null
+  ]
+ ],
+ "AHA programming": [
+  [
+   "aha programming",
+   null
+  ],
+  [
+   "avoid hasty abstractions",
+   null
+  ]
+ ],
+ "Program to an interface": [
+  [
+   "program to an interface",
+   null
+  ],
+  [
+   "programming to an interface",
+   null
+  ]
+ ],
+ "Privacy by default": [
+  [
+   "privacy by default",
+   null
+  ]
+ ],
+ "Privilege separation": [
+  [
+   "privilege separation",
+   null
+  ],
+  [
+   "privilege separated",
+   null
+  ]
+ ],
+ "Rule of Extensibility": [
+  [
+   "rule of extensibility",
+   null
+  ]
+ ],
+ "Rule of simplicity": [
+  [
+   "rule of simplicity",
+   null
+  ]
+ ],
+ "Simplicity principle": [
+  [
+   "simplicity principle",
+   null
+  ]
  ]
 }

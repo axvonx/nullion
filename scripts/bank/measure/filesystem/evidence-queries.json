@@ -1438,5 +1438,683 @@
    "htfs",
    "sco"
   ]
+ ],
+ "DECtape": [
+  [
+   "dectape",
+   null
+  ]
+ ],
+ "XDVDFS": [
+  [
+   "xdvdfs",
+   null
+  ],
+  [
+   "xbox dvd file system",
+   null
+  ]
+ ],
+ "cromfs": [
+  [
+   "cromfs",
+   null
+  ]
+ ],
+ "securityfs": [
+  [
+   "securityfs",
+   null
+  ]
+ ],
+ "binderfs": [
+  [
+   "binderfs",
+   null
+  ]
+ ],
+ "TR-DOS": [
+  [
+   "tr-dos",
+   null
+  ],
+  [
+   "trdos",
+   null
+  ]
+ ],
+ "zipfs": [
+  [
+   "zipfs",
+   "file"
+  ]
+ ],
+ "DFS": [
+  [
+   "dfs",
+   "acorn"
+  ],
+  [
+   "dfs",
+   "bbc"
+  ]
+ ],
+ "Microsoft Standalone Disk BASIC-80": [
+  [
+   "standalone disk basic-80",
+   null
+  ],
+  [
+   "standalone disk basic",
+   null
+  ]
+ ],
+ "linsysfs": [
+  [
+   "linsysfs",
+   null
+  ]
+ ],
+ "SplitFS": [
+  [
+   "splitfs",
+   null
+  ]
+ ],
+ "UCSD p-System filesystem": [
+  [
+   "ucsd p-system",
+   null
+  ],
+  [
+   "ucsd pascal file system",
+   null
+  ]
+ ],
+ "PFS0": [
+  [
+   "pfs0",
+   null
+  ]
+ ],
+ "BPFS": [
+  [
+   "bpfs",
+   "persistent"
+  ]
+ ],
+ "JXFS": [
+  [
+   "jxfs",
+   null
+  ]
+ ],
+ "SpadFS": [
+  [
+   "spadfs",
+   null
+  ]
+ ],
+ "initramfs": [
+  [
+   "initramfs",
+   null
+  ],
+  [
+   "initial ram file system",
+   null
+  ],
+  [
+   "initial ramfs",
+   null
+  ]
+ ],
+ "Commodore DOS": [
+  [
+   "commodore dos",
+   null
+  ],
+  [
+   "cbm dos",
+   null
+  ]
+ ],
+ "HFS0": [
+  [
+   "hfs0",
+   null
+  ]
+ ],
+ "linprocfs": [
+  [
+   "linprocfs",
+   null
+  ]
+ ],
+ "binfs": [
+  [
+   "binfs",
+   "mount"
+  ]
+ ],
+ "selinuxfs": [
+  [
+   "selinuxfs",
+   null
+  ]
+ ],
+ "BetrFS": [
+  [
+   "betrfs",
+   null
+  ]
+ ],
+ "Extended file system": [
+  [
+   "extended file system",
+   null
+  ],
+  [
+   "extended filesystem",
+   null
+  ]
+ ],
+ "Version 7 Unix file system": [
+  [
+   "v7 file system",
+   "unix"
+  ],
+  [
+   "v7 filesystem",
+   "unix"
+  ],
+  [
+   "version 7 unix file system",
+   null
+  ]
+ ],
+ "Apple SOS": [
+  [
+   "apple sos",
+   null
+  ],
+  [
+   "sos",
+   "apple"
+  ]
+ ],
+ "Reliance Assure": [
+  [
+   "reliance assure",
+   null
+  ]
+ ],
+ "mqueue": [
+  [
+   "mqueue",
+   "posix"
+  ],
+  [
+   "mqueue",
+   "filesystem"
+  ]
+ ],
+ "LittleFS": [
+  [
+   "littlefs",
+   null
+  ],
+  [
+   "little file system",
+   "flash"
+  ]
+ ],
+ "Fxfs": [
+  [
+   "fxfs",
+   null
+  ]
+ ],
+ "STFS": [
+  [
+   "stfs",
+   "xbox"
+  ]
+ ],
+ "Joliet": [
+  [
+   "joliet",
+   "iso"
+  ],
+  [
+   "joliet extensions",
+   null
+  ]
+ ],
+ "SysV fs": [
+  [
+   "system v file system",
+   null
+  ],
+  [
+   "sysv filesystem",
+   null
+  ],
+  [
+   "sysv fs",
+   null
+  ]
+ ],
+ "RS-DOS": [
+  [
+   "rs-dos",
+   null
+  ]
+ ],
+ "PMFS": [
+  [
+   "pmfs",
+   "persistent"
+  ],
+  [
+   "persistent memory file system",
+   null
+  ]
+ ],
+ "Linear Tape File System": [
+  [
+   "linear tape file system",
+   null
+  ],
+  [
+   "ltfs",
+   null
+  ]
+ ],
+ "UFFS": [
+  [
+   "uffs",
+   "nand"
+  ]
+ ],
+ "NitroFS": [
+  [
+   "nitrofs",
+   null
+  ]
+ ],
+ "SmartFS": [
+  [
+   "smartfs",
+   "nuttx"
+  ]
+ ],
+ "ScaleFS": [
+  [
+   "scalefs",
+   null
+  ]
+ ],
+ "cgroup2": [
+  [
+   "cgroup2",
+   null
+  ],
+  [
+   "cgroup v2",
+   null
+  ],
+  [
+   "cgroups v2",
+   null
+  ]
+ ],
+ "gefs": [
+  [
+   "gefs",
+   "plan9"
+  ]
+ ],
+ "dosFs": [
+  [
+   "dosfs",
+   "vxworks"
+  ]
+ ],
+ "QDOS": [
+  [
+   "qdos",
+   "ql"
+  ]
+ ],
+ "echfs": [
+  [
+   "echfs",
+   null
+  ]
+ ],
+ "Reliance Edge": [
+  [
+   "reliance edge",
+   null
+  ]
+ ],
+ "Version 6 Unix file system": [
+  [
+   "v6fs",
+   null
+  ],
+  [
+   "version 6 unix file system",
+   null
+  ],
+  [
+   "v6 file system",
+   "unix"
+  ]
+ ],
+ "HRFS": [
+  [
+   "hrfs",
+   "vxworks"
+  ]
+ ],
+ "CrossDOS": [
+  [
+   "crossdos",
+   "amiga"
+  ]
+ ],
+ "ScoutFS": [
+  [
+   "scoutfs",
+   null
+  ]
+ ],
+ "MicroDOS file system": [
+  [
+   "microdos",
+   "disk"
+  ]
+ ],
+ "Professional File System": [
+  [
+   "pfs3",
+   null
+  ],
+  [
+   "professional file system",
+   "amiga"
+  ]
+ ],
+ "bpffs": [
+  [
+   "bpffs",
+   null
+  ],
+  [
+   "bpf file system",
+   null
+  ],
+  [
+   "bpf filesystem",
+   null
+  ]
+ ],
+ "Apple DOS": [
+  [
+   "apple dos",
+   null
+  ],
+  [
+   "apple dos 3.3",
+   null
+  ]
+ ],
+ "specfs": [
+  [
+   "specfs",
+   null
+  ]
+ ],
+ "binfmt_misc": [
+  [
+   "binfmt_misc",
+   null
+  ]
+ ],
+ "NXFFS": [
+  [
+   "nxffs",
+   null
+  ]
+ ],
+ "devtmpfs": [
+  [
+   "devtmpfs",
+   null
+  ]
+ ],
+ "hjfs": [
+  [
+   "hjfs",
+   null
+  ]
+ ],
+ "Xenix fs": [
+  [
+   "xenix fs",
+   null
+  ],
+  [
+   "xenix filesystem",
+   null
+  ],
+  [
+   "xenix file system",
+   null
+  ]
+ ],
+ "NWFS": [
+  [
+   "nwfs",
+   "netware"
+  ]
+ ],
+ "ProDOS": [
+  [
+   "prodos",
+   null
+  ]
+ ],
+ "GEMDOS": [
+  [
+   "gemdos",
+   null
+  ]
+ ],
+ "mnemofs": [
+  [
+   "mnemofs",
+   null
+  ]
+ ],
+ "WBFS": [
+  [
+   "wbfs",
+   null
+  ],
+  [
+   "wii backup file system",
+   null
+  ]
+ ],
+ "cwfs": [
+  [
+   "cwfs",
+   null
+  ],
+  [
+   "cached worm file system",
+   null
+  ]
+ ],
+ "VaultFS": [
+  [
+   "vaultfs",
+   null
+  ]
+ ],
+ "Reliance Velocity": [
+  [
+   "reliance velocity",
+   null
+  ]
+ ],
+ "SSDFS": [
+  [
+   "ssdfs",
+   null
+  ]
+ ],
+ "Novell Storage Services": [
+  [
+   "novell storage services",
+   null
+  ],
+  [
+   "nss",
+   "novell"
+  ]
+ ],
+ "MinFS": [
+  [
+   "minfs",
+   "fuchsia"
+  ],
+  [
+   "minfs",
+   "filesystem"
+  ]
+ ],
+ "RT-11": [
+  [
+   "rt-11",
+   null
+  ],
+  [
+   "rt11",
+   "pdp"
+  ]
+ ],
+ "Coffee": [
+  [
+   "coffee",
+   "contiki"
+  ]
+ ],
+ "xipfs": [
+  [
+   "xipfs",
+   null
+  ]
+ ],
+ "Microsoft Standalone Disk BASIC-86": [
+  [
+   "standalone disk basic-86",
+   null
+  ],
+  [
+   "standalone disk basic",
+   null
+  ]
+ ],
+ "emFile": [
+  [
+   "emfile",
+   "segger"
+  ]
+ ],
+ "SPIFFS": [
+  [
+   "spiffs",
+   null
+  ],
+  [
+   "spi flash file system",
+   null
+  ]
+ ],
+ "FileX": [
+  [
+   "filex",
+   "threadx"
+  ]
+ ],
+ "WineFS": [
+  [
+   "winefs",
+   null
+  ]
+ ],
+ "Strata": [
+  [
+   "strata",
+   "filesystem"
+  ],
+  [
+   "strata",
+   "nvm"
+  ]
+ ],
+ "HP LIF": [
+  [
+   "hp lif",
+   null
+  ],
+  [
+   "logical interchange format",
+   null
+  ]
+ ],
+ "BlobFS": [
+  [
+   "blobfs",
+   null
+  ]
+ ],
+ "RedoxFS": [
+  [
+   "redoxfs",
+   null
+  ]
+ ],
+ "LFS": [
+  [
+   "lfs",
+   "log-structured"
+  ],
+  [
+   "lfs",
+   "filesystem"
+  ]
+ ],
+ "Atari DOS": [
+  [
+   "atari dos",
+   null
+  ]
+ ],
+ "IBM SFS": [
+  [
+   "sfs",
+   "cms"
+  ]
+ ],
+ "mqueuefs": [
+  [
+   "mqueuefs",
+   null
+  ]
  ]
 }

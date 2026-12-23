@@ -1,0 +1,21 @@
+--- opus call, 37s, exit 0, prompt 9447 chars, stdout 9315 chars
+"Fault injection", "aliases": ["fault-injection framework"]}],
+"sources": [
+{"kind": "github", "ref": "torvalds/linux", "path": "lib/Kconfig.debug", "why": "kernel hacking menu"},
+{"kind": "github", "ref": "torvalds/linux", "path": "security/Kconfig.hardening", "why": "hardening options"},
+{"kind": "github", "ref": "torvalds/linux", "path": "arch/Kconfig", "why": "stack protector, CFI, shadow call stack"}]},
+{"kind": "long-removed options", "why": "The listings read the current tree, so features deleted in earlier releases are absent.", "answers": [
+{"name": "devfs", "aliases": ["/dev file system", "DEVFS_FS"]},
+{"name": "ReiserFS", "aliases": ["Reiser3", "reiserfs"]},
+{"name": "SLOB", "aliases": ["SLOB allocator", "Simple List Of Blocks"]},
+{"name": "SLAB", "aliases": ["SLAB allocator"]},
+{"name": "DECnet", "aliases": ["DECnet support"]},
+{"name": "IrDA", "aliases": ["infrared support", "IrDA subsystem"]},
+{"name": "IPX", "aliases": ["IPX protocol"]},
+{"name": "Open Sound System", "aliases": ["OSS"]}],
+"sources": [
+{"kind": "url", "ref": "https://raw.githubusercontent.com/torvalds/linux/v2.6.12/fs/Kconfig", "path": "", "why": "old filesystem options including devfs and ReiserFS"},
+{"kind": "url", "ref": "https://raw.githubusercontent.com/torvalds/linux/v2.6.12/net/Kconfig", "path": "", "why": "old network protocol options"},
+{"kind": "url", "ref": "https://raw.githubusercontent.com/torvalds/linux/v5.15/init/Kconfig", "path": "", "why": "SLAB and SLOB allocator choices"}]}
+]}
+stderr: usage: 7034 in, 5434 out

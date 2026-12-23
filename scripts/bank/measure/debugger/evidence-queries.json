@@ -617,5 +617,685 @@
    "bug stalker",
    "debugger"
   ]
+ ],
+ "Simics": [
+  [
+   "simics",
+   null
+  ],
+  [
+   "wind river simics",
+   null
+  ]
+ ],
+ "Zend Debugger": [
+  [
+   "zend debugger",
+   null
+  ]
+ ],
+ "Time Travel Debugging (TTD)": [
+  [
+   "time travel debugging",
+   null
+  ],
+  [
+   "ttd",
+   "windbg"
+  ],
+  [
+   "time travel debugger",
+   null
+  ]
+ ],
+ "Micromon": [
+  [
+   "micromon",
+   "debugger"
+  ],
+  [
+   "micromon",
+   "monitor"
+  ]
+ ],
+ "Chrome DevTools": [
+  [
+   "chrome devtools",
+   null
+  ],
+  [
+   "chrome developer tools",
+   null
+  ]
+ ],
+ "Firefox Developer Tools": [
+  [
+   "firefox devtools",
+   null
+  ],
+  [
+   "firefox developer tools",
+   null
+  ]
+ ],
+ "PyKD": [
+  [
+   "pykd",
+   null
+  ]
+ ],
+ "Syser": [
+  [
+   "syser",
+   "debugger"
+  ],
+  [
+   "syser",
+   "kernel"
+  ]
+ ],
+ "CDB": [
+  [
+   "cdb",
+   "windbg"
+  ],
+  [
+   "microsoft console debugger",
+   null
+  ],
+  [
+   "cdb",
+   "debugger"
+  ]
+ ],
+ "kmdb": [
+  [
+   "kmdb",
+   null
+  ],
+  [
+   "kernel modular debugger",
+   null
+  ]
+ ],
+ "NTSD": [
+  [
+   "ntsd",
+   null
+  ],
+  [
+   "nt symbolic debugger",
+   null
+  ]
+ ],
+ "RemedyBG": [
+  [
+   "remedybg",
+   null
+  ]
+ ],
+ "Cordbg": [
+  [
+   "cordbg",
+   null
+  ]
+ ],
+ "wdb": [
+  [
+   "wdb",
+   "debugger"
+  ],
+  [
+   "wdb",
+   "python"
+  ]
+ ],
+ "pdb++": [
+  [
+   "pdb++",
+   null
+  ],
+  [
+   "pdbpp",
+   null
+  ]
+ ],
+ "CrossView Pro": [
+  [
+   "crossview pro",
+   null
+  ],
+  [
+   "crossview",
+   "debugger"
+  ]
+ ],
+ "IBM Debug Tool": [
+  [
+   "ibm debug tool",
+   null
+  ],
+  [
+   "debug tool",
+   "cobol"
+  ]
+ ],
+ "MULTI": [
+  [
+   "green hills multi",
+   null
+  ],
+  [
+   "multi",
+   "greenhills"
+  ]
+ ],
+ "debugpy": [
+  [
+   "debugpy",
+   null
+  ]
+ ],
+ "CodeXL": [
+  [
+   "codexl",
+   null
+  ],
+  [
+   "amd codexl",
+   null
+  ]
+ ],
+ "C-SPY": [
+  [
+   "c-spy",
+   null
+  ],
+  [
+   "iar c-spy",
+   null
+  ]
+ ],
+ "Cheat Engine": [
+  [
+   "cheat engine",
+   null
+  ]
+ ],
+ "PGDBG": [
+  [
+   "pgdbg",
+   null
+  ],
+  [
+   "pgi debugger",
+   null
+  ]
+ ],
+ "ZSID": [
+  [
+   "zsid",
+   "debugger"
+  ],
+  [
+   "zsid",
+   "z80"
+  ]
+ ],
+ "CA/EZTEST": [
+  [
+   "eztest",
+   "cics"
+  ],
+  [
+   "ca/eztest",
+   null
+  ],
+  [
+   "eztest",
+   "mainframe"
+  ]
+ ],
+ "IKARUS": [
+  [
+   "ikarus",
+   "debugger"
+  ]
+ ],
+ "netcoredbg": [
+  [
+   "netcoredbg",
+   null
+  ]
+ ],
+ "dnSpy": [
+  [
+   "dnspy",
+   null
+  ]
+ ],
+ "Emulicious": [
+  [
+   "emulicious",
+   null
+  ]
+ ],
+ "Node Inspector": [
+  [
+   "node inspector",
+   null
+  ],
+  [
+   "node-inspector",
+   null
+  ]
+ ],
+ "pyOCD": [
+  [
+   "pyocd",
+   null
+  ]
+ ],
+ "RAD Debugger": [
+  [
+   "raddbg",
+   null
+  ],
+  [
+   "rad debugger",
+   null
+  ]
+ ],
+ "QIRA": [
+  [
+   "qira",
+   "debugger"
+  ],
+  [
+   "qira",
+   "timeless"
+  ]
+ ],
+ "Devel::ptkdb": [
+  [
+   "devel::ptkdb",
+   null
+  ],
+  [
+   "ptkdb",
+   null
+  ]
+ ],
+ "MobDebug": [
+  [
+   "mobdebug",
+   null
+  ]
+ ],
+ "Black Magic Probe": [
+  [
+   "black magic probe",
+   null
+  ],
+  [
+   "bmp",
+   "swd"
+  ]
+ ],
+ "SID": [
+  [
+   "sid",
+   "debugger"
+  ],
+  [
+   "sid",
+   "dec"
+  ]
+ ],
+ "FLIT": [
+  [
+   "flit",
+   "debugger"
+  ],
+  [
+   "flit",
+   "dec"
+  ]
+ ],
+ "Rasta Ring 0 Debugger": [
+  [
+   "rasta ring 0 debugger",
+   null
+  ],
+  [
+   "rr0",
+   "debugger"
+  ]
+ ],
+ "Cortex-Debug": [
+  [
+   "cortex-debug",
+   null
+  ]
+ ],
+ "OpenVMS Debugger": [
+  [
+   "openvms debugger",
+   null
+  ],
+  [
+   "vms debugger",
+   null
+  ]
+ ],
+ "No$GBA": [
+  [
+   "no$gba",
+   null
+  ],
+  [
+   "nocash gba",
+   null
+  ]
+ ],
+ "OLIVER": [
+  [
+   "oliver",
+   "debugger"
+  ]
+ ],
+ "pry-byebug": [
+  [
+   "pry-byebug",
+   null
+  ]
+ ],
+ "SOS": [
+  [
+   "sos",
+   "windbg"
+  ],
+  [
+   "sos.dll",
+   null
+  ]
+ ],
+ "Voltron": [
+  [
+   "voltron",
+   "debugger"
+  ],
+  [
+   "voltron",
+   "lldb"
+  ]
+ ],
+ "PIX": [
+  [
+   "pix",
+   "directx"
+  ],
+  [
+   "pix for windows",
+   null
+  ]
+ ],
+ "xdb": [
+  [
+   "xdb",
+   "debugger"
+  ],
+  [
+   "xdb",
+   "hp-ux"
+  ]
+ ],
+ "Mono Debugger": [
+  [
+   "mono debugger",
+   null
+  ],
+  [
+   "mdb",
+   "mono"
+  ]
+ ],
+ "gDEBugger": [
+  [
+   "gdebugger",
+   null
+  ]
+ ],
+ "rdebug": [
+  [
+   "rdebug",
+   null
+  ],
+  [
+   "rdebug",
+   "ruby"
+  ]
+ ],
+ "DDT": [
+  [
+   "ddt",
+   "debugger"
+  ],
+  [
+   "dynamic debugging technique",
+   null
+  ],
+  [
+   "ddt",
+   "pdp"
+  ]
+ ],
+ "Dr. Watson": [
+  [
+   "dr. watson",
+   "crash"
+  ],
+  [
+   "drwtsn32",
+   null
+  ],
+  [
+   "doctor watson",
+   "crash"
+  ]
+ ],
+ "WinAppDbg": [
+  [
+   "winappdbg",
+   null
+  ]
+ ],
+ "Intel Distribution for GDB": [
+  [
+   "intel distribution for gdb",
+   null
+  ],
+  [
+   "intel gdb",
+   null
+  ]
+ ],
+ "Java Platform Debugger Architecture": [
+  [
+   "jpda",
+   null
+  ],
+  [
+   "java platform debugger architecture",
+   null
+  ]
+ ],
+ "SOSEX": [
+  [
+   "sosex",
+   null
+  ]
+ ],
+ "CA InterTest": [
+  [
+   "ca intertest",
+   null
+  ],
+  [
+   "intertest",
+   "cics"
+  ]
+ ],
+ "ndb": [
+  [
+   "ndb",
+   "debugger"
+  ],
+  [
+   "ndb",
+   "plan9"
+  ]
+ ],
+ "BGB": [
+  [
+   "bgb",
+   "emulator"
+  ],
+  [
+   "bgb",
+   "gameboy"
+  ]
+ ],
+ "MDbg": [
+  [
+   "mdbg",
+   null
+  ]
+ ],
+ "PyDbg": [
+  [
+   "pydbg",
+   null
+  ]
+ ],
+ "GLSL-Debugger": [
+  [
+   "glsl-debugger",
+   null
+  ]
+ ],
+ "radare2": [
+  [
+   "radare2",
+   null
+  ],
+  [
+   "radare",
+   "disassembler"
+  ]
+ ],
+ "ProDG": [
+  [
+   "prodg",
+   null
+  ]
+ ],
+ "TMON": [
+  [
+   "tmon",
+   "debugger"
+  ],
+  [
+   "tmon",
+   "trs-80"
+  ]
+ ],
+ "Debugging Tools for Windows": [
+  [
+   "debugging tools for windows",
+   null
+  ],
+  [
+   "windows debugging tools",
+   null
+  ]
+ ],
+ "Affinic Debugger": [
+  [
+   "affinic debugger",
+   null
+  ]
+ ],
+ "ODT": [
+  [
+   "odt",
+   "pdp"
+  ],
+  [
+   "odt",
+   "debugger"
+  ],
+  [
+   "on-line debugging tool",
+   null
+  ]
+ ],
+ "Chronon": [
+  [
+   "chronon",
+   "debugger"
+  ],
+  [
+   "chronon",
+   "java"
+  ]
+ ],
+ "Periscope": [
+  [
+   "periscope",
+   "debugger"
+  ]
+ ],
+ "probe-rs": [
+  [
+   "probe-rs",
+   null
+  ]
+ ],
+ "CEDF": [
+  [
+   "cedf",
+   "cics"
+  ],
+  [
+   "cedf",
+   "debug"
+  ]
+ ],
+ "phpdbg": [
+  [
+   "phpdbg",
+   null
+  ]
+ ],
+ "MonAm": [
+  [
+   "monam",
+   "debugger"
+  ],
+  [
+   "monam",
+   "mainframe"
+  ]
+ ],
+ "TSO TEST": [
+  [
+   "tso test",
+   "debugger"
+  ],
+  [
+   "tso test",
+   "mainframe"
+  ]
  ]
 }

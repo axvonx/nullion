@@ -265,5 +265,1019 @@
    "vulkan",
    null
   ]
+ ],
+ "Win2D": [
+  [
+   "win2d",
+   null
+  ]
+ ],
+ "SFML": [
+  [
+   "sfml",
+   null
+  ],
+  [
+   "simple and fast multimedia library",
+   null
+  ]
+ ],
+ "AGC": [
+  [
+   "agc",
+   "playstation"
+  ],
+  [
+   "agc",
+   "gpu"
+  ]
+ ],
+ "GKS-3D": [
+  [
+   "gks-3d",
+   null
+  ],
+  [
+   "gks 3d",
+   null
+  ]
+ ],
+ "XGL": [
+  [
+   "sun xgl",
+   null
+  ],
+  [
+   "xgl",
+   "sun"
+  ]
+ ],
+ "Java 2D": [
+  [
+   "java 2d",
+   null
+  ],
+  [
+   "java2d",
+   null
+  ]
+ ],
+ "Three.js": [
+  [
+   "three.js",
+   null
+  ]
+ ],
+ "The Forge": [
+  [
+   "the forge",
+   "vulkan"
+  ],
+  [
+   "the forge",
+   "rendering"
+  ]
+ ],
+ "Zink": [
+  [
+   "zink",
+   "mesa"
+  ],
+  [
+   "zink",
+   "vulkan"
+  ]
+ ],
+ "SceneKit": [
+  [
+   "scenekit",
+   null
+  ]
+ ],
+ "BRender": [
+  [
+   "brender",
+   null
+  ]
+ ],
+ "Diligent Engine": [
+  [
+   "diligent engine",
+   null
+  ]
+ ],
+ "Vello": [
+  [
+   "vello",
+   "gpu"
+  ],
+  [
+   "vello",
+   "rendering"
+  ]
+ ],
+ "Fahrenheit": [
+  [
+   "fahrenheit",
+   "sgi"
+  ],
+  [
+   "fahrenheit",
+   "directx"
+  ]
+ ],
+ "Ab4d.SharpEngine": [
+  [
+   "ab4d.sharpengine",
+   null
+  ],
+  [
+   "ab4d sharpengine",
+   null
+  ]
+ ],
+ "Core Image": [
+  [
+   "core image",
+   "apple"
+  ],
+  [
+   "coreimage",
+   null
+  ],
+  [
+   "cifilter",
+   null
+  ]
+ ],
+ "BrookGPU": [
+  [
+   "brookgpu",
+   null
+  ],
+  [
+   "brook",
+   "gpu"
+  ]
+ ],
+ "GSK": [
+  [
+   "gsk",
+   "gtk"
+  ],
+  [
+   "gtk scene graph kit",
+   null
+  ]
+ ],
+ "Java 3D": [
+  [
+   "java 3d",
+   null
+  ],
+  [
+   "java3d",
+   null
+  ]
+ ],
+ "HOOPS 3D Graphics System": [
+  [
+   "hoops 3d",
+   null
+  ],
+  [
+   "hoops 3d graphics system",
+   null
+  ]
+ ],
+ "Starbase": [
+  [
+   "hp starbase",
+   null
+  ],
+  [
+   "starbase",
+   "hp"
+  ]
+ ],
+ "Canvas 2D API": [
+  [
+   "canvas 2d api",
+   null
+  ],
+  [
+   "html5 canvas",
+   null
+  ],
+  [
+   "canvas api",
+   "html"
+  ]
+ ],
+ "QuickDraw 3D": [
+  [
+   "quickdraw 3d",
+   null
+  ],
+  [
+   "qd3d",
+   null
+  ]
+ ],
+ "JOGL": [
+  [
+   "jogl",
+   null
+  ]
+ ],
+ "Skia": [
+  [
+   "skia",
+   null
+  ]
+ ],
+ "bgfx": [
+  [
+   "bgfx",
+   null
+  ]
+ ],
+ "Pathfinder": [
+  [
+   "pathfinder",
+   "gpu"
+  ],
+  [
+   "pathfinder",
+   "servo"
+  ]
+ ],
+ "Computer Graphics Interface": [
+  [
+   "computer graphics interface",
+   null
+  ],
+  [
+   "cgi",
+   "vdi"
+  ]
+ ],
+ "JavaFX": [
+  [
+   "javafx",
+   null
+  ]
+ ],
+ "Warp3D": [
+  [
+   "warp3d",
+   null
+  ]
+ ],
+ "IRIS GL": [
+  [
+   "iris gl",
+   null
+  ],
+  [
+   "irisgl",
+   null
+  ]
+ ],
+ "Microsoft Talisman": [
+  [
+   "microsoft talisman",
+   null
+  ],
+  [
+   "talisman",
+   "microsoft"
+  ]
+ ],
+ "RenderMan": [
+  [
+   "renderman",
+   null
+  ],
+  [
+   "pixar renderman",
+   null
+  ],
+  [
+   "prman",
+   null
+  ]
+ ],
+ "Level Zero": [
+  [
+   "level zero",
+   "oneapi"
+  ],
+  [
+   "oneapi level zero",
+   null
+  ],
+  [
+   "level zero",
+   "gpu"
+  ]
+ ],
+ "Sokol": [
+  [
+   "sokol_gfx",
+   null
+  ],
+  [
+   "sokol",
+   "graphics"
+  ]
+ ],
+ "Dawn": [
+  [
+   "dawn",
+   "webgpu"
+  ],
+  [
+   "dawn",
+   "chromium"
+  ]
+ ],
+ "NanoVG": [
+  [
+   "nanovg",
+   null
+  ]
+ ],
+ "KAMUI": [
+  [
+   "kamui",
+   "dreamcast"
+  ],
+  [
+   "kamui",
+   "sega"
+  ]
+ ],
+ "Speedy3D": [
+  [
+   "speedy3d",
+   null
+  ]
+ ],
+ "QuickDraw": [
+  [
+   "quickdraw",
+   null
+  ]
+ ],
+ "ANGLE": [
+  [
+   "angle",
+   "webgl"
+  ],
+  [
+   "angle",
+   "opengl"
+  ],
+  [
+   "almost native graphics layer engine",
+   null
+  ]
+ ],
+ "Vulkan SC": [
+  [
+   "vulkan sc",
+   null
+  ],
+  [
+   "vulkan safety critical",
+   null
+  ]
+ ],
+ "CyberGraphX": [
+  [
+   "cybergraphx",
+   null
+  ],
+  [
+   "cybergraphics",
+   null
+  ],
+  [
+   "cgx",
+   "amiga"
+  ]
+ ],
+ "Core Animation": [
+  [
+   "core animation",
+   null
+  ],
+  [
+   "calayer",
+   null
+  ]
+ ],
+ "EGL": [
+  [
+   "egl",
+   "opengl"
+  ],
+  [
+   "egl",
+   "gles"
+  ]
+ ],
+ "Coin3D": [
+  [
+   "coin3d",
+   null
+  ],
+  [
+   "coin",
+   "inventor"
+  ]
+ ],
+ "QuickDraw 3D RAVE": [
+  [
+   "quickdraw 3d rave",
+   null
+  ],
+  [
+   "rave",
+   "quickdraw"
+  ]
+ ],
+ "GDI+": [
+  [
+   "gdi+",
+   null
+  ],
+  [
+   "gdiplus",
+   null
+  ]
+ ],
+ "LWJGL": [
+  [
+   "lwjgl",
+   null
+  ],
+  [
+   "lightweight java game library",
+   null
+  ]
+ ],
+ "MiniGLX": [
+  [
+   "minglx",
+   null
+  ]
+ ],
+ "Redline": [
+  [
+   "rredline",
+   null
+  ],
+  [
+   "redline",
+   "rendition"
+  ]
+ ],
+ "Open Inventor": [
+  [
+   "open inventor",
+   null
+  ],
+  [
+   "iris inventor",
+   null
+  ]
+ ],
+ "TIGA": [
+  [
+   "texas instruments graphics architecture",
+   null
+  ],
+  [
+   "tiga",
+   "graphics"
+  ]
+ ],
+ "M3G": [
+  [
+   "m3g",
+   "java"
+  ],
+  [
+   "jsr-184",
+   null
+  ],
+  [
+   "mobile 3d graphics api",
+   null
+  ]
+ ],
+ "GNMX": [
+  [
+   "gnmx",
+   null
+  ]
+ ],
+ "Quartz 2D": [
+  [
+   "quartz 2d",
+   null
+  ],
+  [
+   "core graphics",
+   "ios"
+  ],
+  [
+   "coregraphics",
+   null
+  ]
+ ],
+ "OpenGL++": [
+  [
+   "opengl++",
+   null
+  ]
+ ],
+ "Veldrid": [
+  [
+   "veldrid",
+   null
+  ]
+ ],
+ "PEX": [
+  [
+   "pex",
+   "x11"
+  ],
+  [
+   "phigs extension to x",
+   null
+  ],
+  [
+   "pex",
+   "phigs"
+  ]
+ ],
+ "MoltenVK": [
+  [
+   "moltenvk",
+   null
+  ]
+ ],
+ "ANARI": [
+  [
+   "anari",
+   null
+  ],
+  [
+   "analytic rendering interface",
+   null
+  ]
+ ],
+ "Thor Vector Graphics": [
+  [
+   "thor vector graphics",
+   null
+  ]
+ ],
+ "WGL": [
+  [
+   "wgl",
+   "opengl"
+  ],
+  [
+   "wglcreatecontext",
+   null
+  ]
+ ],
+ "WPF 3D": [
+  [
+   "wpf 3d",
+   null
+  ],
+  [
+   "windows presentation foundation 3d",
+   null
+  ]
+ ],
+ "OpenRT": [
+  [
+   "openrt",
+   "ray"
+  ]
+ ],
+ "DirectX Video Acceleration": [
+  [
+   "dxva",
+   null
+  ],
+  [
+   "directx video acceleration",
+   null
+  ]
+ ],
+ "OpenGL Performer": [
+  [
+   "opengl performer",
+   null
+  ],
+  [
+   "iris performer",
+   null
+  ],
+  [
+   "performer",
+   "sgi"
+  ]
+ ],
+ "GKS": [
+  [
+   "gks",
+   "graphics"
+  ],
+  [
+   "graphical kernel system",
+   null
+  ]
+ ],
+ "Utah GLX": [
+  [
+   "utah glx",
+   null
+  ],
+  [
+   "utah-glx",
+   null
+  ]
+ ],
+ "D3DX": [
+  [
+   "d3dx",
+   null
+  ],
+  [
+   "d3dx9",
+   null
+  ]
+ ],
+ "PHIGS": [
+  [
+   "phigs",
+   null
+  ],
+  [
+   "programmer's hierarchical interactive graphics system",
+   null
+  ],
+  [
+   "iso 9592",
+   null
+  ]
+ ],
+ "NVRHI": [
+  [
+   "nvrhi",
+   null
+  ],
+  [
+   "nvidia rendering hardware interface",
+   null
+  ]
+ ],
+ "RenderMan Interface Specification": [
+  [
+   "renderman interface specification",
+   null
+  ],
+  [
+   "rispec",
+   null
+  ],
+  [
+   "renderman interface",
+   null
+  ]
+ ],
+ "Close to Metal": [
+  [
+   "close to metal",
+   null
+  ],
+  [
+   "ctm",
+   "ati"
+  ]
+ ],
+ "ThorVG": [
+  [
+   "thorvg",
+   null
+  ]
+ ],
+ "Managed DirectX": [
+  [
+   "managed directx",
+   null
+  ],
+  [
+   "mdx",
+   "directx"
+  ]
+ ],
+ "SDL": [
+  [
+   "simple directmedia layer",
+   null
+  ],
+  [
+   "libsdl",
+   null
+  ],
+  [
+   "sdl",
+   "opengl"
+  ]
+ ],
+ "WebCL": [
+  [
+   "webcl",
+   null
+  ]
+ ],
+ "libultra": [
+  [
+   "libultra",
+   null
+  ]
+ ],
+ "Mascot Capsule": [
+  [
+   "mascot capsule",
+   null
+  ]
+ ],
+ "C++ AMP": [
+  [
+   "c++ amp",
+   null
+  ],
+  [
+   "c++ accelerated massive parallelism",
+   null
+  ]
+ ],
+ "raylib": [
+  [
+   "raylib",
+   null
+  ]
+ ],
+ "Cairo": [
+  [
+   "cairo graphics",
+   null
+  ],
+  [
+   "cairo",
+   "gtk"
+  ],
+  [
+   "pycairo",
+   null
+  ]
+ ],
+ "HIP RT": [
+  [
+   "hip rt",
+   null
+  ],
+  [
+   "hiprt",
+   null
+  ]
+ ],
+ "XNA Framework": [
+  [
+   "xna framework",
+   null
+  ],
+  [
+   "xna",
+   "game"
+  ]
+ ],
+ "Quartz": [
+  [
+   "quartz",
+   "macos"
+  ],
+  [
+   "quartz compositor",
+   null
+  ]
+ ],
+ "MiniGL": [
+  [
+   "minigl",
+   null
+  ]
+ ],
+ "ATI 3D CIF": [
+  [
+   "ati 3d cif",
+   null
+  ],
+  [
+   "3d cif",
+   "ati"
+  ]
+ ],
+ "RAMSES": [
+  [
+   "ramses",
+   "rendering"
+  ],
+  [
+   "ramses",
+   "automotive"
+  ]
+ ],
+ "PowerVR SGL": [
+  [
+   "powervr sgl",
+   null
+  ],
+  [
+   "powersgl",
+   null
+  ],
+  [
+   "sgl",
+   "powervr"
+  ]
+ ],
+ "ROCm": [
+  [
+   "rocm",
+   null
+  ],
+  [
+   "radeon open compute",
+   null
+  ]
+ ],
+ "DirectFB": [
+  [
+   "directfb",
+   null
+  ]
+ ],
+ "O3D": [
+  [
+   "o3d",
+   "webgl"
+  ],
+  [
+   "o3d",
+   "google"
+  ]
+ ],
+ "LLGL": [
+  [
+   "llgl",
+   null
+  ],
+  [
+   "low level graphics library",
+   null
+  ]
+ ],
+ "IGL": [
+  [
+   "igl",
+   "vulkan"
+  ],
+  [
+   "igl",
+   "metal"
+  ]
+ ],
+ "WPF": [
+  [
+   "wpf",
+   "graphics"
+  ],
+  [
+   "windows presentation foundation",
+   null
+  ]
+ ],
+ "QuickDraw GX": [
+  [
+   "quickdraw gx",
+   null
+  ]
+ ],
+ "PSGL": [
+  [
+   "psgl",
+   null
+  ],
+  [
+   "playstation graphics library",
+   null
+  ]
+ ],
+ "Matrox Simple Interface": [
+  [
+   "matrox simple interface",
+   null
+  ],
+  [
+   "msi",
+   "matrox"
+  ]
+ ],
+ "VTK": [
+  [
+   "vtk",
+   "graphics"
+  ],
+  [
+   "visualization toolkit",
+   null
+  ]
+ ],
+ "Direct Rendering Infrastructure": [
+  [
+   "direct rendering infrastructure",
+   null
+  ],
+  [
+   "dri",
+   "mesa"
+  ],
+  [
+   "dri3",
+   null
+  ]
+ ],
+ "gsKit": [
+  [
+   "gskit",
+   null
+  ]
+ ],
+ "Borland Graphics Interface": [
+  [
+   "borland graphics interface",
+   null
+  ],
+  [
+   "bgi",
+   "turbo"
+  ]
+ ],
+ "Intel 3DR": [
+  [
+   "intel 3dr",
+   null
+  ],
+  [
+   "3dr",
+   "intel"
+  ]
+ ],
+ "Magnum": [
+  [
+   "magnum",
+   "opengl"
+  ],
+  [
+   "magnum",
+   "graphics"
+  ]
+ ],
+ "RenderWare": [
+  [
+   "renderware",
+   null
+  ]
+ ],
+ "Rendition Verite": [
+  [
+   "rendition verite",
+   null
+  ],
+  [
+   "verite",
+   "rendition"
+  ]
  ]
 }

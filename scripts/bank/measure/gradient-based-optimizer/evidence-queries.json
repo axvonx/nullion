@@ -538,5 +538,881 @@
    "amsgrad",
    null
   ]
+ ],
+ "SWATS": [
+  [
+   "swats",
+   null
+  ]
+ ],
+ "PNM": [
+  [
+   "pnm",
+   "momentum"
+  ],
+  [
+   "positive-negative momentum",
+   null
+  ]
+ ],
+ "ROSE": [
+  [
+   "rose",
+   "optimizer"
+  ]
+ ],
+ "AdamP": [
+  [
+   "adamp",
+   null
+  ]
+ ],
+ "LoRA-RITE": [
+  [
+   "lora-rite",
+   null
+  ]
+ ],
+ "AdaPNM": [
+  [
+   "adapnm",
+   null
+  ]
+ ],
+ "Kron": [
+  [
+   "kron",
+   "optimizer"
+  ]
+ ],
+ "CAME": [
+  [
+   "came",
+   "optimizer"
+  ]
+ ],
+ "FAdam": [
+  [
+   "fadam",
+   null
+  ]
+ ],
+ "0/1 Adam": [
+  [
+   "0/1 adam",
+   null
+  ],
+  [
+   "zerooneadam",
+   null
+  ]
+ ],
+ "AdagradDA": [
+  [
+   "adagradda",
+   null
+  ],
+  [
+   "applyadagradda",
+   null
+  ]
+ ],
+ "RACS": [
+  [
+   "racs",
+   "optimizer"
+  ]
+ ],
+ "Extragradient method": [
+  [
+   "extragradient method",
+   null
+  ],
+  [
+   "extragradient",
+   null
+  ]
+ ],
+ "A2Grad": [
+  [
+   "a2grad",
+   null
+  ]
+ ],
+ "IVON": [
+  [
+   "ivon",
+   "variational"
+  ],
+  [
+   "improved variational online newton",
+   null
+  ]
+ ],
+ "LookSAM": [
+  [
+   "looksam",
+   null
+  ]
+ ],
+ "Fira": [
+  [
+   "fira",
+   "optimizer"
+  ]
+ ],
+ "Fletcher–Reeves": [
+  [
+   "fletcher-reeves",
+   null
+  ],
+  [
+   "fletcher–reeves",
+   null
+  ]
+ ],
+ "AdamC": [
+  [
+   "adamc",
+   "decay"
+  ]
+ ],
+ "Proximal Adagrad": [
+  [
+   "proximal adagrad",
+   null
+  ],
+  [
+   "proximaladagradoptimizer",
+   null
+  ]
+ ],
+ "Dash": [
+  [
+   "dash",
+   "optimizer"
+  ]
+ ],
+ "Exponentiated gradient": [
+  [
+   "exponentiated gradient",
+   null
+  ]
+ ],
+ "SNSM": [
+  [
+   "snsm",
+   "optimizer"
+  ]
+ ],
+ "SAG": [
+  [
+   "stochastic average gradient",
+   null
+  ],
+  [
+   "sag",
+   "stochastic"
+  ]
+ ],
+ "SGDW": [
+  [
+   "sgdw",
+   null
+  ]
+ ],
+ "AdamG": [
+  [
+   "adamg",
+   "optimizer"
+  ]
+ ],
+ "Dual averaging": [
+  [
+   "dual averaging",
+   null
+  ]
+ ],
+ "AIDA": [
+  [
+   "aida",
+   "optimizer"
+  ]
+ ],
+ "SGDP": [
+  [
+   "sgdp",
+   null
+  ]
+ ],
+ "SVRG": [
+  [
+   "svrg",
+   null
+  ],
+  [
+   "stochastic variance reduced gradient",
+   null
+  ]
+ ],
+ "Optimistic Gradient Descent": [
+  [
+   "optimistic gradient descent",
+   null
+  ]
+ ],
+ "GGT": [
+  [
+   "ggt",
+   "optimizer"
+  ]
+ ],
+ "8-bit Adam": [
+  [
+   "8-bit adam",
+   null
+  ],
+  [
+   "adam8bit",
+   null
+  ]
+ ],
+ "Full-matrix Adagrad": [
+  [
+   "full-matrix adagrad",
+   null
+  ],
+  [
+   "full matrix adagrad",
+   null
+  ]
+ ],
+ "AMOS": [
+  [
+   "amos",
+   "optimizer"
+  ]
+ ],
+ "SuperSAB": [
+  [
+   "supersab",
+   null
+  ]
+ ],
+ "BAdam": [
+  [
+   "badam",
+   "block"
+  ]
+ ],
+ "QSGD": [
+  [
+   "qsgd",
+   null
+  ],
+  [
+   "quantized sgd",
+   null
+  ]
+ ],
+ "Padam": [
+  [
+   "padam",
+   null
+  ],
+  [
+   "partially adaptive momentum estimation",
+   null
+  ]
+ ],
+ "Ranger21": [
+  [
+   "ranger21",
+   null
+  ]
+ ],
+ "AdaLite": [
+  [
+   "adalite",
+   null
+  ]
+ ],
+ "Paged AdamW": [
+  [
+   "paged adamw",
+   null
+  ]
+ ],
+ "QHM": [
+  [
+   "qhm",
+   "optimizer"
+  ],
+  [
+   "quasi-hyperbolic momentum",
+   null
+  ]
+ ],
+ "1-bit LAMB": [
+  [
+   "1-bit lamb",
+   null
+  ],
+  [
+   "one-bit lamb",
+   null
+  ]
+ ],
+ "EF-SGD": [
+  [
+   "ef-sgd",
+   null
+  ],
+  [
+   "error feedback sgd",
+   null
+  ]
+ ],
+ "DoWG": [
+  [
+   "dowg",
+   null
+  ],
+  [
+   "dowgstate",
+   null
+  ]
+ ],
+ "MSVAG": [
+  [
+   "msvag",
+   null
+  ]
+ ],
+ "AdaLomo": [
+  [
+   "adalomo",
+   null
+  ]
+ ],
+ "Downpour SGD": [
+  [
+   "downpour sgd",
+   null
+  ]
+ ],
+ "EmoNavi": [
+  [
+   "emonavi",
+   null
+  ]
+ ],
+ "Quickprop": [
+  [
+   "quickprop",
+   null
+  ],
+  [
+   "quick propagation",
+   null
+  ]
+ ],
+ "AdaGC": [
+  [
+   "adagc",
+   null
+  ]
+ ],
+ "LazyAdam": [
+  [
+   "lazyadam",
+   null
+  ]
+ ],
+ "Elastic Averaging SGD": [
+  [
+   "easgd",
+   null
+  ],
+  [
+   "elastic averaging sgd",
+   null
+  ]
+ ],
+ "ALI-G": [
+  [
+   "ali-g",
+   null
+  ]
+ ],
+ "SPIDER": [
+  [
+   "spider",
+   "variance"
+  ],
+  [
+   "stochastic path-integrated differential estimator",
+   null
+  ]
+ ],
+ "AMSBound": [
+  [
+   "amsbound",
+   null
+  ]
+ ],
+ "FISTA": [
+  [
+   "fista",
+   null
+  ],
+  [
+   "fast iterative shrinkage-thresholding algorithm",
+   null
+  ]
+ ],
+ "Local SGD": [
+  [
+   "local sgd",
+   null
+  ]
+ ],
+ "VOGN": [
+  [
+   "vogn",
+   null
+  ],
+  [
+   "variational online gauss-newton",
+   null
+  ]
+ ],
+ "LOMO": [
+  [
+   "lomo",
+   "memory"
+  ],
+  [
+   "low-memory optimization",
+   null
+  ]
+ ],
+ "SARA": [
+  [
+   "sara",
+   "gradient"
+  ]
+ ],
+ "LARC": [
+  [
+   "larc",
+   "lars"
+  ],
+  [
+   "layer-wise adaptive rate clipping",
+   null
+  ]
+ ],
+ "Dion": [
+  [
+   "dion",
+   "optimizer"
+  ]
+ ],
+ "PowerSign": [
+  [
+   "powersign",
+   null
+  ],
+  [
+   "applypowersign",
+   null
+  ]
+ ],
+ "AccSGD": [
+  [
+   "accsgd",
+   null
+  ],
+  [
+   "accelerated sgd",
+   null
+  ]
+ ],
+ "Cautious AdamW": [
+  [
+   "cautious adamw",
+   null
+  ]
+ ],
+ "FedAdam": [
+  [
+   "fedadam",
+   null
+  ],
+  [
+   "federated adam",
+   null
+  ]
+ ],
+ "EKFAC": [
+  [
+   "ekfac",
+   null
+  ],
+  [
+   "eigenvalue-corrected k-fac",
+   null
+  ]
+ ],
+ "AvaGrad": [
+  [
+   "avagrad",
+   null
+  ]
+ ],
+ "Nero": [
+  [
+   "nero",
+   "optimizer"
+  ]
+ ],
+ "Regularized dual averaging": [
+  [
+   "regularized dual averaging",
+   null
+  ],
+  [
+   "rda",
+   "dual"
+  ]
+ ],
+ "LaProp": [
+  [
+   "laprop",
+   null
+  ]
+ ],
+ "SPlus": [
+  [
+   "splus",
+   "optimizer"
+  ]
+ ],
+ "exadam": [
+  [
+   "exadam",
+   null
+  ]
+ ],
+ "Scion": [
+  [
+   "scion",
+   "optimizer"
+  ]
+ ],
+ "DP-Adam": [
+  [
+   "dp-adam",
+   null
+  ]
+ ],
+ "AdaSmooth": [
+  [
+   "adasmooth",
+   null
+  ]
+ ],
+ "Optimistic Adam": [
+  [
+   "optimistic adam",
+   null
+  ],
+  [
+   "oadam",
+   null
+  ]
+ ],
+ "S2GD": [
+  [
+   "s2gd",
+   null
+  ],
+  [
+   "semi-stochastic gradient descent",
+   null
+  ]
+ ],
+ "Schedule-Free SGD": [
+  [
+   "schedule-free sgd",
+   null
+  ],
+  [
+   "schedule_free_sgd",
+   null
+  ]
+ ],
+ "Stochastic gradient Langevin dynamics": [
+  [
+   "sgld",
+   null
+  ],
+  [
+   "stochastic gradient langevin dynamics",
+   null
+  ]
+ ],
+ "MoMo-Adam": [
+  [
+   "momo-adam",
+   null
+  ],
+  [
+   "momoadam",
+   null
+  ]
+ ],
+ "STORM": [
+  [
+   "storm",
+   "variance"
+  ],
+  [
+   "stochastic recursive momentum",
+   null
+  ]
+ ],
+ "AddSign": [
+  [
+   "addsign",
+   null
+  ],
+  [
+   "applyaddsign",
+   null
+  ]
+ ],
+ "AdaMod": [
+  [
+   "adamod",
+   null
+  ]
+ ],
+ "Finito": [
+  [
+   "finito",
+   "gradient"
+  ]
+ ],
+ "Delta-bar-delta": [
+  [
+   "delta-bar-delta",
+   null
+  ]
+ ],
+ "MARS": [
+  [
+   "mars",
+   "optimizer"
+  ]
+ ],
+ "Subgradient method": [
+  [
+   "subgradient method",
+   null
+  ],
+  [
+   "subgradient descent",
+   null
+  ]
+ ],
+ "TAM": [
+  [
+   "tam",
+   "momentum"
+  ]
+ ],
+ "Katyusha": [
+  [
+   "katyusha",
+   null
+  ]
+ ],
+ "AdaShift": [
+  [
+   "adashift",
+   null
+  ]
+ ],
+ "Magma": [
+  [
+   "magma",
+   "optimizer"
+  ]
+ ],
+ "PSGD": [
+  [
+   "psgd",
+   "preconditioner"
+  ],
+  [
+   "preconditioned stochastic gradient descent",
+   null
+  ]
+ ],
+ "AggMo": [
+  [
+   "aggmo",
+   null
+  ],
+  [
+   "aggregated momentum",
+   null
+  ]
+ ],
+ "SPAM": [
+  [
+   "spam",
+   "adam"
+  ]
+ ],
+ "ano": [
+  [
+   "ano",
+   "optimizer"
+  ]
+ ],
+ "SAGA": [
+  [
+   "saga",
+   "gradient"
+  ],
+  [
+   "saga",
+   "solver"
+  ]
+ ],
+ "AdaNorm": [
+  [
+   "adanorm",
+   null
+  ]
+ ],
+ "iRprop+": [
+  [
+   "irprop+",
+   null
+  ],
+  [
+   "irprop",
+   null
+  ]
+ ],
+ "Adai": [
+  [
+   "adai",
+   "optimizer"
+  ]
+ ],
+ "GSAM": [
+  [
+   "gsam",
+   "sharpness"
+  ]
+ ],
+ "Vadam": [
+  [
+   "vadam",
+   null
+  ]
+ ],
+ "DP-SGD": [
+  [
+   "dp-sgd",
+   null
+  ],
+  [
+   "dpsgd",
+   null
+  ],
+  [
+   "differentially private sgd",
+   null
+  ]
+ ],
+ "Entropy-SGD": [
+  [
+   "entropy-sgd",
+   null
+  ]
+ ],
+ "Grams": [
+  [
+   "grams",
+   "optimizer"
+  ]
+ ],
+ "SARAH": [
+  [
+   "sarah",
+   "gradient"
+  ],
+  [
+   "stochastic recursive gradient algorithm",
+   null
+  ]
+ ],
+ "1-bit Adam": [
+  [
+   "1-bit adam",
+   null
+  ],
+  [
+   "onebitadam",
+   null
+  ]
+ ],
+ "Mechanic": [
+  [
+   "mechanic",
+   "optimizer"
+  ],
+  [
+   "mechanicstate",
+   null
+  ]
+ ],
+ "Projected gradient descent": [
+  [
+   "projected gradient descent",
+   null
+  ],
+  [
+   "pgd",
+   "descent"
+  ]
+ ],
+ "Noisy Adam": [
+  [
+   "noisy adam",
+   null
+  ]
+ ],
+ "SRMM": [
+  [
+   "srmm",
+   "optimizer"
+  ]
+ ],
+ "Hestenes–Stiefel": [
+  [
+   "hestenes-stiefel",
+   null
+  ],
+  [
+   "hestenes–stiefel",
+   null
+  ]
  ]
 }

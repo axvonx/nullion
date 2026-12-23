@@ -1156,5 +1156,1975 @@
    "a_0pp",
    null
   ]
+ ],
+ "SAC": [
+  [
+   "sac",
+   "circuits"
+  ],
+  [
+   "semi-unbounded fan-in",
+   null
+  ]
+ ],
+ "ModL": [
+  [
+   "modl",
+   "logspace"
+  ]
+ ],
+ "QAC_f^0": [
+  [
+   "qac_f^0",
+   null
+  ],
+  [
+   "qac^0_f",
+   null
+  ]
+ ],
+ "PromiseP": [
+  [
+   "promisep",
+   null
+  ]
+ ],
+ "ZQP": [
+  [
+   "zqp",
+   "complexity"
+  ]
+ ],
+ "XNLP": [
+  [
+   "xnlp",
+   null
+  ]
+ ],
+ "LCP": [
+  [
+   "lcp",
+   "pspace"
+  ]
+ ],
+ "P/log": [
+  [
+   "p/log",
+   "advice"
+  ]
+ ],
+ "SPARSE": [
+  [
+   "sparse sets",
+   "np"
+  ]
+ ],
+ "coUAM": [
+  [
+   "couam",
+   null
+  ]
+ ],
+ "W[1]": [],
+ "SNP": [
+  [
+   "strict np",
+   null
+  ],
+  [
+   "snp",
+   "np"
+  ]
+ ],
+ "NC^2": [
+  [
+   "nc^2",
+   null
+  ],
+  [
+   "nc2",
+   "circuits"
+  ]
+ ],
+ "PZK": [
+  [
+   "pzk",
+   "complexity"
+  ]
+ ],
+ "EXPH": [
+  [
+   "exph",
+   "exponential"
+  ],
+  [
+   "exponential hierarchy",
+   null
+  ]
+ ],
+ "UEOPL": [
+  [
+   "ueopl",
+   null
+  ]
+ ],
+ "2-EXPSPACE": [
+  [
+   "2-expspace",
+   null
+  ],
+  [
+   "2expspace",
+   null
+  ]
+ ],
+ "VP": [],
+ "NLINSPACE": [
+  [
+   "nlinspace",
+   null
+  ],
+  [
+   "nondeterministic linear space",
+   null
+  ]
+ ],
+ "coRL": [
+  [
+   "corl",
+   "randomized"
+  ]
+ ],
+ "CFL": [
+  [
+   "context-free languages",
+   null
+  ],
+  [
+   "context-free language",
+   null
+  ],
+  [
+   "cfl",
+   "grammar"
+  ]
+ ],
+ "XP": [
+  [
+   "slicewise polynomial",
+   null
+  ]
+ ],
+ "W[P]": [],
+ "P parallel NP": [
+  [
+   "p^np||",
+   null
+  ]
+ ],
+ "ZPTIME": [
+  [
+   "zptime",
+   null
+  ]
+ ],
+ "ZPP^NP": [
+  [
+   "zpp^np",
+   null
+  ],
+  [
+   "zpp^{np}",
+   null
+  ]
+ ],
+ "TC^0/poly": [
+  [
+   "tc^0/poly",
+   null
+  ]
+ ],
+ "P-Sel": [
+  [
+   "p-selective",
+   null
+  ],
+  [
+   "p-sel",
+   null
+  ]
+ ],
+ "StoqMA": [
+  [
+   "stoqma",
+   null
+  ]
+ ],
+ "SE": [],
+ "RNC^1": [
+  [
+   "rnc^1",
+   null
+  ],
+  [
+   "rnc1",
+   "randomized"
+  ]
+ ],
+ "coQMA": [
+  [
+   "coqma",
+   null
+  ]
+ ],
+ "Π3P": [
+  [
+   "π3p",
+   "complexity"
+  ],
+  [
+   "pi_3p",
+   null
+  ]
+ ],
+ "MRC": [
+  [
+   "mrc",
+   "nc"
+  ]
+ ],
+ "NEE": [
+  [
+   "nee",
+   "exponential"
+  ]
+ ],
+ "coUL": [
+  [
+   "coul",
+   "complexity"
+  ]
+ ],
+ "DisNP": [
+  [
+   "disnp",
+   null
+  ]
+ ],
+ "LD": [],
+ "SO": [
+  [
+   "second-order logic",
+   "complexity"
+  ]
+ ],
+ "coTALLY": [
+  [
+   "cotally",
+   null
+  ]
+ ],
+ "FPT": [
+  [
+   "fixed-parameter tractable",
+   null
+  ],
+  [
+   "fixed parameter tractable",
+   null
+  ],
+  [
+   "fpt",
+   "parameterized"
+  ]
+ ],
+ "TOWER": [
+  [
+   "tower-complete",
+   null
+  ],
+  [
+   "tower",
+   "elementary"
+  ]
+ ],
+ "coMIP": [
+  [
+   "comip",
+   null
+  ]
+ ],
+ "W[2]": [],
+ "NEEXP": [
+  [
+   "neexp",
+   null
+  ]
+ ],
+ "QPSPACE": [
+  [
+   "qpspace",
+   null
+  ]
+ ],
+ "coCFL": [
+  [
+   "cocfl",
+   null
+  ],
+  [
+   "co-cfl",
+   null
+  ],
+  [
+   "co-context-free",
+   null
+  ]
+ ],
+ "coUSBP": [
+  [
+   "cousbp",
+   null
+  ]
+ ],
+ "ModkP": [
+  [
+   "modkp",
+   null
+  ],
+  [
+   "mod_kp",
+   null
+  ]
+ ],
+ "QNC": [
+  [
+   "qnc",
+   "complexity"
+  ],
+  [
+   "quantum nc",
+   null
+  ]
+ ],
+ "C=AC0": [
+  [
+   "c=ac0",
+   null
+  ],
+  [
+   "c=ac^0",
+   null
+  ]
+ ],
+ "APX": [
+  [
+   "apx",
+   "approximation"
+  ],
+  [
+   "apx-hard",
+   null
+  ]
+ ],
+ "P^A": [],
+ "P^NP": [
+  [
+   "p^np",
+   null
+  ],
+  [
+   "p^{np}",
+   null
+  ]
+ ],
+ "HeurBPTIME": [
+  [
+   "heurbptime",
+   null
+  ]
+ ],
+ "PQP": [
+  [
+   "pqp",
+   "quantum"
+  ]
+ ],
+ "LFew": [
+  [
+   "lfew",
+   null
+  ]
+ ],
+ "UCFL": [
+  [
+   "ucfl",
+   null
+  ]
+ ],
+ "NP-intermediate": [
+  [
+   "np-intermediate",
+   null
+  ],
+  [
+   "ladner's theorem",
+   null
+  ],
+  [
+   "np intermediate",
+   null
+  ]
+ ],
+ "⊕SAC^0": [
+  [
+   "parity sac0",
+   null
+  ],
+  [
+   "⊕sac0",
+   null
+  ]
+ ],
+ "QMA(1)": [
+  [
+   "qma(1)",
+   null
+  ]
+ ],
+ "BQL": [
+  [
+   "bql",
+   "logspace"
+  ]
+ ],
+ "3-EXPTIME": [
+  [
+   "3-exptime",
+   null
+  ],
+  [
+   "3exptime",
+   null
+  ]
+ ],
+ "Π2P": [
+  [
+   "π2p",
+   "complexity"
+  ],
+  [
+   "pi_2p",
+   null
+  ]
+ ],
+ "NP^A": [
+  [
+   "np^a",
+   "oracle"
+  ]
+ ],
+ "NE/poly": [
+  [
+   "ne/poly",
+   null
+  ]
+ ],
+ "Σ3P": [
+  [
+   "σ3p",
+   "complexity"
+  ],
+  [
+   "sigma_3p",
+   null
+  ]
+ ],
+ "TALLY": [
+  [
+   "tally languages",
+   null
+  ],
+  [
+   "tally sets",
+   null
+  ]
+ ],
+ "P^NP[k]": [
+  [
+   "p^np[k]",
+   null
+  ]
+ ],
+ "⊕SAC^1": [
+  [
+   "parity sac1",
+   null
+  ]
+ ],
+ "PromiseBPP": [
+  [
+   "promisebpp",
+   null
+  ],
+  [
+   "promise-bpp",
+   null
+  ],
+  [
+   "promise bpp",
+   null
+  ]
+ ],
+ "SOPL": [
+  [
+   "sink of potential line",
+   null
+  ],
+  [
+   "sopl",
+   "tfnp"
+  ]
+ ],
+ "QAC0": [
+  [
+   "qac0",
+   null
+  ],
+  [
+   "qac^0",
+   null
+  ],
+  [
+   "quantum ac0",
+   null
+  ]
+ ],
+ "Σ2P": [
+  [
+   "σ2p",
+   "complexity"
+  ],
+  [
+   "sigma_2p",
+   null
+  ]
+ ],
+ "P^NP[log]": [
+  [
+   "p^np[log]",
+   null
+  ],
+  [
+   "p^np[o(log n)]",
+   null
+  ]
+ ],
+ "W[*]": [],
+ "PCP": [
+  [
+   "probabilistically checkable proofs",
+   null
+  ],
+  [
+   "pcp theorem",
+   null
+  ],
+  [
+   "pcp",
+   "proofs"
+  ]
+ ],
+ "NIPZK": [
+  [
+   "nipzk",
+   null
+  ]
+ ],
+ "NPI": [
+  [
+   "npi",
+   "intermediate"
+  ]
+ ],
+ "LIN": [
+  [
+   "lin",
+   "complexity"
+  ]
+ ],
+ "UL/poly": [
+  [
+   "ul/poly",
+   null
+  ]
+ ],
+ "UL": [
+  [
+   "unambiguous logspace",
+   null
+  ],
+  [
+   "unambiguous log-space",
+   null
+  ]
+ ],
+ "NEXP^NP": [
+  [
+   "nexp^np",
+   null
+  ]
+ ],
+ "QMA+": [
+  [
+   "qma+",
+   null
+  ]
+ ],
+ "DCFL": [
+  [
+   "dcfl",
+   null
+  ],
+  [
+   "deterministic context-free languages",
+   null
+  ],
+  [
+   "deterministic context-free language",
+   null
+  ]
+ ],
+ "BPP^NP": [
+  [
+   "bpp^np",
+   null
+  ],
+  [
+   "bpp^{np}",
+   null
+  ]
+ ],
+ "FO": [],
+ "ModkL": [
+  [
+   "modkl",
+   null
+  ],
+  [
+   "mod_k l",
+   null
+  ]
+ ],
+ "US": [],
+ "CLS": [
+  [
+   "continuous local search",
+   null
+  ],
+  [
+   "cls",
+   "ppad"
+  ]
+ ],
+ "NEXPSPACE": [
+  [
+   "nexpspace",
+   null
+  ],
+  [
+   "nondeterministic exponential space",
+   null
+  ]
+ ],
+ "RQP": [
+  [
+   "rqp",
+   "quantum"
+  ]
+ ],
+ "W[t]": [],
+ "SO(Krom)": [
+  [
+   "so(krom)",
+   null
+  ],
+  [
+   "so-krom",
+   null
+  ]
+ ],
+ "AvgE": [
+  [
+   "avge",
+   null
+  ]
+ ],
+ "CSL": [
+  [
+   "context-sensitive languages",
+   null
+  ],
+  [
+   "context-sensitive language",
+   null
+  ],
+  [
+   "csl",
+   "grammar"
+  ]
+ ],
+ "PromiseBQP": [
+  [
+   "promisebqp",
+   null
+  ],
+  [
+   "promise-bqp",
+   null
+  ],
+  [
+   "promise bqp",
+   null
+  ]
+ ],
+ "RP^NP": [
+  [
+   "rp^np",
+   null
+  ]
+ ],
+ "PromiseRP": [
+  [
+   "promiserp",
+   null
+  ]
+ ],
+ "NP ∩ coNP": [
+  [
+   "np ∩ conp",
+   null
+  ],
+  [
+   "np ∩ co-np",
+   null
+  ],
+  [
+   "np intersect conp",
+   null
+  ]
+ ],
+ "NC^1": [
+  [
+   "nc^1",
+   null
+  ],
+  [
+   "nc1",
+   "circuits"
+  ]
+ ],
+ "BPEXP": [
+  [
+   "bpexp",
+   null
+  ]
+ ],
+ "para-NP": [
+  [
+   "para-np",
+   null
+  ],
+  [
+   "paranp",
+   null
+  ]
+ ],
+ "NL/poly": [
+  [
+   "nl/poly",
+   null
+  ]
+ ],
+ "PromiseUP": [
+  [
+   "promiseup",
+   null
+  ]
+ ],
+ "FO(TC)": [
+  [
+   "fo(tc)",
+   null
+  ]
+ ],
+ "EQP": [
+  [
+   "eqp",
+   "quantum"
+  ],
+  [
+   "exact quantum polynomial time",
+   null
+  ]
+ ],
+ "NC^0": [
+  [
+   "nc^0",
+   null
+  ],
+  [
+   "nc0",
+   "circuits"
+  ]
+ ],
+ "FO(LFP)": [
+  [
+   "fo(lfp)",
+   null
+  ],
+  [
+   "fo[lfp]",
+   null
+  ]
+ ],
+ "coQAM": [
+  [
+   "coqam",
+   null
+  ]
+ ],
+ "AC^0[2]": [
+  [
+   "ac^0[2]",
+   null
+  ],
+  [
+   "ac0[2]",
+   null
+  ]
+ ],
+ "HeurP": [
+  [
+   "heurp",
+   null
+  ]
+ ],
+ "coUWAPP": [
+  [
+   "couwapp",
+   null
+  ]
+ ],
+ "REG": [
+  [
+   "regular languages",
+   null
+  ],
+  [
+   "regular language",
+   null
+  ]
+ ],
+ "EXP/poly": [
+  [
+   "exp/poly",
+   null
+  ]
+ ],
+ "P_CTC": [
+  [
+   "p_ctc",
+   null
+  ],
+  [
+   "pctc",
+   null
+  ]
+ ],
+ "MaxNP": [
+  [
+   "maxnp",
+   null
+  ]
+ ],
+ "RNC": [
+  [
+   "rnc",
+   "parallel"
+  ],
+  [
+   "randomized nc",
+   null
+  ]
+ ],
+ "TC^1": [
+  [
+   "tc^1",
+   null
+  ],
+  [
+   "tc1",
+   "circuits"
+  ]
+ ],
+ "FewP": [
+  [
+   "fewp",
+   null
+  ]
+ ],
+ "O_2P": [
+  [
+   "o_2p",
+   null
+  ],
+  [
+   "o2p",
+   "complexity"
+  ]
+ ],
+ "Few": [],
+ "MMSNP": [
+  [
+   "mmsnp",
+   null
+  ]
+ ],
+ "NAuxPDA": [
+  [
+   "nauxpda",
+   null
+  ]
+ ],
+ "coQIP[2]": [
+  [
+   "coqip[2]",
+   null
+  ]
+ ],
+ "ModPH": [
+  [
+   "modph",
+   null
+  ]
+ ],
+ "P^NP[log^2]": [
+  [
+   "p^np[log^2]",
+   null
+  ]
+ ],
+ "coRBQP": [
+  [
+   "corbqp",
+   null
+  ]
+ ],
+ "coβ₂P": [
+  [
+   "cobeta_2p",
+   null
+  ],
+  [
+   "coβ2p",
+   null
+  ]
+ ],
+ "QPIP": [
+  [
+   "qpip",
+   null
+  ]
+ ],
+ "coCSL": [
+  [
+   "cocsl",
+   null
+  ]
+ ],
+ "AM_EXP": [
+  [
+   "am_exp",
+   null
+  ],
+  [
+   "amexp",
+   null
+  ]
+ ],
+ "para-L": [
+  [
+   "para-l",
+   "complexity"
+  ]
+ ],
+ "LogFew": [
+  [
+   "logfew",
+   null
+  ]
+ ],
+ "coPZK": [
+  [
+   "copzk",
+   null
+  ]
+ ],
+ "coFewUL": [
+  [
+   "cofewul",
+   null
+  ]
+ ],
+ "Mod_5P": [
+  [
+   "mod5p",
+   null
+  ],
+  [
+   "mod_5p",
+   null
+  ]
+ ],
+ "QACC^0": [
+  [
+   "qacc^0",
+   null
+  ],
+  [
+   "qacc0",
+   null
+  ]
+ ],
+ "P^QMA[log]": [
+  [
+   "p^qma[log]",
+   null
+  ]
+ ],
+ "W*[t]": [],
+ "ACKERMANN": [
+  [
+   "ackermann",
+   "complexity"
+  ]
+ ],
+ "LogSNP": [
+  [
+   "logsnp",
+   null
+  ]
+ ],
+ "ZBQP": [
+  [
+   "zbqp",
+   null
+  ]
+ ],
+ "coNEEE": [
+  [
+   "coneee",
+   null
+  ]
+ ],
+ "QNC^1": [
+  [
+   "qnc^1",
+   null
+  ],
+  [
+   "qnc1",
+   null
+  ]
+ ],
+ "Function Polynomial time": [
+  [
+   "function polynomial time",
+   null
+  ],
+  [
+   "p = fp",
+   null
+  ]
+ ],
+ "IP[polylog]": [
+  [
+   "ip[polylog]",
+   null
+  ]
+ ],
+ "coRQP": [
+  [
+   "corqp",
+   null
+  ]
+ ],
+ "coSBP": [
+  [
+   "cosbp",
+   null
+  ]
+ ],
+ "para-NL": [
+  [
+   "para-nl",
+   null
+  ]
+ ],
+ "FewL": [
+  [
+   "fewl",
+   null
+  ]
+ ],
+ "coNP/one": [
+  [
+   "conp/one",
+   null
+  ]
+ ],
+ "FOLL": [
+  [
+   "foll",
+   "circuit"
+  ]
+ ],
+ "mTC^0": [
+  [
+   "mtc^0",
+   null
+  ]
+ ],
+ "frIP": [
+  [
+   "frip",
+   "interactive"
+  ]
+ ],
+ "coNISZK": [
+  [
+   "coniszk",
+   null
+  ]
+ ],
+ "MIP^ns": [
+  [
+   "mip^ns",
+   null
+  ]
+ ],
+ "HeurNTIME_δ": [
+  [
+   "heurntime",
+   null
+  ]
+ ],
+ "βP": [
+  [
+   "betap",
+   "complexity"
+  ]
+ ],
+ "k-EQBP": [
+  [
+   "k-eqbp",
+   null
+  ]
+ ],
+ "coNEXP^{NP}": [
+  [
+   "conexp^np",
+   null
+  ]
+ ],
+ "mNL": [
+  [
+   "mnl",
+   "monotone"
+  ]
+ ],
+ "k-PBP": [
+  [
+   "k-pbp",
+   null
+  ]
+ ],
+ "coCZK": [
+  [
+   "coczk",
+   null
+  ]
+ ],
+ "coMIP*": [
+  [
+   "comip*",
+   null
+  ]
+ ],
+ "QNC^0": [
+  [
+   "qnc^0",
+   null
+  ],
+  [
+   "qnc0",
+   null
+  ]
+ ],
+ "SpanL": [
+  [
+   "spanl",
+   null
+  ]
+ ],
+ "Θ2P": [
+  [
+   "θ2p",
+   "complexity"
+  ],
+  [
+   "theta2p",
+   null
+  ]
+ ],
+ "PSPACE^PSPACE": [
+  [
+   "pspace^pspace",
+   null
+  ]
+ ],
+ "L^DET": [
+  [
+   "l^det",
+   "determinant"
+  ]
+ ],
+ "coNP/log": [
+  [
+   "conp/log",
+   null
+  ]
+ ],
+ "mP/poly": [
+  [
+   "mp/poly",
+   null
+  ]
+ ],
+ "MA^cc": [
+  [
+   "ma^cc",
+   null
+  ]
+ ],
+ "HVPZK": [
+  [
+   "hvpzk",
+   null
+  ]
+ ],
+ "HeurDTIME_δ": [
+  [
+   "heurdtime",
+   null
+  ]
+ ],
+ "QPH": [
+  [
+   "qph",
+   "quantum"
+  ]
+ ],
+ "FewUL": [
+  [
+   "fewul",
+   null
+  ]
+ ],
+ "NQP": [
+  [
+   "nqp",
+   "quasipolynomial"
+  ],
+  [
+   "nondeterministic quasipolynomial time",
+   null
+  ]
+ ],
+ "P^{#P[1]}": [
+  [
+   "p^#p[1]",
+   null
+  ]
+ ],
+ "coNLIN": [
+  [
+   "conlin",
+   null
+  ]
+ ],
+ "APEPP": [
+  [
+   "apepp",
+   null
+  ]
+ ],
+ "mNP": [
+  [
+   "mnp",
+   "monotone"
+  ]
+ ],
+ "UE": [
+  [
+   "coue",
+   "complexity"
+  ]
+ ],
+ "TreeBQP": [
+  [
+   "treebqp",
+   null
+  ]
+ ],
+ "QMA(log)": [
+  [
+   "qma(log)",
+   null
+  ]
+ ],
+ "coFewP": [
+  [
+   "cofewp",
+   null
+  ]
+ ],
+ "coβP": [
+  [
+   "cobetap",
+   "complexity"
+  ],
+  [
+   "coβp",
+   null
+  ]
+ ],
+ "coRP^NP": [
+  [
+   "corp^np",
+   null
+  ]
+ ],
+ "MA POLYLOG": [
+  [
+   "mapolylog",
+   null
+  ]
+ ],
+ "HVSZK": [
+  [
+   "hvszk",
+   null
+  ]
+ ],
+ "Mod_3P": [
+  [
+   "mod3p",
+   null
+  ],
+  [
+   "mod_3p",
+   null
+  ]
+ ],
+ "P^{FewP}": [
+  [
+   "p^fewp",
+   null
+  ]
+ ],
+ "coMA_E": [],
+ "UP_cc": [
+  [
+   "up_cc",
+   "communication"
+  ]
+ ],
+ "coRNC": [
+  [
+   "cornc",
+   null
+  ]
+ ],
+ "coSAC^0": [
+  [
+   "cosac^0",
+   null
+  ],
+  [
+   "cosac0",
+   null
+  ]
+ ],
+ "APP": [
+  [
+   "app",
+   "counting"
+  ]
+ ],
+ "coNEEXP": [
+  [
+   "conexp",
+   null
+  ]
+ ],
+ "BP·PP": [
+  [
+   "bp·pp",
+   null
+  ]
+ ],
+ "FewEXP": [
+  [
+   "fewexp",
+   null
+  ]
+ ],
+ "coNEE": [
+  [
+   "conee",
+   null
+  ]
+ ],
+ "W[SAT]": [],
+ "coRPE": [
+  [
+   "corpe",
+   null
+  ]
+ ],
+ "SKC": [
+  [
+   "skc",
+   "zero-knowledge"
+  ]
+ ],
+ "PrSPACE": [
+  [
+   "prspace",
+   null
+  ]
+ ],
+ "para-NL[f(k) log n]": [
+  [
+   "para-nl[f log]",
+   null
+  ]
+ ],
+ "coQCMA": [
+  [
+   "coqcma",
+   null
+  ]
+ ],
+ "QMAM": [
+  [
+   "qmam",
+   null
+  ]
+ ],
+ "coA_0PP": [
+  [
+   "coa0pp",
+   null
+  ],
+  [
+   "coa_0pp",
+   null
+  ]
+ ],
+ "S_2E": [
+  [
+   "s_2e",
+   null
+  ],
+  [
+   "s2e",
+   "complexity"
+  ]
+ ],
+ "P parallel QMA": [
+  [
+   "p^qma||",
+   null
+  ]
+ ],
+ "SpanP": [
+  [
+   "spanp",
+   null
+  ]
+ ],
+ "LWPP": [
+  [
+   "lwpp",
+   null
+  ]
+ ],
+ "AM^cc": [
+  [
+   "am^cc",
+   null
+  ]
+ ],
+ "R H SPACE": [
+  [
+   "rhspace",
+   null
+  ]
+ ],
+ "coFewL": [
+  [
+   "cofewl",
+   null
+  ]
+ ],
+ "coQMIP_{ne}": [
+  [
+   "coqmip_ne",
+   null
+  ]
+ ],
+ "LH": [
+  [
+   "logarithmic hierarchy",
+   null
+  ]
+ ],
+ "QNC_f^0": [
+  [
+   "qnc_f^0",
+   null
+  ]
+ ],
+ "BQP^A": [
+  [
+   "bqp^a",
+   null
+  ],
+  [
+   "bqp^a",
+   "oracle"
+  ]
+ ],
+ "XL": [],
+ "mNC^1": [
+  [
+   "mnc^1",
+   null
+  ],
+  [
+   "mnc1",
+   null
+  ]
+ ],
+ "coAM_{EXP}": [
+  [
+   "coamexp",
+   null
+  ]
+ ],
+ "BP H SPACE": [
+  [
+   "bphspace",
+   null
+  ]
+ ],
+ "BH_2": [
+  [
+   "bh_2",
+   "hierarchy"
+  ],
+  [
+   "bh2",
+   "hierarchy"
+  ]
+ ],
+ "NP/log": [
+  [
+   "np/log",
+   null
+  ]
+ ],
+ "XNL": [
+  [
+   "xnl",
+   "parameterized"
+  ]
+ ],
+ "HeurBPP": [
+  [
+   "heurbpp",
+   null
+  ]
+ ],
+ "coQMIP": [
+  [
+   "coqmip",
+   null
+  ]
+ ],
+ "P^{QMA}": [
+  [
+   "p^qma",
+   null
+  ]
+ ],
+ "PDQP": [
+  [
+   "pdqp",
+   null
+  ]
+ ],
+ "BNQP": [
+  [
+   "bnqp",
+   null
+  ]
+ ],
+ "QAC0[m]": [
+  [
+   "qac^0[m]",
+   null
+  ],
+  [
+   "qac0[m]",
+   null
+  ]
+ ],
+ "β₂P": [
+  [
+   "beta_2p",
+   null
+  ],
+  [
+   "β2p",
+   "complexity"
+  ]
+ ],
+ "NP/1": [
+  [
+   "np/1",
+   null
+  ],
+  [
+   "np/one",
+   null
+  ]
+ ],
+ "LogFewNL": [
+  [
+   "logfewnl",
+   null
+  ]
+ ],
+ "NEEE": [
+  [
+   "neee",
+   null
+  ]
+ ],
+ "coC=L": [
+  [
+   "coc=l",
+   null
+  ]
+ ],
+ "coNIQSZK": [
+  [
+   "coniqszk",
+   null
+  ]
+ ],
+ "QNC^0/qpoly": [
+  [
+   "qnc^0/qpoly",
+   null
+  ]
+ ],
+ "NONELEMENTARY": [
+  [
+   "nonelementary",
+   "complexity"
+  ],
+  [
+   "non-elementary",
+   null
+  ]
+ ],
+ "BPP^cc": [
+  [
+   "bpp^cc",
+   null
+  ],
+  [
+   "bpp",
+   "communication"
+  ]
+ ],
+ "DynCQ": [
+  [
+   "dyncq",
+   null
+  ]
+ ],
+ "NP_R": [
+  [
+   "np_r",
+   "real"
+  ]
+ ],
+ "PreciseQMA": [
+  [
+   "preciseqma",
+   null
+  ],
+  [
+   "precise qma",
+   null
+  ]
+ ],
+ "VF": [],
+ "unitaryPSPACE": [
+  [
+   "unitarypspace",
+   null
+  ]
+ ],
+ "Choiceless Logarithmic Space": [
+  [
+   "choiceless logarithmic space",
+   null
+  ],
+  [
+   "choiceless logspace",
+   null
+  ]
+ ],
+ "DynProp": [
+  [
+   "dynprop",
+   null
+  ]
+ ],
+ "CNL": [
+  [
+   "cnl",
+   "catalytic"
+  ]
+ ],
+ "M[1]": [],
+ "QCPH": [
+  [
+   "qcph",
+   null
+  ]
+ ],
+ "BP(NP_R^0)": [
+  [
+   "bp(np_r^0)",
+   null
+  ]
+ ],
+ "FO(DTC)": [
+  [
+   "fo(dtc)",
+   null
+  ]
+ ],
+ "PSPACE^cc": [
+  [
+   "pspace^cc",
+   null
+  ]
+ ],
+ "PH^cc": [
+  [
+   "ph^cc",
+   null
+  ]
+ ],
+ "stateBQP": [
+  [
+   "statebqp",
+   null
+  ]
+ ],
+ "EOPL": [
+  [
+   "eopl",
+   "tfnp"
+  ]
+ ],
+ "XALP": [
+  [
+   "xalp",
+   null
+  ]
+ ],
+ "stateQMA": [
+  [
+   "stateqma",
+   null
+  ]
+ ],
+ "DMRC": [
+  [
+   "dmrc",
+   null
+  ]
+ ],
+ "NP^cc": [
+  [
+   "np^cc",
+   null
+  ]
+ ],
+ "CBPL": [
+  [
+   "cbpl",
+   "catalytic"
+  ]
+ ],
+ "avgUnitaryBQP": [
+  [
+   "avgunitarybqp",
+   null
+  ]
+ ],
+ "CLP": [
+  [
+   "clp",
+   "complexity"
+  ]
+ ],
+ "NLD": [
+  [
+   "nld",
+   "decision"
+  ]
+ ],
+ "VBP": [
+  [
+   "vbp",
+   "branching"
+  ]
+ ],
+ "A[1]": [],
+ "coNP^cc": [
+  [
+   "conp^cc",
+   null
+  ]
+ ],
+ "BPLD": [
+  [
+   "bpld",
+   null
+  ]
+ ],
+ "DynQF": [
+  [
+   "dynqf",
+   null
+  ]
+ ],
+ "HO": [],
+ "DynAC0": [
+  [
+   "dynac0",
+   null
+  ],
+  [
+   "dynac^0",
+   null
+  ]
+ ],
+ "unitaryQIP": [
+  [
+   "unitaryqip",
+   null
+  ]
+ ],
+ "PP^cc": [
+  [
+   "pp^cc",
+   null
+  ]
+ ],
+ "unitaryBQP": [
+  [
+   "unitarybqp",
+   null
+  ]
+ ],
+ "FO(PFP)": [
+  [
+   "fo(pfp)",
+   null
+  ]
+ ],
+ "PWPP": [
+  [
+   "pwpp",
+   null
+  ]
+ ],
+ "PPA-k": [
+  [
+   "ppa-k",
+   null
+  ]
+ ],
+ "UPP^cc": [
+  [
+   "upp^cc",
+   null
+  ]
+ ],
+ "stateQIP": [
+  [
+   "stateqip",
+   null
+  ]
+ ],
+ "CUL": [
+  [
+   "cul",
+   "catalytic"
+  ]
+ ],
+ "MIP^co": [
+  [
+   "mip^co",
+   null
+  ],
+  [
+   "mipco",
+   null
+  ]
+ ],
+ "PLC": [
+  [
+   "plc",
+   "complexity"
+  ]
+ ],
+ "CSPACE": [
+  [
+   "cspace",
+   null
+  ]
  ]
 }

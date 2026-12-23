@@ -1,0 +1,24 @@
+--- opus call, 53s, exit 0, prompt 9476 chars, stdout 6424 chars
+Spectre", "aliases": []},
+{"name": "Spook.js", "aliases": []},
+{"name": "The Spy in the Sandbox", "aliases": ["JavaScript Prime+Probe"]},
+{"name": "Leaky.page", "aliases": []},
+{"name": "Prime+Probe 1, JavaScript 0", "aliases": []},
+{"name": "Rowhammer.js", "aliases": []},
+{"name": "AnC", "aliases": ["ASLR⊕Cache"]}],
+"sources": [
+{"kind": "url", "ref": "https://www.spookjs.com", "path": "", "why": "Spook.js disclosure"},
+{"kind": "url", "ref": "https://leaky.page", "path": "", "why": "Google's browser Spectre proof of concept"}]},
+{"kind": "Pre-Spectre crypto and predictor attacks", "why": "Attacks from before 2018 predate the transient-execution naming wave and the kernel hw-vuln docs.", "answers": [
+{"name": "Simple Branch Prediction Analysis", "aliases": ["SBPA", "Branch Prediction Analysis"]},
+{"name": "Percival's hyper-threading cache attack", "aliases": ["Cache Missing for Fun and Profit"]},
+{"name": "Osvik-Shamir-Tromer attack", "aliases": ["Evict+Time AES attack"]},
+{"name": "DROWN of TLB", "aliases": []},
+{"name": "Prefetch side-channel attack", "aliases": ["Prefetch attack"]},
+{"name": "Double Page Fault attack", "aliases": []},
+{"name": "DrK", "aliases": ["Breaking KASLR with Intel TSX"]}],
+"sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Timing_attack", "path": "", "why": "names historical timing attacks"},
+{"kind": "local", "ref": "refs/wikipedia-lists/Timeline_of_cryptography.json", "path": "", "why": "lists early side-channel milestones"}]}
+]}
+stderr: usage: 6933 in, 5504 out

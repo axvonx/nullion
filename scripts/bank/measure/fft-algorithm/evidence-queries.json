@@ -625,5 +625,395 @@
    "cyclotomic fourier transform",
    "finite"
   ]
+ ],
+ "Additive FFT": [
+  [
+   "additive fft",
+   null
+  ]
+ ],
+ "Radix-2^3": [
+  [
+   "radix-23",
+   "fft"
+  ]
+ ],
+ "Radix-3": [
+  [
+   "radix-3",
+   "fft"
+  ]
+ ],
+ "Sande-Tukey": [
+  [
+   "sande-tukey",
+   null
+  ],
+  [
+   "sande-tukey",
+   "fft"
+  ]
+ ],
+ "Hexagonal fast Fourier transform": [
+  [
+   "hexagonal fft",
+   null
+  ],
+  [
+   "hexagonal fast fourier transform",
+   null
+  ]
+ ],
+ "Recursive cyclotomic factorization": [
+  [
+   "recursive cyclotomic factorization",
+   null
+  ],
+  [
+   "cyclotomic",
+   "fft"
+  ]
+ ],
+ "Extended split-radix FFT": [
+  [
+   "extended split-radix",
+   null
+  ]
+ ],
+ "Radix-2/8 split-radix FFT": [
+  [
+   "radix-2/8",
+   "fft"
+  ],
+  [
+   "radix-2/8 split-radix",
+   null
+  ]
+ ],
+ "cache-oblivious FFT": [
+  [
+   "cache-oblivious fft",
+   null
+  ],
+  [
+   "cache-oblivious",
+   "fft"
+  ]
+ ],
+ "Polar FFT": [
+  [
+   "polar fft",
+   null
+  ]
+ ],
+ "Dutt-Rokhlin algorithm": [
+  [
+   "dutt-rokhlin",
+   null
+  ],
+  [
+   "dutt and rokhlin",
+   "fft"
+  ]
+ ],
+ "Frobenius FFT": [
+  [
+   "frobenius fft",
+   null
+  ]
+ ],
+ "Gauss's FFT": [
+  [
+   "gauss fft",
+   null
+  ],
+  [
+   "gauss",
+   "fft"
+  ]
+ ],
+ "Tangent FFT": [
+  [
+   "tangent fft",
+   null
+  ],
+  [
+   "tangent fft",
+   "split-radix"
+  ]
+ ],
+ "ECFFT": [
+  [
+   "ecfft",
+   null
+  ],
+  [
+   "elliptic curve fft",
+   null
+  ]
+ ],
+ "Pencil decomposition FFT": [
+  [
+   "pencil decomposition",
+   "fft"
+  ]
+ ],
+ "Pseudo-polar FFT": [
+  [
+   "pseudo-polar fft",
+   null
+  ],
+  [
+   "pseudo-polar",
+   "fourier"
+  ]
+ ],
+ "Sparse Fourier transform": [
+  [
+   "sparse fourier transform",
+   null
+  ],
+  [
+   "sft",
+   "sparse"
+  ]
+ ],
+ "Conjugate-pair FFT": [
+  [
+   "conjugate-pair fft",
+   null
+  ],
+  [
+   "conjugate-pair",
+   "split-radix"
+  ]
+ ],
+ "Min-max NUFFT": [
+  [
+   "min-max nufft",
+   null
+  ],
+  [
+   "min-max",
+   "nufft"
+  ]
+ ],
+ "Slab decomposition FFT": [
+  [
+   "slab decomposition",
+   "fft"
+  ]
+ ],
+ "AAFFT": [
+  [
+   "aafft",
+   null
+  ],
+  [
+   "aafft",
+   "sparse"
+  ]
+ ],
+ "Sorensen real-valued split-radix FFT": [
+  [
+   "sorensen",
+   "split-radix"
+  ],
+  [
+   "real-valued split-radix",
+   "fft"
+  ]
+ ],
+ "Lin-Chung-Han FFT": [
+  [
+   "lin-chung-han fft",
+   null
+  ],
+  [
+   "lin chung han",
+   "fft"
+  ]
+ ],
+ "Runge-König algorithm": [
+  [
+   "runge-könig algorithm",
+   null
+  ],
+  [
+   "runge-konig",
+   "fft"
+  ],
+  [
+   "runge",
+   "fft"
+  ]
+ ],
+ "Split vector-radix FFT": [
+  [
+   "split vector-radix",
+   null
+  ],
+  [
+   "vector-radix",
+   "fft"
+  ]
+ ],
+ "Generalized Goertzel algorithm": [
+  [
+   "generalized goertzel",
+   null
+  ]
+ ],
+ "FFAST": [
+  [
+   "ffast",
+   "sparse"
+  ],
+  [
+   "fast fourier aliasing-based sparse transform",
+   null
+  ]
+ ],
+ "SOI FFT": [
+  [
+   "soi fft",
+   null
+  ],
+  [
+   "soi",
+   "fft"
+  ]
+ ],
+ "Truncated Fourier transform": [
+  [
+   "truncated fourier transform",
+   null
+  ],
+  [
+   "tft",
+   "truncated"
+  ]
+ ],
+ "Burrus-Eschenbacher algorithm": [
+  [
+   "burrus-eschenbacher",
+   null
+  ]
+ ],
+ "Exponential of semicircle NUFFT": [
+  [
+   "exponential of semicircle",
+   "nufft"
+  ],
+  [
+   "es kernel",
+   "nufft"
+  ]
+ ],
+ "Sparse FFT": [
+  [
+   "sparse fft",
+   null
+  ],
+  [
+   "sfft",
+   "fourier"
+  ]
+ ],
+ "FMM-FFT": [
+  [
+   "fmm-fft",
+   null
+  ]
+ ],
+ "Hopping DFT": [
+  [
+   "hopping dft",
+   null
+  ],
+  [
+   "hopping dft",
+   "sliding"
+  ]
+ ],
+ "Bergland real FFT": [
+  [
+   "bergland",
+   "fft"
+  ]
+ ],
+ "Split-radix": [
+  [
+   "split-radix",
+   null
+  ],
+  [
+   "srfft",
+   null
+  ]
+ ],
+ "Bruun's algorithm": [
+  [
+   "bruun's algorithm",
+   null
+  ],
+  [
+   "bruun fft",
+   null
+  ],
+  [
+   "bruun",
+   "fft"
+  ]
+ ],
+ "Binary-exchange FFT": [
+  [
+   "binary-exchange",
+   "fft"
+  ]
+ ],
+ "Circle FFT": [
+  [
+   "circle fft",
+   null
+  ],
+  [
+   "circle fft",
+   "stark"
+  ]
+ ],
+ "Modulated sliding DFT": [
+  [
+   "modulated sliding dft",
+   null
+  ],
+  [
+   "msdft",
+   "sliding"
+  ]
+ ],
+ "Row-column FFT": [
+  [
+   "row-column fft",
+   null
+  ],
+  [
+   "row-column algorithm",
+   "fft"
+  ]
+ ],
+ "Nonuniform FFT": [
+  [
+   "nonuniform fft",
+   null
+  ],
+  [
+   "non-uniform fft",
+   null
+  ],
+  [
+   "nufft",
+   null
+  ]
  ]
 }

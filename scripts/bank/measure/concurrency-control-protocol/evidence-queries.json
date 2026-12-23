@@ -634,5 +634,515 @@
    "commit ordering",
    "serializability"
   ]
+ ],
+ "Wait-depth limited": [
+  [
+   "wait-depth limited",
+   null
+  ],
+  [
+   "wait depth limited",
+   "locking"
+  ]
+ ],
+ "Escrow locking": [
+  [
+   "escrow locking",
+   null
+  ],
+  [
+   "escrow",
+   "transactions"
+  ]
+ ],
+ "Precision locking": [
+  [
+   "precision locking",
+   null
+  ]
+ ],
+ "Caracal": [
+  [
+   "caracal",
+   "transactions"
+  ],
+  [
+   "caracal",
+   "deterministic"
+  ],
+  [
+   "caracal",
+   "database"
+  ]
+ ],
+ "HyPer MVCC": [
+  [
+   "hyper mvcc",
+   null
+  ],
+  [
+   "hyper",
+   "mvcc"
+  ]
+ ],
+ "RSTM": [
+  [
+   "rstm",
+   "transactional"
+  ],
+  [
+   "rstm",
+   "stm"
+  ],
+  [
+   "rstm",
+   "memory"
+  ]
+ ],
+ "ARIES/IM": [
+  [
+   "aries/im",
+   null
+  ],
+  [
+   "aries index management",
+   null
+  ]
+ ],
+ "MaaT": [
+  [
+   "maat",
+   "transactions"
+  ],
+  [
+   "maat",
+   "concurrency"
+  ],
+  [
+   "maat",
+   "timestamp"
+  ]
+ ],
+ "Rococo": [
+  [
+   "rococo",
+   "transactions"
+  ],
+  [
+   "rococo",
+   "serializability"
+  ]
+ ],
+ "Bamboo": [
+  [
+   "bamboo",
+   "concurrency"
+  ],
+  [
+   "bamboo",
+   "locking"
+  ],
+  [
+   "bamboo",
+   "transactions"
+  ]
+ ],
+ "Detock": [
+  [
+   "detock",
+   "transactions"
+  ],
+  [
+   "detock",
+   "geo-replicated"
+  ],
+  [
+   "detock",
+   "deterministic"
+  ]
+ ],
+ "Very Lightweight Locking": [
+  [
+   "very lightweight locking",
+   null
+  ],
+  [
+   "vll",
+   "locking"
+  ],
+  [
+   "vll",
+   "transactions"
+  ]
+ ],
+ "Read/write priority ceiling protocol": [
+  [
+   "read/write priority ceiling protocol",
+   null
+  ],
+  [
+   "rw-pcp",
+   null
+  ]
+ ],
+ "WAIT-50": [
+  [
+   "wait-50",
+   null
+  ],
+  [
+   "wait 50",
+   "locking"
+  ],
+  [
+   "wait-50",
+   "transactions"
+  ]
+ ],
+ "LSA": [
+  [
+   "lazy snapshot algorithm",
+   null
+  ],
+  [
+   "lsa",
+   "stm"
+  ],
+  [
+   "lsa",
+   "transactional"
+  ]
+ ],
+ "Plor": [
+  [
+   "plor",
+   "concurrency"
+  ],
+  [
+   "plor",
+   "locking"
+  ],
+  [
+   "plor",
+   "transactions"
+  ]
+ ],
+ "Altruistic locking": [
+  [
+   "altruistic locking",
+   null
+  ]
+ ],
+ "Primary copy locking": [
+  [
+   "primary copy locking",
+   null
+  ],
+  [
+   "primary copy 2pl",
+   null
+  ]
+ ],
+ "IC3": [
+  [
+   "ic3",
+   "transactions"
+  ],
+  [
+   "ic3",
+   "concurrency"
+  ],
+  [
+   "ic3",
+   "serializability"
+  ]
+ ],
+ "Serialization graph testing": [
+  [
+   "serialization graph testing",
+   null
+  ],
+  [
+   "serialization graph test",
+   "sgt"
+  ],
+  [
+   "sgt",
+   "serializability"
+  ]
+ ],
+ "Percolator": [
+  [
+   "percolator",
+   "transactions"
+  ],
+  [
+   "percolator",
+   "snapshot"
+  ],
+  [
+   "percolator",
+   "bigtable"
+  ]
+ ],
+ "Multiversion optimistic concurrency control": [
+  [
+   "multiversion optimistic concurrency control",
+   null
+  ],
+  [
+   "mvocc",
+   null
+  ]
+ ],
+ "No-wait": [
+  [
+   "no-wait",
+   "locking"
+  ],
+  [
+   "no-wait",
+   "2pl"
+  ],
+  [
+   "nowait",
+   "2pl"
+  ]
+ ],
+ "TAPIR": [
+  [
+   "tapir",
+   "transactions"
+  ],
+  [
+   "tapir",
+   "replication"
+  ],
+  [
+   "transactional application protocol for inconsistent replication",
+   null
+  ]
+ ],
+ "SLOG": [
+  [
+   "slog",
+   "transactions"
+  ],
+  [
+   "slog",
+   "geo-replicated"
+  ],
+  [
+   "slog",
+   "serializable"
+  ]
+ ],
+ "OLFIT": [
+  [
+   "olfit",
+   null
+  ],
+  [
+   "optimistic latch-free index traversal",
+   null
+  ]
+ ],
+ "DrTM": [
+  [
+   "drtm",
+   "transactions"
+  ],
+  [
+   "drtm",
+   "rdma"
+  ],
+  [
+   "drtm",
+   "htm"
+  ]
+ ],
+ "Speculative concurrency control": [
+  [
+   "speculative concurrency control",
+   null
+  ],
+  [
+   "scc",
+   "speculative"
+  ]
+ ],
+ "Cautious waiting": [
+  [
+   "cautious waiting",
+   null
+  ],
+  [
+   "cautious waiting",
+   "locking"
+  ]
+ ],
+ "Orthogonal key-value locking": [
+  [
+   "orthogonal key-value locking",
+   null
+  ],
+  [
+   "okvl",
+   "locking"
+  ]
+ ],
+ "Granola": [
+  [
+   "granola",
+   "transactions"
+  ],
+  [
+   "granola",
+   "distributed"
+  ],
+  [
+   "granola",
+   "timestamp"
+  ]
+ ],
+ "Forward-oriented optimistic concurrency control": [
+  [
+   "focc",
+   null
+  ],
+  [
+   "forward-oriented optimistic concurrency control",
+   null
+  ],
+  [
+   "forward validation",
+   "optimistic"
+  ]
+ ],
+ "JVSTM": [
+  [
+   "jvstm",
+   null
+  ]
+ ],
+ "MDCC": [
+  [
+   "mdcc",
+   "transactions"
+  ],
+  [
+   "mdcc",
+   "paxos"
+  ],
+  [
+   "mdcc",
+   "replication"
+  ]
+ ],
+ "Precisely Serializable Snapshot Isolation": [
+  [
+   "precisely serializable snapshot isolation",
+   null
+  ],
+  [
+   "pssi",
+   "snapshot"
+  ]
+ ],
+ "Clock-SI": [
+  [
+   "clock-si",
+   null
+  ],
+  [
+   "clock si",
+   "snapshot"
+  ]
+ ],
+ "InvalSTM": [
+  [
+   "invalstm",
+   null
+  ],
+  [
+   "inval-stm",
+   null
+  ]
+ ],
+ "Janus": [
+  [
+   "janus",
+   "transactions"
+  ],
+  [
+   "janus",
+   "consensus"
+  ],
+  [
+   "janus",
+   "serializable"
+  ]
+ ],
+ "2PL-HP": [
+  [
+   "2pl-hp",
+   null
+  ],
+  [
+   "two-phase locking high priority",
+   null
+  ],
+  [
+   "2pl high priority",
+   null
+  ]
+ ],
+ "Index locking": [
+  [
+   "index locking",
+   null
+  ],
+  [
+   "index lock",
+   "transaction"
+  ]
+ ],
+ "OPT-WAIT": [
+  [
+   "opt-wait",
+   null
+  ],
+  [
+   "opt wait",
+   "locking"
+  ]
+ ],
+ "PWV": [
+  [
+   "pwv",
+   "transactions"
+  ],
+  [
+   "pwv",
+   "visibility"
+  ],
+  [
+   "pwv",
+   "deterministic"
+  ]
+ ],
+ "Backward-oriented optimistic concurrency control": [
+  [
+   "bocc",
+   null
+  ],
+  [
+   "backward-oriented optimistic concurrency control",
+   null
+  ],
+  [
+   "backward validation",
+   "optimistic"
+  ]
  ]
 }

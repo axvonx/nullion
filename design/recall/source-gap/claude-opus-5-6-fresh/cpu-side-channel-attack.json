@@ -1,0 +1,630 @@
+{
+ "cid": "cpu-side-channel-attack",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Cache attack variants named only in academic papers",
+   "why": "Wikipedia categories list only attacks with their own article, and the kernel docs list only vulnerabilities Linux mitigates, so most named cache techniques are absent.",
+   "answers": [
+    {
+     "name": "Prime+Abort",
+     "aliases": [
+      "Prime and Abort",
+      "Prime Abort"
+     ]
+    },
+    {
+     "name": "Evict+Reload",
+     "aliases": [
+      "Evict and Reload",
+      "Evict Reload"
+     ]
+    },
+    {
+     "name": "Prime+Scope",
+     "aliases": [
+      "Prime and Scope",
+      "Prime Scope"
+     ]
+    },
+    {
+     "name": "Reload+Refresh",
+     "aliases": [
+      "Reload and Refresh",
+      "Reload Refresh"
+     ]
+    },
+    {
+     "name": "Collide+Probe",
+     "aliases": [
+      "Collide and Probe",
+      "Take A Way"
+     ]
+    },
+    {
+     "name": "Load+Reload",
+     "aliases": [
+      "Load and Reload",
+      "Load Reload"
+     ]
+    },
+    {
+     "name": "CacheBleed",
+     "aliases": [
+      "Cache Bleed"
+     ]
+    },
+    {
+     "name": "MemJam",
+     "aliases": [
+      "Mem Jam"
+     ]
+    },
+    {
+     "name": "Prime+Prune+Probe",
+     "aliases": [
+      "Prime Prune Probe"
+     ]
+    },
+    {
+     "name": "Streamline",
+     "aliases": [
+      "Streamline covert channel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MattPD/cpplinks",
+     "path": "comparch.micro.channels.md",
+     "why": "long list of microarchitectural channel papers"
+    },
+    {
+     "kind": "github",
+     "ref": "codexlynx/hardware-attacks-state-of-the-art",
+     "path": "README.md",
+     "why": "lists hardware attacks by class"
+    }
+   ]
+  },
+  {
+   "kind": "Attacks on enclaves and confidential VMs (SGX, SEV, TDX)",
+   "why": "These break a trusted execution environment under a malicious OS or host, so they rarely get a kernel hw-vuln page or their own Wikipedia article.",
+   "answers": [
+    {
+     "name": "SgxPectre",
+     "aliases": [
+      "SGXPectre",
+      "SgxPectre attack"
+     ]
+    },
+    {
+     "name": "CacheZoom",
+     "aliases": [
+      "Cache Zoom"
+     ]
+    },
+    {
+     "name": "Nemesis",
+     "aliases": [
+      "Nemesis attack"
+     ]
+    },
+    {
+     "name": "Branch shadowing",
+     "aliases": [
+      "Branch shadowing attack"
+     ]
+    },
+    {
+     "name": "Controlled-channel attack",
+     "aliases": [
+      "Controlled channel",
+      "Page fault side channel"
+     ]
+    },
+    {
+     "name": "CopyCat",
+     "aliases": [
+      "Copy Cat"
+     ]
+    },
+    {
+     "name": "CacheQuote",
+     "aliases": [
+      "Cache Quote"
+     ]
+    },
+    {
+     "name": "SGAxe",
+     "aliases": [
+      "SGAxe attack"
+     ]
+    },
+    {
+     "name": "CipherLeaks",
+     "aliases": [
+      "CIPHERLEAKS",
+      "Ciphertext side channel"
+     ]
+    },
+    {
+     "name": "TDXdown",
+     "aliases": [
+      "TDX down"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://sgx.fail/",
+     "path": "",
+     "why": "surveys published SGX attacks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Software_Guard_Extensions",
+     "path": "",
+     "why": "section listing SGX attacks"
+    },
+    {
+     "kind": "github",
+     "ref": "MattPD/cpplinks",
+     "path": "comparch.micro.channels.md",
+     "why": "includes enclave attack papers"
+    }
+   ]
+  },
+  {
+   "kind": "ARM and Apple silicon attacks",
+   "why": "The kernel hw-vuln docs are mostly about x86, and Apple or Arm attacks are usually published on their own sites.",
+   "answers": [
+    {
+     "name": "GoFetch",
+     "aliases": [
+      "Go Fetch"
+     ]
+    },
+    {
+     "name": "Augury",
+     "aliases": [
+      "Augury attack"
+     ]
+    },
+    {
+     "name": "PACMAN",
+     "aliases": [
+      "Pacman attack"
+     ]
+    },
+    {
+     "name": "iLeakage",
+     "aliases": [
+      "i Leakage"
+     ]
+    },
+    {
+     "name": "SLAP",
+     "aliases": [
+      "Speculation Attacks via Load Address Prediction"
+     ]
+    },
+    {
+     "name": "FLOP",
+     "aliases": [
+      "False Load Output Predictions"
+     ]
+    },
+    {
+     "name": "TikTag",
+     "aliases": [
+      "Tik Tag"
+     ]
+    },
+    {
+     "name": "ARMageddon",
+     "aliases": [
+      "Armageddon"
+     ]
+    },
+    {
+     "name": "SysBumps",
+     "aliases": [
+      "Sys Bumps"
+     ]
+    },
+    {
+     "name": "TruSpy",
+     "aliases": [
+      "Tru Spy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "codexlynx/hardware-attacks-state-of-the-art",
+     "path": "README.md",
+     "why": "covers attacks across architectures"
+    },
+    {
+     "kind": "github",
+     "ref": "MattPD/cpplinks",
+     "path": "comparch.micro.channels.md",
+     "why": "includes ARM channel papers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Transient_execution_CPU_vulnerability",
+     "path": "",
+     "why": "covers non-x86 transient attacks too"
+    }
+   ]
+  },
+  {
+   "kind": "Systematic Spectre and Meltdown sub-variants",
+   "why": "The sources name whole vulnerabilities, while these names come from the academic classification by predictor or fault type.",
+   "answers": [
+    {
+     "name": "Spectre-PHT",
+     "aliases": [
+      "Spectre PHT"
+     ]
+    },
+    {
+     "name": "Spectre-BTB",
+     "aliases": [
+      "Spectre BTB"
+     ]
+    },
+    {
+     "name": "Spectre-RSB",
+     "aliases": [
+      "SpectreRSB",
+      "ret2spec"
+     ]
+    },
+    {
+     "name": "Spectre-STL",
+     "aliases": [
+      "Spectre STL"
+     ]
+    },
+    {
+     "name": "Meltdown-US",
+     "aliases": [
+      "Meltdown US"
+     ]
+    },
+    {
+     "name": "Meltdown-PK",
+     "aliases": [
+      "Meltdown PK"
+     ]
+    },
+    {
+     "name": "Meltdown-BR",
+     "aliases": [
+      "Meltdown BR"
+     ]
+    },
+    {
+     "name": "Meltdown-RW",
+     "aliases": [
+      "Meltdown RW"
+     ]
+    },
+    {
+     "name": "Meltdown-GP",
+     "aliases": [
+      "Meltdown GP"
+     ]
+    },
+    {
+     "name": "Meltdown-NM",
+     "aliases": [
+      "Meltdown NM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://transient.fail/",
+     "path": "",
+     "why": "classification tree of the variants"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Transient_execution_CPU_vulnerability.json",
+     "path": "",
+     "why": "tables of variants"
+    }
+   ]
+  },
+  {
+   "kind": "Recent branch-predictor and speculation attacks",
+   "why": "Papers from about 2023 on often have no Wikipedia article yet, and kernel docs file them under the mitigated flaw rather than the attack name.",
+   "answers": [
+    {
+     "name": "Indirector",
+     "aliases": [
+      "Indirector attack"
+     ]
+    },
+    {
+     "name": "Pathfinder",
+     "aliases": [
+      "Pathfinder attack"
+     ]
+    },
+    {
+     "name": "GhostRace",
+     "aliases": [
+      "Ghost Race",
+      "Speculative race conditions"
+     ]
+    },
+    {
+     "name": "Native BHI",
+     "aliases": [
+      "Native Branch History Injection"
+     ]
+    },
+    {
+     "name": "Training Solo",
+     "aliases": [
+      "Training Solo attack"
+     ]
+    },
+    {
+     "name": "Branch Privilege Injection",
+     "aliases": [
+      "BPI"
+     ]
+    },
+    {
+     "name": "Post-Barrier Spectre",
+     "aliases": [
+      "Post Barrier Spectre",
+      "Post-barrier Inception"
+     ]
+    },
+    {
+     "name": "Inception",
+     "aliases": [
+      "Inception attack"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://comsec.ethz.ch/research/microarch/",
+     "path": "",
+     "why": "ETH Zurich microarchitecture attack projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.vusec.net/projects/",
+     "path": "",
+     "why": "VUSec attack projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Transient_execution_CPU_vulnerability",
+     "path": "",
+     "why": "chronological list with recent entries"
+    }
+   ]
+  },
+  {
+   "kind": "Contention and leakage in non-cache CPU structures",
+   "why": "Interconnect, scheduler, prefetcher and micro-op cache attacks are mostly known by paper title and usually get no software fix, so neither encyclopedias nor kernel docs list them.",
+   "answers": [
+    {
+     "name": "Lord of the Ring(s)",
+     "aliases": [
+      "Lord of the Rings",
+      "Ring interconnect attack"
+     ]
+    },
+    {
+     "name": "SQUIP",
+     "aliases": [
+      "Scheduler Queue Usage via Interference Probing"
+     ]
+    },
+    {
+     "name": "AfterImage",
+     "aliases": [
+      "After Image"
+     ]
+    },
+    {
+     "name": "Leaky Frontends",
+     "aliases": [
+      "Leaky Frontend"
+     ]
+    },
+    {
+     "name": "I See Dead µops",
+     "aliases": [
+      "I See Dead uops",
+      "Micro-op cache attack"
+     ]
+    },
+    {
+     "name": "Binoculars",
+     "aliases": [
+      "Binoculars attack"
+     ]
+    },
+    {
+     "name": "Speculative interference attack",
+     "aliases": [
+      "Speculative interference"
+     ]
+    },
+    {
+     "name": "CrossTalk",
+     "aliases": [
+      "Cross Talk",
+      "SRBDS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MattPD/cpplinks",
+     "path": "comparch.micro.channels.md",
+     "why": "papers across many CPU structures"
+    },
+    {
+     "kind": "github",
+     "ref": "codexlynx/hardware-attacks-state-of-the-art",
+     "path": "README.md",
+     "why": "lists hardware attacks by class"
+    }
+   ]
+  },
+  {
+   "kind": "KASLR and address-space layout leaks",
+   "why": "These recover memory layout rather than data, so they are treated as exploit steps and seldom get an article or a hw-vuln page.",
+   "answers": [
+    {
+     "name": "EntryBleed",
+     "aliases": [
+      "Entry Bleed"
+     ]
+    },
+    {
+     "name": "DrK",
+     "aliases": [
+      "De-randomizing Kernel ASLR",
+      "DrK attack"
+     ]
+    },
+    {
+     "name": "Double page fault attack",
+     "aliases": [
+      "Double page fault"
+     ]
+    },
+    {
+     "name": "Prefetch side-channel attack",
+     "aliases": [
+      "Prefetch attack",
+      "Prefetch side channel"
+     ]
+    },
+    {
+     "name": "AnC",
+     "aliases": [
+      "ASLR⊕Cache",
+      "ASLR^Cache"
+     ]
+    },
+    {
+     "name": "TagBleed",
+     "aliases": [
+      "Tag Bleed"
+     ]
+    },
+    {
+     "name": "EchoLoad",
+     "aliases": [
+      "Echo Load"
+     ]
+    },
+    {
+     "name": "Data Bounce",
+     "aliases": [
+      "Data Bounce attack"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MattPD/cpplinks",
+     "path": "comparch.micro.channels.md",
+     "why": "includes ASLR-breaking papers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.vusec.net/projects/",
+     "path": "",
+     "why": "lists AnC, TagBleed and related projects"
+    }
+   ]
+  },
+  {
+   "kind": "Power, frequency and thermal analysis attacks",
+   "why": "Classic power analysis is covered inside one general article, and newer software-based power attacks live on paper sites, so the individual method names are not listed.",
+   "answers": [
+    {
+     "name": "Simple power analysis",
+     "aliases": [
+      "SPA"
+     ]
+    },
+    {
+     "name": "Correlation power analysis",
+     "aliases": [
+      "CPA"
+     ]
+    },
+    {
+     "name": "High-order differential power analysis",
+     "aliases": [
+      "HO-DPA",
+      "Higher-order DPA"
+     ]
+    },
+    {
+     "name": "Template attack",
+     "aliases": [
+      "Template attacks"
+     ]
+    },
+    {
+     "name": "PLATYPUS",
+     "aliases": [
+      "Platypus attack"
+     ]
+    },
+    {
+     "name": "Hot Pixels",
+     "aliases": [
+      "Hot Pixels attack"
+     ]
+    },
+    {
+     "name": "ThermalBleed",
+     "aliases": [
+      "Thermal Bleed"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Power_analysis",
+     "path": "",
+     "why": "describes the classic power analysis methods"
+    },
+    {
+     "kind": "github",
+     "ref": "codexlynx/hardware-attacks-state-of-the-art",
+     "path": "README.md",
+     "why": "lists newer hardware attacks"
+    }
+   ]
+  }
+ ]
+}

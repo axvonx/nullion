@@ -1212,5 +1212,1257 @@
    "twin pattern",
    "java"
   ]
+ ],
+ "Test Stub": [
+  [
+   "test stub",
+   null
+  ]
+ ],
+ "Hierarchical Model–View–Controller": [
+  [
+   "hmvc",
+   null
+  ],
+  [
+   "hierarchical model-view-controller",
+   null
+  ]
+ ],
+ "Association Table Mapping": [
+  [
+   "association table mapping",
+   null
+  ]
+ ],
+ "Transactional Inbox/Outbox": [
+  [
+   "transactional outbox",
+   null
+  ],
+  [
+   "outbox pattern",
+   null
+  ],
+  [
+   "inbox and outbox",
+   null
+  ]
+ ],
+ "Record Set": [
+  [
+   "record set",
+   "gateway"
+  ],
+  [
+   "record set pattern",
+   null
+  ]
+ ],
+ "Table Data Gateway": [
+  [
+   "table data gateway",
+   null
+  ]
+ ],
+ "Humble Object": [
+  [
+   "humble object",
+   null
+  ]
+ ],
+ "Federated Identity": [
+  [
+   "federated identity",
+   null
+  ],
+  [
+   "identity federation",
+   null
+  ]
+ ],
+ "Scatter-Gather": [
+  [
+   "scatter-gather",
+   null
+  ],
+  [
+   "scatter gather",
+   "pattern"
+  ]
+ ],
+ "Mixin": [
+  [
+   "mixin",
+   null
+  ],
+  [
+   "mixins",
+   null
+  ]
+ ],
+ "Embedded Value": [
+  [
+   "embedded value",
+   "mapping"
+  ]
+ ],
+ "Generation Gap": [
+  [
+   "generation gap",
+   "pattern"
+  ]
+ ],
+ "Non-Virtual Interface": [
+  [
+   "non-virtual interface",
+   null
+  ],
+  [
+   "nvi",
+   "virtual"
+  ]
+ ],
+ "Acceptor-Connector": [
+  [
+   "acceptor-connector",
+   null
+  ],
+  [
+   "acceptor connector",
+   null
+  ]
+ ],
+ "Content-Based Router": [
+  [
+   "content-based router",
+   null
+  ],
+  [
+   "content based router",
+   null
+  ]
+ ],
+ "Action–Domain–Responder": [
+  [
+   "action-domain-responder",
+   null
+  ],
+  [
+   "adr",
+   "responder"
+  ]
+ ],
+ "Hard-Coded Test Double": [
+  [
+   "hard-coded test double",
+   null
+  ]
+ ],
+ "Foreign Key Mapping": [
+  [
+   "foreign key mapping",
+   null
+  ]
+ ],
+ "Process Manager": [
+  [
+   "process manager",
+   "messaging"
+  ]
+ ],
+ "Message Translator": [
+  [
+   "message translator",
+   null
+  ]
+ ],
+ "Connection Pool": [
+  [
+   "connection pool",
+   null
+  ],
+  [
+   "connection pooling",
+   null
+  ]
+ ],
+ "Message Broker": [
+  [
+   "message broker",
+   null
+  ]
+ ],
+ "Sequential Convoy": [
+  [
+   "sequential convoy",
+   null
+  ]
+ ],
+ "Materialized View": [
+  [
+   "materialized view",
+   null
+  ],
+  [
+   "materialised view",
+   null
+  ]
+ ],
+ "Client-Side UI Composition": [
+  [
+   "client-side ui composition",
+   null
+  ]
+ ],
+ "Extension Interface": [
+  [
+   "extension interface",
+   "pattern"
+  ]
+ ],
+ "Mock Object": [
+  [
+   "mock object",
+   null
+  ],
+  [
+   "mock objects",
+   null
+  ]
+ ],
+ "Application Controller": [
+  [
+   "application controller pattern",
+   null
+  ],
+  [
+   "application controller",
+   "fowler"
+  ]
+ ],
+ "Cache-Aside": [
+  [
+   "cache-aside",
+   null
+  ],
+  [
+   "cache aside",
+   null
+  ]
+ ],
+ "Sidecar": [
+  [
+   "sidecar pattern",
+   null
+  ],
+  [
+   "sidecar",
+   "kubernetes"
+  ]
+ ],
+ "Retry": [
+  [
+   "retry pattern",
+   null
+  ],
+  [
+   "retry",
+   "backoff"
+  ]
+ ],
+ "Proactor": [
+  [
+   "proactor",
+   "pattern"
+  ]
+ ],
+ "Wire Tap": [
+  [
+   "wire tap",
+   null
+  ]
+ ],
+ "Money": [
+  [
+   "money pattern",
+   null
+  ],
+  [
+   "money",
+   "fowler"
+  ]
+ ],
+ "Lazy Load": [
+  [
+   "lazy load",
+   "orm"
+  ],
+  [
+   "lazy loading",
+   "orm"
+  ]
+ ],
+ "Provider Pattern": [
+  [
+   "provider pattern",
+   null
+  ]
+ ],
+ "Messaging Bridge": [
+  [
+   "messaging bridge",
+   null
+  ]
+ ],
+ "Coarse-Grained Lock": [
+  [
+   "coarse-grained lock",
+   null
+  ]
+ ],
+ "Sharding": [
+  [
+   "sharding",
+   null
+  ],
+  [
+   "horizontal partitioning",
+   null
+  ]
+ ],
+ "Remote Facade": [
+  [
+   "remote facade",
+   null
+  ]
+ ],
+ "Asynchronous Request-Reply": [
+  [
+   "asynchronous request-reply",
+   null
+  ],
+  [
+   "async request-reply",
+   null
+  ]
+ ],
+ "Test Data Builder": [
+  [
+   "test data builder",
+   null
+  ]
+ ],
+ "Log Aggregation": [
+  [
+   "log aggregation",
+   null
+  ]
+ ],
+ "Compensating Transaction": [
+  [
+   "compensating transaction",
+   null
+  ]
+ ],
+ "Concrete Table Inheritance": [
+  [
+   "concrete table inheritance",
+   null
+  ]
+ ],
+ "Canonical Protocol": [
+  [
+   "canonical protocol",
+   null
+  ]
+ ],
+ "Join pattern": [
+  [
+   "join pattern",
+   "concurrency"
+  ]
+ ],
+ "Fresh Fixture": [
+  [
+   "fresh fixture",
+   null
+  ]
+ ],
+ "Test-Specific Subclass": [
+  [
+   "test-specific subclass",
+   null
+  ]
+ ],
+ "Resequencer": [
+  [
+   "resequencer",
+   null
+  ]
+ ],
+ "Indirection": [
+  [
+   "indirection",
+   "grasp"
+  ]
+ ],
+ "Two Step View": [
+  [
+   "two step view",
+   null
+  ]
+ ],
+ "Wrapper Facade": [
+  [
+   "wrapper facade",
+   null
+  ]
+ ],
+ "Splitter": [
+  [
+   "splitter",
+   "messaging"
+  ]
+ ],
+ "Revealing Module": [
+  [
+   "revealing module pattern",
+   null
+  ],
+  [
+   "revealing module",
+   null
+  ]
+ ],
+ "Container/Presentational": [
+  [
+   "container/presentational",
+   null
+  ],
+  [
+   "smart and dumb components",
+   null
+  ],
+  [
+   "presentational components",
+   null
+  ]
+ ],
+ "Health Check": [
+  [
+   "health check pattern",
+   null
+  ],
+  [
+   "health check",
+   "microservices"
+  ]
+ ],
+ "Strangler Fig pattern": [
+  [
+   "strangler fig",
+   null
+  ],
+  [
+   "strangler pattern",
+   null
+  ]
+ ],
+ "Message Filter": [
+  [
+   "message filter",
+   "messaging"
+  ]
+ ],
+ "Routing Slip": [
+  [
+   "routing slip",
+   null
+  ]
+ ],
+ "Layer Supertype": [
+  [
+   "layer supertype",
+   null
+  ]
+ ],
+ "Immutable Interface": [
+  [
+   "immutable interface",
+   null
+  ]
+ ],
+ "Dead Letter Channel": [
+  [
+   "dead letter queue",
+   null
+  ],
+  [
+   "dead letter channel",
+   null
+  ]
+ ],
+ "Blackboard": [
+  [
+   "blackboard pattern",
+   null
+  ],
+  [
+   "blackboard architecture",
+   null
+  ]
+ ],
+ "Dependent Mapping": [
+  [
+   "dependent mapping",
+   null
+  ]
+ ],
+ "Pessimistic Offline Lock": [
+  [
+   "pessimistic offline lock",
+   null
+  ]
+ ],
+ "Target–Action": [
+  [
+   "target-action",
+   null
+  ],
+  [
+   "target action",
+   "cocoa"
+  ]
+ ],
+ "Aggregate": [
+  [
+   "aggregate root",
+   null
+  ],
+  [
+   "aggregate",
+   "ddd"
+  ]
+ ],
+ "Model–view–adapter": [
+  [
+   "model-view-adapter",
+   null
+  ],
+  [
+   "mva",
+   "mvc"
+  ]
+ ],
+ "Interceptor": [
+  [
+   "interceptor pattern",
+   null
+  ]
+ ],
+ "Identity Field": [
+  [
+   "identity field",
+   null
+  ]
+ ],
+ "Competing Consumers": [
+  [
+   "competing consumers",
+   null
+  ]
+ ],
+ "Entity component system": [
+  [
+   "entity component system",
+   null
+  ],
+  [
+   "entity-component-system",
+   null
+  ],
+  [
+   "ecs",
+   "entity"
+  ]
+ ],
+ "Module pattern": [
+  [
+   "module pattern",
+   "javascript"
+  ]
+ ],
+ "Creator": [
+  [
+   "creator",
+   "grasp"
+  ]
+ ],
+ "Information Expert": [
+  [
+   "information expert",
+   null
+  ],
+  [
+   "expert",
+   "grasp"
+  ]
+ ],
+ "Microkernel": [
+  [
+   "microkernel architecture",
+   null
+  ],
+  [
+   "plug-in architecture",
+   null
+  ],
+  [
+   "microkernel",
+   "pattern"
+  ]
+ ],
+ "Version Number": [
+  [
+   "version number",
+   "locking"
+  ]
+ ],
+ "Configurable Test Double": [
+  [
+   "configurable test double",
+   null
+  ]
+ ],
+ "Layered Architecture": [
+  [
+   "layered architecture",
+   null
+  ]
+ ],
+ "Expression Templates": [
+  [
+   "expression templates",
+   null
+  ]
+ ],
+ "Single Serving Visitor": [
+  [
+   "single serving visitor",
+   null
+  ]
+ ],
+ "Low Coupling": [
+  [
+   "low coupling",
+   null
+  ]
+ ],
+ "Test Double": [
+  [
+   "test double",
+   null
+  ],
+  [
+   "test doubles",
+   null
+  ]
+ ],
+ "Scoped Locking": [
+  [
+   "scoped locking",
+   null
+  ]
+ ],
+ "Claim Check": [
+  [
+   "claim check",
+   null
+  ]
+ ],
+ "Guaranteed Delivery": [
+  [
+   "guaranteed delivery",
+   null
+  ]
+ ],
+ "Marker interface pattern": [
+  [
+   "marker interface",
+   null
+  ]
+ ],
+ "Post/Redirect/Get": [
+  [
+   "post/redirect/get",
+   null
+  ],
+  [
+   "post-redirect-get",
+   null
+  ],
+  [
+   "prg",
+   "redirect"
+  ]
+ ],
+ "Logic Centralization": [
+  [
+   "logic centralization",
+   null
+  ]
+ ],
+ "High Cohesion": [
+  [
+   "high cohesion",
+   null
+  ]
+ ],
+ "Multiton pattern": [
+  [
+   "multiton",
+   null
+  ]
+ ],
+ "DAO Factory": [
+  [
+   "dao factory",
+   null
+  ],
+  [
+   "data access object factory",
+   null
+  ]
+ ],
+ "Copy-and-swap": [
+  [
+   "copy-and-swap",
+   null
+  ],
+  [
+   "copy and swap",
+   null
+  ]
+ ],
+ "Class Table Inheritance": [
+  [
+   "class table inheritance",
+   null
+  ],
+  [
+   "cti",
+   "inheritance"
+  ]
+ ],
+ "Compound Components": [
+  [
+   "compound components",
+   "react"
+  ]
+ ],
+ "Server Session State": [
+  [
+   "server session state",
+   null
+  ]
+ ],
+ "Delegation pattern": [
+  [
+   "delegation pattern",
+   null
+  ]
+ ],
+ "Promise": [
+  [
+   "futures and promises",
+   null
+  ],
+  [
+   "promise",
+   "future"
+  ],
+  [
+   "deferred",
+   "promise"
+  ]
+ ],
+ "Broker": [
+  [
+   "broker pattern",
+   null
+  ]
+ ],
+ "Canonical Data Model": [
+  [
+   "canonical data model",
+   null
+  ],
+  [
+   "canonical model",
+   "integration"
+  ]
+ ],
+ "Aggregator": [
+  [
+   "aggregator pattern",
+   null
+  ],
+  [
+   "microservices aggregator",
+   null
+  ]
+ ],
+ "Initialization-on-demand holder idiom": [
+  [
+   "initialization-on-demand holder",
+   null
+  ],
+  [
+   "holder idiom",
+   null
+  ],
+  [
+   "bill pugh singleton",
+   null
+  ]
+ ],
+ "Readers–Writer Lock": [
+  [
+   "readers-writer lock",
+   null
+  ],
+  [
+   "read-write lock",
+   null
+  ],
+  [
+   "rwlock",
+   null
+  ]
+ ],
+ "Dispose pattern": [
+  [
+   "dispose pattern",
+   null
+  ],
+  [
+   "idisposable pattern",
+   null
+  ]
+ ],
+ "Query Object": [
+  [
+   "query object pattern",
+   null
+  ],
+  [
+   "query object",
+   "orm"
+  ]
+ ],
+ "Fake Object": [
+  [
+   "fake object",
+   null
+  ],
+  [
+   "fake",
+   "stub"
+  ]
+ ],
+ "Gateway Offloading": [
+  [
+   "gateway offloading",
+   null
+  ]
+ ],
+ "Row Data Gateway": [
+  [
+   "row data gateway",
+   null
+  ]
+ ],
+ "Form Template Method": [
+  [
+   "form template method",
+   null
+  ]
+ ],
+ "Choreography": [
+  [
+   "choreography",
+   "saga"
+  ],
+  [
+   "choreography",
+   "microservices"
+  ]
+ ],
+ "Hooks Pattern": [
+  [
+   "hooks pattern",
+   null
+  ]
+ ],
+ "Throttling": [
+  [
+   "throttling pattern",
+   null
+  ],
+  [
+   "throttling",
+   "rate"
+  ]
+ ],
+ "Database per Service": [
+  [
+   "database per service",
+   null
+  ],
+  [
+   "database-per-service",
+   null
+  ]
+ ],
+ "Database Session State": [
+  [
+   "database session state",
+   null
+  ]
+ ],
+ "Thread-Safe Interface": [
+  [
+   "thread-safe interface",
+   null
+  ]
+ ],
+ "Distributed Tracing": [
+  [
+   "distributed tracing",
+   null
+  ]
+ ],
+ "Recipient List": [
+  [
+   "recipient list",
+   null
+  ]
+ ],
+ "Gatekeeper": [
+  [
+   "gatekeeper pattern",
+   null
+  ],
+  [
+   "gatekeeper",
+   "cloud"
+  ]
+ ],
+ "Binding Properties": [
+  [
+   "binding properties pattern",
+   null
+  ]
+ ],
+ "Four-Phase Test": [
+  [
+   "four-phase test",
+   null
+  ],
+  [
+   "four phase test",
+   null
+  ]
+ ],
+ "Protected Variations": [
+  [
+   "protected variations",
+   "pattern"
+  ],
+  [
+   "protected variations",
+   "grasp"
+  ]
+ ],
+ "Shared Fixture": [
+  [
+   "shared fixture",
+   "test"
+  ]
+ ],
+ "Testcase Superclass": [
+  [
+   "testcase superclass",
+   null
+  ],
+  [
+   "test case superclass",
+   "xunit"
+  ]
+ ],
+ "External Configuration Store": [
+  [
+   "external configuration store",
+   null
+  ]
+ ],
+ "Gateway Routing": [
+  [
+   "gateway routing",
+   "pattern"
+  ],
+  [
+   "gateway routing",
+   "azure"
+  ]
+ ],
+ "Valet Key": [
+  [
+   "valet key",
+   "pattern"
+  ],
+  [
+   "valet key",
+   "azure"
+  ]
+ ],
+ "Health Endpoint Monitoring": [
+  [
+   "health endpoint monitoring",
+   null
+  ]
+ ],
+ "Strategized Locking": [
+  [
+   "strategized locking",
+   null
+  ]
+ ],
+ "Asynchronous Completion Token": [
+  [
+   "asynchronous completion token",
+   null
+  ],
+  [
+   "completion token",
+   "asynchronous"
+  ]
+ ],
+ "Model 2": [
+  [
+   "mvc 2",
+   "struts"
+  ],
+  [
+   "model 2",
+   "jsp"
+  ],
+  [
+   "mvc2",
+   "jsp"
+  ]
+ ],
+ "Attorney-Client": [
+  [
+   "attorney-client",
+   "friend"
+  ],
+  [
+   "attorney client",
+   "idiom"
+  ]
+ ],
+ "Static Content Hosting": [
+  [
+   "static content hosting",
+   null
+  ]
+ ],
+ "Pure Fabrication": [
+  [
+   "pure fabrication",
+   "grasp"
+  ],
+  [
+   "pure fabrication",
+   "pattern"
+  ]
+ ],
+ "Policy-Based Design": [
+  [
+   "policy-based design",
+   null
+  ],
+  [
+   "policy based design",
+   null
+  ],
+  [
+   "policy-based class design",
+   null
+  ]
+ ],
+ "Index Table": [
+  [
+   "index table",
+   "pattern"
+  ],
+  [
+   "index table",
+   "nosql"
+  ]
+ ],
+ "Test Spy": [
+  [
+   "test spy",
+   null
+  ],
+  [
+   "spy",
+   "mockito"
+  ]
+ ],
+ "Scheduler Agent Supervisor": [
+  [
+   "scheduler agent supervisor",
+   null
+  ]
+ ],
+ "Compute Resource Consolidation": [
+  [
+   "compute resource consolidation",
+   null
+  ]
+ ],
+ "Component Configurator": [
+  [
+   "component configurator",
+   null
+  ]
+ ],
+ "Nifty Counter": [
+  [
+   "nifty counter",
+   null
+  ],
+  [
+   "schwarz counter",
+   null
+  ]
+ ],
+ "Data Bus": [
+  [
+   "data bus",
+   "pattern"
+  ],
+  [
+   "data bus",
+   "architecture"
+  ]
+ ],
+ "Dummy Object": [
+  [
+   "dummy object",
+   "test"
+  ],
+  [
+   "dummy object",
+   "mock"
+  ]
+ ],
+ "Quarantine": [
+  [
+   "quarantine pattern",
+   "cloud"
+  ],
+  [
+   "quarantine",
+   "pattern"
+  ]
+ ],
+ "Deployment Stamps": [
+  [
+   "deployment stamps",
+   "azure"
+  ],
+  [
+   "deployment stamp",
+   "pattern"
+  ]
+ ],
+ "Presentation-abstraction-control": [
+  [
+   "presentation-abstraction-control",
+   null
+  ],
+  [
+   "presentation abstraction control",
+   null
+  ],
+  [
+   "pac",
+   "pattern"
+  ]
+ ],
+ "Gateway Aggregation": [
+  [
+   "gateway aggregation",
+   null
+  ]
+ ],
+ "Barton–Nackman trick": [
+  [
+   "barton-nackman trick",
+   null
+  ],
+  [
+   "barton-nackman",
+   null
+  ],
+  [
+   "barton nackman",
+   "crtp"
+  ]
+ ],
+ "Execute-Around Pointer": [
+  [
+   "execute-around pointer",
+   null
+  ],
+  [
+   "execute around pointer",
+   null
+  ]
+ ],
+ "Transform View": [
+  [
+   "transform view",
+   "xslt"
+  ],
+  [
+   "transform view",
+   "pattern"
+  ]
+ ],
+ "Forwarder-Receiver": [
+  [
+   "forwarder-receiver",
+   null
+  ],
+  [
+   "forwarder receiver",
+   "pattern"
+  ]
+ ],
+ "Twin pattern": [
+  [
+   "twin pattern",
+   "design"
+  ],
+  [
+   "twin class",
+   "pattern"
+  ]
  ]
 }

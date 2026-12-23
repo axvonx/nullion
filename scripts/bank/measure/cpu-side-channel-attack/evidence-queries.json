@@ -688,5 +688,472 @@
    "collidepower",
    null
   ]
+ ],
+ "Load+Reload": [
+  [
+   "load+reload",
+   null
+  ]
+ ],
+ "TagBleed": [
+  [
+   "tagbleed",
+   null
+  ]
+ ],
+ "ARMageddon": [
+  [
+   "armageddon",
+   "cache"
+  ]
+ ],
+ "Spook.js": [
+  [
+   "spook.js",
+   null
+  ]
+ ],
+ "TDXdown": [
+  [
+   "tdxdown",
+   null
+  ]
+ ],
+ "Frontal attack": [
+  [
+   "frontal attack",
+   null
+  ]
+ ],
+ "CopyCat": [
+  [
+   "copycat",
+   "sgx"
+  ]
+ ],
+ "Half&Half": [],
+ "Cache Games": [
+  [
+   "cache games",
+   null
+  ]
+ ],
+ "Reload+Refresh": [
+  [
+   "reload+refresh",
+   null
+  ]
+ ],
+ "Native BHI": [
+  [
+   "native bhi",
+   null
+  ]
+ ],
+ "FLOP": [
+  [
+   "flop",
+   "apple"
+  ]
+ ],
+ "MDSUM (CVE-2019-11091)": [
+  [
+   "mdsum",
+   null
+  ],
+  [
+   "cve-2019-11091",
+   null
+  ]
+ ],
+ "Controlled-channel attack": [
+  [
+   "controlled-channel attack",
+   null
+  ],
+  [
+   "controlled channel attack",
+   null
+  ]
+ ],
+ "CacheZoom": [
+  [
+   "cachezoom",
+   null
+  ]
+ ],
+ "Speculative Store Bypass (CVE-2018-3639)": [
+  [
+   "speculative store bypass",
+   null
+  ],
+  [
+   "cve-2018-3639",
+   null
+  ]
+ ],
+ "Hacky Racers": [
+  [
+   "hacky racers",
+   null
+  ]
+ ],
+ "Lord of the Ring(s)": [
+  [
+   "lord of the ring",
+   null
+  ]
+ ],
+ "SpectreRewind": [
+  [
+   "spectrerewind",
+   null
+  ]
+ ],
+ "I See Dead µops": [
+  [
+   "i see dead µops",
+   null
+  ],
+  [
+   "i see dead uops",
+   null
+  ]
+ ],
+ "Medusa": [
+  [
+   "medusa",
+   "mds"
+  ]
+ ],
+ "Pathfinder": [
+  [
+   "pathfinder",
+   "branch"
+  ]
+ ],
+ "SgxPectre": [
+  [
+   "sgxpectre",
+   null
+  ]
+ ],
+ "Flushgeist": [
+  [
+   "flushgeist",
+   null
+  ]
+ ],
+ "SpectreRSB (CVE-2018-15572)": [
+  [
+   "spectrersb",
+   null
+  ],
+  [
+   "cve-2018-15572",
+   null
+  ]
+ ],
+ "LadderLeak": [
+  [
+   "ladderleak",
+   null
+  ]
+ ],
+ "MemJam": [
+  [
+   "memjam",
+   null
+  ]
+ ],
+ "Leaky Frontends": [
+  [
+   "leaky frontends",
+   null
+  ]
+ ],
+ "Cache Template Attacks": [
+  [
+   "cache template attacks",
+   null
+  ]
+ ],
+ "iLeakage": [
+  [
+   "ileakage",
+   null
+  ]
+ ],
+ "Speculative buffer overflows": [
+  [
+   "speculative buffer overflows",
+   null
+  ],
+  [
+   "speculative buffer overflow",
+   null
+  ]
+ ],
+ "CIPHERLEAKS": [
+  [
+   "cipherleaks",
+   null
+  ]
+ ],
+ "BlindSide": [
+  [
+   "blindside",
+   "speculative"
+  ],
+  [
+   "speculative probing",
+   null
+  ]
+ ],
+ "LazyFP (CVE-2018-3665)": [
+  [
+   "lazyfp",
+   null
+  ],
+  [
+   "cve-2018-3665",
+   null
+  ]
+ ],
+ "Dedup Est Machina": [
+  [
+   "dedup est machina",
+   null
+  ]
+ ],
+ "Bounds Check Bypass Store (CVE-2018-3693)": [
+  [
+   "bounds check bypass store",
+   null
+  ],
+  [
+   "cve-2018-3693",
+   null
+  ]
+ ],
+ "Binoculars": [
+  [
+   "binoculars",
+   "spectre"
+  ]
+ ],
+ "Kocher timing attack": [
+  [
+   "kocher timing attack",
+   null
+  ],
+  [
+   "kocher",
+   "timing"
+  ]
+ ],
+ "Template attack": [
+  [
+   "template attack",
+   "power"
+  ],
+  [
+   "template attacks",
+   "side-channel"
+  ]
+ ],
+ "Jump Over ASLR": [
+  [
+   "jump over aslr",
+   null
+  ]
+ ],
+ "Prime+Scope": [
+  [
+   "prime+scope",
+   null
+  ]
+ ],
+ "TSX Asynchronous Abort (TAA)": [
+  [
+   "tsx asynchronous abort",
+   null
+  ],
+  [
+   "cve-2019-11135",
+   null
+  ],
+  [
+   "taa",
+   "tsx"
+  ]
+ ],
+ "AnC": [
+  [
+   "anc",
+   "aslr"
+  ]
+ ],
+ "Hot Pixels": [
+  [
+   "hot pixels",
+   "dvfs"
+  ]
+ ],
+ "AfterImage": [
+  [
+   "afterimage",
+   "speculative"
+  ]
+ ],
+ "MDS attacks": [
+  [
+   "mds attacks",
+   null
+  ],
+  [
+   "microarchitectural data sampling",
+   null
+  ]
+ ],
+ "CacheBleed": [
+  [
+   "cachebleed",
+   null
+  ]
+ ],
+ "Leaky Way": [
+  [
+   "leaky way",
+   null
+  ]
+ ],
+ "NetCAT": [
+  [
+   "netcat",
+   "ddio"
+  ]
+ ],
+ "SLAM": [
+  [
+   "slam",
+   "linear"
+  ]
+ ],
+ "Software Grand Exposure": [
+  [
+   "software grand exposure",
+   null
+  ]
+ ],
+ "Spectre-LAM": [
+  [
+   "spectre-lam",
+   null
+  ],
+  [
+   "spectre lam",
+   null
+  ]
+ ],
+ "Nemesis": [
+  [
+   "nemesis",
+   "sgx"
+  ]
+ ],
+ "The Spy in the Sandbox": [
+  [
+   "the spy in the sandbox",
+   null
+  ]
+ ],
+ "Collide+Probe": [
+  [
+   "collide+probe",
+   null
+  ]
+ ],
+ "SLAP": [
+  [
+   "slap",
+   "apple"
+  ]
+ ],
+ "DRAMA": [
+  [
+   "drama",
+   "dram"
+  ]
+ ],
+ "TruSpy": [
+  [
+   "truspy",
+   null
+  ]
+ ],
+ "Bernstein's AES cache-timing attack": [
+  [
+   "cache-timing attack on aes",
+   null
+  ],
+  [
+   "bernstein",
+   "cache-timing"
+  ]
+ ],
+ "Branch Shadowing": [
+  [
+   "branch shadowing",
+   null
+  ]
+ ],
+ "ÆPIC Leak": [
+  [
+   "æpic leak",
+   null
+  ],
+  [
+   "aepic leak",
+   null
+  ],
+  [
+   "epic leak",
+   "intel"
+  ]
+ ],
+ "Take A Way": [
+  [
+   "take a way",
+   "cache"
+  ]
+ ],
+ "Correlation power analysis": [
+  [
+   "correlation power analysis",
+   null
+  ],
+  [
+   "cpa",
+   "power"
+  ]
+ ],
+ "KyberSlash": [
+  [
+   "kyberslash",
+   null
+  ]
+ ],
+ "EntryBleed": [
+  [
+   "entrybleed",
+   null
+  ]
+ ],
+ "Xlate": [
+  [
+   "xlate",
+   "cache"
+  ]
  ]
 }

@@ -1340,5 +1340,1217 @@
    "plundervolt",
    "sgx"
   ]
+ ],
+ "General number field sieve": [
+  [
+   "general number field sieve",
+   null
+  ],
+  [
+   "gnfs",
+   null
+  ],
+  [
+   "gnfs",
+   "factoring"
+  ]
+ ],
+ "Persistent fault analysis": [
+  [
+   "persistent fault analysis",
+   null
+  ],
+  [
+   "persistent fault attack",
+   null
+  ],
+  [
+   "pfa",
+   "fault"
+  ]
+ ],
+ "Electromagnetic attack": [
+  [
+   "electromagnetic attack",
+   "side-channel"
+  ],
+  [
+   "em attack",
+   "side-channel"
+  ],
+  [
+   "electromagnetic analysis",
+   "side-channel"
+  ]
+ ],
+ "crib dragging": [
+  [
+   "crib dragging",
+   null
+  ],
+  [
+   "crib-dragging",
+   null
+  ],
+  [
+   "crib drag",
+   "xor"
+  ]
+ ],
+ "BHT algorithm": [
+  [
+   "bht algorithm",
+   null
+  ],
+  [
+   "brassard-høyer-tapp",
+   null
+  ],
+  [
+   "brassard hoyer tapp",
+   null
+  ]
+ ],
+ "SSL stripping": [
+  [
+   "ssl stripping",
+   null
+  ],
+  [
+   "sslstrip",
+   null
+  ],
+  [
+   "ssl strip",
+   "https"
+  ]
+ ],
+ "ROCA": [
+  [
+   "roca",
+   "rsa"
+  ],
+  [
+   "return of the coppersmith attack",
+   null
+  ],
+  [
+   "cve-2017-15361",
+   null
+  ]
+ ],
+ "Distinguishing attack": [
+  [
+   "distinguishing attack",
+   null
+  ],
+  [
+   "distinguishing attacks",
+   null
+  ],
+  [
+   "distinguishing attack",
+   "prf"
+  ]
+ ],
+ "Partitioning oracle attack": [
+  [
+   "partitioning oracle attack",
+   null
+  ],
+  [
+   "partitioning oracle attacks",
+   null
+  ],
+  [
+   "partitioning oracle",
+   "aead"
+  ]
+ ],
+ "Herivel tip": [
+  [
+   "herivel tip",
+   null
+  ],
+  [
+   "herivel tips",
+   null
+  ],
+  [
+   "herivel",
+   "enigma"
+  ]
+ ],
+ "PortSmash": [
+  [
+   "portsmash",
+   null
+  ],
+  [
+   "portsmash",
+   "smt"
+  ],
+  [
+   "portsmash",
+   "side-channel"
+  ]
+ ],
+ "Invisible salamanders": [
+  [
+   "invisible salamanders",
+   null
+  ],
+  [
+   "invisible salamanders",
+   "aead"
+  ],
+  [
+   "invisible salamanders",
+   "commitment"
+  ]
+ ],
+ "Hill climbing cryptanalysis": [
+  [
+   "hill climbing cryptanalysis",
+   null
+  ],
+  [
+   "hill-climbing cryptanalysis",
+   null
+  ],
+  [
+   "hill climbing",
+   "cipher"
+  ]
+ ],
+ "Evict+Reload": [
+  [
+   "evict+reload",
+   null
+  ],
+  [
+   "evict+reload",
+   "cache"
+  ]
+ ],
+ "Castryck-Decru attack": [
+  [
+   "castryck-decru",
+   null
+  ],
+  [
+   "castryck decru attack",
+   null
+  ],
+  [
+   "castryck-decru",
+   "sidh"
+  ]
+ ],
+ "chopchop attack": [
+  [
+   "chopchop attack",
+   null
+  ],
+  [
+   "chopchop",
+   "wep"
+  ],
+  [
+   "korek chopchop",
+   null
+  ]
+ ],
+ "Mantin attack": [
+  [
+   "mantin attack",
+   "rc4"
+  ],
+  [
+   "mantin's attack",
+   "rc4"
+  ]
+ ],
+ "Bicycle attack": [
+  [
+   "bicycle attack",
+   "encrypted"
+  ],
+  [
+   "bicycle attack",
+   "password"
+  ],
+  [
+   "bicycle attack",
+   "length"
+  ]
+ ],
+ "Kelsey-Schneier second-preimage attack": [
+  [
+   "kelsey-schneier second preimage",
+   null
+  ],
+  [
+   "kelsey schneier second-preimage",
+   null
+  ],
+  [
+   "kelsey-schneier",
+   "expandable"
+  ]
+ ],
+ "Rodding": [
+  [
+   "rodding",
+   "enigma"
+  ],
+  [
+   "rodding",
+   "cryptanalysis"
+  ],
+  [
+   "rodding",
+   "lorenz"
+  ]
+ ],
+ "Adaptive chosen-ciphertext attack": [
+  [
+   "cca2",
+   null
+  ],
+  [
+   "adaptive chosen-ciphertext attack",
+   null
+  ],
+  [
+   "adaptive chosen ciphertext attack",
+   null
+  ]
+ ],
+ "Shor's algorithm": [
+  [
+   "shor's algorithm",
+   null
+  ],
+  [
+   "shor algorithm",
+   null
+  ],
+  [
+   "shors algorithm",
+   null
+  ]
+ ],
+ "Statistical ineffective fault attack": [
+  [
+   "statistical ineffective fault attack",
+   null
+  ],
+  [
+   "sifa",
+   "fault"
+  ],
+  [
+   "sifa",
+   "ineffective"
+  ]
+ ],
+ "SLOTH": [
+  [
+   "sloth",
+   "tls"
+  ],
+  [
+   "sloth attack",
+   "md5"
+  ],
+  [
+   "sloth",
+   "transcript"
+  ]
+ ],
+ "Fluhrer-Mantin-Shamir attack": [
+  [
+   "fluhrer mantin shamir",
+   null
+  ],
+  [
+   "fms attack",
+   "rc4"
+  ],
+  [
+   "fluhrer-mantin-shamir",
+   null
+  ]
+ ],
+ "Safe-error attack": [
+  [
+   "safe-error attack",
+   null
+  ],
+  [
+   "safe error attack",
+   null
+  ],
+  [
+   "safe-error attacks",
+   null
+  ]
+ ],
+ "ALPACA": [
+  [
+   "alpaca",
+   "tls"
+  ],
+  [
+   "alpaca attack",
+   "tls"
+  ],
+  [
+   "application layer protocol confusion",
+   null
+  ]
+ ],
+ "Algebraic attack": [
+  [
+   "algebraic attack",
+   null
+  ],
+  [
+   "algebraic attacks",
+   null
+  ],
+  [
+   "algebraic cryptanalysis",
+   null
+  ]
+ ],
+ "Zero-correlation linear cryptanalysis": [
+  [
+   "zero-correlation linear cryptanalysis",
+   null
+  ],
+  [
+   "zero-correlation attack",
+   null
+  ],
+  [
+   "zero correlation cryptanalysis",
+   null
+  ]
+ ],
+ "LadderLeak": [
+  [
+   "ladderleak",
+   null
+  ],
+  [
+   "ladderleak",
+   "ecdsa"
+  ],
+  [
+   "ladderleak",
+   "nonce"
+  ]
+ ],
+ "Long message second preimage attack": [
+  [
+   "long message second preimage",
+   null
+  ],
+  [
+   "long-message second-preimage attack",
+   null
+  ],
+  [
+   "long message second preimage attack",
+   null
+  ]
+ ],
+ "Raccoon attack": [
+  [
+   "raccoon attack",
+   "tls"
+  ],
+  [
+   "raccoon attack",
+   "diffie-hellman"
+  ],
+  [
+   "raccoon",
+   "dh"
+  ]
+ ],
+ "Bernstein's cache-timing attack": [
+  [
+   "bernstein's cache-timing attack",
+   null
+  ],
+  [
+   "bernstein cache timing attack",
+   null
+  ],
+  [
+   "cache-timing attack",
+   "aes"
+  ]
+ ],
+ "KRACK": [
+  [
+   "krack",
+   "wpa2"
+  ],
+  [
+   "key reinstallation attack",
+   null
+  ],
+  [
+   "key reinstallation attacks",
+   null
+  ]
+ ],
+ "Paul-Preneel attack": [
+  [
+   "paul-preneel",
+   "rc4"
+  ],
+  [
+   "paul preneel attack",
+   null
+  ],
+  [
+   "paul-preneel attack",
+   null
+  ]
+ ],
+ "HEIST": [
+  [
+   "heist",
+   "breach"
+  ],
+  [
+   "heist attack",
+   "tcp"
+  ],
+  [
+   "http encrypted information can be stolen through tcp-windows",
+   null
+  ]
+ ],
+ "Grill method": [
+  [
+   "grill method",
+   "enigma"
+  ],
+  [
+   "grill method",
+   "rejewski"
+  ],
+  [
+   "rejewski grill",
+   null
+  ]
+ ],
+ "Minerva": [
+  [
+   "minerva",
+   "ecdsa"
+  ],
+  [
+   "minerva attack",
+   "nonce"
+  ],
+  [
+   "minerva",
+   "timing"
+  ]
+ ],
+ "MOV attack": [
+  [
+   "mov attack",
+   "elliptic"
+  ],
+  [
+   "menezes-okamoto-vanstone",
+   null
+  ],
+  [
+   "mov reduction",
+   "elliptic"
+  ]
+ ],
+ "glitch attack": [
+  [
+   "glitch attack",
+   "fault"
+  ],
+  [
+   "glitching attack",
+   "fault"
+  ],
+  [
+   "voltage glitch",
+   "fault"
+  ]
+ ],
+ "Grover's algorithm": [
+  [
+   "grover's algorithm",
+   "quantum"
+  ],
+  [
+   "grover algorithm",
+   "quantum"
+  ],
+  [
+   "grover search",
+   "quantum"
+  ]
+ ],
+ "EFAIL": [
+  [
+   "efail",
+   null
+  ],
+  [
+   "efail",
+   "pgp"
+  ]
+ ],
+ "KNOB attack": [
+  [
+   "knob attack",
+   "bluetooth"
+  ],
+  [
+   "key negotiation of bluetooth",
+   null
+  ],
+  [
+   "knob",
+   "bluetooth"
+  ]
+ ],
+ "BLUFFS": [
+  [
+   "bluffs",
+   "bluetooth"
+  ],
+  [
+   "bluffs attack",
+   null
+  ],
+  [
+   "bluffs",
+   "session"
+  ]
+ ],
+ "Multicollision attack": [
+  [
+   "multicollision attack",
+   null
+  ],
+  [
+   "multicollision attacks",
+   null
+  ],
+  [
+   "multicollisions",
+   "hash"
+  ]
+ ],
+ "Cache timing attack": [
+  [
+   "cache timing attack",
+   null
+  ],
+  [
+   "cache-timing attack",
+   null
+  ],
+  [
+   "cache timing attacks",
+   null
+  ]
+ ],
+ "Primal attack": [
+  [
+   "primal attack",
+   "lattice"
+  ],
+  [
+   "primal attack",
+   "lwe"
+  ],
+  [
+   "primal attack",
+   "bkz"
+  ]
+ ],
+ "correlation power analysis": [
+  [
+   "correlation power analysis",
+   null
+  ],
+  [
+   "cpa",
+   "side-channel"
+  ],
+  [
+   "correlation power analysis attack",
+   null
+  ]
+ ],
+ "TIME": [
+  [
+   "time attack",
+   "compression"
+  ],
+  [
+   "timing info leak",
+   "compression"
+  ]
+ ],
+ "Nonce reuse attack": [
+  [
+   "nonce reuse attack",
+   null
+  ],
+  [
+   "nonce reuse",
+   "gcm"
+  ],
+  [
+   "nonce reuse",
+   "attack"
+  ]
+ ],
+ "Lattice attack": [
+  [
+   "lattice attack",
+   null
+  ],
+  [
+   "lattice attacks",
+   null
+  ],
+  [
+   "lattice attack",
+   "rsa"
+  ]
+ ],
+ "generalized birthday attack": [
+  [
+   "generalized birthday attack",
+   null
+  ],
+  [
+   "generalised birthday attack",
+   null
+  ],
+  [
+   "wagner's algorithm",
+   "birthday"
+  ]
+ ],
+ "TPM-Fail": [
+  [
+   "tpm-fail",
+   null
+  ],
+  [
+   "tpm fail",
+   "ecdsa"
+  ],
+  [
+   "tpm-fail",
+   "timing"
+  ]
+ ],
+ "Herding attack": [
+  [
+   "herding attack",
+   null
+  ],
+  [
+   "herding attack",
+   "hash"
+  ],
+  [
+   "nostradamus attack",
+   "hash"
+  ]
+ ],
+ "Guess-and-determine attack": [
+  [
+   "guess-and-determine attack",
+   null
+  ],
+  [
+   "guess and determine attack",
+   null
+  ],
+  [
+   "guess-and-determine",
+   null
+  ]
+ ],
+ "Coppersmith's method": [
+  [
+   "coppersmith's method",
+   null
+  ],
+  [
+   "coppersmith method",
+   null
+  ],
+  [
+   "coppersmith attack",
+   "rsa"
+  ]
+ ],
+ "Template attack": [
+  [
+   "template attack",
+   "side-channel"
+  ],
+  [
+   "template attacks",
+   "side-channel"
+  ],
+  [
+   "template attack",
+   "power"
+  ]
+ ],
+ "GoFetch": [
+  [
+   "gofetch",
+   null
+  ],
+  [
+   "gofetch",
+   "apple"
+  ],
+  [
+   "gofetch",
+   "prefetcher"
+  ]
+ ],
+ "clock method": [
+  [
+   "clock method",
+   "enigma"
+  ],
+  [
+   "clock method",
+   "bombe"
+  ],
+  [
+   "clock method",
+   "turing"
+  ]
+ ],
+ "BIAS": [
+  [
+   "bias",
+   "bluetooth"
+  ],
+  [
+   "bias attack",
+   "bluetooth"
+  ],
+  [
+   "bluetooth impersonation attacks",
+   null
+  ]
+ ],
+ "forbidden attack": [
+  [
+   "forbidden attack",
+   "gcm"
+  ],
+  [
+   "forbidden attack",
+   "nonce"
+  ],
+  [
+   "forbidden attack",
+   "aes-gcm"
+  ]
+ ],
+ "expandable message attack": [
+  [
+   "expandable message attack",
+   null
+  ],
+  [
+   "expandable message",
+   "second-preimage"
+  ],
+  [
+   "expandable messages",
+   "hash"
+  ]
+ ],
+ "dual attack": [
+  [
+   "dual attack",
+   "lwe"
+  ],
+  [
+   "dual attack",
+   "lattice"
+  ],
+  [
+   "dual attacks",
+   "lattice"
+  ]
+ ],
+ "AlFardan RC4 attack": [
+  [
+   "alfardan rc4",
+   null
+  ],
+  [
+   "rc4",
+   "alfardan"
+  ],
+  [
+   "alfardan",
+   "biases"
+  ]
+ ],
+ "Beullens' attack": [
+  [
+   "beullens attack",
+   "rainbow"
+  ],
+  [
+   "beullens' attack",
+   null
+  ],
+  [
+   "beullens",
+   "rainbow"
+  ]
+ ],
+ "Pollard's p-1 algorithm": [
+  [
+   "pollard's p-1",
+   null
+  ],
+  [
+   "pollard p-1",
+   null
+  ],
+  [
+   "pollard's p-1 algorithm",
+   null
+  ]
+ ],
+ "Reflection attack": [
+  [
+   "reflection attack",
+   null
+  ],
+  [
+   "reflection attacks",
+   "authentication"
+  ],
+  [
+   "reflection attack",
+   "protocol"
+  ]
+ ],
+ "Ineffective fault attack": [
+  [
+   "ineffective fault attack",
+   null
+  ],
+  [
+   "ineffective fault attacks",
+   null
+  ],
+  [
+   "ifa",
+   "fault"
+  ]
+ ],
+ "Friedman test": [
+  [
+   "friedman test",
+   "cipher"
+  ],
+  [
+   "friedman test",
+   "vigenere"
+  ],
+  [
+   "friedman",
+   "kasiski"
+  ]
+ ],
+ "Zombie POODLE": [
+  [
+   "zombie poodle",
+   null
+  ],
+  [
+   "zombie poodle",
+   "tls"
+  ],
+  [
+   "zombie poodle",
+   "padding"
+  ]
+ ],
+ "KyberSlash": [
+  [
+   "kyberslash",
+   null
+  ],
+  [
+   "kyberslash",
+   "timing"
+  ],
+  [
+   "kyberslash",
+   "kyber"
+  ]
+ ],
+ "Cross-protocol attack": [
+  [
+   "cross-protocol attack",
+   "tls"
+  ],
+  [
+   "cross protocol attack",
+   "tls"
+  ],
+  [
+   "cross-protocol attacks",
+   "tls"
+  ]
+ ],
+ "fast correlation attack": [
+  [
+   "fast correlation attack",
+   null
+  ],
+  [
+   "fast correlation attacks",
+   null
+  ],
+  [
+   "fast correlation attack",
+   "lfsr"
+  ]
+ ],
+ "Zygalski sheets": [
+  [
+   "zygalski sheets",
+   null
+  ],
+  [
+   "zygalski",
+   "enigma"
+  ],
+  [
+   "perforated sheets",
+   "enigma"
+  ]
+ ],
+ "fault sensitivity analysis": [
+  [
+   "fault sensitivity analysis",
+   null
+  ],
+  [
+   "fault sensitivity attack",
+   null
+  ],
+  [
+   "fsa",
+   "fault"
+  ]
+ ],
+ "Information set decoding": [
+  [
+   "information set decoding",
+   null
+  ],
+  [
+   "information-set decoding",
+   null
+  ],
+  [
+   "isd",
+   "code-based"
+  ]
+ ],
+ "Known-key attack": [
+  [
+   "known-key attack",
+   null
+  ],
+  [
+   "known-key distinguisher",
+   null
+  ],
+  [
+   "known key attack",
+   "cipher"
+  ]
+ ],
+ "Pohlig–Hellman algorithm": [
+  [
+   "pohlig-hellman",
+   null
+  ],
+  [
+   "pohlig hellman",
+   null
+  ],
+  [
+   "pohlig-hellman algorithm",
+   null
+  ]
+ ],
+ "Frey-Rück attack": [
+  [
+   "frey-rück attack",
+   null
+  ],
+  [
+   "frey-ruck attack",
+   null
+  ],
+  [
+   "frey rück",
+   "pairing"
+  ]
+ ],
+ "Traffic analysis": [
+  [
+   "traffic analysis",
+   "encrypted"
+  ],
+  [
+   "traffic analysis attack",
+   "encryption"
+  ],
+  [
+   "traffic analysis attacks",
+   "encryption"
+  ]
+ ],
+ "Identical-prefix collision attack": [
+  [
+   "identical-prefix collision",
+   null
+  ],
+  [
+   "identical prefix collision",
+   null
+  ],
+  [
+   "identical-prefix collision attack",
+   null
+  ]
+ ],
+ "Smart's attack": [
+  [
+   "smart's attack",
+   "elliptic"
+  ],
+  [
+   "sssa attack",
+   "elliptic"
+  ],
+  [
+   "smart attack",
+   "anomalous"
+  ]
+ ],
+ "PTW attack": [
+  [
+   "ptw attack",
+   "wep"
+  ],
+  [
+   "pyshkin-tews-weinmann",
+   null
+  ],
+  [
+   "ptw",
+   "aircrack"
+  ]
+ ],
+ "Joux's multicollision attack": [
+  [
+   "joux multicollision",
+   null
+  ],
+  [
+   "joux's multicollision",
+   null
+  ],
+  [
+   "joux multicollision attack",
+   null
+  ]
+ ],
+ "Power analysis attack": [
+  [
+   "power analysis attack",
+   null
+  ],
+  [
+   "power analysis attacks",
+   null
+  ],
+  [
+   "power analysis",
+   "side-channel"
+  ]
+ ],
+ "Flush+Flush": [
+  [
+   "flush+flush",
+   null
+  ],
+  [
+   "flush+flush",
+   "cache"
+  ]
+ ],
+ "replay attack": [
+  [
+   "replay attack",
+   null
+  ],
+  [
+   "replay attacks",
+   null
+  ],
+  [
+   "replay attack",
+   "nonce"
+  ]
+ ],
+ "TLBleed": [
+  [
+   "tlbleed",
+   null
+  ],
+  [
+   "tlbleed",
+   "side-channel"
+  ],
+  [
+   "tlbleed",
+   "tlb"
+  ]
  ]
 }

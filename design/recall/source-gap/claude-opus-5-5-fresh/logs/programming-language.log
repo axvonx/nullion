@@ -1,0 +1,4 @@
+--- opus call, 1s, exit 1, prompt 9894 chars, stdout 82 chars
+You've hit your 5-hour limit · resets 1am (America/Chicago) · out of usage credits
+stderr: CLI error {"subtype": "success", "api_error_status": 429, "terminal_reason": "api_error", "result": "You've hit your 5-hour limit · resets 1am (America/Chicago) · out of usage credits"}; usage: 0 in, 0 out
+!!! attempt 1 failed: opus exited 1: CLI error {"subtype": "success", "api_error_status": 429, "terminal_reason": "api_error", "result": "You've hit your 5-hour limit · resets 1am (America/Chicago) · out of usage credits"}; usage: 0 in, 0 out

@@ -610,5 +610,701 @@
    "additive quantisation",
    null
   ]
+ ],
+ "WoW": [
+  [
+   "approximate nearest neighbor search with window filters",
+   null
+  ],
+  [
+   "wow",
+   "window"
+  ]
+ ],
+ "Intel SVS": [
+  [
+   "intel svs",
+   null
+  ],
+  [
+   "scalable vector search",
+   null
+  ]
+ ],
+ "N2": [
+  [
+   "toros n2",
+   null
+  ],
+  [
+   "n2 hnsw",
+   null
+  ],
+  [
+   "n2 ann",
+   null
+  ]
+ ],
+ "nanopq": [
+  [
+   "nanopq",
+   null
+  ]
+ ],
+ "Hora": [
+  [
+   "hora",
+   "neighbor"
+  ]
+ ],
+ "GANNS": [
+  [
+   "ganns",
+   null
+  ]
+ ],
+ "PilotANN": [
+  [
+   "pilotann",
+   null
+  ]
+ ],
+ "SRS": [
+  [
+   "srs",
+   "nearest"
+  ]
+ ],
+ "LM-DiskANN": [
+  [
+   "lm-diskann",
+   null
+  ]
+ ],
+ "DPG": [
+  [
+   "diversified proximity graph",
+   null
+  ],
+  [
+   "dpg",
+   "graph"
+  ]
+ ],
+ "HM-ANN": [
+  [
+   "hm-ann",
+   null
+  ]
+ ],
+ "IVFADC": [
+  [
+   "ivfadc",
+   null
+  ],
+  [
+   "ivf-adc",
+   null
+  ]
+ ],
+ "C2LSH": [
+  [
+   "c2lsh",
+   null
+  ]
+ ],
+ "HQANN": [
+  [
+   "hqann",
+   null
+  ]
+ ],
+ "Entropy-based LSH": [
+  [
+   "entropy-based lsh",
+   null
+  ],
+  [
+   "entropy based lsh",
+   null
+  ]
+ ],
+ "SW-graph": [
+  [
+   "sw-graph",
+   null
+  ],
+  [
+   "swgraph",
+   null
+  ]
+ ],
+ "VSAG": [
+  [
+   "vsag",
+   null
+  ]
+ ],
+ "iRangeGraph": [
+  [
+   "irangegraph",
+   null
+  ]
+ ],
+ "BBAnn": [
+  [
+   "bbann",
+   null
+  ]
+ ],
+ "SymphonyQG": [
+  [
+   "symphonyqg",
+   null
+  ]
+ ],
+ "ip-NSW": [
+  [
+   "ip-nsw",
+   null
+  ],
+  [
+   "inner product navigable small world",
+   null
+  ]
+ ],
+ "FilteredVamana": [
+  [
+   "filteredvamana",
+   null
+  ],
+  [
+   "filtered vamana",
+   null
+  ]
+ ],
+ "PM-LSH": [
+  [
+   "pm-lsh",
+   null
+  ]
+ ],
+ "CAPS": [
+  [
+   "caps",
+   "ann"
+  ]
+ ],
+ "ACORN": [
+  [
+   "acorn",
+   "hnsw"
+  ]
+ ],
+ "LazyLSH": [
+  [
+   "lazylsh",
+   null
+  ]
+ ],
+ "Vald": [
+  [
+   "vald",
+   "vector"
+  ]
+ ],
+ "GNAT": [
+  [
+   "gnat",
+   "metric"
+  ],
+  [
+   "geometric near-neighbor access tree",
+   null
+  ]
+ ],
+ "PANNG": [
+  [
+   "panng",
+   null
+  ]
+ ],
+ "FAISS IVF": [
+  [
+   "faiss ivf",
+   null
+  ],
+  [
+   "ivf",
+   "faiss"
+  ]
+ ],
+ "LOPQ": [
+  [
+   "lopq",
+   null
+  ],
+  [
+   "locally optimized product quantization",
+   null
+  ]
+ ],
+ "Cartesian k-means": [
+  [
+   "cartesian k-means",
+   null
+  ],
+  [
+   "ck-means",
+   null
+  ]
+ ],
+ "DB-LSH": [
+  [
+   "db-lsh",
+   null
+  ],
+  [
+   "dblsh",
+   null
+  ]
+ ],
+ "SK-LSH": [
+  [
+   "sk-lsh",
+   null
+  ]
+ ],
+ "Elastiknn L2LSH": [
+  [
+   "l2lsh",
+   "elastiknn"
+  ]
+ ],
+ "Residual Quantization": [
+  [
+   "residual quantization",
+   null
+  ],
+  [
+   "residual quantizer",
+   null
+  ]
+ ],
+ "pgvectorscale": [
+  [
+   "pgvectorscale",
+   null
+  ]
+ ],
+ "LeanVec": [
+  [
+   "leanvec",
+   null
+  ]
+ ],
+ "NGT-qg": [
+  [
+   "ngt-qg",
+   null
+  ],
+  [
+   "ngt qg",
+   null
+  ]
+ ],
+ "LEANN": [
+  [
+   "leann",
+   null
+  ]
+ ],
+ "datasketch": [
+  [
+   "datasketch",
+   null
+  ]
+ ],
+ "HCNNG": [
+  [
+   "hcnng",
+   null
+  ],
+  [
+   "hierarchical clustering-based nearest neighbor graph",
+   null
+  ]
+ ],
+ "Best-Bin-First": [
+  [
+   "best-bin-first",
+   null
+  ],
+  [
+   "best bin first",
+   null
+  ],
+  [
+   "bbf",
+   "kd"
+  ]
+ ],
+ "SeRF": [
+  [
+   "serf",
+   "range"
+  ]
+ ],
+ "AiSAQ": [
+  [
+   "aisaq",
+   null
+  ]
+ ],
+ "QALSH": [
+  [
+   "qalsh",
+   null
+  ],
+  [
+   "query-aware lsh",
+   null
+  ]
+ ],
+ "Filtered-DiskANN": [
+  [
+   "filtered-diskann",
+   null
+  ],
+  [
+   "filtered diskann",
+   null
+  ]
+ ],
+ "Spherical Hashing": [
+  [
+   "spherical hashing",
+   null
+  ]
+ ],
+ "NGT-ONNG": [
+  [
+   "ngt-onng",
+   null
+  ],
+  [
+   "onng",
+   null
+  ],
+  [
+   "ngt onng",
+   null
+  ]
+ ],
+ "CXL-ANNS": [
+  [
+   "cxl-anns",
+   null
+  ]
+ ],
+ "NHQ": [
+  [
+   "nhq",
+   "graph"
+  ]
+ ],
+ "RPForest": [
+  [
+   "rpforest",
+   null
+  ],
+  [
+   "random projection forest",
+   null
+  ]
+ ],
+ "K-means Hashing": [
+  [
+   "k-means hashing",
+   null
+  ],
+  [
+   "kmh",
+   "hashing"
+  ]
+ ],
+ "Multiscale Quantization": [
+  [
+   "multiscale quantization",
+   null
+  ]
+ ],
+ "VQLite": [
+  [
+   "vqlite",
+   null
+  ]
+ ],
+ "Scalar Quantizer": [
+  [
+   "scalar quantization",
+   "vectors"
+  ],
+  [
+   "scalar quantizer",
+   "faiss"
+  ]
+ ],
+ "MRPT": [
+  [
+   "mrpt",
+   null
+  ],
+  [
+   "multiple random projection trees",
+   null
+  ]
+ ],
+ "NGT-PANNG": [
+  [
+   "ngt-panng",
+   null
+  ],
+  [
+   "panng",
+   null
+  ]
+ ],
+ "LSB-tree": [
+  [
+   "lsb-tree",
+   null
+  ],
+  [
+   "lsb tree",
+   null
+  ]
+ ],
+ "PipeANN": [
+  [
+   "pipeann",
+   null
+  ]
+ ],
+ "PANNS": [
+  [
+   "panns",
+   "nearest"
+  ]
+ ],
+ "Stitched-Vamana": [
+  [
+   "stitched-vamana",
+   null
+  ],
+  [
+   "stitched vamana",
+   null
+  ]
+ ],
+ "Dolphinn": [
+  [
+   "dolphinn",
+   null
+  ],
+  [
+   "dolphinnpy",
+   null
+  ]
+ ],
+ "NearPy": [
+  [
+   "nearpy",
+   null
+  ]
+ ],
+ "BANG": [
+  [
+   "bang",
+   "ann"
+  ]
+ ],
+ "NAPP": [
+  [
+   "napp",
+   "index"
+  ],
+  [
+   "neighborhood approximation index",
+   null
+  ]
+ ],
+ "EMVB": [
+  [
+   "emvb",
+   null
+  ]
+ ],
+ "arroy": [
+  [
+   "arroy",
+   "vector"
+  ]
+ ],
+ "MinHash": [
+  [
+   "minhash",
+   null
+  ],
+  [
+   "minwise hashing",
+   null
+  ],
+  [
+   "min-wise hashing",
+   null
+  ]
+ ],
+ "cuVS": [
+  [
+   "cuvs",
+   null
+  ],
+  [
+   "rapids cuvs",
+   null
+  ]
+ ],
+ "Knowhere": [
+  [
+   "knowhere",
+   "milvus"
+  ]
+ ],
+ "JVector": [
+  [
+   "jvector",
+   null
+  ]
+ ],
+ "Glass": [
+  [
+   "glass",
+   "hnsw"
+  ]
+ ],
+ "SPFresh": [
+  [
+   "spfresh",
+   null
+  ]
+ ],
+ "PyNNDescent": [
+  [
+   "pynndescent",
+   null
+  ]
+ ],
+ "τ-MNG": [
+  [
+   "tau-mng",
+   null
+  ],
+  [
+   "τ-mng",
+   null
+  ]
+ ],
+ "Elastiknn": [
+  [
+   "elastiknn",
+   null
+  ]
+ ],
+ "MI-File": [
+  [
+   "mi-file",
+   null
+  ],
+  [
+   "metric inverted file",
+   null
+  ]
+ ],
+ "IVF-SQ": [
+  [
+   "ivf-sq",
+   null
+  ],
+  [
+   "ivfsq",
+   null
+  ]
+ ],
+ "Voyager": [
+  [
+   "voyager",
+   "spotify"
+  ],
+  [
+   "voyager",
+   "nearest"
+  ]
+ ],
+ "ELPIS": [
+  [
+   "elpis",
+   "graph"
+  ]
+ ],
+ "Voy": [
+  [
+   "voy",
+   "wasm"
+  ]
+ ],
+ "SOAR": [
+  [
+   "soar",
+   "scann"
+  ]
+ ],
+ "R2LSH": [
+  [
+   "r2lsh",
+   null
+  ]
+ ],
+ "Anchor Graph Hashing": [
+  [
+   "anchor graph hashing",
+   null
+  ],
+  [
+   "agh",
+   "hashing"
+  ]
+ ],
+ "Projective Clustering Product Quantization": [
+  [
+   "projective clustering product quantization",
+   null
+  ],
+  [
+   "pcpq",
+   null
+  ]
+ ],
+ "PP-Index": [
+  [
+   "pp-index",
+   null
+  ]
+ ],
+ "Semantic Hashing": [
+  [
+   "semantic hashing",
+   null
+  ]
  ]
 }

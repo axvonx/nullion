@@ -1,0 +1,24 @@
+--- opus call, 39s, exit 0, prompt 9013 chars, stdout 8433 chars
+loc", "aliases": ["scatter alloc"]},
+{"name": "Halloc", "aliases": ["halloc GPU allocator"]},
+{"name": "XMalloc", "aliases": ["xmalloc GPU allocator"]},
+{"name": "Ouroboros", "aliases": ["ouroboros allocator"]},
+{"name": "mallocMC", "aliases": ["malloc MC"]},
+{"name": "RAPIDS Memory Manager", "aliases": ["RMM"]}],
+"sources": [
+{"kind": "github", "ref": "GPUPeople/GPUMemManSurvey", "path": "README.md", "why": "survey of GPU memory managers"},
+{"kind": "github", "ref": "GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator", "path": "README.md", "why": "VMA and its D3D12 sibling"}]},
+{"kind": "Rust and WebAssembly allocator crates", "why": "The harvested trees are C and C++ projects, so allocators published as Rust crates are not listed.", "answers": [
+{"name": "wee_alloc", "aliases": ["wee alloc"]},
+{"name": "Talc", "aliases": ["talc allocator"]},
+{"name": "linked_list_allocator", "aliases": ["linked list allocator"]},
+{"name": "buddy_system_allocator", "aliases": ["buddy system allocator crate"]},
+{"name": "bumpalo", "aliases": ["bumpalo arena"]},
+{"name": "lol_alloc", "aliases": ["lol alloc"]},
+{"name": "rlsf", "aliases": ["rlsf allocator"]},
+{"name": "embedded-alloc", "aliases": ["alloc-cortex-m"]}],
+"sources": [
+{"kind": "url", "ref": "https://crates.io/api/v1/crates?q=allocator&per_page=100", "path": "", "why": "registry search listing allocator crates"},
+{"kind": "github", "ref": "SFBdragon/talc", "path": "README.md", "why": "benchmarks Talc against other Rust allocators"}]}
+]}
+stderr: usage: 6779 in, 5329 out

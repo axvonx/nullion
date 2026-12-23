@@ -1,0 +1,19 @@
+--- opus call, 35s, exit 0, prompt 9375 chars, stdout 8666 chars
+hing multiplication"]}],
+"sources": [
+{"kind": "url", "ref": "https://eprint.iacr.org/search?q=operand+caching+multiplication", "path": "", "why": "papers comparing these methods"},
+{"kind": "github", "ref": "libtom/libtommath", "path": "", "why": "implements Comba and baseline multipliers"}]},
+{"kind": "Constant, table-based and partial-product methods", "why": "These specialised methods come from DSP, FPGA and compiler work, so a general multiplication category has little reason to list them.", "answers": [
+{"name": "shift-and-add multiplication", "aliases": ["shift and add", "add-and-shift multiplication"]},
+{"name": "canonical signed digit multiplication", "aliases": ["CSD multiplication", "canonical signed digit recoding"]},
+{"name": "distributed arithmetic", "aliases": ["DA multiplication"]},
+{"name": "multiple constant multiplication", "aliases": ["MCM"]},
+{"name": "lookup table multiplication", "aliases": ["table lookup multiplication", "LUT multiplication"]},
+{"name": "truncated multiplication", "aliases": ["truncated multiplier"]},
+{"name": "Mulders' short product", "aliases": ["short product", "Mulders' algorithm"]},
+{"name": "middle product", "aliases": ["middle product algorithm"]}],
+"sources": [
+{"kind": "wiki", "ref": "Category:Computer arithmetic", "path": "", "why": "signed-digit and arithmetic techniques"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Canonical_signed_digit", "path": "", "why": "describes recoding used in constant multipliers"}]}
+]}
+stderr: usage: 6870 in, 4921 out

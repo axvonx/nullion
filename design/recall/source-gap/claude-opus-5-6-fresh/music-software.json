@@ -1,0 +1,661 @@
+{
+ "cid": "music-software",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Commercial software synths and samplers sold as plugins",
+   "why": "nixpkgs packages mostly Linux or free software and Wikipedia only categorises the few synths with their own article, so modern proprietary instruments are missing.",
+   "answers": [
+    {
+     "name": "Serum",
+     "aliases": [
+      "Xfer Serum",
+      "Serum 2"
+     ]
+    },
+    {
+     "name": "Sylenth1",
+     "aliases": [
+      "Sylenth",
+      "LennarDigital Sylenth1"
+     ]
+    },
+    {
+     "name": "Omnisphere",
+     "aliases": [
+      "Spectrasonics Omnisphere",
+      "Omnisphere 2"
+     ]
+    },
+    {
+     "name": "Phase Plant",
+     "aliases": [
+      "Kilohearts Phase Plant"
+     ]
+    },
+    {
+     "name": "Diva",
+     "aliases": [
+      "u-he Diva"
+     ]
+    },
+    {
+     "name": "Pigments",
+     "aliases": [
+      "Arturia Pigments"
+     ]
+    },
+    {
+     "name": "Spire",
+     "aliases": [
+      "Reveal Sound Spire"
+     ]
+    },
+    {
+     "name": "Keyscape",
+     "aliases": [
+      "Spectrasonics Keyscape"
+     ]
+    },
+    {
+     "name": "Avenger",
+     "aliases": [
+      "Vengeance Producer Suite Avenger",
+      "VPS Avenger"
+     ]
+    },
+    {
+     "name": "Pianoteq",
+     "aliases": [
+      "Modartt Pianoteq"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Software_synthesizer",
+     "path": "",
+     "why": "names notable soft synths"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.kvraudio.com/plugins/instruments",
+     "path": "",
+     "why": "instrument plugin database"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.pluginboutique.com/categories/1-Instruments",
+     "path": "",
+     "why": "commercial instrument store listing"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile and tablet music apps",
+   "why": "The package listings cover desktop systems and few iOS or Android music apps have Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Korg Gadget",
+     "aliases": [
+      "Gadget"
+     ]
+    },
+    {
+     "name": "Koala Sampler",
+     "aliases": [
+      "Koala"
+     ]
+    },
+    {
+     "name": "AUM",
+     "aliases": [
+      "AUM Audio Mixer",
+      "Kymatica AUM"
+     ]
+    },
+    {
+     "name": "Cubasis",
+     "aliases": [
+      "Steinberg Cubasis"
+     ]
+    },
+    {
+     "name": "BeatMaker 3",
+     "aliases": [
+      "BeatMaker",
+      "Intua BeatMaker"
+     ]
+    },
+    {
+     "name": "Caustic",
+     "aliases": [
+      "Caustic 3"
+     ]
+    },
+    {
+     "name": "NanoStudio",
+     "aliases": [
+      "NanoStudio 2"
+     ]
+    },
+    {
+     "name": "Drambo",
+     "aliases": [
+      "BeepStreet Drambo"
+     ]
+    },
+    {
+     "name": "Figure",
+     "aliases": [
+      "Propellerhead Figure",
+      "Reason Figure"
+     ]
+    },
+    {
+     "name": "Loopy Pro",
+     "aliases": [
+      "Loopy",
+      "Loopy HD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IOS software",
+     "path": "",
+     "why": "iOS apps, including music ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_digital_audio_workstations",
+     "path": "",
+     "why": "DAW table with mobile platforms"
+    }
+   ]
+  },
+  {
+   "kind": "Browser-based music makers",
+   "why": "Web apps are not installed from packages, and the Wikipedia categories used are organised by software type and hold few of them.",
+   "answers": [
+    {
+     "name": "BeepBox",
+     "aliases": [
+      "Beep Box"
+     ]
+    },
+    {
+     "name": "JummBox",
+     "aliases": [
+      "Jumm Box"
+     ]
+    },
+    {
+     "name": "Chrome Music Lab",
+     "aliases": [
+      "Song Maker",
+      "Chrome Song Maker"
+     ]
+    },
+    {
+     "name": "Soundtrap",
+     "aliases": [
+      "Spotify Soundtrap"
+     ]
+    },
+    {
+     "name": "Audiotool",
+     "aliases": [
+      "Audiotool Studio"
+     ]
+    },
+    {
+     "name": "Online Sequencer",
+     "aliases": [
+      "onlinesequencer.net"
+     ]
+    },
+    {
+     "name": "Incredibox",
+     "aliases": []
+    },
+    {
+     "name": "Flat",
+     "aliases": [
+      "Flat.io"
+     ]
+    },
+    {
+     "name": "Soundation",
+     "aliases": [
+      "Soundation Studio"
+     ]
+    },
+    {
+     "name": "openDAW",
+     "aliases": [
+      "open DAW"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "notthetup/awesome-webaudio",
+     "path": "README.md",
+     "why": "lists Web Audio apps and tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_digital_audio_workstations",
+     "path": "",
+     "why": "includes online DAWs"
+    }
+   ]
+  },
+  {
+   "kind": "Live-coding environments and newer music languages",
+   "why": "These are community projects spread through npm, GitHub or language package managers, and most lack a Wikipedia article.",
+   "answers": [
+    {
+     "name": "Strudel",
+     "aliases": [
+      "Strudel REPL"
+     ]
+    },
+    {
+     "name": "FoxDot",
+     "aliases": [
+      "Fox Dot"
+     ]
+    },
+    {
+     "name": "Gibber",
+     "aliases": []
+    },
+    {
+     "name": "Orca",
+     "aliases": [
+      "ORCΛ",
+      "Hundred Rabbits Orca"
+     ]
+    },
+    {
+     "name": "Extempore",
+     "aliases": []
+    },
+    {
+     "name": "Glicol",
+     "aliases": []
+    },
+    {
+     "name": "Overtone",
+     "aliases": []
+    },
+    {
+     "name": "ixi lang",
+     "aliases": [
+      "ixilang"
+     ]
+    },
+    {
+     "name": "Sardine",
+     "aliases": []
+    },
+    {
+     "name": "Mercury",
+     "aliases": [
+      "Mercury Playground"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "toplap/awesome-livecoding",
+     "path": "README.md",
+     "why": "curated list of live-coding tools"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Live coding",
+     "path": "",
+     "why": "live-coding articles"
+    }
+   ]
+  },
+  {
+   "kind": "8-bit and 16-bit home computer music programs",
+   "why": "Modern package sets exclude discontinued Commodore 64, Atari ST, Amiga and early Mac titles, and few have articles in the chosen categories.",
+   "answers": [
+    {
+     "name": "Music Construction Set",
+     "aliases": [
+      "Will Harvey's Music Construction Set"
+     ]
+    },
+    {
+     "name": "Deluxe Music Construction Set",
+     "aliases": [
+      "Deluxe Music",
+      "DMCS"
+     ]
+    },
+    {
+     "name": "Bars and Pipes",
+     "aliases": [
+      "Bars & Pipes",
+      "Bars & Pipes Professional"
+     ]
+    },
+    {
+     "name": "Dr. T's KCS",
+     "aliases": [
+      "Keyboard Controlled Sequencer",
+      "KCS"
+     ]
+    },
+    {
+     "name": "Steinberg Pro-24",
+     "aliases": [
+      "Pro-24",
+      "Pro 24"
+     ]
+    },
+    {
+     "name": "Notator",
+     "aliases": [
+      "C-Lab Notator"
+     ]
+    },
+    {
+     "name": "Creator",
+     "aliases": [
+      "C-Lab Creator"
+     ]
+    },
+    {
+     "name": "MusicWorks",
+     "aliases": [
+      "Hayden MusicWorks"
+     ]
+    },
+    {
+     "name": "Aegis Sonix",
+     "aliases": [
+      "Sonix"
+     ]
+    },
+    {
+     "name": "Music Studio",
+     "aliases": [
+      "The Music Studio",
+      "Activision Music Studio"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Amiga software",
+     "path": "",
+     "why": "Amiga titles, including music"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Atari ST software",
+     "path": "",
+     "why": "Atari ST MIDI and music titles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Amiga_music_software",
+     "path": "",
+     "why": "surveys Amiga music programs"
+    }
+   ]
+  },
+  {
+   "kind": "Chiptune trackers and console homebrew music tools",
+   "why": "They target one sound chip or handheld and are shared through scene sites and GitHub, not through nixpkgs or Wikipedia.",
+   "answers": [
+    {
+     "name": "Little Sound Dj",
+     "aliases": [
+      "LSDj",
+      "LSDJ"
+     ]
+    },
+    {
+     "name": "Nanoloop",
+     "aliases": []
+    },
+    {
+     "name": "GoatTracker",
+     "aliases": [
+      "Goat Tracker"
+     ]
+    },
+    {
+     "name": "DefleMask",
+     "aliases": [
+      "Deflemask Tracker"
+     ]
+    },
+    {
+     "name": "hUGETracker",
+     "aliases": [
+      "Huge Tracker"
+     ]
+    },
+    {
+     "name": "SID-Wizard",
+     "aliases": [
+      "SID Wizard"
+     ]
+    },
+    {
+     "name": "Vortex Tracker II",
+     "aliases": [
+      "Vortex Tracker"
+     ]
+    },
+    {
+     "name": "Arkos Tracker",
+     "aliases": [
+      "Arkos Tracker 2",
+      "Arkos Tracker 3"
+     ]
+    },
+    {
+     "name": "LittleGPTracker",
+     "aliases": [
+      "LGPT",
+      "Piggy Tracker",
+      "Little Piggy Tracker"
+     ]
+    },
+    {
+     "name": "FamiStudio",
+     "aliases": [
+      "Fami Studio"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pawelmalak/awesome-chiptune",
+     "path": "README.md",
+     "why": "possible curated chiptune tool list"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Chiptune",
+     "path": "",
+     "why": "chiptune topics and tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://battleofthebits.com/lyceum/View/Trackers",
+     "path": "",
+     "why": "chiptune community tracker reference"
+    }
+   ]
+  },
+  {
+   "kind": "Console and consumer music-making titles",
+   "why": "They are catalogued as video games or children's software, so audio-software categories and package directories pass over them.",
+   "answers": [
+    {
+     "name": "MTV Music Generator",
+     "aliases": [
+      "Music 2000"
+     ]
+    },
+    {
+     "name": "Mario Paint",
+     "aliases": [
+      "Mario Paint Composer"
+     ]
+    },
+    {
+     "name": "Korg DS-10",
+     "aliases": [
+      "DS-10"
+     ]
+    },
+    {
+     "name": "Electroplankton",
+     "aliases": []
+    },
+    {
+     "name": "KORG M01",
+     "aliases": [
+      "M01",
+      "Korg M01D"
+     ]
+    },
+    {
+     "name": "Magix Music Maker",
+     "aliases": [
+      "Music Maker"
+     ]
+    },
+    {
+     "name": "Dance eJay",
+     "aliases": [
+      "eJay"
+     ]
+    },
+    {
+     "name": "SimTunes",
+     "aliases": [
+      "Sim Tunes"
+     ]
+    },
+    {
+     "name": "Jam2go",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Music generating games",
+     "path": "",
+     "why": "games that create music"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_music_software",
+     "path": "",
+     "why": "broad list with consumer titles"
+    }
+   ]
+  },
+  {
+   "kind": "Early research and algorithmic composition systems",
+   "why": "They are known from papers and computer-music histories, predate packaging, and often have no article of their own.",
+   "answers": [
+    {
+     "name": "MUSIC V",
+     "aliases": [
+      "Music 5"
+     ]
+    },
+    {
+     "name": "MUSIC 11",
+     "aliases": [
+      "Music11"
+     ]
+    },
+    {
+     "name": "Cmix",
+     "aliases": [
+      "RTcmix"
+     ]
+    },
+    {
+     "name": "GROOVE",
+     "aliases": [
+      "GROOVE system"
+     ]
+    },
+    {
+     "name": "Common Lisp Music",
+     "aliases": [
+      "CLM"
+     ]
+    },
+    {
+     "name": "Common Music",
+     "aliases": [
+      "Grace"
+     ]
+    },
+    {
+     "name": "OpenMusic",
+     "aliases": [
+      "Open Music"
+     ]
+    },
+    {
+     "name": "PatchWork",
+     "aliases": [
+      "Patch Work"
+     ]
+    },
+    {
+     "name": "HMSL",
+     "aliases": [
+      "Hierarchical Music Specification Language"
+     ]
+    },
+    {
+     "name": "Symbolic Composer",
+     "aliases": [
+      "SCOM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/MUSIC-N",
+     "path": "",
+     "why": "names MUSIC-N family and descendants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_audio_programming_languages",
+     "path": "",
+     "why": "lists sound and composition languages"
+    }
+   ]
+  }
+ ]
+}

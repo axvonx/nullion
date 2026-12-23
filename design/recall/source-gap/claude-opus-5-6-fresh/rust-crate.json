@@ -1,0 +1,625 @@
+{
+ "cid": "rust-crate",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Embedded and no_std crates (HALs, peripheral access crates, RTOS frameworks)",
+   "why": "Distros package Rust libraries needed to build desktop and server programs, so bare-metal firmware crates have no reason to be there.",
+   "answers": [
+    {
+     "name": "embassy-executor",
+     "aliases": [
+      "embassy"
+     ]
+    },
+    {
+     "name": "stm32f4xx-hal",
+     "aliases": [
+      "stm32f4xx hal"
+     ]
+    },
+    {
+     "name": "rp2040-hal",
+     "aliases": [
+      "rp2040 hal"
+     ]
+    },
+    {
+     "name": "esp-hal",
+     "aliases": [
+      "esp hal"
+     ]
+    },
+    {
+     "name": "cortex-m-rt",
+     "aliases": [
+      "cortex m rt"
+     ]
+    },
+    {
+     "name": "defmt",
+     "aliases": []
+    },
+    {
+     "name": "rtic",
+     "aliases": [
+      "cortex-m-rtic"
+     ]
+    },
+    {
+     "name": "panic-halt",
+     "aliases": [
+      "panic halt"
+     ]
+    },
+    {
+     "name": "embedded-graphics",
+     "aliases": [
+      "embedded graphics"
+     ]
+    },
+    {
+     "name": "nrf52840-hal",
+     "aliases": [
+      "nrf52840 hal"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-embedded/awesome-embedded-rust",
+     "path": "README.md",
+     "why": "curated list of HALs, PACs, drivers and no_std crates"
+    },
+    {
+     "kind": "url",
+     "ref": "https://crates.io/api/v1/crates?category=embedded&sort=downloads&per_page=100",
+     "path": "",
+     "why": "registry's embedded category by downloads"
+    },
+    {
+     "kind": "github",
+     "ref": "embassy-rs/embassy",
+     "path": "",
+     "why": "root directories are the embassy-* crates"
+    }
+   ]
+  },
+  {
+   "kind": "Game engines and game development crates",
+   "why": "Rust games are mostly shipped outside distros, so their engines, physics and ECS crates are rarely packaged as dependencies.",
+   "answers": [
+    {
+     "name": "bevy",
+     "aliases": [
+      "bevy engine"
+     ]
+    },
+    {
+     "name": "bevy_ecs",
+     "aliases": [
+      "bevy ecs"
+     ]
+    },
+    {
+     "name": "ggez",
+     "aliases": []
+    },
+    {
+     "name": "macroquad",
+     "aliases": []
+    },
+    {
+     "name": "fyrox",
+     "aliases": [
+      "rg3d"
+     ]
+    },
+    {
+     "name": "amethyst",
+     "aliases": []
+    },
+    {
+     "name": "piston",
+     "aliases": [
+      "piston_window"
+     ]
+    },
+    {
+     "name": "rapier3d",
+     "aliases": [
+      "rapier"
+     ]
+    },
+    {
+     "name": "specs",
+     "aliases": []
+    },
+    {
+     "name": "kira",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://crates.io/api/v1/crates?category=game-engines&sort=downloads&per_page=100",
+     "path": "",
+     "why": "registry's game engines category"
+    },
+    {
+     "kind": "github",
+     "ref": "bevyengine/bevy",
+     "path": "crates",
+     "why": "directories are the bevy_* sub-crates"
+    },
+    {
+     "kind": "url",
+     "ref": "https://arewegameyet.rs/ecosystem/engines/",
+     "path": "",
+     "why": "community list of Rust game engines"
+    }
+   ]
+  },
+  {
+   "kind": "Blockchain and smart contract crates",
+   "why": "Chain nodes and contract SDKs are built from source or shipped by their vendors, and distros seldom package them.",
+   "answers": [
+    {
+     "name": "solana-program",
+     "aliases": [
+      "solana program"
+     ]
+    },
+    {
+     "name": "solana-sdk",
+     "aliases": [
+      "solana sdk"
+     ]
+    },
+    {
+     "name": "anchor-lang",
+     "aliases": [
+      "anchor"
+     ]
+    },
+    {
+     "name": "ethers",
+     "aliases": [
+      "ethers-rs"
+     ]
+    },
+    {
+     "name": "alloy",
+     "aliases": []
+    },
+    {
+     "name": "revm",
+     "aliases": []
+    },
+    {
+     "name": "near-sdk",
+     "aliases": [
+      "near sdk"
+     ]
+    },
+    {
+     "name": "cosmwasm-std",
+     "aliases": [
+      "cosmwasm"
+     ]
+    },
+    {
+     "name": "frame-support",
+     "aliases": [
+      "frame support"
+     ]
+    },
+    {
+     "name": "subxt",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-in-blockchain/awesome-blockchain-rust",
+     "path": "README.md",
+     "why": "curated list of Rust blockchain projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://crates.io/api/v1/crates?category=cryptography::cryptocurrencies&sort=downloads&per_page=100",
+     "path": "",
+     "why": "registry's cryptocurrencies category"
+    },
+    {
+     "kind": "github",
+     "ref": "alloy-rs/alloy",
+     "path": "crates",
+     "why": "directories map to the alloy-* crates"
+    }
+   ]
+  },
+  {
+   "kind": "Browser front-end and full-stack WebAssembly frameworks",
+   "why": "These compile to WebAssembly for web apps deployed on servers, not to programs a Linux distro installs.",
+   "answers": [
+    {
+     "name": "yew",
+     "aliases": []
+    },
+    {
+     "name": "leptos",
+     "aliases": []
+    },
+    {
+     "name": "dioxus",
+     "aliases": []
+    },
+    {
+     "name": "sycamore",
+     "aliases": []
+    },
+    {
+     "name": "seed",
+     "aliases": []
+    },
+    {
+     "name": "gloo",
+     "aliases": []
+    },
+    {
+     "name": "percy-dom",
+     "aliases": [
+      "percy"
+     ]
+    },
+    {
+     "name": "yew-router",
+     "aliases": [
+      "yew router"
+     ]
+    },
+    {
+     "name": "leptos_router",
+     "aliases": [
+      "leptos router"
+     ]
+    },
+    {
+     "name": "perseus",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "flosse/rust-web-framework-comparison",
+     "path": "README.md",
+     "why": "tables of front-end and server frameworks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://crates.io/api/v1/crates?category=wasm&sort=downloads&per_page=100",
+     "path": "",
+     "why": "registry's WebAssembly category"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "broad curated list with web sections"
+    }
+   ]
+  },
+  {
+   "kind": "Machine learning, LLM and data science crates",
+   "why": "The field is recent and leans on GPU or vendor runtimes, which distro packaging covers late or not at all.",
+   "answers": [
+    {
+     "name": "candle-core",
+     "aliases": [
+      "candle"
+     ]
+    },
+    {
+     "name": "burn",
+     "aliases": []
+    },
+    {
+     "name": "tch",
+     "aliases": [
+      "tch-rs"
+     ]
+    },
+    {
+     "name": "linfa",
+     "aliases": []
+    },
+    {
+     "name": "smartcore",
+     "aliases": []
+    },
+    {
+     "name": "ort",
+     "aliases": [
+      "onnxruntime"
+     ]
+    },
+    {
+     "name": "async-openai",
+     "aliases": [
+      "async openai"
+     ]
+    },
+    {
+     "name": "rust-bert",
+     "aliases": [
+      "rust bert"
+     ]
+    },
+    {
+     "name": "tract-onnx",
+     "aliases": [
+      "tract"
+     ]
+    },
+    {
+     "name": "polars",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vaaaaanquish/Awesome-Rust-MachineLearning",
+     "path": "README.md",
+     "why": "curated list of Rust ML crates"
+    },
+    {
+     "kind": "github",
+     "ref": "tracel-ai/burn",
+     "path": "crates",
+     "why": "directories are the burn-* sub-crates"
+    },
+    {
+     "kind": "url",
+     "ref": "https://crates.io/api/v1/crates?keyword=machine-learning&sort=downloads&per_page=100",
+     "path": "",
+     "why": "registry's machine-learning keyword"
+    }
+   ]
+  },
+  {
+   "kind": "Cloud vendor SDKs and hosted service clients",
+   "why": "They are used by privately deployed back ends, so few distro-packaged programs pull them in.",
+   "answers": [
+    {
+     "name": "aws-sdk-s3",
+     "aliases": [
+      "aws sdk s3"
+     ]
+    },
+    {
+     "name": "aws-sdk-dynamodb",
+     "aliases": [
+      "aws sdk dynamodb"
+     ]
+    },
+    {
+     "name": "aws-config",
+     "aliases": [
+      "aws config"
+     ]
+    },
+    {
+     "name": "lambda_runtime",
+     "aliases": [
+      "lambda runtime"
+     ]
+    },
+    {
+     "name": "rusoto_core",
+     "aliases": [
+      "rusoto"
+     ]
+    },
+    {
+     "name": "azure_core",
+     "aliases": [
+      "azure core"
+     ]
+    },
+    {
+     "name": "async-stripe",
+     "aliases": [
+      "async stripe"
+     ]
+    },
+    {
+     "name": "rdkafka",
+     "aliases": [
+      "rust-rdkafka"
+     ]
+    },
+    {
+     "name": "worker",
+     "aliases": [
+      "workers-rs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://crates.io/api/v1/crates?q=aws-sdk&sort=downloads&per_page=100",
+     "path": "",
+     "why": "registry search listing the aws-sdk-* crates"
+    },
+    {
+     "kind": "github",
+     "ref": "awslabs/aws-sdk-rust",
+     "path": "sdk",
+     "why": "one directory per service, without the aws-sdk- prefix"
+    },
+    {
+     "kind": "url",
+     "ref": "https://crates.io/api/v1/crates?category=api-bindings&sort=downloads&per_page=100",
+     "path": "",
+     "why": "registry's API bindings category"
+    }
+   ]
+  },
+  {
+   "kind": "JavaScript and web tooling compiler crates",
+   "why": "These are internal sub-crates of tools distributed through npm, so distro Rust sections do not split them out.",
+   "answers": [
+    {
+     "name": "swc_ecma_parser",
+     "aliases": [
+      "swc ecma parser"
+     ]
+    },
+    {
+     "name": "swc_common",
+     "aliases": [
+      "swc common"
+     ]
+    },
+    {
+     "name": "swc_ecma_ast",
+     "aliases": [
+      "swc ecma ast"
+     ]
+    },
+    {
+     "name": "oxc_parser",
+     "aliases": [
+      "oxc parser"
+     ]
+    },
+    {
+     "name": "oxc_allocator",
+     "aliases": [
+      "oxc allocator"
+     ]
+    },
+    {
+     "name": "lightningcss",
+     "aliases": [
+      "lightning css",
+      "parcel_css"
+     ]
+    },
+    {
+     "name": "deno_core",
+     "aliases": [
+      "deno core"
+     ]
+    },
+    {
+     "name": "boa_engine",
+     "aliases": [
+      "boa"
+     ]
+    },
+    {
+     "name": "napi-derive",
+     "aliases": [
+      "napi derive"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "swc-project/swc",
+     "path": "crates",
+     "why": "directories are the swc_* crates"
+    },
+    {
+     "kind": "github",
+     "ref": "oxc-project/oxc",
+     "path": "crates",
+     "why": "directories are the oxc_* crates"
+    }
+   ]
+  },
+  {
+   "kind": "Application frameworks for back ends and desktop GUIs",
+   "why": "Distros package the finished programs they ship, while these frameworks mainly serve in-house services and self-distributed apps.",
+   "answers": [
+    {
+     "name": "tauri",
+     "aliases": []
+    },
+    {
+     "name": "slint",
+     "aliases": [
+      "sixtyfps"
+     ]
+    },
+    {
+     "name": "druid",
+     "aliases": []
+    },
+    {
+     "name": "floem",
+     "aliases": []
+    },
+    {
+     "name": "poem",
+     "aliases": []
+    },
+    {
+     "name": "salvo",
+     "aliases": []
+    },
+    {
+     "name": "loco-rs",
+     "aliases": [
+      "loco"
+     ]
+    },
+    {
+     "name": "sea-orm",
+     "aliases": [
+      "seaorm",
+      "sea orm"
+     ]
+    },
+    {
+     "name": "gotham",
+     "aliases": []
+    },
+    {
+     "name": "tide",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://crates.io/api/v1/crates?category=gui&sort=downloads&per_page=100",
+     "path": "",
+     "why": "registry's GUI category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://crates.io/api/v1/crates?category=web-programming::http-server&sort=downloads&per_page=100",
+     "path": "",
+     "why": "registry's HTTP server category"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "curated GUI, web and database sections"
+    }
+   ]
+  }
+ ]
+}

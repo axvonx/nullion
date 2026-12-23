@@ -1,0 +1,20 @@
+--- opus call, 42s, exit 0, prompt 10889 chars, stdout 9386 chars
+", "aliases": ["multilinear DDH", "MDDH"]},
+{"name": "Ideal coset problem", "aliases": ["ICP"]}
+], "sources": [
+{"kind": "url", "ref": "https://eprint.iacr.org/2009/616", "path": "", "why": "FHE over the integers: approximate GCD and sparse subset sum"},
+{"kind": "url", "ref": "https://eprint.iacr.org/2012/610", "path": "", "why": "GGH graded encodings and their DDH analogues"}
+]},
+{"kind": "Non-commutative group problems", "why": "Braid-group and other non-abelian cryptography sits in group-theory categories, outside the four Wikipedia categories searched.", "answers": [
+{"name": "Conjugacy search problem", "aliases": ["CSP", "conjugator search problem"]},
+{"name": "Simultaneous conjugacy search problem", "aliases": ["multiple conjugacy search problem", "SCSP"]},
+{"name": "Decomposition search problem", "aliases": ["decomposition problem"]},
+{"name": "Factorization search problem", "aliases": ["group factorization search problem"]},
+{"name": "Braid Diffie-Hellman problem", "aliases": ["Diffie-Hellman conjugacy problem", "Ko-Lee problem"]},
+{"name": "Semidirect discrete logarithm problem", "aliases": ["SDLP", "semidirect product discrete logarithm"]}
+], "sources": [
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Non-commutative_cryptography", "path": "", "why": "overview of non-commutative protocols and their problems"},
+{"kind": "url", "ref": "https://en.wikipedia.org/wiki/Group-based_cryptography", "path": "", "why": "links to group-based schemes and problems"}
+]}
+]}
+stderr: usage: 7554 in, 5743 out

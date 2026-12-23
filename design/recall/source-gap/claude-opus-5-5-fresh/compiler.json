@@ -1,0 +1,516 @@
+{
+ "cid": "compiler",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "compile-to-JavaScript and WebAssembly translators",
+   "why": "Wikipedia's compiler list and category cover classic native compilers and miss the web-era transpilers, which are documented as tools of their language rather than as compilers.",
+   "answers": [
+    {
+     "name": "Babel",
+     "aliases": [
+      "babeljs",
+      "6to5"
+     ]
+    },
+    {
+     "name": "SWC",
+     "aliases": [
+      "swc",
+      "Speedy Web Compiler"
+     ]
+    },
+    {
+     "name": "GopherJS",
+     "aliases": [
+      "gopherjs"
+     ]
+    },
+    {
+     "name": "Scala.js",
+     "aliases": [
+      "scalajs"
+     ]
+    },
+    {
+     "name": "ClojureScript",
+     "aliases": [
+      "cljs"
+     ]
+    },
+    {
+     "name": "Fable",
+     "aliases": [
+      "fable-compiler"
+     ]
+    },
+    {
+     "name": "J2CL",
+     "aliases": [
+      "j2cl"
+     ]
+    },
+    {
+     "name": "Google Web Toolkit",
+     "aliases": [
+      "GWT"
+     ]
+    },
+    {
+     "name": "AssemblyScript",
+     "aliases": [
+      "asc"
+     ]
+    },
+    {
+     "name": "TinyGo",
+     "aliases": [
+      "tinygo"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/jashkenas/coffeescript/wiki/List-of-languages-that-compile-to-JS",
+     "path": "",
+     "why": "canonical list of compile-to-JS languages and their compilers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB records compilers and transpilers per language"
+    }
+   ]
+  },
+  {
+   "kind": "shader and GPU compilers",
+   "why": "Graphics and GPU toolchains ship under vendor SDKs, so neither Wikipedia's lists nor nixpkgs' compilers directory files them as compilers.",
+   "answers": [
+    {
+     "name": "glslang",
+     "aliases": [
+      "glslangValidator"
+     ]
+    },
+    {
+     "name": "glslc",
+     "aliases": [
+      "shaderc"
+     ]
+    },
+    {
+     "name": "DXC",
+     "aliases": [
+      "DirectXShaderCompiler",
+      "dxc.exe"
+     ]
+    },
+    {
+     "name": "FXC",
+     "aliases": [
+      "fxc.exe"
+     ]
+    },
+    {
+     "name": "Naga",
+     "aliases": [
+      "naga"
+     ]
+    },
+    {
+     "name": "Tint",
+     "aliases": [
+      "tint"
+     ]
+    },
+    {
+     "name": "slangc",
+     "aliases": [
+      "Slang"
+     ]
+    },
+    {
+     "name": "nvcc",
+     "aliases": [
+      "NVIDIA CUDA Compiler"
+     ]
+    },
+    {
+     "name": "hipcc",
+     "aliases": [
+      "HIP compiler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/shader-compiler",
+     "path": "",
+     "why": "GitHub topic enumerating shader compilers"
+    },
+    {
+     "kind": "github",
+     "ref": "KhronosGroup/glslang",
+     "path": "README.md",
+     "why": "names glslang and related Khronos front ends"
+    }
+   ]
+  },
+  {
+   "kind": "hobby and minimal C compilers on GitHub",
+   "why": "Small compilers that live only on GitHub rarely get Wikipedia articles or nixpkgs packages.",
+   "answers": [
+    {
+     "name": "chibicc",
+     "aliases": []
+    },
+    {
+     "name": "8cc",
+     "aliases": []
+    },
+    {
+     "name": "9cc",
+     "aliases": []
+    },
+    {
+     "name": "cproc",
+     "aliases": []
+    },
+    {
+     "name": "lacc",
+     "aliases": []
+    },
+    {
+     "name": "SmallerC",
+     "aliases": [
+      "Smaller C"
+     ]
+    },
+    {
+     "name": "kefir",
+     "aliases": []
+    },
+    {
+     "name": "slimcc",
+     "aliases": []
+    },
+    {
+     "name": "c4",
+     "aliases": [
+      "C in four functions"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/c-compiler",
+     "path": "",
+     "why": "GitHub topic listing C compiler projects"
+    },
+    {
+     "kind": "github",
+     "ref": "rui314/chibicc",
+     "path": "README.md",
+     "why": "cites 8cc, 9cc and related small compilers"
+    }
+   ]
+  },
+  {
+   "kind": "1980s home-computer and DOS C compilers",
+   "why": "These commercial compilers for 8-bit, Amiga, Atari and DOS machines are mostly unlinked from the Wikipedia list and were never packaged in nixpkgs.",
+   "answers": [
+    {
+     "name": "Aztec C",
+     "aliases": [
+      "Manx Aztec C"
+     ]
+    },
+    {
+     "name": "Lattice C",
+     "aliases": []
+    },
+    {
+     "name": "SAS/C",
+     "aliases": [
+      "SAS C"
+     ]
+    },
+    {
+     "name": "BDS C",
+     "aliases": [
+      "BD Software C"
+     ]
+    },
+    {
+     "name": "Megamax C",
+     "aliases": []
+    },
+    {
+     "name": "Mix Power C",
+     "aliases": [
+      "Power C"
+     ]
+    },
+    {
+     "name": "Pacific C",
+     "aliases": []
+    },
+    {
+     "name": "DICE",
+     "aliases": [
+      "Dillon's Integrated C Environment"
+     ]
+    },
+    {
+     "name": "Hisoft C",
+     "aliases": [
+      "HiSoft C"
+     ]
+    },
+    {
+     "name": "Mark Williams C",
+     "aliases": [
+      "Let's C"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:C compilers",
+     "path": "",
+     "why": "category enumerating C compiler articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC has entries for many historic compilers"
+    }
+   ]
+  },
+  {
+   "kind": "vendor embedded and microcontroller compilers",
+   "why": "Proprietary toolchains for microcontrollers are sold by chip and tool vendors, sit outside open package sets, and are thin on Wikipedia.",
+   "answers": [
+    {
+     "name": "Keil C51",
+     "aliases": [
+      "C51",
+      "Keil"
+     ]
+    },
+    {
+     "name": "IAR C/C++ Compiler",
+     "aliases": [
+      "IAR",
+      "iccarm"
+     ]
+    },
+    {
+     "name": "MPLAB XC8",
+     "aliases": [
+      "XC8",
+      "xc8-cc"
+     ]
+    },
+    {
+     "name": "HI-TECH C",
+     "aliases": [
+      "Hi-Tech PICC",
+      "PICC"
+     ]
+    },
+    {
+     "name": "CodeVisionAVR",
+     "aliases": []
+    },
+    {
+     "name": "mikroC",
+     "aliases": [
+      "mikroC PRO"
+     ]
+    },
+    {
+     "name": "z88dk",
+     "aliases": [
+      "zcc"
+     ]
+    },
+    {
+     "name": "Cosmic C",
+     "aliases": [
+      "Cosmic Software"
+     ]
+    },
+    {
+     "name": "armcc",
+     "aliases": [
+      "ARM Compiler",
+      "armclang"
+     ]
+    },
+    {
+     "name": "CCS C",
+     "aliases": [
+      "PCWH"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:C compilers",
+     "path": "",
+     "why": "includes several embedded vendor compilers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_compilers#C_compilers",
+     "path": "",
+     "why": "C compiler table, including embedded vendors"
+    }
+   ]
+  },
+  {
+   "kind": "smart contract compilers",
+   "why": "Blockchain languages appeared recently in a niche medium that Wikipedia's compiler pages and nixpkgs' compilers directory barely cover.",
+   "answers": [
+    {
+     "name": "solc",
+     "aliases": [
+      "Solidity compiler",
+      "solcjs"
+     ]
+    },
+    {
+     "name": "Vyper",
+     "aliases": [
+      "vyper"
+     ]
+    },
+    {
+     "name": "Huff",
+     "aliases": [
+      "huffc"
+     ]
+    },
+    {
+     "name": "circom",
+     "aliases": []
+    },
+    {
+     "name": "Cairo",
+     "aliases": [
+      "cairo-compile",
+      "Scarb"
+     ]
+    },
+    {
+     "name": "Fe",
+     "aliases": [
+      "fe"
+     ]
+    },
+    {
+     "name": "LIGO",
+     "aliases": [
+      "ligo"
+     ]
+    },
+    {
+     "name": "zksolc",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ethereum.org/en/developers/docs/smart-contracts/languages/",
+     "path": "",
+     "why": "enumerates EVM contract languages and their compilers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/smart-contract-compiler",
+     "path": "",
+     "why": "GitHub topic for contract compilers"
+    }
+   ]
+  },
+  {
+   "kind": "BASIC compilers for home and hobby use",
+   "why": "Commercial and community BASIC compilers are aimed at hobbyists, and few have their own compiler article or nixpkgs package.",
+   "answers": [
+    {
+     "name": "PureBasic",
+     "aliases": [
+      "PureBASIC"
+     ]
+    },
+    {
+     "name": "Blitz BASIC",
+     "aliases": [
+      "BlitzBasic",
+      "Blitz3D",
+      "BlitzMax"
+     ]
+    },
+    {
+     "name": "QB64",
+     "aliases": [
+      "QB64-PE"
+     ]
+    },
+    {
+     "name": "DarkBASIC",
+     "aliases": [
+      "DarkBASIC Professional"
+     ]
+    },
+    {
+     "name": "PowerBASIC",
+     "aliases": [
+      "Turbo Basic"
+     ]
+    },
+    {
+     "name": "QuickBASIC",
+     "aliases": [
+      "QB45",
+      "QuickBasic"
+     ]
+    },
+    {
+     "name": "Austspeed",
+     "aliases": [
+      "Blitz! (C64)"
+     ]
+    },
+    {
+     "name": "Petspeed",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:BASIC compilers",
+     "path": "",
+     "why": "category enumerating BASIC compilers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_programming_languages.links.txt",
+     "path": "",
+     "why": "links to BASIC dialects whose articles are compilers"
+    }
+   ]
+  }
+ ]
+}

@@ -924,5 +924,913 @@
    "ps2 gs",
    "graphics"
   ]
+ ],
+ "Gen5": [
+  [
+   "gen5",
+   "intel"
+  ],
+  [
+   "intel gen5",
+   null
+  ]
+ ],
+ "GCN 4": [
+  [
+   "gcn4",
+   null
+  ],
+  [
+   "gcn 4",
+   "amd"
+  ],
+  [
+   "graphics core next 4",
+   null
+  ]
+ ],
+ "PICA200": [
+  [
+   "pica200",
+   null
+  ],
+  [
+   "pica",
+   "3ds"
+  ]
+ ],
+ "Blackhole": [
+  [
+   "tenstorrent blackhole",
+   null
+  ],
+  [
+   "blackhole",
+   "tenstorrent"
+  ]
+ ],
+ "IMG DXTP": [
+  [
+   "img dxtp",
+   null
+  ],
+  [
+   "dxtp",
+   "powervr"
+  ]
+ ],
+ "Quyuan": [
+  [
+   "quyuan",
+   "gpu"
+  ]
+ ],
+ "Intel Graphics Technology Gen7": [
+  [
+   "gen7",
+   "intel"
+  ],
+  [
+   "intel gen7",
+   null
+  ]
+ ],
+ "Intel GMA Gen3": [
+  [
+   "gen3",
+   "intel"
+  ],
+  [
+   "intel gen3",
+   null
+  ]
+ ],
+ "PowerVR": [
+  [
+   "powervr",
+   null
+  ],
+  [
+   "imagination powervr",
+   null
+  ]
+ ],
+ "Riva TNT": [
+  [
+   "riva tnt",
+   null
+  ],
+  [
+   "nv4",
+   "nvidia"
+  ]
+ ],
+ "Vivante GC": [
+  [
+   "vivante gc",
+   null
+  ],
+  [
+   "vivante gpu",
+   null
+  ]
+ ],
+ "VideoCore VI": [
+  [
+   "videocore vi",
+   null
+  ],
+  [
+   "videocore 6",
+   null
+  ]
+ ],
+ "UDNA": [
+  [
+   "udna",
+   null
+  ]
+ ],
+ "Xe": [
+  [
+   "intel xe",
+   null
+  ],
+  [
+   "xe graphics",
+   null
+  ],
+  [
+   "xe gpu",
+   null
+  ],
+  [
+   "xe architecture",
+   null
+  ]
+ ],
+ "ATI Rage 128": [
+  [
+   "rage 128",
+   null
+  ],
+  [
+   "ati rage 128",
+   null
+  ]
+ ],
+ "Glaze3D": [
+  [
+   "glaze3d",
+   null
+  ]
+ ],
+ "GMA": [
+  [
+   "gma",
+   "intel"
+  ],
+  [
+   "graphics media accelerator",
+   null
+  ],
+  [
+   "intel gma",
+   null
+  ]
+ ],
+ "Flipper": [
+  [
+   "flipper",
+   "gamecube"
+  ],
+  [
+   "artx flipper",
+   null
+  ]
+ ],
+ "Nyuzi": [
+  [
+   "nyuzi",
+   null
+  ]
+ ],
+ "Intel Graphics Technology Gen8": [
+  [
+   "gen8",
+   "intel"
+  ],
+  [
+   "intel gen8",
+   null
+  ]
+ ],
+ "Huagang": [
+  [
+   "huagang",
+   "gpu"
+  ]
+ ],
+ "MIAOW": [
+  [
+   "miaow gpu",
+   null
+  ],
+  [
+   "miaow",
+   "gpu"
+  ]
+ ],
+ "R400": [
+  [
+   "r400",
+   "ati"
+  ]
+ ],
+ "Gen6": [
+  [
+   "gen6",
+   "intel"
+  ],
+  [
+   "intel gen6",
+   null
+  ]
+ ],
+ "Arctic Islands": [
+  [
+   "arctic islands",
+   null
+  ]
+ ],
+ "AGX": [
+  [
+   "apple agx",
+   null
+  ],
+  [
+   "agx",
+   "gpu"
+  ]
+ ],
+ "ATI Mach": [
+  [
+   "ati mach",
+   null
+  ],
+  [
+   "mach64",
+   "ati"
+  ]
+ ],
+ "IMG EXT": [
+  [
+   "img ext",
+   null
+  ],
+  [
+   "ext",
+   "powervr"
+  ]
+ ],
+ "Intel Graphics Technology Gen12": [
+  [
+   "gen12",
+   "intel"
+  ],
+  [
+   "intel gen12",
+   null
+  ]
+ ],
+ "Intel Graphics Technology Gen7.5": [
+  [
+   "gen7.5",
+   null
+  ],
+  [
+   "intel gen7.5",
+   null
+  ]
+ ],
+ "IMG A-Series": [
+  [
+   "img a-series",
+   null
+  ],
+  [
+   "a-series",
+   "imagination"
+  ]
+ ],
+ "Radeon R400": [
+  [
+   "radeon r400",
+   null
+  ],
+  [
+   "r400",
+   "radeon"
+  ]
+ ],
+ "S3 ViRGE": [
+  [
+   "s3 virge",
+   null
+  ],
+  [
+   "virge",
+   "s3"
+  ]
+ ],
+ "FlexGrip": [
+  [
+   "flexgrip",
+   null
+  ],
+  [
+   "flexgrip",
+   "nvidia"
+  ]
+ ],
+ "Intel740": [
+  [
+   "i740",
+   null
+  ],
+  [
+   "intel740",
+   null
+  ],
+  [
+   "intel i740",
+   null
+  ]
+ ],
+ "Xe-LPG": [
+  [
+   "xe-lpg",
+   null
+  ],
+  [
+   "xe lpg",
+   "intel"
+  ]
+ ],
+ "NV2A": [
+  [
+   "nv2a",
+   null
+  ],
+  [
+   "xgpu",
+   "xbox"
+  ]
+ ],
+ "Gen8": [
+  [
+   "gen8",
+   "intel"
+  ],
+  [
+   "intel gen8",
+   null
+  ]
+ ],
+ "InfiniteReality": [
+  [
+   "infinitereality",
+   null
+  ],
+  [
+   "sgi infinitereality",
+   null
+  ]
+ ],
+ "IMG C-Series": [
+  [
+   "img c-series",
+   null
+  ],
+  [
+   "c-series",
+   "imagination"
+  ]
+ ],
+ "Intel Extreme Graphics 2": [
+  [
+   "intel extreme graphics 2",
+   null
+  ],
+  [
+   "extreme graphics 2",
+   null
+  ]
+ ],
+ "Intel Extreme Graphics": [
+  [
+   "intel extreme graphics",
+   null
+  ],
+  [
+   "extreme graphics",
+   "intel"
+  ]
+ ],
+ "Reality Coprocessor": [
+  [
+   "reality coprocessor",
+   null
+  ],
+  [
+   "rcp",
+   "n64"
+  ]
+ ],
+ "IMG B-Series": [
+  [
+   "img b-series",
+   null
+  ],
+  [
+   "b-series",
+   "imagination"
+  ]
+ ],
+ "Riva TNT2": [
+  [
+   "riva tnt2",
+   null
+  ],
+  [
+   "tnt2",
+   null
+  ]
+ ],
+ "PowerVR MBX": [
+  [
+   "powervr mbx",
+   null
+  ],
+  [
+   "mbx",
+   "powervr"
+  ]
+ ],
+ "IMG DXS": [
+  [
+   "img dxs",
+   null
+  ],
+  [
+   "dxs",
+   "powervr"
+  ]
+ ],
+ "Albiorix": [
+  [
+   "albiorix",
+   "gpu"
+  ],
+  [
+   "albiorix",
+   "img"
+  ]
+ ],
+ "GLINT": [
+  [
+   "3dlabs glint",
+   null
+  ],
+  [
+   "glint",
+   "3dlabs"
+  ]
+ ],
+ "Intel Graphics Technology Gen9": [
+  [
+   "gen9",
+   "intel"
+  ],
+  [
+   "intel gen9",
+   null
+  ]
+ ],
+ "PowerVR Furian": [
+  [
+   "powervr furian",
+   null
+  ],
+  [
+   "furian",
+   "img"
+  ]
+ ],
+ "S3 Savage": [
+  [
+   "s3 savage",
+   null
+  ],
+  [
+   "savage3d",
+   null
+  ]
+ ],
+ "Intel Graphics Technology Gen5": [
+  [
+   "gen5",
+   "intel"
+  ],
+  [
+   "intel gen5",
+   null
+  ]
+ ],
+ "Riva 128": [
+  [
+   "riva 128",
+   null
+  ],
+  [
+   "nv3",
+   "nvidia"
+  ]
+ ],
+ "NV1": [
+  [
+   "nv1",
+   "nvidia"
+  ],
+  [
+   "nvidia nv1",
+   null
+  ]
+ ],
+ "Arm Mali": [
+  [
+   "arm mali",
+   null
+  ],
+  [
+   "mali gpu",
+   null
+  ]
+ ],
+ "Apple6": [
+  [
+   "apple gpu family 6",
+   null
+  ],
+  [
+   "apple6",
+   "metal"
+  ]
+ ],
+ "Chunxiao": [
+  [
+   "chunxiao",
+   "gpu"
+  ]
+ ],
+ "Xe3": [
+  [
+   "xe3",
+   "intel"
+  ],
+  [
+   "xe3",
+   "gpu"
+  ]
+ ],
+ "Xe3P": [
+  [
+   "xe3p",
+   null
+  ],
+  [
+   "intel xe3p",
+   null
+  ]
+ ],
+ "Intel Graphics Technology": [
+  [
+   "intel graphics technology",
+   null
+  ],
+  [
+   "intel iris graphics",
+   null
+  ],
+  [
+   "intel hd graphics",
+   null
+  ]
+ ],
+ "Xe2-LPG": [
+  [
+   "xe2-lpg",
+   null
+  ],
+  [
+   "xe2 lpg",
+   null
+  ]
+ ],
+ "Simty": [
+  [
+   "simty",
+   "gpu"
+  ]
+ ],
+ "Maleoon": [
+  [
+   "maleoon",
+   null
+  ],
+  [
+   "huawei maleoon",
+   null
+  ]
+ ],
+ "Xe-HP": [
+  [
+   "xe-hp",
+   null
+  ],
+  [
+   "xe hp",
+   "intel"
+  ]
+ ],
+ "IMG DXD": [
+  [
+   "img dxd",
+   null
+  ],
+  [
+   "dxd",
+   "powervr"
+  ]
+ ],
+ "IMG DXT": [
+  [
+   "img dxt",
+   null
+  ],
+  [
+   "dxt",
+   "powervr"
+  ]
+ ],
+ "Xe-LPG+": [
+  [
+   "xe-lpg+",
+   null
+  ],
+  [
+   "xe lpg+",
+   null
+  ]
+ ],
+ "PowerVR CLX2": [
+  [
+   "powervr clx2",
+   null
+  ],
+  [
+   "clx2",
+   "powervr"
+  ]
+ ],
+ "Xe2-HPG": [
+  [
+   "xe2-hpg",
+   null
+  ],
+  [
+   "xe2 hpg",
+   null
+  ]
+ ],
+ "Vérité": [
+  [
+   "rendition vérité",
+   null
+  ],
+  [
+   "rendition verite",
+   null
+  ],
+  [
+   "vérité",
+   "rendition"
+  ]
+ ],
+ "Utgard": [
+  [
+   "utgard",
+   "mali"
+  ],
+  [
+   "utgard",
+   "arm"
+  ]
+ ],
+ "Intel Graphics Technology Gen6": [
+  [
+   "gen6",
+   "intel"
+  ],
+  [
+   "intel gen6",
+   null
+  ]
+ ],
+ "Gen4": [
+  [
+   "gen4",
+   "intel"
+  ],
+  [
+   "intel gen4",
+   null
+  ]
+ ],
+ "Pixel-Planes": [
+  [
+   "pixel-planes",
+   null
+  ],
+  [
+   "pixel planes",
+   "graphics"
+  ]
+ ],
+ "VideoCore": [
+  [
+   "videocore",
+   null
+  ],
+  [
+   "broadcom videocore",
+   null
+  ]
+ ],
+ "Intel GMA Gen4": [
+  [
+   "intel gma gen4",
+   null
+  ],
+  [
+   "gen4",
+   "gma"
+  ]
+ ],
+ "Gen9.5": [
+  [
+   "gen9.5",
+   null
+  ],
+  [
+   "gen 9.5",
+   "intel"
+  ]
+ ],
+ "S3 Chrome": [
+  [
+   "s3 chrome",
+   null
+  ],
+  [
+   "chrome",
+   "s3"
+  ]
+ ],
+ "Pinghu": [
+  [
+   "pinghu",
+   "gpu"
+  ]
+ ],
+ "R700": [
+  [
+   "r700",
+   "radeon"
+  ],
+  [
+   "radeon r700",
+   null
+  ],
+  [
+   "r700",
+   "amd"
+  ]
+ ],
+ "RDNA 3.5": [
+  [
+   "rdna 3.5",
+   null
+  ],
+  [
+   "rdna3.5",
+   null
+  ]
+ ],
+ "GeForce FX": [
+  [
+   "geforce fx",
+   null
+  ],
+  [
+   "nv30",
+   "geforce"
+  ]
+ ],
+ "Hollywood": [
+  [
+   "hollywood",
+   "wii"
+  ],
+  [
+   "nintendo hollywood",
+   null
+  ]
+ ],
+ "RealityEngine": [
+  [
+   "realityengine",
+   null
+  ],
+  [
+   "sgi realityengine",
+   null
+  ]
+ ],
+ "PixelFlow": [
+  [
+   "pixelflow",
+   null
+  ]
+ ],
+ "Permedia": [
+  [
+   "permedia",
+   null
+  ],
+  [
+   "3dlabs permedia",
+   null
+  ]
+ ],
+ "Vortex": [
+  [
+   "vortex gpgpu",
+   null
+  ],
+  [
+   "vortex",
+   "riscv"
+  ],
+  [
+   "vortex",
+   "gpgpu"
+  ]
+ ],
+ "Mali": [
+  [
+   "mali",
+   "gpu"
+  ],
+  [
+   "mali",
+   "arm"
+  ]
+ ],
+ "PowerVR Series 2": [
+  [
+   "powervr series 2",
+   null
+  ],
+  [
+   "powervr2",
+   null
+  ]
+ ],
+ "NV2": [
+  [
+   "nv2",
+   "nvidia"
+  ]
+ ],
+ "Xe4": [
+  [
+   "xe4",
+   "intel"
+  ],
+  [
+   "xe4",
+   "gpu"
+  ]
  ]
 }

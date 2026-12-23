@@ -1,0 +1,702 @@
+{
+ "cid": "proof-system",
+ "model": "claude-opus-5-6",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Propositional proof complexity systems",
+   "why": "They are studied in complexity theory papers and surveys, usually as sections of one article, so the proof theory categories have no page titles for them.",
+   "answers": [
+    {
+     "name": "Cutting planes",
+     "aliases": [
+      "cutting planes proof system",
+      "cutting-plane proof system",
+      "CP"
+     ]
+    },
+    {
+     "name": "Polynomial calculus",
+     "aliases": [
+      "PC",
+      "polynomial calculus proof system"
+     ]
+    },
+    {
+     "name": "Extended Frege",
+     "aliases": [
+      "extended Frege system",
+      "EF"
+     ]
+    },
+    {
+     "name": "Extended resolution",
+     "aliases": [
+      "ER",
+      "Tseitin's extended resolution"
+     ]
+    },
+    {
+     "name": "Sherali-Adams",
+     "aliases": [
+      "Sherali–Adams proof system",
+      "SA"
+     ]
+    },
+    {
+     "name": "Sum of squares",
+     "aliases": [
+      "SoS",
+      "sum-of-squares proof system",
+      "Lasserre"
+     ]
+    },
+    {
+     "name": "Lovász-Schrijver",
+     "aliases": [
+      "Lovász–Schrijver proof system",
+      "Lovasz-Schrijver",
+      "LS"
+     ]
+    },
+    {
+     "name": "Bounded-depth Frege",
+     "aliases": [
+      "AC0-Frege",
+      "constant-depth Frege"
+     ]
+    },
+    {
+     "name": "Ideal proof system",
+     "aliases": [
+      "IPS"
+     ]
+    },
+    {
+     "name": "Polynomial calculus resolution",
+     "aliases": [
+      "PCR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Proof_complexity",
+     "path": "",
+     "why": "survey article naming the main systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Propositional_proof_system",
+     "path": "",
+     "why": "lists example propositional proof systems"
+    }
+   ]
+  },
+  {
+   "kind": "Type theories and typed lambda calculi",
+   "why": "Wikipedia files these under type theory and lambda calculus, which are categories the plan does not harvest.",
+   "answers": [
+    {
+     "name": "System F",
+     "aliases": [
+      "polymorphic lambda calculus",
+      "second-order lambda calculus",
+      "Girard-Reynolds calculus"
+     ]
+    },
+    {
+     "name": "Homotopy type theory",
+     "aliases": [
+      "HoTT"
+     ]
+    },
+    {
+     "name": "Cubical type theory",
+     "aliases": [
+      "CTT",
+      "CCHM"
+     ]
+    },
+    {
+     "name": "Pure type system",
+     "aliases": [
+      "PTS",
+      "pure type systems",
+      "generalized type system"
+     ]
+    },
+    {
+     "name": "Edinburgh Logical Framework",
+     "aliases": [
+      "LF",
+      "logical framework"
+     ]
+    },
+    {
+     "name": "Extended Calculus of Constructions",
+     "aliases": [
+      "ECC"
+     ]
+    },
+    {
+     "name": "Observational type theory",
+     "aliases": [
+      "OTT"
+     ]
+    },
+    {
+     "name": "Unified theory of dependent types",
+     "aliases": [
+      "UTT"
+     ]
+    },
+    {
+     "name": "System Fω",
+     "aliases": [
+      "System F-omega",
+      "F-omega",
+      "Fω"
+     ]
+    },
+    {
+     "name": "Simply typed lambda calculus",
+     "aliases": [
+      "STLC",
+      "simple type theory"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Type theory",
+     "path": "",
+     "why": "articles on type theories"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Lambda calculus",
+     "path": "",
+     "why": "typed lambda calculi articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ncatlab.org/nlab/show/type+theory",
+     "path": "",
+     "why": "links to named type theories"
+    }
+   ]
+  },
+  {
+   "kind": "Automated theorem proving calculi",
+   "why": "Machine-oriented first-order calculi are filed under automated theorem proving and logic programming, not proof theory or proof assistants.",
+   "answers": [
+    {
+     "name": "Superposition calculus",
+     "aliases": [
+      "superposition"
+     ]
+    },
+    {
+     "name": "Paramodulation",
+     "aliases": [
+      "paramodulation calculus"
+     ]
+    },
+    {
+     "name": "Hyperresolution",
+     "aliases": [
+      "hyper-resolution"
+     ]
+    },
+    {
+     "name": "Model elimination",
+     "aliases": [
+      "model elimination calculus",
+      "ME"
+     ]
+    },
+    {
+     "name": "Connection method",
+     "aliases": [
+      "connection calculus",
+      "matrix method"
+     ]
+    },
+    {
+     "name": "SLDNF resolution",
+     "aliases": [
+      "SLDNF"
+     ]
+    },
+    {
+     "name": "Ordered resolution",
+     "aliases": [
+      "resolution with ordering"
+     ]
+    },
+    {
+     "name": "Inst-Gen",
+     "aliases": [
+      "instantiation-generation calculus",
+      "InstGen"
+     ]
+    },
+    {
+     "name": "Model evolution calculus",
+     "aliases": [
+      "model evolution"
+     ]
+    },
+    {
+     "name": "Set-of-support resolution",
+     "aliases": [
+      "set of support strategy",
+      "SOS resolution"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Automated theorem proving",
+     "path": "",
+     "why": "articles on prover calculi"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Resolution_(logic)",
+     "path": "",
+     "why": "names resolution variants and paramodulation"
+    }
+   ]
+  },
+  {
+   "kind": "Program logics beyond Hoare logic",
+   "why": "They come from programming-languages research and are filed under program logic or only in papers, outside proof theory categories.",
+   "answers": [
+    {
+     "name": "Incorrectness logic",
+     "aliases": [
+      "IL",
+      "O'Hearn's incorrectness logic"
+     ]
+    },
+    {
+     "name": "Concurrent separation logic",
+     "aliases": [
+      "CSL"
+     ]
+    },
+    {
+     "name": "Iris",
+     "aliases": [
+      "Iris logic",
+      "Iris separation logic"
+     ]
+    },
+    {
+     "name": "Rely-guarantee",
+     "aliases": [
+      "rely-guarantee reasoning",
+      "rely/guarantee"
+     ]
+    },
+    {
+     "name": "Relational Hoare logic",
+     "aliases": [
+      "RHL",
+      "Benton's relational Hoare logic"
+     ]
+    },
+    {
+     "name": "Probabilistic relational Hoare logic",
+     "aliases": [
+      "pRHL"
+     ]
+    },
+    {
+     "name": "Outcome logic",
+     "aliases": [
+      "OL"
+     ]
+    },
+    {
+     "name": "Incorrectness separation logic",
+     "aliases": [
+      "ISL"
+     ]
+    },
+    {
+     "name": "Cartesian Hoare logic",
+     "aliases": [
+      "CHL"
+     ]
+    },
+    {
+     "name": "Differential dynamic logic",
+     "aliases": [
+      "dL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Program logic",
+     "path": "",
+     "why": "articles on program logics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Separation_logic",
+     "path": "",
+     "why": "names concurrent and later variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://iris-project.org/",
+     "path": "",
+     "why": "lists Iris publications and derived logics"
+    }
+   ]
+  },
+  {
+   "kind": "Structural proof theory formalisms and focused calculi",
+   "why": "Specialist generalisations of the sequent calculus are mostly named inside papers or encyclopedia sections rather than as category members.",
+   "answers": [
+    {
+     "name": "Hypersequent calculus",
+     "aliases": [
+      "hypersequents",
+      "hypersequent"
+     ]
+    },
+    {
+     "name": "Display calculus",
+     "aliases": [
+      "display logic",
+      "Belnap's display logic"
+     ]
+    },
+    {
+     "name": "Calculus of structures",
+     "aliases": [
+      "CoS",
+      "deep inference"
+     ]
+    },
+    {
+     "name": "Nested sequent calculus",
+     "aliases": [
+      "nested sequents",
+      "tree-hypersequents"
+     ]
+    },
+    {
+     "name": "Labelled sequent calculus",
+     "aliases": [
+      "labeled sequent calculus",
+      "labelled sequents"
+     ]
+    },
+    {
+     "name": "Proof nets",
+     "aliases": [
+      "proof net"
+     ]
+    },
+    {
+     "name": "Cirquent calculus",
+     "aliases": [
+      "cirquents"
+     ]
+    },
+    {
+     "name": "Lambek calculus",
+     "aliases": [
+      "syntactic calculus"
+     ]
+    },
+    {
+     "name": "LJT",
+     "aliases": [
+      "Herbelin's LJT"
+     ]
+    },
+    {
+     "name": "LKF",
+     "aliases": [
+      "focused LK"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://plato.stanford.edu/entries/proof-theory/",
+     "path": "",
+     "why": "survey of proof-theoretic calculi"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Substructural logic",
+     "path": "",
+     "why": "substructural calculi articles"
+    },
+    {
+     "kind": "url",
+     "ref": "http://alessio.guglielmi.name/res/cos/",
+     "path": "",
+     "why": "deep inference site naming its systems"
+    }
+   ]
+  },
+  {
+   "kind": "SAT and SMT proof certificate systems",
+   "why": "These recent clausal and SMT proof systems are documented in solver repositories and conference papers, not encyclopedia categories.",
+   "answers": [
+    {
+     "name": "DRAT",
+     "aliases": [
+      "deletion resolution asymmetric tautology",
+      "DRAT proof"
+     ]
+    },
+    {
+     "name": "LRAT",
+     "aliases": [
+      "linear RAT",
+      "LRAT proof"
+     ]
+    },
+    {
+     "name": "DRUP",
+     "aliases": [
+      "delete reverse unit propagation"
+     ]
+    },
+    {
+     "name": "RUP",
+     "aliases": [
+      "reverse unit propagation"
+     ]
+    },
+    {
+     "name": "FRAT",
+     "aliases": [
+      "FRAT proof format"
+     ]
+    },
+    {
+     "name": "Propagation redundancy",
+     "aliases": [
+      "PR",
+      "DPR"
+     ]
+    },
+    {
+     "name": "VeriPB",
+     "aliases": [
+      "VeriPB proof system",
+      "pseudo-Boolean proof"
+     ]
+    },
+    {
+     "name": "Alethe",
+     "aliases": [
+      "Alethe proof format"
+     ]
+    },
+    {
+     "name": "LFSC",
+     "aliases": [
+      "Logical Framework with Side Conditions"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "marijnheule/drat-trim",
+     "path": "README.md",
+     "why": "describes the DRAT family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cvc5.github.io/docs/latest/proofs/proofs.html",
+     "path": "",
+     "why": "lists SMT proof formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://satcompetition.github.io/2023/certificates.html",
+     "path": "",
+     "why": "accepted SAT proof formats"
+    }
+   ]
+  },
+  {
+   "kind": "Quantified Boolean formula proof systems",
+   "why": "QBF calculi are a narrow research family named almost only in papers, so no harvested category enumerates them.",
+   "answers": [
+    {
+     "name": "Q-resolution",
+     "aliases": [
+      "Q-Res",
+      "QRes"
+     ]
+    },
+    {
+     "name": "Long-distance Q-resolution",
+     "aliases": [
+      "LD-Q-Res",
+      "long-distance resolution"
+     ]
+    },
+    {
+     "name": "QU-resolution",
+     "aliases": [
+      "QU-Res"
+     ]
+    },
+    {
+     "name": "∀Exp+Res",
+     "aliases": [
+      "forall-Exp+Res",
+      "Exp+Res"
+     ]
+    },
+    {
+     "name": "IR-calc",
+     "aliases": [
+      "IR calculus"
+     ]
+    },
+    {
+     "name": "IRM-calc",
+     "aliases": [
+      "IRM calculus"
+     ]
+    },
+    {
+     "name": "QRAT",
+     "aliases": [
+      "quantified resolution asymmetric tautology"
+     ]
+    },
+    {
+     "name": "LQU+-resolution",
+     "aliases": [
+      "LQU+-Res",
+      "LQU+"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Proof_complexity",
+     "path": "",
+     "why": "has a section on non-classical and QBF systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://eccc.weizmann.ac.il/report/2014/120/",
+     "path": "",
+     "why": "ECCC report area to check for QBF resolution calculi"
+    }
+   ]
+  },
+  {
+   "kind": "Small, research and discontinued proof assistants",
+   "why": "The proof assistants category holds only systems with their own Wikipedia article, missing prototypes, retired systems and repository-only projects.",
+   "answers": [
+    {
+     "name": "Metamath Zero",
+     "aliases": [
+      "MM0"
+     ]
+    },
+    {
+     "name": "RedPRL",
+     "aliases": [
+      "Red PRL"
+     ]
+    },
+    {
+     "name": "cooltt",
+     "aliases": [
+      "cool tt"
+     ]
+    },
+    {
+     "name": "Arend",
+     "aliases": [
+      "JetBrains Arend"
+     ]
+    },
+    {
+     "name": "Andromeda",
+     "aliases": [
+      "Andromeda prover"
+     ]
+    },
+    {
+     "name": "Dedukti",
+     "aliases": [
+      "lambda-Pi calculus modulo",
+      "λΠ-calculus modulo theory"
+     ]
+    },
+    {
+     "name": "Abella",
+     "aliases": [
+      "Abella prover"
+     ]
+    },
+    {
+     "name": "Beluga",
+     "aliases": [
+      "Beluga prover"
+     ]
+    },
+    {
+     "name": "Candle",
+     "aliases": [
+      "Candle theorem prover",
+      "CakeML HOL Light"
+     ]
+    },
+    {
+     "name": "Minlog",
+     "aliases": [
+      "Minlog system"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cs.ru.nl/~freek/digimath/index.html",
+     "path": "",
+     "why": "Wiedijk's large list of mathematics systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Proof_assistant",
+     "path": "",
+     "why": "comparison table including systems without articles"
+    },
+    {
+     "kind": "github",
+     "ref": "digama0/mm0",
+     "path": "README.md",
+     "why": "Metamath Zero and related systems"
+    }
+   ]
+  }
+ ]
+}
