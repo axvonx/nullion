@@ -31,13 +31,14 @@ export async function mount(board) {
   /* ---- state: `doc` is the reviewer's work (saved, undone, sent); the rest is this window's ---- */
   let doc = defaults(), t = 0, playing = false, shown = shapeIds, past = [];
   const store = makeStore(`animatic.${board.id}`, (saved) => { if (adopt(saved)) refresh(); });
-  /** Takes saved work if it is for this list of shots; choices that no longer exist fall back to the recommendation. */
+  /** Takes saved work, matching shots by id, so adding or removing one keeps the rest. Choices that no longer exist fall back to the recommendation. */
   function adopt(saved) {
     const s = saved && (board.migrate?.(saved) ?? saved);
-    if (!s || s.shots !== order) return false;
-    const base = defaults();
+    if (!s) return false;
+    const base = defaults(), was = s.shots.split(',');
     for (const p of picks) if (s.picks[p.id] in p.choices) base.picks[p.id] = s.picks[p.id];
-    doc = { ...base, secs: s.secs, notes: s.notes ?? [] };
+    base.secs = base.secs.map((sec, i) => s.secs[was.indexOf(shots[i].id)] ?? sec);
+    doc = { ...base, notes: (s.notes ?? []).filter((n) => shots.some((x) => x.id === n.shot)) };
     return true;
   }
   const remember = () => { past.push(JSON.stringify(doc)); if (past.length > 100) past.shift(); };

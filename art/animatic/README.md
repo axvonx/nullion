@@ -25,4 +25,5 @@ film; each film is a **board**.
 | `frame(c, shape, i, u, sec, picks)` | draws shot `i` at `u` (0..1 through it) on a 2D context. Same inputs, same picture: no clocks, no randomness, or scrubbing breaks |
 | `migrate(saved)` | optional: converts work saved by an older version of the page |
 
-Timings and picks reset if the list of shot ids changes; notes go with them, so finish a round of feedback first.
+Saved timings, picks and notes follow their shot's id, so shots can be added, removed or reordered between rounds. A
+removed shot takes its notes with it.

@@ -100,6 +100,13 @@ await send('Page.reload'); await sleep(300); for (let i = 0; i < 100 && !(await 
 await ev(`dispatchEvent(new MessageEvent('message', { source: parent, data: { type: 'lavish:restoreReviewState', state: { fields: ${JSON.stringify(fields)} } } }))`);
 now = await state(); ok('state comes back after a reload', now.notes.length === saved.notes.length && JSON.stringify(now.picks) === JSON.stringify(saved.picks));
 
+/* work saved before a shot was removed: the rest keeps its timings, and the removed shot's notes go */
+const replay = (doc) => ev(`dispatchEvent(new MessageEvent('message', { source: parent, data: { type: 'lavish:restoreReviewState', state: { fields: [{ question: 'board state', index: 0, value: ${JSON.stringify(JSON.stringify(doc))} }] } } }))`);
+const base = { shots: first.shots, secs: first.secs, picks: now.picks, notes: [] };
+await replay({ ...base, shots: `gone,${first.shots}`, secs: [9, ...first.secs.map((s, i) => (i === 1 ? 3.3 : s))], notes: [{ id: 1, shot: 'gone', u: 0, text: 'x' }] });
+now = await state(); ok('timings follow their shot when another is removed', now.secs[1] === 3.3 && now.secs[0] === first.secs[0] && now.notes.length === 0 && now.shots === first.shots);
+await replay(base); now = await state();
+
 /* playback */
 await ev('animatic.seek(0)');
 const run = await ev('(async () => { const from = animatic.state.frames, t0 = performance.now(); animatic.play(); while (animatic.state.playing) await new Promise(requestAnimationFrame); return { took: (performance.now() - t0) / 1000, frames: animatic.state.frames - from }; })()');
