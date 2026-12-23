@@ -32,3 +32,11 @@ a critter has had (`ideas/versions/`, pictures, so not stored here). Reviewers w
 `ideas/reviews/final.json` holds the favourite and the comment on each version. `ideas/lib/build.py` refuses a layer without three to
 five simple ones, a version without a comment, or a critter without a favourite. `critter-rundown.html` (`ideas/lib/rundown.py`, sorted in
 `taxa.py`) shows what each recommended critter is modelled on, where the real animal lives, and how the versions differ.
+
+Refreshed 2026-12-23 (critters, the owner's own ideas): `BRIEF-NEXT.md`, `ideas/c10` to `c12`. Eight more creatures in ten sketches, chosen by the
+owner from a researched list: blobfish in three forms, silicon crystal, glass sponge, siphonophore, barreleye, slime mould, Hallucigenia, iron
+snail. Added first; the owner trims later. The owner's correction on the blobfish: it loses its colour with depth like the layers do (pink in the
+runtime, dusty in the linker, silver grey in microcode) and trails code keywords, section names, then instructions; the all-pink one stays as version 1.
+The grey is the game's idea: sources disagree on a living blobfish's colour. Two pairs of agents read them (`ideas/reviews/next.json`,
+`next-readings.json`); the readers had seen the owner's blobfish note, so those three comparisons were not blind.
+`ideas/reviews/owner.json` holds versions the owner chose, which beat the reviewers' favourite (the star stays on theirs).

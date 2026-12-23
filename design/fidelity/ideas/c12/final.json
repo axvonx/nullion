@@ -1,0 +1,128 @@
+[
+ {
+  "id": "barreleye",
+  "name": "Barreleye",
+  "tagline": "Looks up through its own forehead.",
+  "look": "A plum-coloured deep-sea fish with a clear dome for a forehead. Inside it sit two bright green tube eyes.",
+  "why": "Ring −1 sits underneath and watches what runs above it. This fish looks up through its own head, and swings its eyes round to the front when something comes down.",
+  "source": "https://en.wikipedia.org/wiki/Macropinna",
+  "dup": "None in the manual, the layers or the other sketches.",
+  "refs": [
+   {
+    "file": "refs/Barreleye.jpg",
+    "title": "Barreleye",
+    "author": "Unknown",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Opisthoproctus_soleatus.jpg"
+   },
+   {
+    "file": "refs/Barreleye_photo.jpg",
+    "title": "Barreleye, a photo",
+    "author": "Unknown",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Barreleye-fish_GoK.jpg"
+   }
+  ],
+  "took": "The drawing takes the long dark body and small jutting mouth from the engraving, and the clear head with green eyes from the photo.",
+  "layers": [
+   {
+    "layer": "ring-1",
+    "form": "Barreleye",
+    "differs": "Watches a glowing scrap drift down, swings its eyes from up to forward as it comes round, and snaps it up.",
+    "rarity": "rare",
+    "sketch": "barreleye-ring-1"
+   }
+  ]
+ },
+ {
+  "id": "slime-mould",
+  "name": "Slime mould",
+  "tagline": "Tries every way, keeps the one that works.",
+  "look": "A soft yellow blob with two round eyes. It puts out feelers that swell at the tips.",
+  "why": "A real slime mould grows towards food, thickens the path that reaches it and lets the others fade, much as traffic settles onto good routes.",
+  "source": "https://en.wikipedia.org/wiki/Physarum_polycephalum",
+  "dup": "None in the manual, the layers or the other sketches.",
+  "refs": [
+   {
+    "file": "refs/Physarum_polycephalum.jpg",
+    "title": "Slime mould",
+    "author": "frankenstoen",
+    "licence": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Physarum_polycephalum_plasmodium.jpg"
+   }
+  ],
+  "took": "The drawing takes the strong yellow and the fanned tips of the feelers, gathered into one body instead of a net.",
+  "layers": [
+   {
+    "layer": "internet",
+    "form": "Slime mould",
+    "differs": "Feels two ways at once, finds nothing on one side and an oat flake on the other, then hauls the flake in and lets it sink into its body.",
+    "rarity": "uncommon",
+    "sketch": "slime-mould-internet"
+   }
+  ]
+ },
+ {
+  "id": "hallucigenia",
+  "name": "Hallucigenia",
+  "tagline": "First drawn upside down.",
+  "look": "A lilac worm with a long neck, six pairs of pale spines on its back and six pairs of soft legs. It has two eyes and a small round mouth.",
+  "why": "This fossil was first rebuilt upside down and back to front. It suits old code in the libraries that people still have the wrong way round.",
+  "source": "https://en.wikipedia.org/wiki/Hallucigenia",
+  "dup": "None in the manual, the layers or the other sketches.",
+  "refs": [
+   {
+    "file": "refs/Hallucigenia.jpg",
+    "title": "Hallucigenia",
+    "author": "Han Zeng",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:USNM_PAL_83935_Hallucigenia_sparsa_Image_1.jpg"
+   },
+   {
+    "file": "refs/Hallucigenia_now.png",
+    "title": "Hallucigenia as understood now",
+    "author": "Scorpion451",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hallucigenia_Reconstruction_Current_2015.png"
+   }
+  ],
+  "took": "The drawing takes the row of long spines from the fossil, and the long neck, eyes and round mouth from the modern picture.",
+  "layers": [
+   {
+    "layer": "libraries",
+    "form": "Hallucigenia",
+    "differs": "Walks on its legs, rocks to work itself up, tumbles right over, totters back tail first on its spines, and tumbles upright again.",
+    "rarity": "rare",
+    "sketch": "hallucigenia-libraries"
+   }
+  ]
+ },
+ {
+  "id": "iron-snail",
+  "name": "Iron snail",
+  "tagline": "A snail in chain mail.",
+  "look": "A dark snail with an orange spiral on its shell. Two rows of broad, dark iron plates with pale edges overlap round its foot.",
+  "why": "It is a real snail from hot vents that builds iron into its scales and shell. Metal plates on a soft body suit the floor where the transistors are.",
+  "source": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
+  "dup": "Another snail is already proposed for other layers; this one is told apart by its scaled skirt and dark striped shell.",
+  "refs": [
+   {
+    "file": "refs/Scaly_foot_gastropod.png",
+    "title": "Iron-scaled snail",
+    "author": "Chong Chen, Katsuyuki Uematsu, Katrin Linse and Julia D. Sigwart",
+    "licence": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chrysomallon_squamiferum_9.png"
+   }
+  ],
+  "took": "The drawing takes the skirt of pointed overlapping scales and the dark shell with orange bands.",
+  "layers": [
+   {
+    "layer": "cmos",
+    "form": "Iron snail",
+    "differs": "Creeps along, flares its scales and tucks in when a stone falls, lets the stone clang off its shell, then peeps out and goes on.",
+    "rarity": "uncommon",
+    "sketch": "iron-snail-cmos"
+   }
+  ]
+ }
+]

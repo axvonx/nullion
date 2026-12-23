@@ -7,7 +7,9 @@ LY = [((a or b), n.split(' (')[0]) for a, b, n in re.findall(r"(?:'([\w-]+)'|(\w
 NAME = dict(LY); IDS = [k for k, _ in LY]; assert len(IDS) == 34
 CUT = [('Your programs', 'internet', 'runtime'), ('Shared system code', 'libraries', 'userspace'), ('Kernel', 'kernel', 'kernel-arch'), ('Hardware edge', 'drivers', 'firmware'), ('Below the system', 'vmm', 'me-minix-kern'), ('Inside the chip', 'microcode', 'landauer')]
 BAND = {k: n for n, a, b in CUT for k in IDS[IDS.index(a):IDS.index(b) + 1]}; assert set(BAND) == set(IDS), set(IDS) - set(BAND)
-RV = json.loads((R / 'reviews/final.json').read_text()); VI = json.loads((R / 'versions/index.json').read_text())
+RV = json.loads((R / 'reviews/final.json').read_text()); STAR = {k: v['default'] for k, v in RV.items()}
+for k_, v_ in json.loads((R / 'reviews/owner.json').read_text()).items(): RV[k_]['default'] = v_ # the owner's choice of version
+VI = json.loads((R / 'versions/index.json').read_text())
 SI = {x['sketch']: (f.parent.name, x['simple']) for f in R.glob('c[0-9]*/simple.json') for x in json.loads(f.read_text())}
 def pic(d, sk):
     k = RV[sk]['default']
@@ -68,7 +70,7 @@ for c in C:
         if V[0][2] is None: V[0] = ('v1', 'Version 1', next(str(q.relative_to(R)) for q in R.glob(f'[abc][0-9]*/{sk}.webp')))
         last = V[-1][0]; V += [('simple', 'Simpler', f'{SI[sk][0]}/{SI[sk][1]}.webp')] if sk in SI else []
         if len(V) < 2: continue
-        b, com = RV[sk]['default'], RV[sk]['comments']; k = 'simple' if b == 'simple' else 'latest' if b == last else 'earlier'
+        b, com = STAR[sk], RV[sk]['comments']; k = 'simple' if b == 'simple' else 'latest' if b == last else 'earlier'
         if sk in REVISED: ab[k] += 1
         im = ''.join(f'<figure class="{"best" if v == b else ""}"><img src="ideas/{e(q)}" alt="{e(n)}" loading="lazy" width="150" height="120"><figcaption><span>{n}{" ★" if v == b else ""}</span></figcaption></figure>' for v, n, q in V)
         other = '' if b == last else f'<p class="q"><b>{"Version " + last[1:]}:</b> {e(com[last])}</p>'

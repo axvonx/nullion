@@ -88,6 +88,8 @@ mudskipper|Mudskipper|Coast and sea
 puffer|Pufferfish|Coast and sea
 eels|Eel|Coast and sea
 coelacanth|Coelacanth|Deep sea
+blobfish|Blobfish|Deep sea
+barreleye|Barreleye|Deep sea
 lamp-ray|Ray|Coast and sea
 stage-fish|Small shoaling fish|Coast and sea
 fin-swimmer|Big-finned fish|Coast and sea
@@ -114,6 +116,10 @@ trapdoor-spider|Trapdoor spider|Underground
 centipede|Centipede and millipede|Underground
 ''')
 a('Crabs, shells and other small sea life','''
+glass-sponge|Glass sponge and shrimp|Deep sea
+siphonophore|Siphonophore|Deep sea
+iron-snail|Scaly-foot snail|Deep sea
+hallucigenia|Hallucigenia, extinct|Deep sea
 hermit|Hermit crab|Coast and sea
 lobster|Lobster|Coast and sea
 barnacle|Barnacle|Coast and sea
@@ -128,6 +134,7 @@ jellyfish|Jellyfish|Coast and sea
 water-bear|Water bear (tardigrade)|River and pond
 ''')
 a('Plants and fungi','''
+slime-mould|Slime mould (not quite a fungus)|Forest
 fern|Fern|Forest
 mushroom|Mushroom|Forest
 mount-pot|Potted tree|Home and town
@@ -139,4 +146,4 @@ b('Robots and gadgets','bin-bot skate-bot card-bot idle-bot mode-hat gauge-crab 
 b('Tools and machines','boot tick-clock squeezebox full-windsock teapot-418 endless-roll comment-mangle sum-nutcracker loop-unroller stencil-walker one-key self-ladder runaway-quill tear-calendar section-needle sweep-shears hangup-umbrella mm-squeeze blk-retry arch-shutter folding-stair b6-vmm-cuckoo b6-r1-knocker b6-r2-padlock b6-r2-stride b6-r2-press shutting-tap obliging-stamp pretend-typewriter quiet-snuffer barrel-organ sandglass-runner pantograph finish-first-door cm-antenna la-ratchet metronome-toddler bottomless-bin rising-periscope li-opc bg-sidestep bg-wide li-etcher pipe-inchworm arch-tumble')
 b('Furniture, boxes and buildings','late-frame unsaved-door drag-trunk peephole-frame lazy-parcel book-gap book-flapper stand-in made-on-look sch-livelock sch-sofa slip-mouth two-face-post stone-sleeper missing-minute half-hour-house other-window rebuilding-house glove-box fine-work-cabinet b6-ept-drawers b6-ept-screen b6-ept-chalk peek-chest cm-darkblock cm-leak lost-found-sack')
 b('Toys and people-shaped things','coil signal-jack horse core-cast missing-piece b6-r1-key shortcut-tube blk-parity card-swapper bunny-suit three-bead-tumbler two-part-porter')
-b('Pure shapes, light and spirits','dotted-route bouncing-slab dangling-shadow long-shadow mm-tiles mm-wire arch-mosaic waiting-rings bolt-press hollow-bubble fever-haze glitch-spike three-no-wheel unknown-stain li-droplet bg-bloch bg-dots la-hide la-tweezer rut-roller moss-back dust-sleeper buddy-pair place-keeper dust-sheet wafer-roller seed-spider wall-ghost spare-bead slate-puff')
+b('Pure shapes, light and spirits','silicon-crystal dotted-route bouncing-slab dangling-shadow long-shadow mm-tiles mm-wire arch-mosaic waiting-rings bolt-press hollow-bubble fever-haze glitch-spike three-no-wheel unknown-stain li-droplet bg-bloch bg-dots la-hide la-tweezer rut-roller moss-back dust-sleeper buddy-pair place-keeper dust-sheet wafer-roller seed-spider wall-ghost spare-bead slate-puff')

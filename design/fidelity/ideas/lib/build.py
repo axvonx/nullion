@@ -10,6 +10,9 @@ bad, C, by, seen = [], [], {l: [] for l in NAME}, {}
 GONE = json.loads((R / 'replaced.json').read_text()); VI = json.loads((R / 'versions/index.json').read_text())
 SIMPLE = {x['sketch']: dict(x, dir=f.parent.name) for f in R.glob('c[0-9]*/simple.json') for x in json.loads(f.read_text())}
 RV = json.loads((R / 'reviews/final.json').read_text()) if (R / 'reviews/final.json').exists() else {} # sketch -> { default, comments: { v1: ..., simple: ... } }
+OWN = json.loads((R / 'reviews/owner.json').read_text()) # the owner's choice of version beats the reviewers'; the star stays on theirs
+STAR = {k: v['default'] for k, v in RV.items()}
+for k, v in OWN.items(): RV[k]['default'] = v
 REV = {x['sketch'] for f in R.glob('revise/a*.json') for x in json.loads(f.read_text())} # yesterday's redraws: only their pick keys need this now
 def versions(d, l): # [(key, label, picture)] oldest first, the simple redraw last
     sk = l['sketch']; v = [(f"v{x['v']}", f"Version {x['v']}", f"versions/{sk}/v{x['v']}.webp") for x in VI.get(sk, [])] or [('v1', 'Version 1', f'{d}/{sk}.webp')]
@@ -53,7 +56,7 @@ for d in sorted(R.glob('[abc][0-9]*/'), key=lambda p: (p.name[0], int(p.name[1:]
         for r in c.get('refs', []):
             if not (d / 'refs' / pathlib.Path(r['file']).name).exists() and not (d / r['file']).exists() and not (R / 'refs' / pathlib.Path(r['file']).name).exists(): bad.append(f"{c['id']}: no picture {r['file']}")
 for l, v in by.items():
-    k = sum(c['dir'][0] == 'c' for c, _ in v) + sum(x['sketch'] in SIMPLE for _, x in v)
+    k = sum(c['dir'][0] == 'c' and int(c['dir'][1:]) < 10 for c, _ in v) + sum(x['sketch'] in SIMPLE for _, x in v)
     if not 3 <= k <= 5: bad.append(f'{l}: {k} simple ones')
 ALLSK = {x['sketch'] for v in by.values() for _, x in v}; bad += [f'simple.json: no sketch {k}' for k in set(SIMPLE) - ALLSK] + [f'review of an unknown sketch {k}' for k in set(RV) - ALLSK]
 n = sum(map(len, by.values())); print(f'{len(C)} creatures, {n} placements, layers {min(map(len, by.values()))} to {max(map(len, by.values()))}')
@@ -70,7 +73,7 @@ def tile(c, l):
     V = versions(c['dir'], l); rv = RV.get(sk, {}); com = rv.get('comments', {}); dv = rv.get('default') or V[-1][0]; was = [x[0] for x in V if x[0] != 'simple'][-1]
     st = 'new' if c['dir'][0] == 'c' else ''; tags = ' '.join(filter(None, ['simple' if st or sk in SIMPLE else '', 'many' if len(V) > 1 else '', 'split' if rv.get('split') else ''])); cur = next(x for x in V if x[0] == dv)
     txt = lambda key: SIMPLE[sk]['differs'] if key == 'simple' else l['differs'] if key == was else '' # what happens is only written down for the newest and the simple one
-    strip = '' if len(V) == 1 else '<div class="vs" role="group" aria-label="Versions">' + ''.join(f'<button type="button" data-v="{key}" data-src="ideas/{e(p)}" data-c="{e(com.get(key, ""))}" data-t="{e(txt(key))}" aria-pressed="{str(key == dv).lower()}"><img loading="lazy" width="150" height="120" src="ideas/{e(p)}" alt=""><span>{lab}{" ★" if key == dv else ""}</span></button>' for key, lab, p in V) + '</div>'
+    strip = '' if len(V) == 1 else '<div class="vs" role="group" aria-label="Versions">' + ''.join(f'<button type="button" data-v="{key}" data-src="ideas/{e(p)}" data-c="{e(com.get(key, ""))}" data-t="{e(txt(key))}" aria-pressed="{str(key == dv).lower()}"><img loading="lazy" width="150" height="120" src="ideas/{e(p)}" alt=""><span>{lab}{" ★" if key == STAR.get(sk) else ""}{" (yours)" if OWN.get(sk) == key else ""}</span></button>' for key, lab, p in V) + '</div>'
     return f'''<article class="t" data-k="{e(k)}" data-n="{e(l["form"])}" data-l="{e(NAME[l["layer"]])}" data-r="{l["rarity"]}" data-s="{tags}" data-v="{dv}" data-was="{was}"><img class="sp" loading="lazy" width="150" height="120" src="ideas/{e(cur[2])}" alt="{e(l["form"])}">{strip}
 <h3><span>{e(l["form"])}{f" <i>{st}</i>" if st else ""}</span><span class="r {l["rarity"]}">{l["rarity"]}</span></h3><p class="does">{e(txt(dv))}</p><p class="com">{e(com.get(dv, ""))}</p>{f'<p class="also"><b>{e(c["name"])}</b>, also in {others}</p>' if others else ''}
 <details><summary>Why, and the duplicate check</summary><p>{e(c["look"])}</p><p>{e(c["why"])}</p><p><b>Duplicate check.</b> {e(c["dup"])}</p>{f'<div class="refs">{rf}</div><p class="cap">{e(c.get("took") or "")} Pictures: {cr}.</p>' if rf else '<p class="cap">Drawn without a reference picture.</p>'}</details>

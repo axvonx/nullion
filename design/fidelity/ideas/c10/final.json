@@ -1,0 +1,51 @@
+[
+ {
+  "id": "blobfish",
+  "name": "Blobfish",
+  "tagline": "Soft and pink up top, a proper grey fish deeper down.",
+  "look": "A soft fellow with small dark eyes, a big droopy nose and a downturned mouth. High up it is a pink wobbling lump, lower down it has set halfway and faded to a dusty pink, and at the bottom it is a firm little silver-grey fish.",
+  "why": "A real blobfish holds a fishier shape in the deep and sags when hauled up, and the same change runs through the stack: what can still be anything at run time is more fixed the further down it goes. The stack loses its colour on the way down, and the fish loses it too.",
+  "source": "https://en.wikipedia.org/wiki/Psychrolutes_marcidus (gelatinous flesh, deep water); National Geographic on its shape at depth",
+  "dup": "Not the helper blobs or gel blob: those are round, plain jelly that hops; this one has a nose and a frown, and changes shape.",
+  "refs": [
+   {
+    "file": "refs/psychrolutes-marcidus.jpg",
+    "title": "Blobfish, its real shape",
+    "author": "Alan Riverstone McCulloch (1885-1925)",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Psychrolutes_marcidus.jpg"
+   },
+   {
+    "file": "refs/psychrolutes-phrictus.jpg",
+    "title": "Its cousins, hauled up",
+    "author": "NOAA Alaska Fisheries Science Center",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Psychrolutes_phrictus.jpg"
+   }
+  ],
+  "took": "From the hauled-up cousins, the speckled skin, big soft snout and glum mouth, and their pink for the top form; from the drawing, the big head, the tail that narrows, the long back fin and the fan tail.",
+  "layers": [
+   {
+    "layer": "runtime",
+    "form": "Shapeless",
+    "differs": "Wobbles on the floor, keeps half turning into a cat, a mushroom and a teapot, then slumps back, while the words class, new and if rise off it.",
+    "rarity": "uncommon",
+    "sketch": "blobfish-runtime"
+   },
+   {
+    "layer": "linker",
+    "form": "Half set",
+    "differs": "Faded to a dusty pink, with a proper head and one fin, it rows itself once round under the section names .text, .data and .bss, then sags, dizzy, and pops back up.",
+    "rarity": "uncommon",
+    "sketch": "blobfish-linker"
+   },
+   {
+    "layer": "microcode",
+    "form": "Set",
+    "differs": "Silver grey, with all its fins, it swims ahead with mov, add and ret drifting off behind its tail, then turns a little, opens wide and swallows a crumb.",
+    "rarity": "rare",
+    "sketch": "blobfish-microcode"
+   }
+  ]
+ }
+]

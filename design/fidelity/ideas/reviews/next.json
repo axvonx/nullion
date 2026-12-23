@@ -1,0 +1,75 @@
+{
+ "silicon-crystal-litho": {
+  "default": "v1",
+  "split": false,
+  "comments": {
+   "v1": "The growth reads clearly and the smile-and-sparkle is a nice payoff. I can't tell what it is, so after a few days it would be just a shape that inflates."
+  }
+ },
+ "glass-sponge-vmm": {
+  "default": "v1",
+  "split": false,
+  "comments": {
+   "v1": "A lovely structure and a sweet ending with the two meeting. The escape attempt is ambiguous because it just overlaps the bars, so show it bump or squeeze."
+  }
+ },
+ "siphonophore-kernel-sched": {
+  "default": "v1",
+  "split": false,
+  "comments": {
+   "v1": "The lump travelling along is a nice idea, but everything is small and busy. The colour changes don't build up one by one, so the ending comes out of nowhere."
+  }
+ },
+ "barreleye-ring-1": {
+  "default": "v1",
+  "split": false,
+  "comments": {
+   "v1": "The best of the lot: one clear action, and the swivelling eyes are delightful. I would happily see it every day."
+  }
+ },
+ "slime-mould-internet": {
+  "default": "v1",
+  "split": false,
+  "comments": {
+   "v1": "Very likeable face and the eating is pleasant. The long arm the wrong way and the stray stick muddy an otherwise simple snack."
+  }
+ },
+ "hallucigenia-libraries": {
+  "default": "v1",
+  "split": false,
+  "comments": {
+   "v1": "The two-way-up walker is a good, readable gag. The flip needs to be seen happening, and the upturned purple legs get muddy."
+  }
+ },
+ "iron-snail-cmos": {
+  "default": "v1",
+  "split": false,
+  "comments": {
+   "v1": "A clear, satisfying little event that I would enjoy seeing. Give the rock a harder impact so the bounce feels earned."
+  }
+ },
+ "blobfish-linker": {
+  "default": "v2",
+  "split": false,
+  "comments": {
+   "v1": "The blobby turn is funny and very readable. Nothing really happens beyond the turn.",
+   "v2": "The sleepy slump is a nice ending and the duller colour feels deeper or wearier. The tiny labels are hard to read and don't seem connected to anything the fish does."
+  }
+ },
+ "blobfish-microcode": {
+  "default": "v2",
+  "split": false,
+  "comments": {
+   "v1": "The flecks give a good sense of swimming. The eating barely registers.",
+   "v2": "The gulp is clear and the ghostly grey suits a deep creature. Without the flecks it feels more static, and the words read as floating captions."
+  }
+ },
+ "blobfish-runtime": {
+  "default": "v2",
+  "split": true,
+  "comments": {
+   "v1": "The shapeshifting is delightful, and the cat and teapot read at once. The pointed shape with the orange piece is unclear.",
+   "v2": "Cat, mushroom and teapot are three instantly readable shapes. The small words compete with the shapes and don't visibly cause them."
+  }
+ }
+}

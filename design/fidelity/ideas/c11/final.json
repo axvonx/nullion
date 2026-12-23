@@ -1,0 +1,86 @@
+[
+ {
+  "id": "silicon-crystal",
+  "name": "Silicon crystal",
+  "tagline": "From a speck to a shining bullet.",
+  "look": "A tiny grey crystal with big eyes sits on the floor. It draws up a thin neck, a pointed shoulder opens out at its foot and a flat-sided body lengthens under it; it hops while a mirror flash runs round its faces, then shrinks back the same way.",
+  "why": "The silicon for chips is grown from a small seed, first through a thin neck that lets the flaws run out at its sides, and then as one wide flawless crystal.",
+  "source": "https://doi.org/10.1063/1.1702390 (Dash, 1959, the neck) and https://en.wikipedia.org/wiki/Czochralski_method",
+  "dup": "The crystal puller is a bead that draws a crystal out of a pool; this one is the crystal itself, and nothing pulls it.",
+  "refs": [
+   {
+    "file": "refs/silicon-crystal.jpg",
+    "title": "Single-crystal silicon boule",
+    "author": "Sebastian Wallroth",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Single-crystal_silicon_boule.jpg"
+   }
+  ],
+  "took": "I took the shape of the grown crystal in the picture, a thin stalk, a pointed shoulder and a long body, and drew it with flat faces and sharp edges so that it reads as crystal.",
+  "layers": [
+   {
+    "layer": "litho",
+    "form": "Silicon crystal",
+    "differs": "It grows from a seed into a shiny bullet and settles back.",
+    "rarity": "uncommon",
+    "sketch": "silicon-crystal-litho"
+   }
+  ]
+ },
+ {
+  "id": "glass-sponge",
+  "name": "Glass sponge",
+  "tagline": "A glass house for two, with no way out.",
+  "look": "A curved, see-through cage of glass threads with a domed lid and a beard of fine roots, and two shrimp living inside. One gets its head and claws out through a gap, sticks there and wriggles, pulls back in, and the other comes down to nuzzle it.",
+  "why": "A real glass sponge builds its skeleton of silica, the stuff chips start from, and often houses a pair of shrimp that grow too big to leave.",
+  "source": "https://en.wikipedia.org/wiki/Venus%27_flower_basket",
+  "dup": "A home that cannot be left, which suits guests in a virtual machine; no other sponge or cage lives among the critters here.",
+  "refs": [
+   {
+    "file": "refs/glass-sponge.jpg",
+    "title": "Euplectella aspergillum",
+    "author": "NOAA Okeanos Explorer Program",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Euplectella_aspergillum_Okeanos.jpg"
+   }
+  ],
+  "took": "I took the pale open mesh, the tall tube that widens upward and its rimmed top from the picture; the lid, the curve and the beard of roots are how the species is usually drawn, from memory.",
+  "layers": [
+   {
+    "layer": "vmm",
+    "form": "Glass sponge",
+    "differs": "One shrimp tries to squeeze out, cannot, and is comforted by the other.",
+    "rarity": "rare",
+    "sketch": "glass-sponge-vmm"
+   }
+  ]
+ },
+ {
+  "id": "siphonophore",
+  "name": "Siphonophore",
+  "tagline": "Many little ones, one animal.",
+  "look": "A slanting orange stem carries a lookout at the front, four blue swimming bells that all have the same face and a frilly fisher at the back. The fisher pops a glowing crumb into its mouth, the lump travels up the stem lighting each one in turn, and they all blush together.",
+  "why": "A siphonophore is a colony of genetically identical members, each built for one job, that behaves as a single animal.",
+  "source": "https://en.wikipedia.org/wiki/Siphonophorae",
+  "dup": "A chain like the looper, but it is many faces sharing one stem rather than one body.",
+  "refs": [
+   {
+    "file": "refs/siphonophore.jpg",
+    "title": "Marrus orthocanna",
+    "author": "Kevin Raskoff, California State University Monterey Bay",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Marrus_orthocanna_crop.jpg"
+   }
+  ],
+  "took": "I took the orange stem, the float at the tip, the paired clear bells with rimmed openings and the frilly orange tail from the picture.",
+  "layers": [
+   {
+    "layer": "kernel-sched",
+    "form": "Siphonophore",
+    "differs": "Each member does one job, and one catch feeds them all.",
+    "rarity": "uncommon",
+    "sketch": "siphonophore-kernel-sched"
+   }
+  ]
+ }
+]

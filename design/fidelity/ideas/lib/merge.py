@@ -24,6 +24,7 @@ for s,L in per.items():
     if len(top)>1 and top[0][1]==top[1][1]: tie.append(s)
     d=top[0][0]; best=[x for x in L if x['rank'][0]==d]; best.sort(key=lambda x:x['sure']!='clear')
     fin[s]={'default':d,'split':len(top)>1,'comments':{k:v['comment'].strip() for k,v in best[0]['v'].items()}}
+fin.update(json.loads((R/'reviews/next.json').read_text())) # the owner's later additions (sets c10 and up), read in their own small round
 (R/'reviews').mkdir(exist_ok=True); (R/'reviews/all.json').write_text(json.dumps(per,indent=1,ensure_ascii=False)); (R/'reviews/final.json').write_text(json.dumps(fin,indent=1,ensure_ascii=False)); (R/'reviews/tie.txt').write_text(','.join(sorted(tie)))
 one=[s for s in V if len(per.get(s,[]))<2]
 print('\n'.join(bad[:30])); print(len(fin),'settled,',len(tie),'need a third reader,',len(one),'with fewer than two readings')
