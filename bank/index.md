@@ -13,7 +13,7 @@
 | chart-type | Name a type of chart or plot | data-graphics-algorithms | draft | 209 | 207 | 3 |
 | clustering-algorithm | Name a clustering algorithm | data-graphics-algorithms | approved | 205 | 204 | 9 |
 | collision-detection-algorithm | Name a collision detection algorithm | data-graphics-algorithms | approved | 96 | 95 | 2 |
-| color-space | Name a color space | data-graphics-algorithms | approved | 230 | 229 | 27 |
+| color-space | Name a color space | data-graphics-algorithms | approved | 229 | 228 | 27 |
 | column-encoding-scheme | Name a column encoding scheme | data-graphics-algorithms | approved | 90 | 89 | 14 |
 | combinatorial-optimization-heuristic | Name a combinatorial optimization heuristic | data-graphics-algorithms | approved | 269 | 267 | 9 |
 | complexity-class | Name a complexity class | data-graphics-algorithms | approved | 478 | 476 | 27 |
@@ -71,7 +71,7 @@
 | texture-compression-format | Name a texture compression format | data-graphics-algorithms | approved | 59 | 58 | 8 |
 | time-series-database | Name a time-series database | data-graphics-algorithms | approved | 104 | 102 | 6 |
 | typeface | Name a font or typeface | data-graphics-algorithms | approved | 3660 | 3658 | 177 |
-| video-codec | Name a video codec | data-graphics-algorithms | approved | 360 | 359 | 22 |
+| video-codec | Name a video codec | data-graphics-algorithms | approved | 358 | 357 | 22 |
 | android-version | Name an Android version | everyday-computing | draft | 24 | 23 | 0 |
 | antivirus | Name an antivirus program | everyday-computing | draft | 83 | 82 | 4 |
 | app-store | Name an app store or game store | everyday-computing | draft | 79 | 77 | 5 |
@@ -188,7 +188,7 @@
 | block-cipher | Name a block cipher | hardware-security-history | approved | 160 | 159 | 2 |
 | bluetooth-profile | Name a Bluetooth profile | hardware-security-history | approved | 91 | 90 | 1 |
 | bootloader | Name a bootloader | hardware-security-history | approved | 130 | 129 | 3 |
-| bus-standard | Name a computer bus or peripheral interface standard | hardware-security-history | approved | 366 | 365 | 27 |
+| bus-standard | Name a computer bus or peripheral interface standard | hardware-security-history | approved | 365 | 364 | 27 |
 | calculator | Name a calculator | hardware-security-history | draft | 192 | 191 | 5 |
 | cartridge-chip | Name a cartridge enhancement chip or mapper | hardware-security-history | draft | 57 | 55 | 2 |
 | certificate-authority | Name a certificate authority | hardware-security-history | draft | 54 | 53 | 1 |
@@ -295,7 +295,7 @@
 | javascript-builtin | Name a JavaScript built-in | languages-tools | draft | 321 | 320 | 0 |
 | javascript-engine | Name a JavaScript engine | languages-tools | approved | 76 | 75 | 12 |
 | language-designer | Name a programming language designer | languages-tools | approved | 329 | 328 | 25 |
-| language-feature | Name a programming language feature | languages-tools | approved | 749 | 748 | 178 |
+| language-feature | Name a programming language feature | languages-tools | approved | 680 | 679 | 178 |
 | logging-library | Name a logging library | languages-tools | approved | 157 | 156 | 7 |
 | markup-language | Name a markup language | languages-tools | approved | 328 | 327 | 12 |
 | nodejs-core-module | Name a Node.js core module | languages-tools | draft | 57 | 55 | 2 |
@@ -353,7 +353,7 @@
 | http-header | Name an HTTP header | os-systems | draft | 196 | 195 | 0 |
 | http-status-code | Name an HTTP status code | os-systems | approved | 64 | 62 | 0 |
 | identity-provider | Name an identity or single sign-on product | os-systems | draft | 0 | 0 | 0 |
-| ieee-802-standard | Name an IEEE 802 standard | os-systems | approved | 472 | 471 | 34 |
+| ieee-802-standard | Name an IEEE 802 standard | os-systems | approved | 432 | 431 | 34 |
 | job-scheduler | Name a job scheduler or workload manager | os-systems | draft | 66 | 65 | 5 |
 | kubernetes-resource-kind | Name a Kubernetes resource kind | os-systems | approved | 85 | 84 | 6 |
 | linux-boot-parameter | Name a Linux kernel boot parameter | os-systems | approved | 262 | 261 | 0 |
@@ -361,34 +361,34 @@
 | linux-device-node | Name a Linux device node | os-systems | approved | 203 | 201 | 0 |
 | linux-errno | Name a Linux errno value | os-systems | approved | 153 | 151 | 0 |
 | linux-ioctl-request | Name a Linux ioctl request | os-systems | retired | 0 | 0 | 7 |
-| linux-kernel-config-option | Name a Linux kernel config option | os-systems | approved | 372 | 370 | 113 |
+| linux-kernel-config-option | Name a Linux kernel config option | os-systems | approved | 369 | 367 | 113 |
 | linux-kernel-thread | Name a Linux kernel thread | os-systems | approved | 123 | 122 | 0 |
 | linux-network-interface-type | Name a Linux network interface type | os-systems | approved | 77 | 76 | 17 |
 | linux-perf-event | Name a Linux perf event | os-systems | approved | 172 | 171 | 1 |
 | linux-sysctl-key | Name a Linux sysctl key | os-systems | approved | 317 | 315 | 3 |
 | linux-system-call | Name a Linux system call | os-systems | approved | 666 | 664 | 0 |
 | linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 291 | 281 | 17 |
-| lock | Name a type of lock | os-systems | approved | 176 | 70 | 11 |
+| lock | Name a type of lock | os-systems | approved | 174 | 68 | 12 |
 | macho-load-command | Name a Mach-O load command | os-systems | retired | 0 | 0 | 7 |
 | macos-command | Name a macOS command | os-systems | draft | 0 | 0 | 0 |
 | memory-allocator | Name a memory allocator | os-systems | approved | 127 | 126 | 4 |
 | memory-consistency-model | Name a memory consistency model | os-systems | approved | 95 | 93 | 4 |
 | microsoft-api | Name a Microsoft API or framework | os-systems | draft | 160 | 159 | 1 |
 | monitoring-system | Name a monitoring system | os-systems | approved | 438 | 437 | 121 |
-| network-protocol | Name a network protocol | os-systems | approved | 1403 | 1401 | 57 |
+| network-protocol | Name a network protocol | os-systems | approved | 1401 | 1399 | 57 |
 | nvme-command | Name an NVMe command | os-systems | retired | 0 | 0 | 7 |
 | operating-system | Name an operating system | os-systems | approved | 3117 | 3095 | 32 |
-| routing-protocol | Name a routing protocol | os-systems | approved | 142 | 140 | 6 |
-| scheduling-algorithm | Name a scheduling algorithm | os-systems | approved | 252 | 250 | 13 |
+| routing-protocol | Name a routing protocol | os-systems | approved | 141 | 139 | 6 |
+| scheduling-algorithm | Name a scheduling algorithm | os-systems | approved | 248 | 246 | 13 |
 | self-hosted-app | Name a self-hosted app | os-systems | draft | 296 | 295 | 3 |
-| socket-address-family | Name a socket address family | os-systems | approved | 101 | 100 | 2 |
+| socket-address-family | Name a socket address family | os-systems | approved | 100 | 99 | 2 |
 | sysinternals-tool | Name a Sysinternals tool | os-systems | draft | 85 | 84 | 0 |
 | systemd-directive | Name a systemd unit directive | os-systems | approved | 516 | 515 | 1 |
 | tcp-congestion-control-algorithm | Name a TCP congestion control algorithm | os-systems | approved | 112 | 111 | 7 |
 | tls-extension | Name a TLS extension | os-systems | retired | 0 | 0 | 7 |
-| unix-command | Name a Unix command | os-systems | approved | 1076 | 1074 | 22 |
-| unix-daemon | Name a Unix daemon | os-systems | approved | 1291 | 1290 | 4 |
-| unix-shell | Name a Unix shell | os-systems | approved | 90 | 89 | 10 |
+| unix-command | Name a Unix command | os-systems | approved | 1075 | 1073 | 22 |
+| unix-daemon | Name a Unix daemon | os-systems | approved | 1287 | 1286 | 4 |
+| unix-shell | Name a Unix shell | os-systems | approved | 89 | 88 | 10 |
 | unix-signal | Name a Unix signal | os-systems | approved | 68 | 66 | 25 |
 | well-known-ip-address | Name a well-known IP address | os-systems | draft | 100 | 99 | 5 |
 | well-known-port | Name a well-known port number | os-systems | draft | 703 | 701 | 23 |
