@@ -1,7 +1,7 @@
 // The animatic editor: preview, the current shot's details, and a timeline. It knows nothing about any one film;
 // a board (art/animatic/README.md) supplies the shots, the picks and the function that draws a frame.
-import { FPS, cuesBetween, locate, roundSec, startOf, timeOf, total } from './film.js';
-import { SOUNDS, wake } from './sound.js';
+import { cuesBetween, locate, roundSec, startOf, timeOf, total } from './film.js';
+import { SOUNDS, kit, wake } from './sound.js';
 import { makeStore } from './store.js';
 
 const $ = (id) => document.getElementById(id);
@@ -10,7 +10,7 @@ const s1 = (n) => `${n.toFixed(1)} s`;
 const THUMB_H = 88; // drawn at twice the size shown
 
 /** A mistake in a board stops the page with its reason, rather than showing half a film. */
-function validate({ id, title, shapes, shots, picks, frame, load }) {
+function validate({ id, title, shapes, shots, picks, frame, load, sounds }) {
   const need = (ok, why) => { if (!ok) throw new Error(`board: ${why}`); };
   need(id && title && Object.keys(shapes).length && shots.length, 'needs an id, a title, shapes and shots');
   need(typeof frame === 'function' && typeof load === 'function', 'needs load() and frame()');
@@ -18,13 +18,15 @@ function validate({ id, title, shapes, shots, picks, frame, load }) {
   need(ids.size === shots.length, 'two shots share an id');
   for (const s of shots) {
     need(s.sec > 0 && s.name && s.words, `shot ${s.id} needs a name, words and a length`);
-    for (const [u, name] of s.cues ?? []) need(u >= 0 && u <= 1 && name in SOUNDS, `shot ${s.id} has a bad cue ${u} ${name}`);
+    for (const [u, name] of s.cues ?? []) need(u >= 0 && u <= 1 && name && (sounds || name in SOUNDS), `shot ${s.id} has a bad cue ${u} ${name}`);
   }
-  for (const p of picks) need(ids.has(p.shot) && p.rec in p.choices, `pick ${p.id} names an unknown shot or choice`);
+  for (const p of picks) need((!p.shot || ids.has(p.shot)) && p.rec in p.choices, `pick ${p.id} names an unknown shot or choice`);
+  const usual = Object.fromEntries(picks.map((p) => [p.id, p.rec])), names = new Set(shots.flatMap((s) => (s.cues ?? []).map(([, name]) => name)));
+  if (sounds) for (const p of picks) for (const v of Object.keys(p.choices)) { const set = sounds({ ...usual, [p.id]: v }); for (const n of names) need(set[n] ?? SOUNDS[n], `no sound called ${n} when ${p.id} is ${v}`); }
 }
 
 export async function mount(board) {
-  const { shots, picks, shapes } = board, shapeIds = Object.keys(shapes), order = shots.map((s) => s.id).join();
+  const { shots, picks, shapes } = board, shapeIds = Object.keys(shapes), order = shots.map((s) => s.id).join(), FPS = board.fps ?? 30;
   validate(board);
   const defaults = () => ({ shots: order, secs: shots.map((s) => s.sec), started: shots.map((s) => s.sec), picks: Object.fromEntries(picks.map((p) => [p.id, p.rec])), notes: [] });
 
@@ -72,6 +74,7 @@ export async function mount(board) {
 
   /* ---- playback ---- */
   let clock = 0, heard = null;
+  const sound = (name) => { const f = board.sounds?.(doc.picks)[name] ?? SOUNDS[name]; if (!f) throw new Error(`no sound called ${name}`); return f; };
   function setPlaying(on) { playing = on; $('play').textContent = on ? 'Pause' : 'Play'; }
   function play() {
     if (playing) return setPlaying(false);
@@ -85,7 +88,7 @@ export async function mount(board) {
     if ($('loop').checked && (t >= end || here().i !== from.i)) { t = startOf(doc.secs, from.i) + 1e-4; heard = null; }
     if (t >= end) { t = end; setPlaying(false); }
     const at = here();
-    if ($('sound').checked) cuesBetween(shots, heard, at).forEach((name) => SOUNDS[name]());
+    if ($('sound').checked) cuesBetween(shots, heard, at).forEach(({ name, i }) => sound(name)(kit, i));
     heard = at; show(false);
     if (playing) requestAnimationFrame(tick);
   }
@@ -97,9 +100,9 @@ export async function mount(board) {
     const { i } = here(), s = shots[i];
     $('name').replaceChildren(el('b', { textContent: `${i + 1} ` }), s.name);
     $('sec').textContent = s1(doc.secs[i]); $('words').textContent = s.words; $('prev').disabled = i === 0; $('next').disabled = i === shots.length - 1;
-    $('picks').replaceChildren(...picks.filter((p) => p.shot === s.id).map((p) => el('fieldset', {}, el('legend', { textContent: p.ask }),
+    $('picks').replaceChildren(...picks.filter((p) => !p.shot || p.shot === s.id).map((p) => el('fieldset', {}, el('legend', { textContent: p.ask }),
       ...Object.entries(p.choices).map(([v, label]) => el('label', {}, el('input', { type: 'radio', name: p.id, value: v, checked: doc.picks[p.id] === v, onchange: () => edit((d) => { d.picks[p.id] = v; }) }), el('span', { textContent: label + (v === p.rec ? ' (recommended)' : '') }))),
-      el('p', { textContent: p.why }))));
+      ...(p.pictures ? [el('img', { src: p.pictures[doc.picks[p.id]][0], alt: '' }), el('p', { textContent: p.pictures[doc.picks[p.id]][1] })] : []), el('p', { textContent: p.why }))));
     const mine = doc.notes.filter((n) => n.shot === s.id).sort((a, b) => a.u - b.u);
     $('notes').replaceChildren(...mine.map((n) => el('li', {}, el('button', { className: 'to', textContent: `${s1(noteTime(n))}  ${n.text}`, onclick: () => seek(noteTime(n)) }), el('button', { textContent: '×', ariaLabel: `Delete note: ${n.text}`, onclick: () => edit((d) => { d.notes = d.notes.filter((x) => x.id !== n.id); }) }))));
     document.querySelectorAll('.clip').forEach((c, k) => c.classList.toggle('on', k === i));
@@ -186,5 +189,5 @@ export async function mount(board) {
 
   await board.load(); await document.fonts.ready;
   adopt(store.load()); setPlaying(false); fit(); refresh(); store.listen();
-  window.animatic = { seek, play, get state() { return { ...doc, t, playing, frames: show.count }; } }; // for check.mjs and the console
+  window.animatic = { fps: FPS, seek, play, pick: (id, v) => edit((d) => { d.picks[id] = v; }), get state() { return { ...doc, t, playing, frames: show.count }; } }; // for check.mjs and the console
 }

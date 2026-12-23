@@ -22,6 +22,7 @@ await new Promise((r) => server.once('listening', r));
 const profile = mkdtempSync(join(tmpdir(), 'animatic-'));
 const chrome = spawn(CHROME, ['--headless=new', '--mute-audio', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
 const stop = async (code) => { const gone = new Promise((r) => chrome.once('exit', r)); chrome.kill(); await gone; rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 }); process.exit(code); };
+process.on('exit', () => chrome.kill()); // a crash in here must not leave the browser running
 setTimeout(() => { console.error('FAIL timed out after 55 s'); void stop(1); }, 55_000).unref();
 const port = await new Promise((r) => { let s = ''; chrome.stderr.on('data', (d) => { s += d; const m = /ws:\/\/127\.0\.0\.1:(\d+)/.exec(s); if (m) r(m[1]); }); });
 let tab; while (!tab) { tab = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find((t) => t.type === 'page'); if (!tab) await sleep(50); }
@@ -76,7 +77,7 @@ ok('dragging an edge lengthens its shot, and the edge stays under the pointer', 
 ok('cuts still line up', (await cutsOff()) < 2);
 await key('z'); ok('undo', (await state()).secs[0] === first.secs[0]);
 await ev('animatic.seek(0.5)'); await key('ArrowDown'); const at2 = (await state()).t; ok('down goes to the next shot', Math.abs(at2 - first.secs[0]) < 0.01);
-await key('ArrowRight'); ok('right steps one frame', Math.abs((await state()).t - at2 - 1 / 30) < 0.02);
+await key('ArrowRight'); ok('right steps one frame', Math.abs((await state()).t - at2 - 1 / (await ev('animatic.fps'))) < 0.01);
 await key(']'); now = await state(); ok('] lengthens the shot on screen', Math.abs(now.secs[1] - first.secs[1] - 0.1) < 1e-6); await key('z');
 
 /* notes: typing must not trigger shortcuts */
@@ -110,8 +111,9 @@ await replay(base); now = await state();
 
 /* playback */
 await ev('animatic.seek(0)');
-const run = await ev('(async () => { const from = animatic.state.frames, t0 = performance.now(); animatic.play(); while (animatic.state.playing) await new Promise(requestAnimationFrame); return { took: (performance.now() - t0) / 1000, frames: animatic.state.frames - from }; })()');
-const want = sum(now.secs); ok('plays for its stated length', Math.abs(run.took - want) < 0.1, `${run.took.toFixed(2)} of ${want.toFixed(2)} s`); ok('holds 30 frames a second', run.frames / run.took > 28.5, (run.frames / run.took).toFixed(1));
+await sleep(1500); // the first second after a load goes to decoding pictures
+const run = await ev('(async () => { animatic.play(); const from = animatic.state.frames, t0 = performance.now(); /* the first play() also starts the audio */ while (animatic.state.playing) await new Promise(requestAnimationFrame); return { took: (performance.now() - t0) / 1000, frames: animatic.state.frames - from }; })()');
+const want = sum(now.secs); ok('plays for its stated length', Math.abs(run.took - want) < 0.1, `${run.took.toFixed(2)} of ${want.toFixed(2)} s`); const fps = await ev('animatic.fps'); ok(`holds ${fps} frames a second`, run.frames / run.took > fps * 0.95, (run.frames / run.took).toFixed(1));
 
 if (shots) { let t = 0; for (let i = 0; i < now.secs.length; i++) { await ev(`animatic.seek(${t + now.secs[i] * 0.8})`); await picture(`shot-${String(i + 1).padStart(2, '0')}`); t += now.secs[i]; } }
 await size(420, 860); ok('no sideways scroll on a phone', await ev('document.documentElement.scrollWidth <= innerWidth')); await picture('phone');

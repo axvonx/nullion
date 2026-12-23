@@ -1,5 +1,5 @@
 // Time arithmetic for a film of consecutive shots. `secs` holds each shot's length; `u` runs 0..1 through one shot.
-export const FPS = 30, MIN_SEC = 0.3;
+export const MIN_SEC = 0.3;
 
 export const total = (secs) => secs.reduce((a, b) => a + b, 0);
 export const startOf = (secs, i) => total(secs.slice(0, i));
@@ -13,8 +13,8 @@ export function locate(secs, t) {
   return { i, u: Math.max(0, Math.min(1, t / secs[i])) };
 }
 
-/** Cues ([u, sound]) passed when playback moves from `a` to `b` (as from `locate`); `a` null means playback just began. */
+/** Cues ([u, sound, count]) passed when playback moves from `a` to `b` (as from `locate`); `a` null means playback just began. */
 export function cuesBetween(shots, a, b) {
   const fresh = !a || a.i !== b.i;
-  return (shots[b.i].cues ?? []).filter(([u]) => u <= b.u && (fresh || u > a.u)).map(([, name]) => name);
+  return (shots[b.i].cues ?? []).filter(([u]) => u <= b.u && (fresh || u > a.u)).map(([, name, i = 0]) => ({ name, i }));
 }
