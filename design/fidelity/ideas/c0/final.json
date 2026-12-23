@@ -1,0 +1,222 @@
+[
+ {
+  "id": "echo-hare",
+  "name": "Echo hare",
+  "tagline": "It thumps the snow and waits to hear back.",
+  "look": "A white snow hare with long ears tipped in blue. A ring runs out from its thump and comes back before one ear flicks up and it hops.",
+  "why": "Ping sends a small message to a far machine and times how long the echo takes to return.",
+  "source": "https://en.wikipedia.org/wiki/Ping_(networking_utility)",
+  "dup": "The marmot also waits, but in a pair about clashing.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "internet",
+    "form": "Echo hare",
+    "differs": "Thumps, holds very still while the ring goes out and returns, pricks an ear and hops.",
+    "rarity": "common",
+    "sketch": "echo-hare-internet"
+   }
+  ]
+ },
+ {
+  "id": "shuffle-buntings",
+  "name": "Shuffling buntings",
+  "tagline": "They do not sit still until they are in order.",
+  "look": "Four tiny round snow birds, each a different blue. They land one by one in a jumble, hop past one another until they run from pale to dark, and leave one by one.",
+  "why": "Pieces of a message can arrive out of order, and are put back in order before anyone reads them.",
+  "source": "https://en.wikipedia.org/wiki/Out-of-order_delivery",
+  "dup": "The carrier is a single white bird.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "internet",
+    "form": "Shuffling buntings",
+    "differs": "Lands one at a time, sorts itself hop by hop and leaves.",
+    "rarity": "uncommon",
+    "sketch": "shuffle-buntings-internet"
+   }
+  ]
+ },
+ {
+  "id": "cookie-mouse",
+  "name": "Cookie mouse",
+  "tagline": "Holds up its biscuit so you know who it is.",
+  "look": "A small brown mouse hugging a round cookie with a bite out of it. It scurries in, lifts the cookie high, hops and takes another nibble.",
+  "why": "A website leaves a small note called a cookie in your browser, so that it knows you next time.",
+  "source": "https://en.wikipedia.org/wiki/HTTP_cookie",
+  "dup": "The cookie already on this layer lies still; nobody carries it.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "browser",
+    "form": "Cookie mouse",
+    "differs": "Scurries in, holds its cookie up high, hops twice, nibbles and goes home.",
+    "rarity": "common",
+    "sketch": "cookie-mouse-browser"
+   }
+  ]
+ },
+ {
+  "id": "dark-mode-pigeon",
+  "name": "Two-tone pigeon",
+  "tagline": "White by day, charcoal after one good ruffle.",
+  "look": "A plump market pigeon with an orange beak. It struts and pecks, puffs up and comes out dark with pale speckles, then ruffles itself white again.",
+  "why": "Many sites and apps have a light look and a dark look that swap all at once.",
+  "source": "https://en.wikipedia.org/wiki/Light-on-dark_color_scheme",
+  "dup": "The sky sprites never change colour.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "browser",
+    "form": "Two-tone pigeon",
+    "differs": "Pecks, ruffles and changes its whole colour scheme.",
+    "rarity": "common",
+    "sketch": "dark-mode-pigeon-browser"
+   }
+  ]
+ },
+ {
+  "id": "private-fox",
+  "name": "No-trace fox",
+  "tagline": "It tidies up after itself.",
+  "look": "An orange fox with a dark eye mask. It stops on a pale path, looks back and brushes its paw marks out with its long tail, the oldest one first.",
+  "why": "A private window keeps no history of where you have been.",
+  "source": "https://en.wikipedia.org/wiki/Private_browsing",
+  "dup": "The lobster also wiped marks, walking backward to undo.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "browser",
+    "form": "No-trace fox",
+    "differs": "Walks a little, looks back and sweeps its paw marks away with its tail.",
+    "rarity": "uncommon",
+    "sketch": "private-fox-browser"
+   }
+  ]
+ },
+ {
+  "id": "refresh-finch",
+  "name": "Reload finch",
+  "tagline": "One quick loop and it is as good as new.",
+  "look": "A round green finch with a curled tail feather. It perches looking rumpled, flies one tight circle and lands smooth.",
+  "why": "The reload button, a circle with an arrow, asks for the page again and draws it fresh.",
+  "source": "https://developer.mozilla.org/en-US/docs/Web/API/Location/reload",
+  "dup": "The hoop snake makes a circle of its body; this one flies it.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "browser",
+    "form": "Reload finch",
+    "differs": "Looks about, loops the loop and lands with its feathers in order.",
+    "rarity": "common",
+    "sketch": "refresh-finch-browser"
+   }
+  ]
+ },
+ {
+  "id": "bell-bird",
+  "name": "Notification bird",
+  "tagline": "Rings, waits to be noticed, rings again.",
+  "look": "A small blue bird with a red collar and a gold bell. It flutters down, hops twice, gives its bell a shake, waits and shakes it once more.",
+  "why": "An app rings a little bell to tell you something has arrived.",
+  "source": "the owner's own example",
+  "dup": "The sky sprites have no collar and nothing to say.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "application",
+    "form": "Notification bird",
+    "differs": "Flies in, hops, rings twice and flies back up.",
+    "rarity": "common",
+    "sketch": "bell-bird-application"
+   }
+  ]
+ },
+ {
+  "id": "loading-hen",
+  "name": "Settling hen",
+  "tagline": "Nearly ready. One more turn.",
+  "look": "A fat speckled hen whose tail is a ring of dots that light one after another. It turns and turns, and when at last it sits, the whole ring shines.",
+  "why": "The little spinning circle goes round while you wait for something to be ready.",
+  "source": "https://en.wikipedia.org/wiki/Throbber",
+  "dup": "The fetching dog chases its tail; this hen is only getting comfortable.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "application",
+    "form": "Settling hen",
+    "differs": "Turns round while the light runs round its tail, then sits down with every dot lit.",
+    "rarity": "common",
+    "sketch": "loading-hen-application"
+   }
+  ]
+ },
+ {
+  "id": "bin-bot",
+  "name": "Bin bot",
+  "tagline": "Whatever it swallows, you can have back.",
+  "look": "A little round wastebasket on two orange feet with a lid and two eyes. It gulps a paper ball, thinks, burps it out whole and pats it.",
+  "why": "A deleted file waits in the bin and can still be brought back.",
+  "source": "https://en.wikipedia.org/wiki/Trash_(computing)",
+  "dup": "The bin already on this layer stands still.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "application",
+    "form": "Bin bot",
+    "differs": "Waddles up, swallows the paper, returns it and pats it.",
+    "rarity": "common",
+    "sketch": "bin-bot-application"
+   }
+  ]
+ },
+ {
+  "id": "coffee-beetle",
+  "name": "Coffee beetle",
+  "tagline": "A coffee bean with somewhere to be.",
+  "look": "A big glossy coffee bean with a curling crease, eyes on stalks and six little legs. It walks sideways, shuts itself up into a plain bean, rocks, and opens again.",
+  "why": "The Java language, nicknamed for coffee, is turned into bytecode before it runs.",
+  "source": "https://en.wikipedia.org/wiki/Java_class_file",
+  "dup": "The woodlouse rolls up; this bean walks.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "bytecode",
+    "form": "Coffee beetle",
+    "differs": "Walks, pulls everything in to look like any other bean, then pops open and walks back.",
+    "rarity": "common",
+    "sketch": "coffee-beetle-bytecode"
+   }
+  ]
+ },
+ {
+  "id": "hat-toad",
+  "name": "Hat-stack toad",
+  "tagline": "Last cap on is first cap off.",
+  "look": "A squat olive toad wearing a tower of coloured caps. It picks up one more, then sneezes, and only that top one flies off.",
+  "why": "Bytecode keeps its working values on a stack, where the last thing put down is the first taken up.",
+  "source": "https://en.wikipedia.org/wiki/Java_bytecode",
+  "dup": "The early adder folds a sum; this shows the order of a pile.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "bytecode",
+    "form": "Hat-stack toad",
+    "differs": "Hops over, adds a cap to the top and sneezes it off again.",
+    "rarity": "uncommon",
+    "sketch": "hat-toad-bytecode"
+   }
+  ]
+ }
+]

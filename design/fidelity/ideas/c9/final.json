@@ -1,0 +1,142 @@
+[
+ {
+  "id": "bunny-suit",
+  "name": "Bunny suit",
+  "tagline": "Wrapped up, and about to sneeze.",
+  "look": "A small round white hooded suit with only two eyes showing, on two soft boots. It shuffles along, stops dead, holds in a sneeze with its whole body and lets it go safely inside the hood.",
+  "why": "Chips are made in very clean rooms, where people are covered up so that nothing falls off them onto the work.",
+  "source": "https://en.wikipedia.org/wiki/Cleanroom_suit",
+  "dup": "A soft person-shape, unlike the kernel bot and the speck that lives in the lattice.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "litho",
+    "form": "Bunny suit",
+    "differs": "It keeps its sneeze inside the hood and shuffles on.",
+    "rarity": "common",
+    "sketch": "bunny-suit-litho"
+   }
+  ]
+ },
+ {
+  "id": "wafer-roller",
+  "name": "Flat-sided roller",
+  "tagline": "It always comes to rest the same way up.",
+  "look": "A shiny violet disc with one flat edge, a face in the middle and two tiny arms. It naps on its flat side, heaves itself over, rolls with a wobble and clunks down on the flat again.",
+  "why": "The thin slices of silicon that chips are made on can carry a flat edge or a notch that shows which way the crystal runs.",
+  "source": "https://en.wikipedia.org/wiki/Wafer_(electronics)",
+  "dup": "No other rolling disc in the lattice.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "litho",
+    "form": "Flat-sided roller",
+    "differs": "It rolls and settles back on its flat side.",
+    "rarity": "common",
+    "sketch": "wafer-roller-litho"
+   }
+  ]
+ },
+ {
+  "id": "seed-spider",
+  "name": "Crystal puller",
+  "tagline": "A little bead that grows a silver spear.",
+  "look": "An amber bead with eyes hangs on a thread with a silver point under it. It dips into a glowing pool and rises very slowly, a silver crystal growing beneath it until it lets go with a chime.",
+  "why": "The silicon for chips is grown by dipping a small seed into molten silicon and slowly pulling it up while it turns.",
+  "source": "https://en.wikipedia.org/wiki/Czochralski_method",
+  "dup": "It grows a crystal, where the flattened drop is a splash of tin.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "litho",
+    "form": "Crystal puller",
+    "differs": "It draws a long crystal up out of the pool.",
+    "rarity": "uncommon",
+    "sketch": "seed-spider-litho"
+   }
+  ]
+ },
+ {
+  "id": "wall-ghost",
+  "name": "Wall slipper",
+  "tagline": "Third time, straight through.",
+  "look": "A small round pale blue blob with two eyes and a tall dark wall in its way. It bumps into the wall twice, comes out the other side on the third go, then leans on it and falls back through.",
+  "why": "Very small things such as electrons can sometimes get through a barrier they do not have the energy to climb over.",
+  "source": "https://en.wikipedia.org/wiki/Quantum_tunnelling",
+  "dup": "The drifting square of this place never meets a wall.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "bandgap",
+    "form": "Wall slipper",
+    "differs": "It passes through the wall on its third try and looks surprised.",
+    "rarity": "common",
+    "sketch": "wall-ghost-bandgap"
+   }
+  ]
+ },
+ {
+  "id": "spare-bead",
+  "name": "Spare bead",
+  "tagline": "One more than it can hold.",
+  "look": "A round blue crystal creature with four little arms, a bead in each, and a golden fifth bead on its head. It tosses the spare, drops it, watches it roll away and scurries after it.",
+  "why": "A phosphorus atom put into silicon has one electron more than it needs to bond with its neighbours, and that one can move about.",
+  "source": "https://en.wikipedia.org/wiki/Doping_(semiconductor)",
+  "dup": "All about its one extra bead, unlike the plain box of the kernel bot.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "bandgap",
+    "form": "Spare bead",
+    "differs": "It juggles its spare bead, loses it and fetches it back.",
+    "rarity": "common",
+    "sketch": "spare-bead-bandgap"
+   }
+  ]
+ },
+ {
+  "id": "slate-puff",
+  "name": "Slate wiper",
+  "tagline": "Wipe it clean, give off a little warmth.",
+  "look": "A small dim blue round creature floats hugging a slate with one glowing mark. It wipes the slate clean with its sleeve, a warm orange puff pops out of its head, and a new mark fades in.",
+  "why": "Erasing a bit of information always gives off a little heat.",
+  "source": "https://en.wikipedia.org/wiki/Landauer%27s_principle",
+  "dup": "One creature and one wipe, with no stand or numbers.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "landauer",
+    "form": "Slate wiper",
+    "differs": "It wipes its slate and lets off a warm puff.",
+    "rarity": "common",
+    "sketch": "slate-puff-landauer"
+   }
+  ]
+ },
+ {
+  "id": "retrace-crab",
+  "name": "Retracing crab",
+  "tagline": "Back the way it came, step for step.",
+  "look": "A small dark crab with cyan claws scuttles out, leaving glowing footprints. Then it walks exactly backwards into each one, and they vanish as it goes.",
+  "why": "A calculation that can be run backwards does not have to erase anything, so in principle it need not give off that heat.",
+  "source": "https://en.wikipedia.org/wiki/Reversible_computing",
+  "dup": "The snail winds its body back in; the crab un-walks its steps.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "landauer",
+    "form": "Retracing crab",
+    "differs": "It takes back its footprints by walking in reverse.",
+    "rarity": "uncommon",
+    "sketch": "retrace-crab-landauer"
+   }
+  ]
+ }
+]

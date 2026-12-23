@@ -1,0 +1,182 @@
+[
+ {
+  "id": "dipping-bird",
+  "name": "Yes bird",
+  "tagline": "It only ever nods yes.",
+  "look": "A toy drinking bird with a little top hat, dipping on the kerb without end. A gust stands it upright and knocks its hat up, and then it is dipping again.",
+  "why": "There is a command called yes that prints the same answer over and over until something stops it.",
+  "source": "checked: https://man7.org/linux/man-pages/man1/yes.1.html, 'output a string repeatedly until killed'",
+  "dup": "The ducks (taken off) were a story about a parent; this is a desk toy with one habit.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "userspace",
+    "form": "Yes bird",
+    "differs": "Dips and dips, is knocked upright by a gust, wobbles and starts again.",
+    "rarity": "common",
+    "sketch": "dipping-bird-userspace"
+   }
+  ]
+ },
+ {
+  "id": "pipe-inchworm",
+  "name": "Pipe inchworm",
+  "tagline": "In at one end, out at the other.",
+  "look": "A short green pipe with eyes that moves like an inchworm. It gulps a marble at the front, the bulge travels down it and the marble rolls out of the back.",
+  "why": "A pipe in a computer carries data one way, from whoever writes to whoever reads.",
+  "source": "checked: https://man7.org/linux/man-pages/man7/pipe.7.html, 'a read end and a write end', unidirectional",
+  "dup": "Lattice looper also humps along but carries nothing; the giraffe has bulges in a neck, not one-way through the whole body.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "userspace",
+    "form": "Pipe inchworm",
+    "differs": "Inches along, swallows a marble and passes it out of the back.",
+    "rarity": "common",
+    "sketch": "pipe-inchworm-userspace"
+   }
+  ]
+ },
+ {
+  "id": "idle-bot",
+  "name": "Idle bot",
+  "tagline": "Only rests when nothing else wants to run.",
+  "look": "A wide, low grey bot in a nightcap, asleep with its antenna drooping. When a spark lands beside it, it hops awake, shuffles out of the way and flops down again.",
+  "why": "A processor with nothing to do runs the idle task, which gives way the moment real work arrives.",
+  "source": "checked: https://docs.kernel.org/admin-guide/pm/cpuidle.html, idle task runs when there are no other runnable tasks",
+  "dup": "Thread-bot darts and pauses; this one is nearly always asleep and gives way at once.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel",
+    "form": "Idle bot",
+    "differs": "Dozes, shuffles aside for a spark and drops asleep again.",
+    "rarity": "common",
+    "sketch": "idle-bot-kernel"
+   }
+  ]
+ },
+ {
+  "id": "panic-hen",
+  "name": "Panic hen",
+  "tagline": "Stops dead and blinks.",
+  "look": "A plump iron-red hen with two green lamps for a comb. It pecks about, freezes mid-step with both lamps flashing together, then shakes itself and starts over.",
+  "why": "When Linux panics it can do nothing more, and may blink the keyboard lamps to say so.",
+  "source": "checked: torvalds/linux drivers/input/serio/i8042.c, i8042_panic_blink drives the keyboard LEDs",
+  "dup": "Spurious bug is already in the layer as an insect; this is a bird with a freeze.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel",
+    "form": "Panic hen",
+    "differs": "Pecks, freezes with its lamps blinking, shakes and carries on.",
+    "rarity": "rare",
+    "sketch": "panic-hen-kernel"
+   }
+  ]
+ },
+ {
+  "id": "mode-hat",
+  "name": "Two-hat runner",
+  "tagline": "A different cap on each side of the line.",
+  "look": "A small round bot in a blue cap beside a painted yellow line. It hops over, the cap spins round to red, it takes a quick bow and hops back into blue.",
+  "why": "A program asking the system for something switches into a more powerful mode, and switches back afterwards.",
+  "source": "checked: https://man7.org/linux/man-pages/man2/intro.2.html, 'trapping to kernel mode' and return to user mode",
+  "dup": "Syscall clerk walks the floor and never crosses anything; the hooded courier hops without changing.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-entry",
+    "form": "Two-hat runner",
+    "differs": "Hops the line, changes cap, bows and hops home.",
+    "rarity": "common",
+    "sketch": "mode-hat-kernel-entry"
+   }
+  ]
+ },
+ {
+  "id": "picky-toad",
+  "name": "Picky toad",
+  "tagline": "Only what fits gets in.",
+  "look": "A squat toad with bars across its mouth. Small round flies slip between them, a square one bonks off, and the toad shuts its mouth flat.",
+  "why": "A program can be limited to a short list of requests, and anything else is turned away.",
+  "source": "checked: https://man7.org/linux/man-pages/man2/seccomp.2.html, 'the only system calls that the calling thread is permitted to make are ...'",
+  "dup": "Proof hound inspects what arrives; the toad never inspects, its mouth just only fits some. The seccomp prop is a fixture.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-entry",
+    "form": "Picky toad",
+    "differs": "Swallows two round flies, refuses a square one and shuts up shop.",
+    "rarity": "uncommon",
+    "sketch": "picky-toad-kernel-entry"
+   }
+  ]
+ },
+ {
+  "id": "bottomless-bin",
+  "name": "Bottomless bin",
+  "tagline": "Still empty.",
+  "look": "A dented tin bucket with two eyes and its handle for a brow, gulping crumpled paper. It tips itself upside down to check, finds nothing, and hops on.",
+  "why": "Anything written to /dev/null is simply thrown away.",
+  "source": "checked: https://man7.org/linux/man-pages/man4/null.4.html, 'data written to /dev/null is discarded'",
+  "dup": "Empty Answer says yes to questions; this one swallows.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-vfs",
+    "form": "Bottomless bin",
+    "differs": "Gulps paper, shakes itself out and finds nothing there.",
+    "rarity": "common",
+    "sketch": "bottomless-bin-kernel-vfs"
+   }
+  ]
+ },
+ {
+  "id": "mount-pot",
+  "name": "Walking tree pot",
+  "tagline": "Brings the whole tree with it.",
+  "look": "A clay pot on two feet with a small folded tree. It hops onto a stump, the tree opens wide, and later it folds up and walks off.",
+  "why": "Mounting hangs a whole tree of files at one spot in the big tree, and it can be taken down again.",
+  "source": "checked: https://man7.org/linux/man-pages/man8/mount.8.html, 'attach the filesystem found on some device to the big file tree'",
+  "dup": "Fern is saved by being held; nothing else carries a tree.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-vfs",
+    "form": "Walking tree pot",
+    "differs": "Climbs onto a stump, opens its tree, folds it and leaves.",
+    "rarity": "uncommon",
+    "sketch": "mount-pot-kernel-vfs"
+   }
+  ]
+ },
+ {
+  "id": "gauge-crab",
+  "name": "Any-rail trolley",
+  "tagline": "Any track will do.",
+  "look": "A low orange bot on two pairs of wheels. It hops from a narrow track to a wide one, its wheels click outwards to fit, and it rolls on as before.",
+  "why": "One layer lets very different file systems be used in the same way.",
+  "source": "checked: https://docs.kernel.org/filesystems/vfs.html, 'different filesystem implementations to coexist'",
+  "dup": "Snail changes house on each floor; this one changes only its wheels, in one place.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-vfs",
+    "form": "Any-rail trolley",
+    "differs": "Hops between a narrow and a wide track, refitting its wheels each time.",
+    "rarity": "uncommon",
+    "sketch": "gauge-crab-kernel-vfs"
+   }
+  ]
+ }
+]

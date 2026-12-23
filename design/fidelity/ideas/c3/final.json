@@ -1,0 +1,122 @@
+[
+ {
+  "id": "buddy-pair",
+  "name": "The buddies",
+  "tagline": "Two halves that only fit each other.",
+  "look": "Two golden halves with a teal stripe down the side where they meet, one eye and two feet each. They are mirror images.",
+  "why": "The kernel hands out memory in blocks that split into two matching halves. When both halves are free again, they join back into one.",
+  "source": "https://github.com/torvalds/linux/blob/master/mm/page_alloc.c (the comment on the buddy system allocator)",
+  "dup": "The buddy rack in this layer is a still prop, and the loose floor is a whole crowd of tiles.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-mm",
+    "form": "The pair",
+    "differs": "They hop along in exact step, click together into one square, rest, split and hop back.",
+    "rarity": "common",
+    "sketch": "buddy-pair-kernel-mm"
+   }
+  ]
+ },
+ {
+  "id": "night-sweeper",
+  "name": "The low-water sweeper",
+  "tagline": "It sleeps until the floor fills up.",
+  "look": "A round blue dome with a broom for a skirt and one lamp on top. Asleep it is just a still dome.",
+  "why": "The kernel has a helper that sleeps while there is plenty of free memory and wakes to clear some out when it runs low.",
+  "source": "https://github.com/torvalds/linux/blob/master/Documentation/admin-guide/mm/concepts.rst (the kswapd paragraph)",
+  "dup": "The thread bot zips and perches; this one sleeps and then shuffles slowly from side to side.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-mm",
+    "form": "The sweeper",
+    "differs": "Crumbs drop in, its lamp turns amber, it wakes, sweeps them all under its skirt and dozes off again.",
+    "rarity": "uncommon",
+    "sketch": "night-sweeper-kernel-mm"
+   }
+  ]
+ },
+ {
+  "id": "mirror-ducks",
+  "name": "The mirrored pair",
+  "tagline": "What one does, the other copies.",
+  "look": "Two teal ducks that are exact copies, waddling the same way at the same moment. Each is a mirror of the other down to the blink.",
+  "why": "Two disks can hold exactly the same data, so whatever changes on one has to be copied to the other until they match again.",
+  "source": "https://github.com/torvalds/linux/blob/master/drivers/md/Kconfig (RAID-1, mirroring)",
+  "dup": "The four dice work a lost one out from the others; these simply copy.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-block",
+    "form": "The mirrored pair",
+    "differs": "They waddle round in step, one sits down and gazes off, sees the other has gone on, and hurries until they match again.",
+    "rarity": "uncommon",
+    "sketch": "mirror-ducks-kernel-block"
+   }
+  ]
+ },
+ {
+  "id": "furthest-behind",
+  "name": "The three-legged fair walker",
+  "tagline": "Whichever leg is furthest behind goes next.",
+  "look": "A white drum with one big eye on three long legs: red, yellow and blue. It rolls along with a lolloping tripod walk.",
+  "why": "The fair scheduler gives the next turn to whichever task has had the least time so far.",
+  "source": "https://github.com/torvalds/linux/blob/master/Documentation/scheduler/sched-design-CFS.rst (the smallest virtual runtime runs next)",
+  "dup": "The thread bot darts about on two feet; nothing else walks on three legs by one rule.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-sched",
+    "form": "The walker",
+    "differs": "It lifts one leg at a time, always the one left furthest behind, then stops to even them up and walks back.",
+    "rarity": "uncommon",
+    "sketch": "furthest-behind-kernel-sched"
+   }
+  ]
+ },
+ {
+  "id": "round-robin",
+  "name": "The four-hop robin",
+  "tagline": "Four hops, wind up, four more.",
+  "look": "A plump robin with a wind-up key in its back. It hops round in a circle.",
+  "why": "Round-robin scheduling gives every task the same short turn, one after another.",
+  "source": "https://github.com/torvalds/linux/blob/master/kernel/sched/rt.c (round-robin tasks get a fixed time slice)",
+  "dup": "A hopper told by its count, unlike the notification bird, which flies with a bell.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-sched",
+    "form": "The robin",
+    "differs": "It hops exactly four equal hops, stands dead still while its key winds, and hops four more.",
+    "rarity": "common",
+    "sketch": "round-robin-kernel-sched"
+   }
+  ]
+ },
+ {
+  "id": "two-step-beetle",
+  "name": "The quick-then-slow beetle",
+  "tagline": "Grab now, chew later.",
+  "look": "A black beetle with a red back and long feelers with yellow tips.",
+  "why": "When hardware interrupts, the kernel does the urgent part at once and leaves the rest to be finished a little later.",
+  "source": "https://github.com/torvalds/linux/blob/master/Documentation/kernel-hacking/hacking.rst (hardware interrupts, then softirqs)",
+  "dup": "The spark mite dashes and stops the same way every time; this one has a fast half and a slow half.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-arch",
+    "form": "The beetle",
+    "differs": "It darts at a falling spark and snatches it in a blink, then ambles home and nibbles it at leisure.",
+    "rarity": "common",
+    "sketch": "two-step-beetle-kernel-arch"
+   }
+  ]
+ }
+]

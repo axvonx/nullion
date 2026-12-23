@@ -1,0 +1,162 @@
+[
+ {
+  "id": "held-moth",
+  "name": "Held moth",
+  "tagline": "Stops mid-flap, then carries on.",
+  "look": "A pale grey moth with two big triangle wings, a fat little body and two feathery feelers. It loops about, stops dead in the air, and then finishes the very same wingbeat.",
+  "why": "When a computer drops into its hidden mode, everything else stops and cannot tell that it did. The moth does not notice its own pause either.",
+  "source": "checked: https://en.wikipedia.org/wiki/System_Management_Mode (every core switches mode; transparent to the operating system)",
+  "dup": "The frozen ghost never moves at all; this one flies and only stops now and then.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "ring-2",
+    "form": "Grey moth",
+    "differs": "It flutters in loops, hangs perfectly still in mid-air for a beat, then carries on as if nothing happened.",
+    "rarity": "common",
+    "sketch": "held-moth-ring-2"
+   }
+  ]
+ },
+ {
+  "id": "place-keeper",
+  "name": "Place keeper",
+  "tagline": "Leaves a pebble so it knows where it was.",
+  "look": "A shy grey hooded dome on two stubby feet, with two white eyes and a white pebble. It puts the pebble down, goes to wipe a spot, then comes back to exactly that place.",
+  "why": "Before the hidden mode does its own work, the processor notes exactly where it was, so it can go back there afterwards.",
+  "source": "checked: https://en.wikipedia.org/wiki/System_Management_Mode (processor state is stored to SMRAM on entry)",
+  "dup": "No other critter marks its place and returns to it.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "ring-2",
+    "form": "Hooded walker",
+    "differs": "It sets down a pebble, pads off to wipe the floor, comes back to the pebble and picks it up.",
+    "rarity": "uncommon",
+    "sketch": "place-keeper-ring-2"
+   }
+  ]
+ },
+ {
+  "id": "peek-chest",
+  "name": "Peeking chest",
+  "tagline": "One of the crates is looking at you.",
+  "look": "A little iron-banded strongbox on two stubby feet, with two eyes in the dark under its lid. It peeks, snaps shut and shuffles one place over.",
+  "why": "The hidden memory is a closed room that nothing outside can look into. This one looks out.",
+  "source": "checked: https://en.wikipedia.org/wiki/System_Management_Mode (SMRAM is made inaccessible to the other modes)",
+  "dup": "The hermit changes shells and the tortoise has a vault shell; this is one of the room's own crates, come alive.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "smram",
+    "form": "Strongbox",
+    "differs": "It lifts its lid a crack, looks left and right, snaps shut and shuffles along.",
+    "rarity": "common",
+    "sketch": "peek-chest-smram"
+   }
+  ]
+ },
+ {
+  "id": "dust-sheet",
+  "name": "Dust sheet",
+  "tagline": "Nothing here, just a covered box.",
+  "look": "A dusty cloth with square shoulders, two eye holes and two toes under the hem. It tiptoes, stops and sags flat, then opens one eye.",
+  "why": "Something runs in the hidden memory, yet to the operating system it looks as though nothing is there.",
+  "source": "checked: https://en.wikipedia.org/wiki/System_Management_Mode (separate address space, hidden from other modes)",
+  "dup": "The frozen ghost is a rigid block that never moves; this is soft cloth that walks and hides.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "smram",
+    "form": "Sheet over a box",
+    "differs": "It shuffles along, flattens like a cover thrown over a box, peeps with one eye and tiptoes back.",
+    "rarity": "common",
+    "sketch": "dust-sheet-smram"
+   }
+  ]
+ },
+ {
+  "id": "standby-bot",
+  "name": "Standby bot",
+  "tagline": "Off, apart from one little light.",
+  "look": "A small white box with a dark visor, one antenna with a lamp and two feet. Folded up and dark, its lamp still blinks; then it pops up, darts both ways and settles.",
+  "why": "A second small processor inside many computers stays awake while the computer itself is asleep.",
+  "source": "checked: https://en.wikipedia.org/wiki/Intel_Management_Engine (runs while the computer is asleep)",
+  "dup": "The kernel bot darts and rests; this one is white, folds flat and blinks in its sleep.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "ring-3",
+    "form": "White box bot",
+    "differs": "It sits folded with its lamp blinking, wakes, stands, darts right and left, and folds down again.",
+    "rarity": "common",
+    "sketch": "standby-bot-ring-3"
+   }
+  ]
+ },
+ {
+  "id": "own-line-gull",
+  "name": "Own-line gull",
+  "tagline": "Takes its own calls.",
+  "look": "A white seabird with grey wings, orange beak and feet, and a tiny aerial on its head. It dozes on one leg until the aerial buzzes, opens one eye, chirps and dozes again.",
+  "why": "The small processor deep inside has a network address of its own, so it can get messages the rest of the computer never sees.",
+  "source": "checked: https://en.wikipedia.org/wiki/Intel_Management_Engine (own MAC and IP address; traffic diverted before the host)",
+  "dup": "The rooster wakes a computer and the dolphin swims half asleep; neither takes a call of its own.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "ring-3",
+    "form": "Seagull with an aerial",
+    "differs": "Its aerial twitches and lights up, it opens one eye, chirps back without a sound and shuts the eye again.",
+    "rarity": "common",
+    "sketch": "own-line-gull-ring-3"
+   }
+  ]
+ },
+ {
+  "id": "rising-periscope",
+  "name": "Shy periscope",
+  "tagline": "Has a look round, then pretends it never did.",
+  "look": "A thin bent tube with one round eye, standing in a small pool of ripples. It rises, looks both ways, notices you and sinks without a splash.",
+  "why": "Something underneath the whole system can keep watch while staying out of sight.",
+  "source": "checked: https://en.wikipedia.org/wiki/Intel_Management_Engine (separate processor below the system); the memory access itself is guessed",
+  "dup": "The window with no wall copies your screen; this is a buried watcher with no computer to copy.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "ring-3",
+    "form": "Periscope",
+    "differs": "It rises from the water, turns one way and the other, looks straight at you and slips under.",
+    "rarity": "uncommon",
+    "sketch": "rising-periscope-ring-3"
+   }
+  ]
+ },
+ {
+  "id": "lamp-ray",
+  "name": "Lamp ray",
+  "tagline": "A slow glide and a steady beat.",
+  "look": "A flat white diamond fish with two dark eyes and a long tail ending in a small lamp. It glides, rolls over once and glides on, its lamp beating once a second.",
+  "why": "A little processor down here never stops ticking, even when the rest of the computer is asleep.",
+  "source": "checked: /Users/axvon/nullion/src/layers/ring-3.ts (the core beats once a second); checked: https://en.wikipedia.org/wiki/Intel_Management_Engine (runs while asleep)",
+  "dup": "The bit mote steps on a grid in the same sky; this swims in one slow curve.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "ring-3",
+    "form": "Flat fish",
+    "differs": "It glides in a slow curve with its wings rippling, barrel rolls, and keeps its lamp beating.",
+    "rarity": "common",
+    "sketch": "lamp-ray-ring-3"
+   }
+  ]
+ }
+]

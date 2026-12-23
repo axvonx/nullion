@@ -23,3 +23,12 @@ bodies no animal has (`ideas/revise/`), 42 left the page (`ideas/replaced.json`,
 The page now shows 167 creatures in 188 forms, four to seven per layer. New and redrawn sketches were each read by two agents who had not
 seen them; `ideas/rework-b.json` and `rework-c.json` are the notes for those redrawn after that, and `ideas/misread.json` lists
 the 25 whose point was still missed.
+
+Refreshed 2026-12-23 (critters, simple ones): the owner found many proposals too complex, each one "explicitly trying to be a metaphor",
+and some needlessly made abstract. `BRIEF-SIMPLE.md` is the brief for this round. `ideas/c0` to `c9` hold 70 new simple beings and 92
+simpler redraws of earlier ones (`<sketch>--simple`, listed in `simple.json`), four or five per layer. The page now shows every version
+a critter has had (`ideas/versions/`, pictures, so not stored here). Reviewers who drew none of them compared the versions blind
+(`BRIEF-REVIEW.md`; `ideas/lib/revcards.py` deals the cards, `merge.py` counts), two for each critter and a third where they split;
+`ideas/reviews/final.json` holds the favourite and the comment on each version. `ideas/lib/build.py` refuses a layer without three to
+five simple ones, a version without a comment, or a critter without a favourite. `critter-rundown.html` (`ideas/lib/rundown.py`, sorted in
+`taxa.py`) shows what each recommended critter is modelled on, where the real animal lives, and how the versions differ.

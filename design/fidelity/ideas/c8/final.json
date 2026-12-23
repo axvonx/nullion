@@ -1,0 +1,122 @@
+[
+ {
+  "id": "stage-fish",
+  "name": "Single-file fish",
+  "tagline": "Each one does what the one in front just did.",
+  "look": "Five small round fish swim nose to tail, each its own shade. A hop starts at the front and travels back down the line.",
+  "why": "Processors work on several instructions at once in stages, and a sudden change of course throws out the ones following behind.",
+  "source": "https://en.wikipedia.org/wiki/Instruction_pipelining",
+  "dup": "The pelican has a row of fish as its food; here the shoal itself is the critter.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "uarch",
+    "form": "A shoal in single file",
+    "differs": "Copies the leader a beat late, scatters when the leader turns sharply, then lines up again.",
+    "rarity": "common",
+    "sketch": "stage-fish-uarch"
+   }
+  ]
+ },
+ {
+  "id": "stubborn-puffin",
+  "name": "Stubborn puffin",
+  "tagline": "Once is chance. Twice, it turns.",
+  "look": "A dumpy black and white puffin with a big orange beak sits on a post in the water.",
+  "why": "Some processors only change their guess about which way a program will go after being wrong twice running.",
+  "source": "https://en.wikipedia.org/wiki/Branch_predictor",
+  "dup": "The folding rule changes its mind at once; this one is slow to.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "uarch",
+    "form": "A puffin on a post",
+    "differs": "Ignores the first fish to leap behind it and swings round at the second.",
+    "rarity": "uncommon",
+    "sketch": "stubborn-puffin-uarch"
+   }
+  ]
+ },
+ {
+  "id": "tick-striders",
+  "name": "Tick striders",
+  "tagline": "All together, or not at all.",
+  "look": "Three pale water striders with big eyes skate across a dark pool, all pushing off on the same beat. Now and then the nearest one misses the beat and has to dash after the others.",
+  "why": "In a clocked circuit everything changes on the same tick and holds still in between.",
+  "source": "https://en.wikipedia.org/wiki/Synchronous_circuit",
+  "dup": "The game has a lone scuttler stepping a grid; these move as one flock.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "rtl",
+    "form": "Three striders on a pool",
+    "differs": "All dart forward together; one looks out at you, misses a beat, jumps and hurries to catch up.",
+    "rarity": "common",
+    "sketch": "tick-striders-rtl"
+   }
+  ]
+ },
+ {
+  "id": "hole-queue",
+  "name": "Gap shufflers",
+  "tagline": "Watch the empty place.",
+  "look": "Six round teal bugs in a row with one space among them.",
+  "why": "When electrons hop one by one into a vacant place, the vacancy travels the opposite way.",
+  "source": "https://en.wikipedia.org/wiki/Electron_hole",
+  "dup": "The teal mite in the game drifts alone; here the character is the gap in a marching row.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "cmos",
+    "form": "A row of bugs with a space",
+    "differs": "Each hops forward into the space, so the space walks backwards, then they all turn round.",
+    "rarity": "common",
+    "sketch": "hole-queue-cmos"
+   }
+  ]
+ },
+ {
+  "id": "fin-swimmer",
+  "name": "Fin fish",
+  "tagline": "Held on three sides.",
+  "look": "Three tall orange fins cruise through the floor under a stone arch, lighting up as they pass. At the far side a small round head surfaces.",
+  "why": "Modern transistors raise their channel into a thin fin so the gate can wrap round three sides of it.",
+  "source": "https://en.wikipedia.org/wiki/Fin_field-effect_transistor",
+  "dup": "No other critter here swims through the floor.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "cmos",
+    "form": "Fins in the quarry floor",
+    "differs": "Glides under the arch, then surfaces and yawns.",
+    "rarity": "uncommon",
+    "sketch": "fin-swimmer-cmos"
+   }
+  ]
+ },
+ {
+  "id": "hover-gate",
+  "name": "Never-lands",
+  "tagline": "Gets things moving without touching them.",
+  "look": "A tiny violet hummingbird hovers over a stone ledge with little yellow lights drifting underneath.",
+  "why": "The gate of a transistor controls the current below it through an insulating layer, without touching it.",
+  "source": "https://en.wikipedia.org/wiki/MOSFET",
+  "dup": "The long-tailed lantern gathers sparks along its tail; this one steers them from above.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "cmos",
+    "form": "A hummingbird over a ledge",
+    "differs": "The lights below line up to follow it and scatter when it leaves.",
+    "rarity": "uncommon",
+    "sketch": "hover-gate-cmos"
+   }
+  ]
+ }
+]

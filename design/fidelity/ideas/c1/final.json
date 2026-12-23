@@ -1,0 +1,182 @@
+[
+ {
+  "id": "warmup-moth",
+  "name": "Warm-up moth",
+  "tagline": "Slow until warm.",
+  "look": "A fat grey moth that sits shivering until its wings glow orange. Then it darts round a loop, settles and cools back to grey.",
+  "why": "A program compiled while it runs starts slowly and speeds up once it has warmed up.",
+  "source": "checked: https://en.wikipedia.org/wiki/Just-in-time_compilation (warm-up time)",
+  "dup": "Firefly (litho) carries a lamp; this one changes its own colour and speed.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "jit",
+    "form": "Warm-up moth",
+    "differs": "It shivers its wings from grey to orange, takes off, loops and cools.",
+    "rarity": "common",
+    "sketch": "warmup-moth-jit"
+   }
+  ]
+ },
+ {
+  "id": "skate-bot",
+  "name": "Skating bot",
+  "tagline": "Off with the skates.",
+  "look": "A little orange box robot on bright roller skates. At a pebble it hops out, tiptoes past while the empty skates roll round, and steps back in.",
+  "why": "Fast compiled code drops back to the careful slow way when its guess turns out wrong.",
+  "source": "checked: the game's field notes name this bail-out; the fall back to slow code is from memory",
+  "dup": "Kernel bot darts and stops; this one changes how it moves.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "jit",
+    "form": "Skating bot",
+    "differs": "It glides up to a pebble, gets past on foot, skates on, and does the same coming back.",
+    "rarity": "common",
+    "sketch": "skate-bot-jit"
+   }
+  ]
+ },
+ {
+  "id": "rut-roller",
+  "name": "Rut roller",
+  "tagline": "Round and round, warmer and warmer.",
+  "look": "A round iron ball on two little feet that trots round one small ring. The groove starts to glow, the ball goes quicker, then it stops for a nap while the groove cools.",
+  "why": "The path a program runs most is the one that gets hot, and that is the code worth compiling.",
+  "source": "checked: https://en.wikipedia.org/wiki/Just-in-time_compilation (frequently executed code is compiled)",
+  "dup": "Hamster wheel (taken off) used lamps and a rocket; this is only a ball and its own groove.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "jit",
+    "form": "Rut roller",
+    "differs": "It runs its ring faster each lap until the groove glows, then naps.",
+    "rarity": "common",
+    "sketch": "rut-roller-jit"
+   }
+  ]
+ },
+ {
+  "id": "whistle-bird",
+  "name": "Whistle bird",
+  "tagline": "Everyone stop.",
+  "look": "A plump teal bird with a brass whistle round its neck. It blows one peep and everything halts mid-step, even a falling feather, then carries on.",
+  "why": "Before some clean-ups of memory, the whole program is told to stop where it is.",
+  "source": "checked: https://en.wikipedia.org/wiki/Tracing_garbage_collection (stop-the-world)",
+  "dup": "Early Rooster (ring-3) wakes first; this bird stops things.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "runtime",
+    "form": "Whistle bird",
+    "differs": "It hops along, peeps, freezes with a feather in mid-air and hops home.",
+    "rarity": "common",
+    "sketch": "whistle-bird-runtime"
+   }
+  ]
+ },
+ {
+  "id": "moss-back",
+  "name": "Moss back",
+  "tagline": "The longer it stays, the more it is left alone.",
+  "look": "A low round creature with tufts of moss on its back. A gust sweeps past while it naps, and it wakes with one more sprig.",
+  "why": "Things that survive many clean-ups of memory are checked less often, like old furniture that has gathered moss.",
+  "source": "checked: https://en.wikipedia.org/wiki/Tracing_garbage_collection (generational hypothesis)",
+  "dup": "Barnacle (firmware) stays after a clean-up stuck in place; this one walks and grows moss with age.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "runtime",
+    "form": "Moss back",
+    "differs": "It plods, naps through a gust and wakes with a new sprig.",
+    "rarity": "uncommon",
+    "sketch": "moss-back-runtime"
+   }
+  ]
+ },
+ {
+  "id": "book-flapper",
+  "name": "Flapping book",
+  "tagline": "Only when you ask.",
+  "look": "A closed red book asleep on the floor. A drifting mote bumps it, it opens, flaps round on its pages and shuts again.",
+  "why": "Some shared code is only loaded at the moment a program asks for it.",
+  "source": "checked: https://en.wikipedia.org/wiki/Dynamic_loading",
+  "dup": "Bookworm blob wears a book as a hat; here the book is the whole creature.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "libraries",
+    "form": "Flapping book",
+    "differs": "It wakes when bumped, flies a small circle and goes back to being a shut book.",
+    "rarity": "common",
+    "sketch": "book-flapper-libraries"
+   }
+  ]
+ },
+ {
+  "id": "card-bot",
+  "name": "Card-drawer bot",
+  "tagline": "Let me look that up.",
+  "look": "A small wooden box robot with a drawer in its chest. It scoots, stops, slides the drawer out, flicks through its cards and holds one up.",
+  "why": "Programs keep a list of names and where to find them, and look things up in it.",
+  "source": "checked: https://en.wikipedia.org/wiki/Symbol_table",
+  "dup": "Kernel bot shares the darting; the drawer of cards is its own.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "libraries",
+    "form": "Card-drawer bot",
+    "differs": "It darts about and stops to find one card in its own drawer.",
+    "rarity": "common",
+    "sketch": "card-bot-libraries"
+   }
+  ]
+ },
+ {
+  "id": "dust-sleeper",
+  "name": "Old dust sleeper",
+  "tagline": "Nobody dares move it.",
+  "look": "A round grey ball of dust with a faded ribbon, fast asleep. It rolls over, sneezes off a cloud and settles in exactly the same spot.",
+  "why": "Old code marked as out of date often stays for years because something might still use it.",
+  "source": "checked: https://en.wikipedia.org/wiki/Deprecation (deprecated things can stay in use)",
+  "dup": "Dormouse remembers how it slept; this one is simply never cleared away.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "libraries",
+    "form": "Old dust sleeper",
+    "differs": "It rolls over, sneezes and goes back to sleep where it was.",
+    "rarity": "uncommon",
+    "sketch": "dust-sleeper-libraries"
+   }
+  ]
+ },
+ {
+  "id": "two-trip-pigeon",
+  "name": "Second-time pigeon",
+  "tagline": "Lost once, never again.",
+  "look": "A blue-grey pigeon with a small brass plug tag on its leg. Its first flight to the perch wanders all over; after that it flies dead straight.",
+  "why": "Some programs look up where a function lives only on the first call, then go straight there.",
+  "source": "checked: https://en.wikipedia.org/wiki/Dynamic_linker (lazy linking on first call)",
+  "dup": "Fetching dog fetches ahead of time; this one learns on the first call.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "linker",
+    "form": "Second-time pigeon",
+    "differs": "It flies a searching loop the first time and a straight line the second.",
+    "rarity": "common",
+    "sketch": "two-trip-pigeon-linker"
+   }
+  ]
+ }
+]

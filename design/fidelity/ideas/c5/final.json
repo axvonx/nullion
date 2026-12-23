@@ -1,0 +1,62 @@
+[
+ {
+  "id": "bead-roller",
+  "name": "Bead beetle",
+  "tagline": "Counts its beads round and round.",
+  "look": "A dome-backed dark beetle wearing a loose hoop of big gold beads around its middle. The beads are bright on one side and dull on the other.",
+  "why": "The hoop is the ring of buffers that a guest fills and a virtual device hands back.",
+  "source": "The virtio 1.2 specification, on the rings of buffers shared by a guest and a virtual device.",
+  "dup": "Unlike the endless paper roll, this is a walker that clicks its own necklace round.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "vmm",
+    "form": "Bead beetle",
+    "differs": "It trundles, stops and nudges its beads round one at a time.",
+    "rarity": "uncommon",
+    "sketch": "bead-roller-vmm"
+   }
+  ]
+ },
+ {
+  "id": "tagged-stork",
+  "name": "Ankle-tag stork",
+  "tagline": "Just checking the ring on its leg.",
+  "look": "A white and ice-blue stork on long orange legs with one bright pink ring on its ankle.",
+  "why": "A guest system can find out it is virtual from a single mark that a real processor never sets.",
+  "source": "The hypervisor-present bit, as described in Wikipedia's article on CPUID.",
+  "dup": "No other ringed or long-legged bird lives on this floor.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "ring-1",
+    "form": "Ankle-tag stork",
+    "differs": "It stalks a few steps, lifts one leg to look at its ring, shrugs its wings and walks back.",
+    "rarity": "common",
+    "sketch": "tagged-stork-ring-1"
+   }
+  ]
+ },
+ {
+  "id": "big-slippers",
+  "name": "Big-slipper walker",
+  "tagline": "Three slaps and it's across.",
+  "look": "A tiny dark bot with a mint visor in enormous fluffy pink slippers.",
+  "why": "Large memory pages cover more ground at once and need one step fewer to look up.",
+  "source": "Wikipedia's article on second level address translation.",
+  "dup": "The kernel bot darts on tiny feet; this one is slow, wide and all feet.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "ept",
+    "form": "Big-slipper walker",
+    "differs": "It flaps across the floor in three great slaps, waves its arms to catch its balance, turns and flaps back.",
+    "rarity": "common",
+    "sketch": "big-slippers-ept"
+   }
+  ]
+ }
+]

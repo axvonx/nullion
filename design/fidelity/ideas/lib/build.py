@@ -1,26 +1,35 @@
-# python3 -I ideas/lib/build.py [--partial]: critter-ideas.html from every ideas/[ab]*/final.json (a: the first round; b: the abstract beings), without the
-# sketches in replaced.json. Fails on the done-when: 4 to 7 proposals in each of the 34 layers, at least two of them from b, each with its own sketch, rarity, reason and duplicate check, no two forms the same.
+# python3 -I ideas/lib/build.py [--partial]: critter-ideas.html from every ideas/[abc]*/final.json (a: first round; b: abstract beings; c: simple ones) with every
+# version of every sketch: ideas/versions/<sketch>/v<n>.webp (index.json), plus the simpler redraws in c*/simple.json. The default and the comments come from
+# ideas/reviews/final.json. Fails on the done-when: 3 to 5 simple ones (new or redrawn) in each of the 34 layers, a comment on every version, one default each.
 import json, html, pathlib, sys, hashlib, re
 from PIL import Image
 R = pathlib.Path(__file__).resolve().parent.parent; F = R.parent; e = lambda t: html.escape(str(t), quote=True); partial = '--partial' in sys.argv
 LAYERS = re.findall(r"(?:'([\w-]+)'|(\w+)): '((?:[^'\\]|\\.)*)'", re.search(r"const LAYER_NAMES = \{(.*?)\};", (F / 'page.js').read_text(), re.S)[1])
 LAYERS = [((a or b), n) for a, b, n in LAYERS]; NAME = dict(LAYERS); assert len(LAYERS) == 34, len(LAYERS)
 bad, C, by, seen = [], [], {l: [] for l in NAME}, {}
-GONE = json.loads((R / 'replaced.json').read_text()); REV = {x['sketch'] for f in R.glob('revise/a*.json') for x in json.loads(f.read_text())}
+GONE = json.loads((R / 'replaced.json').read_text()); VI = json.loads((R / 'versions/index.json').read_text())
+SIMPLE = {x['sketch']: dict(x, dir=f.parent.name) for f in R.glob('c[0-9]*/simple.json') for x in json.loads(f.read_text())}
+RV = json.loads((R / 'reviews/final.json').read_text()) if (R / 'reviews/final.json').exists() else {} # sketch -> { default, comments: { v1: ..., simple: ... } }
+REV = {x['sketch'] for f in R.glob('revise/a*.json') for x in json.loads(f.read_text())} # yesterday's redraws: only their pick keys need this now
+def versions(d, l): # [(key, label, picture)] oldest first, the simple redraw last
+    sk = l['sketch']; v = [(f"v{x['v']}", f"Version {x['v']}", f"versions/{sk}/v{x['v']}.webp") for x in VI.get(sk, [])] or [('v1', 'Version 1', f'{d}/{sk}.webp')]
+    if sk in SIMPLE: v.append(('simple', 'Simpler', f"{SIMPLE[sk]['dir']}/{SIMPLE[sk]['simple']}.webp"))
+    return v
 PROPER = {'Bob', "Bob's", 'Lazarus', 'MINIX'}
 def sc(t): # sentence case: the owner's rule for all page text
     return re.sub(r'(?<=[ -])([A-Z][a-z][\w\'’]*)', lambda m: m[1] if m[1] in PROPER else m[1].lower(), t)
-MIS = json.loads((R / 'misread.json').read_text()) # sketch -> what fresh readers took it for, still true after the last rework
 RAR = ['common', 'uncommon', 'rare', 'mythic']
-for d in sorted(R.glob('[ab][0-9]*/'), key=lambda p: (p.name[0], int(p.name[1:]))):
+HEAD = {}
+for d in sorted(R.glob('[abc][0-9]*/'), key=lambda p: (p.name[0], int(p.name[1:]))):
     f = d / 'final.json'
     if not f.exists(): bad.append(f'{d.name}: no final.json'); continue
     for c in json.loads(f.read_text()):
-        c['layers'] = [l for l in c['layers'] if l['sketch'] not in GONE]
-        if not c['layers']: continue
         for k in ('id', 'name', 'tagline', 'look', 'why', 'dup'):
             if not str(c.get(k) or '').strip(): bad.append(f"{d.name} {c.get('id')}: no {k}")
         if c['id'] in {x['id'] for x in C}: bad.append(f"{c['id']}: two creatures with this id")
+        for l in c['layers']:
+            if l['form'][0].islower(): bad.append(f"{l['sketch']}: heading '{l['form']}' is a motion, not a name")
+            if HEAD.setdefault(l['form'].lower(), c['id']) != c['id']: bad.append(f"{l['sketch']}: heading '{l['form']}' is also on {HEAD[l['form'].lower()]}")
         c['name'] = sc(c['name']); [l.update(form=sc(l['form'])) for l in c['layers']]
         for l in c['layers']: t = l['differs'].strip(); l['differs'] = t[0].upper() + t[1:] + ('' if t[-1] in '.!?' else '.')
         c['dir'] = d.name; C.append(c); names = [l['form'] for l in c['layers']]
@@ -30,22 +39,24 @@ for d in sorted(R.glob('[ab][0-9]*/'), key=lambda p: (p.name[0], int(p.name[1:])
             if l['rarity'] not in RAR: bad.append(f"{c['id']}: rarity {l['rarity']}")
             p = d / (l['sketch'] + '.webp')
             if not p.exists(): bad.append(f"{c['id']} {l['layer']}: no sketch {l['sketch']}"); continue
-            im = Image.open(p); assert im.size == (150, 120), (p, im.size); N = im.n_frames; fr = []
-            for k in range(0, N, max(1, N // 24)): im.seek(k); fr.append(im.convert('RGBA').tobytes())
-            if N < 90: bad.append(f"{l['sketch']}: only {N} pictures, not redrawn at 60 a second")
-            im.seek(N // 3); still = d / (l['sketch'] + '-still.png'); im.convert('RGBA').save(still); h = hashlib.sha1(b''.join(fr)).hexdigest() # the still is for readers who ask for less motion
-            if h in seen: bad.append(f"{l['sketch']} is the same picture as {seen[h]}")
-            seen[h] = l['sketch']
-            if len(set(fr)) < 12: bad.append(f"{l['sketch']}: hardly moves ({len(set(fr))} different pictures of {len(fr)})")
+            for key, _, pic_ in versions(d.name, l):
+                q = R / pic_; im = Image.open(q); assert im.size == (150, 120), (q, im.size); N = im.n_frames
+                if N < 90: bad.append(f'{pic_}: only {N} pictures, not drawn at 60 a second')
+                still = q.with_name(q.stem + '-still.png')
+                if not still.exists() or still.stat().st_mtime < q.stat().st_mtime: im.seek(N // 3); im.convert('RGBA').save(still) # for readers who ask for less motion
+                h = hashlib.sha1(q.read_bytes()).hexdigest()
+                if h in seen: bad.append(f'{pic_} is the same picture as {seen[h]}')
+                seen[h] = pic_
+                if not (RV.get(l['sketch'], {}).get('comments', {}).get(key) or '').strip(): bad.append(f"{l['sketch']} {key}: no comment")
+            if RV.get(l['sketch'], {}).get('default') not in [x[0] for x in versions(d.name, l)]: bad.append(f"{l['sketch']}: no default version")
             by[l['layer']].append((c, l))
         for r in c.get('refs', []):
             if not (d / 'refs' / pathlib.Path(r['file']).name).exists() and not (d / r['file']).exists() and not (R / 'refs' / pathlib.Path(r['file']).name).exists(): bad.append(f"{c['id']}: no picture {r['file']}")
 for l, v in by.items():
-    if not 4 <= len(v) <= 7: bad.append(f'{l}: {len(v)} proposals')
-    if sum(c['dir'][0] == 'b' for c, _ in v) < 2: bad.append(f'{l}: fewer than two new beings')
-bad += [f'misread.json: no sketch {k}' for k in set(MIS) - set(seen.values())]
+    k = sum(c['dir'][0] == 'c' for c, _ in v) + sum(x['sketch'] in SIMPLE for _, x in v)
+    if not 3 <= k <= 5: bad.append(f'{l}: {k} simple ones')
+ALLSK = {x['sketch'] for v in by.values() for _, x in v}; bad += [f'simple.json: no sketch {k}' for k in set(SIMPLE) - ALLSK] + [f'review of an unknown sketch {k}' for k in set(RV) - ALLSK]
 n = sum(map(len, by.values())); print(f'{len(C)} creatures, {n} placements, layers {min(map(len, by.values()))} to {max(map(len, by.values()))}')
-bad += [f'revise: no sketch {k}' for k in REV - set(seen.values())]
 print('\n'.join(bad) or 'done-when met by the script')
 if bad and not partial: sys.exit(1)
 def pic(c, r):
@@ -55,12 +66,21 @@ def tile(c, l):
     others = ''.join(f'<a href="#{o["layer"]}">{e(NAME[o["layer"]])}: {e(o["form"])}</a>' for o in c['layers'] if o is not l and o['layer'] in NAME)
     rf = ''.join(f'<a href="{e(r["url"])}" target="_blank" rel="noopener"><img loading="lazy" src="{e(pic(c, r))}" alt="{e(r["title"])}"></a>' for r in c.get('refs', []) if pic(c, r))
     cr = '; '.join(f'{e(r["author"])}, {e(r["licence"])}' for r in c.get('refs', []) if pic(c, r))
-    st = 'new' if c['dir'][0] == 'b' else 'redrawn' if l['sketch'] in REV else ''; k = f'{c["id"]}@{l["layer"]}' + ('+2' if st == 'redrawn' else '') # a redrawn sketch starts without its old pick
-    return f'''<article class="t" data-k="{e(k)}" data-n="{e(l["form"])}" data-l="{e(NAME[l["layer"]])}" data-r="{l["rarity"]}" data-s="{st}"{" data-u" if l["sketch"] in MIS else ""}><picture><source media="(prefers-reduced-motion: reduce)" srcset="ideas/{c["dir"]}/{e(l["sketch"])}-still.png"><img class="sp" loading="lazy" width="150" height="120" src="ideas/{c["dir"]}/{e(l["sketch"])}.webp" alt="{e(l["form"])}"></picture>
-<h3><span>{e(l["form"])}{f" <i>{st}</i>" if st else ""}</span><span class="r {l["rarity"]}">{l["rarity"]}</span></h3><p>{e(l["differs"])}</p>{f'<p class="mis">{e(MIS[l["sketch"]])}</p>' if l["sketch"] in MIS else ""}{f'<p class="also"><b>{e(c["name"])}</b>, also in {others}</p>' if others else ''}
+    sk = l['sketch']; k = f'{c["id"]}@{l["layer"]}' + ('+2' if c['dir'][0] == 'a' and sk in REV else '') # the same keys as before, so marks already made stay
+    V = versions(c['dir'], l); rv = RV.get(sk, {}); com = rv.get('comments', {}); dv = rv.get('default') or V[-1][0]; was = [x[0] for x in V if x[0] != 'simple'][-1]
+    st = 'new' if c['dir'][0] == 'c' else ''; tags = ' '.join(filter(None, ['simple' if st or sk in SIMPLE else '', 'many' if len(V) > 1 else '', 'split' if rv.get('split') else ''])); cur = next(x for x in V if x[0] == dv)
+    txt = lambda key: SIMPLE[sk]['differs'] if key == 'simple' else l['differs'] if key == was else '' # what happens is only written down for the newest and the simple one
+    strip = '' if len(V) == 1 else '<div class="vs" role="group" aria-label="Versions">' + ''.join(f'<button type="button" data-v="{key}" data-src="ideas/{e(p)}" data-c="{e(com.get(key, ""))}" data-t="{e(txt(key))}" aria-pressed="{str(key == dv).lower()}"><img loading="lazy" width="150" height="120" src="ideas/{e(p)}" alt=""><span>{lab}{" ★" if key == dv else ""}</span></button>' for key, lab, p in V) + '</div>'
+    return f'''<article class="t" data-k="{e(k)}" data-n="{e(l["form"])}" data-l="{e(NAME[l["layer"]])}" data-r="{l["rarity"]}" data-s="{tags}" data-v="{dv}" data-was="{was}"><img class="sp" loading="lazy" width="150" height="120" src="ideas/{e(cur[2])}" alt="{e(l["form"])}">{strip}
+<h3><span>{e(l["form"])}{f" <i>{st}</i>" if st else ""}</span><span class="r {l["rarity"]}">{l["rarity"]}</span></h3><p class="does">{e(txt(dv))}</p><p class="com">{e(com.get(dv, ""))}</p>{f'<p class="also"><b>{e(c["name"])}</b>, also in {others}</p>' if others else ''}
 <details><summary>Why, and the duplicate check</summary><p>{e(c["look"])}</p><p>{e(c["why"])}</p><p><b>Duplicate check.</b> {e(c["dup"])}</p>{f'<div class="refs">{rf}</div><p class="cap">{e(c.get("took") or "")} Pictures: {cr}.</p>' if rf else '<p class="cap">Drawn without a reference picture.</p>'}</details>
 <div class="pick"><label><input type="radio" name="{e(k)}" value="keep"><span>Keep</span></label><label><input type="radio" name="{e(k)}" value="change"><span>Change</span></label><label><input type="radio" name="{e(k)}" value="drop"><span>Drop</span></label></div><input class="note" aria-label="Note on {e(l["form"])}" placeholder="Note" hidden></article>'''
-secs = ''.join(f'<section id="{l}"><header><img loading="lazy" src="critters-page/{l}.png" alt=""><h2>{e(nm)}</h2><button class="all" type="button">Keep all here</button></header><div class="g">' + ''.join(tile(c, x) for c, x in sorted(by[l], key=lambda q: (q[0]['dir'][0] != 'b', RAR.index(q[1]['rarity'])))) + '</div></section>' for l, nm in LAYERS)
+order = lambda q: (q[0]['dir'][0] != 'c', q[1]['sketch'] not in SIMPLE, q[0]['dir'][0] != 'b', RAR.index(q[1]['rarity']))
+def sec(l, nm):
+    on = sorted([x for x in by[l] if x[1]['sketch'] not in GONE], key=order); off = [x for x in by[l] if x[1]['sketch'] in GONE]
+    fold = f'<details class="off"><summary>{len(off)} taken off the page yesterday</summary><div class="g">' + ''.join(tile(c, x) for c, x in off) + '</div></details>' if off else ''
+    return f'<section id="{l}"><header><img loading="lazy" src="critters-page/{l}.png" alt=""><h2>{e(nm)}</h2><button class="all" type="button">Keep all here</button></header><div class="g">' + ''.join(tile(c, x) for c, x in on) + f'</div>{fold}</section>'
+secs = ''.join(sec(l, nm) for l, nm in LAYERS)
 share = re.search(r'<ul class="share">.*?</ul>', (R / 'a0' / 'share.html').read_text(), re.S)[0]
 page = (R / 'lib' / 'page.tpl.html').read_text().replace('%%SECS%%', secs).replace('%%NAV%%', ''.join(f'<a href="#{l}">{e(nm)}</a>' for l, nm in LAYERS)).replace('%%SHARE%%', share).replace('%%N%%', str(n)).replace('%%C%%', str(len(C)))
 (F / ('critter-ideas-draft.html' if partial else 'critter-ideas.html')).write_text(page); print('wrote', len(page))

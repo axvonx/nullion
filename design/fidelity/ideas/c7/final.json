@@ -1,0 +1,82 @@
+[
+ {
+  "id": "tin-comeback-mouse",
+  "name": "Tin comeback mouse",
+  "tagline": "Tips over, clicks, off it goes again.",
+  "look": "A small amber tin mouse on little wheels, with round ears and a wind-up key. It skitters until the key runs down, tips on its side, and pops up fresh.",
+  "why": "In MINIX 3 a part of the system that stops working is replaced with a fresh copy and everything carries on.",
+  "source": "checked: https://en.wikipedia.org/w/index.php?title=Minix_3&action=raw",
+  "dup": "The daemons walk and perch but never run down.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "me-minix-user",
+    "form": "A wind-up tin mouse",
+    "differs": "It skitters, winds down, tips over, clicks and pops back up to skitter off.",
+    "rarity": "common",
+    "sketch": "tin-comeback-mouse-me-minix-user"
+   }
+  ]
+ },
+ {
+  "id": "paper-dart-swift",
+  "name": "Paper dart swift",
+  "tagline": "A note that flies itself.",
+  "look": "A swift folded from one amber sheet, with sharp creases, a forked tail and a dot of an eye. It rests on a little roof, takes a lap and comes back to ruffle its folds.",
+  "why": "Programs in MINIX talk to each other by sending messages; this one is the message.",
+  "source": "checked: https://wiki.minix3.org/doku.php?id=developersguide:messagepassing",
+  "dup": "Another layer has a real swift; this one is plainly folded paper.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "me-minix-user",
+    "form": "A folded paper bird",
+    "differs": "It glides one loop from its roof, lands and ruffles its creases.",
+    "rarity": "common",
+    "sketch": "paper-dart-swift-me-minix-user"
+   }
+  ]
+ },
+ {
+  "id": "metronome-toddler",
+  "name": "Metronome toddler",
+  "tagline": "One step a tick.",
+  "look": "A little wooden metronome on two brass feet, with a swinging brass arm for a quiff. It toddles in time, stops, gives one hop and toddles back.",
+  "why": "A steady tick from a timer is how the system knows when to give the next program its turn.",
+  "source": "checked: https://en.wikipedia.org/w/index.php?title=Preemption_(computing)&action=raw",
+  "dup": "The hourglass counts down one turn; this keeps a steady beat.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "me-minix-kern",
+    "form": "A walking metronome",
+    "differs": "It takes one step per tick, stops to tick on the spot, hops and walks back.",
+    "rarity": "common",
+    "sketch": "metronome-toddler-me-minix-kern"
+   }
+  ]
+ },
+ {
+  "id": "three-bead-tumbler",
+  "name": "Three-bead tumbler",
+  "tagline": "One toy, three little hops.",
+  "look": "Three pink blocks stacked into a wind-up toy, eyes on top and feet below. It comes apart, the three hop along in a row, and it clicks back into one.",
+  "why": "A processor often carries out one instruction as several smaller steps.",
+  "source": "checked: https://en.wikipedia.org/w/index.php?title=Micro-operation&action=raw",
+  "dup": "The micro-ops are single gliding blocks that never join up.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "microcode",
+    "form": "A stacking wind-up toy",
+    "differs": "It waddles, splits into three hoppers, then stacks itself again.",
+    "rarity": "uncommon",
+    "sketch": "three-bead-tumbler-microcode"
+   }
+  ]
+ }
+]

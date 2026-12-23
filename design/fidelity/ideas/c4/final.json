@@ -1,0 +1,142 @@
+[
+ {
+  "id": "bell-finch",
+  "name": "The bell-collar finch",
+  "tagline": "Ding, you have something.",
+  "look": "A round cyan bird with a magenta wing and a brass bell on its collar. It flies a loop, lands on a cog, hops, rings once and looks at you.",
+  "why": "The bell is an interrupt: a device speaks up, so nobody has to keep asking it.",
+  "source": "https://en.wikipedia.org/wiki/Interrupt",
+  "dup": "stuck-bell: that one cannot stop ringing and gets covered; this one is a free bird that rings once.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "drivers",
+    "form": "A cyan finch with a bell collar",
+    "differs": "Loops round, lands on its cog and rings its bell once.",
+    "rarity": "common",
+    "sketch": "bell-finch-drivers"
+   }
+  ]
+ },
+ {
+  "id": "relay-moth",
+  "name": "The logbook moth",
+  "tagline": "The first one anybody taped into a book.",
+  "look": "A dusty brass moth with feathery feelers and a strip of pale tape across one wing. It flutters about, settles on a contact, gets a gentle clack, shakes itself and flies on.",
+  "why": "In 1947 a moth found in a relay of the Harvard Mark II was taped into the logbook as an actual bug.",
+  "source": "https://www.computerhistory.org/tdih/september/9/",
+  "dup": "a10 firefly: that carries a light; this is about the taped moth, and it has no lamp.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "drivers",
+    "form": "A brass moth with taped wing",
+    "differs": "Settles between two contacts, gets clacked and flies off again.",
+    "rarity": "rare",
+    "sketch": "relay-moth-drivers"
+   }
+  ]
+ },
+ {
+  "id": "posted-swift",
+  "name": "The no-reply swift",
+  "tagline": "Sends it and is gone.",
+  "look": "A teal swift with a magenta throat carries a white envelope. It swoops over a little hatch, drops the letter in and flies away without looking back.",
+  "why": "Some writes on a computer’s bus are posted: the sender does not wait for any answer.",
+  "source": "https://www.intel.com/content/www/us/en/docs/programmable/683660/15-1/throughput-of-posted-writes.html",
+  "dup": "replay-reel: that one keeps a copy and waits to hear; this one never waits.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "bus-fabric",
+    "form": "A swift with an envelope",
+    "differs": "Drops a letter in a hatch on the wing and never looks back.",
+    "rarity": "common",
+    "sketch": "posted-swift-bus-fabric"
+   }
+  ]
+ },
+ {
+  "id": "beep-wren",
+  "name": "The one-beep wren",
+  "tagline": "One chirp: all fine.",
+  "look": "A small green wren with an upright tail and a speaker on its chest. It wakes, checks one wing, then the other, gives a single chirp and hops about.",
+  "why": "A starting computer tests itself, and one short beep commonly means everything passed.",
+  "source": "https://en.wikipedia.org/wiki/Power-on_self-test (codes differ by maker)",
+  "dup": "two-ticks, the Tuner (never drawn): that is about timing; this is a bird waking and saying all is well.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "firmware",
+    "form": "A wren with a speaker",
+    "differs": "Wakes, checks both wings and chirps once.",
+    "rarity": "common",
+    "sketch": "beep-wren-firmware"
+   }
+  ]
+ },
+ {
+  "id": "coin-snail",
+  "name": "The coin-cell snail",
+  "tagline": "Keeps time in the dark.",
+  "look": "A pale green snail whose shell is a silver coin cell with a clock face. The lamp goes out and it dims, but the red hand keeps going round.",
+  "why": "A small coin battery keeps a computer’s clock running while the machine is off.",
+  "source": "https://en.wikipedia.org/wiki/Nonvolatile_BIOS_memory",
+  "dup": "a8 snail: that changes houses on every floor; this one keeps time in the dark.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "firmware",
+    "form": "A snail with a coin-cell shell",
+    "differs": "Creeps on through the dark with its clock hand still ticking.",
+    "rarity": "common",
+    "sketch": "coin-snail-firmware"
+   }
+  ]
+ },
+ {
+  "id": "sun-beetle",
+  "name": "The window-back beetle",
+  "tagline": "Sunbathes until it forgets.",
+  "look": "A dark green beetle with a spotted glass back. It basks until its back glows and the spots fade away, then ambles into the shade, where they come back.",
+  "why": "An old kind of memory chip is wiped by shining ultraviolet light through a window on its top.",
+  "source": "https://en.wikipedia.org/wiki/EPROM",
+  "dup": "made-on-look: that fills in when seen; this one is emptied by light.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "firmware",
+    "form": "A beetle with a glass back",
+    "differs": "Basks until its spots fade, and gets them back in the shade.",
+    "rarity": "uncommon",
+    "sketch": "sun-beetle-firmware"
+   }
+  ]
+ },
+ {
+  "id": "watch-pup",
+  "name": "The wind-me pup",
+  "tagline": "Dozes off, starts over.",
+  "look": "A square green puppy bot with a ring of lights on its chest that slowly run down. A shake fills them again; if it nods off, they all go out and it springs up as good as new.",
+  "why": "A watchdog timer restarts a machine unless the software keeps resetting it.",
+  "source": "https://en.wikipedia.org/wiki/Watchdog_timer",
+  "dup": "dormouse: that sleeps and remembers how; this one is punished for dozing by starting over.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "firmware",
+    "form": "A puppy bot with a ring lamp",
+    "differs": "Shakes to keep its ring lit, and jumps up fresh after nodding off.",
+    "rarity": "uncommon",
+    "sketch": "watch-pup-firmware"
+   }
+  ]
+ }
+]
