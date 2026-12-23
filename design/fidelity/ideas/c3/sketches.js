@@ -102,7 +102,7 @@ function press() {
     for (const l of legs) { const f = tread(x + 0.4, 0.34, l.ph), hip = [x + l.x, by - 0.03 + l.x * rock, l.z], foot = [x + l.x + f.x * walk, 0.06 + 0.1 * f.y * walk, l.z + Math.sign(l.z) * (0.04 + 0.12 * crouch)]; place(l.leg, hip, foot); l.foot.position.set(...foot); }
     const lift = S(0.17, 0.24, u), out = S(0.77, 0.89, u), inside = [x + 0.06, by + 0.075, 0];
     let p = L3([PX, 0, 0], inside, lift * (1 - out));
-    p[1] += 0.7 * sin(PI * out) + 0.05 * bump(u, 0.89, 0.93) + 0.12 * hop(u, 0.17, 0.24);
+    p[1] += 0.4 * sin(PI * out) + 0.05 * bump(u, 0.89, 0.93) + 0.3 * hop(u, 0.17, 0.24);
     page.position.set(...p); page.rotation.z = -0.25 * bump(u, 0.77, 0.89) + rock * env(u, 0.4, 0.44, 0.72, 0.77);
     const flat = L(1, max(0.18, min(1, gap / 0.42)), env(u, 0.31, 0.35, 0.76, 0.8));
     sheet.scale.set(1 + 0.1 * (1 - flat), flat, 1);
@@ -382,7 +382,7 @@ function screens() {
   R.rotation.order = 'YXZ'; R.rotation.x = 0.28;
   const LANE = 0.36;
   const make = (c, c2, c3) => { // the middle leaf is darker, so the fold shows
-    const g = free(grp(R)), top = grp(g); g.scale.setScalar(1.35);
+    const g = free(grp(R)), top = grp(g); g.scale.setScalar(1.25);
     const panels = [0, 1, 2].map((n) => { const p = grp(top), leaf = n === 1 ? c3 : c; bx(p, leaf, 0.27, 0.6, 0.05, 0, 0, 0); bx(p, c2, 0.16, 0.26, 0.06, 0, -0.14, 0); add(p, new THREE.CylinderGeometry(0.135, 0.135, 0.052, 16), leaf, 0, 0.3, 0).rotation.x = PI / 2; return p; });
     const hinges = [0, 1, 2, 3].map(() => ({ post: link(top, '#f3e3b5', 0.028), foot: ball(g, '#f3e3b5', 0.07, 0, 0, 0, 1.1, 0.75, 1) }));
     const eyes = [-1, 1].map((s) => { const e = grp(top, s * 0.12, 0.2, 0.17); ball(e, '#ffffff', 0.12, 0, 0, 0, 1, 1.1, 0.5); const p = ball(e, INK, 0.062, 0, 0, 0.058); return { e, p, s }; });
@@ -412,8 +412,8 @@ function screens() {
     const jump = hops.reduce((s, [p, q]) => s + hop(h, p, q), 0);
     const sit = S(0.6, 0.66, h) * (1 - S(0.86, 0.92, h));
     const aside = S(0.66, 0.73, h) * (1 - S(0.88, 0.96, h));
-    const px = key(h, [[0, -0.62], [0.04, -0.62], [0.18, -0.47], [0.72, -0.47], [0.88, 0.62], [1, 0.62]]);
-    const qx = key(h, [[0, 0.62], [0.04, 0.62], [0.18, 0.47], [0.89, 0.47], [0.99, -0.62], [1, -0.62]]);
+    const px = key(h, [[0, -0.62], [0.04, -0.62], [0.18, -0.55], [0.72, -0.55], [0.88, 0.62], [1, 0.62]]);
+    const qx = key(h, [[0, 0.62], [0.04, 0.62], [0.18, 0.55], [0.89, 0.55], [0.99, -0.62], [1, -0.62]]);
     const walkIn = env(h, 0.02, 0.05, 0.16, 0.19);
     const turn = S(0.91, 1.0, h); // faces swing round after passing, ready for the next meeting
     pose(P, px, lane * LANE + 2 * LANE * aside, { fold: 0.55 + 0.25 * jump, walk: walkIn + jump + env(h, 0.72, 0.74, 0.86, 0.89) + bump(h, 0.66, 0.73), u, sit: 0, face: L(1, -1, turn), shut: 1 - 0.85 * bump(h, 0.62, 0.645) });

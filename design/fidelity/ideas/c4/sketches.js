@@ -131,8 +131,8 @@ function wedger() {
     place(legs[0].r, [h0[0], h0[1] + 0.02, 0], [h0[0], Py - LONG + 0.08, 0]); legs[0].f.position.set(h0[0] + 0.03, Py - LONG + 0.08, 0);
     // the short leg hangs from its hip; to hook the wedge it swings out, pulls it in and steps up
     const free = [h1[0] + sin(th) * SHORT, h1[1] - cos(th) * SHORT + 0.08];
-    const wx = kf(u, [[0, 0.74], [0.4, 0.74], [0.52, x + HIP - 0.08], [0.83, x + HIP - 0.08], [0.93, 0.74], [1, 0.74]]);
-    const reach = [kf(u, [[0, 0], [0.34, h1[0]], [0.4, 0.9], [0.52, x + HIP + 0.1], [1, 0]]), 0.14];
+    const wx = kf(u, [[0, 0.74], [0.4, 0.74], [0.52, x + HIP - 0.08], [0.82, x + HIP - 0.08], [0.88, 0.74], [1, 0.74]]);
+    const reach = [kf(u, [[0, 0], [0.34, h1[0]], [0.4, 0.9], [0.52, x + HIP + 0.1], [1, 0]]), 0.28];
     let f = free;
     if (hookT > 0) f = [L(free[0], reach[0], hookT), L(free[1], reach[1], hookT)];
     if (onW > 0 && hookT < 1) f = [L(f[0], h1[0], onW), L(f[1], GAP + 0.08, onW) + sin(PI * S(0.52, 0.57, u)) * 0.09 * (u < 0.6 ? 1 : 0)];

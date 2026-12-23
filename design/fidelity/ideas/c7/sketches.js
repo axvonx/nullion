@@ -498,7 +498,7 @@ function tumbler() {
       // two hops along, all in a row, one after another
       for (const [n, t] of [[0, 0.35], [1, 0.45]]) { const a = t + (2 - i) * 0.02, p = S(a, a + 0.07, u); x += 0.22 * p; air += 0.34 * sin(PI * p); sq += bump(u, a - 0.025, a + 0.01) + bump(u, a + 0.06, a + 0.1); }
       // back into one, on the middle block
-      const t0 = 0.57 + i * 0.035, p = S(t0, t0 + 0.08, u); x = L(x, 0.55, p); y = L(y, i * H, p); air += i ? sin(PI * p) * (0.3 + 0.28 * i) : 0.2 * sin(PI * p);
+      const t0 = [0.59, 0.6, 0.64][i], p = S(t0, t0 + 0.08, u); x = L(x, 0.55, S(t0 + [0.02, 0.03, 0.03][i], t0 + 0.08, u)); y = L(y, i * H, p); air += sin(PI * p) * [0.2, 0.58, 0.86][i];
       sq += bump(u, 0.645 + i * 0.035, 0.685 + i * 0.035) * (i ? 1 : 0);
       x = L(x, xa, S(0.76, 0.92, u));
       const wob = sin(u * TAU * 16);

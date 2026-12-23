@@ -219,7 +219,7 @@ sketch('quiet-snuffer-ring-3', () => {
   return { G, tick(u) {
     const reach = env(u, 0.1, 0.22, 0.3, 0.38), lit = S(0.24, 0.29, u) * (1 - S(0.9, 0.98, u)), peer = env(u, 0.36, 0.43, 0.49, 0.53), nod = bump(u, 0.5, 0.56), flick = S(0.58, 0.61, u) * (1 - S(0.92, 0.96, u)), lean = S(0.6, 0.64, u) * (1 - S(0.66, 0.7, u)), cap = S(0.65, 0.73, u) * (1 - S(0.84, 0.94, u));
     const br = wave(u, 4) * (1 - cap), sway = wave(u, 2);
-    let h = [-0.45 + 0.05 * sway, 1.82 + 0.03 * br, 0]; h = L3(h, [0.33, 1.55, 0.05], reach); h = L3(h, [0.24, 1.62, 0.12], peer); h = [h[0] - 0.22 * lean, h[1] + 0.16 * lean - 0.1 * nod, h[2]]; h = L3(h, [-0.55, 0.585, 0], cap);
+    let h = [-0.45 + 0.05 * sway, 1.82 + 0.03 * br, 0]; h = L3(h, [0.03, 1.55, 0.05], reach); h = L3(h, [0.01, 1.62, 0.12], peer); h = [h[0] - 0.22 * lean, h[1] + 0.16 * lean - 0.1 * nod, h[2]]; h = L3(h, [-0.55, 0.585, 0], cap);
     head.position.set(...h); head.rotation.z = 0.5 * reach + 0.34 * peer - 0.2 * nod - 0.25 * lean + 0.06 * sway * (1 - cap) + TAU * 0 * cap;
     const top = [h[0] - sin(-head.rotation.z) * 0.09, h[1] + cos(head.rotation.z) * 0.09, h[2]];
     const c1 = [L(-0.95, -1.35, cap), L(1.0, 1.0, cap), 0], c2 = [L(top[0] - 0.55, -1.15, cap), L(top[1] + 0.55, 1.45, cap), 0];

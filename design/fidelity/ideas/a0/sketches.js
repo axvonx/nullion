@@ -92,9 +92,9 @@ function gull(p) {
 function rock(p, x, z) { const g = loose0(grp(p, ...P(x, 0, z))); ball(g, '#6a7194', 0.34, 0, 0.1, 0, 1.25, 0.85, 1.1); ball(g, '#5a607f', 0.22, -0.24, 0.05, 0.14, 1.2, 0.8, 1); ball(g, '#7b83a8', 0.18, 0.22, 0.08, 0.16, 1.2, 0.8, 1); }
 const loose0 = (o) => { o.userData.detached = true; return o; };
 // the gull's flight: perch -> beside the prey -> perch. face = the yaw it has when standing and when pecking
-function swoop(G, u, perch, land, t, pecks) {
+function swoop(G, u, perch, land, t, pecks, arc = 0.55) {
   const g = G.userData.gull, go = S(t[0], t[1], u), back = S(t[2], t[3], u), k = go - back, air = max(bump(t[0], t[1], u), bump(t[2], t[3], u)), lift = min(1, air * 2.2);
-  const a = new THREE.Vector3(...perch), b = new THREE.Vector3(...land); g.O.position.copy(a).lerp(b, k); g.O.position.y += 0.55 * sin(Math.PI * k) + 0.03 * lift * sin(u * TAU * 22);
+  const a = new THREE.Vector3(...perch), b = new THREE.Vector3(...land); g.O.position.copy(a).lerp(b, k); g.O.position.y += arc * sin(Math.PI * k) + 0.03 * lift * sin(u * TAU * 22);
   const toLand = Math.atan2(-(b.z - a.z), b.x - a.x), turn = S(t[2], t[2] + 0.04, u) - S(t[3] - 0.04, t[3] + 0.03, u);
   g.O.rotation.y = toLand + Math.PI * turn;
   const peck = pecks.reduce((n, q) => n + bump(q - 0.035, q + 0.035, u), 0), caw = bump(t[0] - 0.08, t[0], u) + bump(t[2] - 0.05, t[2], u);
@@ -143,8 +143,8 @@ function hermitNested() {
   const REST = 1.3, land = new THREE.Vector3(1.29, 0, 0).applyAxisAngle(new THREE.Vector3(0, 1, 0), -0.12).add(W0.position).toArray();
   return { G, tick(u) {
     const tuck = S(0.18, 0.27, u) * (1 - S(0.86, 0.95, u)), fear = S(0.14, 0.19, u) * (1 - S(0.82, 0.88, u)), peep = S(0.83, 0.86, u) * (1 - S(0.88, 0.92, u));
-    const inside = S(0.29, 0.43, u) * (1 - S(0.75, 0.86, u)), shut = S(0.44, 0.5, u) * (1 - S(0.68, 0.75, u));
-    const pk = swoop(G, u, P(1.3, 0.42, -0.6), land, [0.2, 0.46, 0.64, 0.76], [0.52, 0.6]);
+    const inside = S(0.29, 0.43, u) * (1 - S(0.75, 0.86, u)), shut = S(0.39, 0.45, u) * (1 - S(0.68, 0.75, u));
+    const pk = swoop(G, u, P(1.3, 0.42, -0.6), land, [0.2, 0.55, 0.64, 0.76], [0.56, 0.62], u < 0.6 ? 1 : 0.55);
     door.rotation.y = 1.72 * (1 - shut) - 0.02 * pk;
     me.tail.position.y = 0.15 * (1 - tuck); box.position.set(REST * (1 - inside) - 0.13 * inside, 0.22 * (1 - tuck) + 0.095 * S(0.1, 0.45, inside), 0); box.rotation.z = 0.025 * sin(u * TAU * 60) * bump(0.29, 0.43, u) + 0.025 * sin(u * TAU * 60) * bump(0.75, 0.86, u);
     C.position.y = 0.07 * tuck; me.pose(u, tuck, fear, peep, -0.2 * fear * (1 - tuck)); me.B.position.x = 0.7 - 0.64 * tuck + 0.12 * peep;

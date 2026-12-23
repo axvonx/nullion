@@ -122,8 +122,8 @@ function possum() {
   const tail = grp(body, -0.66, 0.02, 0); tube(tail, PINK, [[0, 0, 0], [-0.24, -0.14, 0.04], [-0.34, 0.18, 0.08], [-0.16, 0.3, 0.08]], 0.06);
   const neck = grp(body, 0.62, 0.02, 0); const h = possumHead(neck, 1.3); h.H.position.set(0.24, 0.1, 0); h.H.rotation.y = -0.3;
   for (const s of [-1, 1]) ball(h.H, '#9a4fe0', 0.125, 0.2, 0.075, s * 0.25, 1.35, 0.85, 0.5); tube(h.H, '#9a4fe0', [[0.3, 0.1, -0.26], [0.36, 0.15, 0], [0.3, 0.1, 0.26]], 0.045); h.eyes.forEach((e, i) => e.position.set(0.25, 0.075, (i ? 1 : -1) * 0.3));
-  const COL = ['#e8574a', '#2fb6e8', '#6cc85a'], HX = [-0.44, -0.02, 0.4];
-  const young = COL.map((col) => { const j = free(grp(M)); ball(j, grey, 0.14, -0.03, 0.12, 0, 1.15, 1, 1); const jh = possumHead(j, 0.66); jh.H.position.set(0.09, 0.3, 0); jh.H.rotation.y = -0.55; torus(j, col, 0.12, 0.045, 0.04, 0.19, 0).rotation.set(PI / 2, -0.4, 0);
+  const COL = ['#e8574a', '#2fb6e8', '#6cc85a'], HX = [-0.54, -0.03, 0.48], HZ = [0.06, -0.12, 0.06];
+  const young = COL.map((col) => { const j = free(grp(M)); j.scale.setScalar(0.92); ball(j, grey, 0.14, -0.03, 0.12, 0, 1.15, 1, 1); const jh = possumHead(j, 0.66); jh.H.position.set(0.09, 0.3, 0); jh.H.rotation.y = -0.55; torus(j, col, 0.12, 0.045, 0.04, 0.19, 0).rotation.set(PI / 2, -0.4, 0);
     tube(j, PINK, [[-0.15, 0.08, 0], [-0.27, 0.06, 0.04], [-0.31, 0.19, 0.05]], 0.028); const paws = [-1, 1].map((s) => ball(j, PINK, 0.05, 0.08, 0.01, s * 0.09, 1.4, 0.8, 1)); return { j, jh, paws }; });
   const tufts = ground(R, '#dcefff', 6, 2.4, 0.5);
   return { G, tick(u) {
@@ -132,7 +132,7 @@ function possum() {
     legs.forEach((l) => { const ph = cyc + l.ph, fx = l.x + 0.17 * cos(ph), fy = 0.065 + 0.11 * max(0, -sin(ph)); l.f.position.set(fx + 0.03, fy, l.s * 0.3); place(l.rd, [fx, fy, l.s * 0.3], [l.x, 0.55 + bob, l.s * 0.22]); });
     h.eyes.forEach((e) => { e.scale.y = blink(u, 0.12, 0.7); }); h.ears.forEach((e, i) => { e.rotation.z = 0.14 * sin(cyc * 2 - 2 + i); });
     young.forEach(({ j, jh, paws }, i) => {
-      let x = HX[i], y = 0.95 + bob + 0.03 * sin(cyc * 2 - 1.2 - i), z = 0.06, tilt = 0.08 * sin(cyc - i), run = 0;
+      let x = HX[i], y = 0.95 + bob + 0.03 * sin(cyc * 2 - 1.2 - i), z = HZ[i], tilt = 0.08 * sin(cyc - i), run = 0;
       if (i === 0) {
         // the hindmost one slides off her side, scampers along the snow and hops back on
         const slide = S(0.2, 0.3, u), go = S(0.3, 0.5, u), back = S(0.55, 0.72, u), jump = S(0.74, 0.86, u);
@@ -405,7 +405,7 @@ function buntings() {
       let order = START.slice();
       for (const [t, [i, j]] of SWAPS) {
         const k = S(t, t + DUR, u), who = order[i] === id ? i : order[j] === id ? j : -1;
-        if (who >= 0) { const to = who === i ? j : i; x += (X(to) - X(who)) * k; y += 0.58 * sin(PI * k) * (who === i ? 1 : 0.55); z += (who === i ? -0.2 : 0.2) * sin(PI * k); }
+        if (who >= 0) { const to = who === i ? j : i; x += (X(to) - X(who)) * k; y += 0.58 * sin(PI * k) * (who === i ? 1 : 0.55); z += (who === i ? -0.3 : 0.3) * sin(PI * k); }
         [order[i], order[j]] = [order[j], order[i]];
       }
       const n = START.indexOf(id);

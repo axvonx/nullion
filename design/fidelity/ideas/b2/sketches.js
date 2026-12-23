@@ -447,14 +447,14 @@ sketch('core-cast-userspace', () => {
     live.Body.position.y -= 0.25 * f; live.Body.rotation.z += 0.28 * f; live.Body.rotation.x = 0.2 * f;
     live.Head.position.set(0.24 * fail, 0.46 - 0.12 * f + 0.14 * sin(Math.PI * fail), 0); live.Head.rotation.z = -1.7 * fail;
     live.arms[0].position.set(-0.23 - 0.08 * f, 0.38 - 0.3 * f, 0.02); live.arms[0].rotation.z = -0.7 * f;
-    live.Drum.position.set(0.08 * f, 0.1 - 0.14 * f, 0.3); live.Drum.rotation.z = -0.9 * f;
+    live.Drum.position.set(0.08 * f, 0.1 + 0.02 * f, 0.3); live.D.position.y = 0.04 * f; live.Drum.rotation.z = -0.9 * f;
     live.legs.forEach((l, i) => (l.rotation.z = (i ? 1 : -1) * 0.8 * f));
     LAST(cast);
     const shut1 = S(0.46, 0.53, u) * (1 - S(0.58, 0.65, u)), shut2 = S(0.88, 0.93, u) * (1 - S(0.95, 1.0, u)), shut = max(shut1, shut2);
     const inside = u > 0.555 && u < 0.94;
     live.D.visible = !inside; cast.D.visible = inside;
     if (u >= 0.94) pose(live, 0, S(0.97, 1, u), 0);
-    moulds.forEach((g, i) => { const s = i ? 1 : -1; g.position.set(s * L(0.84, 0.0, shut) + 0.015 * sin(u * TAU * 40) * bump(u, 0.53, 0.58) , 0, -0.02); g.rotation.y = s * 1.15 * (1 - shut); });
+    moulds.forEach((g, i) => { const s = i ? 1 : -1; g.position.set(s * L(0.84, 0.0, shut) + 0.015 * sin(u * TAU * 40) * bump(u, 0.53, 0.58) , 0, -0.02); g.rotation.y = s * 1.15 * (1 - shut); g.scale.set(1.14, 1, 1.14); });
     const come = S(0.65, 0.71, u) * (1 - S(0.84, 0.89, u)), a = S(0.68, 0.85, u) * TAU * 1.5;
     lens.visible = come > 0.01; lens.scale.setScalar(max(0.01, come)); lens.position.set(L(0.9, 0.1 + 0.2 * cos(a), come), L(1.6, 0.8 + 0.28 * sin(a), come), 0.75);
   } };

@@ -1,0 +1,4 @@
+<!doctype html><!-- page for the touch-*.mjs checks; from F run: ideas/lib/touch-m.sh <set> [id,id] -->
+<meta charset="utf-8"><body><script type="module">
+const q = location.hash.slice(1); await import(`../${q}/sketches.js`); await import('./touch-pen.js'); window.SP_READY = true;
+</script>

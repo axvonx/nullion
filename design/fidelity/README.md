@@ -40,3 +40,8 @@ runtime, dusty in the linker, silver grey in microcode) and trails code keywords
 The grey is the game's idea: sources disagree on a living blobfish's colour. Two pairs of agents read them (`ideas/reviews/next.json`,
 `next-readings.json`); the readers had seen the owner's blobfish note, so those three comparisons were not blind.
 `ideas/reviews/owner.json` holds versions the owner chose, which beat the reviewers' favourite (the star stays on theirs).
+
+Same day, touching bodies: the parts check never saw two separate animals passing through each other, so every recommended sketch was measured
+over its whole loop (`ideas/lib/touch-m.sh <set> [id,id]`, run from the fidelity folder) and what really overlapped was redrawn in timing or path only. Six
+fixes are to earlier versions, whose code is in `ideas/touch/`. The measure looked for overlaps of about two pixels or more; parts that touch nearly
+all the time were judged by eye.

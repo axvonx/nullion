@@ -101,7 +101,7 @@ sketch('errand-smith-jit--simple', smith, 1.1, 0.72, 0, 7.5);
 function oneKey() {
   const G = new THREE.Group(), R = grp(G); R.rotation.y = 0.12;
   const BRASS = '#f2bc3c', DARK = '#9a6a1e', TIN = ['#d9482f', '#3a86c8', '#43a86a'];
-  const XS = [-0.74, 0, 0.74];
+  const XS = [-0.82, 0, 0.82];
   const D = XS.map((x, i) => { const g = free(grp(R, x, 0, 0));
     const body = grp(g); rod(body, TIN[i], [0, 0.1, 0], [0, 0.66, 0], 0.27); for (const y of [0.13, 0.64]) rod(body, PALE, [0, y - 0.04, 0], [0, y + 0.04, 0], 0.295);
     for (const s of [-1, 1]) ball(body, INK, 0.11, s * 0.13, 0.04, 0.1, 1.1, 0.55, 1.3);
@@ -121,7 +121,7 @@ function oneKey() {
       d.g.position.y = on * 0.16 * Math.abs(sin(t * TAU * 1.5));
       d.body.rotation.z = 0.12 * on * sin(t * TAU * 1.5);
       d.body.scale.y = 1 + 0.012 * sin(u * TAU * 5 + k * 2) - 0.08 * ((k === i ? bump(s, 0, 0.2) : 0));
-      d.arms.forEach((arm, j) => { const side = j ? 1 : -1; arm.rotation.z = -side * L(2.95, 0.3, on); arm.rotation.x = on * (0.95 + 0.75 * beat * side); });
+      d.arms.forEach((arm, j) => { const side = j ? 1 : -1; arm.rotation.z = -side * L(2.95, 0.3, on); arm.rotation.x = on * (0.95 + 0.75 * beat * side); arm.rotation.y = -side * 1.4 * Math.pow(sin(PI * on), 0.5); });
       const look = (L(XS[i], XS[(i + 1) % 3], fly) - XS[k]) * 0.04;
       d.eyes.forEach(({ e, q }) => { q.position.set(max(-0.03, min(0.03, look)), 0.025 * fly, 0.038); e.scale.y = blink(u, 0.2 + k * 0.27, 0.86 - k * 0.11); });
     });
@@ -232,7 +232,7 @@ function standIn() {
   const wheels = [-1, 1].flatMap((s) => [-1, 1].map((z) => { const w = grp(real, s * 0.19, 0.085, z * 0.19); ring(w, INK, 0.058, 0.03, 0, 0, 0); bx(w, PALE, 0.11, 0.025, 0.025, 0, 0, 0); return w; }));
   return { G, tick(u) {
     const t = u * 8;
-    const X = kf(t, [[0, 1.4], [0.9, 1.4], [2.1, 0.58], [3.4, 0.58], [4.4, 0.08], [5.3, 0.08], [6.6, 1.4], [8, 1.4]]);
+    const X = kf(t, [[0, 1.4], [0.9, 1.4], [2.1, 0.66], [3.4, 0.66], [4.4, 0.08], [5.3, 0.08], [6.6, 1.4], [8, 1.4]]);
     const roll = env(t, 0.9, 1.1, 1.9, 2.15) + env(t, 3.4, 3.6, 4.2, 4.45) + env(t, 5.3, 5.5, 6.3, 6.6);
     real.position.x = X; wheels.forEach((w) => { w.rotation.z = -X / 0.088; });
     H.rotation.z = 0.1 * roll * sin(t * 13) - 0.28 * bump(t, 4.4, 4.9) + 0.2 * bump(t, 4.9, 5.3);
@@ -241,7 +241,7 @@ function standIn() {
     const hopping = env(t, 3.35, 3.45, 4.0, 4.1) + env(t, 6.6, 6.7, 7.25, 7.35), hop = hopping * Math.abs(sin(away * PI * 2));
     const proud = env(t, 7.3, 7.6, 8, 8.1) + env(t, -0.1, 0, 1.3, 1.6);
     C.position.set(-0.52 * away, 0.3 * hop, -0.12 * away);
-    body.rotation.z = -0.4 * bow + 0.08 * hop + 0.025 * sin(u * TAU * 4);
+    body.rotation.z = -0.25 * bow + 0.08 * hop + 0.025 * sin(u * TAU * 4);
     up.rotation.z = 1.5 * fold; body.scale.set(1 + 0.02 * sin(u * TAU * 6), 1 + 0.07 * proud * (1 + sin(t * 6)) / 2 - 0.1 * bump(t, 4.05, 4.35), 1);
     feet.forEach((o, i) => { o.position.y = 0.06 + 0.05 * hop * (i ? 1 : 0.4); });
     eyes.forEach(({ e, q }) => { q.position.set(0.028 * see, 0, 0.03); e.scale.y = blink(u, 0.07, 0.95) * (1 - 0.6 * bow); });
