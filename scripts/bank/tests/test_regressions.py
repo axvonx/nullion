@@ -3278,6 +3278,30 @@ class ReviewTwoFixes(unittest.TestCase):
         self.assertTrue(MC.FOUND.match(line))
 
 
+class AcceptedAudit(unittest.TestCase):
+    """2026-12-22: "Doc comment" and "Doc comments" both went in play, judged 40 lines apart (accepted-audit.py)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.A = P.load_module("accepted_audit", P.HERE / "accepted-audit.py")
+
+    def test_a_flag_must_name_a_listed_answer(self):
+        names, known = ["Doc comments", "@sin"], {"Doc comment", "Doc comments", "@sin"}
+        ok = {"flags": [{"n": 0, "v": "same", "of": "Doc comment", "why": "plural"}, {"n": 1, "v": "out", "why": "function"}]}
+        self.assertEqual([f["name"] for f in self.A.flags(ok, names, known)], names)
+        for bad in ({"n": 0, "v": "same", "of": "Doc-comment", "why": "x"}, {"n": 0, "v": "same", "of": "Doc comments", "why": "x"},
+                    {"n": 2, "v": "out", "why": "x"}, {"n": 0, "v": "out", "why": ""}):
+            with self.assertRaises(ValueError):
+                self.A.flags({"flags": [bad]}, names, known)
+
+    def test_chains_and_loops_keep_one_name(self):
+        same = lambda n, of: {"name": n, "v": "same", "of": of, "why": "form"}
+        self.assertEqual([(f["name"], f["of"]) for f in self.A.settle([same("a", "b"), same("b", "c")])], [("a", "c"), ("b", "c")])
+        self.assertEqual([(f["name"], f["of"]) for f in self.A.settle([same("a", "b"), same("b", "a")])], [("b", "a")])
+        got = self.A.settle([same("a", "b"), {"name": "b", "v": "out", "why": "a function"}])
+        self.assertEqual([f["v"] for f in got], ["out", "out"])
+
+
 class JudgeSplit(unittest.TestCase):
     """2026-12-07: one malformed batch failed a 7,241-item category; a bad batch is halved, a usage limit is not."""
 
