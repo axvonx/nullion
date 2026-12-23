@@ -26,7 +26,7 @@ function validate({ id, title, shapes, shots, picks, frame, load }) {
 export async function mount(board) {
   const { shots, picks, shapes } = board, shapeIds = Object.keys(shapes), order = shots.map((s) => s.id).join();
   validate(board);
-  const defaults = () => ({ shots: order, secs: shots.map((s) => s.sec), picks: Object.fromEntries(picks.map((p) => [p.id, p.rec])), notes: [] });
+  const defaults = () => ({ shots: order, secs: shots.map((s) => s.sec), started: shots.map((s) => s.sec), picks: Object.fromEntries(picks.map((p) => [p.id, p.rec])), notes: [] });
 
   /* ---- state: `doc` is the reviewer's work (saved, undone, sent); the rest is this window's ---- */
   let doc = defaults(), t = 0, playing = false, shown = shapeIds, past = [];
@@ -37,7 +37,8 @@ export async function mount(board) {
     if (!s) return false;
     const base = defaults(), was = s.shots.split(',');
     for (const p of picks) if (s.picks[p.id] in p.choices) base.picks[p.id] = s.picks[p.id];
-    base.secs = base.secs.map((sec, i) => s.secs[was.indexOf(shots[i].id)] ?? sec);
+    // A length the reviewer never changed follows the board's new starting length.
+    base.secs = base.secs.map((sec, i) => { const k = was.indexOf(shots[i].id); return k < 0 || s.secs[k] === s.started?.[k] ? sec : s.secs[k]; });
     doc = { ...base, notes: (s.notes ?? []).filter((n) => shots.some((x) => x.id === n.shot)) };
     return true;
   }

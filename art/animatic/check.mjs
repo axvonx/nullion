@@ -105,6 +105,7 @@ const replay = (doc) => ev(`dispatchEvent(new MessageEvent('message', { source: 
 const base = { shots: first.shots, secs: first.secs, picks: now.picks, notes: [] };
 await replay({ ...base, shots: `gone,${first.shots}`, secs: [9, ...first.secs.map((s, i) => (i === 1 ? 3.3 : s))], notes: [{ id: 1, shot: 'gone', u: 0, text: 'x' }] });
 now = await state(); ok('timings follow their shot when another is removed', now.secs[1] === 3.3 && now.secs[0] === first.secs[0] && now.notes.length === 0 && now.shots === first.shots);
+ok('an untouched length follows the board', (await (async () => { await replay({ ...base, secs: first.secs.map(() => 7), started: first.secs.map((_, i) => (i ? 7 : 5)) }); return state(); })()).secs.join() === [7, ...first.secs.slice(1)].join());
 await replay(base); now = await state();
 
 /* playback */

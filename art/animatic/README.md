@@ -26,4 +26,4 @@ film; each film is a **board**.
 | `migrate(saved)` | optional: converts work saved by an older version of the page |
 
 Saved timings, picks and notes follow their shot's id, so shots can be added, removed or reordered between rounds. A
-removed shot takes its notes with it.
+removed shot takes its notes with it, and a length nobody touched follows the board's new `sec`.
