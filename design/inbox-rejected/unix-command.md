@@ -199,3 +199,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - ypserv (suggested: race) — NIS server daemon
 - zoneadmd (suggested: heisenbug) — Zone administration daemon
 - zonestatd (suggested: heisenbug) — Zone statistics daemon
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- fort77 — POSIX Fortran compiler; scope excludes compilers (only cc ruled in)

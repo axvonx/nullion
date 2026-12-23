@@ -49,7 +49,7 @@ id: video-codec · domain: data-graphics-algorithms · status: approved
 - CU-SeeMe (auto)
 
 ## Race condition
-- DV | Digital Video | DV25 | IEC 61834 (auto)
+- DV | Digital Video | DV25 | IEC 61834 | DVC (auto)
 - Bink Video | Bink | .bik (auto)
 - ProRes | Apple ProRes | ProRes 422 | ProRes RAW | AV_CODEC_ID_PRORES_RAW | Apple ProRes 422 / ProRes 4444 | ProRes 422 / ProRes 4444 | Apple ProRes 4444 | ProRes 4444 (auto)
 - Fraps (auto)
@@ -122,11 +122,9 @@ id: video-codec · domain: data-graphics-algorithms · status: approved
 - ARRIRAW (auto)
 - Blackmagic RAW | BRAW (auto)
 - DNxHR (auto)
-- DVC (auto)
 - DVCPRO HD (auto)
 - Digital Betacam | DigiBeta (auto)
 - HDCAM (auto)
-- HDV | High Definition Video (auto)
 - MV-HEVC | Multiview HEVC (auto)
 - SHVC | Scalable HEVC (auto)
 - SVT-HEVC (auto)

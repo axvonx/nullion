@@ -23,3 +23,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - TerraNet AB (suggested: heisenbug) — A company, not a protocol.
 - Z-Wave (suggested: leak) — Home automation wireless standard, not a named routing protocol.
 - Zigbee (suggested: npe) — Wireless standard/stack, not a named routing protocol.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- batman-adv | B.A.T.M.A.N. Advanced — Linux kernel implementation of B.A.T.M.A.N., i.e. routing software, not a protocol

@@ -1,0 +1,26 @@
+{
+ "since": "dfcdb507",
+ "new": 121,
+ "flags": [
+  {
+   "name": "CONFIG_ATA",
+   "v": "same",
+   "why": "CONFIG_ATA is the libATA subsystem",
+   "of": "libATA"
+  },
+  {
+   "name": "PERF",
+   "v": "same",
+   "why": "CONFIG_PERF is the perf events subsystem",
+   "of": "perf events"
+  },
+  {
+   "name": "Watchdog timer",
+   "v": "same",
+   "why": "Same watchdog timer support option",
+   "of": "Watchdog"
+  }
+ ],
+ "renamed": "the CONFIG_ symbols flagged out were renamed to their feature names instead",
+ "applied": true
+}

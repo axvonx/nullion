@@ -92,7 +92,6 @@ id: lock · domain: os-systems · status: approved
 - ShedLock (auto)
 - Yang-Anderson lock (auto)
 - ZooKeeper lock (auto)
-- Byte-range lock (auto)
 - etcd lock (auto)
 - Fenced lock (auto)
 - File lease (auto)
@@ -189,7 +188,6 @@ id: lock · domain: os-systems · status: approved
 - Remote Core Locking | RCL (auto)
 - schema stability lock (auto)
 - tournament lock (auto)
-- turnstile (auto)
 
 ## Bit Flip
 - Malthusian lock
@@ -207,3 +205,4 @@ id: lock · domain: os-systems · status: approved
 - runqueue lock (suggested: race)
 - std::timed_mutex (suggested: leak)
 - zone lock (suggested: race)
+- Byte-range lock (suggested: race)

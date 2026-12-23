@@ -878,7 +878,6 @@ id: unix-command · domain: os-systems · status: approved
 - fmdump (auto)
 - fmstat (auto)
 - fmthard (auto)
-- fort77 (auto)
 - fsck_pcfs (auto)
 - fsck_udfs (auto)
 - fsck_ufs (auto)

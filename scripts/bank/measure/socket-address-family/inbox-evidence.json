@@ -89,32 +89,6 @@
    "when": "2026-12-22"
   }
  ],
- "AF_E164": [
-  {
-   "source": "github:NetBSD/src sys/sys/socket.h",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "github:apple-oss-distributions/xnu bsd/sys/socket.h",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "github:openbsd/src sys/sys/socket.h",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called E.164, PF_E164",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "AF_ENCAP": [
   {
    "source": "github:openbsd/src sys/sys/socket.h",
@@ -211,6 +185,32 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called PF_INTF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "AF_ISDN": [
+  {
+   "source": "github:NetBSD/src sys/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:apple-oss-distributions/xnu bsd/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:openbsd/src sys/sys/socket.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called E.164, PF_E164",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

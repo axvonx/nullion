@@ -823,7 +823,7 @@
    "when": "2026-12-07"
   }
  ],
- "DVC": [
+ "DV": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Deep Video Compression",
@@ -1156,26 +1156,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called SStP",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "HDV": [
-  {
-   "source": "wiki:HDV",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
-   "text": "HDV",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],

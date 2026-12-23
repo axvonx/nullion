@@ -128,3 +128,15 @@ Scripts propose, the owner applies (2026-12-14). Each line is an Inbox line a ju
 ## shading-technique (2026-12-23, accepted-audit)
 
 - Hardware shadow mapping -> shadow mapping
+
+## lock (2026-12-23)
+
+- RWMutex -> read-write lock
+
+## unix-command (2026-12-23)
+
+- gyes -> yes
+
+## lock (2026-12-23, accepted-audit)
+
+- Byte-range lock -> record lock

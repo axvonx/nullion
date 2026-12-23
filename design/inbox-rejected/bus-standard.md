@@ -94,3 +94,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - UPB (suggested: heisenbug) — Powerline home automation protocol.
 - VAN (suggested: race) — Vehicle automotive network, ambiguous name.
 - VSCP (suggested: heisenbug) — Home automation control protocol.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- Bluetooth | Bluetooth 1.1 | Bluetooth 2.0+EDR | Bluetooth 3.0 | Bluetooth 4.0 | Bluetooth 5.0 — Wireless network standard; the scope excludes wireless networks

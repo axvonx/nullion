@@ -1,0 +1,247 @@
+{
+ "since": "dfcdb507",
+ "new": 107,
+ "flags": [
+  {
+   "name": "IEEE 802.11bd",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.11bd"
+  },
+  {
+   "name": "IEEE 802.15.4a",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.15.4a"
+  },
+  {
+   "name": "IEEE 802.16e",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.16e"
+  },
+  {
+   "name": "IEEE 802.16e-2005",
+   "v": "same",
+   "why": "Same amendment with prefix and year",
+   "of": "802.16e"
+  },
+  {
+   "name": "IEEE 802.16m",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.16m"
+  },
+  {
+   "name": "IEEE 802.1aq",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.1aq"
+  },
+  {
+   "name": "IEEE 802.1ASdn-2024",
+   "v": "same",
+   "why": "Same amendment with year suffix",
+   "of": "IEEE 802.1ASdn"
+  },
+  {
+   "name": "IEEE 802.1ASds-2026",
+   "v": "same",
+   "why": "Same amendment with year suffix",
+   "of": "IEEE 802.1ASds"
+  },
+  {
+   "name": "P802.1ASeb",
+   "v": "same",
+   "why": "Project designation of the same amendment",
+   "of": "IEEE 802.1ASeb"
+  },
+  {
+   "name": "IEEE 802.1AXdz-2025",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.1AXdz-2025"
+  },
+  {
+   "name": "IEEE 802.1DC-2024",
+   "v": "same",
+   "why": "Same standard with year suffix",
+   "of": "IEEE 802.1DC"
+  },
+  {
+   "name": "IEEE 802.1DG-2025",
+   "v": "same",
+   "why": "Same standard with year suffix",
+   "of": "IEEE 802.1DG"
+  },
+  {
+   "name": "IEEE 802.1DP",
+   "v": "same",
+   "why": "Same standard with IEEE prefix",
+   "of": "802.1DP"
+  },
+  {
+   "name": "IEEE 802.1DU",
+   "v": "same",
+   "why": "Same standard with IEEE prefix",
+   "of": "802.1DU"
+  },
+  {
+   "name": "P802.1DU",
+   "v": "same",
+   "why": "Project designation of the same standard",
+   "of": "802.1DU"
+  },
+  {
+   "name": "IEEE 802.1p",
+   "v": "same",
+   "why": "Same standard with IEEE prefix",
+   "of": "802.1p"
+  },
+  {
+   "name": "IEEE 802.1Qch-2017",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.1Qch-2017"
+  },
+  {
+   "name": "IEEE 802.1Qci-2017",
+   "v": "same",
+   "why": "Same amendment with prefix and year",
+   "of": "802.1Qci"
+  },
+  {
+   "name": "IEEE 802.1Qcj-2023",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.1Qcj-2023"
+  },
+  {
+   "name": "IEEE 802.1Qcp-2018",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.1Qcp-2018"
+  },
+  {
+   "name": "IEEE 802.1Qcr-2020",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.1Qcr-2020"
+  },
+  {
+   "name": "IEEE 802.1Qcw-2023",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.1Qcw-2023"
+  },
+  {
+   "name": "IEEE 802.1Qcx-2020",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.1Qcx-2020"
+  },
+  {
+   "name": "IEEE 802.1Qcz",
+   "v": "same",
+   "why": "Same amendment, other form",
+   "of": "802.1Qcz-2023"
+  },
+  {
+   "name": "IEEE 802.1Qcz-2023",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.1Qcz-2023"
+  },
+  {
+   "name": "IEEE 802.1Qdj",
+   "v": "same",
+   "why": "Same amendment, other form",
+   "of": "802.1Qdj-2024"
+  },
+  {
+   "name": "IEEE 802.1Qdj-2024",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.1Qdj-2024"
+  },
+  {
+   "name": "IEEE 802.1Qdq",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.1Qdq"
+  },
+  {
+   "name": "IEEE 802.1Qdt",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.1Qdt"
+  },
+  {
+   "name": "P802.1Qdt",
+   "v": "same",
+   "why": "Project designation of the same amendment",
+   "of": "802.1Qdt"
+  },
+  {
+   "name": "IEEE 802.1Qdv",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.1Qdv"
+  },
+  {
+   "name": "IEEE 802.1Qdw",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.1Qdw"
+  },
+  {
+   "name": "IEEE 802.1Qdx-2024",
+   "v": "same",
+   "why": "Same amendment with prefix and year",
+   "of": "802.1Qdx"
+  },
+  {
+   "name": "IEEE 802.1Qdy-2025",
+   "v": "same",
+   "why": "Same amendment with prefix and year",
+   "of": "802.1Qdy"
+  },
+  {
+   "name": "IEEE 802.3br",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.3br"
+  },
+  {
+   "name": "IEEE 802.3bs",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.3bs"
+  },
+  {
+   "name": "IEEE 802.3bu",
+   "v": "same",
+   "why": "Same amendment with IEEE prefix",
+   "of": "802.3bu"
+  },
+  {
+   "name": "IEEE P802.1DGei",
+   "v": "same",
+   "why": "Same project with IEEE prefix",
+   "of": "P802.1DGei"
+  },
+  {
+   "name": "IEEE P802.1EH",
+   "v": "same",
+   "why": "Same project with IEEE prefix",
+   "of": "P802.1EH"
+  },
+  {
+   "name": "IEEE P802.1EJ",
+   "v": "same",
+   "why": "Same project with IEEE prefix",
+   "of": "P802.1EJ"
+  }
+ ],
+ "applied": true
+}

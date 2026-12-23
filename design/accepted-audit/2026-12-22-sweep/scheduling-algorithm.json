@@ -1,0 +1,31 @@
+{
+ "since": "dfcdb507",
+ "new": 95,
+ "flags": [
+  {
+   "name": "P-EDF",
+   "v": "same",
+   "why": "P-EDF abbreviates partitioned EDF",
+   "of": "Partitioned EDF"
+  },
+  {
+   "name": "Staircase Deadline scheduler",
+   "v": "same",
+   "why": "RSDL was renamed the Staircase Deadline scheduler",
+   "of": "Rotating Staircase Deadline"
+  },
+  {
+   "name": "Xen null scheduler",
+   "v": "same",
+   "why": "The null scheduler is Xen's",
+   "of": "Null scheduler"
+  },
+  {
+   "name": "FP",
+   "v": "same",
+   "why": "FP abbreviates fixed-priority preemptive scheduling",
+   "of": "Fixed-priority preemptive"
+  }
+ ],
+ "applied": true
+}

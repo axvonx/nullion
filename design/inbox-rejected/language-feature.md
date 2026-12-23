@@ -158,3 +158,68 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Struct Naming — Documentation heading about naming, not a feature
 - Hook — Framework or programming technique, not a language construct
 - Zero-overhead principle — Design principle of C++, not a language construct or capability
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- @bitCast — Zig builtin function
+- @bitOffsetOf — Zig builtin function
+- @bitReverse — Zig builtin function
+- @bitSizeOf — Zig builtin function
+- @branchHint — Zig builtin function
+- @breakpoint — Zig builtin function
+- @byteSwap — Zig builtin function
+- @cVaArg — Zig builtin function
+- @cVaCopy — Zig builtin function
+- @cVaEnd — Zig builtin function
+- @Deprecated — Single standard-library annotation type, not a construct
+- @divCeil — Zig builtin function
+- @divExact — Zig builtin function
+- @divFloor — Zig builtin function
+- @divTrunc — Zig builtin function
+- @embedFile — Zig builtin function
+- @enumFromInt — Zig builtin function
+- @EnumLiteral — Zig builtin function
+- @errorCast — Zig builtin function
+- @errorFromInt — Zig builtin function
+- @errorName — Zig builtin function
+- @errorReturnTrace — Zig builtin function
+- @FieldType — Zig builtin function
+- @Fn — Zig builtin function
+- @Int — Zig builtin function
+- @returnAddress — Zig builtin function
+- @round — Zig builtin function
+- @setEvalBranchQuota — Zig builtin function
+- @setFloatMode — Zig builtin function
+- @shlWithOverflow — Zig builtin function
+- @shrExact — Zig builtin function
+- @shuffle — Zig builtin function
+- @sin — Zig builtin function
+- @SpirvType — Zig builtin function
+- @splat — Zig builtin function
+- @sqrt — Zig builtin function
+- @Union — Zig builtin function
+- @Vector — Zig builtin function
+- Address of an overload set — Manual section heading, not a construct name
+- and — Operator keyword spelled as code
+- anyerror — Single Zig type
+- anyframe — Single Zig type
+- anyopaque — Single Zig type
+- c_char — Single type spelled as code
+- c_int — Single type spelled as code
+- c_long — Single type spelled as code
+- c_longdouble — Single type spelled as code
+- c_longlong — Single type spelled as code
+- c_short — Single type spelled as code
+- c_uint — Single type spelled as code
+- c_ulong — Single type spelled as code
+- c_ulonglong — Single type spelled as code
+- c_ushort — Single type spelled as code
+- CHARACTER — Single type keyword
+- comptime_float — Single Zig type
+- comptime_int — Single Zig type
+- else — Bare keyword; the scope lists `else` as excluded
+- Special Root Declarations — Zig manual section heading, not a named construct
+- Transpose — APL primitive function, not a construct
+- u0 | The integer type u0 — Single type spelled as code
+- VAR | VARYING or VAR — Bare keyword spelled as code
+- Zig test — Tool command or section heading; feature is Test declarations

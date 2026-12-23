@@ -19,7 +19,6 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_VSOCK | vm_sockets | PF_VSOCK | vsock (auto)
 - AF_ALG | PF_ALG (auto)
 - AF_BRIDGE | PF_BRIDGE (auto)
-- AF_E164 (auto)
 - AF_RAW (auto)
 
 ## Race condition
@@ -70,7 +69,7 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_X25 | x25 | PF_X25 (auto)
 - AF_APPLETALK | atalk | PF_APPLETALK (auto)
 - AF_DECnet | PF_DECnet | DECnet | DIGITAL Network Architecture (auto)
-- AF_ISDN | PF_ISDN | ISDN | Integrated Services Digital Network | RDIS | RDSI (auto)
+- AF_ISDN | PF_ISDN | ISDN | Integrated Services Digital Network | RDIS | RDSI | AF_E164 (auto)
 - AF_SNA | SNA | PF_SNA | IBM SNA | IBM Systems Network Architecture (auto)
 - AF_AX25 | ax25 | PF_AX25 (auto)
 - AF_TIPC | tipc | PF_TIPC | Transparent Inter-Process Communication (auto)

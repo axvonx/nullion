@@ -20,7 +20,6 @@ id: routing-protocol · domain: os-systems · status: approved
 - CTP (auto)
 - SCION | Scalability Control and Isolation On Next-Generation Networks (auto)
 - RIFT | Routing in Fat Trees (auto)
-- batman-adv | B.A.T.M.A.N. Advanced (auto)
 
 ## Race condition
 - ADMR | Adaptive Demand-driven Multicast Routing (auto)

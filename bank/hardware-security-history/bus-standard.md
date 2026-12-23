@@ -7,7 +7,6 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - HDMI | High-Definition Multimedia Interface | HDMI 1.0 | HDMI 1.0 [ 64 ] | HDMI 1.3 | HDMI 1.3 [ 66 ] | HDMI 2.0 | HDMI 2.0 [ 67 ] | HDMI 2.1 | HDMI 2.1 [ 68 ] | HDMI 2.2 | HDMI 2.2 [ 70 ] (auto)
 - Lightning | Apple Lightning | Lightning connector | Lightning interface | 8 pin Lightning connector (auto)
 - VGA | Video Graphics Array | D-Sub 15 | IBM VGA | IBM Video Graphics Array (auto)
-- Bluetooth | Bluetooth 1.1 | Bluetooth 2.0+EDR | Bluetooth 3.0 | Bluetooth 4.0 | Bluetooth 5.0 (auto)
 
 ## Null pointer exception
 - I2C | I²C | IIC | I2C bus | Inter-Integrated Circuit | i-squared-c | Philips I²C | Two-Wire Interface | Two-Wire Serial Interface (auto)

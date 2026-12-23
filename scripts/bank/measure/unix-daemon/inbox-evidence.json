@@ -359,14 +359,6 @@
    "when": "2026-12-22"
   }
  ],
- "iSNS": [
-  {
-   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
-   "text": "isns",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "identd": [
   {
    "source": "https://github.com/openbsd/src/usr.sbin",
@@ -473,14 +465,6 @@
    "when": "2026-12-22"
   }
  ],
- "in.rarpd": [
-  {
-   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
-   "text": "in.rarpd",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "in.rdisc": [
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
@@ -513,26 +497,10 @@
    "when": "2026-12-22"
   }
  ],
- "in.routed": [
-  {
-   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
-   "text": "in.routed",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "in.rshd": [
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
    "text": "in.rshd",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "in.rwhod": [
-  {
-   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
-   "text": "in.rwhod",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -889,6 +857,14 @@
    "when": "2026-12-22"
   }
  ],
+ "rarpd": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "in.rarpd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "rcapd": [
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
@@ -925,6 +901,14 @@
    "when": "2026-12-22"
   }
  ],
+ "routed": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "in.routed",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "rpc.smserverd": [
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
@@ -937,6 +921,14 @@
   {
    "source": "https://github.com/openbsd/src/usr.sbin",
    "text": "rtrd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "rwhod": [
+  {
+   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
+   "text": "in.rwhod",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

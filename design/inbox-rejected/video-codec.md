@@ -114,3 +114,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PNG | AV_CODEC_ID_PNG — Still image format, not a video codec
 - STANAG 4198 | NATO STANAG 4198 — STANAG 4198 is the LPC-10 speech vocoder standard
 - Video Coding Engine | VCE — AMD hardware encoder block, not a codec
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- HDV | High Definition Video — Tape recording format using MPEG-2, not its own codec

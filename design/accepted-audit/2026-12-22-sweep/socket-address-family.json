@@ -1,0 +1,13 @@
+{
+ "since": "dfcdb507",
+ "new": 32,
+ "flags": [
+  {
+   "name": "AF_E164",
+   "v": "same",
+   "why": "BSD headers define AF_E164 as an alias of AF_ISDN",
+   "of": "AF_ISDN"
+  }
+ ],
+ "applied": true
+}

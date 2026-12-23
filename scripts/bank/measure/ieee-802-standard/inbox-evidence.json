@@ -197,6 +197,30 @@
    "text": "802.11bd",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.16",
+   "text": "bd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "bd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
+   "text": "bd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.15",
+   "text": "bd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.11bf": [
@@ -296,6 +320,32 @@
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.15",
    "text": "IEEE 802.15.4-2006",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "802.15.4a": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.16",
+   "text": ".4a",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": ".4a",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
+   "text": ".4a",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.15",
+   "text": ".4a",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -428,6 +478,28 @@
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.16",
    "text": "IEEE Std 802.16-2012",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "802.16e": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.16",
+   "text": "IEEE 802.16e",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.16",
+   "text": "IEEE Std 802.16e-2005",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "802.16m": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.16",
+   "text": "IEEE 802.16m",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -649,6 +721,12 @@
    "text": "802.1AXdz-2025",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://1.ieee802.org/tsn/",
+   "text": "IEEE 802.1AXdz-2025",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1CB": [
@@ -751,6 +829,18 @@
    "under": "named by claude-opus-5-6-r1; also called IEEE 802.1DP, TSN aerospace profile",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://1.ieee802.org/tsn/",
+   "text": "IEEE 802.1DP-2025 / SAE AS 6675",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "text": "IEEE 802.1DP-2025 / SAE AS 6675",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1DP [ edit ]": [
@@ -773,6 +863,18 @@
    "text": "802.1DU",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "text": "IEEE 802.1DU",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://1.ieee802.org/tsn/",
+   "text": "P802.1DU",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1H": [
@@ -885,6 +987,20 @@
    "text": "802.1Qch-2017",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "text": "IEEE 802.1Qch-2017",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "802.1Qci": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "text": "IEEE 802.1Qci-2017",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1Qci-2017": [
@@ -901,6 +1017,12 @@
    "text": "802.1Qcj-2023",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "text": "IEEE 802.1Qcj-2023",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1Qcp-2018": [
@@ -909,6 +1031,12 @@
    "text": "802.1Qcp-2018",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://1.ieee802.org/tsn/",
+   "text": "IEEE Std 802.1Qcp-2018",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1Qcr-2020": [
@@ -917,6 +1045,12 @@
    "text": "802.1Qcr-2020",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "text": "IEEE 802.1Qcr-2020",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1Qcw-2023": [
@@ -925,6 +1059,12 @@
    "text": "802.1Qcw-2023",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://1.ieee802.org/tsn/",
+   "text": "IEEE Std 802.1Qcw-2023",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1Qcx-2020": [
@@ -933,6 +1073,12 @@
    "text": "802.1Qcx-2020",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://1.ieee802.org/tsn/",
+   "text": "IEEE Std 802.1Qcx-2020",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1Qcy-2019": [
@@ -949,6 +1095,30 @@
    "text": "802.1Qcz-2023",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Congestion Isolation, IEEE 802.1Qcz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "text": "IEEE 802.1Qcz-2023",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1Qdj-2024": [
@@ -957,6 +1127,36 @@
    "text": "802.1Qdj-2024",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://1.ieee802.org/tsn/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEEE 802.1Qdj",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "text": "IEEE 802.1Qdj-2024",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1Qdq": [
@@ -965,6 +1165,12 @@
    "text": "802.1Qdq",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "text": "IEEE 802.1Qdq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1Qdt": [
@@ -973,6 +1179,18 @@
    "text": "802.1Qdt",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "text": "IEEE 802.1Qdt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://1.ieee802.org/tsn/",
+   "text": "P802.1Qdt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1Qdv": [
@@ -981,6 +1199,12 @@
    "text": "802.1Qdv",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "text": "IEEE 802.1Qdv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1Qdw": [
@@ -989,6 +1213,12 @@
    "text": "802.1Qdw",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "text": "IEEE 802.1Qdw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1Qdx": [
@@ -997,6 +1227,12 @@
    "text": "802.1Qdx",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://1.ieee802.org/tsn/",
+   "text": "IEEE Std 802.1Qdx-2024",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1Qdy": [
@@ -1005,6 +1241,12 @@
    "text": "802.1Qdy",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://1.ieee802.org/tsn/",
+   "text": "IEEE Std 802.1Qdy-2025",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1X": [
@@ -1099,6 +1341,12 @@
    "text": "802.1aq-2012",
    "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "text": "IEEE 802.1aq",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1i-1995": [
@@ -1131,6 +1379,14 @@
    "text": "802.1m-1993",
    "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "802.1p": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
+   "text": "P802.1p",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.1u-2001": [
@@ -1423,6 +1679,12 @@
    "text": "802.3br",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
+   "text": "IEEE 802.3br",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.3bs": [
@@ -1431,6 +1693,12 @@
    "text": "802.3bs",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "200GbE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.3bu": [
@@ -1439,6 +1707,12 @@
    "text": "802.3bu",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "Power over Data Lines",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "802.3bv": [
@@ -2259,32 +2533,6 @@
    "when": "2026-12-06"
   }
  ],
- "IEEE 802.11bd": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.16",
-   "text": "bd",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "bd",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
-   "text": "bd",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.15",
-   "text": "bd",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "IEEE 802.11be (Extremely High Throughput)": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
@@ -2674,32 +2922,6 @@
    "when": "2026-12-22"
   }
  ],
- "IEEE 802.15.4a": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.16",
-   "text": ".4a",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": ".4a",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
-   "text": ".4a",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.15",
-   "text": ".4a",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "IEEE 802.15.5": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802",
@@ -2856,22 +3078,6 @@
    "when": "2026-12-22"
   }
  ],
- "IEEE 802.16e": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.16",
-   "text": "IEEE 802.16e",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.16e-2005": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.16",
-   "text": "IEEE Std 802.16e-2005",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "IEEE 802.16f": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.16",
@@ -2952,14 +3158,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.16",
    "text": "802.16k",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.16m": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.16",
-   "text": "IEEE 802.16m",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3282,9 +3480,7 @@
    "text": "802.1ASdn",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1ASdn-2024": [
+  },
   {
    "source": "https://1.ieee802.org/tsn/",
    "text": "IEEE Std 802.1ASdn-2024",
@@ -3298,9 +3494,7 @@
    "text": "802.1ASds",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1ASds-2026": [
+  },
   {
    "source": "https://1.ieee802.org/tsn/",
    "text": "IEEE 802.1ASds-2026",
@@ -3312,6 +3506,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
    "text": "802.1ASeb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://1.ieee802.org/tsn/",
+   "text": "P802.1ASeb",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3336,14 +3536,6 @@
    "text": "802.1AX [ edit ]",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "IEEE 802.1AXdz-2025": [
-  {
-   "source": "https://1.ieee802.org/tsn/",
-   "text": "IEEE 802.1AXdz-2025",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "IEEE 802.1B": [
@@ -3508,9 +3700,7 @@
    "text": "802.1DC [ edit ]",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "IEEE 802.1DC-2024": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
    "text": "IEEE 802.1DC-2024",
@@ -3540,26 +3730,10 @@
    "text": "802.1DG [ edit ]",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "IEEE 802.1DG-2025": [
+  },
   {
    "source": "https://1.ieee802.org/tsn/",
    "text": "IEEE Std 802.1DG-2025",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1DP": [
-  {
-   "source": "https://1.ieee802.org/tsn/",
-   "text": "IEEE 802.1DP-2025 / SAE AS 6675",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "text": "IEEE 802.1DP-2025 / SAE AS 6675",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3570,14 +3744,6 @@
    "text": "802.1DP-2025 / SAE AS 6675",
    "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "IEEE 802.1DU": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "text": "IEEE 802.1DU",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "IEEE 802.1E": [
@@ -3926,94 +4092,10 @@
    "when": "2026-12-06"
   }
  ],
- "IEEE 802.1Qch-2017": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "text": "IEEE 802.1Qch-2017",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1Qci-2017": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "text": "IEEE 802.1Qci-2017",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1Qcj-2023": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "text": "IEEE 802.1Qcj-2023",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1Qcp-2018": [
-  {
-   "source": "https://1.ieee802.org/tsn/",
-   "text": "IEEE Std 802.1Qcp-2018",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1Qcr-2020": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "text": "IEEE 802.1Qcr-2020",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1Qcw-2023": [
-  {
-   "source": "https://1.ieee802.org/tsn/",
-   "text": "IEEE Std 802.1Qcw-2023",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1Qcx-2020": [
-  {
-   "source": "https://1.ieee802.org/tsn/",
-   "text": "IEEE Std 802.1Qcx-2020",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "IEEE 802.1Qcy-2019": [
   {
    "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
    "text": "IEEE 802.1Qcy-2019",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1Qcz": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.1",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Congestion Isolation, IEEE 802.1Qcz",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1Qcz-2023": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "text": "IEEE 802.1Qcz-2023",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -4029,88 +4111,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called IEEE 802.1Qdd, Resource Allocation Protocol",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1Qdj": [
-  {
-   "source": "url:https://1.ieee802.org/tsn/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.1",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called IEEE 802.1Qdj",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1Qdj-2024": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "text": "IEEE 802.1Qdj-2024",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1Qdq": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "text": "IEEE 802.1Qdq",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1Qdt": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "text": "IEEE 802.1Qdt",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1Qdv": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "text": "IEEE 802.1Qdv",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1Qdw": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "text": "IEEE 802.1Qdw",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1Qdx-2024": [
-  {
-   "source": "https://1.ieee802.org/tsn/",
-   "text": "IEEE Std 802.1Qdx-2024",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1Qdy-2025": [
-  {
-   "source": "https://1.ieee802.org/tsn/",
-   "text": "IEEE Std 802.1Qdy-2025",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -4144,22 +4144,6 @@
    "text": "802.1ap-2008",
    "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "IEEE 802.1aq": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "text": "IEEE 802.1aq",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.1p": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
-   "text": "P802.1p",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "IEEE 802.1t-2001": [
@@ -4290,30 +4274,6 @@
    "text": "802.3.2-2019",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
-  }
- ],
- "IEEE 802.3br": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "text": "IEEE 802.3br",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.3bs": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "200GbE",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.3bu": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "Power over Data Lines",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "IEEE 802.3ch": [
@@ -4650,30 +4610,6 @@
    "when": "2026-12-06"
   }
  ],
- "IEEE P802.1DGei": [
-  {
-   "source": "https://1.ieee802.org/tsn/",
-   "text": "IEEE P802.1DGei",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE P802.1EH": [
-  {
-   "source": "https://1.ieee802.org/tsn/",
-   "text": "IEEE P802.1EH",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE P802.1EJ": [
-  {
-   "source": "https://1.ieee802.org/tsn/",
-   "text": "IEEE P802.1EJ",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "IsoEthernet": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
@@ -4812,14 +4748,6 @@
    "when": "2026-12-22"
   }
  ],
- "P802.1ASeb": [
-  {
-   "source": "https://1.ieee802.org/tsn/",
-   "text": "P802.1ASeb",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "P802.1CBec": [
   {
    "source": "https://1.ieee802.org/tsn/",
@@ -4834,12 +4762,10 @@
    "text": "P802.1DGei",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "P802.1DU": [
+  },
   {
    "source": "https://1.ieee802.org/tsn/",
-   "text": "P802.1DU",
+   "text": "IEEE P802.1DGei",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -4850,6 +4776,12 @@
    "text": "P802.1EH",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://1.ieee802.org/tsn/",
+   "text": "IEEE P802.1EH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "P802.1EJ": [
@@ -4858,12 +4790,10 @@
    "text": "P802.1EJ",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "P802.1Qdt": [
+  },
   {
    "source": "https://1.ieee802.org/tsn/",
-   "text": "P802.1Qdt",
+   "text": "IEEE P802.1EJ",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

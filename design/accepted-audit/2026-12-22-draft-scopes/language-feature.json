@@ -1,0 +1,469 @@
+{
+ "since": "b9e33704c5b71d27fffd1f6cc496c1e5934eebd1",
+ "new": 748,
+ "flags": [
+  {
+   "name": "@bitCast",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@bitOffsetOf",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@bitReverse",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@bitSizeOf",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@branchHint",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@breakpoint",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@byteSwap",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@cVaArg",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@cVaCopy",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@cVaEnd",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@Deprecated",
+   "v": "out",
+   "why": "Single standard-library annotation type, not a construct"
+  },
+  {
+   "name": "@divCeil",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@divExact",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@divFloor",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@divTrunc",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@embedFile",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@enumFromInt",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@EnumLiteral",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@errorCast",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@errorFromInt",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@errorName",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@errorReturnTrace",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@FieldType",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@Fn",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@Int",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@returnAddress",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@round",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@setEvalBranchQuota",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@setFloatMode",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@shlWithOverflow",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@shrExact",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@shuffle",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@sin",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@SpirvType",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@splat",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@sqrt",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@Union",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "@Vector",
+   "v": "out",
+   "why": "Zig builtin function"
+  },
+  {
+   "name": "Address of an overload set",
+   "v": "out",
+   "why": "Manual section heading, not a construct name"
+  },
+  {
+   "name": "addrspace",
+   "v": "same",
+   "why": "Keyword spelling of address spaces",
+   "of": "Address spaces"
+  },
+  {
+   "name": "align",
+   "v": "same",
+   "why": "Keyword spelling of alignment",
+   "of": "Alignment"
+  },
+  {
+   "name": "and",
+   "v": "out",
+   "why": "Operator keyword spelled as code"
+  },
+  {
+   "name": "anyerror",
+   "v": "out",
+   "why": "Single Zig type"
+  },
+  {
+   "name": "anyframe",
+   "v": "out",
+   "why": "Single Zig type"
+  },
+  {
+   "name": "anyopaque",
+   "v": "out",
+   "why": "Single Zig type"
+  },
+  {
+   "name": "assignment statement",
+   "v": "same",
+   "why": "Same construct",
+   "of": "Assignment"
+  },
+  {
+   "name": "c_char",
+   "v": "out",
+   "why": "Single type spelled as code"
+  },
+  {
+   "name": "c_int",
+   "v": "out",
+   "why": "Single type spelled as code"
+  },
+  {
+   "name": "c_long",
+   "v": "out",
+   "why": "Single type spelled as code"
+  },
+  {
+   "name": "c_longdouble",
+   "v": "out",
+   "why": "Single type spelled as code"
+  },
+  {
+   "name": "c_longlong",
+   "v": "out",
+   "why": "Single type spelled as code"
+  },
+  {
+   "name": "c_short",
+   "v": "out",
+   "why": "Single type spelled as code"
+  },
+  {
+   "name": "c_uint",
+   "v": "out",
+   "why": "Single type spelled as code"
+  },
+  {
+   "name": "c_ulong",
+   "v": "out",
+   "why": "Single type spelled as code"
+  },
+  {
+   "name": "c_ulonglong",
+   "v": "out",
+   "why": "Single type spelled as code"
+  },
+  {
+   "name": "c_ushort",
+   "v": "out",
+   "why": "Single type spelled as code"
+  },
+  {
+   "name": "CHARACTER",
+   "v": "out",
+   "why": "Single type keyword"
+  },
+  {
+   "name": "comptime_float",
+   "v": "out",
+   "why": "Single Zig type"
+  },
+  {
+   "name": "comptime_int",
+   "v": "out",
+   "why": "Single Zig type"
+  },
+  {
+   "name": "Constraints and concepts",
+   "v": "same",
+   "why": "cppreference title for C++ concepts",
+   "of": "Concepts"
+  },
+  {
+   "name": "else",
+   "v": "out",
+   "why": "Bare keyword; the scope lists `else` as excluded"
+  },
+  {
+   "name": "opaque",
+   "v": "same",
+   "why": "Zig keyword spelling of opaque type",
+   "of": "Opaque type"
+  },
+  {
+   "name": "Optional",
+   "v": "same",
+   "why": "Optional is another name for option type",
+   "of": "Option type"
+  },
+  {
+   "name": "or",
+   "v": "same",
+   "why": "Keyword spelling of the logical OR operator",
+   "of": "Logical OR operator"
+  },
+  {
+   "name": "Special Root Declarations",
+   "v": "out",
+   "why": "Zig manual section heading, not a named construct"
+  },
+  {
+   "name": "Transpose",
+   "v": "out",
+   "why": "APL primitive function, not a construct"
+  },
+  {
+   "name": "u0",
+   "v": "out",
+   "why": "Single type spelled as code"
+  },
+  {
+   "name": "VAR",
+   "v": "out",
+   "why": "Bare keyword spelled as code"
+  },
+  {
+   "name": "Zig test",
+   "v": "out",
+   "why": "Tool command or section heading; feature is Test declarations"
+  }
+ ],
+ "held for the owner (in play before the sweep)": [
+  {
+   "name": "Assignment operators",
+   "v": "same",
+   "why": "Plural form",
+   "of": "Assignment operator"
+  },
+  {
+   "name": "C++/CX",
+   "v": "out",
+   "why": "Language extension name, not a feature"
+  },
+  {
+   "name": "Concept",
+   "v": "same",
+   "why": "Singular form",
+   "of": "Concepts"
+  },
+  {
+   "name": "Default argument",
+   "v": "same",
+   "why": "Singular form of the same feature",
+   "of": "default arguments"
+  },
+  {
+   "name": "Delimited continuation",
+   "v": "same",
+   "why": "Singular form of the same feature",
+   "of": "delimited continuations"
+  },
+  {
+   "name": "First-class function",
+   "v": "same",
+   "why": "Singular form of the same feature",
+   "of": "first-class functions"
+  },
+  {
+   "name": "Escape sequences in C",
+   "v": "same",
+   "why": "Same feature, with a language-specific heading",
+   "of": "Escape sequence"
+  },
+  {
+   "name": "Generics in Java",
+   "v": "same",
+   "why": "Generics, qualified by one language",
+   "of": "generics"
+  },
+  {
+   "name": "fold",
+   "v": "out",
+   "why": "Library function, not a language construct"
+  },
+  {
+   "name": "long double",
+   "v": "out",
+   "why": "A single type, not a construct"
+  },
+  {
+   "name": "Map",
+   "v": "out",
+   "why": "Library higher-order function, not a language construct"
+  },
+  {
+   "name": "modules",
+   "v": "same",
+   "why": "Plural of module",
+   "of": "module"
+  },
+  {
+   "name": "Operators",
+   "v": "same",
+   "why": "Plural of Operator",
+   "of": "Operator"
+  },
+  {
+   "name": "Safe navigation operator",
+   "v": "same",
+   "why": "Safe navigation operator is optional chaining",
+   "of": "Optional chaining"
+  },
+  {
+   "name": "SQL/PSM",
+   "v": "out",
+   "why": "SQL/PSM is a language extension standard, not a feature"
+  },
+  {
+   "name": "Tagged pointer",
+   "v": "out",
+   "why": "Implementation technique, not a language feature"
+  },
+  {
+   "name": "Ternary conditional operator",
+   "v": "same",
+   "why": "Same operator, longer form",
+   "of": "ternary operator"
+  },
+  {
+   "name": "variadic functions",
+   "v": "same",
+   "why": "Plural of the same answer",
+   "of": "Variadic function"
+  },
+  {
+   "name": "Void type",
+   "v": "same",
+   "why": "Same type, longer form",
+   "of": "void"
+  }
+ ],
+ "applied": true
+}

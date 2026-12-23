@@ -125,6 +125,22 @@
    "when": "2026-12-22"
   }
  ],
+ "Auxiliary display": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "auxdisplay",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BCMA": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "bcma",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BFQ": [
   {
    "source": "github:torvalds/linux block/Kconfig.iosched",
@@ -161,6 +177,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Block layer": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "block",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "CAKE": [
   {
    "source": "github:torvalds/linux net/sched/Kconfig",
@@ -172,6 +196,14 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Common Applications Kept Enhanced, sch_cake",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CD-ROM": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "cdrom",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -207,30 +239,6 @@
    "when": "2026-12-07"
   }
  ],
- "CONFIG_ATA": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "ata",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_AUXDISPLAY": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "auxdisplay",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_BCMA": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "bcma",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "CONFIG_BLK_INLINE_ENCRYPTION": [
   {
    "source": "github:torvalds/linux block/Kconfig",
@@ -259,22 +267,6 @@
    "when": "2026-12-22"
   }
  ],
- "CONFIG_BLOCK": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "block",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_CDROM": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "cdrom",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "CONFIG_CFS_BANDWIDTH": [
   {
    "source": "model memory",
@@ -289,30 +281,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "CONFIG_COMEDI": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "comedi",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_CONNECTOR": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "connector",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_COUNTER": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "counter",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "CONFIG_CPU_FREQ_GOV_ONDEMAND": [
@@ -340,22 +308,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called schedutil governor",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_DAX": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "dax",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_DCA": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "dca",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -807,102 +759,6 @@
    "when": "2026-12-07"
   }
  ],
- "CONFIG_FIREWIRE": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "firewire",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_FPGA": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "fpga",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_FSI": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "fsi",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_FWCTL": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "fwctl",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_GNSS": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "gnss",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_GPIB": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "gpib",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_GREYBUS": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "greybus",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_HID": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "hid",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_HSI": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "hsi",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_HTE": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "hte",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_HWMON": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "hwmon",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_HWSPINLOCK": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "hwspinlock",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "CONFIG_I3C": [
   {
    "source": "https://github.com/torvalds/linux/drivers",
@@ -915,46 +771,6 @@
   {
    "source": "https://github.com/torvalds/linux/drivers",
    "text": "iio",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_INPUT": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "input",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_INTERCONNECT": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "interconnect",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_IOMMU_SUPPORT": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "iommu",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_IPACK_BUS": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "ipack",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_IRQCHIP": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "irqchip",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1231,68 +1047,12 @@
    "when": "2026-12-07"
   }
  ],
- "CONFIG_LIBNVDIMM": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "nvdimm",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_MAILBOX": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "mailbox",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_MCB": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "mcb",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_MD": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "md",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_MEDIA_SUPPORT": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "media",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "CONFIG_MEMCG": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "CONFIG_MEMSTICK": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "memstick",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_MFD_CORE": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "mfd",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "CONFIG_MMC": [
@@ -1325,14 +1085,6 @@
    "when": "2026-12-22"
   }
  ],
- "CONFIG_MULTIPLEXER": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "mux",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "CONFIG_NET_SCH_NETEM": [
   {
    "source": "github:torvalds/linux net/sched/Kconfig",
@@ -1347,36 +1099,12 @@
    "when": "2026-12-22"
   }
  ],
- "CONFIG_NEW_LEDS": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "leds",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "CONFIG_NO_HZ": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "CONFIG_NTB": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "ntb",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_NVMEM": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "nvmem",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "CONFIG_OF": [
@@ -1595,6 +1323,46 @@
    "when": "2026-12-22"
   }
  ],
+ "Comedi": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "comedi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Connector": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "connector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Counter subsystem": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "counter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DAX": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "dax",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DCA": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "dca",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DECnet": [
   {
    "source": "url:https://raw.githubusercontent.com/torvalds/linux/v2.6.12/net/Kconfig",
@@ -1677,6 +1445,14 @@
    "when": "2026-12-22"
   }
  ],
+ "FPGA configuration framework": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "fpga",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "FQ-CoDel": [
   {
    "source": "github:torvalds/linux net/sched/Kconfig",
@@ -1688,6 +1464,14 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Fair Queue Controlled Delay, fq_codel",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FSI": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "fsi",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -1708,6 +1492,14 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called fault-injection framework",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FireWire": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "firewire",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -1753,6 +1545,22 @@
    "when": "2026-12-22"
   }
  ],
+ "GNSS": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "gnss",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "GPIB": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "gpib",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GPIO": [
   {
    "source": "github:torvalds/linux drivers",
@@ -1773,6 +1581,30 @@
    "when": "2026-12-22"
   }
  ],
+ "Greybus": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "greybus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HID": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "hid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "HSI": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "hsi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "HTB": [
   {
    "source": "github:torvalds/linux net/sched/Kconfig",
@@ -1787,11 +1619,27 @@
    "when": "2026-12-22"
   }
  ],
+ "HTE": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "hte",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Hardened usercopy": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called usercopy hardening",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Hardware spinlock": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "hwspinlock",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -1825,6 +1673,14 @@
   {
    "source": "https://github.com/torvalds/linux/drivers",
    "text": "i2c",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IOMMU": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "iommu",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1869,6 +1725,14 @@
    "when": "2026-12-22"
   }
  ],
+ "IndustryPack": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "ipack",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "InfiniBand": [
   {
    "source": "github:torvalds/linux drivers",
@@ -1891,6 +1755,14 @@
   {
    "source": "https://github.com/torvalds/linux/drivers",
    "text": "infiniband",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Input subsystem": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "input",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1920,6 +1792,14 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TDX, Trust Domain Extensions",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Interconnect": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "interconnect",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -2125,6 +2005,46 @@
    "when": "2026-12-22"
   }
  ],
+ "LED support": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "leds",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MCB": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "mcb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MFD": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "mfd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Mailbox": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "mailbox",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Media support": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "media",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Memory Tagging Extension": [
   {
    "source": "github:torvalds/linux arch/arm64/Kconfig",
@@ -2136,6 +2056,46 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called ARM64 MTE, MTE",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MemoryStick": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "memstick",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Multiplexer subsystem": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "mux",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NTB": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "ntb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NVDIMM": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "nvdimm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NVMEM": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "nvmem",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -2167,14 +2127,6 @@
   {
    "source": "https://github.com/torvalds/linux/drivers",
    "text": "peci",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "PERF": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "perf",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2567,9 +2519,7 @@
    "text": "watchdog",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Watchdog timer": [
+  },
   {
    "source": "wiki:Watchdog timer",
    "under": "its own article",
@@ -2745,6 +2695,30 @@
    "when": "2026-12-07"
   }
  ],
+ "fwctl": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "fwctl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "hwmon": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "hwmon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "irqchip": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "irqchip",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "kexec": [
   {
    "source": "https://cateee.net/lkddb/web-lkddb/index_K.html",
@@ -2779,10 +2753,34 @@
    "when": "2026-12-07"
   }
  ],
+ "libATA": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "ata",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "md": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "md",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "nubus": [
   {
    "source": "https://github.com/torvalds/linux/drivers",
    "text": "nubus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "perf events": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "perf",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

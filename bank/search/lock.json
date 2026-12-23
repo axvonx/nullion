@@ -79,7 +79,6 @@
  "ShedLock": "ShedLock distributed scheduled lock library",
  "Yang-Anderson lock": "Yang-Anderson mutual exclusion algorithm",
  "ZooKeeper lock": "Apache ZooKeeper lock recipe",
- "Byte-range lock": "byte-range file lock",
  "etcd lock": "etcd distributed lock",
  "Fenced lock": "fenced lock fencing token",
  "File lease": "Linux file lease F_SETLEASE",
@@ -173,6 +172,5 @@
  "Remote Core Locking": "Remote Core Locking RCL",
  "schema stability lock": "schema stability lock database",
  "tournament lock": "tournament lock mutual exclusion",
- "turnstile": "turnstile kernel lock wait queue",
  "Malthusian lock": "Malthusian lock concurrency restriction"
 }

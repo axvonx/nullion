@@ -80,3 +80,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - updatehome (suggested: heisenbug) — updatehome is a one-shot command
 - wificonfig (suggested: leak) — wificonfig is a one-shot configuration command, not a daemon.
 - wracct (suggested: heisenbug) — wracct is a one-shot command that writes extended accounting records.
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- iSNS — Protocol name, not a daemon program name

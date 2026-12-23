@@ -1,0 +1,146 @@
+{
+ "since": "b9e33704c5b71d27fffd1f6cc496c1e5934eebd1",
+ "new": 365,
+ "flags": [
+  {
+   "name": "Bluetooth",
+   "v": "out",
+   "why": "Wireless network standard; the scope excludes wireless networks"
+  }
+ ],
+ "held for the owner (in play before the sweep)": [
+  {
+   "name": "IrDA",
+   "v": "out",
+   "why": "Wireless infrared link, excluded like Bluetooth"
+  },
+  {
+   "name": "Gunning Transceiver Logic",
+   "v": "out",
+   "why": "A logic signalling level, not a bus or interface standard"
+  },
+  {
+   "name": "HiSLIP",
+   "v": "out",
+   "why": "A TCP/IP instrument-control network protocol"
+  },
+  {
+   "name": "Channel I/O",
+   "v": "out",
+   "why": "Generic I/O architecture concept, not a named interface standard"
+  },
+  {
+   "name": "Low Pin Count (LPC)",
+   "v": "same",
+   "why": "Expansion of LPC",
+   "of": "LPC"
+  },
+  {
+   "name": "Micro Channel Architecture (MCA)",
+   "v": "same",
+   "why": "Same bus, full name with abbreviation",
+   "of": "Micro Channel"
+  },
+  {
+   "name": "Intel High Definition Audio",
+   "v": "same",
+   "why": "Same standard, vendor-prefixed full name",
+   "of": "HD Audio"
+  },
+  {
+   "name": "HP GSC bus",
+   "v": "same",
+   "why": "Same HP bus with vendor prefix",
+   "of": "GSC"
+  },
+  {
+   "name": "HIL bus",
+   "v": "same",
+   "why": "Same HP Human Interface Link bus",
+   "of": "HP-HIL"
+  },
+  {
+   "name": "Intelligent Peripheral Interface",
+   "v": "same",
+   "why": "Expansion of IPI",
+   "of": "IPI"
+  },
+  {
+   "name": "Digital Storage Systems Interconnect",
+   "v": "same",
+   "why": "Expansion of DSSI",
+   "of": "DSSI"
+  },
+  {
+   "name": "Intel QuickPath Interconnect",
+   "v": "same",
+   "why": "Same interconnect with vendor prefix",
+   "of": "QuickPath Interconnect"
+  },
+  {
+   "name": "Europe Card Bus",
+   "v": "same",
+   "why": "Expansion of ECB",
+   "of": "ECB bus"
+  },
+  {
+   "name": "MIPI",
+   "v": "out",
+   "why": "MIPI is an industry alliance, not a bus or interface standard"
+  },
+  {
+   "name": "MOST Bus",
+   "v": "same",
+   "why": "Same Media Oriented Systems Transport bus",
+   "of": "MOST"
+  },
+  {
+   "name": "NVM Express",
+   "v": "same",
+   "why": "Expansion of NVMe",
+   "of": "NVMe"
+  },
+  {
+   "name": "SCSI Parallel Interface",
+   "v": "same",
+   "why": "SCSI Parallel Interface is parallel SCSI",
+   "of": "Parallel SCSI"
+  },
+  {
+   "name": "Serial Storage Architecture",
+   "v": "same",
+   "why": "Expansion of SSA",
+   "of": "SSA"
+  },
+  {
+   "name": "Serial Storage Architecture (SSA)",
+   "v": "same",
+   "why": "Same Serial Storage Architecture",
+   "of": "SSA"
+  },
+  {
+   "name": "SPI-3",
+   "v": "out",
+   "why": "Numbered revision of SCSI Parallel Interface"
+  },
+  {
+   "name": "ST-506/ST-412",
+   "v": "same",
+   "why": "Same ST-506 drive interface",
+   "of": "ST-506"
+  },
+  {
+   "name": "UltraSPARC Port Architecture",
+   "v": "same",
+   "why": "Expansion of UPA",
+   "of": "UPA"
+  },
+  {
+   "name": "VXIbus",
+   "v": "same",
+   "why": "Same VMEbus eXtensions for Instrumentation",
+   "of": "VXI"
+  }
+ ],
+ "applied": true
+}

@@ -349,14 +349,6 @@
    "when": "2026-12-22"
   }
  ],
- "FP": [
-  {
-   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
-   "text": "FP",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Factoring": [
   {
    "source": "model memory",
@@ -407,6 +399,12 @@
    "text": "Fixed-priority pre-emptive",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "FP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Fixed_PEDF": [
@@ -684,6 +682,12 @@
    "under": "named by claude-opus-5-6-r1; also called Xen null scheduler, sched_null",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called null scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Omega": [
@@ -697,14 +701,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Google Omega, Omega scheduler",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "P-EDF": [
-  {
-   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
-   "text": "P_EDF",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -787,6 +783,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called P-EDF, PSN-EDF, partitioned earliest deadline first",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "P_EDF",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -906,6 +908,20 @@
    "when": "2026-12-22"
   }
  ],
+ "Rotating Staircase Deadline": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Brain_Fuck_Scheduler",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SD scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SCAN-EDF": [
   {
    "source": "model memory",
@@ -998,20 +1014,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SCHED_SPORADIC, sporadic server scheduling",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Staircase Deadline scheduler": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Brain_Fuck_Scheduler",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called SD scheduler",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -1213,14 +1215,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called work-first scheduling",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Xen null scheduler": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called null scheduler",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

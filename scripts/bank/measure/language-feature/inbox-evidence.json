@@ -103,70 +103,6 @@
    "when": "2026-12-22"
   }
  ],
- "@Deprecated": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@deprecated",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@EnumLiteral": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@EnumLiteral",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@FieldType": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@FieldType",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@Fn": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@Fn",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@Int": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@Int",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@SpirvType": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@SpirvType",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@Union": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@Union",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@Vector": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@Vector",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "@abs": [
   {
    "source": "https://ziglang.org/documentation/master/",
@@ -235,86 +171,6 @@
   {
    "source": "https://ziglang.org/documentation/master/",
    "text": "@atomicStore",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@bitCast": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@bitCast",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@bitOffsetOf": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@bitOffsetOf",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@bitReverse": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@bitReverse",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@bitSizeOf": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@bitSizeOf",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@branchHint": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@branchHint",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@breakpoint": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@breakpoint",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@byteSwap": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@byteSwap",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@cVaArg": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@cVaArg",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@cVaCopy": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@cVaCopy",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@cVaEnd": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@cVaEnd",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -403,86 +259,6 @@
   {
    "source": "https://ziglang.org/documentation/master/",
    "text": "@ctz",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@divCeil": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@divCeil",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@divExact": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@divExact",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@divFloor": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@divFloor",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@divTrunc": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@divTrunc",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@embedFile": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@embedFile",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@enumFromInt": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@enumFromInt",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@errorCast": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@errorCast",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@errorFromInt": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@errorFromInt",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@errorName": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@errorName",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@errorReturnTrace": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@errorReturnTrace",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -807,38 +583,6 @@
    "when": "2026-12-22"
   }
  ],
- "@returnAddress": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@returnAddress",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@round": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@round",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@setEvalBranchQuota": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@setEvalBranchQuota",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@setFloatMode": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@setFloatMode",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "@setRuntimeSafety": [
   {
    "source": "https://ziglang.org/documentation/master/",
@@ -851,54 +595,6 @@
   {
    "source": "https://ziglang.org/documentation/master/",
    "text": "@shlExact",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@shlWithOverflow": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@shlWithOverflow",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@shrExact": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@shrExact",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@shuffle": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@shuffle",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@sin": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@sin",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@splat": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@splat",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "@sqrt": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "@sqrt",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1127,18 +823,16 @@
    "when": "2026-12-22"
   }
  ],
- "Address of an overload set": [
-  {
-   "source": "https://en.cppreference.com/w/cpp/language",
-   "text": "Address of an overload set",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Address spaces": [
   {
    "source": "https://ziglang.org/documentation/master/",
    "text": "Address Spaces",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://ziglang.org/documentation/master/",
+   "text": "addrspace",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1187,6 +881,12 @@
   {
    "source": "https://ziglang.org/documentation/master/",
    "text": "Alignment",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://ziglang.org/documentation/master/",
+   "text": "align",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1299,6 +999,12 @@
    "text": "Assignment",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PL/I",
+   "text": "assignment statement",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Assignment operator": [
@@ -1589,14 +1295,6 @@
    "text": "Programming language construct in Lisp",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "CHARACTER": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PL/I",
-   "text": "CHARACTER",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "COMEFROM": [
@@ -1931,6 +1629,12 @@
    "text": "Named type constraints on templates in C++",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.cppreference.com/w/cpp/language",
+   "text": "Constraints and concepts",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Concurrency": [
@@ -2052,14 +1756,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called CLP",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Constraints and concepts": [
-  {
-   "source": "https://en.cppreference.com/w/cpp/language",
-   "text": "Constraints and concepts",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -3737,6 +3433,12 @@
    "text": "Logical Or",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://ziglang.org/documentation/master/",
+   "text": "or",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Loop": [
@@ -4165,6 +3867,12 @@
    "text": "Declares an opaque type",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://ziglang.org/documentation/master/",
+   "text": "opaque",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Operator": [
@@ -4211,9 +3919,7 @@
    "text": "Optional Type",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Optional": [
+  },
   {
    "source": "https://ziglang.org/documentation/master/",
    "text": "optional",
@@ -5045,14 +4751,6 @@
    "when": "2026-12-22"
   }
  ],
- "Special Root Declarations": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "Special Root Declarations",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Special member functions": [
   {
    "source": "https://en.wikipedia.org/wiki/Special_member_functions",
@@ -5489,14 +5187,6 @@
    "when": "2026-12-22"
   }
  ],
- "Transpose": [
-  {
-   "source": "https://github.com/mlochbaum/BQN/doc",
-   "text": "transpose",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Try": [
   {
    "source": "https://ziglang.org/documentation/master/",
@@ -5797,14 +5487,6 @@
    "when": "2026-12-22"
   }
  ],
- "VAR": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PL/I",
-   "text": "VARYING or VAR",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Value categories": [
   {
    "source": "https://en.cppreference.com/w/cpp/language",
@@ -6087,34 +5769,10 @@
    "when": "2026-12-22"
   }
  ],
- "Zig test": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "Zig Test",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "__unaligned": [
   {
    "source": "https://en.wikipedia.org/wiki/PL/I",
    "text": "UNALIGNED or UNAL",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "addrspace": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "addrspace",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "align": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "align",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -6131,38 +5789,6 @@
   {
    "source": "https://ziglang.org/documentation/master/",
    "text": "allowzero",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "and": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "and",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "anyerror": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "anyerror",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "anyframe": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "anyframe",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "anyopaque": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "anyopaque",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -6187,14 +5813,6 @@
   {
    "source": "https://ziglang.org/documentation/master/",
    "text": "Declares that an Assembly expression has side effects",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "assignment statement": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PL/I",
-   "text": "assignment statement",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -6291,86 +5909,6 @@
    "when": "2026-12-22"
   }
  ],
- "c_char": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "c_char",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "c_int": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "c_int",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "c_long": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "c_long",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "c_longdouble": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "c_longdouble",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "c_longlong": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "c_longlong",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "c_short": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "c_short",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "c_uint": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "c_uint",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "c_ulong": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "c_ulong",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "c_ulonglong": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "c_ulonglong",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "c_ushort": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "c_ushort",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "callconv": [
   {
    "source": "https://ziglang.org/documentation/master/",
@@ -6403,22 +5941,6 @@
   {
    "source": "https://ziglang.org/documentation/master/",
    "text": "comptime",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "comptime_float": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "comptime_float",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "comptime_int": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "comptime_int",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -6557,14 +6079,6 @@
   {
    "source": "https://en.cppreference.com/w/cpp/language",
    "text": "dynamic_cast",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "else": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "else",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -7191,22 +6705,6 @@
    "when": "2026-12-22"
   }
  ],
- "opaque": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "opaque",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "or": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "or",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "orelse": [
   {
    "source": "https://ziglang.org/documentation/master/",
@@ -7457,14 +6955,6 @@
    "text": "Programming language operator",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "u0": [
-  {
-   "source": "https://ziglang.org/documentation/master/",
-   "text": "The integer type u0",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "u128": [

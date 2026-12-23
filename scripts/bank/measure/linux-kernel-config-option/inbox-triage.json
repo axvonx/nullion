@@ -36,6 +36,24 @@
    "why": "Same feature (SME), shortened name."
   }
  ],
+ "Auxiliary display": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Auxiliary display support is a real driver family."
+  }
+ ],
+ "BCMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "BCMA is the Broadcom AMBA bus driver family."
+  }
+ ],
  "BFQ": [
   {
    "outcome": "accepted",
@@ -63,6 +81,15 @@
    "why": "BLK_DEV_INTEGRITY is a real feature, named Block layer data integrity support."
   }
  ],
+ "Block layer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "CONFIG_BLOCK enables the block layer, a core feature."
+  }
+ ],
  "CAKE": [
   {
    "outcome": "accepted",
@@ -70,6 +97,15 @@
    "verdict": "accept",
    "when": "2026-12-23 04:38 UTC",
    "why": "NET_SCH_CAKE, a real qdisc option."
+  }
+ ],
+ "CD-ROM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "CDROM is a real driver and feature family."
   }
  ],
  "CONFIG_4KSTACKS": [
@@ -477,24 +513,6 @@
    "why": "ATA (libata) is a whole driver family."
   }
  ],
- "CONFIG_AUXDISPLAY": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "Auxiliary display support is a real driver family."
-  }
- ],
- "CONFIG_BCMA": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "BCMA is the Broadcom AMBA bus driver family."
-  }
- ],
  "CONFIG_BLK_INLINE_ENCRYPTION": [
   {
    "of": "Inline encryption",
@@ -515,24 +533,6 @@
    "why": "CONFIG_ symbol form of Writeback throttling."
   }
  ],
- "CONFIG_BLOCK": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "CONFIG_BLOCK enables the block layer, a core feature."
-  }
- ],
- "CONFIG_CDROM": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "CDROM is a real driver and feature family."
-  }
- ],
  "CONFIG_CFS_BANDWIDTH": [
   {
    "outcome": "accepted",
@@ -549,33 +549,6 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Real cgroup CPU control option, named in scope."
-  }
- ],
- "CONFIG_COMEDI": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "Comedi is a real data acquisition driver family."
-  }
- ],
- "CONFIG_CONNECTOR": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "The Connector (userspace/kernel linker) is a real Kconfig feature."
-  }
- ],
- "CONFIG_COUNTER": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "Counter support is a real subsystem with its own Kconfig."
   }
  ],
  "CONFIG_CPU_FREQ_GOV_ONDEMAND": [
@@ -596,24 +569,6 @@
    "verdict": "alias",
    "when": "2026-12-23 04:38 UTC",
    "why": "CONFIG_ symbol form of the schedutil governor."
-  }
- ],
- "CONFIG_DAX": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "DAX direct access subsystem, real Kconfig feature."
-  }
- ],
- "CONFIG_DCA": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "Direct Cache Access support, a real Kconfig feature."
   }
  ],
  "CONFIG_DIO": [
@@ -3924,114 +3879,6 @@
    "why": "Individual SoC thermal driver"
   }
  ],
- "CONFIG_FIREWIRE": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "FireWire (IEEE 1394) driver stack."
-  }
- ],
- "CONFIG_FPGA": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "FPGA manager subsystem."
-  }
- ],
- "CONFIG_FSI": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "FSI (FRU Support Interface) subsystem."
-  }
- ],
- "CONFIG_FWCTL": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "fwctl subsystem has Kconfig option."
-  }
- ],
- "CONFIG_GNSS": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "GNSS receiver support subsystem."
-  }
- ],
- "CONFIG_GPIB": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "GPIB instrument bus subsystem."
-  }
- ],
- "CONFIG_GREYBUS": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "Greybus support, a real Kconfig feature."
-  }
- ],
- "CONFIG_HID": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "HID (human interface devices) support."
-  }
- ],
- "CONFIG_HSI": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "HSI (High Speed Synchronous Serial Interface) subsystem."
-  }
- ],
- "CONFIG_HTE": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "HTE (hardware timestamp engine) subsystem."
-  }
- ],
- "CONFIG_HWMON": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "Hardware monitoring support."
-  }
- ],
- "CONFIG_HWSPINLOCK": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "Hardware spinlock drivers framework."
-  }
- ],
  "CONFIG_I3C": [
   {
    "outcome": "left: the precision guard flagged it (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.)",
@@ -4048,54 +3895,6 @@
    "verdict": "accept",
    "when": "2026-12-23 04:38 UTC",
    "why": "Industrial I/O subsystem."
-  }
- ],
- "CONFIG_INPUT": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "Input device support subsystem."
-  }
- ],
- "CONFIG_INTERCONNECT": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "On-Chip Interconnect management support."
-  }
- ],
- "CONFIG_IOMMU_SUPPORT": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "IOMMU support, a real feature."
-  }
- ],
- "CONFIG_IPACK_BUS": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "IndustryPack bus support."
-  }
- ],
- "CONFIG_IRQCHIP": [
-  {
-   "first_why": "IRQ chip is an internal framework; unclear it's a user-facing feature.",
-   "found_n": 1,
-   "judge": "opus",
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "irqchip is the named interrupt-controller driver subsystem with a Kconfig symbol."
   }
  ],
  "CONFIG_KALLSYMS": [
@@ -5895,15 +5694,6 @@
    "why": "KVM Xen HVM emulation sub-option"
   }
  ],
- "CONFIG_LIBNVDIMM": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "NVDIMM support (libnvdimm) is a real subsystem."
-  }
- ],
  "CONFIG_MACINTOSH_DRIVERS": [
   {
    "first_why": "Macintosh device drivers is a menu heading.",
@@ -5916,42 +5706,6 @@
    "why": "Macintosh device drivers is a grouping menu heading."
   }
  ],
- "CONFIG_MAILBOX": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "Mailbox framework support."
-  }
- ],
- "CONFIG_MCB": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "MCB (MEN Chameleon Bus) support."
-  }
- ],
- "CONFIG_MD": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "MD multiple devices (software RAID) driver."
-  }
- ],
- "CONFIG_MEDIA_SUPPORT": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "Multimedia support subsystem."
-  }
- ],
  "CONFIG_MEMCG": [
   {
    "outcome": "accepted",
@@ -5959,24 +5713,6 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Real memory cgroup controller, a container feature."
-  }
- ],
- "CONFIG_MEMSTICK": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "Memory Stick support subsystem."
-  }
- ],
- "CONFIG_MFD_CORE": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "Multifunction device (MFD) support."
   }
  ],
  "CONFIG_MMC": [
@@ -6007,15 +5743,6 @@
    "why": "CONFIG_ symbol form of the mq-deadline I/O scheduler."
   }
  ],
- "CONFIG_MULTIPLEXER": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "Multiplexer subsystem is a real Kconfig subsystem."
-  }
- ],
  "CONFIG_NET": [
   {
    "first_why": "CONFIG_NET is 'Networking support', which may count as a menu heading.",
@@ -6038,15 +5765,6 @@
    "why": "CONFIG_ symbol form of the netem network emulator."
   }
  ],
- "CONFIG_NEW_LEDS": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "LED support (LEDs class)."
-  }
- ],
  "CONFIG_NO_HZ": [
   {
    "outcome": "accepted",
@@ -6054,24 +5772,6 @@
    "verdict": "accept",
    "when": "2026-12-22 05:37 UTC",
    "why": "Real tickless kernel feature (NO_HZ), in scheduling and power scope."
-  }
- ],
- "CONFIG_NTB": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "NTB (Non-Transparent Bridge) support is a real subsystem."
-  }
- ],
- "CONFIG_NVMEM": [
-  {
-   "outcome": "accepted",
-   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
-   "verdict": "accept",
-   "when": "2026-12-23 04:38 UTC",
-   "why": "NVMEM is a real subsystem option."
   }
  ],
  "CONFIG_OF": [
@@ -6247,6 +5947,51 @@
    "why": "TCP_CONG_CUBIC, a real option."
   }
  ],
+ "Comedi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Comedi is a real data acquisition driver family."
+  }
+ ],
+ "Connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "The Connector (userspace/kernel linker) is a real Kconfig feature."
+  }
+ ],
+ "Counter subsystem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Counter support is a real subsystem with its own Kconfig."
+  }
+ ],
+ "DAX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "DAX direct access subsystem, real Kconfig feature."
+  }
+ ],
+ "DCA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Direct Cache Access support, a real Kconfig feature."
+  }
+ ],
  "DECnet": [
   {
    "outcome": "accepted",
@@ -6283,6 +6028,15 @@
    "why": "ENERGY_MODEL is a real Kconfig feature."
   }
  ],
+ "FPGA configuration framework": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "FPGA manager subsystem."
+  }
+ ],
  "FQ-CoDel": [
   {
    "outcome": "accepted",
@@ -6292,6 +6046,15 @@
    "why": "NET_SCH_FQ_CODEL, a real option."
   }
  ],
+ "FSI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "FSI (FRU Support Interface) subsystem."
+  }
+ ],
  "Fault injection": [
   {
    "outcome": "accepted",
@@ -6299,6 +6062,15 @@
    "verdict": "accept",
    "when": "2026-12-23 04:38 UTC",
    "why": "FAULT_INJECTION, a real framework option."
+  }
+ ],
+ "FireWire": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "FireWire (IEEE 1394) driver stack."
   }
  ],
  "Fortify source": [
@@ -6328,6 +6100,24 @@
    "why": "NO_HZ_FULL is a real feature, prompted as Full dynticks system."
   }
  ],
+ "GNSS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "GNSS receiver support subsystem."
+  }
+ ],
+ "GPIB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "GPIB instrument bus subsystem."
+  }
+ ],
  "GPIO": [
   {
    "outcome": "accepted",
@@ -6335,6 +6125,33 @@
    "verdict": "accept",
    "when": "2026-12-23 04:38 UTC",
    "why": "GPIOLIB, the GPIO subsystem option."
+  }
+ ],
+ "Greybus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Greybus support, a real Kconfig feature."
+  }
+ ],
+ "HID": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "HID (human interface devices) support."
+  }
+ ],
+ "HSI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "HSI (High Speed Synchronous Serial Interface) subsystem."
   }
  ],
  "HTB": [
@@ -6346,6 +6163,15 @@
    "why": "NET_SCH_HTB, a real qdisc option."
   }
  ],
+ "HTE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "HTE (hardware timestamp engine) subsystem."
+  }
+ ],
  "Hardened usercopy": [
   {
    "outcome": "accepted",
@@ -6353,6 +6179,15 @@
    "verdict": "accept",
    "when": "2026-12-23 04:38 UTC",
    "why": "HARDENED_USERCOPY, a real option."
+  }
+ ],
+ "Hardware spinlock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Hardware spinlock drivers framework."
   }
  ],
  "Hyper-V guest support": [
@@ -6373,6 +6208,15 @@
    "why": "I2C, a real subsystem option."
   }
  ],
+ "IOMMU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "IOMMU support, a real feature."
+  }
+ ],
  "IPX": [
   {
    "outcome": "accepted",
@@ -6391,6 +6235,15 @@
    "why": "X86_KERNEL_IBT is a real feature, Indirect Branch Tracking."
   }
  ],
+ "IndustryPack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "IndustryPack bus support."
+  }
+ ],
  "InfiniBand": [
   {
    "outcome": "accepted",
@@ -6398,6 +6251,15 @@
    "verdict": "accept",
    "when": "2026-12-23 04:38 UTC",
    "why": "INFINIBAND, a real driver family option."
+  }
+ ],
+ "Input subsystem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Input device support subsystem."
   }
  ],
  "Intel SGX": [
@@ -6416,6 +6278,15 @@
    "verdict": "accept",
    "when": "2026-12-23 04:38 UTC",
    "why": "INTEL_TDX_GUEST, a real option."
+  }
+ ],
+ "Interconnect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "On-Chip Interconnect management support."
   }
  ],
  "IrDA": [
@@ -6454,6 +6325,51 @@
    "why": "MQ_IOSCHED_KYBER, a real I/O scheduler option."
   }
  ],
+ "LED support": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "LED support (LEDs class)."
+  }
+ ],
+ "MCB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "MCB (MEN Chameleon Bus) support."
+  }
+ ],
+ "MFD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Multifunction device (MFD) support."
+  }
+ ],
+ "Mailbox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Mailbox framework support."
+  }
+ ],
+ "Media support": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Multimedia support subsystem."
+  }
+ ],
  "Memory Tagging Extension": [
   {
    "outcome": "accepted",
@@ -6461,6 +6377,51 @@
    "verdict": "accept",
    "when": "2026-12-23 04:38 UTC",
    "why": "ARM64_MTE, a real option."
+  }
+ ],
+ "MemoryStick": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Memory Stick support subsystem."
+  }
+ ],
+ "Multiplexer subsystem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Multiplexer subsystem is a real Kconfig subsystem."
+  }
+ ],
+ "NTB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "NTB (Non-Transparent Bridge) support is a real subsystem."
+  }
+ ],
+ "NVDIMM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "NVDIMM support (libnvdimm) is a real subsystem."
+  }
+ ],
+ "NVMEM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "NVMEM is a real subsystem option."
   }
  ],
  "OPP": [
@@ -7102,6 +7063,15 @@
    "why": "The Firmware Drivers menu heading groups options."
   }
  ],
+ "fwctl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "fwctl subsystem has Kconfig option."
+  }
+ ],
  "gpu": [
   {
    "first_why": "Directory name; graphics support is a menu heading.",
@@ -7112,6 +7082,36 @@
    "verdict": "reject",
    "when": "2026-12-23 04:38 UTC",
    "why": "Directory name; Graphics support is a menu heading."
+  }
+ ],
+ "hwmon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Hardware monitoring support."
+  }
+ ],
+ "irqchip": [
+  {
+   "first_why": "IRQ chip is an internal framework; unclear it's a user-facing feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "irqchip is the named interrupt-controller driver subsystem with a Kconfig symbol."
+  }
+ ],
+ "md": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (110 more, 3 more flagged); flagged (stayed in the Inbox): CONFIG_DIO (A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.); CONFIG_MOST (CONFIG_ symbol form is out of scope; the underlying MOST driver subsystem would be a family, but this entry is a symbol spelling.); CONFIG_IIO (Written as a CONFIG_ symbol, which is out of scope; the feature itself is the Industrial I/O subsystem, which would be a valid answer under the name IIO.); CONFIG_I3C (Spelled as a CONFIG_ symbol, which the scope excludes; the feature itself is I3C, and the alias is just the directory name.); CONFIG_MMC (Spelled as a CONFIG_ symbol, which the scope excludes; the feature is MMC/SD/SDIO card support. Null pointer exception tier would also be too common.); CONFIG_DPLL (Entry is spelled as the CONFIG_ symbol; the scope says to name the feature, not the symbol. Alias 'dpll' is just the directory name; a DPLL subsystem entry would be the feature name instead.); CONFIG_OF (Open Firmware/device tree is a real symbol, but the alias 'of' is under 3 characters and a common English word, too generic; the answer is a bare CONFIG_ symbol.); RESET (Reset controller framework exists, but the bare name 'RESET' is a generic word and not how the feature is named; 'reset controller' would be the name.); TC (drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "MD multiple devices (software RAID) driver."
   }
  ],
  "memory": [

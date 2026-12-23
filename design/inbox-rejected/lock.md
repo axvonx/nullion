@@ -31,3 +31,7 @@ Lines removed as not types of lock. Move one back to the bank's Inbox to rescue 
 ## 2026-12-23
 
 - hlist_bl lock (suggested: heisenbug) — A list data structure using a bit spinlock, not a lock name
+
+## 2026-12-23, taken out of play by accepted-audit.py
+
+- turnstile — Solaris turnstile is a sleep queue for blocked threads, not a lock
