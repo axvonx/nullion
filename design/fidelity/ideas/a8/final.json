@@ -36,7 +36,7 @@
   "source": "checked (search summary): https://kernel.org/doc/html/v5.10/trace/hwlat_detector.html",
   "dup": "No magpie found. Shares the idea of time you cannot see with the Frozen TSC prop (r2-stopwatch) in ring-2.",
   "refs": [],
-  "took": "Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "took": "Drawn from memory, without a reference picture: the picture sites refused the requests as too frequent.",
   "layers": [
    {
     "layer": "ring-2",
@@ -51,24 +51,24 @@
   "id": "water-bear",
   "name": "Water Bear",
   "tagline": "Curls up, sits it out, carries on.",
-  "look": "A plump mint-green water bear with eight stubby legs and a round pink snout. It can curl into a tight little barrel and later unroll, none the worse.",
+  "look": "A plump mint-green water bear with eight stubby clawed legs and a blunt tube mouth. It can curl into a tight little barrel and later unroll, none the worse.",
   "why": "Real water bears can dry into a barrel and come back to life, which is what a computer does when it tucks away its work and restores it. A small, tough animal also suits a system kept deliberately small so there is little to break.",
   "source": "checked: https://www.felixcloutier.com/x86/rsm and https://pmc.ncbi.nlm.nih.gov/articles/PMC7062702 (search summaries); the small-kernel claim is from https://en.wikipedia.org/wiki/MINIX_3 as given in the settled list, not rechecked",
   "dup": "No tardigrade found in writing/manual, src/layers or design/naming. Same idea as the Save-State Drawer prop (sm-savestate) in smram; near the Tanenbaum Switch prop (mk-microkern) in me-minix-kern.",
   "refs": [],
-  "took": "Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "took": "Drawn from memory, without a reference picture: the picture sites refused the requests as too frequent.",
   "layers": [
    {
     "layer": "smram",
     "form": "Save-State Water Bear",
-    "differs": "Long, four segments; walks up to a drawer, curls, hops in while the lid shuts, hops out and walks on.",
+    "differs": "Long, four segments; walks up with a foot in the air, curls, hops into the box while the lid shuts, hops out and finishes the step.",
     "rarity": "common",
     "sketch": "water-bear-smram"
    },
    {
     "layer": "me-minix-kern",
     "form": "Pocket Water Bear",
-    "differs": "Tiny and short; a big bell rings, it curls into a barrel that bounces, then unrolls unharmed.",
+    "differs": "Tiny and short; a bell rings, it flinches, curls into a ringed barrel that bounces on the spot, then unrolls unharmed.",
     "rarity": "rare",
     "sketch": "water-bear-me-minix-kern"
    }
@@ -78,17 +78,17 @@
   "id": "clam",
   "name": "Latch Clam",
   "tagline": "Open early, shut for good.",
-  "look": "A ribbed purple giant clam with a pearl inside and a brass padlock hanging from its lip. It opens just wide enough to peek out with two eyes on stalks, and clamps shut when something pokes near.",
+  "look": "A ribbed purple giant clam with a pearl inside, two eyes on stalks and a heavy brass latch. It gapes wide at first, then shuts and latches, and nothing that pokes at it gets in.",
   "why": "The hidden memory is left open while the machine starts up, then latched shut. Only a full reset opens the latch again.",
   "source": "checked (search summary): https://portablemedia.manualsonline.com/manuals/mfg/intel/845.html?p=63",
   "dup": "No clam or oyster found. Same idea as the One-Way Latch (sm-dlck) and D_OPEN Keyway (sm-dopen) props in smram.",
   "refs": [],
-  "took": "Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "took": "Drawn from memory, without a reference picture: the picture sites refused the requests as too frequent.",
   "layers": [
    {
     "layer": "smram",
     "form": "Latch Clam",
-    "differs": "Hasped shell that opens a crack, eyes peeking, slams when a probe comes close.",
+    "differs": "Gapes open, then shuts and a latch swings across by itself; a crab heaves at it and gets nowhere, and only a restart sign opens it again.",
     "rarity": "uncommon",
     "sketch": "clam-smram"
    }
@@ -98,17 +98,17 @@
   "id": "dolphin",
   "name": "One-Eye Dolphin",
   "tagline": "Asleep, but only half.",
-  "look": "A dolphin leaps in slow arcs from dark water. On one pass its eye is shut and it snores, on the next the eye is wide open.",
+  "look": "A dolphin leaps from dark water with one eye shut, snoring. It turns underneath and leaps back the other way, and the eye you see now is wide open.",
   "why": "A second small computer inside stays awake, with its own way onto the network, while yours looks switched off but is still plugged in. Dolphins sleep with half their brain in much the same way.",
   "source": "checked (search summaries): https://en.wikipedia.org/wiki/Intel_Management_Engine and https://scientificamerican.com/article/meet-the-animals-that-literally-sleep-with-one-eye-open",
   "dup": "No dolphin found. Near the AMT Sidecar prop (r3-amt-nic) idea in ring-3.",
   "refs": [],
-  "took": "Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "took": "Drawn from memory, without a reference picture: the picture sites refused the requests as too frequent.",
   "layers": [
    {
     "layer": "ring-3",
     "form": "One-Eye Dolphin",
-    "differs": "Two leaps per loop: eye closed with floating z letters, then eye open.",
+    "differs": "Leaps one way with the near eye shut and floating z letters, turns under water, and leaps back showing the open eye.",
     "rarity": "uncommon",
     "sketch": "dolphin-ring-3"
    }
@@ -118,31 +118,31 @@
   "id": "snail",
   "name": "Snail",
   "tagline": "Same snail, a different house on every floor.",
-  "look": "A butter-yellow snail with a coral stripe and two big eyes on stalks. Its shell changes with where it lives: a melting pot, a patched coil or a tall glittering spire.",
+  "look": "A butter-yellow snail with a coral stripe and two big eyes on stalks. Its shell changes with where it lives: a molten coil with a mouth on top, a patched coil or a tall glittering spire.",
   "why": "Each shell carries one idea: code that is filled or run but never both at once, a fix that has to be stuck on again at every start, and work tidied away by running it backwards. A snail takes its house with it and leaves a trail, which suits all three.",
   "source": "from the settled list, not rechecked by me: https://en.wikipedia.org/wiki/W%5EX ; https://wiki.debian.org/Microcode ; https://en.wikipedia.org/wiki/Uncomputation",
   "dup": "No snail animal in the game (an unused 'Flux Snail' name proposal in rtl). No patch or writable-or-runnable prop found; the Ballistic Pendulum and Phase Bellows props (la-pendulum, la-bellows) touch reversibility.",
   "refs": [],
-  "took": "Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "took": "Drawn from memory, without a reference picture: the picture sites refused the requests as too frequent.",
   "layers": [
    {
     "layer": "jit",
     "form": "Either-Or Snail",
-    "differs": "Shell is a crucible: open, glowing and soft while drops pour in, or lidded, hard and crawling.",
+    "differs": "Spiral shell with a mouth on top: glowing and soft while a tap pours into it, then closed over, grey, hard and crawling.",
     "rarity": "uncommon",
     "sketch": "snail-jit"
    },
    {
     "layer": "microcode",
     "form": "Patched Snail",
-    "differs": "Flat coiled shell with a crossed plaster, climbing a pane; the lamp dies, it slips back and the plaster drops; a new one flies on when the lamp returns.",
+    "differs": "Flat coiled shell with a crack: a crossed plaster flies on from a box and it crawls towards a desk lamp; the lamp is switched off and the plaster drops; when the light returns it goes back for a new one.",
     "rarity": "uncommon",
     "sketch": "snail-microcode"
    },
    {
     "layer": "landauer",
     "form": "Uncompute Snail",
-    "differs": "Tall pointed spire shell; draws a glittering trail, lets go of one bright dot, then backs up and takes the trail in again.",
+    "differs": "Tall pointed spire shell; draws a long glittering trail, pushes out one bright bead that stays, then slides all the way back and takes the trail in again.",
     "rarity": "mythic",
     "sketch": "snail-landauer"
    }
@@ -152,19 +152,59 @@
   "id": "goat",
   "name": "Barge-In Goat",
   "tagline": "No sign has ever stopped him.",
-  "look": "A rust-red goat with big curled golden horns paws the ground before a striped barrier. He lowers his head, walks straight through it and trots out the other side, then does it again on the way back.",
+  "look": "A rust-red goat with long golden horns swept back, floppy ears and a long beard paws the ground before a striped barrier. He lowers his head, charges and smashes through it, rails flying, then does it again on the way back.",
   "why": "The signal that starts the hidden mode cannot be blocked or refused by the operating system. It goes through whatever the system was doing, just as he does.",
   "source": "checked (search summary; secondary sources, not the Intel manual itself): https://wiki.linuxfoundation.org/realtime/documentation/howto/debugging/smi-latency/smi",
   "dup": "No goat found in writing/manual, src/layers or design/naming, and not on the taken list. Near the Trap Hook (r2-hook) and SMI Pin Latch (r2-smi-latch) props, which are about the signal itself, not about it being unstoppable.",
   "refs": [],
-  "took": "Drawn from memory, without a reference picture: the picture site refused the requests as too frequent.",
+  "took": "Drawn from memory, without a reference picture: the picture sites refused the requests as too frequent.",
   "layers": [
    {
     "layer": "ring-2",
     "form": "Barge-In Goat",
-    "differs": "Four legs, curled horns, bursts a barrier in both directions.",
+    "differs": "Four legs, swept-back horns, charges a barrier and smashes through it, in both directions.",
     "rarity": "uncommon",
     "sketch": "goat-ring-2"
+   }
+  ]
+ },
+ {
+  "id": "rooster",
+  "name": "Early Rooster",
+  "tagline": "Up before your computer is.",
+  "look": "A bright orange rooster dozes on one leg beside a dark computer. He wakes, stretches, crows, and only then does the screen blink awake.",
+  "why": "A small computer inside the chipset starts first, and the main processor waits until it is let go. A rooster is up before the house, and everyone else starts when he says.",
+  "source": "checked (search summary of secondary pages; the exact order varies by machine): https://en.wikipedia.org/wiki/Intel_Management_Engine",
+  "dup": "No rooster, cockerel or chicken found in writing/manual, src/layers, design/naming or the other lists; claimed. Shares its place with the Clock Pulser prop (r3-pulser) only in being about starting up.",
+  "refs": [],
+  "took": "Drawn from memory, without a reference picture: the picture sites refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "ring-3",
+    "form": "Early Rooster",
+    "differs": "Two legs, sickle tail and red comb; one leg tucked while asleep, wings flap, notes rise, the computer face wakes.",
+    "rarity": "common",
+    "sketch": "rooster-ring-3"
+   }
+  ]
+ },
+ {
+  "id": "elephant",
+  "name": "Fan-Ear Elephant",
+  "tagline": "Keeps things cool and never mentions it.",
+  "look": "A big lilac elephant with pink ears fans herself and reaches her trunk to a red-hot chip. A few cool puffs turn it blue, she nods, and the heat slowly creeps back.",
+  "why": "The hidden mode quietly does chores such as looking after temperature sensors and fans. The operating system is not told, so the work just seems to happen.",
+  "source": "checked (search summary): https://kernel.org/doc/html/v5.10/trace/hwlat_detector.html (names thermal sensors and fans as such events)",
+  "dup": "No elephant found in writing/manual, src/layers, design/naming or the other lists; claimed. No thermal prop in ring-2; the Thermal Diode prop (r3-thermal) is in ring-3 and measures heat, not fans.",
+  "refs": [],
+  "took": "Drawn from memory, without a reference picture: the picture sites refused the requests as too frequent.",
+  "layers": [
+   {
+    "layer": "ring-2",
+    "form": "Fan-Ear Elephant",
+    "differs": "Very big, four thick legs, flapping ears and a long trunk; cools a chip from red to blue.",
+    "rarity": "rare",
+    "sketch": "elephant-ring-2"
    }
   ]
  }

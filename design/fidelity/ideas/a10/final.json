@@ -13,35 +13,35 @@
    {
     "layer": "kernel-sched",
     "form": "Priority-inheritance tortoise",
-    "differs": "Plods with a key in its mouth until a crown drops onto its shell; then it hurries, drops the key and loses the crown. It stands for a slow task borrowing an urgent one's priority until it lets go of what the urgent one needs.",
+    "differs": "A crowned bird bumps into a locked gate while a tortoise on the other side dawdles with the key. The bird throws it the crown, it hurries over and unlocks, the crown goes back and the bird runs through. It stands for a slow task borrowing an urgent one's priority until it lets go of what the urgent one needs.",
     "rarity": "rare",
     "sketch": "tortoise-kernel-sched"
    },
    {
     "layer": "firmware",
     "form": "Brick tortoise",
-    "differs": "Its shell is a plain brick with a progress light that stops halfway, and it pulls everything in until only the brick is left. It stands for a device that never starts again after a broken update.",
+    "differs": "Its shell is a plain brick with a progress bar, filling down a cable until a hand pulls the plug halfway. The bar turns red, it pulls everything in and stays a dark brick however the hand taps it. It stands for a device that never starts again after a broken update.",
     "rarity": "uncommon",
     "sketch": "tortoise-firmware"
    },
    {
     "layer": "smram",
     "form": "Callout turtle",
-    "differs": "Stretches a long neck past the edge of its rug toward a bait, thinks better of it and snaps back. It stands for protected code that must never reach outside its locked room.",
+    "differs": "Stretches a long neck out of its room's doorway toward a strawberry; the alarm on the door goes off and it snaps back in. It stands for protected code that must never reach outside its locked room.",
     "rarity": "rare",
     "sketch": "tortoise-smram"
    },
    {
     "layer": "uarch",
     "form": "Two-headed turtle",
-    "differs": "A sea turtle with two heads on one shell that look different ways; it can only paddle properly for one at a time. It stands for one processor core that presents itself as two.",
+    "differs": "A sea turtle with two heads on one shell. One head naps while the other, whose colour the flippers take, swims to its own fish; then they swap. It stands for one processor core that presents itself as two.",
     "rarity": "rare",
     "sketch": "tortoise-uarch"
    },
    {
     "layer": "cmos",
     "form": "Latch-up snapper",
-    "differs": "A spiked, hook-beaked snapping turtle that clamps on to a wire that glows hotter and hotter, and only lets go when the lights blink off and on. It stands for an accidental short circuit inside a chip that stays until the power is cut.",
+    "differs": "A spiked, hook-beaked snapping turtle that bites a live cable and cannot let go as it glows hotter, until a little tortoise throws the switch and the lights go out. It stands for an accidental short circuit inside a chip that stays until the power is cut.",
     "rarity": "mythic",
     "sketch": "tortoise-cmos"
    }
@@ -51,7 +51,7 @@
   "id": "salamander",
   "name": "Salamander",
   "tagline": "Wherever it has walked, things are back in place.",
-  "look": "A long black fire salamander with yellow blotches crawls over a floor of crystal blocks. The blocks ahead of it are crooked, and they are straight again once it has passed over them.",
+  "look": "A black fire salamander with yellow blotches crawls over a floor of blocks knocked crooked. The blocks are straight again once it has passed over them.",
   "why": "Firing atoms into silicon knocks its crystal out of order, and warming it lets the atoms settle back (annealing). The salamander is the old animal of fire, so it makes a natural mender by heat.",
   "source": "Checked: https://en.wikipedia.org/wiki/Ion_implantation",
   "dup": "No salamander and no annealing prop in the game.",
@@ -61,7 +61,7 @@
    {
     "layer": "litho",
     "form": "Annealing salamander",
-    "differs": "Crawls with a swaying body, mending the crooked blocks under it.",
+    "differs": "A shower of bright pellets knocks the blocks crooked; it walks across and they settle flat and warm behind it.",
     "rarity": "uncommon",
     "sketch": "salamander-litho"
    }
@@ -71,7 +71,7 @@
   "id": "firefly",
   "name": "Firefly",
   "tagline": "Carries the only light that is safe here.",
-  "look": "A plump firefly with clear wings and a big yellow lamp for a tail loops in the air and settles on a printing plate. Its eyes are large and pale, and the lamp flickers as it flies.",
+  "look": "A plump firefly with clear wings and a big yellow lamp for a tail shines on a printed plate and sits on it. A blue-tailed cousin does the same to the plate beside it and burns the print.",
   "why": "The coating used to print chips reacts to blue and ultraviolet light, so those rooms are lit yellow. A yellow-tailed insect can sit right on the plate and spoil nothing.",
   "source": "Checked: https://en.wikipedia.org/wiki/Safelight",
   "dup": "No firefly; the photoresist trench and mask props are about the printing itself, not the safe light.",
@@ -89,7 +89,7 @@
    {
     "layer": "litho",
     "form": "Safelight firefly",
-    "differs": "Hovers, lands on a plate and leaves it untouched by its glow.",
+    "differs": "Shines a yellow light on one printed plate and sits on it, leaving the print as it was; a blue-tailed fly does the same on the other and the print burns.",
     "rarity": "rare",
     "sketch": "firefly-litho"
    }
@@ -103,13 +103,21 @@
   "why": "Heat and sound cross a crystal as little packets of vibration that can be counted like particles (phonons). The spring is the toy everyone has watched pass a wobble along.",
   "source": "Checked: https://en.wikipedia.org/wiki/Phonon",
   "dup": "No spring critter and no phonon prop.",
-  "refs": [],
-  "took": "No reference picture: the picture site refused the download for too many requests, so this is drawn from memory.",
+  "refs": [
+   {
+    "file": "refs/coil.jpg",
+    "title": "File:2006-02-04 Metal spiral.jpg",
+    "author": "Roger McLassus",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg"
+   }
+  ],
+  "took": "From the photograph: the toy is one dense stack of thin rings that bends into a smooth arch with both ends flat on the ground, so the sketch has many thin rings.",
   "layers": [
    {
     "layer": "bandgap",
     "form": "Phonon spring",
-    "differs": "Steps end over end, its eyes riding whichever coil is highest.",
+    "differs": "Steps end over end, two steps one way and two back, its eyes riding on top.",
     "rarity": "rare",
     "sketch": "coil-bandgap"
    }
@@ -119,17 +127,25 @@
   "id": "jellyfish",
   "name": "Jellyfish",
   "tagline": "It has never once held still.",
-  "look": "A pale blue jellyfish with round eyes and ragged violet tentacles swims in pulses and trembles all the time. It shakes hard beside the hot disk and grows nearly calm out in the dark.",
+  "look": "A pale blue jellyfish with round eyes and ragged violet tentacles floats calmly. Near a campfire it shakes hard, and out in the cool it grows calm again.",
   "why": "Anything warmer than the coldest possible temperature jitters, so even an idle wire carries a faint random signal (thermal noise). A creature that cannot keep still shows that without a word.",
   "source": "Checked: https://en.wikipedia.org/wiki/Johnson%E2%80%93Nyquist_noise",
   "dup": "No jellyfish; the thermometer prop is about temperature setting the cost of erasing, a neighbouring idea.",
-  "refs": [],
-  "took": "No reference picture: the picture site refused the download for too many requests, so this is drawn from memory.",
+  "refs": [
+   {
+    "file": "refs/jellyfish.jpg",
+    "title": "File:Aurelia aurita (Cnidaria) Luc Viatour.jpg",
+    "author": "Luc Viatour",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aurelia_aurita_(Cnidaria)_Luc_Viatour.jpg"
+   }
+  ],
+  "took": "From the photograph: a domed bell with a rim, a few thicker frilly arms under the middle and fine threads around the edge.",
   "layers": [
    {
     "layer": "landauer",
     "form": "Noise jelly",
-    "differs": "Drifts toward the heat and away again, shaking more the closer it gets.",
+    "differs": "Hangs calm far from a campfire, drifts close and rattles hard, then backs off and settles.",
     "rarity": "uncommon",
     "sketch": "jellyfish-landauer"
    }
@@ -139,19 +155,75 @@
   "id": "peacock",
   "name": "Peacock",
   "tagline": "The more it has to show, the longer it takes.",
-  "look": "A blue peacock flicks up one tail feather in a snap, then three a little slower, then strains to raise the whole fan. Once a feather is up, the eye on its tip lights.",
+  "look": "A blue peacock flicks up one tail feather, then three together more slowly, then strains to raise the whole fan. A stopwatch for each try shows how long it took.",
   "why": "In a chip one gate can feed several others, and each extra one it feeds slows it down (fan-out). A tail full of eyes is one bird driving many, and the word fan is already in it.",
   "source": "Checked: https://en.wikipedia.org/wiki/Fan-out",
   "dup": "No peacock and no fan-out prop or critter found in the game; the other logic-gate props do not cover it.",
-  "refs": [],
-  "took": "No reference picture: the picture site refused the download for too many requests, so this is drawn from memory.",
+  "refs": [
+   {
+    "file": "refs/peacock.jpg",
+    "title": "File:Peacock on tree (52077240794).jpg",
+    "author": "Kandukuru Nagarjun from Bangalore, India",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg"
+   }
+  ],
+  "took": "From the photograph: the lowered train is far longer than the body and the folded wing is pale and barred.",
   "layers": [
    {
     "layer": "rtl",
     "form": "Fan-out peacock",
-    "differs": "Three tries, each with more feathers and each slower than the last.",
+    "differs": "Raises one feather, then three, then all nine, each try visibly slower and the last one a sweat; three stopwatches in a row keep the three times.",
     "rarity": "uncommon",
     "sketch": "peacock-rtl"
+   }
+  ]
+ },
+ {
+  "id": "mushroom",
+  "name": "Mushroom",
+  "tagline": "Hop, press, and the same print again.",
+  "look": "A round mushroom with a red spotted cap hops one square along a row of plates, squats and presses. When it hops off, it leaves exactly the same pattern on every plate.",
+  "why": "Chips are printed by a machine that exposes one patch, steps along and exposes the next, over and over (a wafer stepper). A mushroom is known for leaving prints under its cap, and this one is calm enough to meet every day.",
+  "source": "Checked: https://en.wikipedia.org/wiki/Stepper",
+  "dup": "No mushroom in the game, and the list of creatures already taken has none; the reticle and mask props are the pattern itself, not the step-and-repeat machine.",
+  "refs": [
+   {
+    "file": "refs/mushroom.jpg",
+    "title": "File:Amanita muscaria Aberystwyth 2023.jpg",
+    "author": "Kieran Roy Powell",
+    "licence": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Amanita_muscaria_Aberystwyth_2023.jpg"
+   }
+  ],
+  "took": "From the photograph: the cap is broad and much wider than the stem, red with scattered pale warts, on a thick white stem.",
+  "layers": [
+   {
+    "layer": "litho",
+    "form": "Step-and-repeat mushroom",
+    "differs": "Hops along blank squares and presses the same mushroom print onto each, then leaps back to start as the row is cleared.",
+    "rarity": "common",
+    "sketch": "mushroom-litho"
+   }
+  ]
+ },
+ {
+  "id": "flamingo",
+  "name": "Flamingo",
+  "tagline": "Forgetting warms the water.",
+  "look": "A tall pink flamingo stands on one leg on a block marked 0 or 1. When the reset button is pressed it lands on 0 and the block gives off a puff of steam.",
+  "why": "Which leg it stands on is like a bit that holds one of two values. Putting it back to one known side, whatever it held, is erasing, and erasing always gives off a little heat (Landauer's principle).",
+  "source": "Checked: https://en.wikipedia.org/wiki/Landauer%27s_principle",
+  "dup": "No flamingo in the game, and the list of creatures already taken has none; the thermometer and bellows props are about the same limit, but none shows a bit held as a stance.",
+  "refs": [],
+  "took": "No reference picture: the picture site refused the download for too many requests, so this is drawn from memory.",
+  "layers": [
+   {
+    "layer": "landauer",
+    "form": "Reset flamingo",
+    "differs": "Stands on a block marked 0 or 1. Each press of a reset button puts it on 0, hopping over from 1 or jumping up and landing again, and steam puffs from the block.",
+    "rarity": "common",
+    "sketch": "flamingo-landauer"
    }
   ]
  }

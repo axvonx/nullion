@@ -3,7 +3,7 @@
   "id": "horse",
   "name": "Pantomime horse",
   "tagline": "One driver, two halves",
-  "look": "A blue pantomime horse with two performers inside. It splits down the middle, the front half tosses a parcel to the back half, and it closes up again.",
+  "look": "A blue pantomime horse splits down the middle. The person in each half leans out, one hands a parcel to the other, and the horse closes up again.",
   "why": "A virtual machine often talks to its pretend hardware through a driver cut in two, one half inside the machine and one half outside. A two-person horse is that same arrangement, readable at a glance.",
   "source": "checked (web search summary, page not opened): https://projectacrn.github.io/2.7/developer-guides/hld/hld-virtio-devices.html",
   "dup": "No horse or pantomime animal found in writing/manual, src/layers or design/naming. Same idea as vmm prop vmm-virtio (Ring Conveyor) and ring-1 prop r1-paravirt (Virtio Belt Chute).",
@@ -21,7 +21,7 @@
    {
     "layer": "vmm",
     "form": "Stage horse",
-    "differs": "Four stockinged legs under a long cloth body; the two halves pull apart, pass a parcel over the gap and close up.",
+    "differs": "A long cloth body on stockinged legs; the two halves pull apart, the two people inside hand a parcel across the gap, and they close up.",
     "rarity": "common",
     "sketch": "horse-vmm"
    }
@@ -35,8 +35,16 @@
   "why": "Some instructions are not allowed to run inside a virtual machine. The program underneath catches them, does the job itself and lets the machine carry on.",
   "source": "checked (web search summary, page not opened): https://web.mit.edu/6.033/2012/wwwdocs/papers/agesen.pdf",
   "dup": "No spider found. Same idea as ring-1 prop r1-trapdoor (Trap-and-Emulate, a hatch) and, for the ept form, ring-1 prop r1-eptfault (EPT Trip Breaker); ept-fault-reel is a related log.",
-  "refs": [],
-  "took": "No reference picture could be fetched; drawn from memory.",
+  "refs": [
+   {
+    "file": "refs/trapdoor-spider.jpg",
+    "title": "Trans_NZ_Inst_Vol_10_Plate_13.jpg",
+    "author": "New Zealand Institute",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Trans_NZ_Inst_Vol_10_Plate_13.jpg"
+   }
+  ],
+  "took": "From the reference (an old engraved plate of trapdoor spider nests): the lid is a flat round cap hinged along one edge, resting on a raised collar round the mouth of the tube.",
   "layers": [
    {
     "layer": "ring-1",
@@ -51,7 +59,7 @@
   "id": "woodlouse",
   "name": "Woodlouse",
   "tagline": "It moved your house while you slept",
-  "look": "A violet woodlouse creeps up to a sleeping house, hoists it onto its back and carries it off. When it thinks it is watched, it curls into a capsule.",
+  "look": "A violet woodlouse creeps up to a sleeping house, heaves it over its head onto its back and carries it off. When it thinks it is watched, it rolls into a ball, then puts the house back.",
   "why": "A famous experiment called Blue Pill slid a hidden layer underneath a running computer, which carried on without noticing. Real woodlice turn blue when a virus takes hold of them.",
   "source": "checked (web search summary, pages not opened): https://en.wikipedia.org/wiki/Blue_Pill_(software) ; real blue woodlice: https://en.wikipedia.org/wiki/Invertebrate_iridescent_virus_31",
   "dup": "No woodlouse, pill bug or Blue Pill found. Silhouette is nearer the bus-beetle than the rest of this list. Its blue has to lean violet or it vanishes into the ice-blue hall.",
@@ -97,14 +105,14 @@
    {
     "layer": "drivers",
     "form": "Plug octopus",
-    "differs": "Walks on its arms, every arm ending in a different plug; raises one and drives it into a socket.",
+    "differs": "Walks on its arms, several ending in big plugs; rears one up and drives it into a wall socket, which sparks and lights green.",
     "rarity": "rare",
     "sketch": "octopus-drivers"
    },
    {
     "layer": "kernel-block",
     "form": "Many-queue octopus",
-    "differs": "Sits upright with its arms fanned like a juggler, each holding a numbered parcel that it lets go in a jumbled order.",
+    "differs": "Sits upright with eight numbered parcels held high, then lets them go one at a time in a jumbled order.",
     "rarity": "rare",
     "sketch": "octopus-kernel-block"
    },
@@ -118,7 +126,7 @@
    {
     "layer": "uarch",
     "form": "Out-of-order octopus",
-    "differs": "Sits on a plank jetty, finishes crates in any order and sets each into its numbered place.",
+    "differs": "Sits on a plank jetty, finishes crates in any order, sets each in its numbered place and sends them out in number order.",
     "rarity": "uncommon",
     "sketch": "octopus-uarch"
    }
@@ -128,7 +136,7 @@
   "id": "axolotl",
   "name": "Axolotl",
   "tagline": "Loses a part, grows it back",
-  "look": "A pink axolotl with feathery gills plods along. A back leg and a gill vanish, leave a stump, and bud back while it keeps walking.",
+  "look": "A pink axolotl stands on the sand. A front leg and a gill drop off and lie there; it looks down at them, new ones bud and grow, and the old ones sink away.",
   "why": "The MINIX system checks on its drivers and starts a fresh copy when one stops answering. An axolotl can regrow a lost leg.",
   "source": "checked: https://en.wikipedia.org/wiki/MINIX_3",
   "dup": "Animal and name not found in writing/manual, src/layers or design/naming. The idea is the props 'Reincarnation Crank' (mx-rs-starter) here and 'Reincarnation Bell' (mk-watchdog) in the kernel layer: the axolotl is their living version. Gecko is taken, so no lizard is used.",
@@ -146,7 +154,7 @@
    {
     "layer": "me-minix-user",
     "form": "Regrowing axolotl",
-    "differs": "Long body, paddle tail and six feathery gills; a leg and a gill drop away and grow back.",
+    "differs": "Long body, paddle tail and six feathery gills; a leg and a gill fall off and grow back.",
     "rarity": "rare",
     "sketch": "axolotl-me-minix-user"
    }
@@ -156,7 +164,7 @@
   "id": "nautilus",
   "name": "Nautilus",
   "tagline": "One room floods, it floats on",
-  "look": "A striped nautilus drifts with its shell cut away to show sealed rooms. Two rooms go dark and it carries on swimming.",
+  "look": "A striped nautilus, its shell cut away into sealed rooms, bumps onto a sharp rock. One room cracks and fills with water; the others stay dry, and it rights itself and swims on.",
   "why": "A small-kernel system keeps each part sealed off from the others. One part failing does not sink the rest.",
   "source": "checked: https://en.wikipedia.org/wiki/MINIX_3 (drivers are separate unprivileged processes)",
   "dup": "Animal and name not found in writing/manual, src/layers or design/naming. The idea is near prop 'sandbox' (mk-sandbox). Hermit crab is taken and also lives in containers: the coordinator may prefer to keep only the base form.",
@@ -174,9 +182,37 @@
    {
     "layer": "me-minix-kern",
     "form": "Bulkhead nautilus",
-    "differs": "A coiled shell cut away into sealed rooms, a big gold eye and short waving tentacles.",
+    "differs": "A coiled shell cut away into sealed rooms; a rock cracks one, it floods, and the rest hold.",
     "rarity": "uncommon",
     "sketch": "nautilus-me-minix-kern"
+   }
+  ]
+ },
+ {
+  "id": "penguin",
+  "name": "Emperor penguins",
+  "tagline": "After you. No, after you.",
+  "look": "Two emperor penguins meet at a narrow ice bridge and bow to let each other go first, both at once, again and again. A chick swings down a stop sign in front of one, which turns back, and the other walks across.",
+  "why": "Two programs can each sit waiting for the other for ever. The MINIX kernel spots this and turns one of them away, so the other can go on.",
+  "source": "checked: the deadlock check that returns ELOCKED, https://raw.githubusercontent.com/Stichting-MINIX-Research-Foundation/minix/master/minix/kernel/proc.c (fetched and read)",
+  "dup": "No penguin found in writing/manual, src/layers or design/naming, and no deadlock creature among the ideas used in the two MINIX layers. Same layer props Endpoint Jack, Pneumatic Tube and Grant Token are also about messages and permission.",
+  "refs": [
+   {
+    "file": "refs/penguin.jpg",
+    "title": "Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg",
+    "author": "Ian Duffy from UK",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg"
+   }
+  ],
+  "took": "From the reference (emperor penguins with a chick): tall upright bodies, black backs, white fronts turning pale yellow at the chest, an orange patch behind the eye, a thin dark bill with an orange stripe and long flat flippers.",
+  "layers": [
+   {
+    "layer": "me-minix-kern",
+    "form": "After-you penguins",
+    "differs": "Two penguins meet at a narrow ice bridge and bow each other across, both at once, three times; a chick lowers a stop sign in front of one, which turns back, and the other crosses.",
+    "rarity": "rare",
+    "sketch": "penguin-me-minix-kern"
    }
   ]
  }

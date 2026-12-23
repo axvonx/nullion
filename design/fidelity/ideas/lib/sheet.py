@@ -1,16 +1,31 @@
-from PIL import Image
-import sys
-out, ids = sys.argv[1], sys.argv[2:]; bad = 0
-def sheet(suf, n, pick, name):
-    global bad
-    im = Image.new('RGB', (len(pick) * 225, len(ids) * 180), (43, 48, 66))
-    for r, i in enumerate(ids):
-        a = Image.open(f'{out}{i}{suf}.png'); assert a.size == (150 * n, 120), (i, a.size)
-        if not suf:
-            for k in range(n):
-                f = a.crop((k * 150, 0, k * 150 + 150, 120)); b = f.getbbox()
-                if not b: print('EMPTY', i, 'frame', k); bad = 1; break
-                if b[0] == 0 or b[1] == 0 or b[2] == 150 or b[3] == 120: print('CUT by the frame', i, 'frame', k, b); bad = 1; break
-        for c, k in enumerate(pick): f = a.crop((k * 150, 0, k * 150 + 150, 120)).resize((225, 180), Image.NEAREST); im.paste(f, (c * 225, r * 180), f)
-    im.save(out + name)
-sheet('', 24, [0, 3, 6, 9, 12, 15, 18, 21], 'sheet.png'); sheet('-turn', 8, range(8), 'turns.png'); print('ok' if not bad else 'FIX THESE'); sys.exit(bad)
+from PIL import Image, ImageChops
+import sys, glob, os, statistics
+out, tmp, ids = sys.argv[1], sys.argv[2], sys.argv[3:]; bad = 0; COLS = 12
+sheet, turns = (Image.new('RGB', (c * 150, len(ids) * 120), (43, 48, 66)) for c in (COLS, 8))
+def say(*a):
+    global bad; bad = 1; print(*a)
+for r, i in enumerate(ids):
+    fr = []
+    for f in sorted(glob.glob(f'{tmp}/{i}.??.png')):
+        a = Image.open(f).convert('RGBA'); fr += [a.crop((k, 0, k + 150, 120)) for k in range(0, a.width, 150)]
+    n = len(fr); d = []
+    for k, f in enumerate(fr):
+        b = f.getbbox()
+        if not b: say('EMPTY', i, f'at {k / n:.2f}'); break
+        if b[0] == 0 or b[1] == 0 or b[2] == 150 or b[3] == 120: say('CUT by the frame', i, f'at {k / n:.2f}', b); break
+        x = ImageChops.difference(f, fr[k - 1]); m = x.convert('RGB').convert('L').point(lambda v: 255 if v > 24 else 0); al = x.getchannel('A').point(lambda v: 255 if v else 0)
+        d.append(ImageChops.lighter(m, al).histogram()[255])
+    if len(d) == n:
+        for k, v in enumerate(d): # a jump: far more change than the pictures on either side of it
+            near = [d[(k + o) % n] for o in (-3, -2, 2, 3)]
+            if v > 220 and v > 3 * max(max(near), 40): say('JUMP', i, f'at u {k / n:.3f} ({v} px, neighbours {max(near)})')
+        run = best = 0
+        for v in d + d: run = run + 1 if v < 3 else 0; best = max(best, min(run, n))
+        if best > 45: say('DEAD', i, f'nothing moves for {best / 60:.1f} s')
+    fr[0].save(f'{out}{i}.webp', save_all=True, append_images=fr[1:], duration=[17 if k % 3 else 16 for k in range(n)], loop=0, lossless=True, quality=30, method=2)
+    if os.path.exists(f'{out}{i}.png'): os.remove(f'{out}{i}.png')
+    for c in range(COLS): f = fr[c * n // COLS]; sheet.paste(f, (c * 150, r * 120), f)
+    a = Image.open(f'{out}{i}-turn.png').convert('RGBA')
+    for c in range(8): f = a.crop((c * 150, 0, c * 150 + 150, 120)); turns.paste(f, (c * 150, r * 120), f)
+part = '' if len(ids) > 4 else '-part' # a render of a few keeps the full sheets whole
+sheet.save(f'{out}sheet{part}.png'); turns.save(f'{out}turns{part}.png'); print('ok' if not bad else 'FIX THESE'); sys.exit(bad)

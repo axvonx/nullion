@@ -1,0 +1,12 @@
+# python3 -I ideas/lib/cards.py <outdir> <seed> [id,id]: one numbered card per sketch, 16 pictures of the loop in reading order, no names, shuffled.
+# key.json (which card is which) is written NEXT TO the folder, not in it, so a blind reader can't come across it.
+import sys, json, random, pathlib
+from PIL import Image, ImageDraw
+R = pathlib.Path(__file__).resolve().parent.parent; out = pathlib.Path(sys.argv[1]); only = set(sys.argv[3].split(',')) if len(sys.argv) > 3 else None
+L = [(d, l['sketch']) for d in sorted(R.glob('a*/')) if (d / 'final.json').exists() for c in json.loads((d / 'final.json').read_text()) for l in c['layers'] if not only or l['sketch'] in only]
+random.Random(int(sys.argv[2])).shuffle(L); out.mkdir(parents=True, exist_ok=True); key = {}
+for n, (d, s) in enumerate(L, 1):
+    im = Image.open(d / (s + '.webp')); N = im.n_frames; o = Image.new('RGB', (1200, 960), (43, 48, 66)); g = ImageDraw.Draw(o)
+    for i in range(16): im.seek(i * N // 16); f = im.convert('RGBA').resize((300, 240), Image.NEAREST); o.paste(f, (i % 4 * 300, i // 4 * 240), f); g.text((i % 4 * 300 + 6, i // 4 * 240 + 4), str(i + 1), fill=(150, 160, 185))
+    o.save(out / f'{n:03d}.png'); key[f'{n:03d}'] = s
+(out.parent / (out.name + '-key.json')).write_text(json.dumps(key, indent=0)); print(len(L), 'cards')

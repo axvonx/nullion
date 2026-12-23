@@ -13,14 +13,14 @@
    {
     "layer": "kernel-mm",
     "form": "Copy-on-write cow",
-    "differs": "One body, two heads. One head bends to graze, the middle stretches and tears into two full cows, the grazer gains an orange patch of its own, then they close up again.",
+    "differs": "One body, two heads. One head goes for a tuft of grass, the cow stretches like dough and tears into two full cows, the grazer gains a big orange patch, then they close up again.",
     "rarity": "rare",
     "sketch": "cow-kernel-mm"
    },
    {
     "layer": "ept",
     "form": "Merged cow",
-    "differs": "Two identical cows walk into each other; their heads sink into the seam and one head comes out facing you, on a single body with a tail at each end. Then they part.",
+    "differs": "Two identical cows walk up until their noses meet, turn to face you cheek to cheek, and the two faces slide into one on a single cow with a tail at each end. Then they part.",
     "rarity": "rare",
     "sketch": "cow-ept"
    }
@@ -30,7 +30,7 @@
   "id": "hedgehog",
   "name": "Hedgehog",
   "tagline": "Why make three trips?",
-  "look": "A violet-spined hedgehog that curls up and rolls over teal crates lying side by side. It unrolls with them joined into one long load on its back and sends it off, leaving the far-off crate behind.",
+  "look": "A violet-spined hedgehog that curls up and rolls over three teal crates lying side by side. They end up strapped into one long load on its back, which it carries to a slot in a tall box, leaving the far-off crate behind.",
   "why": "Before asking a disk for data, the system glues requests for neighbouring places into one bigger request. Only neighbours join, which is why the lone crate stays.",
   "source": "checked: https://docs.kernel.org/block/blk-mq.html",
   "dup": "No hedgehog and no request-merging creature or prop found. The layer’s crates and coupling wagons are about the same requests.",
@@ -40,7 +40,7 @@
    {
     "layer": "kernel-block",
     "form": "Request-merging hedgehog",
-    "differs": "Rolls in a ball, picks up crates on its spines, and unrolls wearing them as one block.",
+    "differs": "Rolls in a ball, picks up crates on its spines, unrolls wearing them as one strapped load and posts it into a slot, while three new crates drop down.",
     "rarity": "common",
     "sketch": "hedgehog-kernel-block"
    }
@@ -50,12 +50,20 @@
   "id": "jumping-spider",
   "name": "Jumping spider",
   "tagline": "Ties the line first, then jumps.",
-  "look": "A fat bright green spider with two enormous front eyes, on a ledge beside a gap. It fastens a thread, leaps, falls short, swings below the edge and climbs back up to try again.",
+  "look": "A fat bright green spider with two enormous front eyes, on a ledge across a gap from a yellow berry. It fastens a thread, leaps, falls short, swings below the edge and climbs back up to try again.",
   "why": "Databases and file systems write down what they are about to do before doing it, so a crash halfway can be recovered from. Real jumping spiders really do lay a safety line before they leap.",
   "source": "checked: https://en.wikipedia.org/wiki/Write-ahead_logging and https://en.wikipedia.org/wiki/Jumping_spider",
   "dup": "No spider found. The userspace layer has a journal printer prop on a related idea; this form lives in another layer.",
-  "refs": [],
-  "took": "Drawn from memory. No reference picture: the picture archive refused the requests, so it is drawn from memory.",
+  "refs": [
+   {
+    "file": "refs/jumping-spider.jpg",
+    "title": "File:PlatycryptusUndatusFemale.jpg",
+    "author": "Kevincollins123",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:PlatycryptusUndatusFemale.jpg"
+   }
+  ],
+  "took": "From the photo: two very large front eyes with small ones beside them, short thick legs spread low, pale mouth parts in front.",
   "layers": [
    {
     "layer": "kernel-block",
@@ -70,7 +78,7 @@
   "id": "sheep",
   "name": "Sheep",
   "tagline": "Everyone up. There is one tuft of grass.",
-  "look": "Five small woolly sheep in different pale colours doze around a single tuft. All five leap up and pile into it, one eats it, and the other four trudge back to sleep.",
+  "look": "Five small woolly sheep in different pale colours doze in a ring. A tuft of grass springs up, all five leap and pile into it, one eats it, and the other four trudge back to sleep.",
   "why": "A computer can wake many waiting workers for one job that only one of them can take, wasting everyone’s effort. This is known as the thundering herd, so the animals name the problem.",
   "source": "checked: https://en.wikipedia.org/wiki/Thundering_herd_problem",
   "dup": "No sheep or herd creature found.",
@@ -90,7 +98,7 @@
   "id": "moulting-snake",
   "name": "Moulting snake",
   "tagline": "The old skin stays until the last reader leaves.",
-  "look": "A green snake with yellow spots, orange eyes and a forked red tongue, leaving a papery old skin behind. Small round readers are still on or in the old skin, and it only falls apart once they have gone.",
+  "look": "A green snake with yellow spots, orange eyes and a forked red tongue, sliding out of a papery old skin and waiting. Small round readers are still on or in the old skin, and it only falls apart once they have gone.",
   "why": "The kernel can put a new version of some data in place at once, while programs that are still reading the old one carry on undisturbed. The old version is thrown away only after the last of them has finished.",
   "source": "checked: https://docs.kernel.org/RCU/whatisRCU.html and https://docs.kernel.org/filesystems/path-lookup.html",
   "dup": "No snake found. The interrupts layer has a grace-period switch prop on the same idea; the file system layer has nothing for it.",
@@ -100,14 +108,14 @@
    {
     "layer": "kernel-arch",
     "form": "Grace-period snake",
-    "differs": "Lies flat and slides out of its sleeve of old skin while three passengers ride on top; they hop off one by one and the empty skin crumples.",
+    "differs": "Slides out of its sleeve of old skin and waits behind it while three passengers still ride on top; they climb down one by one, only then does the empty skin crumple, and the snake comes round into a fresh one.",
     "rarity": "rare",
     "sketch": "moulting-snake-kernel-arch"
    },
    {
     "layer": "kernel-vfs",
     "form": "Path moulter",
-    "differs": "Coils up a signpost; the old skin lies below as three separate rings of pipe that a reader passes through one at a time, the way a file’s address is read one folder at a time.",
+    "differs": "Slides out of its old skin, which parts into three open lengths; a reader in round glasses walks through them one at a time, each lighting up and getting a tick, while the snake watches, the way a file’s address is read one folder at a time, and only after the reader has walked out do they collapse.",
     "rarity": "rare",
     "sketch": "moulting-snake-kernel-vfs"
    }
@@ -117,17 +125,25 @@
   "id": "tick-clock",
   "name": "Alarm clock",
   "tagline": "Ring, ring, your turn is over.",
-  "look": "A round teal alarm clock with eyes on its face, two brass bells and stubby legs. It marches in place slapping its own bells, then sits down and nods off with its eyes shut.",
+  "look": "A round teal alarm clock with eyes at the top of its dial, two brass bells, an arched handle and stubby legs. It rocks from foot to foot, then rings wildly with its hammer and hands flying, and afterwards sits down and nods off.",
   "why": "A timer interrupts the processor at a steady beat so the system gets control back. When there is nothing to do, it can stop ticking and let the processor rest.",
   "source": "checked: https://docs.kernel.org/timers/no_hz.html",
   "dup": "No clock creature found. Watchdog timers are props elsewhere and the scheduler’s scene has a time-slice clock.",
-  "refs": [],
-  "took": "Drawn from memory. No reference picture: the picture archive refused the requests, so it is drawn from memory.",
+  "refs": [
+   {
+    "file": "refs/tick-clock.jpg",
+    "title": "File:2010-07-20_Black_windup_alarm_clock_face.jpg",
+    "author": "Sun Ladder",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2010-07-20_Black_windup_alarm_clock_face.jpg"
+   }
+  ],
+  "took": "From the photo: two domed bells on short stalks, an arched handle over them and a small hammer between, added to the sketch.",
   "layers": [
    {
     "layer": "kernel-arch",
     "form": "Timer tick",
-    "differs": "Marches and rings at a steady beat, then dozes, silent.",
+    "differs": "Tick-tocks, squats, rings with its whole body, then dozes, silent.",
     "rarity": "common",
     "sketch": "tick-clock-kernel-arch"
    }
@@ -137,7 +153,7 @@
   "id": "hamster",
   "name": "Hamster",
   "tagline": "Always a little more in the cheeks.",
-  "look": "A ginger and cream hamster with a pink nose and big black eyes, the same face everywhere. It runs a glowing wheel in one place, stuffs pages into its cheeks in another, and sleeps on a chip with electrons stowed away in a third.",
+  "look": "A ginger and cream hamster with a pink nose and big black eyes, the same face everywhere. It runs a wheel with a rocket in one place, stuffs pages into its cheeks in another, and sleeps on an unplugged chip with glowing charge stowed away in a third.",
   "why": "Each home shows a different way a computer works ahead or holds on: speeding up code that runs often, reading pages before they are asked for, and keeping data with the power off. A hamster’s habit of running and hoarding covers all three.",
   "source": "checked: https://en.wikipedia.org/wiki/Tracing_just-in-time_compilation (counting loop rounds), https://en.wikipedia.org/wiki/Page_cache, https://en.wikipedia.org/wiki/Floating-gate_MOSFET (an isolated gate that holds charge for long periods without power). Read-ahead itself is named in the memory layer’s own code.",
   "dup": "No hamster found. Related props: the just-in-time layer’s heating-up hearth and bellows, the memory layer’s read-ahead hopper and page shelves.",
@@ -155,7 +171,7 @@
    {
     "layer": "jit",
     "form": "Hot-loop hamster",
-    "differs": "Runs inside an open wheel, faster each turn, until the wheel turns orange and it shoots out; it counts the loop, then takes the fast way.",
+    "differs": "Gallops inside an open wheel; each lap a peg on the rim knocks a lever and the next numbered lamp lights, and on the third a rocket fires and the same wheel goes far faster.",
     "rarity": "common",
     "sketch": "hamster-jit"
    },
@@ -169,9 +185,37 @@
    {
     "layer": "cmos",
     "form": "Floating-gate hamster",
-    "differs": "Sits on a chip, catches glowing electrons in its cheeks, and sleeps through a power cut with them still there.",
+    "differs": "Sits on a chip and catches four bolts of charge in its cheeks; a hand pulls the plug, it sleeps in the dark with its cheeks still glowing, and lets the same four out once power is back.",
     "rarity": "uncommon",
     "sketch": "hamster-cmos"
+   }
+  ]
+ },
+ {
+  "id": "ostrich",
+  "name": "Ostrich",
+  "tagline": "Whatever you say, the opposite.",
+  "look": "A tall brown ostrich with cream wing tips, a long pink neck and big eyes, standing between a lamp on a post and a heap of sand. While the lamp is dark it stands tall; the moment it lights, the head goes into the sand, and springs back up when it goes dark.",
+  "why": "The smallest useful circuit on a chip gives out the opposite of what goes in: on becomes off and off becomes on. It is built from two transistors of which one is always shut, so it mostly uses power only while it changes over.",
+  "source": "checked: https://en.wikipedia.org/wiki/CMOS (one transistor of the pair is always off; power drawn mainly while switching). That the pair forms an inverter is from memory.",
+  "dup": "No ostrich and no inverter creature or prop found. The layer’s complementary tub and FinFET props are about the transistors themselves.",
+  "refs": [
+   {
+    "file": "refs/ostrich.jpg",
+    "title": "File:Struthio_camelus_-_Etosha_2014_(3).jpg",
+    "author": "Yathin S Krishnappa",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_(3).jpg"
+   }
+  ],
+  "took": "From the photo: a very long bare neck with a small head, long bare legs planted apart, a fluffy brown body with pale tufts.",
+  "layers": [
+   {
+    "layer": "cmos",
+    "form": "Contrary ostrich",
+    "differs": "Stands tall in the dark, buries its head in the sand when the lamp lights, and springs up again when it goes out.",
+    "rarity": "common",
+    "sketch": "ostrich-cmos"
    }
   ]
  }

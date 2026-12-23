@@ -7,8 +7,16 @@
   "why": "A cat is read at a glance by anyone, and cats are famous for filling containers, walking through ink and hovering on fences. Each of those habits matches something a computer really does.",
   "source": "checked: https://en.wikipedia.org/wiki/Responsive_web_design ; https://docs.kernel.org/admin-guide/tainted-kernels.html ; https://en.wikipedia.org/wiki/Metastability_(electronics) ; https://en.wikipedia.org/wiki/Landauer%27s_principle",
   "dup": "No cat among the current critters or props (the Card Catalogue is a cabinet). An unbuilt \"taint indicators\" lamp panel was once suggested for the kernel.",
-  "refs": [],
-  "took": "No reference picture: Wikimedia Commons refused the requests, so this is drawn from memory. Drawn as a big round head, pointed ears and a long banded tail so it reads at small size.",
+  "refs": [
+   {
+    "file": "refs/cat.jpg",
+    "title": "Siam lilacpoint.jpg",
+    "author": "Karin Langner-Bahmann",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg"
+   }
+  ],
+  "took": "From the picture: big upright ears and a tail that darkens to the tip, so the tail now ends in plum. The round head and banded tail are drawn to read at small size.",
   "layers": [
    {
     "layer": "application",
@@ -20,21 +28,21 @@
    {
     "layer": "kernel",
     "form": "Tainted cat",
-    "differs": "One paw is inked. It sits and licks it, it never comes clean, and it leaves violet prints: once the kernel loads code it cannot vouch for, it stays marked until restart.",
+    "differs": "One paw is inked violet. It sits and licks the paw over and over, but the ink stays, and when it walks on it leaves violet paw prints: once the kernel loads code it cannot vouch for, it stays marked until restart.",
     "rarity": "uncommon",
     "sketch": "cat-kernel"
    },
    {
     "layer": "rtl",
     "form": "Fence Cat",
-    "differs": "Stretched long and thin, back arched high and tail up as a balancing pole, it wavers along a fence between a 0 and a 1, drops to one side and climbs back: a circuit asked to decide at the wrong moment can hang in between for an unbounded time.",
+    "differs": "It sits on a fence between a big 0 and a big 1, teeters with its paws out, hangs there, then drops to one side and hops back: a circuit asked to decide at the wrong moment can hang in between for an unbounded time.",
     "rarity": "rare",
     "sketch": "cat-rtl"
    },
    {
     "layer": "landauer",
     "form": "Ridge Sleeper",
-    "differs": "It sleeps curled on a ridge between two hollows. A nudge rolls it into one and it climbs back, keeping no trace of which side it was on: erasing a bit throws that away, and costs a little heat.",
+    "differs": "It sleeps in a hollow while the 0 or the 1 under it is lit, then climbs to the hump, where the mark goes out and it curls up exactly the same way whichever side it came from, giving off a little warmth: erasing a bit throws that away, and costs a little heat.",
     "rarity": "rare",
     "sketch": "cat-landauer"
    }
@@ -64,7 +72,7 @@
   "id": "mudskipper",
   "name": "Mudskipper",
   "tagline": "A fish with one bag for the water and one for the shore.",
-  "look": "A green fish that walks on its front fins, with big eyes on top of its head and an orange crest. It swaps a little stack of blue pebbles for a stack of amber ones each time it crosses from water to floor.",
+  "look": "A green fish that walks on its front fins, with big eyes on top of its head and an orange crest. It swaps a stack of blue plates for a stack of orange ones each time it crosses from water to floor.",
   "why": "A running program keeps one stack of notes for its own work and a separate one for when the kernel is working on its behalf. A fish that lives in two worlds is the natural crosser of that line.",
   "source": "checked: https://docs.kernel.org/arch/x86/kernel-stacks.html (each thread has a kernel stack); the switch on every call is inferred from https://docs.kernel.org/core-api/entry.html",
   "dup": "No fish among the current critters, and no prop at the entry about separate stacks.",
@@ -74,7 +82,7 @@
    {
     "layer": "kernel-entry",
     "form": "Two-pocket mudskipper",
-    "differs": "It hops out of a trough, sets its own stack down at the edge, piles a second one on its back ashore, then picks the first up again on the way home.",
+    "differs": "It leaps out of the water onto the mud, sets its blue plates down at the edge and loads orange ones ashore, then puts those back, takes the blue ones and hops home.",
     "rarity": "common",
     "sketch": "mudskipper-kernel-entry"
    }
@@ -84,7 +92,7 @@
   "id": "ring-lizard",
   "name": "Ring lizard",
   "tagline": "Bites its tail and delivers without stopping.",
-  "look": "A spiny sand-and-brown lizard curled into a wheel with its tail in its mouth. It rolls back and forth through a gate with beads riding round its back, which change colour as they pass.",
+  "look": "A spiny sand-and-brown lizard curled into a wheel with its tail in its mouth. It rolls back and forth between two boxes on four stubby legs, dropping the beads of one colour and picking up the other.",
   "why": "Modern Linux lets a program and the kernel pass work through two shared ring-shaped queues, one for requests and one for results, without a separate call for each item. The armadillo lizard really does bite its tail to make a ring.",
   "source": "checked: https://man7.org/linux/man-pages/man7/io_uring.7.html (the lizard habit is from memory)",
   "dup": "No rolling or armoured lizard among the current critters; the gecko is a different shape.",
@@ -94,7 +102,7 @@
    {
     "layer": "kernel-entry",
     "form": "Ring lizard",
-    "differs": "Blue beads ride in and green ones ride out, and it never stops at the gate.",
+    "differs": "It carries blue beads to one box and brings green ones back, and never stops rolling.",
     "rarity": "uncommon",
     "sketch": "ring-lizard-kernel-entry"
    }
@@ -104,7 +112,7 @@
   "id": "signal-jack",
   "name": "Jack-in-the-box",
   "tagline": "Waits until you are on your way out.",
-  "look": "A pink and blue box on two stubby yellow feet, with eyes peering from under its lid. It lets a visitor go in without a stir, then springs open with a note when the visitor is heading back.",
+  "look": "A pink and blue box on two stubby yellow feet. A letter drops into it and the lid stays shut while a visitor goes indoors, then it springs open with a clown holding out the letter once the visitor is back.",
   "why": "A message sent to a running program waits, and is handed over at the moment the kernel is about to give control back to it. A wound-up toy that holds its surprise until the right moment shows that wait.",
   "source": "checked: https://man7.org/linux/man-pages/man7/signal.7.html",
   "dup": "No jack-in-the-box among the current critters. The signals flagpole in userspace is a prop in another layer.",
@@ -114,7 +122,7 @@
    {
     "layer": "kernel-entry",
     "form": "Signal jack",
-    "differs": "It waddles up beside the gate, stays shut for the way in and pops for the way out.",
+    "differs": "A letter flies into it and it shuts tight. It stays shut while a visitor goes into the house, and springs out with the letter only once the visitor has come back out.",
     "rarity": "rare",
     "sketch": "signal-jack-kernel-entry"
    }
@@ -124,17 +132,25 @@
   "id": "beaver",
   "name": "Beaver",
   "tagline": "Writes it down before building it.",
-  "look": "A ginger-brown beaver with orange teeth and a broad flat tail. It gnaws notches into a stick, carries it to the dam, slaps its tail, takes a tumble and then reads the notches back.",
-  "why": "Many file systems write down what they are about to change before changing it, so that after a crash they can replay the note instead of guessing. A beaver with a notched log is a keeper of logs, which is what that note is called.",
+  "look": "A ginger-brown beaver with orange teeth and a broad flat tail. It has the plan of its log stack on a board. A wave knocks the stack flat, and it checks the board and puts every log back.",
+  "why": "Many file systems write down what they are about to change before changing it, so that after a crash they can replay the note instead of guessing. A beaver with a plan of its log pile is a keeper of logs, which is what that note is called.",
   "source": "checked: https://docs.kernel.org/filesystems/ext4/journal.html",
   "dup": "No beaver among the current critters. The log ticker in userspace records messages, which is a different idea.",
-  "refs": [],
-  "took": "No reference picture: Wikimedia Commons refused the requests, so this is drawn from memory. Flat crosshatched tail, two big front teeth, round heavy body.",
+  "refs": [
+   {
+    "file": "refs/beaver.jpg",
+    "title": "American Beaver.jpg",
+    "author": "Steve from Washington, DC, USA",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:American_Beaver.jpg"
+   }
+  ],
+  "took": "From the picture: very small ears, a grey-brown paddle of a tail that is clearly not fur, and a heavy round body with little hands.",
   "layers": [
    {
     "layer": "kernel-vfs",
     "form": "Journal beaver",
-    "differs": "It notches the plan, hauls it over, rolls head over heels and checks the notches again.",
+    "differs": "A wave scatters its three logs; it reads the plan and rebuilds the stack just as drawn.",
     "rarity": "common",
     "sketch": "beaver-kernel-vfs"
    }
@@ -144,7 +160,7 @@
   "id": "puffer",
   "name": "Pufferfish",
   "tagline": "Round, yellow and held by strings.",
-  "look": "A yellow pufferfish with big white eyes and orange fins. In one place it is a spiny ball held by name tags, in the other a pleated bellows hanging from puppet strings.",
+  "look": "A yellow pufferfish with big white eyes and orange fins. In one place it is a spiny ball on tagged strings held by crabs, in the other a pleated bellows hanging from puppet strings.",
   "why": "A file can have several names and lasts until the last name is gone and nothing still holds it open. In a virtual machine, a driver can swell up to claim memory so the real machine can hand it elsewhere.",
   "source": "checked: https://man7.org/linux/man-pages/man2/unlink.2.html ; https://en.wikipedia.org/wiki/Memory_ballooning",
   "dup": "No pufferfish among the current critters. The memory balloon idea already has two props (Balloon Pump in the virtual machine monitor, Balloon Compactor one ring down).",
@@ -154,7 +170,7 @@
    {
     "layer": "kernel-vfs",
     "form": "Tethered pufferfish",
-    "differs": "Its name strings snap one by one, but it stays put until a small claw also lets go; only then does it drift off and go flat.",
+    "differs": "Three crabs hold its name strings and let go one by one. It stays while even one holds on; only then does it float off and go flat.",
     "rarity": "uncommon",
     "sketch": "puffer-kernel-vfs"
    },
@@ -164,6 +180,34 @@
     "differs": "No spines, a body of accordion folds: it swims in thin, gulps air in stages and swells to several times the size against the strings.",
     "rarity": "rare",
     "sketch": "puffer-vmm"
+   }
+  ]
+ },
+ {
+  "id": "raccoon",
+  "name": "Raccoon",
+  "tagline": "Washes every page before passing it on.",
+  "look": "A grey raccoon with a black mask and a ringed tail, sitting at a small wooden tub. It takes a scribbled page, scrubs it until it is blank, holds it up to check and lays it on the clean pile.",
+  "why": "Before the kernel hands a program a fresh piece of memory, it wipes it, so nothing left by the last user can be read. Raccoons are known for dunking things in water, so washing is the one job everybody will believe.",
+  "source": "checked: https://man7.org/linux/man-pages/man2/mmap.2.html (fresh anonymous memory starts as all zeros) ; https://en.wikipedia.org/wiki/Raccoon (dousing)",
+  "dup": "No raccoon among the current critters or the other ideas, and no prop about wiping memory.",
+  "refs": [
+   {
+    "file": "refs/raccoon.jpg",
+    "title": "Raccoon in Central Park (35264).jpg",
+    "author": "Rhododendrites",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg"
+   }
+  ],
+  "took": "From the picture: the pale brows above the black mask, white-edged ears, dark hands and a thick tail with clear rings.",
+  "layers": [
+   {
+    "layer": "kernel",
+    "form": "Washing raccoon",
+    "differs": "It sits at its tub between a used pile and a clean one, one page at a time.",
+    "rarity": "common",
+    "sketch": "raccoon-kernel"
    }
   ]
  }

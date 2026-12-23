@@ -3,7 +3,7 @@
   "id": "bat",
   "name": "Bat",
   "tagline": "Hears everything on the line.",
-  "look": "A small amber bat hangs upside down from a pipe, wrapped in its dark wings like a cloak, with big pink-lined ears. As a packet passes underneath, its ears turn after it and it throws the wings wide open.",
+  "look": "A small amber bat hangs upside down from a pipe, hugging a card in its dark wings. When a card of a newer colour comes along the pipe, it crosses out its own, drops it in a bin and takes the new one.",
   "why": "Processor cores that share a connection keep listening to it. When one hears that another has changed some data, it throws away its own outdated copy.",
   "source": "checked: https://en.wikipedia.org/wiki/Bus_snooping",
   "dup": "No bat creature (grep finds only a bat-handle lever on a firmware switch). No snooping idea in the manual; 'Boundary Snoop' is an unused rtl naming proposal about a different thing.",
@@ -21,7 +21,7 @@
    {
     "layer": "bus-fabric",
     "form": "Pipe bat",
-    "differs": "Hangs from the overhead pipe, ears turning after each passing packet, and spreads its wings as the packet goes by.",
+    "differs": "Hangs from the overhead pipe, sees a newer card arrive, crosses out its own and throws it in a bin, then takes the new one.",
     "rarity": "rare",
     "sketch": "bat-bus-fabric"
    }
@@ -31,7 +31,7 @@
   "id": "eels",
   "name": "Eels",
   "tagline": "Two of them, always opposite.",
-  "look": "A dark eel and a pale eel with the same big eyes and spotted backs move as mirror images. When a crackle of noise hits, both are thrown the same way and the gap between them stays the same.",
+  "look": "A dark eel and a pale eel with the same big eyes, tail fins and spotted backs always do opposite things. Lightning knocks both far down without changing the gap between them, or they turn in a wheel so that one wakes as the other dozes.",
   "why": "Fast links send a signal twice, one copy flipped, and the receiver reads only the difference between the two. A disturbance that hits both copies alike cancels out.",
   "source": "checked: https://en.wikipedia.org/wiki/Differential_signalling",
   "dup": "No eel (grep). Same idea as the bus-fabric prop bf-lane (Credit Clicker), described as a differential send/receive lane pair; the Complementary Tub (cm-tub) is a cmos prop about paired wells.",
@@ -49,14 +49,14 @@
    {
     "layer": "bus-fabric",
     "form": "Lane eels",
-    "differs": "Two long ribbons swimming side by side in mirror image, never touching, jolted together by noise.",
+    "differs": "Two eels swimming in exact mirror image with a gauge between their noses; lightning from a cloud throws both far down and the gauge does not change.",
     "rarity": "uncommon",
     "sketch": "eels-bus-fabric"
    },
    {
     "layer": "cmos",
     "form": "Push-pull eels",
-    "differs": "Shorter and fatter, joined head to tail in an upright ring that turns like a wheel, so one is carried up as the other is carried down.",
+    "differs": "Shorter, curled head to tail in an upright wheel that winds up and flips: the one on top opens its eyes, the one below shuts them.",
     "rarity": "rare",
     "sketch": "eels-cmos"
    }
@@ -66,7 +66,7 @@
   "id": "centipede",
   "name": "Centipede",
   "tagline": "One face, many legs.",
-  "look": "An orange and cream striped creature with big eyes and two ball-tipped feelers. Its body changes with the place: a walker that drags its tired half, a coil that counts on its legs, and a long flat crawler with a light running down its back.",
+  "look": "An orange and cream striped creature with big eyes and two ball-tipped feelers. In one place lightning leaves its back half limp and it hauls it along; in another a counter fills as it lights its legs one by one; in the third it rears up at a flag and waits for a glowing ball to roll along its back before it can step past.",
   "why": "Each form shows how something is done in steps or in parallel. Losing lanes on a link, walking two stacks of page tables and carrying a digit along are all things you can watch a row of segments do.",
   "source": "checked: https://en.wikipedia.org/wiki/PCI_Express ; https://research.cs.wisc.edu/multifacet/papers/isca16_agile_paging.pdf ; https://en.wikipedia.org/wiki/Adder_(electronics)",
   "dup": "No centipede or millipede in the game; unused naming proposals \"DIP Centipede\" and \"Silicon Centipede\" were for chip props. The nested form shares its idea with the Page Walker and Translation Matrix props, and the ripple form with the Carry Abacus prop.",
@@ -84,21 +84,21 @@
    {
     "layer": "bus-fabric",
     "form": "Lane centipede",
-    "differs": "Sixteen narrow segments walking on a grating; the back half goes grey, folds its legs up and is dragged while it walks on.",
+    "differs": "Sixteen narrow segments walking along; lightning hits the back half, which goes grey and limp and is dragged while the front strains, until it wakes.",
     "rarity": "rare",
     "sketch": "centipede-bus-fabric"
    },
    {
     "layer": "ept",
     "form": "Nested centipede",
-    "differs": "Curled in a ring with exactly twenty-four legs, which light one at a time; five lamps above count them off in groups of five, five, five, five and four.",
+    "differs": "Curled in a ring with exactly twenty-four legs, which light one at a time; columns of dots above count them off in groups of five, five, five, five and four.",
     "rarity": "uncommon",
     "sketch": "centipede-ept"
    },
    {
     "layer": "rtl",
     "form": "Ripple millipede",
-    "differs": "A long low millipede: a lit hump travels from head to tail, and only when it arrives can the head take its next step.",
+    "differs": "A long low millipede that waits at a flag with two big feet raised while a glowing ball rolls up its back; only when the ball arrives can it stamp down and step past the flag.",
     "rarity": "common",
     "sketch": "centipede-rtl"
    }
@@ -108,7 +108,7 @@
   "id": "barnacle",
   "name": "Barnacle",
   "tagline": "Still there after the clean-up.",
-  "look": "A bony cone is stuck fast to the vault wall, with a few small ones around it. Its lid splits open, a single orange eye pushes out and a pink feathery arm sweeps the air, then everything snaps shut.",
+  "look": "A bony cone with one orange eye is stuck fast to the vault wall among patches of grime. A cleaning robot's brush scrubs every other growth off the wall, then scrubs the cone itself in vain, and it opens its eye again and waves a pink feathery arm, still there.",
   "why": "Some malicious code hides in the chip that starts the computer, not on the disk. Reinstalling the system, or even replacing the disk, leaves it in place.",
   "source": "checked: https://www.welivesecurity.com/2018/09/27/lojax-first-uefi-rootkit-found-wild-courtesy-sednit-group/",
   "dup": "No barnacle (grep). Write-protect and verified-boot text on firmware props covers the defence, not the implant.",
@@ -126,7 +126,7 @@
    {
     "layer": "firmware",
     "form": "Flash barnacle",
-    "differs": "Stuck on the wall beside the vault: closed it looks like part of the masonry, open it shows one eye and a feathery arm.",
+    "differs": "A cleaning robot scrubs the board: every other growth falls off, but this one stays put however hard it is scrubbed.",
     "rarity": "mythic",
     "sketch": "barnacle-firmware"
    }
@@ -136,7 +136,7 @@
   "id": "frog",
   "name": "Frog",
   "tagline": "Gold eyes, three spots, one jump at a time.",
-  "look": "A frog with big gold eyes and three spots down its back. In one place it cannot stop bouncing after a leap; in the other it waits on a ledge for a flash strong enough to send it up.",
+  "look": "A frog with big gold eyes and three spots down its back. On a big red button it bounces lower and lower, and only once it sits still does a lamp count one press; between two ledges it ignores a dim beam and is sent to the top by a bright one.",
   "why": "A switch bounces several times when pressed, so software waits for it to settle before counting one press. In a chip material an electron sits on a lower or an upper energy level and never between them.",
   "source": "checked: https://en.wikipedia.org/wiki/Switch#Contact_bounce ; https://en.wikipedia.org/wiki/Band_gap",
   "dup": "No frog in the game and no debouncing creature. The band gap form shares its idea with the Valence Viaduct and Promotion Prism props and is close to the Recombination Diode.",
@@ -154,16 +154,44 @@
    {
     "layer": "drivers",
     "form": "Bounce frog",
-    "differs": "Squat and cyan with magenta spots: one big leap, three smaller bounces that die away, then it sits while four lamps fill.",
+    "differs": "Squat and cyan with magenta spots: three smaller and smaller bounces on a red button, then one lamp lights with a 1.",
     "rarity": "common",
     "sketch": "frog-drivers"
    },
    {
     "layer": "bandgap",
     "form": "Band-gap Frog",
-    "differs": "Orange and upright with a pumping throat: a weak flash does nothing, a strong one sends it to the upper ledge, and it drops back giving off a spark of light.",
+    "differs": "Orange and upright with a pumping throat: a weak beam from a desk lamp does nothing, a strong one sends it to the ledge above, and it drops back giving off a spark of light.",
     "rarity": "common",
     "sketch": "frog-bandgap"
+   }
+  ]
+ },
+ {
+  "id": "anteater",
+  "name": "Anteater",
+  "tagline": "Knocks on every door.",
+  "look": "A sandy anteater with a dark shoulder stripe and a big bushy tail walks along three boxes and pokes its long nose into each. Where someone lives, a little head pops up and the box gets a tick; at the empty one it shakes its head and the box gets a dash.",
+  "why": "When a computer starts, it goes round every possible place a part could be plugged in and asks who is there. Only the places that answer are added to its list.",
+  "source": "checked: https://en.wikipedia.org/wiki/PCI_configuration_space",
+  "dup": "No anteater in the game or in the other proposals, and no creature or prop about finding devices at start-up.",
+  "refs": [
+   {
+    "file": "refs/anteater.jpg",
+    "title": "File:Myresluger2.jpg",
+    "author": "Malene Thyssen",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Myresluger2.jpg"
+   }
+  ],
+  "took": "The long curved snout with a dark tip, the slanted dark shoulder stripe edged in white, pale front legs with dark cuffs, and a heavy tail held low.",
+  "layers": [
+   {
+    "layer": "bus-fabric",
+    "form": "Roll-call anteater",
+    "differs": "Walks along three sockets and pokes into each; two answer and are ticked, one is empty.",
+    "rarity": "common",
+    "sketch": "anteater-bus-fabric"
    }
   ]
  }

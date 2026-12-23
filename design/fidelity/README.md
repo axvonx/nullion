@@ -11,8 +11,8 @@ licence and source URL), built pages (`index.html`, `out/`, `assets/`) and super
 `build.py` cannot run from here without those images.
 
 Refreshed 2026-12-22 (critters, second pass): `full.js` (the fullscreen prototype: each layer redrawn at a finer pixel
-size), the size-independent critter fixes, and `ideas/` with `critter-ideas.html`: 67 proposed creatures in 111 forms, three or four per layer, sketches only,
+size), the size-independent critter fixes, and `ideas/` with `critter-ideas.html`: 80 proposed creatures in 124 forms, three to five per layer, sketches only,
 nothing in the game. `ideas/a0` to `a10` each hold `sketches.js` (the drawings) and `final.json` (texts, rarities, duplicate
 checks, reference credits); `ideas/lib/shoot.mjs` renders the sprites, `ideas/lib/build.py` checks the set and writes the
-page, `ideas/lib/pagecheck.mjs` tests the page. `BRIEF-IDEAS.md` is the brief they were drawn from. Sprites and reference
+page, `ideas/lib/pagecheck.mjs` tests the page. `BRIEF-IDEAS.md` is the brief they were drawn from. Every sketch was then read blind by agents who had not seen it (`ideas/BRIEF-READERS.md`; `ideas/lib/cards.py` makes the cards) and the misread ones reworked by an agent who had not drawn them (`BRIEF-REWORK.md`), twice; `ideas/misread.json` lists the 24 at least one of two readers still got wrong. Sprites and reference
 pictures are not stored here.

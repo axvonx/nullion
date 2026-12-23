@@ -10,7 +10,7 @@ try {
     await P.ev(`document.documentElement.style.scrollBehavior='auto';document.querySelector('#kernel').scrollIntoView();document.querySelector('#kernel details').open=true`); await wait(900); await shot(n + '-kernel'); }
   await P.send('Emulation.setDeviceMetricsOverride', { width: 1280, height: 1000, deviceScaleFactor: 1, mobile: false });
   const H = await P.ev('document.documentElement.scrollHeight'); for (let y = 0; y < H; y += 900) { await P.ev(`scrollTo(0,${y})`); await wait(70); } await wait(600);
-  const r = await P.ev(`(async()=>{const T=[...document.querySelectorAll('.t')],miss=[];for(const t of T){const u=t.querySelector('.sp').style.backgroundImage.slice(5,-2);if(!u){miss.push('never shown '+t.dataset.k);continue;}const i=new Image();i.src=u;await i.decode().catch(()=>miss.push('broken '+u));}
+  const r = await P.ev(`(async()=>{const T=[...document.querySelectorAll('.t')],miss=[];for(const t of T){const u=t.querySelector('.sp').src,i=new Image();i.src=u;await i.decode().catch(()=>miss.push('broken '+u));}
     for(const i of document.querySelectorAll('img'))if(i.complete&&!i.naturalWidth)miss.push('broken '+i.src);
     const q=[];window.lavish={queuePrompt:(...a)=>q.push(a)};const b=document.querySelector('#bar button');b.click();const empty=document.querySelector('.st').textContent;document.querySelector('.all').click();
     const last=T.at(-1);last.querySelector('[value=change]').click();const note=last.querySelector('.note');if(note.hidden)miss.push('note stays hidden');note.value='smaller';note.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('.s input').click();b.click();

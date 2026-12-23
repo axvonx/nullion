@@ -73,3 +73,53 @@ creature are the same shape, and you have looked at every sketch from every angl
 - Make the motion large: compare the 8 columns of `sheet.png`; if two neighbours look the same through most of the loop, it moves too little.
 - The Mac is on battery: render only what you changed (`shoot.mjs a<N> id,id`), and do a full render once at the end. Save `sketches.js` and
   `final.json` as you go: if you are stopped, what is on disk is what counts.
+
+## Round 3: fluid motion, and 13 new creatures
+**The owner, verbatim, on the finished page (2026-12-22):** "these all look animated on twos and such, this is solid, bump the creature count to 80
+though and present more fluid animations here".
+
+The renderer now draws every loop at 60 pictures a second (it was 24 pictures for the whole loop) and plays it as `<id>.webp`. `sketch()` takes a sixth
+value, `secs`: how long the loop lasts (default 4, at most 10). The contact sheets now have 12 columns. `shoot.mjs` also fails on **JUMP** (one picture
+changes far more than its neighbours: a pop, a snap, a toggle, a loop that doesn't join) and **DEAD** (nothing at all moves for more than 0.75 s).
+A render of four sketches or fewer writes `sheet-part.png` and `turns-part.png`, and leaves the full sheets alone.
+
+**A. Every sketch you already have.** More pictures show stiffness as well as cure it, so go through each one:
+- No stepped values (`floor`, `round`, `u > x ? a : b`, `visible =`) driving anything you can see. Things arrive and leave by growing, shrinking,
+  sliding out from behind something, or falling out of the picture's reach, over at least 0.2 s. Colours that change blend.
+- Ease in and out. Anticipate (a dip before a jump), overshoot a little and settle. Arcs, not straight lines.
+- The body bends as one: the head leads, the spine follows, tail, ears, antennae and scarves drag behind by a few hundredths of the loop.
+  Feet that carry weight stay planted; nothing slides across the floor on still legs.
+- Nothing freezes: in a pause it breathes, blinks (over 0.15 s) or looks about.
+- Give it time. A story of three beats wants 5 to 7 seconds, a walk cycle about 1 second a stride. The end meets the start in position and in speed.
+- A JUMP that is right (a real snap, such as jaws closing) still gets 3 or 4 pictures of travel. If one must stay, say which and why.
+
+**B. New creatures** (your message says how many and where): one form each, same rules as rounds 1 and 2 (duplicate check, true idea with a source,
+picture looked at first). New means a different animal or thing from `ideas/taken.json` and from the game. Before drawing, claim it:
+`mkdir F/ideas/claims/<animal>`; if that fails, somebody has it, so choose another. That folder is the one place outside your own you may write.
+Coordinator's reading, depart from it if you have something better: the set has no very tall or very big animal, no penguin, flamingo or other
+wading walker, no bee, no mushroom or walking plant beside one fern, and few objects come alive. Everyday creatures should be calm enough to see daily.
+
+**C. Pictures.** Commons search refuses when ten of us ask at once. The lead picture of the animal's Wikipedia article worked:
+`https://en.wikipedia.org/api/rest_v1/page/summary/<Title>` gives the image; read author and licence from its Commons file page. For creatures of
+yours with empty `refs`, try that once each, open the picture, and correct the sketch where the real animal teaches you something. If refused, go on.
+
+**Done when:** a full `shoot.mjs a<N>` prints `ok` (or only JUMP lines you justify by name); `final.json` lists the new creatures too; you looked at the
+12 columns of every sketch and at the all-round view of every new or rebuilt one. Look at a few sketches frame by frame where motion is fastest.
+
+**D. Collisions, clipping, connections** (the owner, verbatim, 18:00: "+make sure collisions and clipping and connections etc. are fine"). For every
+sketch, through the whole loop and from every side, not only the camera's:
+- Connections: every limb, ear, eye, tail and held thing stays joined to its body at every moment, also when it stretches, squashes or turns. A hand
+  that holds something touches it; ropes and chains reach both their ends.
+- Clipping: nothing sinks into the floor, a wall, a prop or its own body more than a joint needs. A mouth closes on a thing, not through it; what goes
+  in a cup, hole or box fits through the opening; a scarf or hat sits on the body, not half inside it.
+- Collisions: creatures and things that meet stop at each other's surface, push, bounce or go round. No walking through one another.
+- Contact: weight rests on the floor, neither hovering nor sunk; a jump leaves the ground and lands on it.
+Tools: `shoot.mjs a<N> <id> --around` draws one sketch from 8 sides (columns) at 8 moments (rows) into `around-<id>.png`: do it for every sketch and
+look. `shoot.mjs a<N> [ids] --parts` lists LOOSE (parts that belong together and come apart; must be none) and LOOK (parts that push deep into each
+other only for a while; check each by eye, a hint and not a verdict). Something meant to come apart: `o.userData.detached = true` on that mesh or its group.
+
+**E. Understandable at a glance** (the owner, verbatim, 18:01: "make sure that animations (all of them) are also understandable at a glance and if not,
+revise them for more exaggeration/comprehensibility by other agents. remember to review and verify ALL the critters (not just the new ones)").
+One clear event per loop, told large: a pause before it, a big pose at its height, a reaction after it. If a person who sees only the picture could
+not say "the X does Y", exaggerate the pose, enlarge the thing it acts on, slow the key moment, and cut whatever distracts. After this round, fresh
+readers who see no names or texts will watch every sketch and write down what happens; what they misread is reworked by an agent who didn't draw it.

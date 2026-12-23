@@ -3,7 +3,7 @@
   "id": "hermit",
   "name": "Hermit crab",
   "tagline": "lives in whatever the layer gives it",
-  "look": "One pink crab that trots along with its shell, takes fright, pulls itself in, peeps and comes back out. The crab never changes, so you notice what it is wearing this time.",
+  "look": "One pink crab that makes its home in whatever it finds. When something frightens it, it backs in, peeps out and comes out again. The crab keeps its colour and eyes, so you notice what it is living in this time.",
   "why": "It answers “share critters across layers in different form” most directly. Programs really do move between machines and containers and carry on.",
   "dup": "No crab or shell animal in the game. OS userspace has a shipping container prop, which the crab’s shell copies on purpose.",
   "refs": [
@@ -41,21 +41,21 @@
    {
     "layer": "kernel-mm",
     "form": "Page crab",
-    "differs": "Wears a stack of pages.",
+    "differs": "Lives in a wad of loose paper pages, the top one curling up.",
     "rarity": "uncommon",
     "sketch": "hermit-page"
    },
    {
     "layer": "vmm",
     "form": "Guest crab",
-    "differs": "Wears a machine with a tiny crab inside.",
+    "differs": "Carries an old computer as its shell and ducks under it when a gull swoops; the screen shows a tiny crab and a tiny gull going through the same thing a moment later.",
     "rarity": "common",
     "sketch": "hermit-guest"
    },
    {
     "layer": "ept",
     "form": "Nested crab",
-    "differs": "Wears a box in a box.",
+    "differs": "Lives in a box in a box: when a gull swoops it backs into the small one, the small one slides into the big one, the door shuts and the gull pecks at it in vain.",
     "rarity": "uncommon",
     "sketch": "hermit-nested"
    }
@@ -65,7 +65,7 @@
   "id": "rabbit",
   "name": "Fork rabbit",
   "tagline": "one becomes two becomes three",
-  "look": "A pale rabbit squashes down and an identical rabbit hops out of it, then a third. The copies shrink away and it starts again, so it never fills the room.",
+  "look": "A pale rabbit swells and an identical rabbit pops out of its back, then a third. The copies vanish in puffs and it starts again, so it never fills the room.",
   "why": "“Wabbit” is old hacker slang for a program that does nothing but copy itself. Catching it at three is a small event.",
   "dup": "No rabbit in the game. Runtime’s Heap Hopper hops too, but it is a blob that crosses the room. Userspace has a fork signpost prop for the same idea.",
   "refs": [
@@ -147,7 +147,7 @@
   "id": "looper",
   "name": "Lattice looper",
   "tagline": "the hump moves, the chain stays the same length",
-  "look": "An inchworm made of atoms. It draws its tail up into a loop, then reaches forward along the crystal.",
+  "look": "An inchworm made of atoms. It loops its way across the crystal, the atoms under each loop rising to it, then turns round and comes back.",
   "why": "Heat and sound cross a crystal as a ripple passed from atom to atom, called a phonon. It brings colour and a living shape to very bare places.",
   "dup": "Only the word “worm” overlaps with the Bookworm Blob in Libraries.",
   "refs": [
@@ -171,7 +171,7 @@
    {
     "layer": "bandgap",
     "form": "Lattice looper",
-    "differs": "Walks along the crystal floor.",
+    "differs": "Walks across the crystal floor and back.",
     "rarity": "common",
     "sketch": "looper"
    },
@@ -188,7 +188,7 @@
   "id": "gecko",
   "name": "Hot-plug gecko",
   "tagline": "drops its tail and grows another",
-  "look": "A cyan and magenta gecko on the wall. Startled, it darts off and leaves its tail wriggling; the tail drops away and a new one grows.",
+  "look": "A cyan and magenta gecko on the wall. Startled, it darts off and leaves its tail wriggling; the tail drops out of sight and a new one grows.",
   "why": "Hardware can be pulled out while the machine runs, and the system carries on. It brings magenta and cyan back to Drivers as a creature.",
   "dup": "No lizard in the game. Close to two props: a drive bay in Drivers and a hot-plug latch in PCI Express.",
   "refs": [
@@ -219,7 +219,7 @@
    {
     "layer": "bus-fabric",
     "form": "Card-edge gecko",
-    "differs": "Its tail is a card with gold contacts, and it unplugs that.",
+    "differs": "Its tail is a card with gold contacts: a gripper pulls it out, and it grows another.",
     "rarity": "uncommon",
     "sketch": "gecko-card"
    },
