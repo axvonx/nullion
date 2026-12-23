@@ -1,4 +1,12 @@
 {
+ "1-Wire": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "1-Wire",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "100BaseVG": [
   {
    "source": "https://en.wikipedia.org/wiki/100BaseVG",
@@ -117,6 +125,12 @@
    "text": "Special-purpose Ethernet physical layer for avionics, by Airbus",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "ARINC 664",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AKA": [
@@ -167,12 +181,28 @@
    "when": "2026-12-07"
   }
  ],
+ "ANSI C12.18": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "ANSI C12.18",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ANSI C12.22": [
   {
    "source": "https://en.wikipedia.org/wiki/ANSI_C12.22",
    "text": "Communication standard for automatic meter reading",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ANSI MAP": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "ansi_map",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ANT": [
@@ -191,12 +221,28 @@
    "when": "2026-12-22"
   }
  ],
+ "APC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "APC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ARC": [
   {
    "source": "https://en.wikipedia.org/wiki/Authenticated_Received_Chain",
    "text": "Email authentication system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ARINC 429": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "ARINC 429",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ARINC 629": [
@@ -221,6 +267,14 @@
    "text": "Radio telegraph protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "AS-i": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "AS-i",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "AS1": [
@@ -279,6 +333,30 @@
    "when": "2026-12-07"
   }
  ],
+ "ATN-CM": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "atn-cm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ATN/CPDLC": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "atn-cpdlc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ATN/ULCS": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "atn-ulcs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "ATT": [
   {
    "source": "model memory",
@@ -317,6 +395,14 @@
    "text": "Decentralized social networking protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ActivityPump": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking",
+   "text": "ActivityPump",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Adaptive Internet Protocol": [
@@ -821,6 +907,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Clique": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking",
+   "text": "Clique",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Commercial Internet Protocol Security Option": [
   {
    "source": "https://en.wikipedia.org/wiki/Commercial_Internet_Protocol_Security_Option",
@@ -859,6 +953,14 @@
    "text": "Digital voice and data protocol specification for amateur radio",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "D2B": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "D2B",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DACP": [
@@ -1005,6 +1107,14 @@
    "when": "2026-12-07"
   }
  ],
+ "DLMS/IEC 62056": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "DLMS/IEC 62056",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DNS": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -1061,6 +1171,14 @@
    "when": "2026-12-07"
   }
  ],
+ "DSI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "DSI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DSM-CC": [
   {
    "source": "https://en.wikipedia.org/wiki/DSM_CC",
@@ -1075,6 +1193,12 @@
    "text": "dsp",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "dsp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "DSS2": [
@@ -1441,6 +1565,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Ethernet Consist Network": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "Ethernet Consist Network",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Ethernet Ring Protection Switching": [
   {
    "source": "https://en.wikipedia.org/wiki/Ethernet_Ring_Protection_Switching",
@@ -1511,6 +1643,14 @@
    "text": "RFC 3926",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "FMS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "FMS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "FSP": [
@@ -1671,12 +1811,28 @@
    "when": "2026-12-07"
   }
  ],
+ "GDT": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "gdt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "GE Marc V": [
   {
    "source": "https://en.wikipedia.org/wiki/GE_Marc_V",
    "text": "Historic U.S. format or protocol of trunked, two-way radio",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "GE SRTP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "GE SRTP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "GEO-Mobile Radio Interface": [
@@ -1725,6 +1881,14 @@
    "text": "Cellular telephone network standard since 1991",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "GSM MAP": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "gsm_map",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "GSS-SKT": [
@@ -1839,6 +2003,22 @@
    "when": "2026-12-07"
   }
  ],
+ "H.282": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "h282",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "H.283": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "h283",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "H.320": [
   {
    "source": "https://en.wikipedia.org/wiki/H.320",
@@ -1877,6 +2057,22 @@
    "text": "H.460",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "H.501": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "h501",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "H1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "H1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HAP": [
@@ -1940,6 +2136,14 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called HSLink",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "HSE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "HSE",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -2037,6 +2241,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Honeywell SDS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "Honeywell SDS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Host Name Server": [
   {
    "source": "https://www.iana.org/assignments/service-names-port-numbers",
@@ -2082,6 +2294,46 @@
    "text": "RFC 4620",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "IDB-1394": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "IDB-1394",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEBus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "IEBus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEC 60870-6": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "IEC 60870-6",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEC 61107": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "IEC 61107",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IEC 61850": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "IEC 61850",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "IEEE 1355": [
@@ -2178,6 +2430,14 @@
    "when": "2026-12-07"
   }
  ],
+ "ILP": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "ilp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "IMA": [
   {
    "source": "https://en.wikipedia.org/wiki/Inverse_Multiplexing_for_ATM",
@@ -2220,6 +2480,14 @@
    "text": "INTERBUS",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "IO-Link": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "IO-Link",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "IP Authentication Header": [
@@ -2388,6 +2656,22 @@
    "text": "Concept in telephony",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ISO 11783": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "ISO 11783",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ISO 9141": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "ISO 9141",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ISO Transport Protocol": [
@@ -2635,6 +2919,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Keyword Protocol 2000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "Keyword Protocol 2000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LAPDm": [
   {
    "source": "https://en.wikipedia.org/wiki/LAPDm",
@@ -2657,6 +2949,14 @@
    "text": "Error correction protocol for modems",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "LCS-AP": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "lcsap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LDAP": [
@@ -2683,12 +2983,44 @@
    "when": "2026-12-07"
   }
  ],
+ "LNPDQP": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "lnpdqp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LPPa": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "lppa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LPPe": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "lppe",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LTE Advanced": [
   {
    "source": "https://en.wikipedia.org/wiki/LTE_Advanced",
    "text": "4G mobile communication standard",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "LTE RRC": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "lte-rrc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LTE-M": [
@@ -2883,12 +3215,36 @@
    "when": "2026-12-07"
   }
  ],
+ "M-Bus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "M-Bus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "M-ISIS": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 5120",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "M2AP": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "m2ap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "M3AP": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "m3ap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MACAW": [
@@ -2937,6 +3293,22 @@
    "text": "MECHATROLINK",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MIL-STD-1553": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "MIL-STD-1553",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "MIL-STD-1773": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "MIL-STD-1773",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MIME Object Security Services": [
@@ -2998,6 +3370,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Media Oriented Systems Transport",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "MOST",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -3086,6 +3464,14 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Message Transfer Part 3",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "MVB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "Multifunction Vehicle Bus",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -3519,6 +3905,14 @@
    "when": "2026-12-07"
   }
  ],
+ "NBAP": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "nbap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "NBD": [
   {
    "source": "https://en.wikipedia.org/wiki/Network_block_device",
@@ -3605,6 +3999,12 @@
    "under": "named by claude-opus-5-5-r1; also called NG Application Protocol",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "ngap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NIS": [
@@ -3653,6 +4053,22 @@
    "text": "Internet communications protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "NR-RRC": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "nr-rrc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "NRPPa": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "nrppa",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NSFNET IGP": [
@@ -3811,6 +4227,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Notes and Other Stuff Transmitted by Relays",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking",
+   "text": "Nostr",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -4045,6 +4467,14 @@
    "when": "2026-12-07"
   }
  ],
+ "OpenAutonomy": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking",
+   "text": "OpenAutonomy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "OpenID Connect": [
   {
    "source": "model memory",
@@ -4109,6 +4539,14 @@
    "when": "2026-12-07"
   }
  ],
+ "P1": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "p1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "P2PSIP": [
   {
    "source": "https://en.wikipedia.org/wiki/Peer-to-peer_SIP",
@@ -4123,6 +4561,14 @@
    "text": "Proactive network provider participation for P2P",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "P7": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "p7",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PACTOR": [
@@ -4201,6 +4647,14 @@
    "text": "PKI Resource Query Protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "PKINIT": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "pkinit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PLCBUS": [
@@ -4323,6 +4777,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Persona": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking",
+   "text": "Persona",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Pingback": [
   {
    "source": "https://en.wikipedia.org/wiki/Pingback",
@@ -4401,6 +4863,22 @@
    "text": "ITU-T recommendation",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Q.932": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "q932",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Q.932 ROS": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "q932-ros",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "QSIG": [
@@ -4537,6 +5015,14 @@
    "when": "2026-12-07"
   }
  ],
+ "RRLP": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "rrlp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "RS-232": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
@@ -4575,6 +5061,22 @@
    "text": "Network protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "RTSE": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "rtse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "RUA": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "rua",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "RVU protocol": [
@@ -4679,6 +5181,12 @@
    "text": "Communication protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "ros",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Rendezvous": [
@@ -4803,6 +5311,20 @@
    "under": "named by claude-opus-5-5-r1; also called S1 Application Protocol",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "s1ap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SABP": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "sabp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SAE": [
@@ -4811,6 +5333,38 @@
    "text": "Password-based authentication method",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "SAE J1587": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "J1587",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SAE J1708": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "J1708",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SAE J1850": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "J1850",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "SBc-AP": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "sbc-ap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SCIP": [
@@ -5013,6 +5567,14 @@
    "when": "2026-12-07"
   }
  ],
+ "SMARTwireX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "SMARTwireX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "SMDS": [
   {
    "source": "https://en.wikipedia.org/wiki/Switched_Multi-megabit_Data_Service",
@@ -5189,14 +5751,6 @@
    "when": "2026-12-07"
   }
  ],
- "STREAM": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 1819",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "STUN": [
   {
    "source": "https://en.wikipedia.org/wiki/STUN",
@@ -5286,6 +5840,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called SSB, Scuttlebutt",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking",
+   "text": "Secure Scuttlebutt",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -5606,6 +6166,22 @@
    "when": "2026-12-07"
   }
  ],
+ "T.124": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "t124",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "T.125": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "t125",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "T.37": [
   {
    "source": "https://en.wikipedia.org/wiki/T.37",
@@ -5651,6 +6227,14 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "TCAP": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "ansi_tcap",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -5884,6 +6468,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Train Communication Network": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "Train Communication Network",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "UDP-Lite": [
   {
    "source": "https://en.wikipedia.org/wiki/UDP-Lite",
@@ -5906,6 +6498,14 @@
    "text": "Unidirectional Lightweight Encapsulation",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "ULP": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "ulp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "USSD": [
@@ -6439,6 +7039,12 @@
    "under": "named by claude-opus-5-5-r1; also called X2 Application Protocol",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "x2ap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "XCAP": [
@@ -6479,6 +7085,14 @@
    "text": "File transfer protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "XnAP": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "xnap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "YMODEM": [
@@ -6545,6 +7159,30 @@
    "when": "2026-12-07"
   }
  ],
+ "charging_ase": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "charging_ase",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "disp": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "disp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "dop": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "dop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "iMIP": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -6569,12 +7207,36 @@
    "when": "2026-12-07"
   }
  ],
+ "oBIX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
+   "text": "oBIX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "openSAFETY": [
   {
    "source": "https://en.wikipedia.org/wiki/OpenSafety",
    "text": "Industrial safety communications protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "p22": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "p22",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "p772": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "p772",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "pfsync": [
@@ -6591,6 +7253,14 @@
    "text": "RFC 3176",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "smrse": [
+  {
+   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
+   "text": "smrse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "syslog": [

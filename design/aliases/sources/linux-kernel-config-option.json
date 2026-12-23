@@ -5440,6 +5440,13 @@
    "redirect": true,
    "to": "Transport Layer Security"
   },
+  "1-Wire": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "1-Wire"
+  },
   "12-way": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5839,6 +5846,16 @@
    "redirect": true,
    "to": "Network bridge"
   },
+  "Budget Fair Queueing": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "I/O scheduling"
+  },
   "Butter fs": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5873,6 +5890,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "CCF": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "CCF"
   },
   "CDFS": {
    "disambiguation": true,
@@ -5947,6 +5971,20 @@
    "redirect": true,
    "to": "Bluetooth"
   },
+  "Common Applications Kept Enhanced": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "CoDel"
+  },
+  "Common Clock Framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Complete Fair Queuing": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5969,6 +6007,15 @@
    "rcats": [],
    "redirect": true,
    "to": "ACPI"
+  },
+  "Controller Area Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to acronyms"
+   ],
+   "redirect": true,
+   "to": "CAN bus"
   },
   "Copy-on-write B-tree": {
    "disambiguation": false,
@@ -6497,6 +6544,13 @@
    "redirect": false,
    "to": null
   },
+  "Fair Queuing with Controlled Delay": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Fast startup": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -6648,6 +6702,13 @@
    "redirect": true,
    "to": "HFS Plus"
   },
+  "Hierarchical Token Bucket": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Token bucket"
+  },
   "High Sierra": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -6696,6 +6757,13 @@
    "redirect": true,
    "to": "Hibernation (computing)"
   },
+  "Hyper-V": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Hyper-V"
+  },
   "IBM El Torito": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -6739,6 +6807,13 @@
    "rcats": [],
    "redirect": true,
    "to": "High Performance File System"
+  },
+  "IBT": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "IBT"
   },
   "IEC 13346": {
    "disambiguation": false,
@@ -6948,6 +7023,16 @@
    "redirect": true,
    "to": "Near-field communication"
   },
+  "Infrared Data Association": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects from subtopics"
+   ],
+   "redirect": true,
+   "to": "IrDA"
+  },
   "Initcpio": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -6982,6 +7067,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Inter-Integrated Circuit": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "I2C"
   },
   "Internet Protocol Next Generation": {
    "disambiguation": false,
@@ -7024,6 +7116,13 @@
    "rcats": [],
    "redirect": true,
    "to": "IPv6"
+  },
+  "Internetwork Packet Exchange": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Internetwork Packet Exchange"
   },
   "Ip6-localhost": {
    "disambiguation": false,
@@ -7114,6 +7213,13 @@
    "redirect": true,
    "to": "Kernel page-table isolation"
   },
+  "Kernel Memory Sanitizer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Kernel futex": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -7176,6 +7282,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Kernel-based Virtual Machine"
+  },
+  "LA57": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Intel 5-level paging"
   },
   "LR-WPAN": {
    "disambiguation": false,
@@ -7316,6 +7429,13 @@
    ],
    "redirect": true,
    "to": "Multiprotocol Label Switching"
+  },
+  "MTE": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "MTE"
   },
   "Mac OS X extended journaled": {
    "disambiguation": false,
@@ -7706,6 +7826,13 @@
    "redirect": true,
    "to": "Andrew File System"
   },
+  "Operating Performance Points": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Operating System-directed configuration and Power Management": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -7740,6 +7867,13 @@
    "rcats": [],
    "redirect": true,
    "to": "ACPI"
+  },
+  "PC Card": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "PC Card"
   },
   "PC based bridge": {
    "disambiguation": false,
@@ -7840,12 +7974,35 @@
    "redirect": true,
    "to": "9P (protocol)"
   },
+  "Platform Environment Control Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Platform Environment Control Interface"
+  },
+  "Plug and Play": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Plug and play"
+  },
   "Port 445": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Server Message Block"
+  },
+  "Precision Time Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Precision Time Protocol"
   },
   "Process container": {
    "disambiguation": false,
@@ -7862,6 +8019,13 @@
    ],
    "redirect": true,
    "to": "Cgroups"
+  },
+  "Pulse Per Second": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Queuing algorithm": {
    "disambiguation": false,
@@ -7942,6 +8106,13 @@
    "redirect": true,
    "to": "ReiserFS"
   },
+  "Reliability, Availability and Serviceability": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "Reliability, availability and serviceability"
+  },
   "Remote Procedure Call": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8011,6 +8182,13 @@
    "redirect": true,
    "to": "ISO 9660"
   },
+  "Rust for Linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Rust for Linux"
+  },
   "S state": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8025,12 +8203,26 @@
    "redirect": true,
    "to": "Stream Control Transmission Protocol"
   },
+  "SDW": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SDW"
+  },
   "SLOB memory allocator": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "SLOB"
+  },
+  "SME": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SME"
   },
   "SMP - Symmetric Multiprocessor System": {
    "disambiguation": false,
@@ -8158,6 +8350,16 @@
    "redirect": true,
    "to": "ISO 9660"
   },
+  "Secure Encrypted Virtualization": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to sections",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Zen (first generation)"
+  },
   "Secure Socket": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8253,6 +8455,13 @@
    "redirect": true,
    "to": "SELinux"
   },
+  "Serial Peripheral Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Serial Peripheral Interface"
+  },
   "Shmfs": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8278,6 +8487,15 @@
    "redirect": true,
    "to": "Procfs"
   },
+  "Small Computer System Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects to initialisms"
+   ],
+   "redirect": true,
+   "to": "SCSI"
+  },
   "Smp - symmetric multiprocessor": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8285,12 +8503,26 @@
    "redirect": true,
    "to": "Symmetric multiprocessing"
   },
+  "Software Guard Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Software Guard Extensions"
+  },
   "Software RAM drive": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "RAM drive"
+  },
+  "Sonics Silicon Backplane": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Stack randomization": {
    "disambiguation": false,
@@ -8390,6 +8622,20 @@
    "redirect": true,
    "to": "System request"
   },
+  "SysV IPC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "System Power Management Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "System Power Management Interface"
+  },
   "System Use Sharing Protocol": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8406,6 +8652,13 @@
    ],
    "redirect": true,
    "to": "Tap"
+  },
+  "TCP CUBIC": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "TLS encryption": {
    "disambiguation": false,
@@ -8546,6 +8799,22 @@
    "redirect": true,
    "to": "Transport Layer Security"
   },
+  "Trust Domain Extensions": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Trust Domain Extensions"
+  },
+  "Trusted Execution Environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Trusted execution environment"
+  },
   "UBI File System": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8664,6 +8933,13 @@
    "redirect": true,
    "to": "USB"
   },
+  "Userspace I/O": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "VAT build": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8684,6 +8960,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Video4Linux"
+  },
+  "Virtual Function I/O": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Virtual Path Identifier": {
    "disambiguation": false,
@@ -8712,6 +8995,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Asynchronous Transfer Mode"
+  },
+  "Virtual eXtensible Local Area Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Vnode disk": {
    "disambiguation": false,
@@ -8783,6 +9073,15 @@
    "redirect": false,
    "to": null
   },
+  "acct": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "ACCT"
+  },
   "aioring": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8797,9 +9096,23 @@
    "redirect": false,
    "to": null
   },
+  "automounter": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Automounter"
+  },
   "block cache": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "block layer cache": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -8888,9 +9201,23 @@
    "redirect": false,
    "to": null
   },
+  "fbcon": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "funcgraph": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "general purpose input output": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -8912,6 +9239,13 @@
   "in-kernel SMB server": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "iocost": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -9016,6 +9350,13 @@
    "redirect": false,
    "to": "Memory test"
   },
+  "mqueue": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "net namespaces": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -9047,12 +9388,42 @@
    "redirect": true,
    "to": "Non-fungible token"
   },
+  "nohz full": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "one-wire": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": true,
+   "to": "1-Wire"
+  },
   "packet scheduler": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Network scheduler"
+  },
+  "process accounting": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "pulse width modulation": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [
+    "Redirects from modifications"
+   ],
+   "redirect": true,
+   "to": "Pulse-width modulation"
   },
   "qdisc": {
    "disambiguation": false,
@@ -9074,6 +9445,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Network scheduler"
+  },
+  "real-time clock": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Real-time clock"
   },
   "shared-memory multiprocessing": {
    "disambiguation": false,
@@ -9117,6 +9495,20 @@
   "universal TUN/TAP device driver": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "usercopy hardening": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "vhost data path acceleration": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

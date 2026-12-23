@@ -1,4 +1,13 @@
 {
+ "AHMCS lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real adaptive HMCS NUMA-aware lock"
+  }
+ ],
  "Automatic mutual exclusion": [
   {
    "first_why": "Parallel programming paradigm replacing locks with atomic sections; not clearly a lock type.",
@@ -9,6 +18,88 @@
    "verdict": "reject",
    "when": "2026-12-18 03:00 UTC",
    "why": "Programming paradigm replacing locks with atomic sections, not a lock"
+  }
+ ],
+ "BRAVO lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real BRAVO reader-writer lock scheme"
+  }
+ ],
+ "Batch oplock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real SMB/NTFS opportunistic lock type"
+  }
+ ],
+ "Black-white bakery algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real bakery algorithm variant"
+  }
+ ],
+ "Bulk update lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "SQL Server bulk update lock mode"
+  }
+ ],
+ "Burns-Lamport algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real one-bit mutual exclusion algorithm"
+  }
+ ],
+ "Byte-range lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real file region lock type"
+  }
+ ],
+ "C-BO-MCS lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real lock cohorting variant"
+  }
+ ],
+ "Chubby": [
+  {
+   "of": "Chubby lock",
+   "outcome": "left: alias of 'Chubby lock', which is no tiered answer",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Chubby is the lock service; same answer as Chubby lock"
+  }
+ ],
+ "Chubby lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Google's Chubby distributed lock"
   }
  ],
  "Code locking": [
@@ -23,6 +114,18 @@
    "why": "Named Solaris locking scheme: one lock guards a code region, like the big kernel lock"
   }
  ],
+ "Consul lock": [
+  {
+   "first_why": "Product feature rather than a clearly named lock type",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.)",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Named distributed lock built on Consul sessions"
+  }
+ ],
  "Data Locking": [
   {
    "first_why": "Solaris locking strategy concept, not clearly a named lock type.",
@@ -32,6 +135,16 @@
    "run": "precision check 2/4; flagged (stayed in the Inbox): mtx_pool (FreeBSD mtx_pool(9) is an API for a pool of mutexes (a facility/functions), not a named lock kind; it is a binding of mutex.); Data Locking (Generic granularity concept (lock data vs code) from Oracle docs; duplicates the idea of fine-grained locking rather than a named kind of lock.)",
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
+   "why": "Named Solaris locking scheme: locks guard data structures rather than code"
+  },
+  {
+   "first_why": "Solaris locking strategy concept, not clearly a named lock type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
    "why": "Named Solaris locking scheme: locks guard data structures rather than code"
   }
  ],
@@ -47,6 +160,18 @@
    "why": "Lock-managing system component, not a type of lock itself"
   }
  ],
+ "DistributedMutex": [
+  {
+   "first_why": "Folly class; named but implementation-specific",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Folly's named mutex type"
+  }
+ ],
  "Double-ended synchronization": [
   {
    "outcome": "rejected",
@@ -56,6 +181,302 @@
    "why": "Synchronization of double-ended queue ends; control scheme, not a lock type."
   }
  ],
+ "Fenced lock": [
+  {
+   "first_why": "Hazelcast FencedLock, product-specific",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Hazelcast FencedLock, a named distributed lock"
+  }
+ ],
+ "File lease": [
+  {
+   "first_why": "Linux file lease is lock-like but not clearly a lock",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Linux file lease, a lock-based file access scheme"
+  }
+ ],
+ "Filter oplock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real Windows filter oplock type"
+  }
+ ],
+ "Folio lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real Linux page-cache folio lock"
+  }
+ ],
+ "HCLH lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real hierarchical CLH lock"
+  }
+ ],
+ "Inode lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real kernel inode lock (i_rwsem)"
+  }
+ ],
+ "K42 lock": [
+  {
+   "first_why": "K42 MCS variant; naming not clearly established",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Known named MCS variant from IBM K42, cited in literature"
+  }
+ ],
+ "Kernel mutex": [
+  {
+   "first_why": "Windows KMUTEX; may be a mutex alias",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Windows KMUTEX (mutant) kernel mutex object"
+  }
+ ],
+ "Kernel semaphore": [
+  {
+   "first_why": "Generic Windows KSEMAPHORE kernel semaphore; could be semaphore alias or separate; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Windows KSEMAPHORE kernel dispatcher semaphore"
+  }
+ ],
+ "Kessels' algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real software mutual exclusion algorithm"
+  }
+ ],
+ "Lamport's fast mutex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real Lamport fast mutual exclusion algorithm"
+  }
+ ],
+ "Lamport's fast mutual exclusion": [
+  {
+   "of": "Lamport's fast mutex",
+   "outcome": "left: alias of \"Lamport's fast mutex\", which is no tiered answer",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Same algorithm, different name"
+  }
+ ],
+ "Lockref": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Linux lockref is a named lock-plus-refcount primitive in the kernel."
+  }
+ ],
+ "MCS-TP lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real time-published MCS lock"
+  }
+ ],
+ "Metadata lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "MySQL metadata lock is a named database lock type."
+  }
+ ],
+ "MicroLock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Folly's real compact lock"
+  }
+ ],
+ "Mutexee": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real energy-efficient mutex from the literature"
+  }
+ ],
+ "OSSpinLock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Apple's real spinlock primitive"
+  }
+ ],
+ "Open file description lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "OFD locks are a named POSIX/Linux file lock type."
+  }
+ ],
+ "Opportunistic lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Opportunistic lock (oplock) is a named SMB/Windows file lock type."
+  }
+ ],
+ "Page table lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Linux page table lock is a named kernel lock."
+  }
+ ],
+ "RH lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real Radović-Hagersten NUMA lock"
+  }
+ ],
+ "RLock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Python's reentrant lock"
+  }
+ ],
+ "RTNL lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Linux's global routing netlink lock"
+  }
+ ],
+ "RWMutex": [
+  {
+   "of": "read-write lock",
+   "outcome": "left: proposed as an alias of read-write lock (a confirmed line: the owner applies)",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Go's read-write mutex"
+  }
+ ],
+ "Redisson lock": [
+  {
+   "first_why": "Library-specific distributed lock",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.)",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Redisson RLock, a named Redis-based distributed lock"
+  }
+ ],
+ "ReentrantReadWriteLock": [
+  {
+   "first_why": "Java class; could be alias of read-write lock",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Named Java runtime lock class"
+  }
+ ],
+ "Remote Core Locking": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Remote Core Locking is a named research lock algorithm."
+  }
+ ],
+ "SRCU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Sleepable RCU, a real Linux scheme"
+  }
+ ],
+ "ShedLock": [
+  {
+   "first_why": "Scheduler-lock library, not clearly a lock type",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Named distributed lock library for scheduled tasks"
+  }
+ ],
  "Wound-Wait": [
   {
    "outcome": "accepted",
@@ -63,6 +484,78 @@
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
    "why": "Wound-wait is a named deadlock-avoiding ww mutex scheme; ww mutex is in scope."
+  }
+ ],
+ "Yang-Anderson lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real scalable local-spin mutual exclusion algorithm"
+  }
+ ],
+ "ZooKeeper lock": [
+  {
+   "first_why": "A recipe built on ZooKeeper, not a distinct lock",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Named distributed lock recipe in ZooKeeper"
+  }
+ ],
+ "etcd lock": [
+  {
+   "first_why": "Distributed lock via etcd, tool-specific",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "etcd concurrency mutex, a named distributed lock"
+  }
+ ],
+ "hlist_bl lock": [
+  {
+   "first_why": "Linux bit-spinlock hash list; naming unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "A list data structure using a bit spinlock, not a lock name"
+  }
+ ],
+ "lck_mtx": [
+  {
+   "outcome": "left: the precision guard flagged it (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.)",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "XNU lck_mtx is a named kernel mutex type."
+  }
+ ],
+ "lck_rw": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "XNU lck_rw is a named kernel reader-writer lock."
+  }
+ ],
+ "mmap_lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Linux mmap_lock is a named kernel rw semaphore."
   }
  ],
  "mtx_pool": [
@@ -75,6 +568,128 @@
    "verdict": "accept",
    "when": "2026-12-18 03:00 UTC",
    "why": "FreeBSD pool mutexes, a lock type listed in locking(9)"
+  },
+  {
+   "first_why": "FreeBSD mutex pool is real, but the name is a code identifier",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "FreeBSD pool mutex, documented in locking(9)"
+  }
+ ],
+ "os_unfair_lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "os_unfair_lock is Apple's named mutual-exclusion lock."
+  }
+ ],
+ "per-VMA lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Per-VMA lock is a named Linux kernel lock."
+  }
+ ],
+ "reader-writer spinlock": [
+  {
+   "first_why": "Generic description of reader-writer spinlock; may duplicate read-write lock or spinlock.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Real kernel lock type, e.g. Linux rwlock_t, Windows EX_SPIN_LOCK"
+  }
+ ],
+ "rename_lock": [
+  {
+   "outcome": "left: the precision guard flagged it (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "rename_lock is a named Linux VFS seqlock."
+  }
+ ],
+ "runqueue lock": [
+  {
+   "outcome": "left: the precision guard flagged it (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.)",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Runqueue lock is a named Linux scheduler lock."
+  }
+ ],
+ "schema stability lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Sch-S is a named SQL Server lock mode."
+  }
+ ],
+ "std::timed_mutex": [
+  {
+   "of": "timed mutex",
+   "outcome": "left: alias of 'timed mutex', which is no tiered answer",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "std::timed_mutex is the C++ implementation of a timed mutex."
+  }
+ ],
+ "tasklist_lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "tasklist_lock is a named Linux kernel global lock."
+  }
+ ],
+ "timed mutex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Timed mutex is a named mutex variant in C++ and others."
+  }
+ ],
+ "tournament lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Tournament lock is a named software mutual exclusion scheme (Peterson tournament)."
+  }
+ ],
+ "turnstile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Turnstile is a named blocking lock in Solaris/BSD kernels."
+  }
+ ],
+ "zone lock": [
+  {
+   "outcome": "left: the precision guard flagged it (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.)",
+   "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:38 UTC",
+   "why": "Linux zone lock is a named kernel memory-zone lock."
   }
  ]
 }

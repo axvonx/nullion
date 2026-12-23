@@ -1210,6 +1210,13 @@
    "redirect": true,
    "to": "DECnet"
   },
+  "SDP": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "SDP"
+  },
   "Sequenced Packet Protocol": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1232,6 +1239,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Unix domain socket"
+  },
+  "Sockets Direct Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "Sockets Direct Protocol"
   },
   "System network architecture": {
    "disambiguation": false,

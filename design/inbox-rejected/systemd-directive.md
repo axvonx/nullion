@@ -19,3 +19,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - RootDirectoryFileDescriptor (suggested: heisenbug) — Likely transient D-Bus-only property (passes fd), not a unit-file key.
+
+## 2026-12-23
+
+- NetClass (suggested: heisenbug) — Removed cgroup-v1 key, no longer documented, not an alias of a current key

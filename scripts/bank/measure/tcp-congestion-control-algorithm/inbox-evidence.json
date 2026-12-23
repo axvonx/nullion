@@ -207,14 +207,6 @@
    "when": "2026-12-21"
   }
  ],
- "Freeze-TCP": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Freeze TCP",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "GEMINI": [
   {
    "source": "model memory",
@@ -435,20 +427,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Q-learning TCP",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Quick-Start": [
-  {
-   "source": "local:refs/rfc-index.xml",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called RFC 4782",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

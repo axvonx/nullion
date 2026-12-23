@@ -194,3 +194,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/linux-perf-event.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:37 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 9/10; flagged (stayed in the Inbox): FW_SET_TIMER (Not a perf event I know of; no source. Unsure it exists.))
+
+- Accepted into their suggested tiers as (auto), no source names them (62): BUS_ACCESS, CYCLE_ACTIVITY.STALLS_L3_MISS, DTLB_LOAD_MISSES.WALK_COMPLETED, EXC_TAKEN, FW_ILLEGAL_INSN, FW_IPI_SENT, FW_MISALIGNED_LOAD, IDQ_UOPS_NOT_DELIVERED.CORE, L1D_PEND_MISS.PENDING, L2D_CACHE, LD_BLOCKS.STORE_FORWARD, LL_CACHE_MISS_RD, MACHINE_CLEARS.COUNT, MACHINE_CLEARS.MEMORY_ORDERING, MEM_ACCESS, OFFCORE_REQUESTS.ALL_DATA_RD, PM_BR_MPRED_CMPL, PM_CMPLU_STALL, PM_INST_CMPL, PM_LD_MISS_L1, PM_RUN_CYC, STALL_BACKEND, STALL_FRONTEND, sw_incr, ex_div_busy, ex_div_count, ex_ret_brn_tkn, ex_ret_near_ret, ex_ret_ops, ext4:ext4_da_write_begin, ext4:ext4_sync_file_enter, ic_tag_hit_miss.instruction_cache_miss, kvm:kvm_cpuid, kvm:kvm_entry, kvm:kvm_exit, kvm:kvm_hypercall, kvm:kvm_inj_virq, kvm:kvm_mmio, kvm:kvm_msr, kvm:kvm_page_fault, kvm:kvm_pio, ls_dispatch.ld_dispatch, ls_not_halted_cyc, net:net_dev_xmit, nvme:nvme_complete_rq, nvme:nvme_setup_cmd, oom:mark_victim, raw_syscalls:sys_exit, skb:kfree_skb, syscalls:sys_enter_connect, syscalls:sys_enter_execve, syscalls:sys_enter_futex, syscalls:sys_enter_mmap, syscalls:sys_enter_write, syscalls:sys_exit_openat, timer:hrtimer_expire_entry, tma_backend_bound, tma_bad_speculation, tma_core_bound, tma_frontend_bound, tma_memory_bound, tma_retiring.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-perf-event.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

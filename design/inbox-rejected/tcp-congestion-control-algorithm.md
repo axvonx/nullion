@@ -36,3 +36,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - TFRC (suggested: leak) — Rate-based control for UDP/DCCP; does not adjust TCP's congestion window.
 - Limited Transmit | RFC3042 (suggested: race) — Loss-recovery send trigger; explicitly leaves cwnd unchanged.
+
+## 2026-12-23
+
+- Freeze-TCP (suggested: race) — Receiver zero-window flow-control trick; scope excludes the receive window.
+- Quick-Start (suggested: race) — Router-approved initial-rate signalling mechanism, like ECN, not a window algorithm.

@@ -23,6 +23,7 @@ id: unix-shell · domain: os-systems · status: approved
 - hotwire | Hotwire shell (auto)
 - rc | Plan 9 rc | Plan 9 shell | rc shell (auto)
 - Eshell | Emacs shell eshell (auto)
+- Cicada (auto)
 
 ## Race condition
 - mksh | MirBSD Korn shell | MirOS Korn shell | MirBSD ksh | MirOS ksh (auto)
@@ -40,6 +41,10 @@ id: unix-shell · domain: os-systems · status: approved
 - Mash | Another Mash Shell (auto)
 - Inferno shell (auto)
 - rash (auto)
+- ksh2020 (auto)
+- lash (auto)
+- xs (auto)
+- Qshell (auto)
 
 ## Heisenbug
 - ksh93 | ast-ksh | Korn shell 93 | ksh93u+m (auto)
@@ -88,7 +93,13 @@ id: unix-shell · domain: os-systems · status: approved
 - Shell++ | https://github.com/alexst07/shell-plus-plus (auto)
 - shed | https://github.com/km-clay/shed (auto)
 - Neugram | https://github.com/neugram/ng/blob/master/docs/shell.md (auto)
-- dtksh (auto)
+- dtksh | Desktop Korn shell (auto)
+- Inferno sh (auto)
+- SHCL (auto)
+- Zoidberg (auto)
+- ksh86 (auto)
+- tksh (auto)
+- wksh (auto)
 
 ## Bit Flip
 - Thompson shell | v6shell | https://github.com/JNeitzel/v6shell
@@ -101,19 +112,7 @@ id: unix-shell · domain: os-systems · status: approved
 - dgsh (Directed Graph Shell) | https://www.spinellis.gr/sw/dgsh/ (suggested: heisenbug)
 - Adventure Shell (suggested: heisenbug)
 - Akanga (suggested: heisenbug)
-- Inferno sh (suggested: heisenbug)
-- MKS Korn Shell (suggested: race)
-- SHCL (suggested: heisenbug)
-- Zoidberg (suggested: heisenbug)
-- Cicada (suggested: leak)
-- git-shell (suggested: leak)
-- ksh2020 (suggested: race)
-- ksh86 (suggested: heisenbug)
-- lash (suggested: race)
-- rssh (suggested: leak)
-- scponly (suggested: heisenbug)
-- smrsh (suggested: heisenbug)
-- sudosh (suggested: heisenbug)
-- tksh (suggested: heisenbug)
-- wksh (suggested: heisenbug)
-- xs (suggested: race)
+- Android shell (mksh) | Android's shell and utilities (suggested: leak)
+- KornShell 93 (ksh93) | github .com /ksh93 /ksh (suggested: leak)
+- KornShell (ksh) | kornshell .com (suggested: npe)
+- KornShell 88 (ksh88) | ksh88 man page (suggested: leak)

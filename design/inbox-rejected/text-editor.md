@@ -34,3 +34,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Hypertext Editing System (suggested: heisenbug) — Hypertext and document system, not a plain-text editor.
 - Skywriter | Mozilla Skywriter (suggested: heisenbug) — Web editor framework and component (Bespin), not a standalone editor.
 - TeXnicCenter (suggested: race) — TeXnicCenter is described as an IDE for LaTeX; out of scope.
+
+## 2026-12-23
+
+- EDGAR (suggested: heisenbug) — EDGAR is the SEC filing system, not an editor.

@@ -17,3 +17,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - SizeProbabilistic (suggested: heisenbug) — libCacheSim admission filter (size-based probabilistic admit), not a named eviction policy
+
+## 2026-12-23
+
+- Ada-KV (suggested: race) — Ada-KV allocates KV budget across heads; it is not an eviction rule itself
+- Page Fault Frequency (suggested: race) — Page Fault Frequency sets frame allocation, not which page is evicted
+- PyramidKV (suggested: heisenbug) — PyramidKV mainly allocates KV budget per layer; it is compression, not replacement

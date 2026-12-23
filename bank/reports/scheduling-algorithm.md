@@ -157,6 +157,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/scheduling-algorithm.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-23 04:41 UTC (Sonnet; its 22 unsure to Opus, which answered 21; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (94): ARINC 653 scheduler, BMQ, BORE, Blind Equal Throughput, CacULE, Cello, Clutch scheduler, Continuous batching, Deferrable server, EASY backfilling, EDF-VD, FIOPS, FIOS, Factoring, FastServe, Firmament, FlashFQ, Gandiva, Gavel, Guided self-scheduling, Hadoop Fair Scheduler, Hyper-V classic scheduler, LLREF, Maple, Max-weight scheduling, Null scheduler, Omega, PARDA, PD2, PDS, Parallel iterative matching, Pollux, Project C, ROW, RTDS, RUN, SCAN-EDF, SEDF, SIO, SP-PIFO, Sarathi-Serve, Shortest positioning time first, Solaris fair share scheduler, Solaris fixed-priority class, Solaris time-sharing class, Staircase Deadline scheduler, Staircase scheduler, TT scheduler, Themis, Tiresias, Total bandwidth server, Trapezoid self-scheduling, Virtual Token Counter, Xen null scheduler, YFQ, Zen I/O scheduler, Clustered EDF, Conservative backfilling, Core-stateless fair queueing, dmClock, Frame-based fair queueing, Group Ratio Round Robin, Help-first scheduling, iSLIP, Interactive class, mClock, pFabric, Parallel depth-first scheduling, Partitioned EDF, Relaxed co-scheduling, scx_nest, Sporadic server, Start-time fair queueing, Work-first, BF, CC-EDF, DP-WRAP, EDCL, EDF-US, EDHS, EDZL, EKG, EPDF, ER-PD2, FP, G-FL, LRE-TL, LSTR, MLLF, NVNLF, P-EDF, Partitioned Rate Monotonic, PriD, U-EDF.
+- Folded into an existing answer as an alias (3): EDF2 -> Earliest deadline first, EDF_mono -> Earliest deadline first, Static_EDF -> Earliest deadline first.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/scheduling-algorithm.md: 0.
+- Left for you in the Inbox: 13 (12 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.

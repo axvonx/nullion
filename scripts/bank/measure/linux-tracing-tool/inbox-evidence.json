@@ -43,6 +43,12 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Embedded Trace Macrocell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "CoreSight Embedded Cross Trigger": [
@@ -91,14 +97,6 @@
    "when": "2026-12-06"
   }
  ],
- "ETM": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Embedded Trace Macrocell",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "ETMv4": [
   {
    "source": "model memory",
@@ -145,19 +143,19 @@
    "when": "2026-12-22"
   }
  ],
+ "HUATUO": [
+  {
+   "source": "https://ebpf.io/applications/",
+   "text": "HUATUO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Hardware Trace Macro": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "HiSilicon PCIe Tune and Trace": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called PTT, hisi_ptt",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "HiSilicon PCIe Tune and Trace (PTT)": [
@@ -205,6 +203,14 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kindling": [
+  {
+   "source": "https://ebpf.io/applications/",
+   "text": "Kindling",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LLVM XRay": [
@@ -317,17 +323,11 @@
    "when": "2026-12-21"
   }
  ],
- "Pixie": [
+ "Podtrace": [
   {
-   "source": "url:https://ebpf.io/applications/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Pixie Labs, px",
-   "via": "gap-finds.py source-gap",
+   "source": "https://ebpf.io/applications/",
+   "text": "Podtrace",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -361,17 +361,11 @@
    "when": "2026-12-06"
   }
  ],
- "RenderDoc": [
+ "Retis": [
   {
-   "source": "wiki:RenderDoc",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called renderdoc",
-   "via": "gap-finds.py source-gap",
+   "source": "https://ebpf.io/applications/",
+   "text": "Retis",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -444,20 +438,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TAU Performance System, Tuning and Analysis Utilities",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Tetragon": [
-  {
-   "source": "url:https://ebpf.io/applications/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Cilium Tetragon",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -730,9 +710,7 @@
    "text": "perf ftrace",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "perf script": [
+  },
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
@@ -783,6 +761,22 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "schedkit": [
+  {
+   "source": "https://ebpf.io/applications/",
+   "text": "schedkit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "shirudo": [
+  {
+   "source": "https://ebpf.io/applications/",
+   "text": "shirudo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "simple-pt": [
@@ -887,6 +881,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "wachy": [
+  {
+   "source": "https://ebpf.io/applications/",
+   "text": "wachy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

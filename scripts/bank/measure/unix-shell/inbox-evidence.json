@@ -15,6 +15,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Android shell (mksh)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/KornShell",
+   "text": "Android's shell and utilities",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Cicada": [
   {
    "source": "model memory",
@@ -127,17 +135,27 @@
    "when": "2026-12-07"
   }
  ],
- "MKS Korn Shell": [
+ "KornShell (ksh)": [
   {
-   "source": "url:https://en.wikipedia.org/wiki/KornShell",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
+   "source": "https://en.wikipedia.org/wiki/KornShell",
+   "text": "kornshell .com",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  },
+  }
+ ],
+ "KornShell 88 (ksh88)": [
   {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called MKS ksh",
-   "via": "gap-finds.py source-gap",
+   "source": "https://en.wikipedia.org/wiki/KornShell",
+   "text": "ksh88 man page",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "KornShell 93 (ksh93)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/KornShell",
+   "text": "github .com /ksh93 /ksh",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -229,6 +247,14 @@
    "text": "http://www.cs.jhu.edu/~seaborn/plash/html/",
    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Qshell": [
+  {
+   "source": "https://en.wikipedia.org/wiki/KornShell",
+   "text": "Qshell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SHCL": [
@@ -351,14 +377,6 @@
    "when": "2026-12-06"
   }
  ],
- "git-shell": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called git shell",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "ibsh": [
   {
    "source": "unknown",
@@ -390,6 +408,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called ksh 2020",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/KornShell",
+   "text": "ksh2020",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -433,28 +457,6 @@
    "when": "2026-12-21"
   }
  ],
- "rssh": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Restricted_shell",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called restricted secure shell",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "scponly": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "sh": [
   {
    "source": "model memory",
@@ -469,28 +471,6 @@
    "text": "https://github.com/km-clay/shed",
    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "smrsh": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Restricted_shell",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called sendmail restricted shell",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "sudosh": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called sudosh2",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "tksh": [

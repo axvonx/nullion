@@ -232,3 +232,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/web-framework.md: 1.
 - Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:32 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.))
+
+- Accepted into their suggested tiers as (auto), no source names them (39): Neos Flow, Beego, Buffalo, Camping, Caveman2, Chi, CppCMS, Cuba, Elysia, FastEndpoints, Fresh, Fusebox, Giraffe, Grape, Hanami, Iris, Jester, Lapis, Lumen, Luminus, Nancy, Nitrogen, Oak, Ocsigen, Qwik, Qwik City, RedwoodJS, Revel, Roda, Scotty, ServiceStack, Slim, SolidJS, SolidStart, Suave, WebWork, Agoo, Rack::App, Rage.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/web-framework.md: 3.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -57,32 +57,10 @@
    "when": "2026-12-22"
   }
  ],
- "BayCom": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called baycom_ser_fdx, bcsf0",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "CIPE": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Crypto IP Encapsulation, cipcb",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "CSLIP": [
-  {
-   "source": "github:torvalds/linux include/uapi/linux/if_arp.h",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Compressed SLIP",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -337,26 +315,6 @@
    "when": "2026-12-22"
   }
  ],
- "PRP": [
-  {
-   "source": "github:iproute2/iproute2 man/man8/ip-link.8.in",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "github:systemd/systemd man/systemd.netdev.xml",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PRP, Parallel Redundancy Protocol",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "WDS": [
   {
    "source": "github:torvalds/linux include/uapi/linux/nl80211.h",
@@ -389,6 +347,40 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called BPQ ethernet, bpq, bpq0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "hsr": [
+  {
+   "source": "github:iproute2/iproute2 man/man8/ip-link.8.in",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "github:systemd/systemd man/systemd.netdev.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PRP, Parallel Redundancy Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "slip": [
+  {
+   "source": "github:torvalds/linux include/uapi/linux/if_arp.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Compressed SLIP",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

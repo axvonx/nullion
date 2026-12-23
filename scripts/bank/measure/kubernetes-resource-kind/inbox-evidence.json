@@ -27,6 +27,20 @@
    "when": "2026-12-22"
   }
  ],
+ "CronJob": [
+  {
+   "source": "url:https://raw.githubusercontent.com/kubernetes/kubernetes/v1.7.0/api/openapi-spec/swagger.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called scheduled job",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "EvictionRequest": [
   {
    "source": "https://kubernetes.io/docs/reference/kubernetes-api/group-versions/",
@@ -55,20 +69,6 @@
    "when": "2026-12-22"
   }
  ],
- "ExternalMetricValue": [
-  {
-   "source": "github:kubernetes/metrics pkg/apis/external_metrics/v1beta1/types.go",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called ExternalMetricValueList, external metric value",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "InitializerConfiguration": [
   {
    "source": "url:https://raw.githubusercontent.com/kubernetes/kubernetes/v1.7.0/api/openapi-spec/swagger.json",
@@ -91,26 +91,6 @@
    "when": "2026-12-06"
   }
  ],
- "MetricValue": [
-  {
-   "source": "github:kubernetes/metrics pkg/apis/custom_metrics/v1beta2/types.go",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "github:kubernetes/metrics pkg/apis/external_metrics/v1beta1/types.go",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called MetricValueList, metric value",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "NodeMetrics": [
   {
    "source": "github:kubernetes/metrics pkg/apis/metrics/v1beta1/types.go",
@@ -125,54 +105,6 @@
    "when": "2026-12-22"
   }
  ],
- "PetSet": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called pet set",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "PodAttachOptions": [
-  {
-   "source": "github:kubernetes/api core/v1/register.go",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "local:refs/kubernetes-swagger.json",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called pod attach options",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "PodExecOptions": [
-  {
-   "source": "github:kubernetes/api core/v1/register.go",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "local:refs/kubernetes-swagger.json",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called pod exec options",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "PodMetrics": [
   {
    "source": "github:kubernetes/metrics pkg/apis/metrics/v1beta1/types.go",
@@ -183,26 +115,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called pod metrics, pods.metrics.k8s.io",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "PodPortForwardOptions": [
-  {
-   "source": "github:kubernetes/api core/v1/register.go",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "local:refs/kubernetes-swagger.json",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called pod port forward options",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -341,34 +253,6 @@
    "when": "2026-12-22"
   }
  ],
- "Scale": [
-  {
-   "source": "local:refs/kubernetes-swagger.json",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "ScheduledJob": [
-  {
-   "source": "url:https://raw.githubusercontent.com/kubernetes/kubernetes/v1.7.0/api/openapi-spec/swagger.json",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called scheduled job",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "SelfSubjectAccessReview": [
   {
    "source": "https://v1-35.docs.kubernetes.io/docs/api/",
@@ -393,6 +277,14 @@
    "when": "2026-12-06"
   }
  ],
+ "StatefulSet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pet set",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
  "SubjectAccessReview": [
   {
    "source": "https://v1-35.docs.kubernetes.io/docs/api/",
@@ -411,26 +303,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called TPR, third party resource",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "TokenRequest": [
-  {
-   "source": "github:kubernetes/api authentication/v1/types.go",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "local:refs/kubernetes-swagger.json",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called token request",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

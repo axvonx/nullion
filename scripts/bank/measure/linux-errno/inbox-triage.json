@@ -1,0 +1,23 @@
+{
+ "EIOCBRETRY": [
+  {
+   "first_why": "EIOCBRETRY (530) was in linux/errno.h in older kernels; removed with AIO retry, so not current.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real kernel-internal errno macro (530) in linux/errno.h, since removed; still a member"
+  }
+ ],
+ "EREMDEV": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "No EREMDEV in Linux or glibc errno headers; EREMOTE and EREMOTEIO exist instead."
+  }
+ ]
+}

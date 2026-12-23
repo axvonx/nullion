@@ -224,3 +224,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/elf-section.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:34 UTC (Sonnet; its 25 unsure to Opus, which answered 22; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (67): .gnu.version_d, .AMDGPU.config, .BTF.ext, .IA_64.unwind, .MIPS.abiflags, .MIPS.options, .PPC.EMB.apuinfo, .SUNW_signature, .ccmram, .data.rel.ro.local, .debug_gdb_scripts, .dram0.data, .eeprom, .flash.rodata, .fuse, .gnu.build.attributes, .gnu.lto_.opts, .gnu.prelink_undo, .gnu_debugdata, .go.buildinfo, .gopclntab, .gosymtab, .hipFatBinSegment, .hip_fatbin, .iram0.text, .isr_vector, .itablink, .maps, .noinit, .noptrbss, .noptrdata, .note.android.ident, .note.dlopen, .note.gnu.gold-version, .note.go.buildid, .note.netbsd.ident, .note.openbsd.ident, .nv.constant0, .nv.global, .nv.info, .nv.shared, .nvFatBinSegment, .nv_fatbin, .opd, .progmem.data, .sframe, .struct_ops, .text.hot, .toc, .typelink, .vectors, __libc_atexit, __libc_freeres_ptrs, __llvm_covmap, __llvm_prf_cnts, __llvm_prf_data, __llvm_prf_names, __patchable_function_entries, __sancov_guards, asan_globals, cgroup_skb/ingress, kprobe, license, sk_msg, tracepoint, xdp, xray_instr_map.
+- Folded into an existing answer as an alias (1): .gnu.linkonce.t -> .gnu.linkonce.this_module.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/elf-section.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

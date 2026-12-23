@@ -547,14 +547,6 @@
    "when": "2026-12-07"
   }
  ],
- "hlist_bl lock": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called bit-locked list",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "lck_mtx": [
   {
    "source": "model memory",

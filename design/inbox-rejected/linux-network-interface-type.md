@@ -12,3 +12,7 @@ Lines inbox-triage.py judged not answers (Sonnet, then Opus on what Sonnet was u
 - bond_slave (suggested: leak) — Slave-role options for bond ports; cannot create a device of this type.
 - bridge_slave (suggested: leak) — Bridge port-role options, not a device type you can create.
 - mctpserial (suggested: heisenbug) — Driver (mctp-serial line discipline) and instance prefix; the link type is mctp.
+
+## 2026-12-23
+
+- BayCom (suggested: heisenbug) — Hardware modem driver, not an interface type.

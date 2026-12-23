@@ -60,7 +60,7 @@ id: window-manager · domain: os-systems · status: approved
 - MangoWM (auto)
 - PWM (auto)
 - SwayFX (auto)
-- WMFS (auto)
+- WMFS | Window Manager From Scratch (auto)
 - aewm (auto)
 - Berry (auto)
 - eggwm | eggwm-qt5 (auto)
@@ -75,6 +75,9 @@ id: window-manager · domain: os-systems · status: approved
 - GNOME Kiosk (auto)
 - steamcompmgr | steamcompmgr [ citation needed ] (auto)
 - Treeland (auto)
+- catwm (auto)
+- deepin-wm | Deepin Window Manager (auto)
+- Hildon Desktop (auto)
 
 ## Heisenbug
 - CTWM | Claude's Tab Window Manager (auto)
@@ -159,6 +162,10 @@ id: window-manager · domain: os-systems · status: approved
 - PlayWM | PlayWM [ citation needed ] (auto)
 - Way Cooler (auto)
 - olvwm | OpenLook Virtual Window Manager (auto)
+- Mahogany (auto)
+- dminiwm (auto)
+- howm (auto)
+- ukwm (auto)
 
 ## Bit Flip
 - Scwm | Scheme Configurable Window Manager
@@ -173,14 +180,6 @@ id: window-manager · domain: os-systems · status: approved
 - https://github.com/mangowm/mango (suggested: heisenbug)
 - UDE | https://udeproject.sourceforge.net/ (suggested: heisenbug)
 - HashTWM (suggested: heisenbug)
-- Mahogany (suggested: heisenbug)
 - Vivarium (suggested: heisenbug)
-- catwm (suggested: race)
 - Deepin KWin (suggested: leak)
-- deepin-wm (suggested: race)
-- dminiwm (suggested: heisenbug)
-- Hildon Desktop (suggested: race)
-- howm (suggested: heisenbug)
 - Lipstick (suggested: heisenbug)
-- Penrose (suggested: race)
-- ukwm (suggested: heisenbug)

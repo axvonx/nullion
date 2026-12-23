@@ -1,4 +1,34 @@
 {
+ "6to4relay": [
+  {
+   "first_why": "6to4relay is an illumos admin command, not clearly a daemon.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Admin command that configures 6to4 relay; not a daemon."
+  }
+ ],
+ "CRI-O": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "crio is the CRI-O container runtime daemon on Linux"
+  }
+ ],
+ "Consul": [
+  {
+   "outcome": "left: the precision guard flagged it (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "consul agent is a long-running daemon on Unix-like systems"
+  }
+ ],
  "DeviceKit": [
   {
    "first_why": "Linux project (predecessor of udisks/upower) with daemons; unclear if the project name counts as a daemon.",
@@ -19,6 +49,274 @@
    "verdict": "accept",
    "when": "2026-12-22 06:06 UTC",
    "why": "Freedesktop HAL replacement; project name for its device daemons (devkit-daemon), commonly said so"
+  },
+  {
+   "first_why": "Linux project (predecessor of udisks/upower) with daemons; unclear if the project name counts as a daemon.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Freedesktop HAL replacement; project name for its device daemons (devkit-daemon), commonly said so"
+  }
+ ],
+ "Envoy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Envoy proxy runs as a long-running daemon"
+  }
+ ],
+ "Fluentd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Fluentd is a log collection daemon"
+  }
+ ],
+ "Manlink": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Manlink is a man-page tool/script, not a daemon."
+  }
+ ],
+ "Traefik": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Traefik is a reverse proxy daemon"
+  }
+ ],
+ "Uutry": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Uutry is a UUCP test command, not a daemon."
+  }
+ ],
+ "apmd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "apmd is the power management daemon on OpenBSD."
+  }
+ ],
+ "automount": [
+  {
+   "first_why": "automount is a command that drives automountd; not itself the daemon.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Linux autofs daemon binary is automount(8), a long-running daemon."
+  }
+ ],
+ "bgplgd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "bgplgd is the OpenBSD BGP looking glass daemon."
+  }
+ ],
+ "bpflogd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "bpflogd is the OpenBSD BPF logging daemon."
+  }
+ ],
+ "check-hostname": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "check-hostname is a one-shot script."
+  }
+ ],
+ "check-permissions": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "check-permissions is a one-shot script."
+  }
+ ],
+ "clear_locks": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "clear_locks is a one-shot admin command."
+  }
+ ],
+ "connstat": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "connstat is a client reporting command."
+  }
+ ],
+ "conv_lpd": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "conv_lpd is a one-shot conversion command."
+  }
+ ],
+ "datadm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "datadm is a DAT admin command, not a daemon."
+  }
+ ],
+ "dbupdate": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "dbupdate is a one-shot update tool."
+  }
+ ],
+ "devfsadmd": [
+  {
+   "first_why": "Solaris devfsadm daemon is devfsadmd; name exists but less certain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Solaris/illumos devfsadmd is the devfsadm daemon, documented in devfsadm(8)."
+  }
+ ],
+ "dhcpagent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "dhcpagent is the illumos DHCP client daemon."
+  }
+ ],
+ "dhcpleased": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "OpenBSD dhcpleased is a DHCP client daemon"
+  }
+ ],
+ "dhcrelay": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "dhcrelay is a DHCP relay daemon."
+  }
+ ],
+ "dhcrelay6": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "dhcrelay6 is a DHCPv6 relay daemon."
+  }
+ ],
+ "diskscan": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "diskscan is a one-shot disk scanning command."
+  }
+ ],
+ "dlmgmtd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "illumos datalink management daemon, listed in man8"
+  }
+ ],
+ "dminfo": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "dminfo is a one-shot query command."
+  }
+ ],
+ "dvmrpd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "dvmrpd is the OpenBSD DVMRP routing daemon."
+  }
+ ],
+ "eigrpctl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "eigrpctl is a control client, not the daemon."
+  }
+ ],
+ "embedded_su": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "embedded_su is a one-shot helper command."
+  }
+ ],
+ "fail2ban-server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "fail2ban-server is the fail2ban daemon"
   }
  ],
  "fetchmail": [
@@ -30,6 +328,60 @@
    "why": "fetchmail is a real mail-retrieval daemon, run in daemon mode on Unix."
   }
  ],
+ "fiocompress": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "fiocompress is a one-shot command."
+  }
+ ],
+ "firewalld": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "firewalld is a Linux firewall daemon"
+  }
+ ],
+ "flanneld": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "flanneld is the flannel network daemon"
+  }
+ ],
+ "fmd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "illumos fault manager daemon, listed in man8"
+  }
+ ],
+ "getdgrp": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "getdgrp is a one-shot query command."
+  }
+ ],
+ "gpioadm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "gpioadm is an admin command, not a daemon."
+  }
+ ],
  "hald": [
   {
    "outcome": "accepted",
@@ -39,6 +391,580 @@
    "why": "hald is the HAL hardware abstraction layer daemon on Linux and BSD."
   }
  ],
+ "healthd": [
+  {
+   "first_why": "healthd exists in several systems; unclear which",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Real hardware health-monitoring daemon (FreeBSD ports healthd, Android healthd)."
+  }
+ ],
+ "hostctl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "hostctl is a control client."
+  }
+ ],
+ "hotplugd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "hotplugd is the OpenBSD device hotplug daemon."
+  }
+ ],
+ "i2cadm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "i2cadm is an admin command, not a daemon."
+  }
+ ],
+ "iSNS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "isns is the iSNS server daemon (isnsd)."
+  }
+ ],
+ "identd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "identd is the ident protocol daemon."
+  }
+ ],
+ "idmap": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "idmap is an admin command; the daemon is idmapd."
+  }
+ ],
+ "idmapd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "idmapd is the identity mapping daemon."
+  }
+ ],
+ "idsconfig": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "idsconfig is a one-shot setup command."
+  }
+ ],
+ "ifparse": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "ifparse is a one-shot parsing command."
+  }
+ ],
+ "ifstated": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "ifstated is the OpenBSD interface state daemon."
+  }
+ ],
+ "in.chargend": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "in.chargend is the illumos chargen inetd service daemon."
+  }
+ ],
+ "in.comsat": [
+  {
+   "of": "comsat",
+   "outcome": "aliased to comsat",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "in.comsat is the illumos name of comsat."
+  }
+ ],
+ "in.daytimed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "in.daytimed is the illumos daytime service daemon."
+  }
+ ],
+ "in.discardd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "in.discardd is the illumos discard service daemon."
+  }
+ ],
+ "in.echod": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "in.echod is the illumos echo service daemon."
+  }
+ ],
+ "in.iked": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "in.iked is the illumos IKE daemon."
+  }
+ ],
+ "in.lpd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "in.lpd is a real illumos LPD print daemon."
+  }
+ ],
+ "in.mpathd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Solaris/illumos IPMP daemon, listed in man8"
+  }
+ ],
+ "in.ndpd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "illumos IPv6 neighbor discovery daemon, listed in man8"
+  }
+ ],
+ "in.rarpd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "in.rarpd is the RARP daemon."
+  }
+ ],
+ "in.rdisc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "in.rdisc is the ICMP router discovery daemon."
+  }
+ ],
+ "in.rexecd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "in.rexecd is the remote execution daemon."
+  }
+ ],
+ "in.ripngd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "in.ripngd is the RIPng routing daemon."
+  }
+ ],
+ "in.rlogind": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "in.rlogind is the remote login daemon."
+  }
+ ],
+ "in.routed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "in.routed is the RIP routing daemon."
+  }
+ ],
+ "in.rshd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "in.rshd is the remote shell daemon."
+  }
+ ],
+ "in.rwhod": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "in.rwhod is the system status (rwho) daemon."
+  }
+ ],
+ "in.timed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "in.timed is the time server daemon."
+  }
+ ],
+ "influxd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "influxd is the InfluxDB server daemon"
+  }
+ ],
+ "intrd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "intrd is the interrupt balancing daemon."
+  }
+ ],
+ "ipdadm": [
+  {
+   "first_why": "ipdadm is an admin command for IP Data Path; not clearly a daemon.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Admin command for illumos IP data path; not a daemon."
+  }
+ ],
+ "ipfs": [
+  {
+   "first_why": "illumos ipfs is an IP filter state save tool, not a daemon.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "illumos ipfs saves and restores IP Filter state; one-shot command."
+  }
+ ],
+ "ipmgmtd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "illumos IP management daemon"
+  }
+ ],
+ "ipmon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "ipmon is the IP Filter logging daemon."
+  }
+ ],
+ "kcfd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Solaris kernel cryptographic framework daemon"
+  }
+ ],
+ "kclient": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "kclient is a Kerberos client configuration script, not a daemon."
+  }
+ ],
+ "kdcmgr": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "kdcmgr is a KDC configuration utility, not a daemon."
+  }
+ ],
+ "kextd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "macOS kernel extension daemon"
+  }
+ ],
+ "keyserv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "keyserv is the secure RPC key server daemon."
+  }
+ ],
+ "ktest": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "ktest is a kernel test runner command, not a daemon."
+  }
+ ],
+ "ktkt_warnd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "ktkt_warnd is the Kerberos ticket expiration warning daemon."
+  }
+ ],
+ "kube-proxy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "kube-proxy is a Kubernetes node network daemon"
+  }
+ ],
+ "kubelet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "kubelet is the Kubernetes node agent daemon"
+  }
+ ],
+ "ldap_cachemgr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "ldap_cachemgr is the LDAP client cache manager daemon."
+  }
+ ],
+ "ldapd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "OpenBSD LDAP daemon in usr.sbin"
+  }
+ ],
+ "ldomctl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "ldomctl is a control utility, not a daemon."
+  }
+ ],
+ "ldomd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "ldomd is the OpenBSD logical domain daemon."
+  }
+ ],
+ "listen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "listen is the network listener service daemon (SAF)."
+  }
+ ],
+ "lmkd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Android low memory killer daemon"
+  }
+ ],
+ "locator": [
+  {
+   "first_why": "locator is a name service locator, uncertain whether daemon.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "illumos locator is a command, not a daemon."
+  }
+ ],
+ "mopd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "mopd is the MOP boot server daemon."
+  }
+ ],
+ "mrouted": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "mrouted is the multicast routing daemon."
+  }
+ ],
+ "ndmpd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "ndmpd is the NDMP backup daemon."
+  }
+ ],
+ "netd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Android network daemon"
+  }
+ ],
+ "netstrategy": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "netstrategy is a boot-time utility, not a daemon."
+  }
+ ],
+ "nfs4cbd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "nfs4cbd is the NFSv4 callback daemon."
+  }
+ ],
+ "nfslogd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "nfslogd is the NFS logging daemon."
+  }
+ ],
+ "nfsmapid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "nfsmapid is the NFSv4 ID mapping daemon."
+  }
+ ],
+ "npfd": [
+  {
+   "first_why": "npfd unclear; NetBSD npf has no standard npfd daemon",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "NetBSD npfd(8) is the NPF packet-filter logging daemon."
+  }
+ ],
+ "npppd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "OpenBSD PPP daemon in usr.sbin"
+  }
+ ],
+ "nwamd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "illumos network auto-magic daemon, listed in man8"
+  }
+ ],
  "pagedaemon": [
   {
    "outcome": "accepted",
@@ -46,6 +972,642 @@
    "verdict": "accept",
    "when": "2026-12-22 06:06 UTC",
    "why": "pagedaemon is the BSD kernel page daemon thread, named as a daemon."
+  }
+ ],
+ "picld": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Solaris platform information and control library daemon"
+  }
+ ],
+ "pkgadm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "pkgadm is a package admin command, not a daemon."
+  }
+ ],
+ "polkit-is-privileged": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "polkit-is-privileged is a one-shot check command, not a daemon."
+  }
+ ],
+ "poold": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "poold is the resource pools dynamic daemon."
+  }
+ ],
+ "ppdmgr": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "ppdmgr is a PPD management command, not a daemon."
+  }
+ ],
+ "pppoec": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "pppoec is a PPPoE client utility, not a daemon."
+  }
+ ],
+ "pptadm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "pptadm is an admin command for PCI passthrough, not a daemon."
+  }
+ ],
+ "ractl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "ractl is a control client for rad, not a daemon."
+  }
+ ],
+ "rad": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "rad is the OpenBSD IPv6 router advertisement daemon."
+  }
+ ],
+ "radiusctl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "radiusctl is a control client, not a daemon"
+  }
+ ],
+ "rcapd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "rcapd is the illumos resource capping daemon"
+  }
+ ],
+ "relayd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "OpenBSD relay daemon in usr.sbin"
+  }
+ ],
+ "remove_allocatable": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "remove_allocatable is a one-shot admin command"
+  }
+ ],
+ "ripctl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "ripctl is a control client for ripd"
+  }
+ ],
+ "rmt": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "rmt is a remote tape protocol server run on demand, not a long-running daemon"
+  }
+ ],
+ "rmvolmgr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "rmvolmgr is the illumos removable volume manager daemon"
+  }
+ ],
+ "root_archive": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "root_archive is a one-shot boot archive command"
+  }
+ ],
+ "rpc.smserverd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "rpc.smserverd is an RPC removable media server daemon"
+  }
+ ],
+ "rpki-client": [
+  {
+   "first_why": "rpki-client is a periodic validator run by cron, not a persistent daemon",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "One-shot RPKI validator run periodically from cron; not a daemon."
+  }
+ ],
+ "rtrctl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "rtrctl is a control client for rtrd"
+  }
+ ],
+ "rtrd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "rtrd is the OpenBSD RTR server daemon"
+  }
+ ],
+ "sac": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "sac is the Service Access Controller, a daemon-like port monitor manager"
+  }
+ ],
+ "saf": [
+  {
+   "first_why": "saf is the Service Access Facility, an umbrella framework not a daemon",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Service Access Facility is a framework; its daemon is sac."
+  }
+ ],
+ "sasyncd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "sasyncd is the OpenBSD IPsec SA sync daemon"
+  }
+ ],
+ "sdpadm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "sdpadm is an admin command, not a daemon"
+  }
+ ],
+ "sensorsd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "OpenBSD sensor monitoring daemon in usr.sbin"
+  }
+ ],
+ "servicemanager": [
+  {
+   "first_why": "Android servicemanager is a daemon, but name is generic",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Android's servicemanager is a native daemon started by init."
+  }
+ ],
+ "slaacctl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "slaacctl is a control client for slaacd"
+  }
+ ],
+ "slaacd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "OpenBSD IPv6 SLAAC daemon"
+  }
+ ],
+ "slowcgi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "OpenBSD FastCGI wrapper daemon in usr.sbin"
+  }
+ ],
+ "slpd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "slpd is the Service Location Protocol daemon"
+  }
+ ],
+ "smbiod": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "smbiod is the SMB I/O daemon"
+  }
+ ],
+ "smbstat": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "smbstat is a statistics reporting command"
+  }
+ ],
+ "sppptun": [
+  {
+   "first_why": "sppptun is a tunnel configuration tool, not clearly a daemon",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "PPPoE tunnel configuration utility, not a daemon."
+  }
+ ],
+ "strerr": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "strerr is a driver error logger command, not a daemon"
+  }
+ ],
+ "surfaceflinger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Android compositor daemon"
+  }
+ ],
+ "svc.ipfd": [
+  {
+   "first_why": "svc.ipfd is an SMF-related IP Filter helper, daemon status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "svc.ipfd(8) is the illumos IP Filter firewall monitoring daemon."
+  }
+ ],
+ "syncinit": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "syncinit is a one-shot serial line setup command"
+  }
+ ],
+ "syncloop": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "syncloop is a diagnostic command, not a daemon"
+  }
+ ],
+ "syncstat": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "syncstat is a statistics reporting command"
+  }
+ ],
+ "syseventconfd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "syseventconfd is the sysevent conf daemon"
+  }
+ ],
+ "syseventd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Solaris system event daemon, listed in man8"
+  }
+ ],
+ "syslogc": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "syslogc is a client for syslogd"
+  }
+ ],
+ "systemd-coredump": [
+  {
+   "first_why": "systemd-coredump is a handler run per crash, plus a socket service",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "systemd-coredump is a socket-activated service in systemd's standard service list."
+  }
+ ],
+ "tcpkey": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "tcpkey is a one-shot key management command"
+  }
+ ],
+ "th_define": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "th_define is a one-shot test harness command"
+  }
+ ],
+ "th_manage": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "th_manage is a one-shot test harness command"
+  }
+ ],
+ "tnd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "tnd is the Trusted Network daemon in Trusted Extensions"
+  }
+ ],
+ "tokenadm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "tokenadm is an admin command, not a daemon"
+  }
+ ],
+ "tokeninit": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "tokeninit is a one-shot initialization command"
+  }
+ ],
+ "tpmadm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "tpmadm is an admin command, not a daemon"
+  }
+ ],
+ "ttymon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "ttymon is the port monitor daemon for terminal ports"
+  }
+ ],
+ "tzreload": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "tzreload is a one-shot command"
+  }
+ ],
+ "ucodeadm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "ucodeadm is a microcode update command, not a daemon"
+  }
+ ],
+ "updatehome": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "updatehome is a one-shot command"
+  }
+ ],
+ "utmpd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "utmpd is the utmp/utmpx monitoring daemon"
+  }
+ ],
+ "uucico": [
+  {
+   "first_why": "uucico is the UUCP transfer program, run on demand or by uucpd",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Taylor UUCP man page: \"uucico - UUCP file transfer daemon\"."
+  }
+ ],
+ "uuxqt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "UUCP execution daemon, documented in illumos man8."
+  }
+ ],
+ "vmd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "OpenBSD virtual machine daemon in usr.sbin"
+  }
+ ],
+ "vold": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Solaris volume management daemon"
+  }
+ ],
+ "vscand": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Virus scan daemon in illumos."
+  }
+ ],
+ "wificonfig": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "wificonfig is a one-shot configuration command, not a daemon."
+  }
+ ],
+ "wpad": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "illumos wpad is the WPA supplicant daemon, not the web proxy protocol."
+  }
+ ],
+ "wracct": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "wracct is a one-shot command that writes extended accounting records."
+  }
+ ],
+ "wsmoused": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "OpenBSD wsmoused is a console mouse daemon."
+  }
+ ],
+ "zoneadmd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "illumos zone administration daemon, listed in man8"
+  }
+ ],
+ "zonestatd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "illumos zones statistics daemon."
+  }
+ ],
+ "zygote": [
+  {
+   "first_why": "Android zygote is a process-spawning daemon, not clearly Unix daemon",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Consul (HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).); healthd (The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.); npfd (Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:43 UTC",
+   "why": "Android zygote is the long-running daemon that spawns app processes."
   }
  ]
 }

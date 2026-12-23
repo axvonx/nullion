@@ -1,4 +1,49 @@
 {
+ "AF_12844": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Winsock AF_12844 (IEEE 1284.4)."
+  }
+ ],
+ "AF_802": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Winsock AF_802 (IEEE 802 family)."
+  }
+ ],
+ "AF_BAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Winsock AF_BAN (Banyan)."
+  }
+ ],
+ "AF_CLUSTER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Winsock AF_CLUSTER."
+  }
+ ],
+ "AF_CNT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "BSD AF_CNT (Computer Network Technology)."
+  }
+ ],
  "AF_COIP": [
   {
    "outcome": "accepted",
@@ -15,6 +60,228 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "AF_DATAKIT is a historical BSD family for Datakit."
+  }
+ ],
+ "AF_DIVERT": [
+  {
+   "first_why": "Not sure an AF_DIVERT constant exists; divert uses raw IP protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "FreeBSD 14 defines AF_DIVERT/PF_DIVERT as its own socket domain for divert sockets."
+  }
+ ],
+ "AF_E164": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "AF_E164 in BSD and Winsock headers."
+  }
+ ],
+ "AF_ENCAP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "OpenBSD/BSD AF_ENCAP."
+  }
+ ],
+ "AF_GOSIP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "AF_GOSIP in AIX and HP-UX style headers."
+  }
+ ],
+ "AF_ICLFXBM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Winsock AF_ICLFXBM."
+  }
+ ],
+ "AF_IEEE80211": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "FreeBSD AF_IEEE80211."
+  }
+ ],
+ "AF_INET6_SDP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "FreeBSD AF_INET6_SDP."
+  }
+ ],
+ "AF_INET_OFFLOAD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Solaris AF_INET_OFFLOAD."
+  }
+ ],
+ "AF_INET_SDP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "FreeBSD AF_INET_SDP."
+  }
+ ],
+ "AF_INTF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "AF_INTF in BSD-derived headers."
+  }
+ ],
+ "AF_MULTIPATH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Darwin AF_MULTIPATH."
+  }
+ ],
+ "AF_NBS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "AF_NBS in BSD-derived headers."
+  }
+ ],
+ "AF_NCA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Solaris AF_NCA."
+  }
+ ],
+ "AF_NDD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "AIX AF_NDD."
+  }
+ ],
+ "AF_NETDES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Winsock AF_NETDES."
+  }
+ ],
+ "AF_NIT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Solaris AF_NIT."
+  }
+ ],
+ "AF_OROUTE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "NetBSD AF_OROUTE."
+  }
+ ],
+ "AF_OSINET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "AF_OSINET in AIX/HP-UX headers."
+  }
+ ],
+ "AF_POLICY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Solaris AF_POLICY."
+  }
+ ],
+ "AF_PPP": [
+  {
+   "first_why": "Can't confirm an AF_PPP constant; Linux uses AF_PPPOX.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Darwin/macOS sys/socket.h defines AF_PPP (34), the PPP communication protocol family."
+  }
+ ],
+ "AF_RAW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "IRIX AF_RAW."
+  }
+ ],
+ "AF_RESERVED_36": [
+  {
+   "outcome": "left: the precision guard flagged it (Placeholder reserved slot in socket.h, not a named family kind.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Winsock AF_RESERVED_36."
+  }
+ ],
+ "AF_RIF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "AF_RIF in BSD-derived headers."
+  }
+ ],
+ "AF_SCLUSTER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "FreeBSD AF_SCLUSTER."
   }
  ],
  "AF_SECURITY": [
@@ -38,6 +305,42 @@
    "why": "AF_SIP (Simple Internet Protocol) appears in OpenBSD socket headers."
   }
  ],
+ "AF_SLOW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "FreeBSD AF_SLOW."
+  }
+ ],
+ "AF_TCNPROCESS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Winsock AF_TCNPROCESS."
+  }
+ ],
+ "AF_TELEPHONY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Winsock AF_TELEPHONY."
+  }
+ ],
+ "AF_TRILL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Solaris AF_TRILL."
+  }
+ ],
  "AF_TRUSTED": [
   {
    "outcome": "accepted",
@@ -45,6 +348,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:56 UTC",
    "why": "AF_TRUSTED is a Solaris Trusted Extensions address family."
+  }
+ ],
+ "AF_UTUN": [
+  {
+   "outcome": "left: the precision guard flagged it (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:41 UTC",
+   "why": "Darwin AF_UTUN."
   }
  ]
 }

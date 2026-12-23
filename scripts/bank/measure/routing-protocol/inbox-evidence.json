@@ -61,15 +61,21 @@
    "when": "2026-12-06"
   }
  ],
- "BGP EVPN": [
+ "BBN's ElevatorNet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Routing_in_delay-tolerant_networking",
+   "text": "BBN's ElevatorNet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "BGP": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called EVPN, Ethernet VPN",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "BGP-1": [
+  },
   {
    "source": "local:refs/rfc-index.xml",
    "under": "a list naming it",
@@ -81,20 +87,10 @@
    "under": "named by claude-opus-5-6-r1; also called BGP version 1, BGPv1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "BGP-2": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called BGP version 2, BGPv2",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "BGP-3": [
-  {
-   "source": "local:refs/rfc-index.xml",
-   "under": "a list naming it",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   },
@@ -260,6 +256,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Epidemic",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Routing_in_delay-tolerant_networking",
+   "text": "Epidemic routing",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -734,6 +736,12 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Yggdrasil Network",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Mesh networking",
+   "text": "Yggdrasil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "batman-adv": [
@@ -767,6 +775,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Caleb James DeLisle's Network Suite",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Mesh networking",
+   "text": "Cjdns",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ]

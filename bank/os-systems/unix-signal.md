@@ -32,6 +32,7 @@ id: unix-signal · domain: os-systems · status: approved
 
 ## Race condition
 - SIGLIBRT | LIBRT (auto)
+- SIGSELECT (auto)
 
 ## Heisenbug
 - SIGTHR | THR (auto)
@@ -70,6 +71,14 @@ id: unix-signal · domain: os-systems · status: approved
 - SIGXRES (auto)
 - SIGCKPT (auto)
 - SIGCKPTEXIT (auto)
+- SIGDIL (auto)
+- SIGKILLTHR (auto)
+- SIGPHOTON (auto)
+- SIGPTINTR (auto)
+- SIGPTRESCHED (auto)
+- SIGRECONFIG (auto)
+- SIGSHUTDN (auto)
+- SIGWINDOW (auto)
 
 ## Bit Flip
 - SIGDANGER
@@ -82,13 +91,11 @@ id: unix-signal · domain: os-systems · status: approved
 - SIGCPULIM (suggested: heisenbug)
 - SIGDCE (suggested: heisenbug)
 - SIGDEADLK (suggested: heisenbug)
-- SIGDIL (suggested: heisenbug)
 - SIGDUMP (suggested: heisenbug)
 - SIGERR (suggested: heisenbug)
 - SIGGFAULT (suggested: heisenbug)
 - SIGIOERR (suggested: heisenbug)
 - SIGK32 (suggested: heisenbug)
-- SIGKILLTHR (suggested: heisenbug)
 - SIGKMEM (suggested: heisenbug)
 - SIGKMESS (suggested: heisenbug)
 - SIGKSIG (suggested: heisenbug)
@@ -96,17 +103,10 @@ id: unix-signal · domain: os-systems · status: approved
 - SIGMTKILL (suggested: heisenbug)
 - SIGORE (suggested: heisenbug)
 - SIGPHONE (suggested: heisenbug)
-- SIGPHOTON (suggested: heisenbug)
-- SIGPTINTR (suggested: heisenbug)
-- SIGPTRESCHED (suggested: heisenbug)
-- SIGRECONFIG (suggested: heisenbug)
 - SIGRECOVERY (suggested: heisenbug)
-- SIGSELECT (suggested: race)
-- SIGSHUTDN (suggested: heisenbug)
 - SIGSNDELAY (suggested: heisenbug)
 - SIGTHCONT (suggested: heisenbug)
 - SIGTHSTOP (suggested: heisenbug)
 - SIGTRACE (suggested: race)
 - SIGUME (suggested: heisenbug)
 - SIGWIND (suggested: heisenbug)
-- SIGWINDOW (suggested: heisenbug)

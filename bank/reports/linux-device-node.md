@@ -246,3 +246,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/linux-device-node.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:35 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (68): /dev/acpi_thermal_rel, /dev/acrn_hsm, /dev/alarm, /dev/ashmem, /dev/binder, /dev/binderfs/binder-control, /dev/cachefiles, /dev/chsc, /dev/cros_ec, /dev/crypto/nx-gzip, /dev/dlm-control, /dev/dlm-monitor, /dev/dlm_plock, /dev/dma_heap/system, /dev/dxg, /dev/ecryptfs, /dev/freefall, /dev/gpiomem, /dev/hmcdrv, /dev/hsmp, /dev/hwbinder, /dev/iommu, /dev/ion, /dev/isst_interface, /dev/megaraid_sas_ioctl_node, /dev/mpt2ctl, /dev/mpt3ctl, /dev/mshv, /dev/nitro_enclaves, /dev/ntsync, /dev/nvidia-modeset, /dev/nvidia-uvm, /dev/nvidia-uvm-tools, /dev/opal-prd, /dev/papr-vpd, /dev/pkey, /dev/sev-guest, /dev/sgx_provision, /dev/sgx_vepc, /dev/surface/aggregator, /dev/tdx_guest, /dev/uleds, /dev/uv, /dev/vboxdrv, /dev/vboxdrvu, /dev/vboxguest, /dev/vboxnetctl, /dev/vc-mem, /dev/vchiq, /dev/vcio, /dev/vcsm, /dev/vcsm-cma, /dev/vduse/control, /dev/vhost-scsi, /dev/vmci, /dev/vmcp, /dev/vndbinder, /dev/wmi/dell-smbios, /dev/xen/evtchn, /dev/xen/gntalloc, /dev/xen/gntdev, /dev/xen/hypercall, /dev/xen/privcmd, /dev/xen/xenbus, /dev/xen/xenbus_backend, /dev/xt_qtaguid, /dev/z90crypt, /dev/zfs.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-device-node.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

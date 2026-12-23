@@ -172,14 +172,6 @@
    "when": "2026-12-06"
   }
  ],
- "EDGAR": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called EDGAR editor",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "EDT (Univac)": [
   {
    "source": "batch-00.txt line 387",

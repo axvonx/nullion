@@ -102,14 +102,6 @@
    "when": "2026-12-06"
   }
  ],
- "CS-RCS": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called ComponentSoftware RCS",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Cliosoft SOS": [
   {
    "source": "model memory",
@@ -320,14 +312,6 @@
    "when": "2026-12-21"
   }
  ],
- "Mononoke": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Facebook Mononoke",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Monticello": [
   {
    "source": "model memory",
@@ -402,14 +386,6 @@
    "when": "2026-12-06"
   }
  ],
- "Project Nessie": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Nessie",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "QVCS Enterprise": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_version-control_software",
@@ -440,6 +416,14 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Quilt Data",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "RCS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ComponentSoftware RCS",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

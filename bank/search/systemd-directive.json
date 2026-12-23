@@ -60,7 +60,15 @@
  "StateDirectory": "systemd StateDirectory unit directive",
  "UMask": "systemd UMask file mode creation mask",
  "Timestamping": "systemd Timestamping socket unit directive",
+ "IOReadBandwidthMax": "systemd IOReadBandwidthMax setting",
+ "IOWriteBandwidthMax": "systemd IOWriteBandwidthMax setting",
  "Symlinks": "systemd Symlinks unit file directive",
+ "BlockIODeviceWeight": "systemd BlockIODeviceWeight setting",
+ "BlockIOReadBandwidth": "systemd BlockIOReadBandwidth setting",
+ "BlockIOWriteBandwidth": "systemd BlockIOWriteBandwidth setting",
+ "IOReadIOPSMax": "systemd IOReadIOPSMax setting",
+ "IOWriteIOPSMax": "systemd IOWriteIOPSMax setting",
+ "StartupCPUShares": "systemd StartupCPUShares setting",
  "AcceptFileDescriptors": "systemd AcceptFileDescriptors socket unit directive",
  "ActivatingConcurrencyMax": "systemd ActivatingConcurrencyMax unit directive",
  "AssertACPower": "systemd AssertACPower condition unit directive",
@@ -504,5 +512,7 @@
  "Tags": "systemd Tags unit file directive",
  "SmackLabelIPOut": "systemd SmackLabelIPOut Smack label directive",
  "MountImage": "systemd MountImage unit file directive",
+ "IODeviceLatencyTargetSec": "systemd IODeviceLatencyTargetSec setting",
+ "StartupBlockIOWeight": "systemd StartupBlockIOWeight setting",
  "RemoveIPC": "systemd RemoveIPC unit directive"
 }

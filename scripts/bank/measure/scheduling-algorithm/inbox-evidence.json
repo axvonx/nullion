@@ -31,6 +31,14 @@
    "when": "2026-12-07"
   }
  ],
+ "BF": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "BF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "BMQ": [
   {
    "source": "url:https://wiki.archlinux.org/title/Kernel",
@@ -92,6 +100,14 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called BET, BET scheduler",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "CC-EDF": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "CC_EDF",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -185,6 +201,14 @@
    "when": "2026-12-21"
   }
  ],
+ "DP-WRAP": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "DP_WRAP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "DRM scheduler": [
   {
    "source": "unknown",
@@ -225,11 +249,87 @@
    "when": "2026-12-22"
   }
  ],
+ "EDCL": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "EDCL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EDF-US": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "EDF_US",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "EDF-VD": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "EDHS": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "EDHS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EDZL": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "EDZL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EKG": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "EKG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "EPDF": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "EPDF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "ER-PD2": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "ER_PD2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "Earliest deadline first": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "EDF2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "EDF_mono",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "Static_EDF",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -246,6 +346,14 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called FIOS flash I/O scheduler",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "FP": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "FP",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -301,6 +409,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Fixed_PEDF": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "Fixed_PEDF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "FlashFQ": [
   {
    "source": "model memory",
@@ -322,6 +438,22 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called FFQ",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "G-FL": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "G_FL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "G_FL_ZL": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "G_FL_ZL",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -431,6 +563,14 @@
    "when": "2026-12-22"
   }
  ],
+ "LB_P_EDF": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "LB_P_EDF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "LLREF": [
   {
    "source": "github:MaximeCheramy/simso simso/schedulers",
@@ -442,6 +582,36 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called largest local remaining execution first",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "LLREF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LLREF2": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "LLREF2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LRE-TL": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "LRE_TL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "LSTR": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "LSTR",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -470,6 +640,14 @@
    "when": "2026-12-07"
   }
  ],
+ "MLLF": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "MLLF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Maple": [
   {
    "source": "wiki:Maple (software)",
@@ -489,6 +667,14 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called MaxWeight, backpressure scheduling",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "NVNLF": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "NVNLF",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -514,6 +700,22 @@
    "when": "2026-12-22"
   }
  ],
+ "P-EDF": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "P_EDF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "P-EDF-WF": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "P_EDF_WF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "PARDA": [
   {
    "source": "model memory",
@@ -534,6 +736,12 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PD^2, PD²",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "PD2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "PDS": [
@@ -547,6 +755,14 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PDS-mq, Priority and Deadline based Skiplist",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "P_EDF2": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "P_EDF2",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -574,6 +790,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Partitioned Rate Monotonic": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "P_RM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Pollux": [
   {
    "source": "github:S-Lab-System-Group/Awesome-DL-Scheduling-Papers README.md",
@@ -585,6 +809,14 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Pollux scheduler",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "PriD": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "PriD",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -657,6 +889,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Reduction to Uniprocessor, reduction to uniprocessor",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "RUN",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -923,11 +1161,35 @@
    "when": "2026-12-06"
   }
  ],
+ "U-EDF": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "U_EDF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "Virtual Token Counter": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called VTC",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "WC-RUN": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "WC_RUN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "WC-U-EDF": [
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "WC_U_EDF",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],

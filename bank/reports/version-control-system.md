@@ -218,3 +218,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/version-control-system.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:32 UTC (Sonnet; its 16 unsure to Opus, which answered 15; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (29): Aldon LMi, Arc, Cliosoft SOS, DataLad, Dolt, ENVY/Developer, Game of Trees, GeoGig, Grace, ISPW, Kart, Lix, Monticello, NSE, OpenCM, Oxen, Pachyderm, Quilt, SCLM, SLM, Sablime, SnowFS, StORE, Stellation, Sturdy, TLIB, Unity Asset Server, Xit, shapeTools.
+- Folded into an existing answer as an alias (1): CS-RCS -> RCS.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/version-control-system.md: 2.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

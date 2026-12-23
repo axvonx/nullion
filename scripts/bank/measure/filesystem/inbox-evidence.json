@@ -313,14 +313,6 @@
    "when": "2026-12-06"
   }
  ],
- "ISIS-II": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "JFS": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
@@ -526,6 +518,12 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NuttX Flash File System",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/apache/nuttx/fs",
+   "text": "nxffs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "NitroFS": [
@@ -542,14 +540,6 @@
    "text": "Journaling file system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Oric Jasmin": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "PFS0": [
@@ -823,6 +813,12 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NuttX SmartFS",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/apache/nuttx/fs",
+   "text": "smartfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "SpadFS": [
@@ -1046,6 +1042,14 @@
    "when": "2026-12-21"
   }
  ],
+ "binfs": [
+  {
+   "source": "https://github.com/apache/nuttx/fs",
+   "text": "binfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "bpffs": [
   {
    "source": "model memory",
@@ -1071,6 +1075,14 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called cgroup, cgroup2fs, cgroupfs",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "cromfs": [
+  {
+   "source": "https://github.com/apache/nuttx/fs",
+   "text": "cromfs",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -1114,6 +1126,14 @@
    "when": "2026-12-22"
   }
  ],
+ "ext4": [
+  {
+   "source": "https://github.com/apache/nuttx/fs",
+   "text": "lwext4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "gefs": [
   {
    "source": "model memory",
@@ -1154,6 +1174,14 @@
    "when": "2026-12-22"
   }
  ],
+ "mnemofs": [
+  {
+   "source": "https://github.com/apache/nuttx/fs",
+   "text": "mnemofs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "mqueue": [
   {
    "source": "model memory",
@@ -1191,6 +1219,22 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "xipfs": [
+  {
+   "source": "https://github.com/apache/nuttx/fs",
+   "text": "xipfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "zipfs": [
+  {
+   "source": "https://github.com/apache/nuttx/fs",
+   "text": "zipfs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ]
 }

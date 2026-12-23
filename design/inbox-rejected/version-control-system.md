@@ -30,3 +30,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Jamison (suggested: heisenbug) — Jamison is a surname/disambiguation page, not a version control system.
 - VisualSVN (suggested: race) — VisualSVN is a Visual Studio Subversion plugin, not a VCS itself.
 - VisualSVN Server (suggested: race) — VisualSVN Server is a Subversion server package, not a separate VCS.
+
+## 2026-12-23
+
+- Mononoke (suggested: heisenbug) — Server backend component of Sapling, not a separate system.
+- Project Nessie (suggested: heisenbug) — Transactional data-lake catalog service, not a file-history VCS.

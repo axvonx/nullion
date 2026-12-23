@@ -75,10 +75,8 @@ id: http-status-code · domain: os-systems · status: approved
 - 226 IM Used | 226 | IM Used (auto)
   note: RFC 3229 delta-encoding response indicating the server applied instance manipulations.
 - 306 | 15.4.7 306 (auto)
+- 104 Upload Resumption Supported (auto)
 
 ## Bit Flip
 - 402 Payment Required | 402 | Payment Required
   note: 402 Payment Required was 'reserved for future use' for web payments in HTTP/1.1 (RFC 2068, 1997), and it is still marked reserved in RFC 9110 (2022), never given standard semantics.
-
-## Inbox
-- 104 Upload Resumption Supported (suggested: heisenbug)

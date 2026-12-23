@@ -101,6 +101,27 @@
    "redirect": false,
    "to": null
   },
+  "Block Padding LRU": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Clean-First LRU": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Clock with Adaptive Replacement and Temporal filtering": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Early Eviction LRU": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -116,6 +137,13 @@
    ],
    "redirect": true,
    "to": "Economic value added"
+  },
+  "Evicted-Address Filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "FCFS": {
    "disambiguation": false,
@@ -134,9 +162,23 @@
    "redirect": true,
    "to": "FIFO (computing and electronics)"
   },
+  "FWF": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "FWF"
+  },
   "Generalized CLOCK": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Heavy-Hitter Oracle": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -158,6 +200,13 @@
    "redirect": true,
    "to": "Min"
   },
+  "Not frequently used": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "OPT": {
    "disambiguation": true,
    "fetched": "2026-12-20",
@@ -173,6 +222,27 @@
    ],
    "redirect": true,
    "to": "Pseudo-LRU"
+  },
+  "Quadruple segmented LRU": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Sequential prefetching in Adaptive Replacement Cache": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Working Set Clock": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

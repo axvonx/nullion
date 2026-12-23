@@ -1,4 +1,25 @@
 {
+ "53c7xx": [
+  {
+   "first_why": "Obsolete SCSI driver; unclear whether kernel docs ever listed it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Old kernel-parameters.txt listed 53c7xx= for Amiga SCSI controllers; historical."
+  }
+ ],
+ "BusLogic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "BusLogic= was listed in older kernel-parameters.txt; historical."
+  }
+ ],
  "acpi_backlight": [
   {
    "outcome": "accepted",
@@ -17,6 +38,102 @@
    "why": "acpi_osi is documented in kernel-parameters.txt."
   }
  ],
+ "ad1848": [
+  {
+   "first_why": "OSS sound option; not sure the docs listed it.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Old kernel-parameters.txt listed ad1848= [HW,OSS]; historical."
+  }
+ ],
+ "adlib": [
+  {
+   "first_why": "Docs may list adlib_opl3 rather than adlib.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Old kernel-parameters.txt listed adlib= [HW,OSS]; historical."
+  }
+ ],
+ "aha152x": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "aha152x= listed in older kernel-parameters.txt."
+  }
+ ],
+ "aha1542": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "aha1542= listed in older kernel-parameters.txt."
+  }
+ ],
+ "aic79xx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "aic79xx= listed in older kernel-parameters.txt."
+  }
+ ],
+ "aic7xxx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "aic7xxx= listed in older kernel-parameters.txt."
+  }
+ ],
+ "amdgpu.aspm": [
+  {
+   "first_why": "Module param documented in amdgpu docs, not clearly admin-guide list.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real amdgpu module param in the kernel's amdgpu module-parameters docs."
+  }
+ ],
+ "amdgpu.audio": [
+  {
+   "first_why": "Module param documented in amdgpu docs, not clearly admin-guide list.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real amdgpu module param in the kernel's amdgpu module-parameters docs."
+  }
+ ],
+ "amdgpu.cik_support": [
+  {
+   "first_why": "Module param documented in amdgpu docs, not clearly admin-guide list.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real amdgpu module param in the kernel's amdgpu module-parameters docs."
+  }
+ ],
  "amdgpu.dc": [
   {
    "outcome": "accepted",
@@ -24,6 +141,117 @@
    "verdict": "accept",
    "when": "2026-12-22 19:10 UTC",
    "why": "amdgpu.dc is a module parameter in kernel docs; scope's module.param rule covers it."
+  }
+ ],
+ "amdgpu.dcdebugmask": [
+  {
+   "first_why": "Module param documented in amdgpu docs, not clearly admin-guide list.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real amdgpu module param in the kernel's amdgpu module-parameters docs."
+  }
+ ],
+ "amdgpu.dpm": [
+  {
+   "first_why": "Module param documented in amdgpu docs, not clearly admin-guide list.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real amdgpu module param in the kernel's amdgpu module-parameters docs."
+  }
+ ],
+ "amdgpu.gpu_recovery": [
+  {
+   "first_why": "Module param documented in amdgpu docs, not clearly admin-guide list.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real amdgpu module param in the kernel's amdgpu module-parameters docs."
+  }
+ ],
+ "amdgpu.ppfeaturemask": [
+  {
+   "first_why": "Module param documented in amdgpu docs, not clearly admin-guide list.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real amdgpu module param in the kernel's amdgpu module-parameters docs."
+  }
+ ],
+ "amdgpu.runpm": [
+  {
+   "first_why": "Module param documented in amdgpu docs, not clearly admin-guide list.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real amdgpu module param in the kernel's amdgpu module-parameters docs."
+  }
+ ],
+ "amdgpu.sg_display": [
+  {
+   "first_why": "Module param documented in amdgpu docs, not clearly admin-guide list.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real amdgpu module param in the kernel's amdgpu module-parameters docs."
+  }
+ ],
+ "amdgpu.si_support": [
+  {
+   "first_why": "Module param documented in amdgpu docs, not clearly admin-guide list.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Real amdgpu module param in the kernel's amdgpu module-parameters docs."
+  }
+ ],
+ "ataflop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "ataflop appears in kernel-parameters.txt per evidence."
+  }
+ ],
+ "atamouse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "atamouse= listed in kernel-parameters.txt (m68k)."
+  }
+ ],
+ "atascsi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "atascsi= listed in kernel-parameters.txt (Atari SCSI)."
   }
  ],
  "audit_backlog_limit": [
@@ -35,6 +263,15 @@
    "why": "audit_backlog_limit is a documented kernel parameter."
   }
  ],
+ "aztcd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "aztcd= listed in older kernel-parameters.txt."
+  }
+ ],
  "blkdevparts": [
   {
    "outcome": "accepted",
@@ -44,6 +281,15 @@
    "why": "blkdevparts is documented in kernel-parameters.txt."
   }
  ],
+ "cdu31a": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "cdu31a= listed in older kernel-parameters.txt."
+  }
+ ],
  "checkreqprot": [
   {
    "outcome": "accepted",
@@ -51,6 +297,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "checkreqprot is a documented SELinux boot parameter."
+  }
+ ],
+ "cm206": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "cm206= listed in older kernel-parameters.txt."
   }
  ],
  "cma": [
@@ -71,6 +326,15 @@
    "why": "default_hugepagesz is documented in kernel-parameters.txt."
   }
  ],
+ "disable_timer_pin_1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "disable_timer_pin_1 appears in kernel-parameters.txt per evidence."
+  }
+ ],
  "dm-mod.create": [
   {
    "outcome": "accepted",
@@ -78,6 +342,72 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "dm-mod.create is a documented module parameter on the command line."
+  }
+ ],
+ "dm-mod.waitfor": [
+  {
+   "first_why": "Documented in dm-init docs; unclear in kernel-parameters list.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "Kernel command-line param documented in the admin-guide dm-init docs."
+  }
+ ],
+ "dmasound": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "dmasound= listed in kernel-parameters.txt (m68k)."
+  }
+ ],
+ "fd_def_df0": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "fd_def_df0= listed in kernel-parameters.txt (Amiga)."
+  }
+ ],
+ "gbpages": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "gbpages appears in kernel-parameters.txt per evidence."
+  }
+ ],
+ "gscd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "gscd= listed in older kernel-parameters.txt."
+  }
+ ],
+ "gus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "gus= OSS sound option listed in older kernel-parameters.txt."
+  }
+ ],
+ "gvp11": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "gvp11= listed in kernel-parameters.txt (Amiga SCSI)."
   }
  ],
  "i8042.nopnp": [
@@ -125,6 +455,15 @@
    "why": "intel_pstate is documented in kernel-parameters.txt."
   }
  ],
+ "ips": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "ips= IBM ServeRAID listed in older kernel-parameters.txt."
+  }
+ ],
  "irqaffinity": [
   {
    "outcome": "accepted",
@@ -132,6 +471,69 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "irqaffinity is documented in kernel-parameters.txt."
+  }
+ ],
+ "isp16": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "isp16= listed in older kernel-parameters.txt."
+  }
+ ],
+ "kasan.fault": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "kasan.fault is in kernel-parameters.txt."
+  }
+ ],
+ "kasan.mode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "kasan.mode is in kernel-parameters.txt."
+  }
+ ],
+ "kasan.stacktrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "kasan.stacktrace is in kernel-parameters.txt."
+  }
+ ],
+ "kasan.vmalloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "kasan.vmalloc is in kernel-parameters.txt."
+  }
+ ],
+ "kfence.deferrable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "kfence.deferrable appears in kernel-parameters.txt per evidence."
+  }
+ ],
+ "load_ramdisk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "load_ramdisk= listed in kernel-parameters.txt; later removed."
   }
  ],
  "log_buf_len": [
@@ -152,6 +554,24 @@
    "why": "loop.max_loop is a documented module parameter."
   }
  ],
+ "mcd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "mcd= legacy Mitsumi CD-ROM parameter in kernel-parameters list"
+  }
+ ],
+ "mcdx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "mcdx= legacy Mitsumi multisession CD-ROM parameter, documented historically"
+  }
+ ],
  "md": [
   {
    "outcome": "accepted",
@@ -159,6 +579,24 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "md is a documented kernel parameter for RAID autodetect/assembly."
+  }
+ ],
+ "md_mod.start_dirty_degraded": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "md_mod.start_dirty_degraded is a documented md module parameter"
+  }
+ ],
+ "md_mod.start_ro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "md_mod.start_ro is a documented md module parameter"
   }
  ],
  "memhp_default_state": [
@@ -179,6 +617,15 @@
    "why": "module_blacklist is documented in kernel-parameters.txt."
   }
  ],
+ "mpu401": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "mpu401= OSS sound parameter, documented historically"
+  }
+ ],
  "mtdparts": [
   {
    "outcome": "accepted",
@@ -188,6 +635,15 @@
    "why": "mtdparts is documented in kernel-parameters.txt."
   }
  ],
+ "no387": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "no387 is a documented x86 boot parameter"
+  }
+ ],
  "no_console_suspend": [
   {
    "outcome": "accepted",
@@ -195,6 +651,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "no_console_suspend is a documented kernel parameter."
+  }
+ ],
+ "noapictimer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "noapictimer listed in kernel-parameters"
+  }
+ ],
+ "nofxsr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "nofxsr listed in kernel-parameters"
+  }
+ ],
+ "nogbpages": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "nogbpages listed in kernel-parameters"
+  }
+ ],
+ "nohpet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "nohpet listed in kernel-parameters"
   }
  ],
  "noinitrd": [
@@ -215,6 +707,51 @@
    "why": "nolapic is documented in kernel-parameters.txt."
   }
  ],
+ "nomce": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "nomce listed in kernel-parameters"
+  }
+ ],
+ "nompx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "nompx is a documented x86 parameter, now removed"
+  }
+ ],
+ "nordrand": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "nordrand is a documented x86 parameter"
+  }
+ ],
+ "nosmep": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "nosmep listed in kernel-parameters"
+  }
+ ],
+ "noxsaveopt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "noxsaveopt listed in kernel-parameters"
+  }
+ ],
  "nr_cpus": [
   {
    "outcome": "accepted",
@@ -233,6 +770,33 @@
    "why": "nvme_core.default_ps_max_latency_us is a documented module parameter."
   }
  ],
+ "opl3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "opl3= OSS sound parameter, documented historically"
+  }
+ ],
+ "opl3sa2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "opl3sa2= OSS sound parameter, documented historically"
+  }
+ ],
+ "optcd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "optcd= Optics Storage CD-ROM parameter, documented historically"
+  }
+ ],
  "page_owner": [
   {
    "outcome": "accepted",
@@ -240,6 +804,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "page_owner is documented in kernel-parameters.txt."
+  }
+ ],
+ "pas2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "pas2= Pro Audio Spectrum OSS parameter, documented historically"
   }
  ],
  "printk.devkmsg": [
@@ -251,6 +824,69 @@
    "why": "printk.devkmsg is documented in kernel-parameters.txt."
   }
  ],
+ "prompt_ramdisk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "prompt_ramdisk= documented ramdisk parameter, later removed"
+  }
+ ],
+ "pstore_blk.blkdev": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "pstore_blk.blkdev is a documented pstore/blk parameter"
+  }
+ ],
+ "raid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "raid= md autodetect parameter listed in kernel-parameters"
+  }
+ ],
+ "ramoops.ecc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "ramoops.ecc is a documented ramoops module parameter"
+  }
+ ],
+ "ramoops.mem_address": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "ramoops.mem_address is a documented ramoops module parameter"
+  }
+ ],
+ "ramoops.mem_size": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "ramoops.mem_size is a documented ramoops module parameter"
+  }
+ ],
+ "ramoops.record_size": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "ramoops.record_size is a documented ramoops module parameter"
+  }
+ ],
  "resume_offset": [
   {
    "outcome": "accepted",
@@ -258,6 +894,42 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "resume_offset is documented in kernel-parameters.txt."
+  }
+ ],
+ "sb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "sb= Sound Blaster OSS parameter, documented historically"
+  }
+ ],
+ "sbpcd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "sbpcd= Sound Blaster CD-ROM parameter, documented historically"
+  }
+ ],
+ "sim710": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "sim710= SCSI parameter, documented historically"
+  }
+ ],
+ "sjcd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "sjcd= Sanyo CD-ROM parameter, documented historically"
   }
  ],
  "skew_tick": [
@@ -269,6 +941,15 @@
    "why": "skew_tick is documented in kernel-parameters.txt."
   }
  ],
+ "sonycd535": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "sonycd535= Sony CD-ROM parameter, documented historically"
+  }
+ ],
  "spec_rstack_overflow": [
   {
    "outcome": "accepted",
@@ -276,6 +957,33 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "spec_rstack_overflow is a documented mitigation parameter."
+  }
+ ],
+ "sscape": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "sscape= OSS sound parameter, documented historically"
+  }
+ ],
+ "stram_pool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "stram_pool= Atari ST-RAM parameter in kernel-parameters"
+  }
+ ],
+ "switches": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "switches= Amiga/m68k parameter listed in kernel-parameters"
   }
  ],
  "ubi.mtd": [
@@ -287,6 +995,24 @@
    "why": "ubi.mtd is a documented module parameter."
   }
  ],
+ "wd33c93": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "wd33c93= SCSI parameter listed in kernel-parameters"
+  }
+ ],
+ "zswap.compressor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "zswap.compressor is a documented zswap parameter"
+  }
+ ],
  "zswap.enabled": [
   {
    "outcome": "accepted",
@@ -294,6 +1020,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:36 UTC",
    "why": "zswap.enabled is a documented module parameter."
+  }
+ ],
+ "zswap.max_pool_percent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-23 04:35 UTC",
+   "why": "zswap.max_pool_percent is a documented zswap parameter"
   }
  ]
 }

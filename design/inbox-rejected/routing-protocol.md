@@ -9,3 +9,17 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-18
 
 - Server Routing Protocol (suggested: heisenbug) — Application-layer protocol, not exchanging network routing information between routers
+
+## 2026-12-23
+
+- Amazon Sidewalk (suggested: leak) — Product network service, not a routing protocol
+- Bluetooth Mesh | Bluetooth mesh networking (suggested: leak) — Mesh networking standard/stack, not a named routing protocol; it uses managed flooding.
+- Fast automatic restoration (suggested: heisenbug) — A network restoration technique, not a named routing protocol.
+- IQRF (suggested: race) — Wireless platform/technology; IQRF mesh is not a named routing protocol.
+- Insteon (suggested: race) — Home automation product/protocol, not a routing protocol.
+- MENTOR | MENTOR routing algorithm (suggested: heisenbug) — Network topology design algorithm, not a routing protocol.
+- Meshtastic (suggested: race) — Mesh radio project/product; not a routing protocol itself.
+- Serval Project (suggested: leak) — Software project, though it includes Serval Mesh; not a routing protocol name.
+- TerraNet AB (suggested: heisenbug) — A company, not a protocol.
+- Z-Wave (suggested: leak) — Home automation wireless standard, not a named routing protocol.
+- Zigbee (suggested: npe) — Wireless standard/stack, not a named routing protocol.

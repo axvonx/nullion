@@ -112,3 +112,10 @@ id: dns-record-type · domain: os-systems · status: approved
 ## Bit Flip
 - NULL
   note: The experimental NULL record (type 10, RFC 1035) can carry arbitrary binary data up to 65535 bytes, so the iodine DNS-tunnelling tool uses it by default to smuggle IP traffic through DNS.
+
+## Inbox
+- AIDISCA (suggested: heisenbug)
+- AIINDEX (suggested: heisenbug)
+- CLA (suggested: heisenbug)
+- IPN (suggested: heisenbug)
+- NXNAME | NXNAME/nxname-completed-template (suggested: heisenbug)

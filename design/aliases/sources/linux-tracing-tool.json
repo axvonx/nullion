@@ -253,6 +253,13 @@
    "redirect": true,
    "to": "Berkeley Packet Filter"
   },
+  "ITAC": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "ITAC"
+  },
   "ITH": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -269,9 +276,23 @@
    "redirect": false,
    "to": null
   },
+  "JFR": {
+   "disambiguation": true,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": "JFR"
+  },
   "Kernel probes": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "LTTng Trace Viewer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -303,6 +324,27 @@
    "rcats": [],
    "redirect": true,
    "to": "Valgrind"
+  },
+  "Nsight Systems": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Open CoreSight Decoder": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Open Trace Format 2": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "PCL": {
    "disambiguation": true,
@@ -339,6 +381,20 @@
    "redirect": false,
    "to": null
   },
+  "Tracy Profiler": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tuning and Analysis Utilities": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "USB monitor": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -367,6 +423,13 @@
    "redirect": false,
    "to": null
   },
+  "Visual Trace Explorer": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "XRay": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -384,6 +447,20 @@
   "library tracer": {
    "disambiguation": false,
    "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "nsys": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "rocprof-sys": {
+   "disambiguation": false,
+   "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null

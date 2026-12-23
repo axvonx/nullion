@@ -98,3 +98,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/filesystem.md: 0.
 - Left for you in the Inbox: 9 (8 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:34 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (44): BPFS, BetrFS, BlobFS, Coffee, Commodore DOS, FileX, Fxfs, HFS0, HP LIF, HRFS, MinFS, NXFFS, NitroFS, PFS0, PMFS, RS-DOS, RedoxFS, SSDFS, STFS, ScaleFS, SmartFS, SplitFS, Strata, TR-DOS, UCSD p-System filesystem, UFFS, WineFS, XDVDFS, binderfs, cgroup2, cwfs, dosFs, echfs, emFile, gefs, hjfs, linprocfs, linsysfs, mqueuefs, binfs, cromfs, mnemofs, xipfs, zipfs.
+- Folded into an existing answer as an alias (1): lwext4 -> ext4.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/filesystem.md: 5.
+- Left for you in the Inbox: 10 (9 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

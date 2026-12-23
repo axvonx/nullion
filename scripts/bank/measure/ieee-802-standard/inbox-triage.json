@@ -51,6 +51,19 @@
    "why": "The only PHY 802.3bw defines"
   }
  ],
+ "100BASE-T1L": [
+  {
+   "first_why": "PHY name from 802.3dg, not a standard number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3dg",
+   "outcome": "left: alias of '802.3dg', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "PHY name defined by the 802.3dg amendment"
+  }
+ ],
  "100BASE-T2": [
   {
    "first_why": "PHY type from 802.3y, not named by an 802 number",
@@ -168,6 +181,19 @@
    "why": "PHY variant defined by 802.3cg"
   }
  ],
+ "10BASE-T1M": [
+  {
+   "first_why": "PHY name from 802.3da, not a standard number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3da",
+   "outcome": "left: alias of '802.3da', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Multidrop PHY name defined by the 802.3da amendment"
+  }
+ ],
  "10BASE-T1S": [
   {
    "first_why": "PHY type from 802.3cg, not named by an 802 number",
@@ -205,6 +231,28 @@
    "verdict": "alias",
    "when": "2026-12-18 02:58 UTC",
    "why": "The only PHY 802.3aq defines"
+  }
+ ],
+ "25GBASE-T1": [
+  {
+   "first_why": "PHY name; parent amendment unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3cy",
+   "outcome": "aliased to IEEE 802.3cy",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Automotive PHY defined by the 802.3cy amendment"
+  }
+ ],
+ "802.11aa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "802.11aa is a real Wi-Fi amendment (robust audio video streaming)."
   }
  ],
  "802.11au": [
@@ -264,6 +312,51 @@
    "why": "Fragment 'by' is 802.3by (25G Ethernet); 802.11by is a wrong expansion"
   }
  ],
+ "802.15.4ab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.15.4 UWB amendment project"
+  }
+ ],
+ "802.15.4w": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.15.4 LPWAN amendment project"
+  }
+ ],
+ "802.16t": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.16 project, listed on Wikipedia"
+  }
+ ],
+ "802.1CBcv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1CB amendment, FRER YANG"
+  }
+ ],
+ "802.1DP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1DP TSN aerospace profile"
+  }
+ ],
  "802.1DP [ edit ]": [
   {
    "first_why": "Real 802.1DP, but the text includes an [edit] scrape artifact",
@@ -286,6 +379,14 @@
    "verdict": "alias",
    "when": "2026-12-22 05:32 UTC",
    "why": "Real 802.1DP aerospace TSN project; strip the [edit] artifact"
+  },
+  {
+   "of": "802.1DP",
+   "outcome": "left: alias of '802.1DP', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Scraped page text with '[ edit ]' artifact"
   }
  ],
  "802.1Qav": [
@@ -295,6 +396,166 @@
    "verdict": "accept",
    "when": "2026-12-22 05:32 UTC",
    "why": "Real 802.1Q amendment: forwarding and queuing enhancements for time-sensitive streams (AVB)."
+  }
+ ],
+ "802.1k-1993": [
+  {
+   "first_why": "Real 802.1k but year and footnote artifact in name",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.1k",
+   "outcome": "left: alias of '802.1k', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Year-suffixed 802.1k; the footnote marker is an artifact"
+  }
+ ],
+ "802.22a": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.22 amendment"
+  }
+ ],
+ "802.3au": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.3 amendment"
+  }
+ ],
+ "802.3aw": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.3 amendment"
+  }
+ ],
+ "802.3ax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.3 project number (link aggregation)"
+  }
+ ],
+ "802.3db": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.3 amendment"
+  }
+ ],
+ "802.3de": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.3 amendment"
+  }
+ ],
+ "802.3dh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.3 amendment, listed on Wikipedia"
+  }
+ ],
+ "802.3dk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.3 amendment, listed on Wikipedia"
+  }
+ ],
+ "AX": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare fragment, not an IEEE 802 standard name"
+  }
+ ],
+ "Audio Video Bridging Task Group": [
+  {
+   "first_why": "AVB is an 802.1 task group, but it has no number in its name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Unnumbered task group name, not a standard or numbered group"
+  }
+ ],
+ "Backplane": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Section heading; the standard is 802.3ap"
+  }
+ ],
+ "Body Area Network (802.15.6)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:36 UTC",
+   "why": ""
+  }
+ ],
+ "C-UWB": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "UWB proposal name, not an IEEE 802 standard"
+  }
+ ],
+ "DRNI": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Feature within 802.1AX, not a standard"
+  }
+ ],
+ "Data Center Bridging eXchange": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Protocol/feature, not an IEEE 802 standard"
+  }
+ ],
+ "EAD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Ambiguous fragment, not a standard"
   }
  ],
  "EPON": [
@@ -332,6 +593,16 @@
    "verdict": "alias",
    "when": "2026-12-22 05:32 UTC",
    "why": "Name of the 802.1Qbg amendment"
+  },
+  {
+   "first_why": "Title of 802.1Qbg; common name, but not typed by number",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Common title name of IEEE 802.1Qbg"
   }
  ],
  "Ethernet (IEEE 802.3)": [
@@ -347,6 +618,13 @@
    "run": "precision check 1/1",
    "verdict": "not asked",
    "when": "2026-12-22 05:32 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:36 UTC",
    "why": ""
   }
  ],
@@ -364,6 +642,34 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:32 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:36 UTC",
+   "why": ""
+  }
+ ],
+ "Hicap": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Not an IEEE 802 standard name"
+  }
+ ],
+ "IEEE 802.1 Security Task Group": [
+  {
+   "first_why": "A task group with no number; the scope is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Unnumbered task group name, not a standard or numbered group"
   }
  ],
  "IEEE 802.1 Time-Sensitive Networking": [
@@ -376,6 +682,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:58 UTC",
    "why": "IEEE 802.1 TSN task group and the standard family it defines"
+  }
+ ],
+ "IEEE 802.1 Time-Sensitive Networking Task Group": [
+  {
+   "first_why": "Task group name, not numbered standard; scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Unnumbered task group name, not a standard or numbered group"
   }
  ],
  "IEEE 802.11ab": [
@@ -396,6 +714,15 @@
    "why": "No 802.11ag exists; the source means 802.1ag"
   }
  ],
+ "IEEE 802.11bd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "802.11bd is a real Wi-Fi amendment (next generation V2X)."
+  }
+ ],
  "IEEE 802.11be (Extremely High Throughput)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
@@ -410,6 +737,376 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:32 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:36 UTC",
+   "why": ""
+  }
+ ],
+ "IEEE 802.11bq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.11 amendment, integrated mmWave"
+  }
+ ],
+ "IEEE 802.15.10": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.15 standard, layer 2 routing"
+  }
+ ],
+ "IEEE 802.15.13": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.15 standard, optical wireless (LiFi)"
+  }
+ ],
+ "IEEE 802.15.3c": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.15.3 mmWave amendment"
+  }
+ ],
+ "IEEE 802.15.3d": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.15.3 amendment, 100 Gb/s"
+  }
+ ],
+ "IEEE 802.15.4-2006": [
+  {
+   "of": "802.15.4",
+   "outcome": "aliased to 802.15.4",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Dated edition of 802.15.4"
+  }
+ ],
+ "IEEE 802.15.4a": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.15.4 amendment"
+  }
+ ],
+ "IEEE 802.15.8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.15.8 peer aware communications"
+  }
+ ],
+ "IEEE 802.15.9": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.15.9 key management"
+  }
+ ],
+ "IEEE 802.16 Working Group on Broadband Wireless Access Standards": [
+  {
+   "of": "802.16",
+   "outcome": "aliased to 802.16",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Full name of the 802.16 (WiMAX) working group."
+  }
+ ],
+ "IEEE 802.16-2004": [
+  {
+   "of": "802.16",
+   "outcome": "aliased to 802.16",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Dated edition of 802.16"
+  }
+ ],
+ "IEEE 802.16-2004/Cor 1-2005": [
+  {
+   "first_why": "Corrigendum document, not clearly an amendment",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.16",
+   "outcome": "aliased to 802.16",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Corrigendum document within the 802.16 standard"
+  }
+ ],
+ "IEEE 802.16-2009": [
+  {
+   "of": "IEEE 802.16",
+   "outcome": "aliased to 802.16",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Dated edition of 802.16."
+  }
+ ],
+ "IEEE 802.16-2012": [
+  {
+   "of": "IEEE 802.16",
+   "outcome": "aliased to 802.16",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Dated edition of 802.16."
+  }
+ ],
+ "IEEE 802.16.1-2012": [
+  {
+   "first_why": "802.16.1 is a distinct standard; the dated edition is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.16.1",
+   "outcome": "aliased to IEEE 802.16.1",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Dated edition of the 802.16.1 standard"
+  }
+ ],
+ "IEEE 802.16.1-2017": [
+  {
+   "first_why": "A later edition of 802.16.1; the answer name is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.16.1",
+   "outcome": "aliased to IEEE 802.16.1",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Dated edition of the 802.16.1 standard"
+  }
+ ],
+ "IEEE 802.16.1a": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.16.1 amendment"
+  }
+ ],
+ "IEEE 802.16.1b": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.16.1 amendment"
+  }
+ ],
+ "IEEE 802.16.2a": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.16.2 amendment project."
+  }
+ ],
+ "IEEE 802.16a": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.16 amendment"
+  }
+ ],
+ "IEEE 802.16b": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.16 amendment."
+  }
+ ],
+ "IEEE 802.16c": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.16 amendment"
+  }
+ ],
+ "IEEE 802.16d": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Informal name of 802.16-2004; real amendment"
+  }
+ ],
+ "IEEE 802.16e": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.16 amendment (mobile WiMAX)"
+  }
+ ],
+ "IEEE 802.16e-2005": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "802.16e is a real, well-known amendment."
+  }
+ ],
+ "IEEE 802.16f": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.16 amendment"
+  }
+ ],
+ "IEEE 802.16g": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.16 amendment"
+  }
+ ],
+ "IEEE 802.16h": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.16 amendment, coexistence"
+  }
+ ],
+ "IEEE 802.16i": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.16 amendment."
+  }
+ ],
+ "IEEE 802.16j": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.16 amendment, multihop relay"
+  }
+ ],
+ "IEEE 802.16k": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.16 amendment (bridging)"
+  }
+ ],
+ "IEEE 802.16m": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.16 amendment (WiMAX 2)"
+  }
+ ],
+ "IEEE 802.16n": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.16 amendment, listed on Wikipedia"
+  }
+ ],
+ "IEEE 802.16p": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.16 amendment, M2M"
+  }
+ ],
+ "IEEE 802.17b": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.17 amendment, spatial reuse"
+  }
+ ],
+ "IEEE 802.19.1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.19.1 coexistence standard"
+  }
+ ],
+ "IEEE 802.19.3": [
+  {
+   "outcome": "left: the precision guard flagged it (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.19.3 coexistence standard"
+  }
+ ],
+ "IEEE 802.1ABdh-2021": [
+  {
+   "first_why": "Real LLDP amendment but year-suffixed name",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.1ABdh",
+   "outcome": "left: alias of '802.1ABdh', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Year-suffixed edition of the 802.1ABdh amendment"
   }
  ],
  "IEEE 802.1AC-2012": [
@@ -428,6 +1125,14 @@
    "verdict": "alias",
    "when": "2026-12-22 05:32 UTC",
    "why": "2012 edition of 802.1AC."
+  },
+  {
+   "of": "802.1AC",
+   "outcome": "left: alias of '802.1AC', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Year edition of 802.1AC"
   }
  ],
  "IEEE 802.1AC-2016": [
@@ -446,6 +1151,14 @@
    "verdict": "alias",
    "when": "2026-12-22 05:32 UTC",
    "why": "2016 edition of 802.1AC."
+  },
+  {
+   "of": "802.1AC",
+   "outcome": "left: alias of '802.1AC', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Year edition of 802.1AC"
   }
  ],
  "IEEE 802.1AC-2016/Cor 1-2018": [
@@ -464,6 +1177,171 @@
    "verdict": "alias",
    "when": "2026-12-22 05:32 UTC",
    "why": "Corrigendum edition of 802.1AC (MAC Service Definition)."
+  },
+  {
+   "of": "802.1AC",
+   "outcome": "left: alias of '802.1AC', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Corrigendum edition of 802.1AC"
+  }
+ ],
+ "IEEE 802.1AC-Rev": [
+  {
+   "of": "802.1AC",
+   "outcome": "left: alias of '802.1AC', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Revision project of 802.1AC"
+  }
+ ],
+ "IEEE 802.1ACct-2021": [
+  {
+   "first_why": "Real amendment but year-suffixed name",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.1ACct",
+   "outcome": "left: alias of '802.1ACct', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Year-suffixed edition of the 802.1ACct amendment"
+  }
+ ],
+ "IEEE 802.1ACea": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1AC amendment"
+  }
+ ],
+ "IEEE 802.1AE-Rev": [
+  {
+   "of": "802.1AE",
+   "outcome": "aliased to 802.1AE",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Revision project of MACsec 802.1AE"
+  }
+ ],
+ "IEEE 802.1AEdk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1AE amendment"
+  }
+ ],
+ "IEEE 802.1AS-2011/Cor1-2015": [
+  {
+   "of": "802.1AS",
+   "outcome": "aliased to 802.1AS",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Corrigendum of 802.1AS"
+  }
+ ],
+ "IEEE 802.1AS-2025": [
+  {
+   "of": "IEEE 802.1AS",
+   "outcome": "aliased to IEEE 802.1AS",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Dated edition of 802.1AS."
+  }
+ ],
+ "IEEE 802.1AS-Rev": [
+  {
+   "of": "802.1AS",
+   "outcome": "aliased to 802.1AS",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Revision project of 802.1AS"
+  }
+ ],
+ "IEEE 802.1ASdm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1AS amendment, hot standby"
+  }
+ ],
+ "IEEE 802.1ASdn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1AS amendment"
+  }
+ ],
+ "IEEE 802.1ASdn-2024": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.1AS amendment."
+  }
+ ],
+ "IEEE 802.1ASds": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1AS amendment"
+  }
+ ],
+ "IEEE 802.1ASds-2026": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1AS amendment"
+  }
+ ],
+ "IEEE 802.1ASeb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1AS amendment"
+  }
+ ],
+ "IEEE 802.1ASed-2026": [
+  {
+   "first_why": "Real amendment but year-suffixed name",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.1ASed",
+   "outcome": "left: alias of '802.1ASed', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Year-suffixed edition of the 802.1ASed amendment"
+  }
+ ],
+ "IEEE 802.1AXdz-2025": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1AX amendment"
   }
  ],
  "IEEE 802.1B-1992": [
@@ -482,6 +1360,70 @@
    "verdict": "alias",
    "when": "2026-12-22 05:32 UTC",
    "why": "Year-suffixed edition of historical 802.1B (LAN management)."
+  },
+  {
+   "of": "802.1B",
+   "outcome": "left: alias of '802.1B', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Year edition of historical 802.1B"
+  }
+ ],
+ "IEEE 802.1BA-2011/Cor1-2016": [
+  {
+   "of": "802.1BA",
+   "outcome": "aliased to Audio Video Bridging",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Corrigendum of 802.1BA"
+  }
+ ],
+ "IEEE 802.1CB-Rev": [
+  {
+   "of": "802.1CB",
+   "outcome": "aliased to 802.1CB",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Revision project of 802.1CB"
+  }
+ ],
+ "IEEE 802.1DC-2024": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1 standard (DC)"
+  }
+ ],
+ "IEEE 802.1DG-2025": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.1 standard (TSN profile for automotive Ethernet)."
+  }
+ ],
+ "IEEE 802.1DP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1 standard"
+  }
+ ],
+ "IEEE 802.1DU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1 amendment"
   }
  ],
  "IEEE 802.1E-1990": [
@@ -500,6 +1442,14 @@
    "verdict": "alias",
    "when": "2026-12-22 05:32 UTC",
    "why": "Year-suffixed edition of historical 802.1E (system load protocol)."
+  },
+  {
+   "of": "802.1E",
+   "outcome": "left: alias of '802.1E', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Year edition of historical 802.1E"
   }
  ],
  "IEEE 802.1F-1993": [
@@ -518,6 +1468,14 @@
    "verdict": "alias",
    "when": "2026-12-22 05:32 UTC",
    "why": "Year-suffixed edition of 802.1F (management information definitions)."
+  },
+  {
+   "of": "802.1F",
+   "outcome": "left: alias of '802.1F', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Year edition of historical 802.1F"
   }
  ],
  "IEEE 802.1G-1996": [
@@ -536,6 +1494,231 @@
    "verdict": "alias",
    "when": "2026-12-22 05:32 UTC",
    "why": "Year-suffixed edition of 802.1G (remote MAC bridging)."
+  },
+  {
+   "of": "802.1G",
+   "outcome": "left: alias of '802.1G', which is no tiered answer",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Year edition of historical 802.1G"
+  }
+ ],
+ "IEEE 802.1Q-Rev": [
+  {
+   "of": "802.1Q",
+   "outcome": "aliased to 802.1Q",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Revision project of 802.1Q"
+  }
+ ],
+ "IEEE 802.1Qcc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1Q amendment, stream reservation enhancements"
+  }
+ ],
+ "IEEE 802.1Qch-2017": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1Q amendment"
+  }
+ ],
+ "IEEE 802.1Qci-2017": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1Q amendment (PSFP)"
+  }
+ ],
+ "IEEE 802.1Qcj-2023": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1Q amendment"
+  }
+ ],
+ "IEEE 802.1Qcp-2018": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.1Q amendment."
+  }
+ ],
+ "IEEE 802.1Qcr-2020": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1Q amendment"
+  }
+ ],
+ "IEEE 802.1Qcw-2023": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.1Q amendment."
+  }
+ ],
+ "IEEE 802.1Qcx-2020": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.1Q amendment."
+  }
+ ],
+ "IEEE 802.1Qcy-2019": [
+  {
+   "outcome": "left: the precision guard flagged it (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1Q amendment"
+  }
+ ],
+ "IEEE 802.1Qcz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1Q amendment, congestion isolation"
+  }
+ ],
+ "IEEE 802.1Qcz-2023": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1Q amendment"
+  }
+ ],
+ "IEEE 802.1Qdd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1Q amendment, resource allocation protocol"
+  }
+ ],
+ "IEEE 802.1Qdj": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1Q amendment project"
+  }
+ ],
+ "IEEE 802.1Qdj-2024": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1Q amendment"
+  }
+ ],
+ "IEEE 802.1Qdq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1Q amendment project"
+  }
+ ],
+ "IEEE 802.1Qdt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1Q amendment project"
+  }
+ ],
+ "IEEE 802.1Qdv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1Q amendment project"
+  }
+ ],
+ "IEEE 802.1Qdw": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1Q amendment project"
+  }
+ ],
+ "IEEE 802.1Qdx-2024": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.1Q amendment."
+  }
+ ],
+ "IEEE 802.1Qdy-2025": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.1Q amendment."
+  }
+ ],
+ "IEEE 802.1Qee": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1Q amendment project"
+  }
+ ],
+ "IEEE 802.1aq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Shortest Path Bridging, real 802.1 amendment"
+  }
+ ],
+ "IEEE 802.1p": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "802.1p is a real, well-known priority tagging standard."
   }
  ],
  "IEEE 802.21 (Media Independent Handover)": [
@@ -552,6 +1735,139 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:32 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:36 UTC",
+   "why": ""
+  }
+ ],
+ "IEEE 802.21.1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real: Media Independent Services Framework"
+  }
+ ],
+ "IEEE 802.21a": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.21 security extensions amendment"
+  }
+ ],
+ "IEEE 802.22.1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real: interference protection for low-power licensed devices"
+  }
+ ],
+ "IEEE 802.22.2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real: 802.22 deployment recommended practice"
+  }
+ ],
+ "IEEE 802.22b": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.22 amendment for broadband monitoring"
+  }
+ ],
+ "IEEE 802.3br": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.3 amendment (interspersing express traffic)"
+  }
+ ],
+ "IEEE 802.3bs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.3 amendment (200GbE)"
+  }
+ ],
+ "IEEE 802.3bu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "802.3bu is a real amendment (Power over Data Lines)."
+  }
+ ],
+ "IEEE 802.3da": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.3 amendment, listed on Wikipedia"
+  }
+ ],
+ "IEEE 802.3dd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.3 amendment, listed on Wikipedia"
+  }
+ ],
+ "IEEE 802.3dg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.3 amendment (100BASE-T1L)"
+  }
+ ],
+ "IEEE P802.1DGei": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1DG amendment project"
+  }
+ ],
+ "IEEE P802.1EH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1 project"
+  }
+ ],
+ "IEEE P802.1EJ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Real 802.1 project"
   }
  ],
  "IsoEthernet": [
@@ -561,6 +1877,18 @@
    "verdict": "accept",
    "when": "2026-12-18 02:58 UTC",
    "why": "IsoEthernet is the common name of IEEE 802.9"
+  }
+ ],
+ "LLDCN": [
+  {
+   "first_why": "Lossless Data Center Networks is a Nendica report, not a numbered standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Nendica report, not an IEEE 802 standard"
   }
  ],
  "Li-Fi (IEEE 802.11bb)": [
@@ -577,6 +1905,34 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:32 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:36 UTC",
+   "why": ""
+  }
+ ],
+ "Local Address Study Group": [
+  {
+   "first_why": "A study group with no number; the scope is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Unnumbered study group, not a standard or numbered group"
+  }
+ ],
+ "Long Reach": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Long Reach Ethernet is a vendor brand, not a numbered standard."
   }
  ],
  "MAC Bridges": [
@@ -587,6 +1943,54 @@
    "verdict": "alias",
    "when": "2026-12-18 02:58 UTC",
    "why": "802.1D is titled MAC Bridges"
+  }
+ ],
+ "MAC Data Security Study Group": [
+  {
+   "first_why": "A study group with no number; the scope is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Unnumbered study group, not a standard or numbered group"
+  }
+ ],
+ "Maintenance Task Group (IEEE 802.1)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:36 UTC",
+   "why": ""
+  }
+ ],
+ "Mobile WiMAX (IEEE 802.16e)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:36 UTC",
+   "why": ""
+  }
+ ],
+ "MultiGBASE-T1 (IEEE 802.3ch)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:36 UTC",
+   "why": ""
+  }
+ ],
+ "Multiple MAC Registration Protocol (MMRP, IEEE 802.1ak)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:36 UTC",
+   "why": ""
   }
  ],
  "Multiple Registration Protocol": [
@@ -611,6 +2015,178 @@
    "verdict": "alias",
    "when": "2026-12-22 05:32 UTC",
    "why": "Name of the 802.1ak amendment"
+  },
+  {
+   "first_why": "MRP is 802.1ak, named by title; scope ruling needed",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "MRP, the protocol defined by IEEE 802.1ak, usually named this way"
+  }
+ ],
+ "Multiple Spanning Tree Instance (MSTI, IEEE 802.1s)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:36 UTC",
+   "why": ""
+  }
+ ],
+ "Multiple Stream Registration Protocol (MSRP, IEEE 802.1Qat)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:36 UTC",
+   "why": ""
+  }
+ ],
+ "Multiple VLAN Registration Protocol (MVRP, IEEE 802.1ak)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:36 UTC",
+   "why": ""
+  }
+ ],
+ "Nendica": [
+  {
+   "first_why": "An IEEE 802 activity with no 802 number.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Industry Connections activity, not a standard or numbered group"
+  }
+ ],
+ "OmniRAN Task Group": [
+  {
+   "first_why": "OmniRAN is an 802.1 task group without a number; scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Unnumbered task group name, not a standard or numbered group"
+  }
+ ],
+ "P802.1AE-2018-Rev": [
+  {
+   "of": "IEEE 802.1AE",
+   "outcome": "aliased to 802.1AE",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Revision project of 802.1AE-2018."
+  }
+ ],
+ "P802.1AEef Ascon Cipher Suite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.1AE amendment project."
+  }
+ ],
+ "P802.1AR-2018-Rev": [
+  {
+   "of": "IEEE 802.1AR",
+   "outcome": "aliased to IEEE 802.1AR",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Revision project of 802.1AR-2018."
+  }
+ ],
+ "P802.1AReg Support for ML-DSA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.1AR amendment project."
+  }
+ ],
+ "P802.1ASeb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.1AS amendment project."
+  }
+ ],
+ "P802.1CBec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.1CB amendment project."
+  }
+ ],
+ "P802.1DGei": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.1DG amendment project."
+  }
+ ],
+ "P802.1DU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.1 project."
+  }
+ ],
+ "P802.1EH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.1 project."
+  }
+ ],
+ "P802.1EJ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.1 project."
+  }
+ ],
+ "P802.1Qdt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "A real 802.1Q amendment project."
+  }
+ ],
+ "P802.1X-2020-Rev": [
+  {
+   "of": "IEEE 802.1X",
+   "outcome": "aliased to 802.1X",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Revision project of 802.1X-2020."
   }
  ],
  "P802.1aa": [
@@ -633,6 +2209,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:32 UTC",
    "why": "Real IEEE 802.1 project, an amendment to 802.1X"
+  },
+  {
+   "first_why": "P-prefixed project designation; unclear whether it counts",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "IEEE 802.1 project designation; scope includes the project behind standards"
   }
  ],
  "P802.1r": [
@@ -655,6 +2241,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:32 UTC",
    "why": "802.1r, real 802.1 amendment project (GPRP), listed on IEEE 802.1 page"
+  },
+  {
+   "first_why": "P-prefixed project designation; unclear whether it counts",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "IEEE 802.1 project designation, listed on the 802.1 page"
   }
  ],
  "P802.1y": [
@@ -677,6 +2273,16 @@
    "verdict": "accept",
    "when": "2026-12-22 05:32 UTC",
    "why": "802.1y, real 802.1D maintenance amendment project listed on IEEE 802.1 page"
+  },
+  {
+   "first_why": "P-prefixed project designation; unclear whether it counts",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "IEEE 802.1 project designation, listed on the 802.1 page"
   }
  ],
  "P802.1z": [
@@ -699,6 +2305,28 @@
    "verdict": "accept",
    "when": "2026-12-22 05:32 UTC",
    "why": "802.1z, real 802.1 project listed on IEEE 802.1 page; withdrawn still counts"
+  },
+  {
+   "first_why": "P-prefixed project designation; unclear whether it counts",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "IEEE 802.1 project designation, listed on the 802.1 page"
+  }
+ ],
+ "RTMI": [
+  {
+   "first_why": "The RTMI term is unclear; it is not clearly an 802 standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Mobile technology term, not an IEEE 802 standard"
   }
  ],
  "StarLAN": [
@@ -714,6 +2342,18 @@
    "why": "StarLAN 1BASE5 is the common name of the 802.3e amendment"
   }
  ],
+ "UWB": [
+  {
+   "first_why": "UWB is a technology, tied to 802.15.3a but not a standard name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Radio technology used by 802.15.3a/4a/4z, not a standard's name"
+  }
+ ],
  "Ultra High Reliability (UHR)": [
   {
    "first_why": "Name of the 802.11bn project; not an 802 number",
@@ -725,6 +2365,18 @@
    "verdict": "alias",
    "when": "2026-12-18 02:58 UTC",
    "why": "Ultra High Reliability is the 802.11bn project name"
+  }
+ ],
+ "ViNR": [
+  {
+   "first_why": "The ViNR term is unclear; it is not clearly an 802 standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "unsure",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Unknown term on the 802.16 page; unclear if it is a standard"
   }
  ],
  "Virtual Bridged Local Area Networks (802.1Q)": [
@@ -740,6 +2392,13 @@
    "run": "precision check 1/1",
    "verdict": "not asked",
    "when": "2026-12-22 05:32 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:36 UTC",
    "why": ""
   }
  ],
@@ -770,6 +2429,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:32 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:36 UTC",
+   "why": ""
   }
  ],
  "Wi-Fi 5 (802.11ac)": [
@@ -786,6 +2452,232 @@
    "verdict": "not asked",
    "when": "2026-12-22 05:32 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "not asked",
+   "when": "2026-12-23 04:36 UTC",
+   "why": ""
+  }
+ ],
+ "WiBAS": [
+  {
+   "first_why": "WiBAS is a vague term; its 802 link is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Proprietary LMDS broadband system brand, not an IEEE 802 standard"
+  }
+ ],
+ "at": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare amendment suffix, not an identifiable standard without its number."
+  }
+ ],
+ "bz": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "ca": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "cb": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "cc": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "cd": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment; the Compact disc match is a namesake."
+  }
+ ],
+ "ce": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "cg": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "ch": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "ck": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "cm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "cn": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "cp": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "cq": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "cr": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "cs": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "ct": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "cu": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment; the copper symbol is a namesake."
+  }
+ ],
+ "cv": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "cw": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "cx": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "cy": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
+  }
+ ],
+ "cz": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): IEEE 802.1Qcy-2019 (The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.); IEEE 802.19.3 (Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:36 UTC",
+   "why": "Bare suffix fragment, not a standard name."
   }
  ]
 }

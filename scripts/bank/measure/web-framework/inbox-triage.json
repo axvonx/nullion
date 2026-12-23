@@ -9,6 +9,53 @@
    "verdict": "accept",
    "when": "2026-12-18 02:57 UTC",
    "why": "Microsoft's named Ajax framework for building ASP.NET web applications."
+  },
+  {
+   "first_why": "Extension set for ASP.NET, arguably a framework but may count as part of ASP.NET.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Microsoft's named Ajax framework for building ASP.NET web applications."
+  }
+ ],
+ "Agoo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Agoo is a Ruby/C HTTP server with web app support, benchmarked."
+  }
+ ],
+ "Analog": [
+  {
+   "of": "AnalogJS",
+   "outcome": "left: alias of 'AnalogJS', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "alias",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Analog is the common short name of AnalogJS meta-framework."
+  }
+ ],
+ "Beego": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Beego is a Go web framework."
+  }
+ ],
+ "Buffalo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Buffalo (gobuffalo) is a Go web framework."
   }
  ],
  "CGI.pm": [
@@ -23,6 +70,42 @@
    "why": "A Perl CGI module or library, not a web framework."
   }
  ],
+ "Camping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Camping is a small Ruby web framework by why the lucky stiff."
+  }
+ ],
+ "Caveman2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Caveman2 is a Common Lisp web framework."
+  }
+ ],
+ "Chi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "chi is a Go HTTP router/framework for services."
+  }
+ ],
+ "CppCMS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "CppCMS is a C++ web application framework."
+  }
+ ],
  "Crypton": [
   {
    "first_why": "Crypton framework is obscure; unclear whether it is a real web framework.",
@@ -35,6 +118,15 @@
    "why": "Real SpiderOak JavaScript framework for zero-knowledge web applications."
   }
  ],
+ "Cuba": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Cuba is a Ruby microframework for web apps."
+  }
+ ],
  "Eclipse Mojarra": [
   {
    "outcome": "accepted",
@@ -42,6 +134,33 @@
    "verdict": "accept",
    "when": "2026-12-18 02:57 UTC",
    "why": "Mojarra is the Jakarta Faces reference implementation, a Java web framework listed in comparison."
+  }
+ ],
+ "Elysia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Elysia is a Bun/TypeScript web framework."
+  }
+ ],
+ "FastEndpoints": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "FastEndpoints is a .NET web API framework."
+  }
+ ],
+ "Fresh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Fresh is a Deno web framework."
   }
  ],
  "Fuse Services Framework": [
@@ -56,6 +175,108 @@
    "why": "CXF-based framework for building web and HTTP services."
   }
  ],
+ "Fusebox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Fusebox is a ColdFusion/PHP web application framework."
+  }
+ ],
+ "Giraffe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Giraffe is an F# functional web framework on ASP.NET Core."
+  }
+ ],
+ "Gorilla": [
+  {
+   "outcome": "left: the precision guard flagged it (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Gorilla is a Go web toolkit including mux; real, documented."
+  }
+ ],
+ "Grape": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Grape is a Ruby REST-like API framework."
+  }
+ ],
+ "H2O mruby": [
+  {
+   "first_why": "H2O mruby is an mruby handler for H2O server; framework status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "mruby scripting handler inside the H2O web server; a server feature, not a framework."
+  }
+ ],
+ "Hanami": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Hanami is a Ruby web framework."
+  }
+ ],
+ "Iris": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Iris is a Go web framework."
+  }
+ ],
+ "Jester": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Jester is a Nim web framework."
+  }
+ ],
+ "Lapis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Lapis is a Lua/MoonScript web framework for OpenResty."
+  }
+ ],
+ "Lumen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Lumen is Laravel's PHP micro-framework."
+  }
+ ],
+ "Luminus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Luminus is a Clojure web framework."
+  }
+ ],
  "Microsoft Silverlight": [
   {
    "first_why": "Browser plugin RIA framework, client-side; not clearly a web application framework.",
@@ -66,6 +287,25 @@
    "verdict": "accept",
    "when": "2026-12-18 02:57 UTC",
    "why": "Wikipedia categorizes it under rich web application frameworks."
+  },
+  {
+   "first_why": "Browser plugin RIA framework, client-side; not clearly a web application framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Wikipedia categorizes it under rich web application frameworks."
+  }
+ ],
+ "Nancy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Nancy (NancyFx) is a .NET web framework."
   }
  ],
  "Neos Flow": [
@@ -76,6 +316,22 @@
    "verdict": "alias",
    "when": "2026-12-18 02:57 UTC",
    "why": "Neos Flow is the PHP framework, also known as Flow."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Neos Flow is a PHP web application framework."
+  }
+ ],
+ "Nitrogen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Nitrogen is an Erlang web framework."
   }
  ],
  "Nodal": [
@@ -90,6 +346,24 @@
    "why": "Real Node.js framework for building API servers."
   }
  ],
+ "Oak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Oak is a middleware framework for Deno HTTP servers."
+  }
+ ],
+ "Ocsigen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Ocsigen is an OCaml web framework."
+  }
+ ],
  "OpenSilver": [
   {
    "first_why": "Silverlight reimplementation for .NET/WebAssembly web apps; client-side framework, borderline.",
@@ -99,6 +373,16 @@
    "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): OpenSilver (Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight.); Microsoft Silverlight (Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side.); ASP.NET AJAX (Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET.)",
    "verdict": "accept",
    "when": "2026-12-18 02:57 UTC",
+   "why": "Open-source framework for building web apps in C#/XAML via WebAssembly."
+  },
+  {
+   "first_why": "Silverlight reimplementation for .NET/WebAssembly web apps; client-side framework, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
    "why": "Open-source framework for building web apps in C#/XAML via WebAssembly."
   }
  ],
@@ -126,6 +410,126 @@
    "why": "Named open-source framework for web-based widget applications."
   }
  ],
+ "Qwik": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Qwik is a web framework with resumability."
+  }
+ ],
+ "Qwik City": [
+  {
+   "first_why": "Qwik City is Qwik's meta-framework; separate or alias of Qwik unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Qwik's distinct routing meta-framework, like Next.js to React; later renamed Qwik Router."
+  }
+ ],
+ "Rack::App": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Rack::App is a real Ruby web framework on Rack."
+  }
+ ],
+ "Rage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Rage is a real Ruby web framework, Rails-like, fiber-based."
+  }
+ ],
+ "RedwoodJS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "RedwoodJS is a full-stack JavaScript web framework."
+  }
+ ],
+ "Revel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Revel is a Go web framework."
+  }
+ ],
+ "Roda": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Roda is a Ruby web framework."
+  }
+ ],
+ "Scotty": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Scotty is a Haskell web framework."
+  }
+ ],
+ "ServiceStack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "ServiceStack is a .NET web services framework."
+  }
+ ],
+ "Slim": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Slim is a PHP micro framework."
+  }
+ ],
+ "SolidJS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "SolidJS is a JavaScript UI framework, used for web apps."
+  }
+ ],
+ "SolidStart": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "SolidStart is a meta-framework for building web apps with Solid."
+  }
+ ],
+ "Suave": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "Suave is an F# web server framework."
+  }
+ ],
  "WCF Data Services": [
   {
    "first_why": "OData service framework for .NET; builds HTTP services, borderline.",
@@ -138,6 +542,15 @@
    "why": ".NET framework for building OData REST HTTP services."
   }
  ],
+ "WebWork": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "accept",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "WebWork is a Java web framework, merged into Struts 2."
+  }
+ ],
  "Windows Communication Foundation": [
   {
    "outcome": "accepted",
@@ -145,6 +558,24 @@
    "verdict": "accept",
    "when": "2026-12-18 02:57 UTC",
    "why": "WCF is a .NET framework for building web services and HTTP services."
+  }
+ ],
+ "rack-sequel": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "TechEmpower benchmark variant combining Rack with Sequel ORM, not a framework itself."
+  }
+ ],
+ "rage-sequel": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Gorilla (Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty.)",
+   "verdict": "reject",
+   "when": "2026-12-23 04:32 UTC",
+   "why": "TechEmpower benchmark variant of Rage with Sequel ORM, not a separate framework."
   }
  ]
 }

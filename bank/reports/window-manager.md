@@ -332,3 +332,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/window-manager.md: 0.
 - Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:43 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 7/10; flagged (stayed in the Inbox): Vivarium (Source line is just 'None'; Wikipedia article is a namesake (enclosure for animals). Can't confirm a window manager.); HashTWM (No source line and I can't confirm a window manager by this name exists; unsure, so reject.); Lipstick (Lipstick is a Sailfish/Nemo UI homescreen framework built on a Qt Wayland compositor; it is more shell than a named window manager, and the Wikipedia article is a namesake.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Mahogany, catwm, deepin-wm, dminiwm, Hildon Desktop, howm, ukwm.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/window-manager.md: 1.
+- Left for you in the Inbox: 11 (11 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

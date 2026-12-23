@@ -161,11 +161,8 @@ id: linux-errno · domain: os-systems · status: approved
 - ENOTRECOVERABLE (auto)
 - EOVERFLOW (auto)
 - ERECALLCONFLICT (auto)
+- EIOCBRETRY (auto)
 
 ## Bit Flip
 - EJUKEBOX
   note: EJUKEBOX (528) mirrors NFSv3's NFS3ERR_JUKEBOX, named for tape-jukebox hierarchical storage, and means 'try again later' while the server fetches the file from a tape robot.
-
-## Inbox
-- EIOCBRETRY (suggested: heisenbug)
-- EREMDEV (suggested: heisenbug)

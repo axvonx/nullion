@@ -216,3 +216,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/dns-record-type.md: 3.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:33 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 0/5; flagged (stayed in the Inbox): AIDISCA (IANA lists AIDISCA, but it's not a registered RR type; it's likely a registry entry in a different table (e.g. DNS-SD/service or EDNS-related). Unsure it is an RR type, so reject.); AIINDEX (Appears on the IANA DNS parameters page, but I can't confirm it has a registered TYPE number; likely a newer registry entry other than an RR type. Reject when unsure.); IPN (IPN appears in the IANA page, but not as a registered RR type I know; likely part of another table (e.g. URI/NAPTR or DTN-related). Reject when unsure.); NXNAME (NXNAME is a pseudo-type (RFC 9824 compact denial of existence) used in NSEC type bitmaps, with no zone data; it is out of scope as a query/meta type. The listed form 'NXNAME/nxname-completed-template' is also a registry line, not a clean name.); CLA (CLA on the IANA DNS parameters page is not a known RR type with a TYPE number (probably a Class/other registry item or an abbreviation). Reject when unsure.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/dns-record-type.md: 6.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

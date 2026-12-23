@@ -15,20 +15,6 @@
    "when": "2026-12-22"
   }
  ],
- "Ada-KV": [
-  {
-   "source": "github:NVIDIA/kvpress README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called AdaKV",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Aging": [
   {
    "source": "model memory",
@@ -54,6 +40,14 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Block Padding LRU",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "Belady's MIN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Page_replacement_algorithm",
+   "text": "the theoretically optimal page replacement algorithm",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -227,20 +221,6 @@
    "when": "2026-12-07"
   }
  ],
- "In-cache LFU": [
-  {
-   "source": "github:icarus-sim/icarus icarus/models/cache/policies.py",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called In-Cache-LFU",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "LB-CLOCK": [
   {
    "source": "model memory",
@@ -253,6 +233,26 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Learning From OPT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "LFU": [
+  {
+   "source": "github:icarus-sim/icarus icarus/models/cache/policies.py",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called In-Cache-LFU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Perfect-LFU",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -379,14 +379,6 @@
    "when": "2026-12-22"
   }
  ],
- "Page Fault Frequency": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PFF",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Parrot": [
   {
    "source": "model memory",
@@ -395,44 +387,10 @@
    "when": "2026-12-22"
   }
  ],
- "Perfect LFU": [
-  {
-   "source": "github:icarus-sim/icarus icarus/models/cache/policies.py",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Perfect-LFU",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Pitkow/Recker": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pitkow-Recker",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "PyramidKV": [
-  {
-   "source": "github:HuangOwen/Awesome-LLM-Compression README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "github:NVIDIA/kvpress README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Pyramid KV",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

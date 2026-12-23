@@ -97,3 +97,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/tcp-congestion-control-algorithm.md: 0.
 - Left for you in the Inbox: 6 (5 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:42 UTC (Sonnet; its 18 unsure to Opus, which answered 18; precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.))
+
+- Accepted into their suggested tiers as (auto), no source names them (42): 4CP, ABC, Astraea, Aurora, BBR nanqinlang, BBRplus, CARD, DX, DeepCC, EWTCP, ExLL, GEMINI, Indigo, JTCP, LEDBAT++, LIA, Layered TCP, MOCC, MPCC, NF-TCP, New-CWV, Nimbus, Orca, PCC Proteus, PERT, PowerTCP, PropRate, QTCP, RemyCC, SEARCH, Sage, Sync-TCP, TCP Brutal, TCP CERL, TCP DUAL, TCP Noordwijk, TCP Peach+, TCP-Bolt, Tri-S, Vegas-A, XMP, ecMTCP.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/tcp-congestion-control-algorithm.md: 2.
+- Left for you in the Inbox: 7 (6 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

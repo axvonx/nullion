@@ -201,3 +201,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/socket-address-family.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-23 04:41 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AF_RESERVED_36 (Placeholder reserved slot in socket.h, not a named family kind.); AF_UTUN (utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers.))
+
+- Accepted into their suggested tiers as (auto), no source names them (32): AF_12844, AF_802, AF_BAN, AF_CLUSTER, AF_CNT, AF_DIVERT, AF_E164, AF_ENCAP, AF_GOSIP, AF_ICLFXBM, AF_IEEE80211, AF_INET6_SDP, AF_INET_OFFLOAD, AF_INET_SDP, AF_INTF, AF_MULTIPATH, AF_NBS, AF_NCA, AF_NDD, AF_NETDES, AF_NIT, AF_OROUTE, AF_OSINET, AF_POLICY, AF_PPP, AF_RAW, AF_RIF, AF_SCLUSTER, AF_SLOW, AF_TCNPROCESS, AF_TELEPHONY, AF_TRILL.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/socket-address-family.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

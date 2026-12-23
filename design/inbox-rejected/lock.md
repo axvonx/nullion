@@ -27,3 +27,7 @@ Lines removed as not types of lock. Move one back to the bank's Inbox to rescue 
 - Automatic mutual exclusion (suggested: race) — Programming paradigm replacing locks with atomic sections, not a lock
 - Distributed lock manager (suggested: leak) — Lock-managing system component, not a type of lock itself
 - Double-ended synchronization (suggested: heisenbug) — Synchronization of double-ended queue ends; control scheme, not a lock type.
+
+## 2026-12-23
+
+- hlist_bl lock (suggested: heisenbug) — A list data structure using a bit spinlock, not a lock name

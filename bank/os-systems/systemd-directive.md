@@ -70,9 +70,17 @@ id: systemd-directive · domain: os-systems · status: approved
 
 ## Memory leak
 - Timestamping (auto)
+- IOReadBandwidthMax (auto)
+- IOWriteBandwidthMax (auto)
 
 ## Race condition
 - Symlinks (auto)
+- BlockIODeviceWeight (auto)
+- BlockIOReadBandwidth (auto)
+- BlockIOWriteBandwidth (auto)
+- IOReadIOPSMax (auto)
+- IOWriteIOPSMax (auto)
+- StartupCPUShares (auto)
 
 ## Heisenbug
 - AcceptFileDescriptors (auto)
@@ -230,7 +238,7 @@ id: systemd-directive · domain: os-systems · status: approved
 - TasksMax (auto)
 - CPUWeight | CPUShares (auto)
 - SyslogIdentifier (auto)
-- ReadWritePaths (auto)
+- ReadWritePaths | ReadWriteDirectories (auto)
 - OOMPolicy (auto)
 - SuccessExitStatus (auto)
 - AccuracySec (auto)
@@ -404,14 +412,14 @@ id: systemd-directive · domain: os-systems · status: approved
 - CPUQuotaPeriodSec (auto)
 - TimeoutCleanSec (auto)
 - PrivateDevices (auto)
-- ReadOnlyPaths (auto)
+- ReadOnlyPaths | ReadOnlyDirectories (auto)
 - Slice (auto)
 - BlockIOAccounting | IOAccounting (auto)
 - CPUAffinity (auto)
 - CoredumpFilter (auto)
 - DeviceAllow (auto)
 - DevicePolicy (auto)
-- InaccessiblePaths (auto)
+- InaccessiblePaths | InaccessibleDirectories (auto)
 - MemoryLow (auto)
 - MemoryMin (auto)
 - TemporaryFileSystem (auto)
@@ -518,6 +526,8 @@ id: systemd-directive · domain: os-systems · status: approved
 - Tags (auto)
 - SmackLabelIPOut (auto)
 - MountImage (auto)
+- IODeviceLatencyTargetSec (auto)
+- StartupBlockIOWeight (auto)
 
 ## Bit Flip
 - RemoveIPC
@@ -525,17 +535,3 @@ id: systemd-directive · domain: os-systems · status: approved
 
 ## Inbox
 - OOMRules (suggested: heisenbug)
-- BlockIODeviceWeight (suggested: race)
-- BlockIOReadBandwidth (suggested: race)
-- BlockIOWriteBandwidth (suggested: race)
-- IODeviceLatencyTargetSec (suggested: heisenbug)
-- IOReadBandwidthMax (suggested: leak)
-- IOReadIOPSMax (suggested: race)
-- IOWriteBandwidthMax (suggested: leak)
-- IOWriteIOPSMax (suggested: race)
-- InaccessibleDirectories (suggested: leak)
-- NetClass (suggested: heisenbug)
-- ReadOnlyDirectories (suggested: race)
-- ReadWriteDirectories (suggested: race)
-- StartupBlockIOWeight (suggested: heisenbug)
-- StartupCPUShares (suggested: race)

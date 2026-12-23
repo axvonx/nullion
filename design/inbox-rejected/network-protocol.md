@@ -1322,3 +1322,39 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Bell 202 (suggested: heisenbug) — Modem standard (modulation), not a network protocol.
 - Cisco Compatible EXtensions (suggested: heisenbug) — Vendor certification program for Wi-Fi extensions, not a single protocol.
 - New IP (suggested: race) — Proposed Huawei architecture, never specified as a protocol standard.
+
+## 2026-12-23
+
+- STREAM | RFC 1819 (suggested: race) — Internet Stream Protocol is called ST or ST2, not STREAM.
+- HI2Operations (suggested: heisenbug) — ASN.1 module for lawful interception, not a protocol name
+- OBD-2 (suggested: race) — Umbrella diagnostics standard spanning several protocols, not one protocol.
+- OPC DA (suggested: heisenbug) — COM/DCOM interface specification, an API rather than a protocol.
+- OPC HDA (suggested: heisenbug) — COM/DCOM interface specification, an API rather than a protocol.
+- RSS (suggested: npe) — Feed format, not a communication protocol
+- TCP/IP (suggested: off-by-one) — Protocol suite, not a single protocol.
+- ACP 133 (suggested: heisenbug) — ASN.1 directory schema module, not a protocol
+- cbrs-oids (suggested: heisenbug) — OID definitions module, not a protocol.
+- cdt (suggested: heisenbug) — Compressed data type, a format rather than a protocol.
+- COSEM (suggested: heisenbug) — Energy-metering object model; DLMS is the protocol that carries it.
+- diaspora* (suggested: race) — Social network software, not a protocol.
+- ess (suggested: heisenbug) — S/MIME Enhanced Security Services, message extensions, not a protocol.
+- glow (suggested: heisenbug) — Ember+ Glow is the data schema carried over S101, not a protocol.
+- H.450 ROS (suggested: race) — A fragment: the remote-operations element used inside H.450.
+- IEEE 1609.2 | ieee1609dot2 (suggested: heisenbug) — Standard number defining secure message formats, not a protocol name.
+- ISDN-SUP (suggested: heisenbug) — Wireshark module name for ISDN supplementary services, not a protocol name.
+- E2SM-KPM v2 | kpm-v2 (suggested: heisenbug) — O-RAN E2 service model: message content definitions carried over E2AP.
+- LI-PS-PDU (suggested: heisenbug) — Lawful intercept PDU format, not a protocol.
+- LIX2 (suggested: heisenbug) — Lawful-intercept X2 IRI record definitions, a record format.
+- lixer (suggested: heisenbug) — XER encoding module for lawful-intercept records, not a protocol.
+- MPEG-PES (suggested: leak) — MPEG packetized stream format, not a protocol.
+- MUDURL (suggested: race) — MUD URL extension field, not a protocol.
+- novell_pkis (suggested: heisenbug) — Novell PKI ASN.1 module, not a protocol.
+- PKCS #10 | pkcs10 (suggested: heisenbug) — PKCS #10 is a certificate request format, not a protocol.
+- PKCS #12 | pkcs12 (suggested: heisenbug) — PKCS #12 is a file format, not a protocol.
+- PRES (suggested: race) — Wireshark abbreviation for the OSI presentation protocol; players would not type it.
+- pump.io (suggested: race) — pump.io is server software, though it implements the ActivityPump API.
+- RC-v3 (suggested: heisenbug) — O-RAN E2SM RAN Control v3 service model, not a protocol.
+- SGP.22 (suggested: race) — GSMA specification number, not a protocol name.
+- SGP.32 (suggested: heisenbug) — GSMA specification number, not a protocol name.
+- TETRA (suggested: race) — Trunked radio system standard suite, not a single protocol.
+- wlancertextn (suggested: heisenbug) — wlancertextn is an ASN.1 module name, not a protocol.
