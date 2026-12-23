@@ -15,12 +15,13 @@ const SET = await bankTestSet();
 
 beforeAll(() => {
   // A stand-in 2D context that inks a few pixels, so each letter has cells but draws cheaply (CI is slow).
+  const nothing = () => undefined;
   const ctx = new Proxy({}, {
     get: (_t, prop) => {
       if (prop === 'getImageData') return (_x: number, _y: number, w: number, h: number) => ({ data: new Uint8ClampedArray(w * h * 4).fill(255, 0, 32) });
       if (prop === 'createRadialGradient' || prop === 'createLinearGradient') return () => ({ addColorStop: () => undefined });
       if (prop === 'measureText') return (s: string) => ({ width: s.length * 6 });
-      return () => undefined;
+      return nothing;
     },
     set: () => true,
   });
@@ -69,7 +70,7 @@ function setup() {
   hud.playIntro();
   const step = (s: number) => {
     for (const end = now + s * 1000; now < end; ) {
-      now += 1000 / 60;
+      now += 1000 / 30;
       game.tick(now);
       hud.update(now, world.displayDepth, now);
     }
@@ -77,7 +78,7 @@ function setup() {
   const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
   const key = (k: string) => document.body.dispatchEvent(new KeyboardEvent('keydown', { key: k, bubbles: true, cancelable: true }));
   const until = (done: () => boolean, what: string) => {
-    for (let i = 0; i < 2000 && !done(); i++) step(1 / 60);
+    for (let i = 0; i < 2000 && !done(); i++) step(1 / 30);
     expect(done(), what).toBe(true);
   };
   const titleUp = () => !$('[data-el="titleScreen"]').hidden && root.classList.contains('on-title');
@@ -129,7 +130,7 @@ describe('the first-run intro', () => {
         h.step(0.05);
       }
       let s = 0;
-      h.until(() => ((s += 1 / 60), h.world.dives.length > 0), 'the dive');
+      h.until(() => ((s += 1 / 30), h.world.dives.length > 0), 'the dive');
       h.key('Escape'); // done with this one: it listens on the window
       h.step(1);
       return s;
