@@ -1,0 +1,96 @@
+[
+ {
+  "sketch": "mode-hat-kernel-entry",
+  "verdict": "sign",
+  "says": "A little robot hops over a line and its cap changes colour.",
+  "plan": "The cap becomes a gold crown on the far side of the line, with a gleam, and turns back into the cap on the way home.",
+  "says_after": "A little robot hops over a line and becomes a king, then hops back and is ordinary again."
+ },
+ {
+  "sketch": "picky-toad-kernel-entry",
+  "verdict": "sign",
+  "says": "A frog eats bugs and a box bounces off its mouth.",
+  "plan": "A red cross pops up as the square one bounces and stays while the mouth is shut.",
+  "says_after": "A toad eats the little flies and says no to the box."
+ },
+ {
+  "sketch": "slip-mouth-kernel-entry",
+  "verdict": "sign",
+  "says": "A post box takes a letter, its lid jumps and it spits out a yellow card.",
+  "plan": "A red cross pops up with the shrug, then drops onto the ticket, so what comes back is visibly a no.",
+  "says_after": "A post box takes a letter and hands it back marked with a red cross."
+ },
+ {
+  "sketch": "two-face-post-kernel-entry",
+  "verdict": "sign",
+  "says": "A post walks along and turns round to show another face.",
+  "plan": "A padlock over its head, shut and red on the sleepy face, open and green on the wide-awake one.",
+  "says_after": "A post turns round, its padlock opens and it shows a lit face."
+ },
+ {
+  "sketch": "card-swapper-kernel-entry",
+  "verdict": "fine",
+  "says": "A man looks away, the picture flips to a bomb, he stamps it and it blows up.",
+  "plan": ""
+ },
+ {
+  "sketch": "ring-lizard-kernel-entry",
+  "verdict": "sign",
+  "says": "A spiky hoop with beads rolls to and fro under a frame.",
+  "plan": "One big symbol inside the hoop: a blue question mark that comes out of the gate as a green tick.",
+  "says_after": "A spiky hoop takes a question through a gate and comes back with a tick."
+ },
+ {
+  "sketch": "signal-jack-kernel-entry",
+  "verdict": "sign",
+  "says": "A toy box sits shut, then pops out a clown with a letter at a green creature.",
+  "plan": "An hourglass turns over the box for as long as it is holding the letter back.",
+  "says_after": "A toy box waits with an hourglass while the green creature is indoors, then pops out and gives it a letter."
+ },
+ {
+  "sketch": "bottomless-bin-kernel-vfs",
+  "verdict": "sign",
+  "says": "A bucket eats paper and then rolls itself about.",
+  "plan": "When it tips itself out, only a few puffs of dust fall where the paper should be.",
+  "says_after": "A bucket eats paper, tips itself out and there is only dust."
+ },
+ {
+  "sketch": "mount-pot-kernel-vfs",
+  "verdict": "fine",
+  "says": "A potted plant climbs on a stump and grows into a tree, then leaves.",
+  "plan": ""
+ },
+ {
+  "sketch": "gauge-crab-kernel-vfs",
+  "verdict": "sign",
+  "says": "A little cart hops from one track to another.",
+  "plan": "Arrows push outwards as the wheels widen and inwards as they narrow, replacing the sparks.",
+  "says_after": "A cart moves to a wider track and stretches its wheels, then squeezes them back."
+ },
+ {
+  "sketch": "long-shadow-kernel-vfs",
+  "verdict": "fine",
+  "says": "A tall see-through outline walks, and a speck floats right through it.",
+  "plan": ""
+ },
+ {
+  "sketch": "lost-found-sack-kernel-vfs",
+  "verdict": "sign",
+  "says": "A sack picks up a parcel and puts it inside itself.",
+  "plan": "A question mark pops over the parcel while it is turned over, as if to ask whose it is.",
+  "says_after": "A sack picks up a parcel, wonders whose it is and keeps it."
+ },
+ {
+  "sketch": "made-on-look-kernel-vfs",
+  "verdict": "fine",
+  "says": "A book opens and draws a picture of whoever looks at it.",
+  "plan": ""
+ },
+ {
+  "sketch": "puffer-kernel-vfs",
+  "verdict": "sign",
+  "says": "Crabs hold a fish balloon on strings and it ends up squashed.",
+  "plan": "A snip flash at each cut, and air puffing out as the last cut lets it go flat.",
+  "says_after": "Crabs snip a fish balloon loose and the air goes out of it."
+ }
+]

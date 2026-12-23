@@ -11,8 +11,10 @@ RV = json.loads((R / 'reviews/final.json').read_text()); STAR = {k: v['default']
 for k_, v_ in json.loads((R / 'reviews/owner.json').read_text()).items(): RV[k_]['default'] = v_ # the owner's choice of version
 VI = json.loads((R / 'versions/index.json').read_text())
 SI = {x['sketch']: (f.parent.name, x['simple']) for f in R.glob('c[0-9]*/simple.json') for x in json.loads(f.read_text())}
+SG = {x['sketch']: (f.parent.name, x['sign']) for f in R.glob('d[0-9]*/signs.json') for x in json.loads(f.read_text())}
 def pic(d, sk):
     k = RV[sk]['default']
+    if k == 'sign': return f'{SG[sk][0]}/{SG[sk][1]}.webp'
     if k == 'simple': return f'{SI[sk][0]}/{SI[sk][1]}.webp'
     return f'versions/{sk}/{k}.webp' if VI.get(sk) else f'{d}/{sk}.webp'
 C = []
@@ -68,7 +70,7 @@ for c in C:
     for l in c['L']:
         sk = l['sketch']; d = pathlib.Path(c['p'][c['L'].index(l)]); V = [(f"v{x['v']}", f"Version {x['v']}", f"versions/{sk}/v{x['v']}.webp") for x in VI.get(sk, [])] or [('v1', 'Version 1', None)]
         if V[0][2] is None: V[0] = ('v1', 'Version 1', next(str(q.relative_to(R)) for q in R.glob(f'[abc][0-9]*/{sk}.webp')))
-        last = V[-1][0]; V += [('simple', 'Simpler', f'{SI[sk][0]}/{SI[sk][1]}.webp')] if sk in SI else []
+        last = V[-1][0]; V += [('simple', 'Simpler', f'{SI[sk][0]}/{SI[sk][1]}.webp')] if sk in SI else []; V += [('sign', 'With a sign', f'{SG[sk][0]}/{SG[sk][1]}.webp')] if sk in SG else []
         if len(V) < 2: continue
         b, com = STAR[sk], RV[sk]['comments']; k = 'simple' if b == 'simple' else 'latest' if b == last else 'earlier'
         if sk in REVISED: ab[k] += 1

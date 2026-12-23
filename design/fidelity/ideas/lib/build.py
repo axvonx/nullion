@@ -9,14 +9,17 @@ LAYERS = [((a or b), n) for a, b, n in LAYERS]; NAME = dict(LAYERS); assert len(
 bad, C, by, seen = [], [], {l: [] for l in NAME}, {}
 GONE = json.loads((R / 'replaced.json').read_text()); VI = json.loads((R / 'versions/index.json').read_text())
 SIMPLE = {x['sketch']: dict(x, dir=f.parent.name) for f in R.glob('c[0-9]*/simple.json') for x in json.loads(f.read_text())}
+SIGN = {x['sketch']: dict(x, dir=f.parent.name) for f in R.glob('d[0-9]*/signs.json') for x in json.loads(f.read_text())} # the redraws with a symbol or effect (BRIEF-SIGNS.md)
 RV = json.loads((R / 'reviews/final.json').read_text()) if (R / 'reviews/final.json').exists() else {} # sketch -> { default, comments: { v1: ..., simple: ... } }
 OWN = json.loads((R / 'reviews/owner.json').read_text()) # the owner's choice of version beats the reviewers'; the star stays on theirs
 STAR = {k: v['default'] for k, v in RV.items()}
-for k, v in OWN.items(): RV[k]['default'] = v
+ASKED = json.loads((R / 'reviews/asked.json').read_text()) # redrawn because the owner asked: shown first, whatever the reviewers starred
+for k, v in [*OWN.items(), *ASKED.items()]: RV[k]['default'] = v
 REV = {x['sketch'] for f in R.glob('revise/a*.json') for x in json.loads(f.read_text())} # yesterday's redraws: only their pick keys need this now
 def versions(d, l): # [(key, label, picture)] oldest first, the simple redraw last
     sk = l['sketch']; v = [(f"v{x['v']}", f"Version {x['v']}", f"versions/{sk}/v{x['v']}.webp") for x in VI.get(sk, [])] or [('v1', 'Version 1', f'{d}/{sk}.webp')]
     if sk in SIMPLE: v.append(('simple', 'Simpler', f"{SIMPLE[sk]['dir']}/{SIMPLE[sk]['simple']}.webp"))
+    if sk in SIGN: v.append(('sign', 'With a sign', f"{SIGN[sk]['dir']}/{SIGN[sk]['sign']}.webp"))
     return v
 PROPER = {'Bob', "Bob's", 'Lazarus', 'MINIX'}
 def sc(t): # sentence case: the owner's rule for all page text
@@ -58,7 +61,7 @@ for d in sorted(R.glob('[abc][0-9]*/'), key=lambda p: (p.name[0], int(p.name[1:]
 for l, v in by.items():
     k = sum(c['dir'][0] == 'c' and int(c['dir'][1:]) < 10 for c, _ in v) + sum(x['sketch'] in SIMPLE for _, x in v)
     if not 3 <= k <= 5: bad.append(f'{l}: {k} simple ones')
-ALLSK = {x['sketch'] for v in by.values() for _, x in v}; bad += [f'simple.json: no sketch {k}' for k in set(SIMPLE) - ALLSK] + [f'review of an unknown sketch {k}' for k in set(RV) - ALLSK]
+ALLSK = {x['sketch'] for v in by.values() for _, x in v}; bad += [f'simple.json: no sketch {k}' for k in set(SIMPLE) - ALLSK] + [f'signs.json: no sketch {k}' for k in set(SIGN) - ALLSK] + [f'review of an unknown sketch {k}' for k in set(RV) - ALLSK]
 n = sum(map(len, by.values())); print(f'{len(C)} creatures, {n} placements, layers {min(map(len, by.values()))} to {max(map(len, by.values()))}')
 print('\n'.join(bad) or 'done-when met by the script')
 if bad and not partial: sys.exit(1)
@@ -70,18 +73,18 @@ def tile(c, l):
     rf = ''.join(f'<a href="{e(r["url"])}" target="_blank" rel="noopener"><img loading="lazy" src="{e(pic(c, r))}" alt="{e(r["title"])}"></a>' for r in c.get('refs', []) if pic(c, r))
     cr = '; '.join(f'{e(r["author"])}, {e(r["licence"])}' for r in c.get('refs', []) if pic(c, r))
     sk = l['sketch']; k = f'{c["id"]}@{l["layer"]}' + ('+2' if c['dir'][0] == 'a' and sk in REV else '') # the same keys as before, so marks already made stay
-    V = versions(c['dir'], l); rv = RV.get(sk, {}); com = rv.get('comments', {}); dv = rv.get('default') or V[-1][0]; was = [x[0] for x in V if x[0] != 'simple'][-1]
-    st = 'new' if c['dir'][0] == 'c' else ''; tags = ' '.join(filter(None, ['simple' if st or sk in SIMPLE else '', 'many' if len(V) > 1 else '', 'split' if rv.get('split') else ''])); cur = next(x for x in V if x[0] == dv)
-    txt = lambda key: SIMPLE[sk]['differs'] if key == 'simple' else l['differs'] if key == was else '' # what happens is only written down for the newest and the simple one
-    strip = '' if len(V) == 1 else '<div class="vs" role="group" aria-label="Versions">' + ''.join(f'<button type="button" data-v="{key}" data-src="ideas/{e(p)}" data-c="{e(com.get(key, ""))}" data-t="{e(txt(key))}" aria-pressed="{str(key == dv).lower()}"><img loading="lazy" width="150" height="120" src="ideas/{e(p)}" alt=""><span>{lab}{" ★" if key == STAR.get(sk) else ""}{" (yours)" if OWN.get(sk) == key else ""}</span></button>' for key, lab, p in V) + '</div>'
+    V = versions(c['dir'], l); rv = RV.get(sk, {}); com = rv.get('comments', {}); dv = rv.get('default') or V[-1][0]; was = [x[0] for x in V if x[0] not in ('simple', 'sign')][-1]
+    st = 'new' if c['dir'][0] == 'c' else ''; tags = ' '.join(filter(None, ['sign' if sk in SIGN else '', 'simple' if st or sk in SIMPLE else '', 'many' if len(V) > 1 else '', 'split' if rv.get('split') else ''])); cur = next(x for x in V if x[0] == dv)
+    txt = lambda key: SIGN[sk]['differs'] if key == 'sign' else SIMPLE[sk]['differs'] if key == 'simple' else l['differs'] if key == was else '' # what happens is only written down for the newest and the simple one
+    strip = '' if len(V) == 1 else '<div class="vs" role="group" aria-label="Versions">' + ''.join(f'<button type="button" data-v="{key}" data-src="ideas/{e(p)}" data-c="{e(com.get(key, ""))}" data-t="{e(txt(key))}" aria-pressed="{str(key == dv).lower()}"><img loading="lazy" width="150" height="120" src="ideas/{e(p)}" alt=""><span>{lab}{" ★" if key == STAR.get(sk) else ""}{" (yours)" if OWN.get(sk) == key else " (you asked)" if ASKED.get(sk) == key else ""}</span></button>' for key, lab, p in V) + '</div>'
     return f'''<article class="t" data-k="{e(k)}" data-n="{e(l["form"])}" data-l="{e(NAME[l["layer"]])}" data-r="{l["rarity"]}" data-s="{tags}" data-v="{dv}" data-was="{was}"><img class="sp" loading="lazy" width="150" height="120" src="ideas/{e(cur[2])}" alt="{e(l["form"])}">{strip}
 <h3><span>{e(l["form"])}{f" <i>{st}</i>" if st else ""}</span><span class="r {l["rarity"]}">{l["rarity"]}</span></h3><p class="does">{e(txt(dv))}</p><p class="com">{e(com.get(dv, ""))}</p>{f'<p class="also"><b>{e(c["name"])}</b>, also in {others}</p>' if others else ''}
 <details><summary>Why, and the duplicate check</summary><p>{e(c["look"])}</p><p>{e(c["why"])}</p><p><b>Duplicate check.</b> {e(c["dup"])}</p>{f'<div class="refs">{rf}</div><p class="cap">{e(c.get("took") or "")} Pictures: {cr}.</p>' if rf else '<p class="cap">Drawn without a reference picture.</p>'}</details>
 <div class="pick"><label><input type="radio" name="{e(k)}" value="keep"><span>Keep</span></label><label><input type="radio" name="{e(k)}" value="change"><span>Change</span></label><label><input type="radio" name="{e(k)}" value="drop"><span>Drop</span></label></div><input class="note" aria-label="Note on {e(l["form"])}" placeholder="Note" hidden></article>'''
-order = lambda q: (q[0]['dir'][0] != 'c', q[1]['sketch'] not in SIMPLE, q[0]['dir'][0] != 'b', RAR.index(q[1]['rarity']))
+order = lambda q: (q[1]['sketch'] not in SIGN, q[0]['dir'][0] != 'c', q[1]['sketch'] not in SIMPLE, q[0]['dir'][0] != 'b', RAR.index(q[1]['rarity']))
 def sec(l, nm):
     on = sorted([x for x in by[l] if x[1]['sketch'] not in GONE], key=order); off = [x for x in by[l] if x[1]['sketch'] in GONE]
-    fold = f'<details class="off"><summary>{len(off)} taken off the page yesterday</summary><div class="g">' + ''.join(tile(c, x) for c, x in off) + '</div></details>' if off else ''
+    fold = f'<details class="off"><summary>{len(off)} taken off the page</summary><div class="g">' + ''.join(tile(c, x) for c, x in off) + '</div></details>' if off else ''
     return f'<section id="{l}"><header><img loading="lazy" src="critters-page/{l}.png" alt=""><h2>{e(nm)}</h2><button class="all" type="button">Keep all here</button></header><div class="g">' + ''.join(tile(c, x) for c, x in on) + f'</div>{fold}</section>'
 secs = ''.join(sec(l, nm) for l, nm in LAYERS)
 share = re.search(r'<ul class="share">.*?</ul>', (R / 'a0' / 'share.html').read_text(), re.S)[0]

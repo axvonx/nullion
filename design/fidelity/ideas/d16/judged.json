@@ -1,0 +1,95 @@
+[
+ {
+  "sketch": "wall-ghost-bandgap",
+  "verdict": "sign",
+  "says": "A blue blob bumps a wall, then gets past it, maybe round the back.",
+  "plan": "A knock star at each bump and rings spreading on the wall while it is inside it.",
+  "after": "A blob knocks into a wall twice, then goes through it."
+ },
+ {
+  "sketch": "spare-bead-bandgap",
+  "verdict": "fine",
+  "says": "A blue creature tosses a ball, drops it and fetches it.",
+  "plan": ""
+ },
+ {
+  "sketch": "bg-wide-bandgap",
+  "verdict": "fine",
+  "says": "On a hot plate the short stool's ball jumps about and the tall one's stays put.",
+  "plan": ""
+ },
+ {
+  "sketch": "bg-dots-bandgap",
+  "verdict": "sign",
+  "says": "A stack of grey balls hops and changes colour.",
+  "plan": "Short rays in its own colour around each ball as it lights, so that it shines rather than repaints.",
+  "after": "A stack of balls lights up one colour at a time."
+ },
+ {
+  "sketch": "bg-sidestep-bandgap",
+  "verdict": "sign",
+  "says": "A lantern with a propeller flickers on and off as it moves.",
+  "plan": "The sideways dart draws an arrow under it, and the blaze follows.",
+  "after": "A flying lantern lights up when it dashes to the side."
+ },
+ {
+  "sketch": "bg-bloch-bandgap",
+  "verdict": "fine",
+  "says": "A ring of beads slides along a row of balls, hits the one that sticks out and bursts.",
+  "plan": ""
+ },
+ {
+  "sketch": "coil-bandgap",
+  "verdict": "fine",
+  "says": "A rainbow spring toy walking.",
+  "plan": ""
+ },
+ {
+  "sketch": "slate-puff-landauer",
+  "verdict": "sign",
+  "says": "A blue creature fiddles with a screen and something orange pops out of its head.",
+  "plan": "An eraser in its hand with crumbs, a 1 on the slate, and wavy heat lines instead of the orange blob.",
+  "after": "It erases a 1 from its slate and gets hot."
+ },
+ {
+  "sketch": "retrace-crab-landauer",
+  "verdict": "sign",
+  "says": "A crab walks out leaving dots and walks back again.",
+  "plan": "A rewind sign pops over it at the turn and stays while it takes the dots back.",
+  "after": "A crab rewinds its own walk."
+ },
+ {
+  "sketch": "la-tweezer-landauer",
+  "verdict": "sign",
+  "says": "A glass ball rolls in a wavy tray, turns orange and gets a halo.",
+  "plan": "A 0 and a 1 under the two hollows, the 0 lighting when it settles, and heat lines instead of the halo.",
+  "after": "A ball rolls between 0 and 1, lands on 0 and gives off heat."
+ },
+ {
+  "sketch": "la-hide-landauer",
+  "verdict": "sign",
+  "says": "A disco ball swallows a star and grows.",
+  "plan": "What it eats is a 1, it opens a mouth for it, and the 1 turns up on a new tile of its skin.",
+  "after": "A ball eats a 1 and now carries it on its skin."
+ },
+ {
+  "sketch": "la-ratchet-landauer",
+  "verdict": "sign",
+  "says": "A spiky wheel is pelted with balls and frosts over.",
+  "plan": "Start from the newer drawing, which has the weight on a rope, and put a green up or red down arrow beside the weight.",
+  "after": "A wheel lifts a weight while cold and drops it when hot."
+ },
+ {
+  "sketch": "jellyfish-landauer",
+  "verdict": "fine",
+  "says": "A jellyfish that gets the shakes near a campfire.",
+  "plan": ""
+ },
+ {
+  "sketch": "snail-landauer",
+  "verdict": "sign",
+  "says": "A snail drops a trail and a pearl, and the trail goes away.",
+  "plan": "A tick on the pearl it keeps (its sun rays taken off), and a ring arrow turning over its shell while the trail comes in.",
+  "after": "A snail marks a result done, then rewinds its trail."
+ }
+]

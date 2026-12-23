@@ -3,8 +3,10 @@
 import sys, json, random, pathlib
 from PIL import Image, ImageDraw
 R = pathlib.Path(__file__).resolve().parent.parent; out = pathlib.Path(sys.argv[1]); only = set(sys.argv[3].split(',')) if len(sys.argv) > 3 else None
+SIGN = [(f.parent, x['sign']) for f in sorted(R.glob('d[0-9]*/signs.json')) for x in json.loads(f.read_text())] # asked for by id, or all of them with the word signs
+if only == {'signs'}: only = {s for _, s in SIGN}
 GONE = json.loads((R / 'replaced.json').read_text()) # sketches that left the page
-L = [(d, l['sketch']) for d in sorted(R.glob('[abc][0-9]*/')) if (d / 'final.json').exists() for c in json.loads((d / 'final.json').read_text()) for l in c['layers'] if (l['sketch'] in only if only else l['sketch'] not in GONE)]
+L = [(d, l['sketch']) for d in sorted(R.glob('[abc][0-9]*/')) if (d / 'final.json').exists() for c in json.loads((d / 'final.json').read_text()) for l in c['layers'] if (l['sketch'] in only if only else l['sketch'] not in GONE)] + [(d, s) for d, s in SIGN if only and s in only]
 if only and (m := only - {s for _, s in L}): sys.exit(f'no such sketch: {m}')
 random.Random(int(sys.argv[2])).shuffle(L); out.mkdir(parents=True, exist_ok=True); key = {}
 for n, (d, s) in enumerate(L, 1):

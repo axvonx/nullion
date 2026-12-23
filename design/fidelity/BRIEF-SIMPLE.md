@@ -33,7 +33,8 @@ it is simple and has one small thing of its own (the bell on the collar). It doe
    nice creature doing something natural to it. If it has to be explained before it is fun to watch, it is too complex.
 3. **Life first.** It walks, hops, glides, perches, looks round, naps. Then at most one small event. It should be pleasant to see every day for a month.
 4. **A silhouette from two or three shapes**, two or three colours plus dark, readable at 30 pixels high: that is the size it has in the game.
-5. **No numbers, signs, ticks, flags, arrows or labels** to tell the story, unless one *is* the creature (the 418 on the teapot).
+5. An abstract motion gets one small symbol, effect or icon that shows what it does (owner, later on 2026-12-23: "some of the motions are a bit too abstract and don't have an icon to accompany"). See `BRIEF-SIGNS.md`.
+   This replaces "no numbers, signs, ticks, flags, arrows or labels", which was the coordinator's reading.
 6. Not totally plain either: one detail that makes it this critter and no other.
 
 ## Round 1: words only, now
@@ -76,7 +77,7 @@ sinks in or passes through; and each one passes the six points above when you lo
 
 ## Coordinator's reading: depart from it if you have something better
 
-- Point 5, the picture of 30 pixels, and "at most one small prop" are my reading of "less visually complex", not the owner's words.
+- The picture of 30 pixels, and "at most one small prop" are my reading of "less visually complex", not the owner's words.
 - Six candidates a layer is my number, so that repeats across layers can be dropped and three to five remain. An `older` verdict needs no drawing and doesn't count.
 
 ## Rules

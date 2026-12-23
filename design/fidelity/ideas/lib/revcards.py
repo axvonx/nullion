@@ -5,12 +5,13 @@ from multiprocessing import Pool
 from PIL import Image,ImageDraw
 R=pathlib.Path(__file__).resolve().parent.parent
 def allv():
-    VI=json.loads((R/'versions/index.json').read_text()); SI={x['sketch']:(f.parent.name,x['simple']) for f in R.glob('c[0-9]*/simple.json') for x in json.loads(f.read_text())}; o={}
+    VI=json.loads((R/'versions/index.json').read_text()); SI={x['sketch']:(f.parent.name,x['simple']) for f in R.glob('c[0-9]*/simple.json') for x in json.loads(f.read_text())}; SG={x['sketch']:(f.parent.name,x['sign']) for f in R.glob('d[0-9]*/signs.json') for x in json.loads(f.read_text())}; o={}
     for f in sorted(R.glob('[abc][0-9]*/final.json')):
         for c in json.loads(f.read_text()):
             for l in c['layers']:
                 s=l['sketch']; o[s]={f"v{x['v']}":R/f"versions/{s}/v{x['v']}.webp" for x in VI.get(s,[])} or {'v1':f.parent/f'{s}.webp'}
                 if s in SI: o[s]['simple']=R/SI[s][0]/f'{SI[s][1]}.webp'
+                if s in SG: o[s]['sign']=R/SG[s][0]/f'{SG[s][1]}.webp'
     return o
 def card(a):
     path,vs=a; W=Image.new('RGB',(8*188+24,len(vs)*154),(10,10,14)); d=ImageDraw.Draw(W)

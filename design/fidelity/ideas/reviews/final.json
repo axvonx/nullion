@@ -1,10 +1,11 @@
 {
  "obliging-stamp-smram": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The slam has punch, but the arm, pad, post and arrow sign compete with the little face, and the sign seems there to explain.",
-   "simple": "A character with a face and feet, not a machine: it looks, reacts, stamps and grins. The pink print is a good payoff."
+   "sign": "The arrow says step here and the red foot says that was a mistake, so it reads straight away. The pain lines are plentiful but brief.",
+   "simple": "A neat and quiet little accident. The dart could be a paper plane, a thorn or a pointer, so the reason it steps there is unclear.",
+   "v1": "The machine, pad, post and sign must all be worked out before the joke arrives. The figure is tiny, and the splat is unpleasant."
   }
  },
  "self-ladder-runtime": {
@@ -15,10 +16,11 @@
   }
  },
  "card-bot-libraries": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Reads at once and the drawer peek is a pleasant little reveal. The lit eyes give it enough character without extra parts."
+   "sign": "The question and tick make it read as looking something up and finding it.",
+   "v1": "Tidy, but it is not clear why the drawer opens."
   }
  },
  "clam-smram": {
@@ -31,17 +33,19 @@
   }
  },
  "dust-sheet-smram": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Big eyes, two feet and one good squash. It is charming every time and needs nothing else."
+   "sign": "The magnifier makes it clear the ghost is hiding from a search.",
+   "v1": "Charming and clean, reads as dozing or hiding."
   }
  },
  "rebuilding-house-me-minix-user": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The legs and door-face are good, but the slabs sliding out and colours swapping look like a rendering glitch."
+   "sign": "The up arrow makes it clear this was an upgrade, at almost no cost in clutter.",
+   "v1": "A nice transformation that keeps to one object. It is not obvious why it rebuilds itself."
   }
  },
  "rising-periscope-ring-3": {
@@ -52,20 +56,22 @@
   }
  },
  "snail-landauer": {
-  "default": "v2",
-  "split": true,
+  "default": "v3",
+  "split": false,
   "comments": {
-   "v2": "Lovely colours and a clear glide; the trail and the spark give it something to do without crowding it.",
-   "v3": "The stretch is funny, but the rails and grey clamp make the body look like hardware and blur the snail.",
-   "v1": "A pleasing, readable snail with a spark to chase. I could not see any meaningful difference in its motion from its near-twin."
+   "v3": "The stretch is a clear, funny action you get immediately. The straight stripes look more like rails than a body.",
+   "v2": "Gentle and tidy; the trail reads well but the glowing dot's meaning is vague.",
+   "v1": "Simple and pretty, though the little light does not say much.",
+   "sign": "The tick and loop arrow pile two signs on a small action and it is unclear what is being repeated."
   }
  },
  "runaway-quill-libraries": {
   "default": "simple",
-  "split": false,
+  "split": true,
   "comments": {
-   "v1": "The topple is a fine ending, but the inkpot has no face and gets lost against the shelf and cards.",
-   "simple": "The eyes make it someone, and the line growing behind it is easy to follow and satisfying."
+   "simple": "Simple writing with a gentle overrun, easy to follow though the drip is small.",
+   "sign": "It reads as running into an error, with a clear moment of alarm.",
+   "v1": "The inkwell has no face and the toppling cards look messy."
   }
  },
  "shortcut-tube-uarch": {
@@ -116,13 +122,14 @@
   }
  },
  "penguin-me-minix-kern": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v2": "The chick stopping the grown-ups has comedy, but the ice blocks and crowding muddy the middle.",
-   "v3": "The ring and the crane arm are puzzles, and they swallow the penguins.",
-   "v1": "A clear gag with a clean stage: the sign growing is the moment you wait for.",
-   "simple": "Calm and very readable with a sweet belly slide, though there is not much else to it."
+   "sign": "Arrows make the head-on conflict and then the one-way turns clear at a glance.",
+   "v1": "The stop sign makes the taking of turns understandable and the scene is clean.",
+   "v2": "The blocks add clutter and the penguins overlap, so the order is harder to see.",
+   "simple": "Very simple, but it reads as play or an accident with no point.",
+   "v3": "The ring of dots and walls make a puzzle that needs working out."
   }
  },
  "long-shadow-kernel-vfs": {
@@ -136,21 +143,23 @@
  },
  "unsaved-door-application": {
   "default": "simple",
-  "split": false,
+  "split": true,
   "comments": {
-   "v1": "The pointer, sparks and letter all shout at once and the paw is nearly hidden.",
-   "v2": "The eye is good, but the pointer and papers distract from the paw and the door.",
-   "simple": "Door, eye, paw: you get it immediately, and the eye dozing off closes the loop nicely."
+   "simple": "A simple, funny and clear surprise from behind the door.",
+   "sign": "The disk and tick clearly say saved before sleeping, though the disk is large and covers the frame.",
+   "v1": "The pointer says it is being clicked, but it covers the door and hides the action.",
+   "v2": "Pointer, paw, papers and flashing light compete for attention."
   }
  },
  "coelacanth-microcode": {
-  "default": "v2",
-  "split": true,
+  "default": "sign",
+  "split": false,
   "comments": {
-   "v1": "The colour reveal is great. The solid pink beam is a large flat slab that takes attention off the fish.",
-   "v3": "The tiles, ring and gear cover the body in little symbols that are unreadable at this size and seem to be explaining something.",
-   "v2": "From shadow to spotted fish with yellow eyes is a delight, and the thin dashed light leaves the fish in charge.",
-   "v4": "The cards, the beam, the hatch and the red mark all ask to be decoded, and the fish becomes a stand for them."
+   "sign": "The solid yellow beam makes the reveal obvious: a dull fish becomes a beautiful one in the light. The exclamation mark is not needed, but it is small.",
+   "v2": "The colour change is lovely and there is no clutter. The dashes barely look like light, so the cause of the change is weaker.",
+   "v1": "The reveal still works, but the pale pink beam looks like a solid paper cone behind the fish. The lamp is hidden under the fins.",
+   "v4": "It looks like a puzzle or a lock being tried, but the symbols, hatch and gear need explaining. There is too much to read on a small creature.",
+   "v3": "The keys, ring, gear, lamp and railing are too much on one fish. I can tell something is being unlocked, but only after study."
   }
  },
  "core-cast-userspace": {
@@ -190,10 +199,11 @@
   }
  },
  "idle-bot-kernel": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Sleepy and startled states are very clear, and the aerial drooping is a lovely detail."
+   "sign": "Zs and gear make sleep and wake-for-work very clear.",
+   "v1": "Tidy and small, but without Zs the sleeping is weaker."
   }
  },
  "fin-swimmer-cmos": {
@@ -205,16 +215,18 @@
  },
  "round-robin-kernel-sched": {
   "default": "v1",
-  "split": false,
+  "split": true,
   "comments": {
-   "v1": "Cheerful and unmistakable, and the key is the one twist it needs."
+   "v1": "A clockwork robin turning round is charming and clear at once. The bird is large and all attention is on it.",
+   "sign": "The green line proves that it goes full circle. The bird's turning already shows that, and the bright line ends up tangled around its feet."
   }
  },
  "warmup-moth-jit": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The colour waking up is simple to see and lovely to watch again."
+   "sign": "The squiggles explain that warmth wakes it.",
+   "v1": "The colour change and take-off read clearly as warming up and coming to life."
   }
  },
  "cat-application": {
@@ -226,19 +238,21 @@
   }
  },
  "own-line-gull-ring-3": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Reads at once and the sleepy-to-alert beat is nice; the antenna is a small touch that gives it a reason to wake."
+   "sign": "The envelope makes it instantly clear a message arrived and woke it.",
+   "v1": "A quiet, clean wake-up on a signal, though the small blue light is easy to miss."
   }
  },
  "marmot-internet": {
-  "default": "v2",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v3": "The hourglass bodies and frames swallow the animals, and at this size it is hard to tell what is going on.",
-   "v2": "The pop-up and bonk reads instantly and both scarfed faces stay in the fight long enough to enjoy.",
-   "v1": "The quieter ending with one left peeking is a nice beat, but there are more empty frames with just holes."
+   "sign": "The bigger hourglass says wait longer at a glance.",
+   "v1": "The growing row of beads shows waiting longer each time, neatly.",
+   "v2": "Readable, though the dots are small enough to be missed.",
+   "v3": "Tiny, crowded and the hourglasses cover the animals."
   }
  },
  "pelican-uarch": {
@@ -266,17 +280,19 @@
   }
  },
  "moss-back-runtime": {
-  "default": "v1",
-  "split": false,
+  "default": "sign",
+  "split": true,
   "comments": {
-   "v1": "A walking hill with one pink bloom is calm and lovely to come back to."
+   "sign": "The sweeping while asleep tells a clear little story of tidying up.",
+   "v1": "Calm and simple, but the swirls do not obviously do anything."
   }
  },
  "other-window-ring-3": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The shutters opening are pleasant, but the eye perched on top and the copied picture take a moment to work out and feel like an explanation."
+   "sign": "Seeing the picture travel makes the copy unmistakable.",
+   "v1": "Copying the screen into the window is clear and tidy."
   }
  },
  "jellyfish-landauer": {
@@ -305,12 +321,13 @@
   }
  },
  "eels-bus-fabric": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v2": "The arrow, dashes and tick turn two nice eels into a diagram.",
-   "v3": "Braid, plugs, ruler, cloud and plank are all crammed in, and the animals vanish into a gadget.",
-   "v1": "Just the two bodies and the zap, so the wriggle and the dazed droop actually get seen."
+   "sign": "The arrow shows they keep a distance and the bolt is a clear event.",
+   "v2": "Spacing, disturbance and recovery all read, but the dashes, bubbles and check make it fuller than needed.",
+   "v1": "Lovely and simple, but the point about keeping a gap is not visible.",
+   "v3": "It looks like a cable and is too packed to tell what the creatures are doing."
   }
  },
  "pretend-typewriter-smram": {
@@ -322,11 +339,12 @@
   }
  },
  "blk-retry-kernel-block": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Hourglass, flag, pot, block and crane are too many jobs for one small fellow.",
-   "simple": "A round angler who gives up and naps is easy to read and has a mood."
+   "sign": "The timer and X show that each try timed out and it finally gave up.",
+   "simple": "Repeated casting then giving up is simple and clear.",
+   "v1": "Hourglass, flag, tub and load are too many parts."
   }
  },
  "cm-leak-cmos": {
@@ -337,17 +355,19 @@
   }
  },
  "panic-hen-kernel": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "A good plump hen with a clean peck; the flash is a small surprise that does not get in the way."
+   "sign": "The warning sign makes it clear the hen spotted danger.",
+   "v1": "The alert moment is pretty but what it means is unclear."
   }
  },
  "watch-pup-firmware": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Running down and recharging is told by the belly and the whole posture, so you get it immediately."
+   "sign": "Zzz makes the slump clearly sleep and the arrow clearly a restart.",
+   "v1": "The draining ring and sparkle read as running out of energy and recharging."
   }
  },
  "rabbit": {
@@ -377,11 +397,12 @@
   }
  },
  "mm-wire-kernel-mm": {
-  "default": "v1",
-  "split": true,
+  "default": "sign",
+  "split": false,
   "comments": {
-   "v2": "The unfolding panels are a neat reveal, but the weight symbol reads as a label and the eye feels tacked on.",
-   "v1": "The see-through crate scuttling and gulping a parcel is physical and likeable, though without eyes it takes a beat to read as alive."
+   "sign": "A thought, then the wish fulfilled, is understood immediately and is sweet. One block and one box is all it needs.",
+   "v1": "The wind blowing through is a nice way to say empty. The mass of thin wires is hard to look at, and the ball turning into a block is puzzling.",
+   "v2": "It looks heavy and turns out to be hollow, which is a good idea. The panels, grid, ball and filling cells are too many steps to take in."
   }
  },
  "hamster-jit": {
@@ -394,52 +415,58 @@
   }
  },
  "dangling-shadow-userspace": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "It is a whole little diorama, and you cannot tell which thing is the critter.",
-   "simple": "The finger that goes up and then jabs down reads as a thought followed by a decision, which is funny."
+   "sign": "Something was there and now it is gone: the folder and the question mark make that clear. Only one prop is used, so it stays tidy.",
+   "simple": "Very clean, and the glove is easy to see. Nothing shows what should have been in the square, so I only see a hand pointing at the floor.",
+   "v1": "There is a proper little scene, but the wall, sign, lamp post, cart and platform are too much for one gesture. My eye went to the red mailbox and not to the hand."
   }
  },
  "heron-kernel": {
   "default": "v1",
   "split": true,
   "comments": {
-   "v1": "Long neck, parcel, gulp: the whole action reads at once without any props.",
-   "v2": "The lump travelling down the neck is a good gag, but the post and hopper stand there doing nothing.",
-   "v3": "The coil and the gauge hide the bird and ask to be decoded."
+   "sign": "The arrow makes the choice of the big one clear without much clutter.",
+   "v1": "Clean and easy to follow from start to end.",
+   "v2": "The swallowing reads well, but the pipe stand has no visible role.",
+   "v3": "The gauge and coiled spring hide the bird and confuse the action."
   }
  },
  "ring-lizard-kernel-entry": {
   "default": "v1",
   "split": true,
   "comments": {
-   "v1": "Rolling as a hoop is strange and pleasing, and the colour change under the arch is a small bonus.",
-   "v3": "So many cups and balls around the rim turn it into a sorting chart, and the bird hardly moves.",
-   "v2": "The tumble is lively, but the spiky limbs and bins make its head hard to find."
+   "sign": "The question turning into a tick reads instantly as being checked. It feels more like an icon doing the work than the creature.",
+   "v1": "Clear and gentle: it goes through the arch and what it carries changes. Why it changes is left open.",
+   "v3": "Sorting is suggested but there are far too many cups and balls to follow.",
+   "v2": "The tumbling is lively but the sorting is hard to see and the small legs make a noisy silhouette."
   }
  },
  "arch-tumble-kernel-arch": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The hoop dropping open to lose the ball is good, and the fall into a puddle is a fine comic ending."
+   "sign": "The arrow explains the reset so the loop reads as intentional.",
+   "v1": "The ball dropping through works, but the whole thing vanishing into a mound and coming back with two hoops is baffling."
   }
  },
  "bunny-suit-litho": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Sweet face and waddle, but nothing much marks it out from any little astronaut."
+   "sign": "The red dot and blue splash suggest a sneeze or a fogged visor, which is something, though small.",
+   "v1": "Pleasant walk but the gesture means little by itself."
   }
  },
  "salamander-litho": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v3": "The boat, rollers and changing tiles bury the salamander and confuse what is moving.",
-   "v2": "It climbs and turns with real movement, though the roller changes are busy.",
-   "v1": "The long black-and-yellow body is shown whole and reads instantly, a calm walk that wears well."
+   "sign": "The heat squiggles and glowing blocks make it clear that its warmth joins the broken path together. The flat side view is easy to follow.",
+   "v2": "The crumpled path turning into neat bright tiles is a clear before and after. The salamander itself is a dark knot on the rocks and is hard to read.",
+   "v1": "It is calm and tidy, but the salamander never gets anywhere and the crumbling end looks like rubble rather than something it causes. Nothing says heat or repair.",
+   "v3": "The iron is a funny idea, but salamander, flames, iron, rocks and rubble all crowd one small space. It takes real work to see what is riding on what."
   }
  },
  "hoop-snake-browser": {
@@ -460,11 +487,12 @@
   }
  },
  "b6-r1-knocker-ring-1": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "One gag, told by the clock alone, and the dazed face lands.",
-   "v1": "The dots and the two boxes read as a puzzle to be solved, and they steal attention from the clock."
+   "sign": "Knock, wait and answer is a full little story, and the dots and the exclamation mark tell it clearly. The eyes on the clock and in the chest make both of them likeable.",
+   "simple": "It is very simple and clean, and the clock is pleasant to look at. With nothing to hit and nothing that follows, the punch has no purpose.",
+   "v1": "Filling the dial with red is a good way to show waiting. But the two boxes are confusing, and the dashes and rings on them are too small to understand."
   }
  },
  "hamster-kernel-mm": {
@@ -485,10 +513,11 @@
   }
  },
  "stage-fish-uarch": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Bright, readable school behaviour with a clear burst; the overlapping bodies look like a caterpillar until they split."
+   "sign": "The line, the scatter and the return are clear, and there is space round each fish. The fish are small, and nothing shows why they scatter.",
+   "v1": "The bigger fish have more charm and the puff marks the moment they break apart. The white balls cover some of the fish and could be taken for eggs or large bubbles."
   }
  },
  "hermit-container": {
@@ -502,17 +531,19 @@
  },
  "cm-antenna-cmos": {
   "default": "v1",
-  "split": false,
+  "split": true,
   "comments": {
-   "v1": "The sleepy flame is lovely, but the long looping cable and sparks ask to be decoded."
+   "v1": "Gentle and clean, but where the sparks end up is hard to follow.",
+   "sign": "The arrow draws the eye but covers the cable and feels stuck on."
   }
  },
  "b6-ept-screen-ept": {
   "default": "simple",
-  "split": false,
+  "split": true,
   "comments": {
-   "simple": "The single flip from pretty flower to spiky face is a clean, readable surprise.",
-   "v1": "The inspecting arm and stand turn a good reveal into machinery, and everything gets small."
+   "simple": "Instantly reads as something nasty hiding behind a nice picture.",
+   "sign": "A clear hidden danger behind a pretty picture, told very simply.",
+   "v1": "The inspecting ring adds to the idea but makes the scene small and busy."
   }
  },
  "centipede-rtl": {
@@ -534,44 +565,49 @@
   }
  },
  "magpie-ring-2": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v2": "The theft is visible as ticks disappear, but the watch covers most of the bird.",
-   "v1": "The bird is beautifully drawn and lively, though the stolen tick is barely noticeable."
+   "sign": "The stolen slice of the clock is clear at a glance and the colour makes it obvious.",
+   "v2": "The stealing of time marks is hinted, but bird, watch and dial merge and the thin lines confuse.",
+   "v1": "A nice bird, but what it does to the gauge is very hard to see."
   }
  },
  "li-etcher-litho": {
   "default": "v1",
-  "split": false,
+  "split": true,
   "comments": {
-   "v1": "The notches left behind give it a satisfying record of each landing."
+   "sign": "The pressing is clear, and the equals sign tries to compare the two dents. The two dents are visibly different sizes, so the equals sign confuses more than it helps.",
+   "v1": "A cute stamp that makes a dent and does it again harder: understood immediately. The clean dents are the whole result and are enough."
   }
  },
  "b6-vmm-jack-vmm": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The glove punching back through a little hatch is tidy, but the door is just a big orange block.",
-   "v2": "The smashed scenery is a real payoff, though the board dwarfs the little disk.",
-   "simple": "All the character is in the disk itself, and the glove surprise needs nothing else."
+   "sign": "One glove, one lock, understood instantly.",
+   "v1": "Punching a way through a door is clear enough, if a bit small.",
+   "simple": "The punch is nice but has no target or purpose.",
+   "v2": "The surprise is fun but the figure behind raises more questions than it answers."
   }
  },
  "two-part-porter-kernel": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "A charming duo that reads at once, with the sleepy pot waking up as a nice touch.",
-   "v2": "The bell, twin, blocks and sleeping marks pile into a system I cannot follow.",
-   "v1": "The hop is lively but the lamp, plate and block meter feel like game interface."
+   "sign": "The Z and exclamation make sleep and discovery clear at once.",
+   "simple": "The pickup is visible but the sleeping pot is easy to miss.",
+   "v2": "Too many props and steps for one glance.",
+   "v1": "The action is muddled and the bell post adds nothing."
   }
  },
  "late-frame-browser": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The buttons, bin and pointer look like a dialog box and crowd out the walking frame.",
-   "simple": "The frame sitting to show its picture is a quiet, delightful surprise."
+   "sign": "Loading then loaded is understood at once and stays charming.",
+   "simple": "Very simple but the picture just pops in with no sense of loading.",
+   "v1": "The choosing is clear but there is a great deal of hardware around the frame."
   }
  },
  "coin-snail-firmware": {
@@ -613,34 +649,38 @@
   }
  },
  "paper-dart-swift-me-minix-user": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The flat paper planes flashing as it turns are a pleasure, and the house gives it a home."
+   "sign": "The delivery is understood at a glance thanks to the letter and the lit window.",
+   "v1": "Pretty flight but nothing happens that can be named, and the edge-on frames turn the bird into sticks."
   }
  },
  "b6-r1-key-ring-1": {
   "default": "simple",
   "split": false,
   "comments": {
-   "simple": "The key leaping from head to head is instantly playful and easy to follow.",
-   "v1": "The crane, basin and stacked tops shrink everyone into an unreadable cluster."
+   "simple": "The clearest and calmest: one key moving along.",
+   "sign": "The spin swirls show they are tops in motion and the key hand-off is clear.",
+   "v1": "Everything is tiny and stacked, so the key is hard to follow."
   }
  },
  "quick-shadow-firmware": {
   "default": "v1",
   "split": false,
   "comments": {
-   "v2": "The pale twin peeling off is eerie and clear, but the screen and progress bar make it a diagram.",
-   "v1": "The grumpy big one and wide-eyed little one have distinct faces and no background box."
+   "v1": "Reads as a little one laying tiles, pleasant and clear.",
+   "sign": "The bolts and lit slots show a copy powering off to work by itself.",
+   "v2": "The dark shadow turning into a second chip reads as copying, but it is flat and busy with pins."
   }
  },
  "chameleon-jit": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v2": "The exploding tiles and metal frame make it hard to find the animal at all.",
-   "v1": "The body going square and orange is a great joke that reads immediately."
+   "sign": "The thought bubble and cross make plain that it can only copy the cube.",
+   "v1": "Clean and funny, but the joke that it stays cube-like is easy to miss.",
+   "v2": "The body dissolving into pieces is busy and stops looking like a chameleon."
   }
  },
  "cow-kernel-mm": {
@@ -679,29 +719,32 @@
  },
  "lost-found-sack-kernel-vfs": {
   "default": "simple",
-  "split": false,
+  "split": true,
   "comments": {
-   "simple": "One sack, one hook, one parcel: the silhouette and the lift are clear and funny. The throw and landing could use more weight.",
-   "v1": "The lamp, progress bar and numbers turn a likeable sack into a diagram. The boxes are too small to carry the action."
+   "sign": "The sack is a funny character and the question mark shows it does not know what is in the parcel. The mark sits close to the parcel and is not really needed.",
+   "simple": "A sack that hooks a parcel and stuffs it in is understood immediately. The puzzled look is carried by the eye alone, which is enough.",
+   "v1": "The boxes ending up in numbered order is a clear result. The lamp, shelf, flying labels and numbers make a busy scene, and the sack hardly matters."
   }
  },
  "hound-ring-3": {
-  "default": "v2",
-  "split": true,
+  "default": "sign",
+  "split": false,
   "comments": {
-   "v4": "The tick and opening door give a clear ending, but the card row hides the dog and reads like a puzzle screen.",
-   "v2": "The password bubble then the belly-up dog is a lovely, instantly readable turn.",
-   "v1": "The dog is large and expressive, but the patchwork bubble means nothing and without a door there is no reason for any of it.",
-   "v3": "Same charming flop, with the keys adding a jumble of yellow at its mouth and the red stars some noise."
+   "sign": "The clearest telling of a password check, and the belly roll is a pleasant payoff.",
+   "v2": "Tidy and charming, but wrong and right passwords look alike.",
+   "v4": "The code matching is logical but tiny shapes and boxes make you study it.",
+   "v3": "The gold stick in its mouth adds an object that muddles the password story.",
+   "v1": "Cute, but with no door it is not clear why the dog rolls over."
   }
  },
  "missing-piece-linker": {
   "default": "simple",
   "split": false,
   "comments": {
-   "v2": "The shocked face is good, but the crosses spell out what the failed fit already shows.",
-   "simple": "Watching it reshape itself to fit is a happy little idea that needs one post and no signs.",
-   "v1": "Calm, but nothing much seems to happen and the red dot is unclear."
+   "simple": "A clean reshaping story with one socket and nothing extra.",
+   "sign": "Changing its own knobs to fit is visible and playful.",
+   "v2": "The crosses make it plain that neither side fits.",
+   "v1": "The shapes are hard to compare at this angle and the red dot is tiny."
   }
  },
  "horse-vmm": {
@@ -713,18 +756,20 @@
   }
  },
  "raccoon-kernel": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The raccoon washing its food is instantly readable and the worried face is good. The props are few and each is used.",
-   "v2": "The tail curling overhead with a tool is striking, but the press, type tray and paper stack turn it into a diagram of printing."
+   "sign": "The sparkles make clear the sheet is now clean, a small welcome touch.",
+   "v1": "Washing is instantly recognisable and warm.",
+   "v2": "The brush tail over the head is odd and the scrubbing is cramped."
   }
  },
  "furthest-behind-kernel-sched": {
   "default": "v1",
-  "split": false,
+  "split": true,
   "comments": {
-   "v1": "Eye, can and three bright legs: you get it instantly, and the lopsided three-legged walk has real personality."
+   "sign": "The rings make the stepping order visible without much extra.",
+   "v1": "A very clean, pleasant three legged walk that already reads well."
   }
  },
  "cat-kernel": {
@@ -754,20 +799,22 @@
   }
  },
  "tortoise-uarch": {
-  "default": "v1",
-  "split": true,
+  "default": "sign",
+  "split": false,
   "comments": {
-   "v3": "Far too much stacked together; I cannot tell where one animal ends.",
-   "v2": "The wigs and recolouring are lively but make it hard to see which head is which.",
-   "v1": "The two heads bickering over a bubble is all the character it needs."
+   "sign": "Half asleep taking turns is instantly clear.",
+   "v1": "Calm and clean, but the point of the second head and balls is faint.",
+   "v2": "Colourful but confusing about which head is doing what.",
+   "v3": "It is a pile of colour with no readable turtle."
   }
  },
  "la-hide-landauer": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "The single wandering eye and one glowing tile are quietly eerie and easy to read.",
-   "v1": "The digits on every tile turn the surface into noise and spell out an idea that the glow already suggests."
+   "sign": "A one being caught and stored as a single tile is very clear.",
+   "simple": "Pretty, but the white tile does not say what changed.",
+   "v1": "The many digits make the single changing one hard to spot."
   }
  },
  "loop-unroller-jit": {
@@ -779,25 +826,28 @@
   }
  },
  "ghost-tray-me-minix-user": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "One eye, one tray, one drop: you can follow it easily, and the sleepy blink at the end is sweet.",
-   "v1": "A whole workbench of parts that exists to explain how a picture is made. The little robot is lost among them."
+   "sign": "Fetching a disc from a cloud is understood at once.",
+   "simple": "Simple and clear: something comes down and it receives it.",
+   "v1": "Too many devices and the robot is lost among them."
   }
  },
  "rut-roller-jit": {
   "default": "v1",
-  "split": false,
+  "split": true,
   "comments": {
-   "v1": "Very readable and cosy, with a good blink and turn. It could use one stronger moment than walking in a ring."
+   "sign": "The flames make wearing a path hot obvious and the Zs show cooling rest.",
+   "v1": "The glow says warming up with no clutter."
   }
  },
  "bottomless-bin-kernel-vfs": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "A bucket with eyes is instantly lovable, and the deep bow is a surprising, funny view. The scrap is small and hard to name."
+   "sign": "The puff shows what became of the thing inside, which finishes the story.",
+   "v1": "Simple and cute; the disc going in and then nothing inside is readable."
   }
  },
  "card-swapper-kernel-entry": {
@@ -851,20 +901,22 @@
   }
  },
  "silverfish-libraries": {
-  "default": "v2",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v3": "Letters on blocks and spines compete with the bug, and at small size it is a spelling puzzle more than a critter.",
-   "v2": "A long bug with feelers and a hole left behind: simple cause and effect, and the hole is easy to see.",
-   "v1": "Same nice crawl, but the pale spot looks like a sticker or an egg, not a bite."
+   "sign": "The bite out of the book is unmistakably a bookworm eating.",
+   "v2": "The hole is a clear and simple result.",
+   "v1": "Gentle but the damage is too small to notice.",
+   "v3": "The letters make it readable but very crowded, with flipped characters that look like errors."
   }
  },
  "shutting-tap-smram": {
   "default": "simple",
-  "split": false,
+  "split": true,
   "comments": {
-   "simple": "Wheel, drip and puddle make one clear little story, and the worried eye on the fallen water gives it character.",
-   "v1": "The arm and the plate crowd the tap and pull your eye off it; the drip hardly gets its moment."
+   "sign": "The arrow covers the wheel and says little that the turning does not.",
+   "simple": "Simple, pleasant and clear.",
+   "v1": "The floating hand is an extra, detached thing."
   }
  },
  "mm-tiles-kernel-mm": {
@@ -876,11 +928,12 @@
   }
  },
  "hound-bytecode": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v2": "The dog's head is charming, but the rack body with things going through it is a puzzle you cannot solve in a few seconds.",
-   "v1": "A plain dog with two clear reactions; the sniff and the head-up refusal are both lovely."
+   "sign": "The sniff, tick and cross make inspection obvious immediately.",
+   "v1": "The tick helps but the rejection is weak without a matching sign.",
+   "v2": "The body as a fence is strange and the blocks overlap it into noise."
   }
  },
  "half-hour-house-ring-3": {
@@ -900,30 +953,33 @@
   }
  },
  "centipede-ept": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Big lamps and legs changing together are easy to follow, though the lamps feel like a progress meter.",
-   "v3": "There is no creature here; it looks like a puzzle board or a circuit diagram.",
-   "simple": "The only one that moves like an animal with a mood; the colour sweeping down its legs needs no panel to make sense.",
-   "v2": "The caterpillar is good, but the dot strings are tiny busywork that read as noise at this size."
+   "sign": "The leg colour spreading is clear and the tick says it finished.",
+   "simple": "Lively and simple; the change reads without any signs, though the ending is unmarked.",
+   "v1": "The dots show progress clearly but the looping body is a bit dense.",
+   "v2": "The tiny dot columns are fussy.",
+   "v3": "No creature is visible and it looks like a control panel."
   }
  },
  "cow-ept": {
-  "default": "v1",
-  "split": true,
+  "default": "sign",
+  "split": false,
   "comments": {
-   "v1": "The merge is a soft, odd little surprise with nothing else in the way.",
-   "v2": "The doubled faces in the middle look muddled, like a glitch.",
-   "v3": "The checks, shelf and colour flashes are visual noise and I cannot find the cows in it."
+   "sign": "The equals sign explains the merge instantly.",
+   "v1": "Clean, though the faceless moment looks like a glitch.",
+   "v2": "Simple and pleasant but the merge can look like one cow standing behind another.",
+   "v3": "Lots of pieces and the blocky cows are hard to read."
   }
  },
  "unknown-stain-rtl": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "It moves like a living thing, but the big X reads as an error icon stuck on a lump with no face.",
-   "v1": "It looks like a screen effect or a memory diagram; there is nobody to like."
+   "sign": "The spread from ticks to question marks is understood at once, and each card is big enough to read. It is simple and tidy.",
+   "simple": "One lump, one trail and one wiper make a pleasant chase. What the lump is, and why the bar hits it, stays a little vague.",
+   "v1": "The damage and the clean-up are both there, but the full board of digits and scattered blobs is very busy. The creature itself gets lost."
   }
  },
  "sloth-bytecode": {
@@ -950,11 +1006,12 @@
   }
  },
  "la-ratchet-landauer": {
-  "default": "v1",
+  "default": "v2",
   "split": true,
   "comments": {
-   "v1": "The head changing colour and icing over reads well, but the cog, paddles and dots fight for attention.",
-   "v2": "The icy and steaming faces are expressive, but the pulley and weight look like a physics lesson."
+   "v2": "The colour change and weight tell the story without extra arrows.",
+   "sign": "Cold lifts and heat drops is spelled out clearly by the arrows, though the scene is full.",
+   "v1": "It reads as cooling down, but with no faces or result it feels busy."
   }
  },
  "fever-haze-uarch": {
@@ -974,11 +1031,12 @@
   }
  },
  "barrel-organ-me-minix-user": {
-  "default": "simple",
-  "split": false,
+  "default": "sign",
+  "split": true,
   "comments": {
-   "simple": "The big eye and self-cranking make it a friendly little fellow that reads at once.",
-   "v1": "The card feeding is extra business, and the side view shrinks the eye that should be the charm."
+   "simple": "Pleasant and clean but there is no event beyond playing.",
+   "sign": "Rejected unsigned and accepted sealed reads well through cross, seal and tick.",
+   "v1": "The hand and card are tiny and side-on, so the story is hard to follow."
   }
  },
  "moulting-snake-kernel-vfs": {
@@ -1018,13 +1076,14 @@
   }
  },
  "snail-microcode": {
-  "default": "simple",
-  "split": false,
+  "default": "sign",
+  "split": true,
   "comments": {
-   "v1": "A tall clear shape, and the plaster falling to show the crack when the sun goes out is a tidy beat.",
-   "v2": "It is a sickbay scene with many small things, and the snail barely does anything.",
-   "v3": "The lamp, drum, table and notes pile up into a contraption where the snail is an afterthought.",
-   "simple": "The shell as a music box is a charming idea you get straight away, and the wince at the red note is funny."
+   "sign": "The red note and cross make the wrong note obvious.",
+   "simple": "Cute, but the red peg and note do not clearly say what is wrong.",
+   "v2": "The hurt snail under a lamp reads as treatment, though tiny and busy.",
+   "v1": "The climb is visible but its link to the sun and patch is not.",
+   "v3": "Too many parts changing at once to follow."
   }
  },
  "made-on-look-kernel-vfs": {
@@ -1045,12 +1104,13 @@
   }
  },
  "firefly-litho": {
-  "default": "v1",
-  "split": false,
+  "default": "sign",
+  "split": true,
   "comments": {
-   "v3": "The overlapping lens, beam and bug make a muddle where you cannot tell which part is the creature.",
-   "v2": "Easy to follow, but the tick and cross turn it into a quiz result.",
-   "v1": "A big cheerful bug with a clear glow; not much happens, but it is nice to see again."
+   "v2": "The contrast of pass and fail is very clear, though the elements are small.",
+   "sign": "It reads as choosing a tile and settling correctly, with little clutter.",
+   "v1": "Pleasant, but it is only flying and landing.",
+   "v3": "The giant eye-like bulb hides the insect and it is hard to tell what happens."
   }
  },
  "tortoise-kernel-sched": {
@@ -1087,17 +1147,19 @@
   }
  },
  "tagged-stork-ring-1": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The pink shoes and the peek at its own foot give it a character of its own without any props."
+   "sign": "The buzz lines and exclamation mark give the reason for stopping, so it reads as getting a message or alert. The gadget itself is small and hard to name.",
+   "v1": "Calm, plain and well drawn. You see it check its foot but not why, so it could be a sock, a shoe or a sore toe."
   }
  },
  "hole-queue-cmos": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The queue splitting and closing up reads instantly, and the one that hops is a nice beat. Identical members mean nobody stands out as a character."
+   "sign": "The circle and arrow make it obvious that the empty space is what moves, without much clutter.",
+   "v1": "The moving gap is visible on its own, but it takes a moment to notice what is travelling."
   }
  },
  "hound-kernel-entry": {
@@ -1117,33 +1179,37 @@
   }
  },
  "boot-small": {
-  "default": "v2",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v2": "The lace loops stick out well past the boot, so the arm-like gesture and the hop read clearly.",
-   "v1": "The laces stay tight over the boot and cross the eyes, so the gesture is muddier and the face gets lost."
+   "sign": "The power sign suggests a restart, at small size.",
+   "v2": "Simple, lively and clean: the boot retying itself can be seen.",
+   "v1": "The same idea but the lace covers the eyes and muddies it."
   }
  },
  "held-moth-ring-2": {
   "default": "v1",
-  "split": false,
+  "split": true,
   "comments": {
-   "v1": "Instantly a moth, with a sweet face and crisp paper-like wings. It only hovers, so there is little to discover on a second visit."
+   "v1": "A good simple creature, large and with a clear face. Nothing much happens beyond swaying, so there is no action to understand.",
+   "sign": "The pause sign does say that it stops on purpose. The moth is small and I could not see a reason for the stop, so the sign feels stuck on."
   }
  },
  "three-dial-porter-microcode": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "The wobble and the feet dropping out to catch itself are a perfect little character beat, readable at any size.",
-   "v1": "There is a lot of work going on, but the numbers, button pole and little red cart ask to be decoded and shrink the robot itself."
+   "sign": "Pausing part way and resuming is very clear.",
+   "simple": "Clean and cute, but the stop looks like simply resting.",
+   "v1": "The numbers count down as blocks move, but there is a great deal to track."
   }
  },
  "comment-mangle-bytecode": {
   "default": "v1",
-  "split": false,
+  "split": true,
   "comments": {
-   "v1": "The legs and red wheel are appealing, but there is no face, and the tape jumping from one side to the other is hard to follow."
+   "v1": "A lovely little machine creature with one job, clearly seen: marks on one side, none on the other. It has no eyes, but its legs give it life.",
+   "sign": "The printed sheet and the turning wheel are easy to recognise. The yellow bubble covers the rollers and its lines do not say anything in particular."
   }
  },
  "spare-bead-bandgap": {
@@ -1157,7 +1223,8 @@
   "default": "v1",
   "split": false,
   "comments": {
-   "v1": "The familiar dipping toy with a hat that flies off on the rebound is a delight, and the silhouette is unmistakable."
+   "v1": "The dipping bird toy is instantly recognisable and needs nothing else.",
+   "sign": "The tick rewards each dip and suggests something being confirmed by a bobbing bird."
   }
  },
  "three-bead-tumbler-microcode": {
@@ -1168,11 +1235,12 @@
   }
  },
  "b6-vmm-cuckoo-vmm": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "The nightcap and heavy lids say sleepy clock instantly, and it is cosy to see again.",
-   "v1": "The bird burst is fun, but the extra dial and sash clutter a clock that already has one."
+   "sign": "The two small signs make sleeping and time skipping obvious without clutter.",
+   "simple": "Cute, but the fast-moving hands are too small to tell what woke or changed.",
+   "v1": "The second dial and blanket compete with the clock and the idea gets muddy."
   }
  },
  "dolphin-ring-3": {
@@ -1206,18 +1274,20 @@
   }
  },
  "teapot-418-browser": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The teapot is gorgeous and the choosy pour reads well; the 418 sign is a caption for a joke the two mugs already tell."
+   "sign": "The red cross makes the refusal of coffee readable, and then the right cup gets filled.",
+   "v1": "The number sign hints at an error but does not clearly say the teapot is refusing coffee."
   }
  },
  "all-ones-bus-fabric": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "An odd, bold creature that reads instantly, with one surprising trick when the prongs rise and the eye squints.",
-   "v1": "The rig, board, lever and cross are all explaining something, and the frame loses its face and becomes a part."
+   "sign": "The question mark then ones gives a readable beat of undecided becoming set, and stays simple.",
+   "simple": "Pleasant, but the bars are faint and mean little.",
+   "v1": "Far too much machinery to read at a glance."
   }
  },
  "bee-browser": {
@@ -1240,39 +1310,44 @@
   "default": "v2",
   "split": false,
   "comments": {
-   "v2": "Wide lace arms make the wind-up and jump easy to read even at a glance.",
-   "v1": "The laces bunch around the eyes, so the gesture gets lost against the boot."
+   "v2": "Clean and clear; the raised lace looks like it is pulling itself up.",
+   "v1": "The lift is clear from the shadow dropping away.",
+   "sign": "The arrows repeat what the floating already shows."
   }
  },
  "hat-toad-bytecode": {
   "default": "v1",
   "split": false,
   "comments": {
-   "v1": "A patient frog tonguing the last piece onto its own head is clear, funny and satisfying to watch complete."
+   "v1": "Just as clear and a touch cleaner; the hat returning to the floor is easy to follow.",
+   "sign": "The tongue grab is clear and the small puff shows the top hat being thrown off."
   }
  },
  "errand-smith-jit": {
-  "default": "v2",
+  "default": "sign",
   "split": true,
   "comments": {
-   "simple": "Its face does the work and the heavy swing is easy to read. Without a target the swinging feels a bit aimless.",
-   "v2": "A clear little job with a happy payoff, though the robot and tools are tiny and crowded on the strip.",
-   "v1": "The single dark eye loses the personality, and the numbered card covers the robot right at the strike."
+   "sign": "The sweat and lightbulb make the change of idea very clear without much clutter.",
+   "simple": "Very clean and readable as picking up a heavy hammer, though little comes of it.",
+   "v2": "The action is there, but why the smith switches from peg to anvil is not explained.",
+   "v1": "The number and overlapping parts turn the smith into a jumble that is hard to read."
   }
  },
  "arch-sign-kernel-arch": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The lamp, arm, stamp and falling slips compete with the number, and they read as an explanation of something I still don't get.",
-   "simple": "Eyes, legs and a flipping number is all it needs; the lean while the digits turn over gives it a bit of life."
+   "sign": "Cross then tick shows broken in between and right at the end, very clear.",
+   "simple": "The flip reads cleanly but has no visible reason.",
+   "v1": "Too many parts and scraps to follow."
   }
  },
  "two-trip-pigeon-linker": {
-  "default": "v1",
-  "split": false,
+  "default": "sign",
+  "split": true,
   "comments": {
-   "v1": "A clean, plump pigeon with a readable hop onto the post; pleasant, though it is mostly just a pigeon."
+   "v1": "The pigeon is big, friendly and well drawn. Without any sign of its route, it only seems to hop on and off a post.",
+   "sign": "The two trails tell the whole joke: lost the first time, straight there the second. The yellow dots are a bit dense near the post but fade away."
   }
  },
  "octopus-kernel-block": {
@@ -1284,12 +1359,13 @@
   }
  },
  "stone-sleeper-kernel": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "The closed eyes, the bouncing pebbles and the sudden jump make one quick joke that would be nice to see again.",
-   "v1": "The collapse is fun, but the tags and the parcel look like error markers that need a key.",
-   "v2": "Signs, snoring letters, an arm and a parcel are too many ideas around a good sleepy face."
+   "sign": "Z's, crosses and the bell show clearly that it ignores junk and answers the real call.",
+   "simple": "Calm and nicely drawn, but the pebbles look like dirt and the point is soft.",
+   "v1": "Crosses, parcel and collapse pile up and the face is hard to read.",
+   "v2": "Too many events and the ending looks like it broke."
   }
  },
  "possum-internet": {
@@ -1321,19 +1397,21 @@
   }
  },
  "posted-swift-bus-fabric": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "A handsome bird with big wing poses and one simple delivery; nothing in it needs explaining."
+   "sign": "The letter visibly falls into the slot, so the delivery reads at once.",
+   "v1": "The dive is graceful, but the letter just disappears at the bin."
   }
  },
  "puffer-kernel-vfs": {
-  "default": "v2",
+  "default": "v3",
   "split": false,
   "comments": {
-   "v1": "Thin lines and tiny pegs make it look like loose debris under a balloon fish.",
-   "v3": "The smooth striped ball loses the pufferfish, and it ends as a flat leaf that just vanishes.",
-   "v2": "Spikes make it clearly a puffer, and the crabs holding the strings give it a charming team act."
+   "v3": "The tethers and matching colours make the letting-go obvious at once. The thin flat shape in flight is weak.",
+   "v2": "Charming and fairly clear: the fish leaves its three carriers and comes back. The flat deflated pose is a bit odd.",
+   "sign": "Same pleasant action, but the sparkle and puff add nothing to it.",
+   "v1": "Pieces falling off is visible but the stick legs and debris look broken rather than intended."
   }
  },
  "cm-darkblock-cmos": {
@@ -1347,31 +1425,35 @@
   "default": "simple",
   "split": false,
   "comments": {
-   "v1": "It reads as a schematic with a creature on top; the dots and wires need knowledge to mean anything.",
-   "simple": "One eye, one wiggly body, one peekaboo: odd, cheerful and readable at any size."
+   "simple": "A clear and charming appear-and-disappear.",
+   "sign": "The bolts add energy but suggest an electric shock that may muddle the pop.",
+   "v1": "A tiny diagram that has to be studied and loses the creature."
   }
  },
  "slate-puff-landauer": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The squint of concentration and the puff of flame give it real personality in very few parts."
+   "sign": "Eraser and number make wiping memory and its cost clear.",
+   "v1": "Simple, but the squiggle and flame puff are vaguer."
   }
  },
  "bolt-press-me-minix-kern": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The case is a dark lump against the sprite, and the card and sleeping box dilute what happens.",
-   "v2": "The lid slamming with spikes sticking out is a great moment, and the box waking pays it off.",
-   "simple": "The sprite is lovely and bouncy on its own, with a squash and a hop you feel at once."
+   "sign": "Simple and charming, and the letter arriving reads as a message waking it.",
+   "simple": "Clean but it looks like plain hopping around.",
+   "v2": "A little story, but small and full of parts.",
+   "v1": "Several objects and swaps make it hard to follow."
   }
  },
  "tin-comeback-mouse-me-minix-user": {
   "default": "v1",
-  "split": false,
+  "split": true,
   "comments": {
-   "v1": "Key, wheels and ears say wind-up mouse instantly, and the tumble is a treat."
+   "v1": "The key, the wheels and the turn say everything without help, and the silhouette stays clean. Nothing in it needs explaining.",
+   "sign": "The wind-up mouse is immediately recognisable and likeable. The green arrow covers the key and the ears, the very parts it is meant to explain."
   }
  },
  "rooster-ring-3": {
@@ -1383,26 +1465,29 @@
  },
  "b6-ept-drawers-ept": {
   "default": "simple",
-  "split": false,
+  "split": true,
   "comments": {
-   "v1": "The thin jointed arm and the side table are hard to follow and take over from the dresser.",
-   "simple": "Big eyes, stubby feet and one ball make a sweet furniture creature you understand at once."
+   "simple": "Very simple and pleasant, though what happens to the ball inside is left to guess.",
+   "sign": "The ball going in and out is nice, but the white bead chain looks like noise or a glitch.",
+   "v1": "The idea of fetching from a side table is visible, but thin arms, extra table and drawer dots make it busy and small."
   }
  },
  "li-droplet-litho": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The clamps, laser and base turn a nice bulb into a lab machine whose purpose is unclear.",
-   "simple": "Squash, pop and rebirth are all in the bulb's own body, and that makes it fun to watch."
+   "sign": "One body and one clear chain of motion, with a strong burst at the end. Why a drop should turn into a star is not explained, but it is pleasant to watch.",
+   "simple": "The stretch and splat are fun, and it stays a single character. The cap makes me unsure if it is a bulb, a bottle or an ornament, and it covers the spark.",
+   "v1": "It looks like a machine setting something off, which is exciting. Claws, beam, box, plate and flying cap are too many parts, and the little character is lost among them."
   }
  },
  "bg-sidestep-bandgap": {
   "default": "simple",
-  "split": false,
+  "split": true,
   "comments": {
-   "simple": "A cosy little flying lamp; the flare is a good beat, though little else happens.",
-   "v1": "The ledges give it somewhere to go, but they look like pipe pieces and shrink the creature."
+   "sign": "The arrows underline the back and forth but add little and look like a label.",
+   "simple": "Clean and cosy; the flash is an easy, pleasant beat.",
+   "v1": "There is a real story of trying to cross, but the figure and ledges are tiny and the steps are hard to follow."
   }
  },
  "tear-calendar-libraries": {
@@ -1422,21 +1507,23 @@
   }
  },
  "three-no-wheel-rtl": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "Grumpy and happy faces swapping colour are expressive and easy to watch without any extra gear.",
-   "v2": "The struts, red blob and squiggles crowd the faces and hide their moods.",
-   "v1": "Without faces these are just chips in a wheel, and there is nobody to care about."
+   "sign": "The sparks make it clear that two of a kind quarrel.",
+   "simple": "Clean, but the reason for the frowns takes working out.",
+   "v2": "Bars and squiggles clutter the faces.",
+   "v1": "Without faces it is abstract and unreadable."
   }
  },
  "mole-linker": {
-  "default": "v1",
-  "split": true,
+  "default": "sign",
+  "split": false,
   "comments": {
-   "v1": "The three lids make a proper guessing game of where it comes up next, and the big mole has presence.",
-   "v2": "Same peekaboo charm, but the lids hide behind the body so it is harder to see which hatch opened.",
-   "v3": "The front-on mole is cute, but it mostly slides about beside two disconnected circles with no clear pop-up."
+   "sign": "The die explains the random choice, though it is tiny.",
+   "v1": "Peek and pop between holes is clear and cheerful.",
+   "v2": "Pleasant, but the lid hides behind the body and the holes read less well.",
+   "v3": "The big black circle looks like a mirror or lens and confuses the popping."
   }
  },
  "pack-rat-runtime": {
@@ -1466,10 +1553,11 @@
   }
  },
  "whistle-bird-runtime": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Clear shape and gentle movement. The falling white thing is so small and flat that it may look like a stray pixel blob."
+   "sign": "The whistle and pause sign together say stop, and the frozen ball proves it. The ball is easy to see and makes the effect clear.",
+   "v1": "The bird is bigger and very appealing, and the feather is a gentle touch. The link between the whistle and the feather is hard to see."
   }
  },
  "trapdoor-spider-ring-1": {
@@ -1510,15 +1598,17 @@
   "default": "v1",
   "split": false,
   "comments": {
-   "v1": "The swinging arm and little feet give it rhythm and character with nothing extra, though every moment is much like the last."
+   "v1": "Plain and clear as a metronome already.",
+   "sign": "The bursts read as a beat or click and help the swing."
   }
  },
  "blk-parity-kernel-block": {
   "default": "simple",
   "split": true,
   "comments": {
-   "v1": "The mallet gives a cause, but it pulls the eye away from the dice, which have no faces to carry the reaction.",
-   "simple": "The ring and the drooping neighbours tell it on their own; still, without eyes it reads more as an effect than a creature."
+   "v1": "The swinging block gives an obvious knock that changes a die, but the dice become small.",
+   "simple": "The loading ring says one value is being decided, and the rest stays calm.",
+   "sign": "The gold dots add noise without saying much."
   }
  },
  "echo-hare-internet": {
@@ -1609,13 +1699,14 @@
   }
  },
  "possum-userspace": {
-  "default": "v2",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The walk-in from far off is nice, but the body turning into grey pebbles is confusing.",
-   "v2": "The fake death and the sheepish getaway is a joke you can follow, with a stump that earns its place by hiding the visitor.",
-   "v3": "The flag through the belly reads as a stabbing, and the number, coloured bits and patches are noise.",
-   "v4": "Cleaner than a pile of props, but the large number looks like it is explaining something I never get."
+   "sign": "The halo says dead or pretending at once, and the parent looking away before it reads the note is a neat little story. There is no scenery in the way.",
+   "v2": "Getting up again gives it a cheerful ending and explains that it was only pretending. The trunk takes up a lot of room for something that is only a way in and out.",
+   "v1": "The note being collected is clear and the playing-dead pose is funny. The helper swelling up from a tiny figure is odd, and the puff makes the ending a bit grim.",
+   "v4": "The matching sevens hint that the two belong together, but the cup, box and sign need explaining. The collapse itself is clear.",
+   "v3": "There are toys, a cup, a calendar sign and strings, and none of them helps the others. I could not work out the point."
   }
  },
  "octopus-uarch": {
@@ -1635,28 +1726,31 @@
   }
  },
  "dormouse-kernel": {
-  "default": "v2",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v2": "Big, calm and clear: the total disappearance under snow is a lovely beat.",
-   "v1": "The tin is so full of nuts and scarf that the animal turns into orange noise.",
-   "v3": "Lots of drawers, bits and a side rack fight each other, and I never settle on what the creature is."
+   "sign": "Instantly readable as sleeping through winter, and very sweet.",
+   "v2": "Nearly as clear, but once covered there is no sign it is still asleep.",
+   "v1": "The squirrel is crammed among nuts and hard to make out.",
+   "v3": "Many small objects make it unclear what the squirrel is doing."
   }
  },
  "full-windsock-internet": {
   "default": "simple",
-  "split": false,
+  "split": true,
   "comments": {
-   "v1": "The transparency effect turns the cone into a tangle of overlapping circles that is hard to read.",
-   "simple": "The travelling bulge is instantly readable and very satisfying to watch."
+   "simple": "The travelling bulge is delightful and the cloud makes what goes through easy to follow.",
+   "sign": "The same nice bulge, but the thin wind lines are fiddlier to read.",
+   "v1": "The see-through layers make a muddle and the balls are hard to track."
   }
  },
  "sandglass-runner-me-minix-kern": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "The big eye and the acrobatic flip give it real character, and the flip is worth waiting for.",
-   "v1": "The red helper and the lamp split attention three ways and the sand gets lost."
+   "sign": "Clear and clean, with the legs framing the glass so the sand and flip read very well.",
+   "simple": "The flip is immediately clear and pleasant, with silver legs that separate reasonably from the glass.",
+   "v1": "Too many characters and props, and it is hard to tell who is doing what."
   }
  },
  "kangaroo-libraries": {
@@ -1670,27 +1764,30 @@
   }
  },
  "two-face-post-kernel-entry": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The reveal and the running fuzzball are fun, but floor lights plus panel lights is a lot of blinking at once.",
-   "simple": "The shy box that suddenly stares at you is a good surprise, and it gets the stage to itself."
+   "sign": "The lock turning green says unlocked at a glance.",
+   "simple": "A nice clean peek but what it shows is unexplained.",
+   "v1": "The fuzzy visitor and tiles add much to watch and the link is unclear."
   }
  },
  "standby-bot-ring-3": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Dim bulb to bright eyes reads perfectly and it is cute, if a fairly familiar little robot."
+   "sign": "The Z letters make the sleeping unmistakable at no cost.",
+   "v1": "The lamp and eyes switching on already say asleep and awake."
   }
  },
  "b6-vmm-costume-vmm": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v2": "The reveal is big, but the puppet on strings, plug and cobweb give too many things to puzzle over.",
-   "v1": "The puppet figure is tiny and unclear, and the second robot appearing underneath feels unconnected.",
-   "simple": "The old face sells itself and the little hatch is a quiet bonus worth catching."
+   "sign": "The flash makes the powering up readable at a glance while staying a single figure.",
+   "simple": "Simple and friendly: the old board has a fan inside. The action is small.",
+   "v2": "The reveal of a robot inside is clear and fun, but the puppet with strings is an extra thing to decode.",
+   "v1": "Too small to read; the lifting up onto a robot is easy to miss."
   }
  },
  "bouncing-slab-application": {
@@ -1710,44 +1807,49 @@
   }
  },
  "centipede-bus-fabric": {
-  "default": "v1",
-  "split": true,
+  "default": "sign",
+  "split": false,
   "comments": {
-   "v2": "The big caterpillar on its rollers reads well and the sweat drops give it some effort. The greying tail is a puzzle.",
-   "v3": "It reads as a toy train with antennae; the blocks, sparks and swapping are too small to follow.",
-   "v1": "The look back at its own grey tail is a nice bit of character, and there is nothing around it to distract."
+   "sign": "The bolt and break make the failure and recovery obvious.",
+   "v1": "Quietly clear, though the grey part is easy to read as a shadow.",
+   "v2": "The tired or dead back half is visible but the cause is unclear.",
+   "v3": "It reads as a toy train and the pieces are too small to follow."
   }
  },
  "hover-gate-cmos": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "A round, cheerful bird with a good flight path. The beads lining up are a small reward, though the bird is very much just a bird."
+   "sign": "The waves show that the bird's humming is what lines the grains up.",
+   "v1": "Clean, but the link between bird and grains is easy to miss."
   }
  },
  "bat-bus-fabric": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The wing spread is a great big shape change. The drifting cube below looks unrelated.",
-   "simple": "Big ears, closed eyes and one dropped note: you get the doze and the fumble at once.",
-   "v3": "Cards, red cross, lever and bin crowd the face, and the sorting reads as homework.",
-   "v2": "Smaller and calmer, but the cards and cross still carry the scene and the bat barely acts."
+   "sign": "The red cross and dropping clearly say the old note is wrong, with little clutter.",
+   "v2": "Old crossed out and new taken is understandable, though the bucket does little.",
+   "simple": "Clean, but you cannot tell why it throws the note away.",
+   "v3": "The replacing story is there but is very crowded around the face.",
+   "v1": "The cube is too small to explain anything."
   }
  },
  "dust-sleeper-libraries": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "A lumpy grey ball with a sneaky peek is lovely. The pink patch looks a bit like a wound."
+   "sign": "The Z's make it read at once as a sleepy dust bunny, and the dust puffs stay light.",
+   "v1": "The roll and peek are cute and calm, but without any sleep sign it mostly reads as a lump tumbling."
   }
  },
  "hangup-umbrella-userspace": {
   "default": "simple",
-  "split": false,
+  "split": true,
   "comments": {
-   "simple": "One boot, one umbrella, one gust: the opening is a great silhouette change.",
-   "v1": "The same nice parasol is buried among posts, a cracked sign, a black tube and loose lamps."
+   "sign": "The wind lines make the reason for opening clear at once, and the flame shrinks and recovers. When it leans, the canopy and flame tangle and the shape gets messy.",
+   "simple": "The open parasol keeps a clean, handsome shape and the flame stays safely below it. Leaves say wind less directly, but the sheltering is easy to see.",
+   "v1": "The lamps going out show what the wind does, but the phone has no clear part in it. There is far too much on screen for one small action."
   }
  },
  "looper-climb": {
@@ -1760,10 +1862,11 @@
   }
  },
  "book-gap-libraries": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "A walking frame tidying books is odd and likeable, and the red stack keeps your eye on the job."
+   "sign": "The small crosses explain the search immediately.",
+   "v1": "The trying of places is visible but it is not obvious whether it finds one."
   }
  },
  "gecko-card": {
@@ -1784,28 +1887,31 @@
   }
  },
  "b6-r2-press-ring-2": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "A big eye and a big hop: it reads instantly and feels alive.",
-   "v1": "A lot of tiny parts doing office work; the little hat is the only thing with character.",
-   "v2": "The crane peering at papers is funny, but the X, seal, pause clock and box are too many signs to read."
+   "sign": "The tick turns a stamp into an approval at a glance.",
+   "simple": "Very clear stamping with a big friendly shape.",
+   "v2": "A lot happens and the small papers and dial are hard to follow.",
+   "v1": "The stamp is tiny inside the machinery."
   }
  },
  "li-opc-litho": {
   "default": "simple",
-  "split": false,
+  "split": true,
   "comments": {
-   "simple": "Friendly face and one clear trick: blob becomes box.",
-   "v1": "No face, and the thin beams and screen make it look like a diagram."
+   "sign": "The dashed outline and tick make the goal and success obvious, though it is slightly busier.",
+   "simple": "Clean and clear shape change, but nothing says whether that was the point.",
+   "v1": "The screen and wires add a lot of parts and the change is split between two places."
   }
  },
  "sch-tongs-kernel-sched": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The clock and trapdoor add a story, but they sit right behind an already knotted pair.",
-   "simple": "The deadlock and the slump read cleanly, and the closed eye makes the faint funny."
+   "sign": "The padlock makes the standoff read as locked, and its opening marks the release.",
+   "simple": "The tug and give-up are visible but the stuck moment just looks like a hug.",
+   "v1": "The clock and trapdoor explain the timeout, but it is a lot of parts."
   }
  },
  "wafer-roller-litho": {
@@ -1816,10 +1922,11 @@
   }
  },
  "dark-mode-pigeon-browser": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "One bird, one big change: the ruffle into night colours is clear and pleasing, and nothing is there to explain it."
+   "sign": "Day and night explain the colour change at once.",
+   "v1": "Nice starry look, but it could be read as illness or a costume."
   }
  },
  "hermit-window": {
@@ -1832,10 +1939,11 @@
   }
  },
  "bead-roller-vmm": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Cosy and readable, with the circling lights as its one feature. Little else happens."
+   "sign": "The arrow shows the ring is turning, which is otherwise easy to miss.",
+   "v1": "Pleasant, but it looks like idling and the ring's movement is hard to see."
   }
  },
  "barnacle-firmware": {
@@ -1849,18 +1957,20 @@
  },
  "arch-mosaic-kernel-arch": {
   "default": "simple",
-  "split": false,
+  "split": true,
   "comments": {
-   "simple": "The eyes riding the blocks keep it alive as it rearranges.",
-   "v1": "The orange bug and the white ghost block add things to work out, and the block eyes get faint."
+   "simple": "The same squares become a tower and then a block again: clear, playful and tidy. The eyes are squeezed when it is a tower, but come back at the end.",
+   "sign": "The rearranging squares are bright and satisfying to watch. The red sign warns of something that is not shown and is larger than the creature's face.",
+   "v1": "It gives the block a reason to change: it hides from the visitor. The visitor and the white grid are puzzling and split the attention."
   }
  },
  "b6-r2-stride-ring-2": {
-  "default": "simple",
-  "split": false,
+  "default": "sign",
+  "split": true,
   "comments": {
-   "simple": "Big eye and a blackout with a startled face after it: great at small size.",
-   "v1": "The stepping compass is nice, but it is tiny and the box, frame and flag explain too much."
+   "sign": "The blackout followed by question marks tells that it forgot where it was.",
+   "simple": "Simple, but without a symbol the loss of the trail is easy to miss.",
+   "v1": "The progression reads as a journey, but the creature is tiny and the black box looks like a rendering error."
   }
  },
  "puffer-vmm": {
@@ -1872,18 +1982,20 @@
   }
  },
  "lazy-parcel-runtime": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "A walking present that opens its own surprise is charming and needs no other props.",
-   "v1": "The lamp and the changing contents muddy what the box is doing."
+   "sign": "Zzz and the pebble make it clear it only wakes when poked.",
+   "simple": "Clean, but without sleep it is less clear it was waiting.",
+   "v1": "The lamp adds a second actor and the trigger is less obvious."
   }
  },
  "bell-finch-drivers": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Bright and cute with a nice bell, but it is just a bird landing on a stump."
+   "sign": "The big bell is easy to see and the little ring marks show it sounding.",
+   "v1": "The bell is so small it reads as a necklace and nothing seems to happen."
   }
  },
  "cricket-me-minix-user": {
@@ -1909,7 +2021,8 @@
   "default": "v1",
   "split": false,
   "comments": {
-   "v1": "The puffin reads at once, and the fish it keeps missing gives a small joke that will hold up on repeat."
+   "v1": "Clean and pleasant; you watch the bird track the fish.",
+   "sign": "The lighting fish icons look like a score counter and are not obviously connected to the bird."
   }
  },
  "looper": {
@@ -1921,10 +2034,11 @@
   }
  },
  "refresh-finch-browser": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The flip and the change from ruffled to sleek is a fun surprise. The curly tail looks like a vine stuck on behind."
+   "sign": "The grey bird turning green is seen at once, and the circling arrow says refresh or restart. The arrow stays large over its head a little longer than it needs to.",
+   "v1": "The somersault is lively and the bird is large. The difference between ruffled and smooth is small, so I could miss what the flip is for."
   }
  },
  "moulting-snake-kernel-arch": {
@@ -1939,42 +2053,47 @@
   "default": "simple",
   "split": true,
   "comments": {
-   "v2": "The slow press against an impatient pointer is a good joke. The pointer and tick do the telling for it.",
-   "simple": "A small warm story with no icons needed to follow it; the flower going to the chest is the payoff.",
-   "v1": "The slow press is charming. The pink dots are unreadable and look like stray confetti.",
-   "v3": "The hourglass covers the whole belly and states the slowness the sloth already shows."
+   "sign": "The hourglass makes the slowness certain, and picking a flower suits a sloth. The hourglass is as big as the sloth's body and hangs over the edge of the box.",
+   "simple": "A sloth and a flower: sweet, simple and instantly understood. Its slowness comes from the animal itself, so nothing has to explain it.",
+   "v2": "The click followed by a very late response is a good joke that most people will know. The pointer hides the button at the moment it matters.",
+   "v3": "The joke of a slow answer to a quick click is there. The hourglass covers the sloth's body, and pointer, sparks, button and tick crowd the rest.",
+   "v1": "The late press and the button turning green are clear. The pink balls look like stray decoration, so what the sloth responds to is lost."
   }
  },
  "beep-wren-firmware": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The sleepy-to-squawk face is good. The speaker grille reads as a sticker or a drain until the ring goes out."
+   "sign": "Ticks then song reads as checks passing before it announces, pleasant and clear.",
+   "v1": "Calm and clean but the ring alone says little."
   }
  },
  "missing-minute-smram": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The eye over the frame watching the door is a strong creature. The separate clock feels like a second idea that explains something."
+   "sign": "The orange stretch shows that time was lost, and the question mark shows that the clock is puzzled by it. The clock is a likeable character and the idea lands.",
+   "v1": "It is quiet and tidy, and the closing eye is a nice touch. The moved hand is so small a change that the point is easily missed."
   }
  },
  "gecko": {
   "default": "v1",
-  "split": true,
+  "split": false,
   "comments": {
-   "v3": "The box looks like hardware glued on, and the pink wheel-like feet make the whole thing read as a vehicle.",
-   "v1": "The striped tail is part of the body, so losing it matters, and the flinch is a good beat.",
-   "v2": "Watching the tail grow from a stub is nice, though the legs stay stiff and the jolt is less lively."
+   "v1": "A clear tail drop with a small alarm, very easy to follow.",
+   "v2": "Clear drop and regrowth; the ledge adds nothing.",
+   "sign": "The plug ends are tiny and the meaning takes a closer look.",
+   "v3": "The box hides the tail and it no longer reads as a lizard dropping anything."
   }
  },
  "ostrich-cmos": {
-  "default": "v2",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Clean, but the head just touching bare floor does not read as hiding or anything else.",
-   "v2": "The head in the sand is the joke everyone knows, and the sudden light gives it a cause.",
-   "v3": "Two necks, two lamps and cords make a tangle; you cannot tell which head to follow."
+   "sign": "Moon, sun, sand and Zzz make it instantly clear that it is a night creature sleeping by day.",
+   "v2": "Head in the sand is clear, but whether it sleeps or hides is open and the dark lamp is not obviously a moon.",
+   "v1": "Without sand or a moon the dark lamp reads as an unlit ball and the dip looks like pecking.",
+   "v3": "Far too much at once; it is hard to know which head or lamp to watch."
   }
  },
  "hermit-nested": {
@@ -1995,11 +2114,12 @@
   }
  },
  "peephole-frame-bytecode": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "I can see legs and a frame, but not what it is or why the beads are red.",
-   "v1": "The arrows are legible symbols but make it read as an instruction machine more than a creature."
+   "sign": "Bold, front-on and friendly, and the two opposite arrows cancelling out can be seen at once. The ring of sparkles is a little busy, but it is brief.",
+   "simple": "The red balls stand out, so their loss is noticeable. The dark lashes over the balls and the spidery legs keep it from being pleasant or quick to read.",
+   "v1": "The cards are half covered by the frame, so what vanished is easy to miss. The lashes and thin legs make it a little unpleasant."
   }
  },
  "beaver-kernel-vfs": {
@@ -2011,12 +2131,13 @@
   }
  },
  "signal-jack-kernel-entry": {
-  "default": "v2",
-  "split": false,
+  "default": "sign",
+  "split": true,
   "comments": {
-   "v3": "The surprise works, but the long wait with a closed box and the bush make the start slow.",
-   "v2": "The peeking eyes set up the ambush so you anticipate the pop. It is the clearest staging.",
-   "v1": "Fewer props, but the green visitor is so small and hidden that the reason for the pop is lost."
+   "sign": "The waiting, the big readable letter and the handover are all easy to follow. The door and the two characters are enough, with nothing spare.",
+   "v3": "The letter really changes hands, which makes a complete story. The bush adds nothing, and because the box stays shut you don't know it is waiting.",
+   "v2": "The clown peeking out with the letter shows nicely that it is waiting. The creature seems not to take the letter in the end, so the point is weaker.",
+   "v1": "There are few parts, but the bare frame doesn't say door and the green ball doesn't say someone. The letter is too small to notice."
   }
  },
  "walrus-runtime": {
@@ -2045,10 +2166,11 @@
   }
  },
  "retrace-crab-landauer": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Strong silhouette and colour, and the trail shows its path without any props. The motion itself is mild."
+   "sign": "The rewind sign makes clear that the walk is being undone.",
+   "v1": "Very clean, but it can look like an ordinary there and back walk."
   }
  },
  "giraffe-internet": {
@@ -2076,29 +2198,32 @@
   }
  },
  "slip-mouth-kernel-entry": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "The eye, the gloved hands and the lid pop make a lively character with a clear job.",
-   "v1": "The signs and the tiny items in the open belly are unreadable specks that pull attention off the postbox."
+   "sign": "The red X makes it clear the request came back refused.",
+   "simple": "A clean in and out that is easy to follow.",
+   "v1": "The exchange is there but the cards, visitor and numbers are tiny and busy."
   }
  },
  "snail-jit": {
   "default": "v3",
-  "split": false,
+  "split": true,
   "comments": {
-   "v3": "The spiral shell under a tap is rich and still clearly a snail; the turning shell is nice to watch.",
-   "v2": "The snail is cute but the jump from orange pot to grey tins looks like a swap, not a change.",
-   "v1": "The lid and drops are a neat idea, but the pot turning grey all at once reads as a different object."
+   "sign": "Filled, sealed and sent off is a readable sequence.",
+   "v3": "Clean and pleasant: fill up, close, set off.",
+   "v1": "The change of shell is visible, but the floating lid and drops are vague.",
+   "v2": "As muddy as it looks: filling and then a disc stack do not connect clearly."
   }
  },
  "tortoise-firmware": {
   "default": "v2",
   "split": false,
   "comments": {
-   "v2": "The brick shell with a filling meter is a neat, self-contained joke, and tucking in to become a brick lands well.",
-   "v3": "The screen, cable, arrow and hand take over; the turtle is the smallest thing in its own scene.",
-   "v1": "Same clean turtle idea, and the loose pebbles give a sense of walking, though they look a bit like specks."
+   "v2": "Very simple and pleasant, and the bar plus tuck is enough to suggest loading then becoming a brick.",
+   "v1": "The bar and the tuck into a brick are clear and charming. Small dashes on the ground look like litter.",
+   "sign": "The arrow and cross explain download and failure at once, though turning into smoke is abrupt.",
+   "v3": "Screen, hand, cable and arrow are far too much and the story is muddy."
   }
  },
  "water-bear-smram": {
@@ -2122,10 +2247,11 @@
  },
  "bg-dots-bandgap": {
   "default": "simple",
-  "split": false,
+  "split": true,
   "comments": {
-   "v1": "The spikes popping out with each colour add punch, but the wire mesh is murky at this size.",
-   "simple": "Bold, clean colour climbing the stack is lovely, and it needs no switch to explain it."
+   "simple": "Cleanest of all: solid balls filling with colour says it without extras.",
+   "sign": "The bottom-up light-up reads at once and the glow marks give it life.",
+   "v1": "The lever shows a cause, but thin wireframe balls are hard to see and the colours look noisy."
   }
  },
  "lobster-application": {
@@ -2136,27 +2262,30 @@
   }
  },
  "shim-bot-drivers": {
-  "default": "simple",
-  "split": false,
+  "default": "sign",
+  "split": true,
   "comments": {
-   "v2": "The rattling box is expressive, but the cart, ramp and box read as parts of a mechanism with no clear point.",
-   "v1": "More poking and a light changing colour, but even more bits to decode.",
-   "simple": "One friendly face and one small climb: it reads at once and the tilt and blink give it personality."
+   "v2": "The wobble then the wedge fix can be followed, though the parts are small.",
+   "sign": "The tick makes it clear the step succeeded.",
+   "simple": "Clean, but it is not clear the step matters.",
+   "v1": "Two characters and a ramp make it unclear who is doing what."
   }
  },
  "mode-hat-kernel-entry": {
   "default": "v1",
   "split": false,
   "comments": {
-   "v1": "The cap swapping colour is one clear event on a cute, clean body. The yellow stick reads as a stray mark more than a thing it cares about."
+   "v1": "Clean and simple: which side of the line it is on sets its colour.",
+   "sign": "Crossing the line to get a crown is unmistakably a promotion or win."
   }
  },
  "fine-work-cabinet-microcode": {
-  "default": "simple",
-  "split": false,
+  "default": "sign",
+  "split": true,
   "comments": {
-   "simple": "One eye, one lens, one thing to look at: the curiosity reads right away and the shuffle of the feet gives it charm.",
-   "v1": "The scissor lift, rings, lens, tray and blocks all compete, and at small size it becomes a gold tangle that hides the eye."
+   "sign": "Everything reads at a glance: a chest, a lens, a tiny thing made large. The simple shape and single eye keep it pleasant.",
+   "simple": "The chest is simple and likeable, and the glass popping out is a nice surprise. The glass never covers the dot, so it looks as if it misses.",
+   "v1": "The unfolding is inventive, but conveyor, blocks, frame, lift and bug are far too much at once. The chest itself nearly disappears."
   }
  },
  "folding-stair-firmware": {
@@ -2168,40 +2297,45 @@
   }
  },
  "stand-in-linker": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The table, door, ledge and green button bury the two characters, and the lever has no face, so its jump reads as falling off.",
-   "simple": "The eyes make the fright and the recovery land instantly, with only a panel and a visitor around it."
+   "sign": "The green ring makes the contested place obvious, and both characters have friendly faces. The sparkles say new and improved without extra scenery.",
+   "simple": "The shove is simple and funny, and the fallen lever's face helps. Because the newcomer leaves again, it looks like bullying rather than a replacement.",
+   "v1": "The takeover is clear once you study it, but the table, cabinet, floor and button are a lot of furniture. Without faces the two levers are only objects."
   }
  },
  "backstep-tower-drivers": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "The growing tower and the wobble at the top are easy to follow and satisfying to watch loop.",
-   "v1": "Three little bodies piling up is funny, but three strong colours and three odd shapes take a moment to read as creatures."
+   "sign": "The arrow underlines that it is now undoing in reverse order.",
+   "simple": "Clear and pleasant: blocks go on, then come off from the top.",
+   "v1": "The pieces are too abstract to know what is what, though the stacking is visible."
   }
  },
  "wall-ghost-bandgap": {
   "default": "v1",
-  "split": false,
+  "split": true,
   "comments": {
-   "v1": "The squash as it goes behind the post and the open-mouthed face give it a lot of life from very little."
+   "sign": "The rings suggest passing through, but the big star and circles cover the creature and add noise.",
+   "v1": "The hide and surprised face are clear and pleasant with nothing extra."
   }
  },
  "place-keeper-ring-2": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "A lovely quiet silhouette with bright eyes in a dark hood; the stooping for the pebble is gentle and easy to see."
+   "sign": "The pin says it is keeping its place while it does another job, and the puddle gives it a reason to leave. It is a full little story, though it has several props to follow.",
+   "v1": "It is simple and gentle, but the white lump could be anything and the ghost does nothing visible while it is away. I could not tell why it puts it down."
   }
  },
  "relay-moth-drivers": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The bandage and feathery antennae give it a character, and dozing by the lamp is sweet; the stand is faint and the moth covers most of it."
+   "sign": "The burst shows the hit and daze at once.",
+   "v1": "The landing and tap are quiet enough to miss."
   }
  },
  "loading-hen-application": {
@@ -2212,55 +2346,62 @@
   }
  },
  "sch-sofa-kernel-sched": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Everything is tiny and busy: the sofa has no face and the door frame cuts across it in most frames.",
-   "simple": "The big blinking cushion eyes and the one little companion read immediately and are funny together."
+   "sign": "The bump and the hop are understood at once, and the straight front view keeps both characters clear. The burst and speed lines are small and well placed.",
+   "simple": "The big lazy sofa and the tiny pusher are charming, and both have clear faces. The push itself is soft, so it can look as if the box is just standing there.",
+   "v1": "A sofa going through a door is a familiar joke. Everything is small, the sofa has no face, and I could not tell what the blocks have to do with it."
   }
  },
  "shuffle-buntings-internet": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The leapfrogging is charming and the colours let you follow who moves; flat shapes and tiny eyes keep each bird a bit anonymous."
+   "sign": "The arrow says they are sorting from light to dark, which is otherwise easy to miss.",
+   "v1": "Charming, but you have to study it to notice the order."
   }
  },
  "skate-bot-jit": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Cube head, antenna, one blue eye and a skate: the hop over the pebble is a clear and cheerful beat."
+   "sign": "The exclamation mark points to the pebble as the problem, which helps the little action.",
+   "v1": "Clean, but the pebble is so small the reason for stepping off can be missed."
   }
  },
  "finish-first-door-microcode": {
   "default": "simple",
-  "split": false,
+  "split": true,
   "comments": {
-   "simple": "The eyes changing colour with the arm say everything, and the single impatient car is a good partner.",
-   "v1": "The road and many cars make a busy little scene where the creature's face, turned side-on for much of it, gets lost."
+   "sign": "Clear stop and go, though the tick is unnecessary with the eyes changing colour.",
+   "simple": "Big, plain and instantly readable stop and go.",
+   "v1": "The road with many cars is small and busy, and the arm and body overlap."
   }
  },
  "gauge-crab-kernel-vfs": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The big hop from one track to the other reads instantly and the eyes and bobbing antenna make it eager."
+   "sign": "The arrows make the gauge change readable at a glance.",
+   "v1": "Simple, but the wheel change is easy to miss and it looks like just hopping."
   }
  },
  "lamp-ray-ring-3": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "A striking, clean shape with a graceful flap; the two dots on the side are easy to miss as eyes."
+   "sign": "A sunny, simple creature with one clear trait, and the clock is large enough to read. It does nothing but swim, and that is enough.",
+   "v1": "The flapping shape is graceful and very plain. It could be a kite, a ray or a sheet of paper, and the blinking tail does not tell me why it blinks."
   }
  },
  "la-tweezer-landauer": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "simple": "The big rolling eye reads instantly and has a lazy, pleasing swing. The orange lid-shaped ring at the end looks like a separate object rather than something happening to the eye.",
-   "v1": "The arms give it a task, but the thin rods, the rings and the O and I marks all compete with a very small character. It looks like it is explaining a measurement."
+   "sign": "The numbers and lit 0 make the two states clear with little clutter.",
+   "v1": "Hands moving a bit between 0 and 1 is clear, but the thin arms are busy.",
+   "simple": "Pleasant but without labels it is just a marble in a dip."
   }
  },
  "patch-walker-kernel": {
@@ -2272,12 +2413,13 @@
   }
  },
  "unbuilder-uarch": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The stretching tape body is lovely, but the arrow, two lamps and the hooded visitor all move for attention and the head loses its face.",
-   "v2": "This is a whole little scene with a sign, planks, lamp, mouse and stranger, far too much to take in during a few seconds. The worm itself gets very small.",
-   "simple": "Just the worm, big enough to see its eyes roll and its joints unfold. It has personality without needing anything around it."
+   "sign": "Wrong way, then right way is clear at once from the signs. The creature is large and only one sign shows at a time.",
+   "simple": "A lovely plain creature with a clear stretch and a lot of character. It looks as if it is just stretching, which is fine, but nothing shows that it is trying two directions.",
+   "v1": "The lamps going on show that something is reached. There are too many parts at once, and the ruler is too small to follow; I could not tell what the arrow or the purple figure mean.",
+   "v2": "There is a story here, but the sign, lamp, planks, ghost, note and fish all ask to be looked at. I had to work it out and still did not get the end."
   }
  },
  "hollow-bubble-uarch": {
@@ -2290,27 +2432,30 @@
   }
  },
  "sun-beetle-firmware": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "A tidy, friendly beetle whose shell lighting up and losing its spots is easy to notice and nice to watch again. It is close to an ordinary bug."
+   "sign": "The sun and cloud explain the change at once.",
+   "v1": "The colour change is visible but nothing shows what causes it."
   }
  },
  "tortoise-cmos": {
-  "default": "simple",
-  "split": false,
+  "default": "sign",
+  "split": true,
   "comments": {
-   "v2": "The turtle is nice, but the post, bulb, button, cable and a second tiny turtle crowd its face into a knot of details.",
-   "simple": "Two heads finding each other and lighting up in a heart is sweet and reads from across the screen. Big shapes, no props.",
-   "v1": "Calm and clear, but not much happens beyond a bar changing colour, and the lamp above hangs unattached.",
-   "v3": "The knotting necks could be funny, but with the cable, post and tiny turtle it turns into an unreadable tangle mid-loop."
+   "simple": "Biting itself into a loop that overheats and shuts down reads cleanly.",
+   "sign": "The bolt and smoke make the short circuit unmistakable while staying tidy.",
+   "v1": "Simple, but the hot bar means little on its own.",
+   "v3": "The blackout is visible but cables, lamp and necks tangle.",
+   "v2": "Biting the wire is understandable, but the parts are small and packed."
   }
  },
  "picky-toad-kernel-entry": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "A big-faced frog with a gate for a mouth: what it lets through and what it spits out is funny and readable. The sulky eyes after spitting are the best part."
+   "sign": "The cross makes the refusal unmistakable and adds very little.",
+   "v1": "The filtering reads fine from shape and colour alone."
   }
  },
  "coffee-beetle-bytecode": {
@@ -2328,11 +2473,12 @@
   }
  },
  "replay-reel-bus-fabric": {
-  "default": "simple",
-  "split": true,
+  "default": "sign",
+  "split": false,
   "comments": {
-   "simple": "The walking reel casting a present and winding it in is compact and odd in a good way. The crank arm makes the action obvious.",
-   "v1": "The post and flags make it a pass or fail test, which adds a rule to work out and pulls the eye off the little walker."
+   "sign": "Clear at a glance: bad one refused, good one sent.",
+   "v1": "The flag explains the result but makes a second object to watch.",
+   "simple": "Uncluttered, but whether the parcel was rejected is easy to miss."
   }
  },
  "glove-box-me-minix-kern": {
@@ -2344,18 +2490,20 @@
   }
  },
  "night-sweeper-kernel-mm": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "A sweeper that naps among its crumbs and wakes to tidy them has a gentle, clear character. The knob changing colour is a neat mood light."
+   "sign": "The Zs make the sleep and wake cycle obvious.",
+   "v1": "Still readable, but the closed eyes alone are faint."
   }
  },
  "blk-flush-kernel-block": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "The trapdoor dump is a fun payoff, but the rider, bell, sign, tick and floor stripes bury it.",
-   "simple": "A doorway with eyes hauling a box is immediately readable, and the drop followed by a deep squat is very endearing."
+   "sign": "The check coming and going makes it plain that holding the box is the good state.",
+   "simple": "A simple clean action, though it is unclear whether dropping the box is an accident.",
+   "v1": "The batching then dumping is logical but bell, check, plunger and boxes are too much."
   }
  },
  "sweep-shears-linker": {
@@ -2370,54 +2518,61 @@
   "default": "simple",
   "split": false,
   "comments": {
-   "v1": "The spinning key is bold, but it dwarfs the canisters and blocks one of them, and they barely react, so it reads like a chooser dial.",
-   "simple": "Passing the wind-up key along and coming to life when it lands is a lovely, readable game. The three faces do the work."
+   "simple": "Clean turn-passing that already reads without notes.",
+   "sign": "Taking turns is very clear with the key and notes.",
+   "v1": "The key is so big it hides the characters and the turn-taking is lost."
   }
  },
  "sch-livelock-kernel-sched": {
-  "default": "simple",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v2": "The faces are cute, but the frame, road line, sticks and size changes make it hard to tell what game they are playing.",
-   "simple": "Two nervous folding friends squeezing past each other, all told through eyes and feet. Large enough to enjoy the sweat drops.",
-   "v1": "Without faces these are just coloured panels trading places, and it looks like a crossing puzzle."
+   "sign": "The arrows and pause sign make the rhythm readable, though they feel a bit like instructions.",
+   "simple": "Charming and uncluttered, but what the bobbing and swapping is for is unclear.",
+   "v2": "Busy and confusing, with shrinking and cut-off moments.",
+   "v1": "Without eyes they look like folded screens and the pegs explain nothing."
   }
  },
  "sum-nutcracker-bytecode": {
-  "default": "simple",
-  "split": false,
+  "default": "v1",
+  "split": true,
   "comments": {
-   "v1": "The blocks turn it into a sum you have to read, and after the first viewing there is nothing left to find. The walker itself is nicer than what it is made to demonstrate.",
-   "simple": "The pinch and the suddenly giant acorn land with no reading needed, and it is a trick worth seeing again. The walker has no face, so the cap carries all its personality."
+   "sign": "The plus helps say adding, but it sits on top of the acorns.",
+   "v1": "Says exactly what it does with almost nothing on screen.",
+   "simple": "Charming and clean, the merge reads well."
   }
  },
  "mirror-ducks-kernel-block": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "Reads at once, and the sit, the wide-eyed stare and the shared eye-close give the pair real company. It is close to an ordinary duckling, and only the colour and the pairing set it apart."
+   "sign": "Sharing the spare hat is clear at once and charming. The hats come from nowhere and fly off by themselves, but that is easy to accept.",
+   "v1": "The ducks are pleasant and nothing is in the way. I could not tell what they are doing: it reads as two birds turning about, with one falling out of step."
   }
  },
  "private-fox-browser": {
   "default": "v1",
   "split": false,
   "comments": {
-   "v1": "The fox and the look back at its own tracks are very clear. The prints are chunky blots that come and go beside the feet, so the link between step and print is weaker than it could be."
+   "v1": "Simple and clean, and the tail erasing its own tracks reads well.",
+   "sign": "The disguise is fun but the hat and glasses hide the face and draw attention away from the tail sweeping the tracks."
   }
  },
  "tick-striders-rtl": {
   "default": "v1",
-  "split": false,
+  "split": true,
   "comments": {
-   "v1": "The synchronised turn and the ripples are lovely. The three stand so close that thin legs, bodies and eyes merge into one lattice at game size; more space between them, or two instead of three, would help."
+   "v1": "The matching movement and the ripples say everything, and the pond is peaceful. There is plenty of empty water around the small insects.",
+   "sign": "The stopwatch hints that they move to a beat. It pulls the eye away from the insects, and the exclamation mark does not say what is wrong."
   }
  },
  "waiting-rings-bus-fabric": {
-  "default": "simple",
-  "split": false,
+  "default": "sign",
+  "split": true,
   "comments": {
-   "simple": "The faces do all the work: the blink passing along and the joint scowl are funny and clear even when small. The pink line just lies there and does not seem to matter to them.",
-   "v1": "It reads as a diagram or a toy abacus, not as anyone. The wave along the string is pleasant once, but there are no faces or reactions to come back to."
+   "sign": "Hourglass and tick say waiting and then done.",
+   "v1": "A string of pieces crossing over one at a time is clear, though the things have no life.",
+   "simple": "Cute, but what they wait for is not clear."
   }
  },
  "silicon-crystal-litho": {
@@ -2428,10 +2583,11 @@
   }
  },
  "glass-sponge-vmm": {
-  "default": "v1",
+  "default": "sign",
   "split": false,
   "comments": {
-   "v1": "A lovely structure and a sweet ending with the two meeting. The escape attempt is ambiguous because it just overlaps the bars, so show it bump or squeeze."
+   "sign": "The effort drops and heart make the feelings readable without covering anything.",
+   "v1": "Nice, but the straining and the reunion are subtle among the wires."
   }
  },
  "siphonophore-kernel-sched": {

@@ -1,0 +1,20 @@
+[
+ {"sketch": "warmup-moth-jit", "verdict": "sign", "says": "A moth that changes from grey to orange and flies a loop.", "plan": "Red heat waves rise off it as it shivers, so the colour change reads as warming up.", "after": "A cold grey moth heats up, turns orange and takes off."},
+ {"sketch": "skate-bot-jit", "verdict": "sign", "says": "A robot that takes its skates off to walk round a stone.", "plan": "Speed lines while it skates and a red exclamation mark when it meets the stone.", "after": "A skating robot spots a stone, has to step round it on foot, then speeds off."},
+ {"sketch": "rut-roller-jit", "verdict": "sign", "says": "A ball running round in circles until it gets tired.", "plan": "Small flames spring up in the worn groove and Z's rise while it naps.", "after": "A ball runs circles until the track catches fire, then falls asleep."},
+ {"sketch": "loop-unroller-jit", "verdict": "fine", "says": "A wheel that unrolls into a bar, stamps four squares and rolls up again.", "plan": ""},
+ {"sketch": "errand-smith-jit", "verdict": "sign", "says": "A worker going back and forth for a hammer, then fixing it to its arm.", "plan": "Sweat drops on the weary trips and a light bulb when it thinks of taking the stand along.", "after": "A worker gets tired fetching a hammer, has an idea, and straps it to itself."},
+ {"sketch": "stencil-walker-jit", "verdict": "fine", "says": "A mould lying down, being filled and leaving a finished tile behind.", "plan": ""},
+ {"sketch": "snail-jit", "verdict": "sign", "says": "A snail filling its shell at a tap, then going for a run.", "plan": "A padlock over the shell snaps shut before it runs and springs open before it is filled again.", "after": "A snail gets filled at a tap, locks up and runs off."},
+ {"sketch": "chameleon-jit", "verdict": "sign", "says": "A lizard turning orange and square next to a box.", "plan": "A thought bubble shows the box it expects, and a red cross strikes it out when a ball arrives.", "after": "A lizard guesses a box and becomes one; the next guess is wrong."},
+ {"sketch": "whistle-bird-runtime", "verdict": "sign", "says": "A bird walking about and blowing a whistle.", "plan": "A big pause sign while everything is frozen, then a play sign as it moves on.", "after": "A bird whistles, everything pauses, then plays again."},
+ {"sketch": "moss-back-runtime", "verdict": "sign", "says": "A turtle napping in the wind and growing a flower.", "plan": "A broom sweeps the litter away past it, in place of the wind, and Z's rise while it naps.", "after": "Someone sweeps up around a napping mossy creature, which grows a bit more."},
+ {"sketch": "blobfish-runtime", "verdict": "fine", "says": "A pink blob that keeps turning into other things while code words rise off it.", "plan": ""},
+ {"sketch": "one-key-runtime", "verdict": "sign", "says": "Three toys and a key hopping from one to the next.", "plan": "Music notes rise from whichever one has the key, so it is clear only that one is playing.", "after": "Toy drummers take turns: only the one with the key plays."},
+ {"sketch": "lazy-parcel-runtime", "verdict": "sign", "says": "A parcel that pops open when a stone hits it.", "plan": "Z's while it stays shut and a burst of sparkles when it opens.", "after": "A parcel sleeps until something knocks, then opens with a surprise."},
+ {"sketch": "self-ladder-runtime", "verdict": "fine", "says": "Ladders growing out of ladders until the pile hits the ceiling and falls down.", "plan": ""},
+ {"sketch": "pack-rat-runtime", "verdict": "fine", "says": "A rat throwing boxes into its sack until the sack bursts.", "plan": ""},
+ {"sketch": "walrus-runtime", "verdict": "fine", "says": "A walrus shoving crates into a tight row and sneezing them apart.", "plan": ""},
+ {"sketch": "hoop-snake-runtime", "verdict": "fine", "says": "Two snakes holding each other by the tail and rolling as one ring.", "plan": ""},
+ {"sketch": "fern-runtime", "verdict": "fine", "says": "A dead plant near a fire that springs to life, turns green and walks away.", "plan": ""}
+]

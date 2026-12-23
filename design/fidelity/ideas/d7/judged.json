@@ -1,0 +1,17 @@
+[
+ {"sketch":"round-robin-kernel-sched","verdict":"sign","says":"A wind-up bird hopping and turning about, then being wound.","plan":"Its hops draw a round arrow on the floor, one piece per hop, so the equal turns going round can be seen."},
+ {"sketch":"furthest-behind-kernel-sched","verdict":"sign","says":"A three-legged drum walking to and fro.","plan":"A bright ring lights under the foot that is furthest back, just before that foot steps."},
+ {"sketch":"siphonophore-kernel-sched","verdict":"fine","says":"A string of little creatures catch a morsel and pass it along.","plan":""},
+ {"sketch":"sch-sofa-kernel-sched","verdict":"sign","says":"A sofa walks with a yellow block behind it, then the block goes past.","plan":"An hourglass runs over the block while it is stuck behind, and speed streaks trail it when it gets by."},
+ {"sketch":"sch-livelock-kernel-sched","verdict":"sign","says":"Two folding screens shuffle about, one sits, the other goes by.","plan":"An arrow over each shows the way it dodges (both the same), and a pause button shows over the one that sits."},
+ {"sketch":"sch-tongs-kernel-sched","verdict":"sign","says":"Two claw creatures tug at balls until one dozes off.","plan":"A padlock snaps shut over the tangle while neither can move and springs open when one lets go."},
+ {"sketch":"dormouse-kernel-sched","verdict":"fine","says":"A sleeping dormouse is woken by a letter, reads it and goes back to sleep.","plan":""},
+ {"sketch":"sheep-kernel-sched","verdict":"fine","says":"Sleeping sheep all wake and rush for one tuft of grass, then give up and doze.","plan":""},
+ {"sketch":"tortoise-kernel-sched","verdict":"fine","says":"A tortoise with a key gets a crown, hurries, and loses it again.","plan":""},
+ {"sketch":"two-step-beetle-kernel-arch","verdict":"fine","says":"A beetle grabs a falling spark and then eats it slowly.","plan":""},
+ {"sketch":"arch-shutter-kernel-arch","verdict":"fine","says":"A horn shuts its no-entry lid while something knocks, then opens.","plan":""},
+ {"sketch":"arch-mosaic-kernel-arch","verdict":"sign","says":"A face of coloured blocks rearranges itself into a stack and back.","plan":"An exclamation mark drops into the space the face has cleared and leaves before the face rebuilds and finishes its blink."},
+ {"sketch":"arch-sign-kernel-arch","verdict":"sign","says":"A number board on legs flips and gets stuck halfway.","plan":"A red cross shows while the number is half and half, and a green tick when the flip is done."},
+ {"sketch":"arch-tumble-kernel-arch","verdict":"sign","says":"A tower of nets misses its ball, vanishes and grows back.","plan":"A restart arrow spins where the tower was while it comes back."},
+ {"sketch":"tick-clock-kernel-arch","verdict":"fine","says":"An alarm clock rings and then dozes.","plan":""}
+]

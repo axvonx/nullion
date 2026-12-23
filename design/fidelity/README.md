@@ -45,3 +45,12 @@ Same day, touching bodies: the parts check never saw two separate animals passin
 over its whole loop (`ideas/lib/touch-m.sh <set> [id,id]`, run from the fidelity folder) and what really overlapped was redrawn in timing or path only. Six
 fixes are to earlier versions, whose code is in `ideas/touch/`. The measure looked for overlaps of about two pixels or more; parts that touch nearly
 all the time were judged by eye.
+
+Refreshed 2026-12-23 (critters, with a sign): the owner found some motions too abstract to read without an icon beside them. `BRIEF-SIGNS.md`
+is the brief, `ideas/d0` to `d16` hold 156 redraws (`<sketch>--sign`, listed in `signs.json`), and `judged.json` the critters whose agent found that
+they already read by themselves. Shared symbols are in `ideas/lib/signs.js`. Fresh readers said what they saw and ranked the versions
+without being told which was new (`ideas/lib/deal_read_signs.py`, `merge_signs.py`; result in `ideas/reviews/signs.json`). 22 were redrawn from
+their words, mostly by taking something away (`BRIEF-SIGNS-2.md`), two more for overlapping bodies, and new readers read those 24. A third reviewer
+voted where the first two differed. The new version is the reviewers' favourite for 110 of 156; where an older one won, the
+usual reason was that the plain one already says it. `ideas/reviews/asked.json` lists redraws the owner asked for: they show first whatever the
+reviewers starred. `critter-rundown.html` is from before this round.

@@ -1,0 +1,50 @@
+[
+ {
+  "sketch": "round-robin-kernel-sched",
+  "sign": "round-robin-kernel-sched--sign",
+  "differs": "The wind-up robin hops its turn and draws a round arrow on the floor, four hops per half. It stops to be wound, then carries the arrow on until the circle closes.",
+  "added": "a round arrow drawn by its hops"
+ },
+ {
+  "sketch": "furthest-behind-kernel-sched",
+  "sign": "furthest-behind-kernel-sched--sign",
+  "differs": "A ring lights under whichever foot has been left furthest back, and that foot is the one that steps next.",
+  "added": "a ring under the next foot"
+ },
+ {
+  "sketch": "sch-sofa-kernel-sched",
+  "sign": "sch-sofa-kernel-sched--sign",
+  "differs": "The little block runs at the long sofa twice and bumps off it, because the sofa is in the way. The sofa wakes up, steps aside and the block zips past.",
+  "added": "a burst where they bump, and speed streaks"
+ },
+ {
+  "sketch": "sch-livelock-kernel-sched",
+  "sign": "sch-livelock-kernel-sched--sign",
+  "differs": "At every dodge an arrow shows both screens stepping the same way. One sits down under a pause button and the other gets past.",
+  "added": "matching arrows and a pause button"
+ },
+ {
+  "sketch": "sch-tongs-kernel-sched",
+  "sign": "sch-tongs-kernel-sched--sign",
+  "differs": "When neither will let go, a padlock snaps shut over the tangle. It springs open and drops as the blue one dozes off.",
+  "added": "a padlock that shuts and opens"
+ },
+ {
+  "sketch": "arch-mosaic-kernel-arch",
+  "sign": "arch-mosaic-kernel-arch--sign",
+  "differs": "The face packs itself into a pole to clear its spot, an urgent alert drops in and takes it, and when that leaves the face rebuilds and finishes its blink.",
+  "added": "a red exclamation badge"
+ },
+ {
+  "sketch": "arch-sign-kernel-arch",
+  "sign": "arch-sign-kernel-arch--sign",
+  "differs": "Caught halfway through a flip, the number board gets a red cross. Once the flip is finished it gets a green tick.",
+  "added": "a red cross, then a green tick"
+ },
+ {
+  "sketch": "arch-tumble-kernel-arch",
+  "sign": "arch-tumble-kernel-arch--sign",
+  "differs": "All three nets miss the ball, the tower goes dark and vanishes, and a restart arrow spins while it builds itself again from the foot.",
+  "added": "a spinning restart arrow"
+ }
+]
