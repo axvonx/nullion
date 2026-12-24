@@ -486,14 +486,16 @@ def former_titles(titles: set[str]) -> dict[str, str]:
     """Every title that redirects to one of these articles today -> that article. An article renamed since T0
     (Gemini (chatbot) -> Google Gemini) had its T0 traffic under the old name, which is a redirect now; without
     this a rename reads as "no traffic then" and a rise of several tiers."""
-    want, out = sorted(titles), {}
-    for i in range(0, len(want), 500):  # the redirect table has no index on its target: one scan per 500 titles
-        part = want[i:i + 500]
-        for target, src in wikilocal.db().execute(
-                "SELECT r.title, p.title FROM redirect r JOIN page p ON p.id = r.src "
-                f"WHERE p.ns = 0 AND r.title IN ({','.join('?' * len(part))})", part):
-            out[src] = target
-    return out
+    db = wikilocal.db()
+    db.execute("PRAGMA temp_store = MEMORY")
+    db.execute("CREATE TEMP TABLE IF NOT EXISTS want(title TEXT PRIMARY KEY) WITHOUT ROWID")
+    db.execute("DELETE FROM temp.want")
+    db.executemany("INSERT INTO temp.want VALUES (?)", ((t,) for t in titles))
+    # The redirect table has no index on its target, so it is read whole, once for every title (CROSS JOIN keeps it the
+    # outer table). One pass per 500 titles took a minute each, about an hour a run (2026-12-24).
+    return {src: target for target, src in db.execute(
+        "SELECT r.title, p.title FROM redirect r CROSS JOIN page p ON p.id = r.src "
+        "WHERE p.ns = 0 AND r.title IN (SELECT title FROM temp.want)")}
 
 
 def old_clicks(titles: set[str]) -> dict[str, int]:

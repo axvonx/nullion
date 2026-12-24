@@ -1682,6 +1682,24 @@ class Recency(unittest.TestCase):
         RC.rise(r, self.TIDE)
         return r
 
+    def test_former_titles_reads_the_redirect_table_once(self):
+        """One pass per 500 titles took a minute each, about an hour a run (2026-12-24)."""
+        import sqlite3
+        RC = load("recency_former", "scripts/bank/recency.py")
+        db = sqlite3.connect(":memory:")
+        db.executescript("CREATE TABLE page(id INTEGER PRIMARY KEY, ns INTEGER, title TEXT, redirect INTEGER);"
+                         "CREATE TABLE redirect(src INTEGER PRIMARY KEY, title TEXT);")
+        db.executemany("INSERT INTO page VALUES (?, ?, ?, 1)", [(i, 0, f"Old_{i}") for i in range(1200)] + [(5000, 1, "Talk_old")])
+        db.executemany("INSERT INTO redirect VALUES (?, ?)", [(i, f"New_{i}") for i in range(1200)] + [(5000, "New_1")])
+        ran: list[str] = []
+        db.set_trace_callback(ran.append)
+        with mock.patch.object(RC.wikilocal, "db", lambda: db):
+            got = RC.former_titles({f"New_{i}" for i in range(1100)})
+            again = RC.former_titles({"New_7"})  # the last call's titles are gone
+        self.assertEqual(got, {f"Old_{i}": f"New_{i}" for i in range(1100)})
+        self.assertEqual(again, {"Old_7": "New_7"})
+        self.assertEqual(sum("FROM redirect" in q for q in ran), 2)
+
     def test_a_bare_phrase_rise_on_hacker_news_is_enough(self):
         series = [("402 payment required", 40, 65, 43), ("http 402", 23, 93, 73)]  # x402: a burst on one query
         r = self.row(series, who={"http 402": (17, 19, 59, 77)})
