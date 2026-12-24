@@ -6,7 +6,7 @@ const B = await open(page, true), { ev, send } = B; await send('Emulation.setDev
 try {
   for (let k = 0; k < 150 && !B.errs.length && !(await ev('!!window.SP_PLAYER').catch(() => 0)); k++) await new Promise((r) => setTimeout(r, 100));
   const err = await ev('JSON.stringify(window.SP_ERRORS ?? [])'); if (err !== '[]' || !(await ev('!!window.SP_PLAYER'))) throw new Error('page: ' + err + ' ' + (B.errs ?? []).join(' | ').slice(0, 900));
-  const grab = (state, ts) => ev(`(() => { const P = SP_PLAYER, L = window.SP_LAYERS[Object.keys(window.SP_ORDER)[0]], cv = document.querySelector('.viewer canvas.main'), c = document.createElement('canvas'), ts = ${JSON.stringify(ts)}; c.width = 300 * ts.length; c.height = 170; const g = c.getContext('2d'); window.SP_FULL_ON = true; ${state}; let box = null;
+  const grab = (state, ts) => ev(`(() => { const P = SP_PLAYER, L = window.SP_LAYERS[Object.keys(window.SP_ORDER)[0]], cv = document.querySelector('.viewer canvas.main'), c = document.createElement('canvas'), ts = ${JSON.stringify(ts)}; c.width = 300 * ts.length; c.height = 170; const g = c.getContext('2d'); window.SP_FULL_ON = true; P3C.model = ${!!process.env.MODEL}; ${state}; let box = null;
     ts.forEach((t, i) => { L.paintAt(typeof t === 'number' ? t : eval(t)); g.drawImage(cv, i * 300, 0); box ??= P.S.out.map((e) => ({ k: e.k, ...e.px })); }); window.SP_FULL_ON = false; return JSON.stringify({ png: c.toDataURL('image/png'), box }); })()`);
   const save = (n, j) => { const o = JSON.parse(j); fs.writeFileSync(`${out}/${n}.png`, Buffer.from(o.png.split(',')[1], 'base64')); return o.box; };
   const ids = list ? list.split(',') : JSON.parse(await ev(`JSON.stringify([...SP_PLAYER.props.map((d) => d.id), ...SP_PLAYER.all.map((c) => c.k)])`)), boxes = {};

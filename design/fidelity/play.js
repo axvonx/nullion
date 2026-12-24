@@ -43,7 +43,7 @@ setInterval(clock, 60);
 
 // ---- the page
 const ui = document.createElement('div'); ui.className = 'play'; sec.querySelector('.viewer-wrap').after(ui);
-ui.innerHTML = `<div class="pl-bar"><button type="button" class="big" data-a="day">Another day</button><button type="button" data-a="back" hidden>Back to the day</button><span class="pl-acts"></span></div>
+ui.innerHTML = `<div class="pl-bar"><button type="button" class="big" data-a="day">Another day</button><button type="button" data-a="back" hidden>Back to the day</button><span class="pl-acts"></span><span class="pl-form" hidden><span>Effect critters as</span><button type="button" data-f="0">Flat picture</button><button type="button" data-f="1">3D model</button></span></div>
   <div class="pl-now" aria-live="polite"></div><div class="pl-note" hidden><div class="pl-m"><button type="button" data-m="good">Good as it is</button><button type="button" data-m="change">Change it</button></div><textarea rows="2" aria-label="A note on this one" placeholder="What should change?"></textarea></div>
   <h2>Props</h2><p class="pl-hint">Still, no face. Pick one to see it alone.</p><div class="pl-g pl-p"></div>
   <h2>Critters</h2><p class="pl-hint">Everyone who can turn up in ${T0}, commonest first. Pick one to see it alone in its place.</p><div class="pl-g pl-c"></div>
@@ -54,6 +54,8 @@ const card = (k, name, r, img) => { const b = document.createElement('button'); 
 for (const d of props) $('.pl-p').append(card(d.id, d.name, pairOf(d.id) ? '' : ''));
 const all = [...by.values()].sort((a, b) => RAR.indexOf(a.r) - RAR.indexOf(b.r) || a.name.localeCompare(b.name));
 for (const c of all) $('.pl-c').append(card(c.k, c.name, c.r, c.webp ? 'ideas/' + c.webp.replace(/^ideas\//, '').replace(/\.webp$/, '-still.png') : null));
+const forms = all.filter((c) => P3C.hasForms(layer, c.k)).map((c) => c.k); for (const k of forms) ui.querySelector(`.pl-c [data-k="${k}"] span`).insertAdjacentHTML('beforeend', ' <i class="r">effect</i>');
+function setForm(m) { P3C.model = m; for (const b of ui.querySelectorAll('[data-f]')) b.setAttribute('aria-pressed', String((b.dataset.f === '1') === m)); $('.pl-form').hidden = !forms.length; for (const k of forms) window.SP_FINE?.stale.add(ui.querySelector(`.pl-c [data-k="${k}"]`)); }
 const isProp = (k) => props.some((d) => d.id === k);
 function render() {
   const s = cur.solo, p = s && pairOf(s), d = s && (isProp(s) ? P3.defs[s] : by.get(s)); ui.classList.toggle('one', !!s);
@@ -72,9 +74,10 @@ function solo(k) { cur.solo = k; S.solo = true; const p = pairOf(k), t = now(); 
 function showDay(n, move = true) { const was = cur.solo; cur = { day: n, solo: null }; S.solo = false; shell({ day: n }); S.hold = false; S.back = null; const { o, pr } = out(n); set(o, pr, move && !was); render(); }
 ui.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; const a = b.dataset.a, k = cur.solo && (pairOf(cur.solo)?.[0] ?? cur.solo);
   if (a === 'day') showDay(cur.solo ? cur.day : cur.day + 1); if (a === 'back') showDay(cur.day); if (['wake', 'sleep', 'arrive', 'leave'].includes(a)) act(k, a);
+  if (b.dataset.f) { setForm(b.dataset.f === '1'); shell({ model: P3C.model }); }
   if (b.classList.contains('pl-who')) solo(b.dataset.k);
   if (b.dataset.m) { const m = (MARK[cur.solo] ??= {}); m.mark = m.mark === b.dataset.m ? '' : b.dataset.m; keep(); render(); }
-  if (a === 'queue') { const nm = (q) => (isProp(q) ? P3.defs[q].name : by.get(q)?.name ?? q), L_ = Object.entries(MARK).filter(([q, m]) => q !== '*' && (m.mark || m.text)), text = [`${T0} on the layers page`, MARK['*']?.text ? `On the whole layer: ${MARK['*'].text}` : '', ...L_.map(([q, m]) => `${nm(q)} (${q}): ${m.mark || 'note'}${m.text ? `, "${m.text}"` : ''}`)].filter(Boolean).join('\n');
+  if (a === 'queue') { const nm = (q) => (isProp(q) ? P3.defs[q].name : by.get(q)?.name ?? q), L_ = Object.entries(MARK).filter(([q, m]) => q !== '*' && (m.mark || m.text)), text = [`${T0} on the layers page${P3C.model ? ' (effect critters shown as 3D models)' : ''}`, MARK['*']?.text ? `On the whole layer: ${MARK['*'].text}` : '', ...L_.map(([q, m]) => `${nm(q)} (${q}): ${m.mark || 'note'}${m.text ? `, "${m.text}"` : ''}`)].filter(Boolean).join('\n');
     const say = $('.pl-foot span'); if (!L_.length && !MARK['*']?.text) { say.textContent = 'Nothing written yet.'; return; } if (!ALONE) { shell({ queue: text }); return; } if (!window.lavish?.queuePrompt) { say.textContent = 'Open this page in Lavish to send notes.'; return; }
     window.lavish.queuePrompt(text, { tag: 'layers', text, queueKey: 'layers', element: $('.pl-foot'), data: { layer, marks: MARK } }); say.textContent = 'Queued. Press Send in Lavish.'; } });
 $('.pl-note textarea').oninput = (e) => { (MARK[cur.solo] ??= {}).text = e.target.value; keep(); };
@@ -107,6 +110,6 @@ function loopFine(ms) { requestAnimationFrame(loopFine); if (window.SP_FULL_ON |
   catch (e) { window.SP_ERRORS.push('fine: ' + e.message); throw e; } }
 window.SP_PLAYER = { out, showDay, solo, act, S, L, props, all, deal, cur: () => cur, clock, still: (o, pr) => { S.solo = false; S.next = S.back = null; S.hold = true; S.out = o; S.props = pr; } };
 addEventListener('message', (e) => { if (e.source !== window.parent || ALONE) return; const m = e.data; if (m?.nullion !== 'hello' && m?.nullion !== 'say') return; if (m.nullion === 'say') { $('.pl-foot span').textContent = m.text; return; } // the tabs keep the day and the notes
-  Object.assign(MARK, m.marks ?? {}); $('.pl-foot textarea').value = MARK['*']?.text ?? ''; if (m.day && m.day !== cur.day) showDay(m.day, false); render(); });
-S.props = {}; showDay(1, false); render(); shell({ ready: true }); window.SP_FINE = { mask: () => T3.lastPropMask(), drawFine, drawCard, fineSize, stale }; requestAnimationFrame(loopFine);
+  Object.assign(MARK, m.marks ?? {}); setForm(!!m.model); $('.pl-foot textarea').value = MARK['*']?.text ?? ''; if (m.day && m.day !== cur.day) showDay(m.day, false); render(); });
+S.props = {}; setForm(!!P3C.model); showDay(1, false); render(); shell({ ready: true }); window.SP_FINE = { mask: () => T3.lastPropMask(), drawFine, drawCard, fineSize, stale }; requestAnimationFrame(loopFine);
 }
