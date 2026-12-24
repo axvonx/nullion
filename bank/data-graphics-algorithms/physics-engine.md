@@ -18,6 +18,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - MuJoCo | MuJoCo Physics | Multi-Joint dynamics with Contact | MuJoCo MJX (auto)
 - JBox2D (auto)
 - Motor2 (auto)
+- VPhysics (auto)
 
 ## Memory leak
 - Cannon.js | cannon-es (auto)
@@ -35,18 +36,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - JBullet (auto)
 - Chipmunk | Chipmunk2D | Chipmunk Physics (auto)
 - Brax (auto)
-- AGX Multiphysics (auto)
-- Ipion Virtual Physics (auto)
-- MathEngine (auto)
-- Siconos (auto)
-- nphysics (auto)
-- CryPhysics | CryPhysics by CryTek (auto)
-- SOFA (auto)
-- Cyclone Physics | https://github.com/idmillington/cyclone-physics (auto)
-- MSC Adams | Adams | Automatic Dynamic Analysis of Mechanical Systems (auto)
-- Aether.Physics2D (auto)
-- Avian (auto)
-- VPhysics (auto)
+- Newton Game Dynamics | Newton Dynamics | Newton (auto)
 
 ## Heisenbug
 - Meqon | Meqon Game Dynamics (auto)
@@ -85,7 +75,6 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - RaiSim (auto)
 - Jitter Physics (auto)
 - Box2D Lite (auto)
-- Newton Game Dynamics | Newton Dynamics | Newton (auto)
 - Open Dynamics Engine | ODE (auto)
 - Dojo (auto)
 - Project Chrono | Chrono (auto)
@@ -122,6 +111,17 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - Velcro Physics (auto)
 - qu3e (auto)
 - verlet-js (auto)
+- AGX Multiphysics (auto)
+- Ipion Virtual Physics (auto)
+- MathEngine (auto)
+- Siconos (auto)
+- nphysics (auto)
+- CryPhysics | CryPhysics by CryTek (auto)
+- SOFA (auto)
+- Cyclone Physics | https://github.com/idmillington/cyclone-physics (auto)
+- MSC Adams | Adams | Automatic Dynamic Analysis of Mechanical Systems (auto)
+- Aether.Physics2D (auto)
+- Avian (auto)
 
 ## Bit Flip
 - Digital Molecular Matter

@@ -40,11 +40,8 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - Series 40 | S40 | Nokia S40 | Nokia Series 40 Platform | Nokia Series 40 (auto)
 - Windows RT | Windows RT 8.1 | Microsoft Windows RT (auto)
 - postmarketOS | pmOS (auto)
-- HarmonyOS NEXT (auto)
-- Series 60 (auto)
-- Smart Feature OS (auto)
 - Fuchsia (auto)
-- BREW | Binary Runtime Environment for Wireless (auto)
+- /e/OS (auto)
 
 ## Race condition
 - S60 | S60 (software platform) (auto)
@@ -59,12 +56,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - IodéOS | IodeOS (auto)
 - Openmoko Linux | Openmoko (auto)
 - Plasma Mobile | KDE Plasma Mobile (auto)
-- /e/OS (auto)
-- Baidu Yi | Baidu Cloud OS (auto)
-- JingOS (auto)
-- OpenEZX (auto)
-- QtMoko (auto)
-- Nokia X software platform | Nokia X family (auto)
+- HarmonyOS NEXT (auto)
 
 ## Heisenbug
 - Mer | Mer (software distribution) (auto)
@@ -122,6 +114,14 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - Mobile NixOS (auto)
 - Sirin OS (auto)
 - Volla OS (auto)
+- Series 60 (auto)
+- Smart Feature OS (auto)
+- BREW | Binary Runtime Environment for Wireless (auto)
+- Baidu Yi | Baidu Cloud OS (auto)
+- JingOS (auto)
+- OpenEZX (auto)
+- QtMoko (auto)
+- Nokia X software platform | Nokia X family (auto)
 
 ## Bit Flip
 - Magic Cap

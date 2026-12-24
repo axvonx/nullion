@@ -1013,9 +1013,7 @@
    "text": "Operator (=) used for assigning values in C++",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Assignment operators": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_concepts",
    "text": "Assignment operations",
@@ -1277,14 +1275,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/C_preprocessor",
    "text": "Text processor used with C and C++ and other programming tools",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "C++/CX": [
-  {
-   "source": "https://en.wikipedia.org/wiki/C%2B%2B/CX",
-   "text": "Windows Runtime extension for C++ compilers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -1615,14 +1605,6 @@
    "when": "2026-12-07"
   }
  ],
- "Concept": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Concept_%28generic_programming%29",
-   "text": "Concept (generic programming)",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Concepts": [
   {
    "source": "https://en.wikipedia.org/wiki/Concepts_%28C%2B%2B%29",
@@ -1635,6 +1617,12 @@
    "text": "Constraints and concepts",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Concept_%28generic_programming%29",
+   "text": "Concept (generic programming)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Concurrency": [
@@ -1937,14 +1925,6 @@
    "when": "2026-12-07"
   }
  ],
- "Default argument": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Default_argument",
-   "text": "Parameter in a function with a default value",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Default constructor": [
   {
    "source": "https://en.cppreference.com/w/cpp/language",
@@ -2007,14 +1987,6 @@
    "under": "named by claude-opus-5-6-r1; also called DCG, definite clause grammar",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Delimited continuation": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Control_flow",
-   "text": "Delimited continuation",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Dependent name": [
@@ -2349,6 +2321,12 @@
    "text": "Escape Sequence",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Escape_sequences_in_C",
+   "text": "Special character sequences in the C programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Escape sequences": [
@@ -2357,14 +2335,6 @@
    "text": "Escape Sequences",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Escape sequences in C": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Escape_sequences_in_C",
-   "text": "Special character sequences in the C programming language",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Evaluation order": [
@@ -2559,14 +2529,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/First-class_citizen",
    "text": "Concept in programming language design",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "First-class function": [
-  {
-   "source": "https://en.wikipedia.org/wiki/First-class_function",
-   "text": "Programming language feature",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -2873,14 +2835,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Generic_function",
    "text": "Generic function",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Generics in Java": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Generics_in_Java",
-   "text": "Features of the Java programming language",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -3465,14 +3419,6 @@
    "when": "2026-12-07"
   }
  ],
- "Map": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Programming_language_comparisons",
-   "text": "Map",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Member access": [
   {
    "source": "https://en.cppreference.com/w/cpp/language",
@@ -3881,6 +3827,12 @@
    "text": "Operator",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
+   "text": "Operators",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "Operator precedence": [
@@ -3889,14 +3841,6 @@
    "text": "Operator precedence",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Operators": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
-   "text": "Operators",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Optimization mode": [
@@ -3933,6 +3877,14 @@
    "text": "if if with Optionals",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "Optional chaining": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Safe_navigation_operator",
+   "text": "Boolean operator",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Optional pointers": [
@@ -4545,14 +4497,6 @@
    "when": "2026-12-22"
   }
  ],
- "SQL/PSM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/SQL/PSM",
-   "text": "SQL extension",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "STRINGRANGE": [
   {
    "source": "https://en.wikipedia.org/wiki/PL/I",
@@ -4575,14 +4519,6 @@
    "text": "SUBSCRIPTRANGE",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Safe navigation operator": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Safe_navigation_operator",
-   "text": "Boolean operator",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Saturating addition": [
@@ -5005,14 +4941,6 @@
    "when": "2026-12-22"
   }
  ],
- "Tagged pointer": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
-   "text": "Tagged pointer",
-   "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Tagged union": [
   {
    "source": "https://ziglang.org/documentation/master/",
@@ -5075,14 +5003,6 @@
    "under": "named by claude-opus-5-6-r1; also called template template parameter",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Ternary conditional operator": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Ternary_conditional_operator",
-   "text": "Conditional operator in computer programming",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Test declarations": [
@@ -5641,14 +5561,6 @@
    "when": "2026-12-07"
   }
  ],
- "Void type": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Void_type",
-   "text": "Return type for functions that do not output values when called",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Volatile pointers": [
   {
    "source": "https://ziglang.org/documentation/master/",
@@ -6001,6 +5913,14 @@
    "when": "2026-12-07"
   }
  ],
+ "default arguments": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Default_argument",
+   "text": "Parameter in a function with a default value",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "defer": [
   {
    "source": "https://ziglang.org/documentation/master/",
@@ -6029,6 +5949,14 @@
    "text": "delete expression",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "delimited continuations": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Control_flow",
+   "text": "Delimited continuation",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "do": [
@@ -6215,12 +6143,12 @@
    "when": "2026-12-22"
   }
  ],
- "fold": [
+ "first-class functions": [
   {
-   "source": "https://en.wikipedia.org/wiki/Category:Programming_language_comparisons",
-   "text": "Fold",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "https://en.wikipedia.org/wiki/First-class_function",
+   "text": "Programming language feature",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "for loop": [
@@ -6299,6 +6227,12 @@
    "text": "Generic Data Structures",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Generics_in_Java",
+   "text": "Features of the Java programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "goroutine": [
@@ -6501,14 +6435,6 @@
    "text": "linksection",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "long double": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Long_double",
-   "text": "Floating-point data type in C family languages",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "lvalue": [
@@ -6917,6 +6843,14 @@
    "when": "2026-12-22"
   }
  ],
+ "ternary operator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ternary_conditional_operator",
+   "text": "Conditional operator in computer programming",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "this": [
   {
    "source": "https://en.wikipedia.org/wiki/This_%28computer_programming%29",
@@ -7055,6 +6989,12 @@
    "text": "void",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Void_type",
+   "text": "Return type for functions that do not output values when called",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "volatile": [

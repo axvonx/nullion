@@ -82,3 +82,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - Cubehelix — Cubehelix is a colormap/colour scheme, not a color space
+
+## 2026-12-24, taken out of play by accepted-audit.py
+
+- ColorADD — Colorblind color-identification code, not a color space

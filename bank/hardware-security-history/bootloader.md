@@ -20,20 +20,13 @@ id: bootloader · domain: hardware-security-history · status: approved
 - iPXE | gPXE | iPXE boot (auto)
 - pxeboot | Preboot eXecution Environment | PXE (auto)
 - Limine | Limine Bootloader (auto)
-- Acronis OS Selector (auto)
-- Grub2Win (auto)
-- FreeBSD loader (auto)
+- Clover | Clover EFI (auto)
 
 ## Race condition
 - ZFSBootMenu | ZBM (auto)
 - GRUB4DOS | GRUB for DOS (auto)
 - m1n1 (auto)
 - barebox (auto)
-- OpeniBoot (auto)
-- System Commander (auto)
-- wolfBoot (auto)
-- MLO (auto)
-- zipl (auto)
 - Micronucleus (auto)
 
 ## Heisenbug
@@ -78,7 +71,6 @@ id: bootloader · domain: hardware-security-history · status: approved
 - U-Boot SPL | Secondary Program Loader | SPL (auto)
 - MCUboot (auto)
 - Petitboot (auto)
-- Clover | Clover EFI (auto)
 - Smart Boot Manager (auto)
 - OpenCore (auto)
 - PALO | PA-RISC Linux Boot Loader (auto)
@@ -152,6 +144,14 @@ id: bootloader · domain: hardware-security-history · status: approved
 - Ataboot (auto)
 - MXS Bootlets (auto)
 - YAMON | Yet Another Monitor (auto)
+- Acronis OS Selector (auto)
+- Grub2Win (auto)
+- FreeBSD loader (auto)
+- OpeniBoot (auto)
+- System Commander (auto)
+- wolfBoot (auto)
+- MLO (auto)
+- zipl (auto)
 
 ## Bit Flip
 - iBoot

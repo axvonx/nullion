@@ -168,6 +168,10 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 - sets (auto)
 - cStringIO (auto)
 - MacOS (auto)
+- http.cookiejar | cookiejar | cookielib (auto)
+- http.cookies | Cookie (auto)
+- xml.dom.minidom | minidom (auto)
+- xmlrpc.server | SimpleXMLRPCServer (auto)
 
 ## Race condition
 - mailcap (auto)
@@ -178,8 +182,6 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 - sched (auto)
 - imghdr (auto)
 - weakref (auto)
-- ctypes.wintypes | wintypes (auto)
-- urllib.response (auto)
 - CGIHTTPServer (auto)
 
 ## Heisenbug
@@ -211,8 +213,6 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 - filecmp (auto)
 - graphlib (auto)
 - grp | grpmodule (auto)
-- http.cookiejar | cookiejar | cookielib (auto)
-- http.cookies | Cookie (auto)
 - importlib.metadata (auto)
 - importlib.resources (auto)
 - logging.config (auto)
@@ -233,9 +233,7 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 - urllib.error (auto)
 - urllib.robotparser | robotparser (auto)
 - wave (auto)
-- xml.dom.minidom | minidom (auto)
 - xml.sax (auto)
-- xmlrpc.server | SimpleXMLRPCServer (auto)
 - zipimport (auto)
 - copyreg (auto)
 - aifc (auto)
@@ -431,6 +429,8 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 - posixfile (auto)
 - sha (auto)
 - xml.sax.expatreader (auto)
+- ctypes.wintypes | wintypes (auto)
+- urllib.response (auto)
 
 ## Bit Flip
 - tabnanny

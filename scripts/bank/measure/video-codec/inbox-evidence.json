@@ -137,6 +137,12 @@
    "text": "AV_CODEC_ID_ASV1",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://multimedia.cx/video.html",
+   "text": "ASV1",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "ASUS Video 2": [
@@ -151,14 +157,6 @@
    "text": "AV_CODEC_ID_ASV2",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "ASV1": [
-  {
-   "source": "https://multimedia.cx/video.html",
-   "text": "ASV1",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "ATI VCR1": [
@@ -255,9 +253,7 @@
    "text": "AVS1-P7",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "AVS (CAVS)": [
+  },
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
    "text": "AV_CODEC_ID_CAVS",
@@ -427,9 +423,7 @@
    "text": "Apple Graphics",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Apple Graphics (SMC)": [
+  },
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
    "text": "AV_CODEC_ID_SMC",
@@ -511,7 +505,7 @@
    "when": "2026-12-07"
   }
  ],
- "BMV Video": [
+ "BMV": [
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
    "text": "AV_CODEC_ID_BMV_VIDEO",
@@ -539,7 +533,7 @@
    "when": "2026-12-07"
   }
  ],
- "Bethsoft VID": [
+ "Bethsoft Video": [
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
    "text": "AV_CODEC_ID_BETHSOFTVID",
@@ -659,6 +653,20 @@
    "when": "2026-12-07"
   }
  ],
+ "CLJR": [
+  {
+   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
+   "text": "AV_CODEC_ID_CLJR",
+   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
+   "text": "AV_CODEC_ID_CLJR",
+   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "CRI P256": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
@@ -719,7 +727,7 @@
    "when": "2026-12-22"
   }
  ],
- "Canopus Lossless Codec": [
+ "Canopus Lossless": [
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
    "text": "AV_CODEC_ID_CLLC",
@@ -755,20 +763,6 @@
    "text": "Cinema Craft Encoder SP2",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Cirrus Logic AccuPak (CLJR)": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_CLJR",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_CLJR",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "CoreAVC": [
@@ -845,6 +839,12 @@
    "text": "DVI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Digital Video Interactive",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "Daniel2": [
@@ -891,22 +891,6 @@
    "when": "2026-12-22"
   }
  ],
- "Digital Video Interactive": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "Digital Video Interactive",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Display Stream Compression (DSC)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Display_Stream_Compression",
-   "text": "Video compression method for HDMI and DisplayPort links",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "DivX": [
   {
    "source": "https://multimedia.cx/video.html",
@@ -929,7 +913,7 @@
    "when": "2026-12-07"
   }
  ],
- "EA Madcow": [
+ "EA MAD": [
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
    "text": "AV_CODEC_ID_MAD",
@@ -1111,28 +1095,10 @@
    "text": "AVC1",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "H.264/AVC": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "Part 10 / AVC",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "H.265/HEVC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "H.265 lossless [ 43 ] x265",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "H.266/VVC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "Part 3 / VVC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1233,6 +1199,12 @@
    "text": "High Efficiency Video Coding",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "H.265 lossless [ 43 ] x265",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "HQ/HQA": [
@@ -1259,20 +1231,6 @@
   {
    "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
    "text": "AV_CODEC_ID_HYMT",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "IBM UltiMotion": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_ULTI",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_ULTI",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1305,20 +1263,18 @@
    "text": "Indeo 3 [ 66 ] /4/5 [ 67 ] FFmpeg",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Intel Indeo Video",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "Indeo 3": [
   {
    "source": "https://multimedia.cx/video.html",
    "text": "IV31",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Indeo Video": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "Intel Indeo Video",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1393,20 +1349,6 @@
    "text": "V-Nova LCEVC SDK",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "LCL MSZH": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_MSZH",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_MSZH",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "LEAD MCMP": [
@@ -1499,9 +1441,7 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "MPEG-2 Part 2 (H.262)": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "H.262/MPEG-2 Part 2",
@@ -1535,9 +1475,7 @@
    "text": "MPEG-4 ASP",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "MPEG-4 Part 2 (ASP)": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "MPEG-4 Part 2 / ASP",
@@ -1637,6 +1575,18 @@
    "text": "MSZH",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
+   "text": "AV_CODEC_ID_MSZH",
+   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
+   "text": "AV_CODEC_ID_MSZH",
+   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "MV-HEVC": [
@@ -1791,6 +1741,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "Mobiclip",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Nintendo Mobiclip video codec FFmpeg",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1967,14 +1923,6 @@
    "under": "named by claude-opus-5-5-r1; also called N-RAW",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Nintendo Mobiclip": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "Nintendo Mobiclip video codec FFmpeg",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Nintendo THP": [
@@ -2163,17 +2111,7 @@
    "text": "Apple Animation",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "QuickTime Graphics": [
-  {
-   "source": "https://en.wikipedia.org/wiki/QuickTime_Graphics",
-   "text": "Video codec by Apple Inc",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "QuickTime RLE": [
+  },
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
    "text": "AV_CODEC_ID_QTRLE",
@@ -2185,6 +2123,20 @@
    "text": "AV_CODEC_ID_QTRLE",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "QuickTime Graphics": [
+  {
+   "source": "https://en.wikipedia.org/wiki/QuickTime_Graphics",
+   "text": "Video codec by Apple Inc",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://multimedia.cx/video.html",
+   "text": "SMC",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "R10K": [
@@ -2327,9 +2279,7 @@
    "text": "RealVideo 1",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "RealVideo 1.0": [
+  },
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
    "text": "AV_CODEC_ID_RV10",
@@ -2505,28 +2455,6 @@
    "when": "2026-12-22"
   }
  ],
- "SMC": [
-  {
-   "source": "https://multimedia.cx/video.html",
-   "text": "SMC",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "SMPTE VC-1": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_VC1",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_VC1",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "SMVJPEG": [
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
@@ -2551,14 +2479,6 @@
   {
    "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
    "text": "AV_CODEC_ID_SRGC",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "STANAG-4591": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "STANAG-4591",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -2691,7 +2611,7 @@
    "when": "2026-12-06"
   }
  ],
- "Sorenson Spark (FLV1)": [
+ "Sorenson Spark": [
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
    "text": "AV_CODEC_ID_FLV1",
@@ -2703,6 +2623,18 @@
    "text": "AV_CODEC_ID_FLV1",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
+   "text": "AV_CODEC_ID_FLV1",
+   "via": "accepted-audit.py (the same as a confirmed line)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
+   "text": "AV_CODEC_ID_FLV1",
+   "via": "accepted-audit.py (the same as a confirmed line)",
+   "when": "2026-12-24"
   }
  ],
  "Sorenson Video 1": [
@@ -2761,17 +2693,7 @@
    "text": "TSCC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Tarkin": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "TechSmith Screen Capture Codec": [
+  },
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
    "text": "AV_CODEC_ID_TDSC",
@@ -2783,6 +2705,14 @@
    "text": "AV_CODEC_ID_TDSC",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Tarkin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "TechSmith Screen Capture Codec 2": [
@@ -2915,6 +2845,18 @@
    "text": "ULTI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
+   "text": "AV_CODEC_ID_ULTI",
+   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
+   "text": "AV_CODEC_ID_ULTI",
+   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "V.Flash PTX": [
@@ -2937,9 +2879,7 @@
    "text": "VBLE [ 60 ] FFmpeg",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "VBLE Lossless Codec": [
+  },
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
    "text": "AV_CODEC_ID_VBLE",
@@ -2971,6 +2911,18 @@
    "text": "'WMVA'",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
+   "text": "AV_CODEC_ID_VC1",
+   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
+   "text": "AV_CODEC_ID_VC1",
+   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "VC-2": [
@@ -3033,6 +2985,12 @@
    "text": "VESA Display Stream Compression",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Display_Stream_Compression",
+   "text": "Video compression method for HDMI and DisplayPort links",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "VMware Screen Codec": [
@@ -3209,6 +3167,12 @@
    "under": "named by claude-opus-5-6-r1; also called uvg 266",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Part 3 / VVC",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "WMV": [

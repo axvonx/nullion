@@ -21,30 +21,10 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - FAX | Fax Profile (auto)
-- 3D Synchronization Profile | 3DSP (auto)
 - Cycling Power Profile | CPP (auto)
-- Fitness Machine Profile (auto)
 - Insulin Delivery Profile | IDP (auto)
-- Internet Protocol Support Profile | IPSP (auto)
-- Microphone Control Profile (auto)
-- Weight Scale Profile (auto)
-- Service Discovery Application Profile | SDAP (auto)
-
-## Race condition
-- Asset Tracking Profile (auto)
-- Coordinated Set Identification Profile (auto)
-- Device Time Profile | DTP (auto)
-- Generic Health Sensor Profile | GHSP (auto)
-- Global Navigation Satellite System Profile | GNSS Profile (auto)
-- Industrial Measurement Device Profile | IMDP (auto)
-- Media Control Profile (auto)
 - Object Transfer Profile | OTP (auto)
-- Physical Activity Monitor Profile | PAMP (auto)
-- Ranging Profile (auto)
-- Reconnection Configuration Profile (auto)
 - Multi-Profile Specification | MPS (auto)
-- Mesh Profile | Bluetooth Mesh Profile (auto)
-- Common ISDN Access Profile | CIP (auto)
 
 ## Heisenbug
 - HCRP | Hardcopy Cable Replacement Profile | Hardcopy Cable Replacement (auto)
@@ -103,6 +83,24 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 - Extended Service Discovery Profile | ESDP (auto)
 - Networked Lighting Control Profile | Bluetooth® Networked Lighting Control (auto)
 - IrMC Synchronization Profile | IrMC (auto)
+- 3D Synchronization Profile | 3DSP (auto)
+- Fitness Machine Profile (auto)
+- Internet Protocol Support Profile | IPSP (auto)
+- Microphone Control Profile (auto)
+- Weight Scale Profile (auto)
+- Service Discovery Application Profile | SDAP (auto)
+- Asset Tracking Profile (auto)
+- Coordinated Set Identification Profile (auto)
+- Device Time Profile | DTP (auto)
+- Generic Health Sensor Profile | GHSP (auto)
+- Global Navigation Satellite System Profile | GNSS Profile (auto)
+- Industrial Measurement Device Profile | IMDP (auto)
+- Media Control Profile (auto)
+- Physical Activity Monitor Profile | PAMP (auto)
+- Ranging Profile (auto)
+- Reconnection Configuration Profile (auto)
+- Mesh Profile | Bluetooth Mesh Profile (auto)
+- Common ISDN Access Profile | CIP (auto)
 
 ## Bit Flip
 - ICP | Intercom Profile

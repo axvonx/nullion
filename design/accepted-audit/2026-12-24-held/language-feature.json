@@ -1,0 +1,115 @@
+{
+ "since": "held for the owner on 2026-12-22; approved 2026-12-24",
+ "new": 19,
+ "flags": [
+  {
+   "name": "Assignment operators",
+   "v": "same",
+   "why": "Plural form",
+   "of": "Assignment operator"
+  },
+  {
+   "name": "C++/CX",
+   "v": "out",
+   "why": "Language extension name, not a feature"
+  },
+  {
+   "name": "Concept",
+   "v": "same",
+   "why": "Singular form",
+   "of": "Concepts"
+  },
+  {
+   "name": "Default argument",
+   "v": "same",
+   "why": "Singular form of the same feature",
+   "of": "default arguments"
+  },
+  {
+   "name": "Delimited continuation",
+   "v": "same",
+   "why": "Singular form of the same feature",
+   "of": "delimited continuations"
+  },
+  {
+   "name": "First-class function",
+   "v": "same",
+   "why": "Singular form of the same feature",
+   "of": "first-class functions"
+  },
+  {
+   "name": "Escape sequences in C",
+   "v": "same",
+   "why": "Same feature, with a language-specific heading",
+   "of": "Escape sequence"
+  },
+  {
+   "name": "Generics in Java",
+   "v": "same",
+   "why": "Generics, qualified by one language",
+   "of": "generics"
+  },
+  {
+   "name": "fold",
+   "v": "out",
+   "why": "Library function, not a language construct"
+  },
+  {
+   "name": "long double",
+   "v": "out",
+   "why": "A single type, not a construct"
+  },
+  {
+   "name": "Map",
+   "v": "out",
+   "why": "Library higher-order function, not a language construct"
+  },
+  {
+   "name": "modules",
+   "v": "same",
+   "why": "Plural of module",
+   "of": "module"
+  },
+  {
+   "name": "Operators",
+   "v": "same",
+   "why": "Plural of Operator",
+   "of": "Operator"
+  },
+  {
+   "name": "Safe navigation operator",
+   "v": "same",
+   "why": "Safe navigation operator is optional chaining",
+   "of": "Optional chaining"
+  },
+  {
+   "name": "SQL/PSM",
+   "v": "out",
+   "why": "SQL/PSM is a language extension standard, not a feature"
+  },
+  {
+   "name": "Tagged pointer",
+   "v": "out",
+   "why": "Implementation technique, not a language feature"
+  },
+  {
+   "name": "Ternary conditional operator",
+   "v": "same",
+   "why": "Same operator, longer form",
+   "of": "ternary operator"
+  },
+  {
+   "name": "variadic functions",
+   "v": "same",
+   "why": "Plural of the same answer",
+   "of": "Variadic function"
+  },
+  {
+   "name": "Void type",
+   "v": "same",
+   "why": "Same type, longer form",
+   "of": "void"
+  }
+ ],
+ "applied": true
+}

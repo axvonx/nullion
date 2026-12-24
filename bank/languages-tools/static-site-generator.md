@@ -61,9 +61,7 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Nikola | Nikola Python | Nikola SSG (auto)
 - Hyde (auto)
 - Ikiwiki (auto)
-- Farvardin (auto)
 - Apache Doxia | Doxia (auto)
-- Zine (auto)
 - StaticMatic (auto)
 - FMPP | FreeMarker Preprocessor (auto)
 
@@ -548,6 +546,8 @@ id: static-site-generator · domain: languages-tools · status: approved
 - rote (auto)
 - simple-static (auto)
 - Statil (auto)
+- Farvardin (auto)
+- Zine (auto)
 
 ## Bit Flip
 - Pollen

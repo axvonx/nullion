@@ -978,14 +978,6 @@
    "when": "2026-12-06"
   }
  ],
- "Lazy Load": [
-  {
-   "source": "https://martinfowler.com/eaaCatalog/",
-   "text": "Lazy Load",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Log Aggregation": [
   {
    "source": "https://java-design-patterns.com/patterns/",
@@ -1021,14 +1013,6 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Marker interface pattern": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
-   "text": "Marker interface pattern",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Materialized View": [
@@ -1166,14 +1150,6 @@
    "source": "batch-00.txt line 117",
    "text": "money",
    "under": "iluwatar/java-design-patterns/ (dir names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Multiton pattern": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
-   "text": "Multiton pattern",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1522,14 +1498,6 @@
    "when": "2026-12-22"
   }
  ],
- "Server Session State": [
-  {
-   "source": "https://martinfowler.com/eaaCatalog/",
-   "text": "Server Session State",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Sharding": [
   {
    "source": "https://java-design-patterns.com/patterns/",
@@ -1589,14 +1557,6 @@
    "text": "Static Content Hosting",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Strangler Fig pattern": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
-   "text": "Strangler fig pattern",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Strategized Locking": [
@@ -1752,14 +1712,6 @@
    "when": "2026-12-06"
   }
  ],
- "Twin pattern": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
-   "text": "Twin pattern",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "Two Step View": [
   {
    "source": "https://martinfowler.com/eaaCatalog/",
@@ -1839,12 +1791,66 @@
    "when": "2026-12-22"
   }
  ],
+ "lazy loading": [
+  {
+   "source": "https://martinfowler.com/eaaCatalog/",
+   "text": "Lazy Load",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "marker interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
+   "text": "Marker interface pattern",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "multiton": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
+   "text": "Multiton pattern",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  "publish-subscribe": [
   {
    "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
    "text": "Publisher-Subscriber",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "server session": [
+  {
+   "source": "https://martinfowler.com/eaaCatalog/",
+   "text": "Server Session State",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "strangler fig": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
+   "text": "Strangler fig pattern",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
+   "text": "Strangler fig pattern",
+   "via": "accepted-audit.py (the same as a confirmed line)",
+   "when": "2026-12-24"
+  }
+ ],
+ "twin": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
+   "text": "Twin pattern",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
   }
  ]
 }

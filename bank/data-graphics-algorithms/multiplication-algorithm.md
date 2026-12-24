@@ -14,13 +14,11 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Shift-and-add multiplication | shift-add multiplication (auto)
 - Booth's algorithm | Booth's multiplication algorithm | Booth algorithm | Booth multiplication | Booth's multiplication | Booth recoding | Radix-8 Booth multiplication | Radix-8 Booth (auto)
 - Russian peasant multiplication | Russian peasant | peasant multiplication | Russian multiplication | doubling and halving (auto)
+- Shift-and-add algorithm | Shift-and-add algorithms (auto)
+- grid method | Box method | matrix method | Box multiplication | Grid multiplication (auto)
 
 ## Memory leak
 - Trachtenberg system | Trachtenberg | Trachtenberg speed system (auto)
-- Shift-and-add algorithm | Shift-and-add algorithms (auto)
-- Schönhage–Strassen | Schönhage | Schönhage's triadic algorithm (auto)
-- grid method | Box method | matrix method | Box multiplication | Grid multiplication (auto)
-- Kochanski multiplication | Kochanski (auto)
 - Finely Integrated Operand Scanning | FIOS (auto)
 - Finely Integrated Product Scanning | FIPS (auto)
 
@@ -29,9 +27,6 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Montgomery multiplication | Montgomery modular multiplication | Signed Montgomery multiplication (auto)
 - Schönhage–Strassen algorithm | Schönhage-Strassen algorithm | Schönhage-Strassen multiplication | Schoenhage-Strassen algorithm (auto)
 - Napier's bones | Napier's rods | Napier bones | Napier rods | Rabdologia | Napiers stick | Rhabdology (auto)
-- Preparata–Sarwate algorithm (auto)
-- Blakley's algorithm | Blakley's method (auto)
-- Braun multiplier | Braun array multiplier (auto)
 
 ## Heisenbug
 - Comba multiplication | Comba method | product scanning (auto)
@@ -117,6 +112,11 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Finger multiplication (auto)
 - Separated Operand Scanning | SOS (auto)
 - Three-prime NTT multiplication | Three-prime number-theoretic transform multiplication | 3-prime NTT multiplication | Three-prime FFT multiplication | Three-primes FFT multiplication (auto)
+- Schönhage–Strassen | Schönhage | Schönhage's triadic algorithm (auto)
+- Kochanski multiplication | Kochanski (auto)
+- Preparata–Sarwate algorithm (auto)
+- Blakley's algorithm | Blakley's method (auto)
+- Braun multiplier | Braun array multiplier (auto)
 
 ## Bit Flip
 - Genaille–Lucas rulers

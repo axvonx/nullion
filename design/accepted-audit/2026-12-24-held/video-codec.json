@@ -1,0 +1,168 @@
+{
+ "since": "held for the owner on 2026-12-22; approved 2026-12-24",
+ "new": 27,
+ "flags": [
+  {
+   "name": "Apple Graphics (SMC)",
+   "v": "same",
+   "why": "SMC is Apple Graphics",
+   "of": "Apple Graphics"
+  },
+  {
+   "name": "ASV1",
+   "v": "same",
+   "why": "ASV1 abbreviates ASUS Video 1",
+   "of": "ASUS Video 1"
+  },
+  {
+   "name": "AVS (CAVS)",
+   "v": "same",
+   "why": "CAVS is the first AVS standard",
+   "of": "AVS"
+  },
+  {
+   "name": "Bethsoft VID",
+   "v": "same",
+   "why": "Same Bethesda video codec, abbreviated",
+   "of": "Bethsoft Video"
+  },
+  {
+   "name": "BMV Video",
+   "v": "same",
+   "why": "Same Discworld II BMV codec",
+   "of": "BMV"
+  },
+  {
+   "name": "Canopus Lossless Codec",
+   "v": "same",
+   "why": "Same codec with 'Codec' suffix",
+   "of": "Canopus Lossless"
+  },
+  {
+   "name": "Cirrus Logic AccuPak (CLJR)",
+   "v": "same",
+   "why": "CLJR is Cirrus Logic AccuPak",
+   "of": "CLJR"
+  },
+  {
+   "name": "Digital Video Interactive",
+   "v": "same",
+   "why": "DVI abbreviates Digital Video Interactive",
+   "of": "DVI"
+  },
+  {
+   "name": "Display Stream Compression (DSC)",
+   "v": "same",
+   "why": "Same VESA DSC, without vendor prefix",
+   "of": "VESA Display Stream Compression (DSC)"
+  },
+  {
+   "name": "EA Madcow",
+   "v": "same",
+   "why": "Madcow is the EA MAD codec",
+   "of": "EA MAD"
+  },
+  {
+   "name": "H.264/AVC",
+   "v": "same",
+   "why": "H.264 is AVC",
+   "of": "H.264"
+  },
+  {
+   "name": "H.265/HEVC",
+   "v": "same",
+   "why": "H.265 is HEVC",
+   "of": "HEVC"
+  },
+  {
+   "name": "H.266/VVC",
+   "v": "same",
+   "why": "H.266 is VVC",
+   "of": "VVC"
+  },
+  {
+   "name": "IBM UltiMotion",
+   "v": "same",
+   "why": "Same IBM Ultimotion codec",
+   "of": "Ultimotion"
+  },
+  {
+   "name": "Indeo Video",
+   "v": "same",
+   "why": "Indeo Video is Indeo",
+   "of": "Indeo"
+  },
+  {
+   "name": "LCL MSZH",
+   "v": "same",
+   "why": "LCL MSZH is the MSZH codec",
+   "of": "MSZH"
+  },
+  {
+   "name": "MPEG-2 Part 2 (H.262)",
+   "v": "same",
+   "why": "MPEG-2 Part 2 is MPEG-2 video",
+   "of": "MPEG-2"
+  },
+  {
+   "name": "MPEG-4 Part 2 (ASP)",
+   "v": "same",
+   "why": "ASP is the main profile of MPEG-4 Part 2",
+   "of": "MPEG-4 Part 2"
+  },
+  {
+   "name": "Nintendo Mobiclip",
+   "v": "same",
+   "why": "Same codec, vendor prefix",
+   "of": "Mobiclip"
+  },
+  {
+   "name": "QuickTime RLE",
+   "v": "same",
+   "why": "QuickTime Animation is the QuickTime RLE codec",
+   "of": "QuickTime Animation"
+  },
+  {
+   "name": "RealVideo 1.0",
+   "v": "same",
+   "why": "Same version, different spelling",
+   "of": "RealVideo 1"
+  },
+  {
+   "name": "SMC",
+   "v": "same",
+   "why": "SMC is the fourcc of QuickTime Graphics",
+   "of": "QuickTime Graphics"
+  },
+  {
+   "name": "SMPTE VC-1",
+   "v": "same",
+   "why": "Same standard with a body prefix",
+   "of": "VC-1"
+  },
+  {
+   "name": "Sorenson Spark (FLV1)",
+   "v": "same",
+   "why": "Same codec with its FLV1 tag",
+   "of": "Sorenson Spark"
+  },
+  {
+   "name": "STANAG-4591",
+   "v": "out",
+   "why": "STANAG 4591 is the MELPe speech codec, which is audio"
+  },
+  {
+   "name": "TechSmith Screen Capture Codec",
+   "v": "same",
+   "why": "Expansion of TSCC",
+   "of": "TSCC"
+  },
+  {
+   "name": "VBLE Lossless Codec",
+   "v": "same",
+   "why": "Same codec, long name",
+   "of": "VBLE"
+  }
+ ],
+ "applied": true
+}

@@ -10,22 +10,10 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Null pointer exception
 - FFTW | Fastest Fourier Transform in the West (auto)
-- Row-column FFT (auto)
-
-## Memory leak
-- Radix-3 (auto)
-- Split-radix | SRFFT (auto)
 
 ## Race condition
 - Goertzel algorithm | Goertzel filter | Sliding Goertzel (auto)
-- Sparse FFT | SFFT (auto)
 - cache-oblivious FFT | cache-oblivious (auto)
-- Sparse Fourier transform | SFT (auto)
-- Conjugate-pair FFT (auto)
-- Extended split-radix FFT (auto)
-- Generalized Goertzel algorithm (auto)
-- Radix-2^3 | Radix-2^3 FFT (auto)
-- Tangent FFT (auto)
 
 ## Heisenbug
 - Bailey's FFT algorithm | four-step FFT | Bailey's FFT | 4-step FFT (auto)
@@ -112,6 +100,16 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 - Pseudo-polar FFT (auto)
 - Radix-2/8 split-radix FFT (auto)
 - Slab decomposition FFT (auto)
+- Row-column FFT (auto)
+- Radix-3 (auto)
+- Split-radix | SRFFT (auto)
+- Sparse FFT | SFFT (auto)
+- Sparse Fourier transform | SFT (auto)
+- Conjugate-pair FFT (auto)
+- Extended split-radix FFT (auto)
+- Generalized Goertzel algorithm (auto)
+- Radix-2^3 | Radix-2^3 FFT (auto)
+- Tangent FFT (auto)
 
 ## Bit Flip
 - Danielson-Lanczos algorithm | Danielson-Lanczos FFT

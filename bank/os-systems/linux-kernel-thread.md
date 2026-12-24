@@ -23,13 +23,7 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 ## Memory leak
 - napi (auto)
 - vhost (auto)
-
-## Race condition
-- bdi-default (auto)
-- hwrng (auto)
-- rcuc (auto)
-- rpciod (auto)
-- scsi_eh (auto)
+- aio | asynchronous io | Asynchronous Input/Output | Async I/O | Async input/output (auto)
 
 ## Heisenbug
 - kdamond (auto)
@@ -50,7 +44,6 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - xfsconvertd (auto)
 - kmirrord (auto)
 - kmpathd (auto)
-- aio | asynchronous io | Asynchronous Input/Output | Async I/O | Async input/output (auto)
 - kacpid | acpi daemon (auto)
 - khelper | kernel helper (auto)
 - dlm_scand (auto)
@@ -135,6 +128,11 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - nfsiod (auto)
 - nvme-wq (auto)
 - sync_supers (auto)
+- bdi-default (auto)
+- hwrng (auto)
+- rcuc (auto)
+- rpciod (auto)
+- scsi_eh (auto)
 
 ## Bit Flip
 - idle_inject | idle injection thread

@@ -23,7 +23,6 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 ## Race condition
 - RIPEMD-160 | RIPEMD | rmd160 | RIPE Message Digest | RIPEMD-160 hash (auto)
 - BLAKE2b | BLAKE2 | BLAKE2X | BLAKE2bp | BLAKE2sp (auto)
-- Edon-R (auto)
 - Haraka (auto)
 - Blender | Blender [ 30 ] [ 31 ] [ 32 ] (auto)
 
@@ -154,6 +153,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - TupleHash (auto)
 - Belt-Hash | STB 34.101.31 (auto)
 - cSHAKE | customizable SHAKE (auto)
+- Edon-R (auto)
 
 ## Bit Flip
 - RadioGatun

@@ -14,22 +14,10 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 
 ## Memory leak
 - TESLA (auto)
+- Durandal (auto)
 
 ## Race condition
 - LESS | Linear Equivalence Signature Scheme (auto)
-- pqNTRUSign (auto)
-- AIMer | AIMer [ 101 ] (auto)
-- Enhanced pqsigRM (auto)
-- MIRITH | MiRitH [ 85 ] (auto)
-- DRS | Diagonal Reduction Signature (auto)
-- 3WISE | 3WISE by Daniel Smith-Tone [ 90 ] (auto)
-- HuFu [ 75 ] (auto)
-- CFS | Parallel-CFS (auto)
-- CSI-FiSh | Commutative Supersingular Isogeny Fiat-Shamir (auto)
-- FORS | Forest of Random Subsets (auto)
-- HORS | Hash to Obtain Random Subset (auto)
-- SFLASH (auto)
-- Stern signature scheme (auto)
 
 ## Heisenbug
 - CROSS | Codes and Restricted Objects Signature Scheme (auto)
@@ -92,7 +80,6 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - PORS (auto)
 - Banquet (auto)
 - De Feo-Jao-Plût signature (auto)
-- Durandal (auto)
 - HORST (auto)
 - Peregrine (auto)
 - SOLMAE (auto)
@@ -124,6 +111,19 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - GPV (auto)
 - MQ-Sign (auto)
 - QUARTZ (auto)
+- pqNTRUSign (auto)
+- AIMer | AIMer [ 101 ] (auto)
+- Enhanced pqsigRM (auto)
+- MIRITH | MiRitH [ 85 ] (auto)
+- DRS | Diagonal Reduction Signature (auto)
+- 3WISE | 3WISE by Daniel Smith-Tone [ 90 ] (auto)
+- HuFu [ 75 ] (auto)
+- CFS | Parallel-CFS (auto)
+- CSI-FiSh | Commutative Supersingular Isogeny Fiat-Shamir (auto)
+- FORS | Forest of Random Subsets (auto)
+- HORS | Hash to Obtain Random Subset (auto)
+- SFLASH (auto)
+- Stern signature scheme (auto)
 
 ## Bit Flip
 - SQIsign

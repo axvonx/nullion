@@ -223,3 +223,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - u0 | The integer type u0 — Single type spelled as code
 - VAR | VARYING or VAR — Bare keyword spelled as code
 - Zig test — Tool command or section heading; feature is Test declarations
+
+## 2026-12-24, taken out of play by accepted-audit.py
+
+- C++/CX | C++ component extensions — Language extension name, not a feature
+- fold | Reduce — Library function, not a language construct
+- long double — A single type, not a construct
+- Map | associative array — Library higher-order function, not a language construct
+- SQL/PSM | Persistent Stored Modules | PSM — SQL/PSM is a language extension standard, not a feature
+- Tagged pointer | Pointer tagging — Implementation technique, not a language feature

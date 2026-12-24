@@ -33,6 +33,7 @@ id: lock · domain: os-systems · status: approved
 - ZooKeeper lock (auto)
 - Inode lock (auto)
 - Page table lock (auto)
+- Sleeping lock | Sleeping locks (auto)
 
 ## Memory leak
 - recursive mutex | reentrant lock | reentrant mutex | recursive lock | ReentrantLock | std::recursive_mutex
@@ -77,12 +78,6 @@ id: lock · domain: os-systems · status: approved
 - Giant | Giant lock | giant mutex
 - mandatory lock
 - ACCESS EXCLUSIVE lock | AccessExclusiveLock
-- Sleeping lock | Sleeping locks (auto)
-- Funnel (auto)
-- Index locking | Index lock (auto)
-- Ricart–Agrawala algorithm (auto)
-- Code locking (auto)
-- Wound-Wait | Wound/Wait Deadlock-Proof Mutex Design (auto)
 
 ## Heisenbug
 - qrwlock | queued rwlock | queued read-write lock
@@ -188,6 +183,11 @@ id: lock · domain: os-systems · status: approved
 - os_unfair_lock (auto)
 - per-VMA lock (auto)
 - tasklist_lock (auto)
+- Funnel (auto)
+- Index locking | Index lock (auto)
+- Ricart–Agrawala algorithm (auto)
+- Code locking (auto)
+- Wound-Wait | Wound/Wait Deadlock-Proof Mutex Design (auto)
 
 ## Bit Flip
 - Malthusian lock

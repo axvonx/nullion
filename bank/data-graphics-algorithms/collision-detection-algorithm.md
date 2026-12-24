@@ -23,16 +23,10 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 ## Memory leak
 - cell list | linked cell method (auto)
 - interval tree (auto)
-- Gilbert–Johnson–Keerthi distance algorithm (auto)
-- Multi-SAP (auto)
-- Speculative contacts (auto)
 - OPCODE | Optimized Collision Detection (auto)
 
 ## Race condition
 - GJK | Gilbert-Johnson-Keerthi | Cameron's enhanced GJK | Enhanced GJK (auto)
-- Bridson continuous collision detection | Bridson continuous collision (auto)
-- Devillers–Guigue triangle test (auto)
-- Muller–Preparata algorithm (auto)
 - RECODE (auto)
 
 ## Heisenbug
@@ -108,6 +102,12 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - Discrete Voronoi Diagrams (DVD) | Fast Proximity Computation Using Discrete Voronoi Diagrams (auto)
 - Self-CCD (auto)
 - SWIFT++ (auto)
+- Gilbert–Johnson–Keerthi distance algorithm (auto)
+- Multi-SAP (auto)
+- Speculative contacts (auto)
+- Bridson continuous collision detection | Bridson continuous collision (auto)
+- Devillers–Guigue triangle test (auto)
+- Muller–Preparata algorithm (auto)
 
 ## Bit Flip
 - Tight-Inclusion CCD

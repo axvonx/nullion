@@ -4,7 +4,7 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 
 ## Off-by-one
 - Reno | TCP Reno | Reno TCP (auto)
-- additive increase/multiplicative decrease | AIMD (auto)
+- Slow Start | RFC2001 (auto)
 
 ## Null pointer exception
 - BBR | TCP BBR | Bottleneck Bandwidth and Round-trip propagation time | BBRv1 | BBRv1 [ 44 ] (auto)
@@ -12,21 +12,15 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - NewReno | cc_newreno | TCP NewReno (auto)
 - CUBIC | TCP CUBIC | cc_cubic | CUBIC TCP (auto)
 - Sage (auto)
+- additive increase/multiplicative decrease | AIMD (auto)
+- A-Reno (auto)
 
 ## Memory leak
 - GEMINI (auto)
 - Orca (auto)
 
 ## Race condition
-- Generalized FAST TCP (auto)
-- XCP | Explicit Control Protocol (auto)
-- HSTCP-LP | HSTCP-LP [ 45 ] (auto)
-- HyStart++ | RFC9406 (auto)
-- C2TCP | C2TCP [ 12 ] [ 13 ] (auto)
-- Slow Start | RFC2001 (auto)
-- DECbit (auto)
-- A-Reno (auto)
-- D2TCP | Deadline-aware Datacenter TCP (auto)
+- HighSpeed TCP | tcp_highspeed | HSTCP | HighSpeed (auto)
 
 ## Heisenbug
 - TCP-NV | New Vegas (auto)
@@ -45,7 +39,6 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - TCP Nice (auto)
 - DCTCP | tcp_dctcp | cc_dctcp | Data Center TCP (auto)
 - TCP BIC | BIC | BIC-TCP | Binary Increase Congestion control (auto)
-- HighSpeed TCP | tcp_highspeed | HSTCP | HighSpeed (auto)
 - H-TCP | tcp_htcp | cc_htcp | Hamilton TCP (auto)
 - Scalable TCP | tcp_scalable | STCP | Scalable Transmission Control Protocol (auto)
 - TCP Westwood | Westwood | TCPW (auto)
@@ -124,6 +117,13 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - TCP DUAL (auto)
 - TCP Peach+ (auto)
 - Tri-S (auto)
+- Generalized FAST TCP (auto)
+- XCP | Explicit Control Protocol (auto)
+- HSTCP-LP | HSTCP-LP [ 45 ] (auto)
+- HyStart++ | RFC9406 (auto)
+- C2TCP | C2TCP [ 12 ] [ 13 ] (auto)
+- DECbit (auto)
+- D2TCP | Deadline-aware Datacenter TCP (auto)
 
 ## Bit Flip
 - LEDBAT | Low Extra Delay Background Transport

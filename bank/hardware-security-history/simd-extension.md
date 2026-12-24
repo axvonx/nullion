@@ -25,16 +25,11 @@ id: simd-extension · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - AltiVec | VMX | Velocity Engine | Vector Multimedia Extension | VMX128 (auto)
-- MIPS DSP ASE | MIPS DSP (auto)
-- RISC-V P extension | RISC-V Packed SIMD (auto)
 
 ## Race condition
 - SVE | scalable vector extension | arm sve (auto)
 - AVX10 | AVX10.1 (auto)
 - SVE2 | Scalable Vector Extension 2 | SVE2.1 | SVE2.2 (auto)
-- MVI (auto)
-- Alpha MVI | Motion Video Instructions (auto)
-- Paired singles (auto)
 
 ## Heisenbug
 - SSE5 | Streaming SIMD Extensions version 5 (auto)
@@ -122,6 +117,11 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - SPE2 (auto)
 - Vector-Enhancements Facility 2 | VXE2 (auto)
 - XpulpV2 (auto)
+- MIPS DSP ASE | MIPS DSP (auto)
+- RISC-V P extension | RISC-V Packed SIMD (auto)
+- MVI (auto)
+- Alpha MVI | Motion Video Instructions (auto)
+- Paired singles (auto)
 
 ## Bit Flip
 - XTheadVector

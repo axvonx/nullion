@@ -26,7 +26,7 @@ id: build-tool · domain: languages-tools · status: approved
 - Parcel | parcel-bundler (auto)
 - Turborepo (auto)
 - NMAKE | Microsoft Program Maintenance Utility (auto)
-- Autotools | GNU Build System (auto)
+- Browserify (auto)
 
 ## Memory leak
 - Automake | GNU Automake (auto)
@@ -46,7 +46,6 @@ id: build-tool · domain: languages-tools · status: approved
 - Buildr (auto)
 - Phing (auto)
 - Buildroot | OpenWrt Buildroot (auto)
-- Browserify (auto)
 - PlatformIO | PIO (auto)
 - Task | go-task (auto)
 - ndk-build (auto)
@@ -60,6 +59,12 @@ id: build-tool · domain: languages-tools · status: approved
 - psake (auto)
 - Tuist (auto)
 - Vesta (auto)
+- Autotools | GNU Build System (auto)
+- BitBake (auto)
+- xbuild (auto)
+- OpenEmbedded (auto)
+- ASDF | Another System Definition Facility (auto)
+- zc.buildout | Buildout (auto)
 
 ## Race condition
 - Premake | premake4 | premake5 (auto)
@@ -75,15 +80,6 @@ id: build-tool · domain: languages-tools · status: approved
 - dmake (auto)
 - xmake (auto)
 - Rolldown (auto)
-- BitBake (auto)
-- DUB (auto)
-- xbuild (auto)
-- B2 (auto)
-- OpenEmbedded (auto)
-- melange (auto)
-- ASDF | Another System Definition Facility (auto)
-- Cake (auto)
-- FAKE (auto)
 - Rspack (auto)
 - Turbopack (auto)
 - doit | pydoit (auto)
@@ -91,6 +87,7 @@ id: build-tool · domain: languages-tools · status: approved
 - Jake (auto)
 - FTJam (auto)
 - GPRbuild (auto)
+- netsurf-buildsystem (auto)
 
 ## Heisenbug
 - remake (auto)
@@ -122,13 +119,11 @@ id: build-tool · domain: languages-tools · status: approved
 - Nx (auto)
 - Cons (auto)
 - icmake (auto)
-- zc.buildout | Buildout (auto)
 - FASTBuild (auto)
 - build2 (auto)
 - Maak (auto)
 - Altair FlowTracer | FlowTracer (auto)
 - OpenMake Meister | OpenMake Software Meister | Meister (auto)
-- netsurf-buildsystem (auto)
 - Blade (auto)
 - LTIB | Linux Target Image Builder (auto)
 - xmkmf (auto)
@@ -164,6 +159,11 @@ id: build-tool · domain: languages-tools · status: approved
 - Rush (auto)
 - Soong (auto)
 - Unreal Build Tool | UBT (auto)
+- DUB (auto)
+- B2 (auto)
+- melange (auto)
+- Cake (auto)
+- FAKE (auto)
 
 ## Bit Flip
 - redo | goredo

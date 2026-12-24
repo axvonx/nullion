@@ -15,31 +15,20 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - HDBSCAN | Hierarchical DBSCAN | HDBSCAN* | HDBSCAN* with linear memory consumption | SLINK-based HDBSCAN* | SLINK-based HDBSCAN* with linear memory consumption (auto)
 - FDBSCAN (auto)
 - GriDBSCAN (auto)
+- Expectation–maximization algorithm | Expectation-maximisation algorithm (auto)
+- DBCLASD (auto)
 
 ## Memory leak
 - fuzzy c-means | FCM | Fuzzy k-means (auto)
 - OPTICS | Ordering Points To Identify the Clustering Structure | OPTICS algorithm | OPTICS with Heap | OPTICS with List (auto)
 - mean shift | Mean-shift clustering (auto)
   note: The go-to non-parametric mode-seeker everyone names right after k-means and DBSCAN.
-- Consensus clustering | Ensemble clustering | cluster ensembles (auto)
-- Expectation–maximization algorithm | Expectation-maximisation algorithm (auto)
-- AutoClass (auto)
 - D-Stream (auto)
 
 ## Race condition
 - self-organizing map | SOM | Kohonen map | Kohonen network | self-organising map | self-organizing feature map | SOFM (auto)
-- LEACH | Low-energy adaptive clustering hierarchy (auto)
-- HCS clustering algorithm | Highly Connected Subgraphs (HCS) clustering algorithm (auto)
-- Correlation clustering | Correlation cluster (auto)
-- Web-scale k-means clustering (auto)
-- Hybrid Kohonen self-organizing map (auto)
 - Leiden algorithm | Leiden (auto)
 - Information bottleneck method | IB method (auto)
-- Bayesian Hierarchical Clustering | BHC (auto)
-- DBSCAN++ (auto)
-- OPTICS-Xi (auto)
-- Quick Shift (auto)
-- Adaptive Resonance Theory | ART (auto)
 - CACTUS (auto)
 - SAMBA | Statistical-Algorithmic Method for Bicluster Analysis (auto)
 
@@ -106,7 +95,6 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - Suffix tree clustering | STC (auto)
 - UCLUST (auto)
 - Louvain method | Louvain (auto)
-- DBCLASD (auto)
 - GDBSCAN | Generalized DBSCAN (auto)
 - ORCLUS (auto)
 - WaveCluster (auto)
@@ -216,6 +204,18 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - SNN clustering | Shared Nearest Neighbor clustering (auto)
 - Support Vector Clustering | SVC (auto)
 - UK-means (auto)
+- Consensus clustering | Ensemble clustering | cluster ensembles (auto)
+- AutoClass (auto)
+- LEACH | Low-energy adaptive clustering hierarchy (auto)
+- HCS clustering algorithm | Highly Connected Subgraphs (HCS) clustering algorithm (auto)
+- Correlation clustering | Correlation cluster (auto)
+- Web-scale k-means clustering (auto)
+- Hybrid Kohonen self-organizing map (auto)
+- Bayesian Hierarchical Clustering | BHC (auto)
+- DBSCAN++ (auto)
+- OPTICS-Xi (auto)
+- Quick Shift (auto)
+- Adaptive Resonance Theory | ART (auto)
 
 ## Bit Flip
 - BIRCH | Balanced Iterative Reducing and Clustering using Hierarchies

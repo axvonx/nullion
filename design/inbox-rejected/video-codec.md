@@ -118,3 +118,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - HDV | High Definition Video — Tape recording format using MPEG-2, not its own codec
+
+## 2026-12-24, taken out of play by accepted-audit.py
+
+- STANAG-4591 — STANAG 4591 is the MELPe speech codec, which is audio

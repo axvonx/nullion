@@ -162,13 +162,6 @@
    "when": "2026-12-07"
   }
  ],
- "CAM16": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "CAM16-JMh": [
   {
    "source": "https://github.com/facelessuser/coloraide/coloraide/spaces",
@@ -193,27 +186,6 @@
    "when": "2026-12-07"
   }
  ],
- "CIE 1931 color space": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "CIE 1964 UVW": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "CIE 1964 color space": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "CIE 1976 UCS": [
   {
    "source": "unknown",
@@ -233,6 +205,21 @@
    "text": "lchuv",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "CIE UCS": [
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.XYZ_to_UCS",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CIE UVW": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "CIE XYZ": [
@@ -259,6 +246,11 @@
    "text": "xyz-abs-d65",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "CIECAM02": [
@@ -278,6 +270,11 @@
   {
    "source": "https://en.wikipedia.org/wiki/RGB_color_spaces",
    "text": "CIECAM16",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -403,13 +400,6 @@
    "when": "2026-12-07"
   }
  ],
- "ColorADD": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Coloroid": [
   {
    "source": "unknown",
@@ -524,7 +514,7 @@
    "when": "2026-12-07"
   }
  ],
- "EBU Tech 3213-E": [
+ "EBU 3213-E": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.RGB_COLOURSPACE_EBU_3213_E",
@@ -955,14 +945,6 @@
    "when": "2026-12-22"
   }
  ],
- "IPT Ragoo 2021": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.XYZ_to_IPT_Ragoo2021",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "ISCC–NBS": [
   {
    "source": "https://en.wikipedia.org/wiki/Color_appearance_model",
@@ -1038,9 +1020,7 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "LMS color space": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/LMS_color_space",
    "text": "Color space represented by the response of the three types of cones of the human eye",
@@ -1084,12 +1064,16 @@
    "text": "colour.models.log_encoding_Log3G10",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Log3G10 encoding": [
+  },
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.LOG3G10_ENCODING_METHODS",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.log_decoding_Log3G10",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1156,22 +1140,7 @@
    "when": "2026-12-06"
   }
  ],
- "NTSC 1987": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.RGB_COLOURSPACE_NTSC1987",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "NTSC-J": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Natural Color System": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
@@ -1336,6 +1305,12 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Practical_Color_Coordinate_System",
+   "text": "Practical Color Coordinate System",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "PQ (Perceptual Quantizer)": [
@@ -1358,14 +1333,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Practical Color Coordinate System": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Practical_Color_Coordinate_System",
-   "text": "Practical Color Coordinate System",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Precise Color Communication (PCC)": [
@@ -1422,14 +1389,6 @@
    "when": "2026-12-07"
   }
  ],
- "RED Log3G10": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.log_decoding_Log3G10",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "RED Wide Gamut RGB": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
@@ -1477,6 +1436,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Ragoo 2021": [
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.XYZ_to_IPT_Ragoo2021",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "Rec. 2020": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
@@ -1489,9 +1456,7 @@
    "text": "rec2020-oetf",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Rec. 2020 (BT.2020)": [
+  },
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.RGB_COLOURSPACE_BT2020",
@@ -1523,6 +1488,11 @@
    "text": "rec2100-linear",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "Rec. 2100 HLG": [
@@ -1565,21 +1535,12 @@
    "text": "rec709_oetf",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Rec. 709 (BT.709)": [
+  },
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.RGB_COLOURSPACE_BT709",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Rec. ITU-R BT.2100": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "S-Log": [
@@ -1623,6 +1584,14 @@
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.oetf_BT2100_PQ",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SMPTE-C": [
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.RGB_COLOURSPACE_NTSC1987",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1700,21 +1669,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "TSL color space": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "UCS": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.XYZ_to_UCS",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "V-Log": [

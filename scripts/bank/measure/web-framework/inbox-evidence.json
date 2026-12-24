@@ -143,14 +143,6 @@
    "when": "2026-12-07"
   }
  ],
- "Apache Flex": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Apache_Flex",
-   "text": "Software development kit for web applications",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Apache MyFaces": [
   {
    "source": "https://en.wikipedia.org/wiki/Apache_MyFaces",
@@ -181,14 +173,6 @@
    "text": "Apache Sling",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Apache Struts 1": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Apache_Struts_1",
-   "text": "Open-source web application framework",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Apache Wink": [
@@ -271,14 +255,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Category:Python_(programming_language)_web_frameworks",
    "text": "BlueBream",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Bootstrap": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
-   "text": "Bootstrap",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -535,6 +511,12 @@
    "text": "Flex",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Apache_Flex",
+   "text": "Software development kit for web applications",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Fresh": [
@@ -735,28 +717,18 @@
    "when": "2026-12-06"
   }
  ],
- "Jakarta Faces": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Jakarta_Faces",
-   "text": "Jakarta EE specification",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Jamroom": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
-   "text": "Jamroom",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "JavaServer Faces": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
    "text": "JavaServer Faces",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Jakarta_Faces",
+   "text": "Jakarta EE specification",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Jester": [
@@ -837,14 +809,6 @@
    "under": "named by claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "MODX": [
-  {
-   "source": "https://en.wikipedia.org/wiki/MODX",
-   "text": "Open source content management system and web application framework",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Maverick Framework": [
@@ -1030,6 +994,12 @@
    "text": "Oracle ADF",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Oracle_Application_Development_Framework",
+   "text": "Java framework",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Oracle APEX": [
@@ -1038,17 +1008,7 @@
    "text": "Oracle APEX",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Oracle Application Development Framework": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Oracle_Application_Development_Framework",
-   "text": "Java framework",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Oracle Application Express": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Oracle_Application_Express",
    "text": "Web-based software development environment",
@@ -1172,14 +1132,6 @@
    "text": "Java open source open platform",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Rack": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
-   "text": "Rack",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Rack::App": [
@@ -1366,11 +1318,11 @@
    "when": "2026-12-06"
   }
  ],
- "StrongLoop": [
+ "Struts": [
   {
-   "source": "https://github.com/jonathanong/node-frameworks",
-   "text": "StrongLoop",
-   "via": "authority-finds.py (web-framework.md; discover-authorities pages)",
+   "source": "https://en.wikipedia.org/wiki/Apache_Struts_1",
+   "text": "Open-source web application framework",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1526,9 +1478,7 @@
    "text": "Zope",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Zope 2": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
    "text": "Zope 2",

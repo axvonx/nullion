@@ -21,16 +21,9 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - Internet checksum | RFC 1071 | One's complement checksum | IP checksum (auto)
 - CRC-32/BZIP2 (auto)
 - CRC-32/MPEG-2 (auto)
-
-## Memory leak
-- Jenkins One-at-a-Time | JenkinsOOAT | JenkinsOOAT_perl | OAT hash (auto)
-- MurmurHash2A | Murmur2A (auto)
 - MurmurHash3_x86_32 | Murmur3A (auto)
-- MurmurHash3_x86_128 | Murmur3C (auto)
-- MurmurHash3_x64_128 | Murmur3F (auto)
-- BKDR hash (auto)
 - CRC-16-CCITT | CRC-CCITT | CCITT CRC (auto)
-- loselose (auto)
+- CRC-32K (auto)
 
 ## Race condition
 - CityHash | City | CityCrc (auto)
@@ -38,14 +31,6 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - HighwayHash (auto)
 - wyhash | wyhash32 | wyhash_condom (auto)
 - SimHash (auto)
-- FarmHash128 (auto)
-- FarmHash32 (auto)
-- FarmHash64 (auto)
-- HighwayHash64 (auto)
-- multiply-shift (auto)
-- MurmurOAAT | Murmur one-at-a-time (auto)
-- CRC-64-ECMA (auto)
-- Fletcher-64 (auto)
 
 ## Heisenbug
 - a5hash (auto)
@@ -107,7 +92,6 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - Rabin fingerprint (auto)
 - Fletcher-4 (auto)
 - fasthash32 (auto)
-- CRC-32K (auto)
 - CityHash128 | City128 (auto)
 - CityHash32 | City32 (auto)
 - CityHash64 | City64 (auto)
@@ -168,6 +152,20 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - RS hash | Robert Sedgewick hash (auto)
 - Rollsum (auto)
 - rsync rolling checksum (auto)
+- Jenkins One-at-a-Time | JenkinsOOAT | JenkinsOOAT_perl | OAT hash (auto)
+- MurmurHash2A | Murmur2A (auto)
+- MurmurHash3_x86_128 | Murmur3C (auto)
+- MurmurHash3_x64_128 | Murmur3F (auto)
+- BKDR hash (auto)
+- loselose (auto)
+- FarmHash128 (auto)
+- FarmHash32 (auto)
+- FarmHash64 (auto)
+- HighwayHash64 (auto)
+- multiply-shift (auto)
+- MurmurOAAT | Murmur one-at-a-time (auto)
+- CRC-64-ECMA (auto)
+- Fletcher-64 (auto)
 
 ## Bit Flip
 - MeowHash | meow_hash_x64_aesni

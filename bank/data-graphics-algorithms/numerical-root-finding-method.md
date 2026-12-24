@@ -12,13 +12,8 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - secant method | secant | secant iteration (auto)
 - fixed-point iteration | fixed-point method | Fixpoint iteration | Picard iteration (auto)
 
-## Memory leak
-- Quasi-Newton methods (auto)
-
 ## Race condition
 - Brent's method | Brent method | Brent's algorithm | Brent's root-finding method | brent | Brent–Dekker method | zeroin | Van Wijngaarden–Dekker–Brent method (auto)
-- Householder's methods (auto)
-- Chun's method (auto)
 
 ## Heisenbug
 - Householder's method (auto)
@@ -110,6 +105,9 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Davidenko's method (auto)
 - Newton homotopy (auto)
 - Chow–Yorke algorithm (auto)
+- Quasi-Newton methods (auto)
+- Householder's methods (auto)
+- Chun's method (auto)
 
 ## Bit Flip
 - splitting circle method

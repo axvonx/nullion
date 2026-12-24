@@ -30,6 +30,10 @@ id: version-control-system · domain: languages-tools · status: approved
 - DVC | Data version control | Data versioning (auto)
 - Monticello (auto)
 - Pachyderm (auto)
+- MKS Integrity | Integrity (auto)
+- lakeFS (auto)
+- IBM Rational Team Concert | Rational Team Concert | RTC (auto)
+- OSTree | libostree (auto)
 
 ## Race condition
 - Surround SCM | Seapine Surround (auto)
@@ -39,17 +43,10 @@ id: version-control-system · domain: languages-tools · status: approved
 - BitKeeper | BitKeeper SCM (auto)
 - Source Depot (auto)
 - SCCS | Source Code Control System (auto)
-- MKS Integrity | Integrity (auto)
 - Synergy (auto)
-- Dat (auto)
-- lakeFS (auto)
-- IBM Rational Team Concert | Rational Team Concert | RTC (auto)
-- IBM Configuration Management Version Control (auto)
-- Vault (auto)
-- Alienbrain | Avid Alienbrain (auto)
-- Meta-CVS (auto)
 - Quilt (auto)
 - Grace (auto)
+- Autodesk Vault | TruEInnovations | TruEVault (auto)
 
 ## Heisenbug
 - GNU arch | tla | Tom Lord's Arch (auto)
@@ -86,7 +83,6 @@ id: version-control-system · domain: languages-tools · status: approved
 - Monotone | Monotone (software) | Monotone VCS (auto)
 - OpenCVS (auto)
 - Distributed Concurrent Versions System | DCVS (auto)
-- Autodesk Vault | TruEInnovations | TruEVault (auto)
 - CA Software Change Manager | CA SCM (auto)
 - CMVC (auto)
 - DSEE (auto)
@@ -94,7 +90,6 @@ id: version-control-system · domain: languages-tools · status: approved
 - QVCS Enterprise (auto)
 - SourceAnywhere | SourceGear SourceAnywhere (auto)
 - Cogito (auto)
-- OSTree | libostree (auto)
 - ArX (auto)
 - SRC (auto)
 - Aldon LMi (auto)
@@ -121,6 +116,11 @@ id: version-control-system · domain: languages-tools · status: approved
 - StORE (auto)
 - TLIB (auto)
 - Xit (auto)
+- Dat (auto)
+- IBM Configuration Management Version Control (auto)
+- Vault (auto)
+- Alienbrain | Avid Alienbrain (auto)
+- Meta-CVS (auto)
 
 ## Bit Flip
 - Vesta | Vesta (software configuration management)

@@ -14,23 +14,7 @@ id: acpi-table · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - UEFI | Unified Extensible Firmware Interface | Intel Boot Initiative | Extensible Firmware Interface | EFI | Unified EFI (auto)
-- BDAT | BIOS Data ACPI Table (auto)
-- DBGP (auto)
-- PRMT | Platform Runtime Mechanism Table (auto)
-- S3PT | S3PT Pointer (auto)
 - ASF! | Alert Standard Format (auto)
-
-## Race condition
-- CCEL | CC Event Log ACPI Table (CCEL) | 5.2.35. CC Event Log ACPI Table (auto)
-- DRTM | Dynamic Root of Trust for Measurement Table (auto)
-- MCHI | Management Controller Host Interface Table (auto)
-- SBST | Smart Battery Specification Table (auto)
-- SDEI | Software Delegated Exception Interface Table (auto)
-- STAO | Status Override Table (auto)
-- TCPA | Trusted Computing Platform Alliance table (auto)
-- WDDT | Watchdog Descriptor Table (auto)
-- ACPI RAS Feature Table | 5.2.20. ACPI RAS Feature Table (auto)
-- CRAT | Component Resource Attribute Table (auto)
 
 ## Heisenbug
 - ERST | record serialization table | Error Record Serialization Table (auto)
@@ -111,6 +95,20 @@ id: acpi-table · domain: hardware-security-history · status: approved
 - CDIT (auto)
 - RHCT | RISC-V Hart Capabilities Table (auto)
 - IBFT | iSCSI Boot Firmware Table (auto)
+- BDAT | BIOS Data ACPI Table (auto)
+- DBGP (auto)
+- PRMT | Platform Runtime Mechanism Table (auto)
+- S3PT | S3PT Pointer (auto)
+- CCEL | CC Event Log ACPI Table (CCEL) | 5.2.35. CC Event Log ACPI Table (auto)
+- DRTM | Dynamic Root of Trust for Measurement Table (auto)
+- MCHI | Management Controller Host Interface Table (auto)
+- SBST | Smart Battery Specification Table (auto)
+- SDEI | Software Delegated Exception Interface Table (auto)
+- STAO | Status Override Table (auto)
+- TCPA | Trusted Computing Platform Alliance table (auto)
+- WDDT | Watchdog Descriptor Table (auto)
+- ACPI RAS Feature Table | 5.2.20. ACPI RAS Feature Table (auto)
+- CRAT | Component Resource Attribute Table (auto)
 
 ## Bit Flip
 - WPBT

@@ -15,31 +15,19 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - IPFS Kademlia DHT | IPFS DHT | IPFS (auto)
 - Riak | Riak KV | Basho Riak (auto)
 - S/Kademlia (auto)
+- Kad network (auto)
+- Chord# (auto)
 
 ## Memory leak
 - Voldemort | Project Voldemort (auto)
-- P-Grid (auto)
-- Kad network (auto)
+- ScyllaDB | Scylla (auto)
+- Cassandra token ring | Apache Cassandra (auto)
 
 ## Race condition
 - OpenDHT (auto)
 - Hyperswarm (auto)
 - rendezvous hashing | highest random weight hashing | HRW hashing | HRW | Rendezvous | highest random weight (HRW) hashing | Highest random weight (auto)
-- ScyllaDB | Scylla (auto)
-- BATON | BATON Overlay (auto)
-- TomP2P (auto)
-- Prefix hash tree | PHT (auto)
-- Elliptics (auto)
-- Chord# (auto)
-- D1HT | Distributed one-hop hash table (auto)
-- DHash (auto)
-- Distance Halving DHT (auto)
 - Dynomite (auto)
-- GlusterFS elastic hash (auto)
-- HyperCup (auto)
-- I2P NetDB | I2P network database (auto)
-- Meghdoot (auto)
-- ZHT | zero-hop distributed hash table (auto)
 
 ## Heisenbug
 - Symphony (auto)
@@ -86,7 +74,6 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Chord successor list (auto)
 - Koorde (auto)
 - Vivaldi-coordinate overlays (auto)
-- Cassandra token ring | Apache Cassandra (auto)
 - Maglev hashing | Maglev (auto)
 - Kelips (auto)
 - OpenStack Swift ring | Swift ring (auto)
@@ -112,6 +99,19 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - RELOAD | Resource Location and Discovery (auto)
 - Swarm (auto)
 - TON DHT | The Open Network DHT (auto)
+- P-Grid (auto)
+- BATON | BATON Overlay (auto)
+- TomP2P (auto)
+- Prefix hash tree | PHT (auto)
+- Elliptics (auto)
+- D1HT | Distributed one-hop hash table (auto)
+- DHash (auto)
+- Distance Halving DHT (auto)
+- GlusterFS elastic hash (auto)
+- HyperCup (auto)
+- I2P NetDB | I2P network database (auto)
+- Meghdoot (auto)
+- ZHT | zero-hop distributed hash table (auto)
 
 ## Bit Flip
 - Overnet

@@ -56,28 +56,27 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - Interleaving string (auto)
 - Stone game (auto)
 - Jump Game (auto)
+- Minimum Cost Path (auto)
+- Minimum Number of Jumps to Reach End | Jump Game II (auto)
+- Shortest path in a DAG (auto)
+- Maximum Size Square Sub-matrix with All 1s | maximal square (auto)
+- Binomial coefficient | n choose k | nCr (auto)
+- Count Number of Ways to Cover a Distance (auto)
+- Maximum Sum Rectangle in a 2D Matrix | Maximum Sum Rectangle (auto)
+- Minimum Insertions to Form a Palindrome | Minimum Insertions to Make a Palindrome | Minimum insertions for palindrome (auto)
 
 ## Memory leak
 - integer partition | Partition of an integer | Partition of a number | Partition of numbers | Partitions of an integer (auto)
 - Viterbi algorithm | Viterbi | Vitterbi algorithm (auto)
-- Multiple sequence alignment | MSA | Multiple alignment (auto)
-- Minimum Cost Path (auto)
-- Minimum Number of Jumps to Reach End | Jump Game II (auto)
 
 ## Race condition
 - dynamic time warping | DTW (auto)
 - Needleman–Wunsch | Needleman-Wunsch algorithm | Needleman-Wuncsh | Needleman and wuncsh (auto)
 - Smith–Waterman | Smith-Waterman algorithm (auto)
 - Baum–Welch algorithm | Leonard Baum-Lloyd Welch algorithm (auto)
-- Shortest path in a DAG (auto)
-- Longest Alternating Subsequence (auto)
-- Maximum Size Square Sub-matrix with All 1s | maximal square (auto)
-- RNA secondary structure prediction | RNA structure prediction (auto)
-- Binomial coefficient | n choose k | nCr (auto)
-- Dreyfus–Wagner algorithm (auto)
 - Earley parser | Earley algorithm (auto)
-- Inside–outside algorithm (auto)
 - Value iteration (auto)
+- Seam carving (auto)
 
 ## Heisenbug
 - optimal polygon triangulation | Minimum-weight triangulation of a polygon (auto)
@@ -106,12 +105,8 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - Warshall's algorithm | Roy–Warshall algorithm (auto)
 - word wrap problem (auto)
 - longest repeating subsequence (auto)
-- Seam carving (auto)
-- Count Number of Ways to Cover a Distance (auto)
 - Friends Pairing Problem (auto)
 - Gold Mine Problem (auto)
-- Maximum Sum Rectangle in a 2D Matrix | Maximum Sum Rectangle (auto)
-- Minimum Insertions to Form a Palindrome | Minimum Insertions to Make a Palindrome | Minimum insertions for palindrome (auto)
 - Ruzzo–Tompa algorithm | maximal scoring subsequences (auto)
 - Hunt–Szymanski algorithm (auto)
 - Wagner–Whitin algorithm | dynamic lot sizing problem (auto)
@@ -165,6 +160,11 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - Sum over Subsets | SOS DP (auto)
 - Painter's Partition Problem | The painter’s partition problem (auto)
 - Tribonacci Numbers (auto)
+- Multiple sequence alignment | MSA | Multiple alignment (auto)
+- Longest Alternating Subsequence (auto)
+- RNA secondary structure prediction | RNA structure prediction (auto)
+- Dreyfus–Wagner algorithm (auto)
+- Inside–outside algorithm (auto)
 
 ## Bit Flip
 - Knuth–Plass line breaking algorithm | Knuth–Plass algorithm

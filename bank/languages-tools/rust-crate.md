@@ -274,6 +274,10 @@ id: rust-crate · domain: languages-tools · status: approved
 - tui (auto)
 - ws-rs (auto)
 - cocoa (auto)
+- Polars (auto)
+- failure (auto)
+- Tide (auto)
+- ureq (auto)
 
 ## Memory leak
 - alsa (auto)
@@ -314,10 +318,6 @@ id: rust-crate · domain: languages-tools · status: approved
 - thread-priority (auto)
 - mac_address (auto)
 - gix | gitoxide (auto)
-- Polars (auto)
-- Borsh | Binary Object Representation Serializer for Hashing (auto)
-- failure (auto)
-- Tide (auto)
 - cortex-m (auto)
 - bitcoin | rust-bitcoin (auto)
 - dioxus (auto)
@@ -373,6 +373,9 @@ id: rust-crate · domain: languages-tools · status: approved
 - openslide (auto)
 - renderdoc (auto)
 - stream-cipher (auto)
+- gitignore (auto)
+- capnp | Cap'n Proto (auto)
+- concat (auto)
 
 ## Race condition
 - resvg (auto)
@@ -412,12 +415,6 @@ id: rust-crate · domain: languages-tools · status: approved
 - wayland-client | wayland-client-0.29 (auto)
 - wayland-server | wayland-server-0.29 (auto)
 - bstr (auto)
-- gitignore (auto)
-- fxhash (auto)
-- im | im-rs (auto)
-- Poem (auto)
-- rmp-serde (auto)
-- ureq (auto)
 - eframe (auto)
 - Fyrox (auto)
 - gloo (auto)
@@ -480,7 +477,6 @@ id: rust-crate · domain: languages-tools · status: approved
 - bk-tree (auto)
 - bytecount (auto)
 - c2-chacha (auto)
-- capnp | Cap'n Proto (auto)
 - caps (auto)
 - cexpr (auto)
 - chacha20poly1305 (auto)
@@ -1069,7 +1065,6 @@ id: rust-crate · domain: languages-tools · status: approved
 - c3 (auto)
 - c4 (auto)
 - db-dump (auto)
-- concat (auto)
 - a0 (auto)
 - a3 (auto)
 - a4 (auto)
@@ -1930,6 +1925,11 @@ id: rust-crate · domain: languages-tools · status: approved
 - swc_common (auto)
 - worker (auto)
 - yew-router (auto)
+- Borsh | Binary Object Representation Serializer for Hashing (auto)
+- fxhash (auto)
+- im | im-rs (auto)
+- Poem (auto)
+- rmp-serde (auto)
 
 ## Bit Flip
 - wycheproof

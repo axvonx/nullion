@@ -33,8 +33,6 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - cycle sort (auto)
 - Powersort | Multiway powersort (auto)
 - pancake sorting | Pancake sort | Pancake problem (auto)
-- AKS sorting network | AKS network | Ajtai Komlós Szemerédi sorting network (auto)
-- Driftsort (auto)
 - Quadsort (auto)
 
 ## Heisenbug
@@ -116,6 +114,8 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - Glidesort (auto)
 - Radix exchange sort (auto)
 - Zig-zag sort (auto)
+- AKS sorting network | AKS network | Ajtai Komlós Szemerédi sorting network (auto)
+- Driftsort (auto)
 
 ## Bit Flip
 - spaghetti sort

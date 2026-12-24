@@ -5,6 +5,7 @@ id: copy-protection · domain: everyday-computing · status: approved
 ## Off-by-one
 - Microsoft Product Activation | Windows Product Activation | WPA | Product activation (auto)
 - Steamworks | Steam/Steamworks (auto)
+- DVD region code | DVD regional code (auto)
 
 ## Works on my machine
 - Lenslok
@@ -36,34 +37,18 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Games for Windows – Live | GFWL (auto)
 - ProtectCD (auto)
 - DVDCrypt (auto)
-
-## Memory leak
-- Irdeto (auto)
-- PlaysForSure (auto)
-- iLok (auto)
-- DVD region code | DVD regional code (auto)
 - Secure Digital Music Initiative (auto)
 - Regional Playback Control | RPC (auto)
 - DIVX (auto)
 - Uplay | Ubisoft Connect | Ubisoft Game Launcher (auto)
+- EA Online Pass | Online pass (auto)
+- Activation Lock | iCloud Activation Lock (auto)
 
 ## Race condition
 - FlexNet Publisher | FlexNet | FlexLM (auto)
-- CPPM | Content Protection for Prerecorded Media (auto)
-- OMA DRM | Open Mobile Alliance DRM (auto)
-- SDMI (auto)
-- Civolution (auto)
-- Helix DRM (auto)
-- Sentinel LDK | SafeNet Sentinel LDK (auto)
-- B-CAS | BS Conditional Access System (auto)
-- Digital Entertainment Content Ecosystem | DECE (auto)
-- Digital Video Express (auto)
-- Sony ARccOS | Sony ARccOS Protection (auto)
-- Verimatrix (auto)
 - Web Environment Integrity | WEI (auto)
-- FinalCode | Fasoo FinalCode (auto)
-- EA Online Pass | Online pass (auto)
 - Epic Games Launcher | games using Epic Games Launcher DRM (auto)
+- Armadillo | Silicon Realms Armadillo (auto)
 
 ## Heisenbug
 - CD-Cops | Webcops | CDDVDCops (auto)
@@ -138,14 +123,12 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Mobipocket DRM (auto)
 - Microsoft Reader DRM | MS Reader DRM (auto)
 - Arxan | Arxan Anti-Tamper (auto)
-- Armadillo | Silicon Realms Armadillo (auto)
 - Key Management Service | KMS (auto)
 - Rockey | Feitian Rockey (auto)
 - V-Max! (auto)
 - Vorpal (auto)
 - PlayStation wobble groove | wobble groove (auto)
 - Xbox security chain (auto)
-- Activation Lock | iCloud Activation Lock (auto)
 - CPS-2 encryption | CPS II encryption (auto)
 - NexGuard (auto)
 - ContentArmor (auto)
@@ -266,6 +249,21 @@ id: copy-protection · domain: everyday-computing · status: approved
 - SoftLock (auto)
 - Ubisoft Orbit (auto)
 - Uniloc SoftAnchor | SoftAnchor (auto)
+- Irdeto (auto)
+- PlaysForSure (auto)
+- iLok (auto)
+- CPPM | Content Protection for Prerecorded Media (auto)
+- OMA DRM | Open Mobile Alliance DRM (auto)
+- SDMI (auto)
+- Civolution (auto)
+- Helix DRM (auto)
+- Sentinel LDK | SafeNet Sentinel LDK (auto)
+- B-CAS | BS Conditional Access System (auto)
+- Digital Entertainment Content Ecosystem | DECE (auto)
+- Digital Video Express (auto)
+- Sony ARccOS | Sony ARccOS Protection (auto)
+- Verimatrix (auto)
+- FinalCode | Fasoo FinalCode (auto)
 
 ## Bit Flip
 - Video Encoded Invisible Light | VEIL
