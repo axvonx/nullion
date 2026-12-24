@@ -1,6 +1,6 @@
 # Adding a layer to the layers page
 
-Application, Runtime, Firmware and Ring −1 are finished and approved (owner, 2026-12-24: "everything else looks good though, greenlit and closing out for these layers"). They are the baseline. Left of the daily ten: Libraries, Userspace, Kernel, Drivers, Ring −2, Ring −3. One layer goes first and is shown to the owner; the rest follow in parallel.
+Application, Runtime, Firmware and Ring −1 are finished and approved (owner, 2026-12-24: "everything else looks good though, greenlit and closing out for these layers"). They are the baseline. Left of the daily ten: Libraries, Userspace, Kernel, Drivers, Ring −2, Ring −3. The order is under Decided.
 
 Work in `/Users/axvon/nullion/.lavish/fidelity` (not in git); the tracked copy is `design/fidelity/`. Before the first layer read `design/fidelity/README.md` (the parts on the layers page), the heads of `props3t-critters.js` and `props3t/application.play.js`, and `docs/art-process/README.md`.
 
@@ -15,6 +15,14 @@ Work in `/Users/axvon/nullion/.lavish/fidelity` (not in git); the tracked copy i
 - "yes to the prop wakes up idea, and hold new critters": no new critters, and nobody proposes any
 
 A prop stays in its place and has no face. A critter has a face or limbs and does something. A settled pair (`ideas/props-critters.json`) is one thing made once.
+
+## Decided 2026-12-24 (owner: "yes to all six")
+
+- Userspace goes first and is shown to the owner. Then Kernel, Drivers, Ring −2 and Ring −3 in parallel.
+- Libraries is its own job after those: its approved picture is rebuilt as a 3D scene and shown to the owner before any critter goes in.
+- The four approved layers stay as they are. A brighter outline round critters, to make them easier to recognise at a glance, is tried on Userspace first.
+- The six 3D models are final.
+- Commits up to `2a94add71` were pushed on the owner's yes. That yes covers no later push.
 
 ## Steps
 
@@ -47,7 +55,7 @@ The finder proposes; a person or agent looks. On the four finished layers its pl
 
 ## Known about the six
 
-- **Libraries:** its accepted scene (`libraries/y`) is drawn by `engine.js`, not three.js. The world the critters stand in does not exist there as geometry. `start.py` refuses it until it is settled how it goes on.
+- **Libraries:** its accepted scene (`libraries/y`) is drawn by `engine.js`, not three.js. The world the critters stand in does not exist there as geometry. `start.py` refuses it until it has a 3D scene.
 - **Userspace, Ring −2:** six places straight away; the short check finds nothing on Userspace. Ring −2 is grey and needs a `tone`, and `meerkats-ring-2` reads as about 30 % hidden in every place, so that is the drawing or the measure, not the place.
 - **Kernel:** lacks one place, Drivers two, Ring −3 three. Kernel's hedgehog is an older version the owner picked (`props3t/critters/old/a5-2.js`): compare it with `ideas/versions/hedgehog-kernel-block/v2-still.png`.
 - **Effect critters:** six are 3D models with their glow in the scene (`SOLID` in `props3t-critters.js`): Cerberus, kitsune, hahakigami, golem, gremlin, baku. The rest stay flat pictures.
