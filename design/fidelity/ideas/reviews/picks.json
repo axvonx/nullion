@@ -1,4 +1,34 @@
 {
+ "drone@internet": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "drone-internet"
+ },
+ "billboard@internet": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "billboard-internet"
+ },
+ "satellite@internet": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "satellite-internet"
+ },
+ "cowboy@internet": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "cowboy-internet"
+ },
+ "500-mile-mail@internet": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "500-mile-mail-internet"
+ },
  "echo-hare@internet": {
   "pick": "keep",
   "version": "v1",
@@ -64,18 +94,6 @@
   "version": "quick",
   "note": "Yeah, I think it's inherently vague as an analogy",
   "sketch": "mayfly-internet"
- },
- "kitsune@browser": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "kitsune-browser"
- },
- "torn-chameleon@browser": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "torn-chameleon-browser"
  },
  "fetch-dog@browser+2": {
   "pick": "keep",
@@ -143,6 +161,24 @@
   "note": "",
   "sketch": "teapot-418-browser"
  },
+ "kitsune@browser": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "kitsune-browser"
+ },
+ "torn-chameleon@browser": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "torn-chameleon-browser"
+ },
+ "runs-on-anything@application": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "runs-on-anything-application"
+ },
  "cat@application": {
   "pick": "keep",
   "version": "v2",
@@ -202,6 +238,12 @@
   "version": "rev",
   "note": "i feel like this is another abstract critter with a long time to pay off. critters should either be at least (1) instantly understandable visually, with the animation/payoff just being an extra detail for fun (so longer is ok) or (2) have the animation be quicker so the critter doesn't need to have immediate understanding. here, a door doesn't speak to \"exit application\" quickly and the animation is long, so we drop it, you can apply this critique to other critters and choose what else might need to get dropped",
   "sketch": "unsaved-door-application"
+ },
+ "trusting-trust@bytecode": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "trusting-trust-bytecode"
  },
  "hound@bytecode+2": {
   "pick": "keep",
@@ -389,11 +431,23 @@
   "note": "Looks like an amazon package or something. Unclear.",
   "sketch": "lazy-parcel-runtime"
  },
- "mojibake-fish@libraries": {
+ "turnstile@libraries": {
   "pick": "keep",
   "version": "v1",
   "note": "",
-  "sketch": "mojibake-fish-libraries"
+  "sketch": "turnstile-libraries"
+ },
+ "tower@libraries": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "tower-libraries"
+ },
+ "hydra@libraries": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "hydra-libraries"
  },
  "runaway-quill@libraries": {
   "pick": "keep",
@@ -455,6 +509,12 @@
   "note": "",
   "sketch": "ant-libraries"
  },
+ "mojibake-fish@libraries": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "mojibake-fish-libraries"
+ },
  "stand-in@linker": {
   "pick": "drop",
   "version": "rev",
@@ -472,6 +532,12 @@
   "version": "v1",
   "note": "doesn't really communicate that idea properly. you don't exactly just \"start executing a program backwards\"",
   "sketch": "hallucigenia-libraries"
+ },
+ "half-second-helper@linker": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "half-second-linker"
  },
  "mole@linker+2": {
   "pick": "keep",
@@ -515,11 +581,23 @@
   "note": "",
   "sketch": "section-needle-linker"
  },
- "domovoi@userspace": {
+ "zip-bomb@userspace": {
   "pick": "keep",
   "version": "v1",
   "note": "",
-  "sketch": "domovoi-userspace"
+  "sketch": "zip-bomb-userspace"
+ },
+ "lost-film@userspace": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "lost-film-userspace"
+ },
+ "no-date-otter@userspace": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "no-date-userspace"
  },
  "hermit@userspace+2": {
   "pick": "keep",
@@ -563,6 +641,12 @@
   "note": "",
   "sketch": "possum-userspace"
  },
+ "domovoi@userspace": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "domovoi-userspace"
+ },
  "hangup-umbrella@userspace": {
   "pick": "drop",
   "version": "simple",
@@ -574,12 +658,6 @@
   "version": "rev",
   "note": "rather visually complex and busy, there is a long sequence to watch and payoff, same critique as the door from earlier",
   "sketch": "core-cast-userspace"
- },
- "endless-yak@kernel": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "yak-kernel"
  },
  "raccoon@kernel+2": {
   "pick": "keep",
@@ -629,17 +707,17 @@
   "note": "",
   "sketch": "panic-hen-kernel"
  },
+ "endless-yak@kernel": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "yak-kernel"
+ },
  "two-part-porter@kernel": {
   "pick": "drop",
   "version": "sign",
   "note": "",
   "sketch": "two-part-porter-kernel"
- },
- "cerberus@kernel-entry": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "cerberus-kernel-entry"
  },
  "slip-mouth@kernel-entry": {
   "pick": "keep",
@@ -664,6 +742,12 @@
   "version": "quick",
   "note": "",
   "sketch": "card-swapper-kernel-entry"
+ },
+ "cerberus@kernel-entry": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "cerberus-kernel-entry"
  },
  "ring-lizard@kernel-entry+2": {
   "pick": "drop",
@@ -791,6 +875,12 @@
   "note": "",
   "sketch": "dead-beef-kernel-mm"
  },
+ "shouting-disks@kernel-block": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "shouting-disks-kernel-block"
+ },
  "blk-retry@kernel-block": {
   "pick": "keep",
   "version": "rev",
@@ -814,12 +904,6 @@
   "version": "quick",
   "note": "",
   "sketch": "blk-parity-kernel-block"
- },
- "fate@kernel-sched": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "fate-kernel-sched"
  },
  "dormouse@kernel-sched+2": {
   "pick": "keep",
@@ -869,6 +953,18 @@
   "note": "",
   "sketch": "tortoise-kernel-sched"
  },
+ "fate@kernel-sched": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "fate-kernel-sched"
+ },
+ "leap-second@kernel-arch": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "leap-second-kernel-arch"
+ },
  "tick-clock@kernel-arch+2": {
   "pick": "keep",
   "version": "v2",
@@ -892,6 +988,18 @@
   "version": "rev",
   "note": "",
   "sketch": "arch-tumble-kernel-arch"
+ },
+ "lp0-on-fire@drivers": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "lp0-on-fire-drivers"
+ },
+ "llama-in-blocks@drivers": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "broken-pixels-drivers"
  },
  "gecko@drivers+2": {
   "pick": "keep",
@@ -1073,11 +1181,11 @@
   "note": "",
   "sketch": "woodlouse-ring-1"
  },
- "rowhammer@ept": {
+ "foreshadow@ept": {
   "pick": "keep",
   "version": "v1",
   "note": "",
-  "sketch": "rowhammer-ept"
+  "sketch": "foreshadow-ept"
  },
  "b6-ept-chalk@ept": {
   "pick": "keep",
@@ -1108,6 +1216,24 @@
   "version": "rev",
   "note": "",
   "sketch": "b6-ept-screen-ept"
+ },
+ "rowhammer@ept": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "rowhammer-ept"
+ },
+ "parcel-weasel@ring-2": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "opened-parcel-ring-2"
+ },
+ "urashima@ring-2": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "lost-time-ring-2"
  },
  "meerkats@ring-2+2": {
   "pick": "keep",
@@ -1151,11 +1277,11 @@
   "note": "",
   "sketch": "elephant-ring-2"
  },
- "space-goose@smram": {
+ "walking-hole@smram": {
   "pick": "keep",
   "version": "v1",
   "note": "",
-  "sketch": "space-goose-smram"
+  "sketch": "memory-sinkhole-smram"
  },
  "peek-chest@smram": {
   "pick": "keep",
@@ -1180,6 +1306,12 @@
   "version": "v2",
   "note": "",
   "sketch": "tortoise-smram"
+ },
+ "space-goose@smram": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "space-goose-smram"
  },
  "other-window@ring-3": {
   "pick": "keep",
@@ -1265,12 +1397,6 @@
   "note": "",
   "sketch": "bolt-press-me-minix-kern"
  },
- "nan-moth@microcode": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "nan-moth-microcode"
- },
  "three-dial-porter@microcode": {
   "pick": "keep",
   "version": "quick",
@@ -1306,6 +1432,12 @@
   "version": "rev",
   "note": "",
   "sketch": "coelacanth-microcode"
+ },
+ "nan-moth@microcode": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "nan-moth-microcode"
  },
  "hollow-bubble@uarch": {
   "pick": "keep",
@@ -1366,6 +1498,12 @@
   "version": "v1",
   "note": "",
   "sketch": "ghost-drawer-uarch"
+ },
+ "loose-heart@rtl": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "evolved-circuit-rtl"
  },
  "ostrich@cmos+2": {
   "pick": "keep",
@@ -1499,12 +1637,6 @@
   "note": "",
   "sketch": "li-droplet-litho"
  },
- "wisp@bandgap": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "wisp-bandgap"
- },
  "bg-wide@bandgap": {
   "pick": "keep",
   "version": "quick",
@@ -1534,6 +1666,12 @@
   "version": "rev",
   "note": "",
   "sketch": "coil-bandgap"
+ },
+ "wisp@bandgap": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "wisp-bandgap"
  },
  "slate-puff@landauer": {
   "pick": "keep",
