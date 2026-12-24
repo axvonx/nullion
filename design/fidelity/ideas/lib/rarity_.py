@@ -24,7 +24,8 @@ def section(C, NAME, B, partial):
     fresh = sorted([k for k, q in live.items() if B['fresh'](*q)], key=lambda k: (STEPS.index(at[k][1]['rarity']), k))
     cell = lambda k: f'<div class="rc">{lab(at[k][1]["rarity"])}{img(k)}<h4>{e(B["called"](*at[k]))}</h4><p class="wh">{e(NAME[at[k][1]["layer"]])}</p><p>{e(B["txt"](*at[k]))}</p><div class="rk" data-for="{e(B["key"](*at[k]))}">' + ''.join(f'<button type="button" data-v="{v}">{v.capitalize()}</button>' for v in ('keep', 'change', 'drop')) + f'</div>{go(k, "All about it")}</div>'
     home = {l['sketch']: f.parent.name for f in R.glob('h[0-9]*/final.json') for c in json.loads(f.read_text()) for l in c['layers']}
-    groups = [('Your ideas', {'h19', 'h20', 'h21', 'h22', 'h23'}), ('For the holes', {'h15', 'h16', 'h17', 'h18'}), ('From last round', {f'h{i}' for i in range(9, 15)})]
+    home |= {x['sketch']: 'h24' for x in json.loads((R / 'h24/redo.json').read_text())}
+    groups = [('They have a face now', {'h24'}), ('Your ideas', {'h19', 'h20', 'h21', 'h22', 'h23'}), ('For the holes', {'h15', 'h16', 'h17', 'h18'}), ('From last round', {f'h{i}' for i in range(9, 15)})]
     lost = [k for k in fresh if not any(home.get(k) in g for _, g in groups)]; bad += [f'rarity section: {k} is new but in no group' for k in lost]
     new = ''.join(f'<h3 class="big">{t}</h3><div class="rr wide">{"".join(map(cell, L))}</div>' for t, g in groups if (L := [k for k in fresh if home.get(k) in g]))
     ev = lambda x: 'never' if x > 400 else f'every {x:.0f} days'; pct = lambda x: 'none' if x < 1 else f'{x} in 100'

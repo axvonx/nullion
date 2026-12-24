@@ -1,0 +1,34 @@
+[
+ {
+  "sketch": "drag-trunk-application",
+  "redo": "drag-trunk-application--fix",
+  "kind": "fix",
+  "differs": "The mouse pointer drags a dashed outline of the trunk across the platform while the trunk stays behind and watches it with its lid up. When the pointer lets go, the trunk leaps into the outline.",
+  "done": "You asked for a face: two eyes on the front of the lid look up at the pointer, follow the outline and aim for the landing. The pointer now takes hold of a corner, so it does not cover the eyes.",
+  "means": "Drag and drop: while you drag something you only move a ghost of it. The real thing moves when you let go."
+ },
+ {
+  "sketch": "loop-unroller-jit",
+  "redo": "loop-unroller-jit--fix",
+  "kind": "fix",
+  "differs": "A wheel with four stamps on its rim rolls along, uncurls into a flat bar, stamps four glowing prints at once and curls up again.",
+  "done": "You asked for a face: two eyes sit on its hub. They stay upright while the wheel turns, and ride on top of the bar when it lies flat.",
+  "means": "Loop unrolling: instead of going round once for each item, the compiler lays several rounds out in a row and does them in one go. One turn of the wheel is one round trip of the loop."
+ },
+ {
+  "sketch": "squeezebox-internet",
+  "redo": "squeezebox-internet--fix",
+  "kind": "fix",
+  "differs": "A concertina inches through the snow, one fold longer with every step, until a brass button pops off and it springs back to half its length.",
+  "done": "You asked for a face: it has eyes and a mouth on its front board. It is turned a little towards you so that you see them; it strains as it gets too long and gapes at the button that flies off.",
+  "means": "Congestion control: a sender goes a little faster each time all goes well, and halves its speed as soon as something is lost. The length is the speed and the button is the lost packet."
+ },
+ {
+  "sketch": "sum-nutcracker-bytecode",
+  "redo": "sum-nutcracker-bytecode--fix",
+  "kind": "fix",
+  "differs": "A pair of wooden tongs with a red lamp for a hat looks at a two, a plus and a three, claps them together and opens on a five.",
+  "done": "You asked for a face: two eyes at the hinge read the two and the three, screw up for the bite and open wide at the five.",
+  "means": "Constant folding: the compiler works out sums like 2 + 3 before the program runs, so only the 5 is left in the code."
+ }
+]

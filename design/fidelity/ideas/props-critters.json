@@ -47,7 +47,8 @@
    "prop_name": "Balloon pump",
    "critter": "puffer@vmm",
    "critter_name": "Bellows puffer",
-   "choice": "Wakes up"
+   "choice": "Wakes up",
+   "status": "the critter was taken off in an earlier round; shown to the owner by mistake, ask before using"
   },
   {
    "prop": "sm-dlck",
@@ -110,7 +111,8 @@
    "prop_name": "Pallet of crates",
    "critter": "hedgehog@kernel-block",
    "critter_name": "Request-merging hedgehog",
-   "choice": "Comes to it"
+   "choice": "Comes to it",
+   "status": "the critter was taken off in an earlier round; shown to the owner by mistake, ask before using"
   },
   {
    "prop": "vmm-snapshot",
@@ -124,7 +126,8 @@
    "prop_name": "Trapdoor",
    "critter": "trapdoor-spider@ring-1",
    "critter_name": "Trap spider",
-   "choice": "Comes to it"
+   "choice": "Comes to it",
+   "status": "the critter was taken off in an earlier round; shown to the owner by mistake, ask before using"
   },
   {
    "prop": "bg-tunnel-wall",
@@ -145,7 +148,8 @@
    "prop_name": "Nested domes",
    "critter": "hermit@ept",
    "critter_name": "Nested crab",
-   "choice": "Keep apart"
+   "choice": "Keep apart",
+   "status": "the critter was taken off in an earlier round; shown to the owner by mistake, ask before using"
   },
   {
    "prop": "r2-pause",
@@ -184,7 +188,8 @@
   {
    "critter": "dotted-route@internet",
    "critter_name": "The dashed line",
-   "choice": "Give it a face"
+   "choice": "Give it a face",
+   "status": "the critter was taken off in an earlier round; shown to the owner by mistake, ask before using"
   },
   {
    "critter": "loop-unroller@jit",

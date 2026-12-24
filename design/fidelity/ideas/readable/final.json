@@ -6594,6 +6594,102 @@
      "extra": "Some of the repeated small stretch-and-squeeze steps early on could be shortened."
     }
    }
+  },
+  "fix": {
+   "name": "Squeezebox walker",
+   "layer": "internet",
+   "rarity": "uncommon",
+   "version": "fix",
+   "src": "ideas/h24/squeezebox-internet--fix.webp",
+   "seconds": 7.0,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 7.5,
+   "longest": 11.0,
+   "quick": false,
+   "fun": 4.0,
+   "took_for": "TCP congestion control",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "a cheerful accordion-like bug with wooden hexagon ends",
+     "doing": "squeezing and stretching like a bellows to inch along, with little white puffs or pellets around it"
+    },
+    "see1": {
+     "card": 2,
+     "is": "an accordion-like caterpillar thing with a hexagon face",
+     "doing": "squishing shorter and looking surprised as a yellow ball bounces off its head to the ground"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "a smiling accordion caterpillar with a yellow ball on its head",
+     "happens": "The accordion gradually stretches longer while moving over little white puffs, until the yellow ball swells and pops off, startling it into snapping back short.",
+     "guess": "TCP congestion control: the sending window keeps growing until a packet is lost, then is cut back sharply and starts growing again.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       2.0,
+       6.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The white puffs add little to the point."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "a happy accordion caterpillar with a yellow bead on its head",
+     "happens": "The accordion gradually stretches longer while walking, then the bead swells and pops off with a burst and the body snaps back short.",
+     "guess": "TCP congestion control: the sending window grows steadily until a packet is lost, then is cut back sharply and starts growing again.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       6.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The little white puffs under it could go."
+    },
+    "named0": {
+     "card": 2,
+     "is": "a smiling accordion caterpillar with a yellow bobble",
+     "happens": "The accordion walks along, stretching its bellows longer and longer until the yellow ball on its head pops off with a burst, and it snaps back short.",
+     "guess": "TCP congestion control: the sending window grows steadily until a packet is lost, then shrinks sharply and starts growing again.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       2.0,
+       6.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The early short walking cycle could be trimmed."
+    },
+    "named1": {
+     "card": 2,
+     "is": "a smiling accordion caterpillar with a yellow knob on its head",
+     "happens": "It walks along, stretching its bellows longer and longer until the knob swells and pops off with a burst, then it snaps back short and startled.",
+     "guess": "TCP congestion control: the sending window keeps growing until a packet is lost, then it is cut back sharply and starts growing again.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       3.0,
+       6.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Some of the early walking, where the length goes in and out without clearly growing."
+    }
+   }
   }
  },
  "woodlouse-ring-1": {
@@ -8922,6 +9018,118 @@
      ],
      "fun": 3,
      "extra": "The second trip back repeats the first and could be dropped."
+    }
+   }
+  },
+  "fix": {
+   "name": "The dragged trunk",
+   "layer": "application",
+   "rarity": "common",
+   "version": "fix",
+   "src": "ideas/h24/drag-trunk-application--fix.webp",
+   "seconds": 8.8,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 5.9,
+   "longest": 8.3,
+   "quick": false,
+   "fun": 3.0,
+   "took_for": "drag and drop with a ghost outline",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 4,
+     "is": "a little suitcase with eyes, next to a cursor and a dashed outline",
+     "doing": "getting dragged and dropped, hopping from its spot into the dashed outline"
+    },
+    "see1": {
+     "card": 4,
+     "is": "a living treasure chest or satchel with eyes",
+     "doing": "hopping away while a mouse cursor hovers by its dashed blue ghost outline, like something being dragged"
+    },
+    "loop0": {
+     "card": 4,
+     "is": "a living treasure chest and a mouse cursor",
+     "happens": "The cursor drags a dashed blue outline away from the chest and lets go, and the chest then hops over to where the outline was left.",
+     "guess": "Outline dragging (drag and drop): while you drag, only a ghost outline follows the pointer, and the real object moves once you drop it.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       4.0
+      ],
+      [
+       5.0,
+       8.8
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second drag repeats the first, so one of the two would be enough."
+    },
+    "loop1": {
+     "card": 4,
+     "is": "a treasure chest with eyes, chased around by a mouse cursor",
+     "happens": "The cursor drags a dashed blue outline of the chest to a new spot and lets go, and the chest then hops over to land in it, once rightward and once back left.",
+     "guess": "Drag and drop with an outline preview: only a ghost follows the pointer, and the real object moves when you release.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0.5,
+       4.0
+      ],
+      [
+       5.0,
+       8.8
+      ]
+     ],
+     "fun": 3,
+     "extra": "The return trip repeats the same point, and the lid flapping and landing sparks aren't needed."
+    },
+    "named0": {
+     "card": 4,
+     "is": "a living treasure chest chased by a cursor",
+     "happens": "A mouse cursor drags a dashed blue outline of the chest to a new spot, and after the cursor lets go the chest hops over to where the outline is.",
+     "guess": "Drag and drop with a drag preview: only a ghost outline follows the pointer, and the real object moves once it is dropped.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       4.5
+      ],
+      [
+       5.0,
+       8.8
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second trip back repeats the first."
+    },
+    "named1": {
+     "card": 4,
+     "is": "a treasure chest with eyes, a mouse cursor and a dashed blue outline",
+     "happens": "The cursor drags a dashed outline of the chest away while the chest stays put and watches, and after the cursor lets go the chest hops over to the outline's spot, once to the right and once back to the left.",
+     "guess": "Drag and drop with a ghost outline: only a preview follows the pointer, and the real object moves when the mouse button is released.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       4.0
+      ],
+      [
+       5.5,
+       8.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second trip back repeats the first and could be dropped if the loop did not need to return to its start."
     }
    }
   }
@@ -17489,6 +17697,102 @@
      ],
      "fun": 3,
      "extra": "Most of the waiting from 0.0 to 3.0 s, with only the cap wiggling, could be cut."
+    }
+   }
+  },
+  "fix": {
+   "name": "The early adder",
+   "layer": "bytecode",
+   "rarity": "rare",
+   "version": "fix",
+   "src": "ideas/h24/sum-nutcracker-bytecode--fix.webp",
+   "seconds": 8.0,
+   "rule": "mend",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 6.0,
+   "longest": 10.0,
+   "quick": false,
+   "fun": 3.0,
+   "took_for": "constant folding",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 3,
+     "is": "a pointy-hatted, two-armed compass-like guy standing over \"2 + 3\" blocks",
+     "doing": "bobbing over the sum, arms straddling it, as if about to work it out"
+    },
+    "see1": {
+     "card": 3,
+     "is": "a two-legged arch creature with googly eyes and a red pointy hat",
+     "doing": "crouching over a green block marked 5, which shrinks and vanishes"
+    },
+    "loop0": {
+     "card": 3,
+     "is": "a tongs-like creature with a red hat over number blocks",
+     "happens": "It squeezes the blocks 2, + and 3 between its two grey hands and opens to reveal a single green 5, which shrinks away before new blocks pop in.",
+     "guess": "Constant folding: the bytecode compiler works out 2 + 3 ahead of time and replaces the three pieces with the single constant 5.",
+     "sure": "yes",
+     "beats": [
+      [
+       3.0,
+       5.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The long wait from 0.0 to 2.5 s could be cut to a moment."
+    },
+    "loop1": {
+     "card": 3,
+     "is": "a pair of tongs or a drawing compass with eyes and a red hat",
+     "happens": "Its two legs squeeze the blocks 2, + and 3 together and open again to reveal a green 5, which shrinks away before new blocks drop in.",
+     "guess": "Constant folding: the compiler works out 2 + 3 ahead of time and replaces the three pieces with the single value 5.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       3.0,
+       5.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "Most of the first three seconds of waiting and hat wobbling could be cut."
+    },
+    "named0": {
+     "card": 3,
+     "is": "a two-legged compass creature over sum blocks",
+     "happens": "The creature squeezes its legs together on the blocks 2, + and 3, crushing them into a single green 5, which then shrinks away before new blocks arrive.",
+     "guess": "Constant folding: the compiler to bytecode works out 2+3 ahead of time and stores just 5, so the interpreter never has to add.",
+     "sure": "yes",
+     "beats": [
+      [
+       3.0,
+       5.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The three seconds of waiting and looking around at the start."
+    },
+    "named1": {
+     "card": 3,
+     "is": "a compass-legged creature with a red pointed hat standing over blocks reading 2 + 3",
+     "happens": "It waits over the blocks, squeezes its legs together to crush 2 + 3 into a single green 5, opens up, and then the 5 shrinks away and new blocks appear.",
+     "guess": "Constant folding: the bytecode compiler works out 2 + 3 ahead of time and stores just 5, so the interpreter never has to add them.",
+     "sure": "yes",
+     "beats": [
+      [
+       3.0,
+       5.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "Most of the first three seconds of standing and hat wobbling."
     }
    }
   }
@@ -30671,6 +30975,102 @@
      ],
      "fun": 4,
      "extra": "Most of the initial rolling, and the roll back over the tiles at the end."
+    }
+   }
+  },
+  "fix": {
+   "name": "The unrolling drum",
+   "layer": "jit",
+   "rarity": "common",
+   "version": "fix",
+   "src": "ideas/h24/loop-unroller-jit--fix.webp",
+   "seconds": 7.0,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 5.5,
+   "longest": 9.0,
+   "quick": false,
+   "fun": 4.0,
+   "took_for": "loop unrolling",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a flat grey strip with googly eyes and little orange feet",
+     "doing": "starts bent into a curved wheel-like shape, then flattens out straight and scoots along"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a little gear-wheel creature with googly eyes and orange pads",
+     "doing": "rolling along over yellow tiles, which shrink away to crumbs"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a googly-eyed gear wheel with orange pads",
+     "happens": "The wheel rolls, breaks open into a flat bar with four pads in a row, stamps down to leave four yellow tiles, then curls back into a wheel and rolls off as the tiles vanish.",
+     "guess": "Loop unrolling: the JIT takes a hot loop, lays several copies of its body out in a straight line and emits them as compiled code.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.5,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Most of the opening rolling (0.0 to 1.5 s) could be shortened."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a googly-eyed gear wheel with orange feet",
+     "happens": "The wheel rolls around, opens into a flat bar with four feet in a row, hops and stamps down yellow tiles, curls back into a wheel and rolls off as the tiles vanish.",
+     "guess": "Loop unrolling: the JIT turns a repeating loop into straight-line code with several copies of the body laid side by side so it runs faster.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       3.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The second round of tile contact and the fading tiles after it curls up could be trimmed."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a grey wheel with eyes and four orange pads",
+     "happens": "The rolling wheel unbends into a flat bar that presses its four orange pads down side by side, leaving four glowing yellow tiles, then curls back into a wheel and rolls off as the tiles fade.",
+     "guess": "Loop unrolling: the JIT compiler lays out several iterations of a hot loop side by side so they run in one pass without going round each time.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       3.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long rolling before unbending and the slow hover while flat could be shortened."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a round grey wheel creature with googly eyes and four orange pads",
+     "happens": "The wheel rolls along, unrolls into a flat bar with its four pads in a row, stamps four yellow tiles in one go, then curls back into a wheel and leaves as the tiles vanish.",
+     "guess": "Loop unrolling: the JIT turns a loop that does one step per turn into straight-line code that does four iterations at once.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       3.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Most of the initial rolling (0.0-1.5 s) and the second and third stamping poses could be shortened."
     }
    }
   }

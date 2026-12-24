@@ -6,7 +6,7 @@ for sid,s in re.findall(r'<section id="([^"]+)"[^>]*>(.*?)</section>',h,re.S):
     if sid in('rarity','share'): continue
     for a in re.findall(r'<article class="t".*?</article>',s,re.S):
         g=lambda k:html.unescape((re.search(r'data-%s="([^"]*)"'%k,a) or [0,''])[1])
-        if g('own')=='drop': continue
+        if g('own')=='drop' or not g('fill') and not g('own'): continue
         b=re.search(r'<button[^>]*aria-pressed="true"[^>]*>',a); src=b[0] if b else a
         m=html.unescape((re.search(r'data-m="([^"]*)"',src) or [0,''])[1]); t=html.unescape(re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',a)))
         i=t.find('What it means'); C[sid].append(dict(k=g('k'),name=g('n'),means=m or t[i+14:i+330],shows=(html.unescape((re.search(r'data-t="([^"]*)"',src) or [0,''])[1]) or t[i+330:i+650])[:400]))
