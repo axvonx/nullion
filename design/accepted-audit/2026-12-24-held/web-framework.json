@@ -1,0 +1,68 @@
+{
+ "since": "held for the owner on 2026-12-22; approved 2026-12-24",
+ "new": 11,
+ "flags": [
+  {
+   "name": "Apache Flex",
+   "v": "same",
+   "why": "Apache Flex is the same framework as Flex",
+   "of": "Flex"
+  },
+  {
+   "name": "Apache Struts 1",
+   "v": "same",
+   "why": "Struts with its version number",
+   "of": "Struts"
+  },
+  {
+   "name": "Jakarta Faces",
+   "v": "same",
+   "why": "Jakarta Faces is the renamed JavaServer Faces",
+   "of": "JavaServer Faces"
+  },
+  {
+   "name": "Oracle Application Development Framework",
+   "v": "same",
+   "why": "expansion of the abbreviation ADF",
+   "of": "Oracle ADF"
+  },
+  {
+   "name": "Oracle Application Express",
+   "v": "same",
+   "why": "expansion of the abbreviation APEX",
+   "of": "Oracle APEX"
+  },
+  {
+   "name": "Bootstrap",
+   "v": "out",
+   "why": "CSS/UI component toolkit, not an application framework"
+  },
+  {
+   "name": "Jamroom",
+   "v": "out",
+   "why": "CMS product, excluded by scope"
+  },
+  {
+   "name": "MODX",
+   "v": "out",
+   "why": "CMS product, excluded by scope"
+  },
+  {
+   "name": "Rack",
+   "v": "out",
+   "why": "Ruby web server interface and middleware spec, not a framework"
+  },
+  {
+   "name": "StrongLoop",
+   "v": "out",
+   "why": "A company (maker of LoopBack), not a framework"
+  },
+  {
+   "name": "Zope 2",
+   "v": "same",
+   "why": "Zope 2 is the original Zope under its version number",
+   "of": "Zope"
+  }
+ ],
+ "applied": true
+}

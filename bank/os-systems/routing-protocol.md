@@ -17,30 +17,9 @@ id: routing-protocol · domain: os-systems · status: approved
 - OSPFv3 | OSPF for IPv6 | OSPF version 3 (auto)
 
 ## Memory leak
-- CTP (auto)
-- SCION | Scalability Control and Isolation On Next-Generation Networks (auto)
-- RIFT | Routing in Fat Trees (auto)
 - A-STAR (auto)
 - Firepath (auto)
 - cjdns (auto)
-
-## Race condition
-- ADMR | Adaptive Demand-driven Multicast Routing (auto)
-- AMRIS | Ad hoc Multicast Routing utilizing Increasing id-numberS (auto)
-- ARA | Ant-based Routing Algorithm (auto)
-- CAMP | Core-Assisted Mesh Protocol (auto)
-- CEDAR | Core Extraction Distributed Ad hoc Routing (auto)
-- Hierarchical State Routing | HSR (auto)
-- LANMAR | Landmark Ad Hoc Routing (auto)
-- PARO | Power-Aware Routing Optimization (auto)
-- RDMAR | Relative Distance Micro-discovery Ad hoc Routing (auto)
-- PIM-SSM | PIM Source-Specific Multicast (auto)
-- AMRoute (auto)
-- GeoGRID (auto)
-- LISP | Locator/Identifier Separation Protocol | Locator/ID Separation Protocol (auto)
-- HELLO (auto)
-- SPIN | Sensor Protocols for Information via Negotiation (auto)
-- VINES RTP | Banyan VINES RTP | VINES Routing Table Protocol (auto)
 
 ## Heisenbug
 - HSLS | Hazy Sighted Link State Routing Protocol (auto)
@@ -154,6 +133,25 @@ id: routing-protocol · domain: os-systems · status: approved
 - SPEED (auto)
 - Spray and Wait (auto)
 - Yggdrasil (auto)
+- CTP (auto)
+- SCION | Scalability Control and Isolation On Next-Generation Networks (auto)
+- RIFT | Routing in Fat Trees (auto)
+- ADMR | Adaptive Demand-driven Multicast Routing (auto)
+- AMRIS | Ad hoc Multicast Routing utilizing Increasing id-numberS (auto)
+- ARA | Ant-based Routing Algorithm (auto)
+- CAMP | Core-Assisted Mesh Protocol (auto)
+- CEDAR | Core Extraction Distributed Ad hoc Routing (auto)
+- Hierarchical State Routing | HSR (auto)
+- LANMAR | Landmark Ad Hoc Routing (auto)
+- PARO | Power-Aware Routing Optimization (auto)
+- RDMAR | Relative Distance Micro-discovery Ad hoc Routing (auto)
+- PIM-SSM | PIM Source-Specific Multicast (auto)
+- AMRoute (auto)
+- GeoGRID (auto)
+- LISP | Locator/Identifier Separation Protocol | Locator/ID Separation Protocol (auto)
+- HELLO (auto)
+- SPIN | Sensor Protocols for Information via Negotiation (auto)
+- VINES RTP | Banyan VINES RTP | VINES Routing Table Protocol (auto)
 
 ## Bit Flip
 - DCN Hello

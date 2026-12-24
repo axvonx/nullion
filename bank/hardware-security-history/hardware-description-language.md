@@ -14,7 +14,6 @@ id: hardware-description-language · domain: hardware-security-history · status
 ## Memory leak
 - SystemC (auto)
 - MyHDL (auto)
-- PyMTL3 (auto)
 - LOG/iC (auto)
 - PyGears (auto)
 
@@ -23,17 +22,6 @@ id: hardware-description-language · domain: hardware-security-history · status
 - SpinalHDL (auto)
 - Migen (auto)
 - Silice (auto)
-- Veriloggen (auto)
-- Anvil | AnvilHDL (auto)
-- Impulse C (auto)
-- Verik (auto)
-- Kaze (auto)
-- DFHDL (auto)
-- HWT (auto)
-- Esterel | Esterel programming language (auto)
-- XLS (auto)
-- Spatial | https://github.com/stanford-ppl/spatial (auto)
-- SAFL (auto)
 
 ## Heisenbug
 - AHPL | A Hardware Programming Language (auto)
@@ -130,6 +118,18 @@ id: hardware-description-language · domain: hardware-security-history · status
 - muFP | µFP (auto)
 - DIME-C (auto)
 - Instant-SoC (auto)
+- PyMTL3 (auto)
+- Veriloggen (auto)
+- Anvil | AnvilHDL (auto)
+- Impulse C (auto)
+- Verik (auto)
+- Kaze (auto)
+- DFHDL (auto)
+- HWT (auto)
+- Esterel | Esterel programming language (auto)
+- XLS (auto)
+- Spatial | https://github.com/stanford-ppl/spatial (auto)
+- SAFL (auto)
 
 ## Bit Flip
 - Lola

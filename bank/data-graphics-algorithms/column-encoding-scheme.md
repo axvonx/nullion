@@ -13,24 +13,12 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - bit packing | bit packed | BlockBitPackingEncoding | FixedBitWidthEncoding (auto)
 - variable-byte encoding | VByte (auto)
 - Gorilla (auto)
-- Plain (auto)
 - Varint encoding (auto)
-
-## Memory leak
 - Huffman coding | Huffman encoding (auto)
 - Bit-vector encoding (auto)
-- Constant encoding (auto)
-- Null suppression (auto)
 
 ## Race condition
 - FastLanes (auto)
-- AZ64 (auto)
-- MOSTLY16 (auto)
-- MOSTLY32 (auto)
-- MOSTLY8 (auto)
-- BtrBlocks (auto)
-- DICT_FSST (auto)
-- Elias gamma coding | Elias gamma | gamma coding (auto)
 - Zigzag encoding (auto)
 
 ## Heisenbug
@@ -102,6 +90,16 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - Byte shuffle (auto)
 - SentinelEncoding (auto)
 - SparseBoolEncoding (auto)
+- Plain (auto)
+- Constant encoding (auto)
+- Null suppression (auto)
+- AZ64 (auto)
+- MOSTLY16 (auto)
+- MOSTLY32 (auto)
+- MOSTLY8 (auto)
+- BtrBlocks (auto)
+- DICT_FSST (auto)
+- Elias gamma coding | Elias gamma | gamma coding (auto)
 
 ## Bit Flip
 - Varint-G8IU

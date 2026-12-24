@@ -16,21 +16,8 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 - elliptic curve Diffie-Hellman problem | ECDH problem | ECDHP (auto)
 - Decisional Diffie–Hellman problem | DDH problem (auto)
 
-## Memory leak
-- Decisional linear assumption | Decision linear (auto)
-- NTRU (auto)
-- Approximate GCD problem | AGCD | Approximate common divisor problem (auto)
-- Learning With Rounding | LWR (auto)
-
 ## Race condition
 - subset sum problem | SSP | Sum of subsets (auto)
-- Planted clique | hidden clique | planted clique conjecture (auto)
-- XDH (auto)
-- Hidden subset sum problem | HSSP (auto)
-- Inhomogeneous SIS (auto)
-- MinRank problem (auto)
-- One-more discrete logarithm | OMDL (auto)
-- Square Diffie-Hellman (auto)
 
 ## Heisenbug
 - decisional composite residuosity | Decisional composite residuosity assumption | DCR (auto)
@@ -161,6 +148,17 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 - Semigroup action problem (auto)
 - Sparse subset sum problem (auto)
 - Twisted conjugacy problem (auto)
+- Decisional linear assumption | Decision linear (auto)
+- NTRU (auto)
+- Approximate GCD problem | AGCD | Approximate common divisor problem (auto)
+- Learning With Rounding | LWR (auto)
+- Planted clique | hidden clique | planted clique conjecture (auto)
+- XDH (auto)
+- Hidden subset sum problem | HSSP (auto)
+- Inhomogeneous SIS (auto)
+- MinRank problem (auto)
+- One-more discrete logarithm | OMDL (auto)
+- Square Diffie-Hellman (auto)
 
 ## Bit Flip
 - computational supersingular isogeny problem | CSSI

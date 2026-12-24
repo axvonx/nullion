@@ -11,28 +11,10 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Dorothy Vaughan | Dorothy Johnson Vaughan | Dorothy Vaughn (auto)
 - Alan Emtage | Emtage (auto)
 
-## Memory leak
-- Kelsey Hightower (auto)
-- Angie Jones (auto)
-
 ## Race condition
 - Philip Emeagwali | Phillip Emeagwali | Emeagwali (auto)
 - James Mickens | Mickens | James W. Mickens (auto)
-- Kaya Thomas (auto)
-- Nicki Washington | Alicia Nicki Washington (auto)
-- Kwabena Boahen | Boahen (auto)
-- Lisa Gelobter | Gelobter (auto)
-- Meredith Broussard (auto)
-- Yeshimabeit Milner | Yeshi Milner (auto)
-- Leilani Battle (auto)
-- Renetta Garrison Tull (auto)
-- Sylvia Trimble Bozeman | Sylvia D. Trimble Bozeman (auto)
-- Talitha Washington (auto)
-- Anne-Marie Imafidon (auto)
-- Frank Greene (auto)
-- Jesse Eugene Russell (auto)
-- Shawn Alexander Allen (auto)
-- Thomas Mensah (auto)
+- Kelsey Hightower (auto)
 
 ## Heisenbug
 - Marian Croak | Marian R. Croak (auto)
@@ -112,6 +94,22 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Regina Honu (auto)
 - Saron Yitbarek (auto)
 - Vérone Mankou (auto)
+- Angie Jones (auto)
+- Kaya Thomas (auto)
+- Nicki Washington | Alicia Nicki Washington (auto)
+- Kwabena Boahen | Boahen (auto)
+- Lisa Gelobter | Gelobter (auto)
+- Meredith Broussard (auto)
+- Yeshimabeit Milner | Yeshi Milner (auto)
+- Leilani Battle (auto)
+- Renetta Garrison Tull (auto)
+- Sylvia Trimble Bozeman | Sylvia D. Trimble Bozeman (auto)
+- Talitha Washington (auto)
+- Anne-Marie Imafidon (auto)
+- Frank Greene (auto)
+- Jesse Eugene Russell (auto)
+- Shawn Alexander Allen (auto)
+- Thomas Mensah (auto)
 
 ## Bit Flip
 - Clarence Ellis | Clarence Ellis (computer scientist) | Skip Ellis

@@ -17,18 +17,11 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 
 ## Memory leak
 - Jordan normal form | Jordan canonical form | Jordan decomposition | Jordan form | JNF | JCF | Jordan Normal (auto)
-- Rank decomposition (auto)
-- LDLᵀ (auto)
-- Pivoted Cholesky | CholeskyPivoted (auto)
 
 ## Race condition
 - polar decomposition | polar factorization | Matrix polar decomposition (auto)
 - Schur decomposition | Schur factorization | Schur form | Complex Schur decomposition | Real Schur decomposition | Generalized Schur decomposition | Schur triangulation | Schur triangular form (auto)
-- Polynomial matrix spectral factorization | matrix Fejér–Riesz theorem (auto)
 - Smith normal form | SmithDecomposition | SNF (auto)
-- LQ (auto)
-- Generalized Schur (QZ) | LinearAlgebra.GeneralizedSchur (auto)
-- LQ factorization | LinearAlgebra.LQ (auto)
 
 ## Heisenbug
 - Takagi factorization | Takagi decomposition (auto)
@@ -106,6 +99,13 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - Generalized QR factorization (auto)
 - Maximum-margin matrix factorization | MMMF (auto)
 - Skeleton decomposition (auto)
+- Rank decomposition (auto)
+- LDLᵀ (auto)
+- Pivoted Cholesky | CholeskyPivoted (auto)
+- Polynomial matrix spectral factorization | matrix Fejér–Riesz theorem (auto)
+- LQ (auto)
+- Generalized Schur (QZ) | LinearAlgebra.GeneralizedSchur (auto)
+- LQ factorization | LinearAlgebra.LQ (auto)
 
 ## Bit Flip
 - CS decomposition | cosine-sine decomposition | CS factorization

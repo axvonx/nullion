@@ -25,20 +25,10 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 
 ## Memory leak
 - Dual EC DRBG | Dual EC | Dual Elliptic Curve Deterministic Random Bit Generator | Dual Elliptic Curve Deterministic RBG | Dual Elliptic Curve DRBG (auto)
-- rand48 | gsl_rng_rand48 (auto)
 
 ## Race condition
 - Xorshift* (auto)
-- Middle Square Weyl Sequence RNG (auto)
-- Complementary multiply-with-carry | CMWC | CMWC4827 (auto)
 - Rule 30 (auto)
-- Knuth ran | gsl_rng_knuthran (auto)
-- xorshiftr+ (auto)
-- Alternating step generator | ASG (auto)
-- ANSI X9.31 | X9.31 (auto)
-- LFSR113 (auto)
-- Mother of All (auto)
-- PCG64 DXSM (auto)
 
 ## Heisenbug
 - Tausworthe generator | taus | taus113 | taus88 | Tausworthe | taus2 | gsl_rng_taus2 (auto)
@@ -285,6 +275,16 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - xoshiro128++ | xoshiro128pp (auto)
 - xoshiro512++ | xoshiro512pp (auto)
 - Yasmarang (auto)
+- rand48 | gsl_rng_rand48 (auto)
+- Middle Square Weyl Sequence RNG (auto)
+- Complementary multiply-with-carry | CMWC | CMWC4827 (auto)
+- Knuth ran | gsl_rng_knuthran (auto)
+- xorshiftr+ (auto)
+- Alternating step generator | ASG (auto)
+- ANSI X9.31 | X9.31 (auto)
+- LFSR113 (auto)
+- Mother of All (auto)
+- PCG64 DXSM (auto)
 
 ## Bit Flip
 - R250

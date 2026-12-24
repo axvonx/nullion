@@ -26,33 +26,20 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Mark-compact algorithm (auto)
 - Automatic Reference Counting | ARC (auto)
 - CPython reference counting with cycle collector | CPython refcount with cycle collector (auto)
+- Concurrent Mark Sweep (CMS) collector | Concurrent mark sweep collector | CMS collector (auto)
+- Tracing garbage collection | Tracing GC (auto)
+- Garbage-First (G1) collector | Garbage-first collector | G1 collector (auto)
+- generational reference counting (auto)
+- mark-copy (auto)
 
 ## Memory leak
 - Boehm GC | Boehm-Demers-Weiser | Boehm | Boehm collector | libgc (auto)
-- Concurrent Mark Sweep (CMS) collector | Concurrent mark sweep collector | CMS collector (auto)
-- Tracing garbage collection | Tracing GC (auto)
-- Go's concurrent tri-color collector (auto)
 - SGen (auto)
 
 ## Race condition
 - Shenandoah | Shenandoah GC (auto)
 - conservative garbage collection | conservative GC | conservative collector (auto)
-- Baker's real-time copying collection (auto)
-- One-bit reference counting (auto)
 - Boehm–Demers–Weiser garbage collector | Boehm garbage collector (auto)
-- Garbage-First (G1) collector | Garbage-first collector | G1 collector (auto)
-- Balanced GC | Balanced (auto)
-- Dijkstra on-the-fly collector | Dijkstra's on-the-fly collector (auto)
-- Fenichel-Yochelson (auto)
-- Gencon (auto)
-- ParNew | Parallel New collector (auto)
-- Biased reference counting (auto)
-- generational reference counting (auto)
-- Lazy sweeping | Lazy sweep (auto)
-- mark-copy (auto)
-- Mostly parallel collection | Mostly parallel garbage collection (auto)
-- Older-first (auto)
-- Sticky mark bits (auto)
 
 ## Heisenbug
 - Immix | mark-region | Immix GC | mark-region GC (auto)
@@ -123,6 +110,19 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Pauseless (auto)
 - RGenGC | Restricted generational GC (auto)
 - Reference listing (auto)
+- Go's concurrent tri-color collector (auto)
+- Baker's real-time copying collection (auto)
+- One-bit reference counting (auto)
+- Balanced GC | Balanced (auto)
+- Dijkstra on-the-fly collector | Dijkstra's on-the-fly collector (auto)
+- Fenichel-Yochelson (auto)
+- Gencon (auto)
+- ParNew | Parallel New collector (auto)
+- Biased reference counting (auto)
+- Lazy sweeping | Lazy sweep (auto)
+- Mostly parallel collection | Mostly parallel garbage collection (auto)
+- Older-first (auto)
+- Sticky mark bits (auto)
 
 ## Bit Flip
 - train algorithm | Mature Object Space

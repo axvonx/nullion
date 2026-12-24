@@ -38,6 +38,8 @@ id: text-editor · domain: languages-tools · status: approved
 - Helix | helix editor (auto)
   note: A modal terminal editor in Rust with tree-sitter and language servers built in.
 - MS-DOS Editor | microsoft-edit | DOS Editor | MS-DOS EDIT | EDIT (MS-DOS) (auto)
+- Notepad2 (auto)
+- VSCodium (auto)
 
 ## Memory leak
 - jEdit (auto)
@@ -61,11 +63,12 @@ id: text-editor · domain: languages-tools · status: approved
 - MarkEdit (auto)
 - Kakoune | kak (auto)
   note: A modal editor that selects first and acts second, Vim's grammar inverted.
-- Macromedia HomeSite | HomeSite | Allaire HomeSite | Adobe HomeSite (auto)
-- Notepad2 (auto)
 - Notepad3 (auto)
 - Espresso (auto)
 - xi-editor (auto)
+- TeXstudio | TexmakerX (auto)
+- Texmaker (auto)
+- Write! (auto)
 
 ## Race condition
 - NEdit | Nirvana Editor (auto)
@@ -90,17 +93,9 @@ id: text-editor · domain: languages-tools · status: approved
 - Edlin | MS-DOS Edlin | DOS Edlin (auto)
 - KWrite (auto)
 - MicroEMACS | uemacs (auto)
-- Leo | Literate Editor with Outlines (auto)
-- VSCodium (auto)
-- Atari Assembler Editor (auto)
 - iA Writer (auto)
 - Kile (auto)
-- Sysedit | System Configuration Editor | Sysedit.exe (auto)
-- TeXstudio | TexmakerX (auto)
 - TeXworks (auto)
-- Texmaker (auto)
-- Edwood (auto)
-- Lem (auto)
 - Zee (auto)
 
 ## Heisenbug
@@ -241,7 +236,6 @@ id: text-editor · domain: languages-tools · status: approved
 - RPED (auto)
 - ttt-editor (auto)
 - CANDE (auto)
-- Write! (auto)
 - Enter TeX (auto)
 - MIFES (auto)
 - Mery (auto)
@@ -274,6 +268,12 @@ id: text-editor · domain: languages-tools · status: approved
 - Turbo Editor (auto)
 - WZ Editor (auto)
 - hecto (auto)
+- Macromedia HomeSite | HomeSite | Allaire HomeSite | Adobe HomeSite (auto)
+- Leo | Literate Editor with Outlines (auto)
+- Atari Assembler Editor (auto)
+- Sysedit | System Configuration Editor | Sysedit.exe (auto)
+- Edwood (auto)
+- Lem (auto)
 
 ## Bit Flip
 - QED | QED (text editor)

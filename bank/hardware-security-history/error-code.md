@@ -22,31 +22,18 @@ id: error-code · domain: hardware-security-history · status: approved
 - CRC-64 | CRC-64/ECMA-182 | CRC-64-ECMA (auto)
 - cksum | POSIX checksum (auto)
 - CRC-16-CCITT | CCITT CRC (auto)
-- Linear code (auto)
 - Even-weight code | Even code (auto)
 - UPC check digit | Universal Product Code check digit (auto)
 - CRC-16/XMODEM | XMODEM CRC (auto)
 
 ## Memory leak
 - Adler-32 | Adler checksum (auto)
-- Cyclic code (auto)
-- Two-out-of-five code | 2-of-5 code | two-of-five code | 2-out-of-5 code (auto)
-- CUSIP check digit | Committee on Uniform Securities Identification Procedures check digit (auto)
-- Concatenated code (auto)
-- EAN-13 check digit | GTIN-13 check digit (auto)
-- IBAN check digits | International Bank Account Number check digits (auto)
-- VIN check digit | Vehicle Identification Number check digit (auto)
 - X-Code (auto)
 
 ## Race condition
 - low-density parity-check code | LDPC | LDPC code | low-density parity-check | Gallager codes | Gallager code (auto)
 - BCH code | BCH | Bose-Chaudhuri-Hocquenghem | Bose-Chadhuri-Hocquenghem Codes | Bose-Chadhuri-Hocquenghem Code | Bose-Chaudhuri- Hochquenghem | Bch error correcting codes (auto)
 - binary Golay code | Golay code | Golay | Extended Golay code (auto)
-- Perfect code (auto)
-- Shor code | nine-qubit code | 9-qubit code (auto)
-- Stabilizer code (auto)
-- Steane code (auto)
-- Surface code (auto)
 
 ## Heisenbug
 - alternant code (auto)
@@ -191,6 +178,19 @@ id: error-code · domain: hardware-security-history · status: approved
 - color code (auto)
 - random linear network coding | RLNC (auto)
 - toric code (auto)
+- Linear code (auto)
+- Cyclic code (auto)
+- Two-out-of-five code | 2-of-5 code | two-of-five code | 2-out-of-5 code (auto)
+- CUSIP check digit | Committee on Uniform Securities Identification Procedures check digit (auto)
+- Concatenated code (auto)
+- EAN-13 check digit | GTIN-13 check digit (auto)
+- IBAN check digits | International Bank Account Number check digits (auto)
+- VIN check digit | Vehicle Identification Number check digit (auto)
+- Perfect code (auto)
+- Shor code | nine-qubit code | 9-qubit code (auto)
+- Stabilizer code (auto)
+- Steane code (auto)
+- Surface code (auto)
 
 ## Bit Flip
 - Nordstrom-Robinson code

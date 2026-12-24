@@ -21,8 +21,6 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - lightmapping | lightmap | baked lighting | Precomputed lighting (auto)
 - volumetric lighting | volumetric light scattering | God rays | Volumetric light (auto)
 - color bleeding | colour bleeding (auto)
-- Microfacet model | microfacets | Microfacet BRDF | microfacet (auto)
-- Cube mapping (auto)
 - Ray-traced shadows (auto)
 - Ray casting (auto)
 
@@ -30,8 +28,6 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - deferred shading | deferred rendering
 - shadow mapping
 - parallax mapping
-- Cascaded shadow maps | CSM (auto)
-- Percentage-closer filtering | PCF (auto)
 - Ray marching (auto)
 
 ## Race condition
@@ -47,15 +43,6 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Phong reflection model | Phong lighting model | Phong illumination | Phong lighting | Phong reflectance | Phong Illumination Model (auto)
 - shadow volume | Stencil shadow volume | Stencil shadow volumes | Stencil shadows | Stencil shadowing (auto)
 - global illumination (auto)
-- Ward anisotropic model | Ward anisotropic (auto)
-- Hanrahan–Krueger (auto)
-- Schlick's approximation | Schlick Fresnel approximation (auto)
-- Spectral rendering (auto)
-- Sphere mapping | spherical environment mapping | Sphere map | Spherical mapping (auto)
-- Bidirectional texture function | BTF (auto)
-- Inferred lighting (auto)
-- Variance shadow maps | VSM (auto)
-- Percentage-closer soft shadows | PCSS (auto)
 
 ## Heisenbug
 - visibility buffer | vbuffer
@@ -184,6 +171,19 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Irradiance environment mapping (auto)
 - Parallel-split shadow maps | PSSM (auto)
 - Split-sum approximation (auto)
+- Microfacet model | microfacets | Microfacet BRDF | microfacet (auto)
+- Cube mapping (auto)
+- Cascaded shadow maps | CSM (auto)
+- Percentage-closer filtering | PCF (auto)
+- Ward anisotropic model | Ward anisotropic (auto)
+- Hanrahan–Krueger (auto)
+- Schlick's approximation | Schlick Fresnel approximation (auto)
+- Spectral rendering (auto)
+- Sphere mapping | spherical environment mapping | Sphere map | Spherical mapping (auto)
+- Bidirectional texture function | BTF (auto)
+- Inferred lighting (auto)
+- Variance shadow maps | VSM (auto)
+- Percentage-closer soft shadows | PCSS (auto)
 
 ## Bit Flip
 - Lommel-Seeliger

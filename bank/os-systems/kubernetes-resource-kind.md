@@ -30,14 +30,10 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 
 ## Memory leak
 - IPAddress | ip-address-v1 (auto)
-- SelfSubjectAccessReview (auto)
-- SubjectAccessReview | SAR (auto)
-- TokenReview (auto)
 
 ## Race condition
 - CSIDriver | csi-driver-v1 (auto)
 - CertificateSigningRequest | CSR | certificate-signing-request-v1 (auto)
-- SelfSubjectReview (auto)
 - PodSecurityPolicy | PSP (auto)
 
 ## Heisenbug
@@ -97,6 +93,10 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 - ResourceClaimParameters (auto)
 - ResourceClassParameters (auto)
 - ThirdPartyResource | TPR (auto)
+- SelfSubjectAccessReview (auto)
+- SubjectAccessReview | SAR (auto)
+- TokenReview (auto)
+- SelfSubjectReview (auto)
 
 ## Bit Flip
 - ComponentStatus | component-status-v1

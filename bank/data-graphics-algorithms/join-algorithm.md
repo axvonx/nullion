@@ -24,17 +24,6 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 - Minesweeper (auto)
 - Tetris (auto)
 
-## Race condition
-- Partition-wise join (auto)
-- Colocated join | Colocate join (auto)
-- Flow-Join (auto)
-- SplitJoin (auto)
-- Stack-Tree join (auto)
-- Early hash join (auto)
-- Handshake join (auto)
-- Hash teams (auto)
-- Rank join (auto)
-
 ## Heisenbug
 - piecewise merge join (auto)
 - double pipelined hash join | DPHJ (auto)
@@ -120,6 +109,15 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 - Quickjoin (auto)
 - Invisible join (auto)
 - Plane-sweep join (auto)
+- Partition-wise join (auto)
+- Colocated join | Colocate join (auto)
+- Flow-Join (auto)
+- SplitJoin (auto)
+- Stack-Tree join (auto)
+- Early hash join (auto)
+- Handshake join (auto)
+- Hash teams (auto)
+- Rank join (auto)
 
 ## Bit Flip
 - NPRR

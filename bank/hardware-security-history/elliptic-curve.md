@@ -15,19 +15,6 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - Curve41417 (auto)
 - edwards25519 (auto)
 
-## Memory leak
-- NIST P-224 (auto)
-- prime192v2 (auto)
-- prime239v1 (auto)
-
-## Race condition
-- ANSSI FRP256v1 | FRP256 (auto)
-- Bandersnatch (auto)
-- Ed-on-BLS12-377 (auto)
-- Tweedledee (auto)
-- Tweedledum (auto)
-- secp112r1 (auto)
-
 ## Heisenbug
 - BLS24-315 (auto)
 - BLS24-317 (auto)
@@ -139,6 +126,15 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - brainpoolP192t1 (auto)
 - brainpoolP224t1 (auto)
 - brainpoolP320t1 (auto)
+- NIST P-224 (auto)
+- prime192v2 (auto)
+- prime239v1 (auto)
+- ANSSI FRP256v1 | FRP256 (auto)
+- Bandersnatch (auto)
+- Ed-on-BLS12-377 (auto)
+- Tweedledee (auto)
+- Tweedledum (auto)
+- secp112r1 (auto)
 
 ## Bit Flip
 - FourQ

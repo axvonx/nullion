@@ -22,17 +22,10 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - strong snapshot isolation (auto)
 - strict timestamp ordering (auto)
 - TLRW (auto)
+- No-wait (auto)
 
 ## Memory leak
 - Janus (auto)
-
-## Race condition
-- Index locking | Index lock (auto)
-- Altruistic locking (auto)
-- HyPer MVCC (auto)
-- No-wait (auto)
-- Precision locking (auto)
-- Serialization graph testing | SGT (auto)
 
 ## Heisenbug
 - TicToc (auto)
@@ -117,6 +110,11 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - Speculative concurrency control | SCC (auto)
 - Very Lightweight Locking | VLL (auto)
 - Escrow locking (auto)
+- Index locking | Index lock (auto)
+- Altruistic locking (auto)
+- HyPer MVCC (auto)
+- Precision locking (auto)
+- Serialization graph testing | SGT (auto)
 
 ## Bit Flip
 - Lehman-Yao B-link protocol

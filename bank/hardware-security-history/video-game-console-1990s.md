@@ -36,10 +36,6 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Amiga CD32 | CD32 | Commodore CD32 | Commodore Amiga CD32 (auto)
 - TurboDuo | PC Engine Duo | NEC TurboDuo (auto)
 - TurboExpress | NEC TurboExpress | TurboExpress Handheld Entertainment System (auto)
-- R-Zone (auto)
-- Tandy Video Information System | Video Information System | Tandy VIS | VIS (auto)
-- Barcode Battler (auto)
-- PC Engine GT | PC Engine GT TurboExpress PC Engine LT (auto)
 - Dendy (auto)
 - Pegasus (auto)
 
@@ -61,6 +57,10 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Game Master | Hartung Game Master (auto)
 - Koei PasoGo (auto)
 - CPS Changer (auto)
+- R-Zone (auto)
+- Tandy Video Information System | Video Information System | Tandy VIS | VIS (auto)
+- Barcode Battler (auto)
+- PC Engine GT | PC Engine GT TurboExpress PC Engine LT (auto)
 
 ## Bit Flip
 - Casio Loopy | Loopy

@@ -20,26 +20,9 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 
 ## Memory leak
 - Hashgraph | Hashgraph consensus | Swirlds Hashgraph (auto)
-- Ben-Or Randomized Consensus | Ben-Or et al (auto)
+- SPECTRE (auto)
 
 ## Race condition
-- MinBFT (auto)
-- RBFT | Redundant Byzantine Fault Tolerance (auto)
-- BFT-SMaRt | Bessani et al (auto)
-- King-Saia | King and Saia (auto)
-- ByzCoin | Kogias et al (auto)
-- GHOST | Sompolinsky and Zohar | Greedy Heaviest Observed Subtree (auto)
-- Canetti-Rabin (auto)
-- Casper CBC | CBC Casper | Correct-by-Construction Casper (auto)
-- Exponential Information Gathering | EIG (auto)
-- GHOSTDAG (auto)
-- Lachesis (auto)
-- PHANTOM (auto)
-- QBFT | Quorum Byzantine Fault Tolerance (auto)
-- Rabin's randomized consensus | Rabin's randomized Byzantine agreement | Rabin's algorithm (auto)
-- SPECTRE (auto)
-- TowerBFT (auto)
-- WPaxos | Wide-area Paxos (auto)
 - Totem (auto)
 
 ## Heisenbug
@@ -159,6 +142,23 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - GRANDPA | GHOST-based Recursive Ancestor Deriving Prefix Agreement (auto)
 - S-Paxos (auto)
 - Shoal (auto)
+- Ben-Or Randomized Consensus | Ben-Or et al (auto)
+- MinBFT (auto)
+- RBFT | Redundant Byzantine Fault Tolerance (auto)
+- BFT-SMaRt | Bessani et al (auto)
+- King-Saia | King and Saia (auto)
+- ByzCoin | Kogias et al (auto)
+- GHOST | Sompolinsky and Zohar | Greedy Heaviest Observed Subtree (auto)
+- Canetti-Rabin (auto)
+- Casper CBC | CBC Casper | Correct-by-Construction Casper (auto)
+- Exponential Information Gathering | EIG (auto)
+- GHOSTDAG (auto)
+- Lachesis (auto)
+- PHANTOM (auto)
+- QBFT | Quorum Byzantine Fault Tolerance (auto)
+- Rabin's randomized consensus | Rabin's randomized Byzantine agreement | Rabin's algorithm (auto)
+- TowerBFT (auto)
+- WPaxos | Wide-area Paxos (auto)
 
 ## Bit Flip
 - Synod | Synod protocol | Lamport Synod

@@ -19,24 +19,14 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 
 ## Memory leak
 - Levenberg-Marquardt | LM | damped least-squares | LMA | DLS | Levenberg-Marquardt nonlinear least squares fitting algorithm | Marquardt-Levenberg algorithm (auto)
-- DP-SGD | optax.contrib.dpsgd | Differentially private SGD (auto)
-- Subgradient method | subgradient descent (auto)
-- AMSBound (auto)
 - MARS (auto)
+- Nero (auto)
 
 ## Race condition
 - BFGS | Broyden-Fletcher-Goldfarb-Shanno (auto)
 - Gauss-Newton | Gauss-Newton algorithm | Newton-Gauss (auto)
 - Ranger (auto)
 - conjugate gradient | CG | Method of conjugate gradients | Method of conjugate gradient (auto)
-- Proximal Adagrad | ProximalAdagradOptimizer (auto)
-- Optimistic Gradient Descent | Optimistic Gradient Descent in a Bilinear Min-Max Problem (auto)
-- AdamP (auto)
-- Full-matrix Adagrad (auto)
-- LARC | Layer-wise Adaptive Rate Clipping (auto)
-- SAG | Stochastic Average Gradient (auto)
-- SAGA | Stochastic Average Gradient Accelerated (auto)
-- SVRG | Stochastic Variance Reduced Gradient (auto)
 - AMOS (auto)
 - SPlus (auto)
 
@@ -108,7 +98,6 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Kron (auto)
 - EKFAC | Eigenvalue-corrected K-FAC (auto)
 - GGT (auto)
-- Nero (auto)
 - Padam | Partially Adaptive Momentum Estimation (auto)
 - iRprop+ (auto)
 - 1-bit LAMB | One-bit LAMB (auto)
@@ -194,6 +183,17 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Dash (auto)
 - PNM (auto)
 - SGDP (auto)
+- DP-SGD | optax.contrib.dpsgd | Differentially private SGD (auto)
+- Subgradient method | subgradient descent (auto)
+- AMSBound (auto)
+- Proximal Adagrad | ProximalAdagradOptimizer (auto)
+- Optimistic Gradient Descent | Optimistic Gradient Descent in a Bilinear Min-Max Problem (auto)
+- AdamP (auto)
+- Full-matrix Adagrad (auto)
+- LARC | Layer-wise Adaptive Rate Clipping (auto)
+- SAG | Stochastic Average Gradient (auto)
+- SAGA | Stochastic Average Gradient Accelerated (auto)
+- SVRG | Stochastic Variance Reduced Gradient (auto)
 
 ## Bit Flip
 - Shampoo

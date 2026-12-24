@@ -20,13 +20,7 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 - LIFO | Last In First Out (auto)
 - Round-robin (auto)
 - Aging (auto)
-
-## Memory leak
 - Working Set (auto)
-
-## Race condition
-- LFU with dynamic aging (auto)
-- WSClock | Working Set Clock (auto)
 
 ## Heisenbug
 - GreedyDual (auto)
@@ -130,6 +124,8 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 - S4LRU (auto)
 - SARC | Sequential prefetching in Adaptive Replacement Cache (auto)
 - SEQ (auto)
+- LFU with dynamic aging (auto)
+- WSClock | Working Set Clock (auto)
 
 ## Bit Flip
 - 2Q | Two-Queue | 2-queue

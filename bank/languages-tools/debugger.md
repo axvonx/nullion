@@ -27,6 +27,9 @@ id: debugger · domain: languages-tools · status: approved
 - Firefox Developer Tools | Firefox DevTools (auto)
 - Cheat Engine (auto)
 - dnSpy (auto)
+- Debugging Tools for Windows | Windows Debugging Tools (auto)
+- Dr. Watson | drwtsn32 | Doctor Watson | Dr.watson postmortem debugger | Drwtsn32.exe | Dwwin.exe | Drwatson.exe | Dwwin (auto)
+- ndb (auto)
 
 ## Memory leak
 - cgdb (auto)
@@ -43,16 +46,16 @@ id: debugger · domain: languages-tools · status: approved
 - KGDB | kernel gdb (auto)
 - gdbgui (auto)
 - Lauterbach TRACE32 | TRACE32 (auto)
-- DDT | Dynamic Debugging Technique | DEC Debugging Tape (auto)
-- Debugging Tools for Windows | Windows Debugging Tools (auto)
-- Dr. Watson | drwtsn32 | Doctor Watson | Dr.watson postmortem debugger | Drwtsn32.exe | Dwwin.exe | Drwatson.exe | Dwwin (auto)
 - Java Platform Debugger Architecture | JPDA (auto)
-- debugpy (auto)
 - PyKD (auto)
 - RAD Debugger | raddbg (auto)
 - Voltron (auto)
 - MDbg (auto)
 - SOSEX (auto)
+- radare2 | Radare (auto)
+- Simics | Wind River Simics (auto)
+- Node Inspector (auto)
+- Zend Debugger (auto)
 
 ## Race condition
 - KDbg (auto)
@@ -64,20 +67,13 @@ id: debugger · domain: languages-tools · status: approved
 - gdlv (auto)
 - BugStalker (auto)
 - CodeXL | AMD CodeXL (auto)
-- radare2 | Radare (auto)
 - Mono Debugger | Mono (auto)
 - Time Travel Debugging (TTD) | time travel debugger (auto)
-- Simics | Wind River Simics (auto)
-- Black Magic Probe | BMP (auto)
-- CDB | Microsoft Console Debugger (auto)
-- Intel Distribution for GDB | Intel GDB (auto)
-- NTSD | NT Symbolic Debugger (auto)
-- Node Inspector (auto)
-- Zend Debugger (auto)
 - rdebug (auto)
 - PyDbg (auto)
 - netcoredbg (auto)
 - phpdbg (auto)
+- debugpy (auto)
 
 ## Heisenbug
 - ugdb (auto)
@@ -138,7 +134,6 @@ id: debugger · domain: languages-tools · status: approved
 - Syser (auto)
 - TMON (auto)
 - kmdb | Kernel Modular Debugger (auto)
-- ndb (auto)
 - SID (auto)
 - Affinic Debugger (auto)
 - CA InterTest | InterTest (auto)
@@ -174,6 +169,11 @@ id: debugger · domain: languages-tools · status: approved
 - pdb++ | pdbpp (auto)
 - probe-rs (auto)
 - pry-byebug (auto)
+- DDT | Dynamic Debugging Technique | DEC Debugging Tape (auto)
+- Black Magic Probe | BMP (auto)
+- CDB | Microsoft Console Debugger (auto)
+- Intel Distribution for GDB | Intel GDB (auto)
+- NTSD | NT Symbolic Debugger (auto)
 
 ## Bit Flip
 - acid

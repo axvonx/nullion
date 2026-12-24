@@ -116,10 +116,9 @@ id: linux-system-call · domain: os-systems · status: approved
 - vfork (auto)
 - getrusage (auto)
 - msgrcv (auto)
-- wait3 (auto)
-- fchmodat2 (auto)
 - memory_ordering (auto)
 - xtensa (auto)
+- ulimit (auto)
 
 ## Race condition
 - socketpair (auto)
@@ -136,13 +135,7 @@ id: linux-system-call · domain: os-systems · status: approved
 - signalfd (auto)
 - swapon (auto)
 - rseq | restartable sequences (auto)
-- old_getrlimit (auto)
-- futex_wait (auto)
-- futex_wake (auto)
-- lsm_get_self_attr (auto)
-- lsm_list_modules (auto)
-- lsm_set_self_attr (auto)
-- mseal (auto)
+- uprobe (auto)
 
 ## Heisenbug
 - afs_syscall (auto)
@@ -557,10 +550,8 @@ id: linux-system-call · domain: os-systems · status: approved
 - set_mempolicy_home_node (auto)
 - setxattrat (auto)
 - fchroot (auto)
-- uprobe (auto)
 - ftime (auto)
 - lock (auto)
-- ulimit (auto)
 - kern_features (auto)
 - old_adjtimex (auto)
 - osf_getdirentries (auto)
@@ -680,6 +671,15 @@ id: linux-system-call · domain: os-systems · status: approved
 - osf_syscall (auto)
 - osf_utimes (auto)
 - osf_wait4 (auto)
+- wait3 (auto)
+- fchmodat2 (auto)
+- old_getrlimit (auto)
+- futex_wait (auto)
+- futex_wake (auto)
+- lsm_get_self_attr (auto)
+- lsm_list_modules (auto)
+- lsm_set_self_attr (auto)
+- mseal (auto)
 
 ## Bit Flip
 - tuxcall

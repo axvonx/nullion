@@ -32,17 +32,10 @@ id: unix-shell · domain: os-systems · status: approved
 - murex (auto)
 - brush (auto)
 - Closh (auto)
-- Nash (auto)
-- dgsh | Directed graph shell (auto)
-- toysh (auto)
-- NGS | Next Generation Shell (auto)
-- Crush | liljencrantz/crush (auto)
 - execline (auto)
-- Mash | Another Mash Shell (auto)
-- Inferno shell | Inferno sh (auto)
-- rash (auto)
 - Qshell (auto)
 - Cicada (auto)
+- Oh | https://github.com/michaelmacinnis/oh (auto)
 
 ## Heisenbug
 - ksh93 | ast-ksh | Korn shell 93 | ksh93u+m (auto)
@@ -78,7 +71,6 @@ id: unix-shell · domain: os-systems · status: approved
 - Gash (auto)
 - Shill | http://shill.seas.harvard.edu/ (auto)
 - Plash | http://www.cs.jhu.edu/~seaborn/plash/html/ (auto)
-- Oh | https://github.com/michaelmacinnis/oh (auto)
 - klish (auto)
 - ibsh (auto)
 - NYoSh (auto)
@@ -99,6 +91,14 @@ id: unix-shell · domain: os-systems · status: approved
 - wksh (auto)
 - ksh2020 (auto)
 - lash (auto)
+- Nash (auto)
+- dgsh | Directed graph shell (auto)
+- toysh (auto)
+- NGS | Next Generation Shell (auto)
+- Crush | liljencrantz/crush (auto)
+- Mash | Another Mash Shell (auto)
+- Inferno shell | Inferno sh (auto)
+- rash (auto)
 
 ## Bit Flip
 - Thompson shell | v6shell | https://github.com/JNeitzel/v6shell

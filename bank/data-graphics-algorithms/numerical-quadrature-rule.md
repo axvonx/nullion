@@ -4,8 +4,6 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 
 ## Off-by-one
 - trapezoidal rule | trapezoid rule | trapezium rule | trapezoidal | trapezoid | Composite trapezoidal rule | Composite trapezoid method | Composite trapezium rule | Composite Trapezoid Rule (auto)
-- Rectangle rule | left Riemann sum | right Riemann sum (auto)
-- Riemann sum (auto)
 
 ## Works on my machine
 - tanh–sinh quadrature | tanh-sinh quadrature | Double-exponential quadrature | Double Exponential Integration
@@ -17,21 +15,12 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Romberg integration | Romberg method | Romberg quadrature | Romberg (auto)
 - midpoint rule | midpoint rectangle rule | midpoint quadrature (auto)
 - Gaussian quadrature | Gauss quadrature | Gaussian integration | Gaussian numerical integration (auto)
-
-## Memory leak
+- Rectangle rule | left Riemann sum | right Riemann sum (auto)
+- Riemann sum (auto)
 - Adaptive Simpson's method | Adaptive Simpson quadrature (auto)
-- Romberg's method (auto)
-- Corrected trapezoidal rule (auto)
 
 ## Race condition
 - Sobol' sequence | LPτ sequence | Sobol (auto)
-- Chebyshev quadrature (auto)
-- Gregory's formula (auto)
-- Lebedev quadrature | Lebedev (auto)
-- Patterson quadrature (auto)
-- Bayesian quadrature (auto)
-- Sparse grids (auto)
-- Levin method (auto)
 
 ## Heisenbug
 - sinh–sinh quadrature | sinh-sinh quadrature (auto)
@@ -115,6 +104,15 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Telles quadrature (auto)
 - adaptive Gauss–Hermite quadrature (auto)
 - kernel quadrature (auto)
+- Romberg's method (auto)
+- Corrected trapezoidal rule (auto)
+- Chebyshev quadrature (auto)
+- Gregory's formula (auto)
+- Lebedev quadrature | Lebedev (auto)
+- Patterson quadrature (auto)
+- Bayesian quadrature (auto)
+- Sparse grids (auto)
+- Levin method (auto)
 
 ## Bit Flip
 - Bode's rule

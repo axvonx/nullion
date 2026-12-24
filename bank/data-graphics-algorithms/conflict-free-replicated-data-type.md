@@ -20,20 +20,12 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - Add-wins map (auto)
 - LWW-Map | Last-Writer-Wins Map (auto)
 - Flag (auto)
+- Op-based counter | CRDT.Cm.Counter (auto)
+- Enable-wins flag | EW-Flag (auto)
+- U-Set (auto)
 
 ## Memory leak
-- Op-based counter | CRDT.Cm.Counter (auto)
-- OR-Map | Observed-Remove Map (auto)
-- Resettable counter (auto)
 - IVar (auto)
-
-## Race condition
-- Max-register | CRDT.Cv.Max (auto)
-- Add-only monotonic DAG (auto)
-- Disable-wins flag | DW-Flag (auto)
-- Enable-wins flag | EW-Flag (auto)
-- Optimized OR-Set (auto)
-- U-Set (auto)
 
 ## Heisenbug
 - Riak DT map | Riak data type map (auto)
@@ -85,6 +77,12 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - Merkle-CRDT (auto)
 - Recursive resets map (auto)
 - Remove-wins map (auto)
+- OR-Map | Observed-Remove Map (auto)
+- Resettable counter (auto)
+- Max-register | CRDT.Cv.Max (auto)
+- Add-only monotonic DAG (auto)
+- Disable-wins flag | DW-Flag (auto)
+- Optimized OR-Set (auto)
 
 ## Bit Flip
 - Kleppmann's replicated tree

@@ -43,21 +43,9 @@ id: linux-device-node · domain: os-systems · status: approved
 
 ## Memory leak
 - /dev/uinput | uinput | /dev/input/uinput (auto)
-- /dev/dri/renderD128 (auto)
-- /dev/snd/seq (auto)
-- /dev/vsock (auto)
-
-## Race condition
-- /dev/i2o/ctl | /dev/i2o* (auto)
-- /dev/cpu_dma_latency (auto)
-- /dev/kfd | Kernel Fusion Driver (auto)
-- /dev/sev (auto)
-- /dev/sgx_enclave (auto)
-- /dev/snd/timer (auto)
-- /dev/ublk-control (auto)
-- /dev/udmabuf (auto)
-- /dev/vga_arbiter (auto)
-- /dev/vhci | virtual host controller interface (auto)
+- /dev/fb0 | /dev/fb1 | fb0 | framebuffer | fbdev (auto)
+- /dev/rtc0 | rtc0 | /dev/rtc | Real Time Clock | RTC (auto)
+- /dev/ppp | point-to-point protocol (auto)
 
 ## Heisenbug
 - /dev/crash (auto)
@@ -83,10 +71,8 @@ id: linux-device-node · domain: os-systems · status: approved
 - /dev/bus/vme/ctl (auto)
 - /dev/ussp_ctl (auto)
 - /dev/userfaultfd (auto)
-- /dev/fb0 | /dev/fb1 | fb0 | framebuffer | fbdev (auto)
 - /dev/fd0 | /dev/fd1 | fd0 (auto)
 - /dev/ttyACM0 | /dev/ttyACM1 | ttyACM0 (auto)
-- /dev/rtc0 | rtc0 | /dev/rtc | Real Time Clock | RTC (auto)
 - /dev/lp0 | /dev/lp1 (auto)
 - /dev/net/tun | net/tun (auto)
 - /dev/mapper/control (auto)
@@ -136,7 +122,6 @@ id: linux-device-node · domain: os-systems · status: approved
   note: Kernel virtual memory as a file, finally removed from Linux in 5.13.
 - /dev/kmsg (auto)
   note: The kernel log buffer: reads follow printk records, writes inject new ones.
-- /dev/ppp | point-to-point protocol (auto)
 - /dev/btrfs-control (auto)
 - /dev/infiniband/uverbs0 | /dev/infiniband/uverbs1 (auto)
 - /dev/tpm | trusted platform module (auto)
@@ -219,6 +204,19 @@ id: linux-device-node · domain: os-systems · status: approved
 - /dev/xen/gntdev (auto)
 - /dev/xen/privcmd (auto)
 - /dev/xen/xenbus (auto)
+- /dev/dri/renderD128 (auto)
+- /dev/snd/seq (auto)
+- /dev/vsock (auto)
+- /dev/i2o/ctl | /dev/i2o* (auto)
+- /dev/cpu_dma_latency (auto)
+- /dev/kfd | Kernel Fusion Driver (auto)
+- /dev/sev (auto)
+- /dev/sgx_enclave (auto)
+- /dev/snd/timer (auto)
+- /dev/ublk-control (auto)
+- /dev/udmabuf (auto)
+- /dev/vga_arbiter (auto)
+- /dev/vhci | virtual host controller interface (auto)
 
 ## Bit Flip
 - /dev/scanners/cuecat

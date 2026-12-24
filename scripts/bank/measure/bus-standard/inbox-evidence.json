@@ -637,14 +637,6 @@
    "when": "2026-12-07"
   }
  ],
- "Channel I/O": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Channel_I/O",
-   "text": "High-performance input/output architecture",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Channel Link": [
   {
    "source": "https://en.wikipedia.org/wiki/Channel_Link",
@@ -857,6 +849,12 @@
    "text": "DSSI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_Storage_Systems_Interconnect",
+   "text": "Computer bus used on VAX computers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "DVI": [
@@ -893,14 +891,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Digital_current_loop_interface",
    "text": "Serial communications scheme",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Digital Storage Systems Interconnect": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Digital_Storage_Systems_Interconnect",
-   "text": "Computer bus used on VAX computers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -1029,6 +1019,30 @@
    "under": "named by claude-opus-5-5-r1; also called Euro Card Bus, Kontron ECB",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
+   "text": "Europe Card Bus",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+   "text": "Europe Card Bus",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Computer_bus",
+   "text": "Europe Card Bus",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+   "text": "Europe Card Bus 8-Bit/10 MHz",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
   }
  ],
  "EIA-530": [
@@ -1101,32 +1115,6 @@
    "text": "Ethernet-based fieldbus system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Europe Card Bus": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
-   "text": "Europe Card Bus",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "Europe Card Bus",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Template:Computer_bus",
-   "text": "Europe Card Bus",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "Europe Card Bus 8-Bit/10 MHz",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
   }
  ],
  "ExpEther": [
@@ -1421,6 +1409,24 @@
    "text": "GSC bus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
+   "text": "HP GSC bus",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+   "text": "HP GSC bus",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Computer_bus",
+   "text": "HP GSC bus",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "GSC/HSC": [
@@ -1483,20 +1489,32 @@
    "when": "2026-12-07"
   }
  ],
- "Gunning Transceiver Logic": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
-   "text": "Gunning transceiver logic",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "H.100": [
   {
    "source": "https://en.wikipedia.org/wiki/H.100_%28computer_telephony%29",
    "text": "Legacy telephony equipment standard published by the ECTF",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "HD Audio": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+   "text": "Intel High Definition Audio",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
+   "text": "Intel HD Audio",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Computer_bus",
+   "text": "Intel HD Audio",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "HDMI": [
@@ -1531,14 +1549,6 @@
    "when": "2026-12-07"
   }
  ],
- "HIL bus": [
-  {
-   "source": "https://en.wikipedia.org/wiki/HIL_bus",
-   "text": "Computer bus",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "HIPPI": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -1555,26 +1565,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "HIPPI",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "HP GSC bus": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
-   "text": "HP GSC bus",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "HP GSC bus",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Template:Computer_bus",
-   "text": "HP GSC bus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1633,6 +1623,12 @@
    "text": "HIL",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/HIL_bus",
+   "text": "Computer bus",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "HP-HIO bus": [
@@ -1669,14 +1665,6 @@
    "text": "Early experimental perpheral interconnect",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "HiSLIP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
-   "text": "High Speed LAN Instrument Protocol",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "HyperTransport": [
@@ -1787,6 +1775,12 @@
    "text": "IPI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Computer_storage_buses",
+   "text": "Intelligent Peripheral Interface",
+   "via": "authority-finds.py (bus-standard.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "ISA": [
@@ -1841,50 +1835,10 @@
    "when": "2026-12-07"
   }
  ],
- "Intel High Definition Audio": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "Intel High Definition Audio",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
-   "text": "Intel HD Audio",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Template:Computer_bus",
-   "text": "Intel HD Audio",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Intel Hub Architecture": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
    "text": "Intel Hub Architecture",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Intel QuickPath Interconnect": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
-   "text": "Intel QuickPath Interconnect",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "Intel QuickPath Interconnect",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Bus_(computing)",
-   "text": "Intel QuickPath Interconnect",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1909,62 +1863,10 @@
    "when": "2026-12-06"
   }
  ],
- "Intelligent Peripheral Interface": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_storage_buses",
-   "text": "Intelligent Peripheral Interface",
-   "via": "authority-finds.py (bus-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Inter-Chip USB": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
    "text": "Inter-Chip USB",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "IrDA": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "IrDA",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "IrDA -Giga-IR",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "IrDA -SIR",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "IrDA -UFIR",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "IrDA -VFIR",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "IrDA -Control",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "IrDA -FIR",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -2017,6 +1919,14 @@
    "when": "2026-12-07"
   }
  ],
+ "LPC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bus_(computing)",
+   "text": "Low Pin Count or LPC",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  "LVDS Display Interface": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
@@ -2047,14 +1957,6 @@
    "text": "Look-Aside Interface",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Low Pin Count (LPC)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Bus_(computing)",
-   "text": "Low Pin Count or LPC",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "M-Bus (Meter-Bus)": [
@@ -2169,7 +2071,7 @@
    "when": "2026-12-06"
   }
  ],
- "MOST Bus": [
+ "MOST": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
    "text": "MOST Bus",
@@ -2201,7 +2103,7 @@
    "when": "2026-12-07"
   }
  ],
- "Micro Channel Architecture (MCA)": [
+ "Micro Channel": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "MCA 32-bit/10 MHz",
@@ -2355,7 +2257,7 @@
    "when": "2026-12-06"
   }
  ],
- "NVM Express": [
+ "NVMe": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_storage_buses",
    "text": "NVM Express",
@@ -2733,6 +2635,24 @@
    "text": "Parallel SCSI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
+   "text": "SCSI Parallel",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+   "text": "SCSI Parallel",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Computer_bus",
+   "text": "SCSI Parallel",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "Parallel port": [
@@ -2781,6 +2701,26 @@
    "under": "named by claude-opus-5-6-r1; also called PLB",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "QuickPath Interconnect": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
+   "text": "Intel QuickPath Interconnect",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+   "text": "Intel QuickPath Interconnect",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Bus_(computing)",
+   "text": "Intel QuickPath Interconnect",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "RDRAM": [
@@ -3093,26 +3033,6 @@
    "when": "2026-12-22"
   }
  ],
- "SCSI Parallel Interface": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
-   "text": "SCSI Parallel",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "SCSI Parallel",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Template:Computer_bus",
-   "text": "SCSI Parallel",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "SD (Secure Digital)": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
@@ -3181,14 +3101,6 @@
    "when": "2026-12-06"
   }
  ],
- "SPI-3": [
-  {
-   "source": "https://en.wikipedia.org/wiki/SPI-3",
-   "text": "Chip-to-chip, channelized, packet interface",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "SS-50 Bus": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -3227,6 +3139,18 @@
    "text": "SSA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Computer_storage_buses",
+   "text": "Serial Storage Architecture",
+   "via": "authority-finds.py (bus-standard.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+   "text": "Serial Storage Architecture SSA",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "ST-506": [
@@ -3253,9 +3177,7 @@
    "text": "ST-412",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "ST-506/ST-412": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_storage_buses",
    "text": "ST-506/ST-412",
@@ -3351,22 +3273,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
    "text": "Serial FPDP",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Serial Storage Architecture": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_storage_buses",
-   "text": "Serial Storage Architecture",
-   "via": "authority-finds.py (bus-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Serial Storage Architecture (SSA)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "Serial Storage Architecture SSA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -3653,6 +3559,12 @@
    "text": "UPA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
+   "text": "Ultra Port Architecture",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "USB": [
@@ -3697,14 +3609,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "USB4",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "UltraSPARC Port Architecture": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
-   "text": "Ultra Port Architecture",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -3827,9 +3731,7 @@
    "text": "VXI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "VXIbus": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
    "text": "VME eXtensions for Instrumentation",

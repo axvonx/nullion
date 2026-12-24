@@ -18,11 +18,10 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_NETBIOS | NetBIOS | Network Basic Input/Output System (auto)
 - AF_VSOCK | vm_sockets | PF_VSOCK | vsock (auto)
 - AF_ALG | PF_ALG (auto)
-- AF_BRIDGE | PF_BRIDGE (auto)
+- AF_MPLS | MPLS (auto)
 
 ## Race condition
 - AF_XDP | xdp | PF_XDP (auto)
-- AF_DATAKIT | PF_DATAKIT (auto)
 
 ## Heisenbug
 - AF_RXRPC | rxrpc | PF_RXRPC (auto)
@@ -76,7 +75,6 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_ATM | PF_ATM (auto)
 - AF_NETGRAPH | PF_NETGRAPH | Netgraph (auto)
 - AF_QIPCRTR | qrtr | PF_QIPCRTR (auto)
-- AF_MPLS | MPLS (auto)
 - AF_SECURITY | PF_SECURITY (auto)
 - AF_COIP | PF_COIP (auto)
 - AF_SIP | PF_SIP (auto)
@@ -112,6 +110,8 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_PPP (auto)
 - AF_RIF (auto)
 - AF_TELEPHONY (auto)
+- AF_BRIDGE | PF_BRIDGE (auto)
+- AF_DATAKIT | PF_DATAKIT (auto)
 
 ## Bit Flip
 - AF_CHAOS | PF_CHAOS | CHAOSnet

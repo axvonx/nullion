@@ -20,17 +20,13 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Principia Mathematica | Mathematica Principia (auto)
 - Homotopy type theory | HoTT (auto)
 - ACL2 | A Computational Logic for Applicative Common Lisp (auto)
-- Prototype Verification System (PVS) | Prototype Verification System | PVS | PVS Specification and Verification System (auto)
+- LEGO (auto)
 
 ## Race condition
 - Calculus of Constructions | CoC (auto)
 - zk-SNARK | zero-knowledge succinct non-interactive argument of knowledge (auto)
 - Linear logic (auto)
 - Separation logic | Reynolds separation logic | Concurrent separation logic (auto)
-- Paramodulation (auto)
-- LEGO (auto)
-- Logic of Computable Functions (LCF) | Logic of Computable Functions (auto)
-- Twelf (auto)
 
 ## Heisenbug
 - System U | Girard's paradox (auto)
@@ -103,6 +99,10 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - ST type theory (auto)
 - IR-calc (auto)
 - IRM-calc (auto)
+- Prototype Verification System (PVS) | Prototype Verification System | PVS | PVS Specification and Verification System (auto)
+- Paramodulation (auto)
+- Logic of Computable Functions (LCF) | Logic of Computable Functions (auto)
+- Twelf (auto)
 
 ## Bit Flip
 - Logic for Computable Functions | LCF

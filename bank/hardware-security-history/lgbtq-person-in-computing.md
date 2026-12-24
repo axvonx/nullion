@@ -9,25 +9,14 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - Audrey Tang | Tang Feng (auto)
 - Tim Cook | Timothy Cook | Timothy Donald Cook | Tim Cook CEO (auto)
 - Lynn Conway | Conway | Lynn Conway trans (auto)
+- Zoe Quinn (auto)
 
 ## Memory leak
 - Peter Thiel | Thiel | Peter Andreas Thiel (auto)
 - Sam Altman (auto)
-- Emily Gorcenski | Gorcenski (auto)
-- Christopher Wylie | Chris Wylie (auto)
 
 ## Race condition
 - Sophie Wilson | Roger Wilson | Wilson (auto)
-- Zoe Quinn (auto)
-- Kate Starbird | Catherine Evelyn Starbird (auto)
-- Pamela Zave | Zave (auto)
-- Sarah Jamie Lewis (auto)
-- Edith Windsor (auto)
-- Peter Scott-Morgan (auto)
-- Anna Anthropy | Auntie Pixelante (auto)
-- David Bohnett (auto)
-- Martine Rothblatt (auto)
-- Naomi Ceder (auto)
 - Justine Tunney (auto)
 
 ## Heisenbug
@@ -83,6 +72,17 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - Mattie Brice (auto)
 - Nicky Case (auto)
 - Veda Hlubinka Cook (auto)
+- Emily Gorcenski | Gorcenski (auto)
+- Christopher Wylie | Chris Wylie (auto)
+- Kate Starbird | Catherine Evelyn Starbird (auto)
+- Pamela Zave | Zave (auto)
+- Sarah Jamie Lewis (auto)
+- Edith Windsor (auto)
+- Peter Scott-Morgan (auto)
+- Anna Anthropy | Auntie Pixelante (auto)
+- David Bohnett (auto)
+- Martine Rothblatt (auto)
+- Naomi Ceder (auto)
 
 ## Bit Flip
 - Rebecca Heineman

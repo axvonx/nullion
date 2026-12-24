@@ -37,19 +37,19 @@
    "when": "2026-12-07"
   }
  ],
- "DECSTP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
-   "text": "Decrement x87 FPU Register Stack Pointer",
-   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "FCMOV": [
   {
    "source": "https://en.wikipedia.org/wiki/FCMOV",
    "text": "Instruction for x86 processors",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FDECSTP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "Decrement x87 FPU Register Stack Pointer",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],

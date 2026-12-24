@@ -12,21 +12,6 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Héctor García-Molina | Hector Garcia-Molina | Garcia-Molina (auto)
 
 ## Race condition
-- Rafael Reif (auto)
-- Cecilia Aragon (auto)
-- Juan Meza | Juan C. Meza (auto)
-- Richard A. Tapia | Richard Tapia (auto)
-- Teófilo F. Gonzalez | Teofilo Gonzalez (auto)
-- Arturo Rosenblueth (auto)
-- Fernando Flores (auto)
-- Gaston Gonnet (auto)
-- Guillermo Sapiro (auto)
-- Jorge Nocedal (auto)
-- Juan Garay (auto)
-- Marcelo Weinberger (auto)
-- Pablo Moscato (auto)
-- Sebastián Uchitel (auto)
-- Tomás Lozano-Pérez (auto)
 - José Valim (auto)
 
 ## Heisenbug
@@ -116,6 +101,21 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Virgílio Almeida (auto)
 - Waldemar Celes (auto)
 - Óscar Varsavsky (auto)
+- Rafael Reif (auto)
+- Cecilia Aragon (auto)
+- Juan Meza | Juan C. Meza (auto)
+- Richard A. Tapia | Richard Tapia (auto)
+- Teófilo F. Gonzalez | Teofilo Gonzalez (auto)
+- Arturo Rosenblueth (auto)
+- Fernando Flores (auto)
+- Gaston Gonnet (auto)
+- Guillermo Sapiro (auto)
+- Jorge Nocedal (auto)
+- Juan Garay (auto)
+- Marcelo Weinberger (auto)
+- Pablo Moscato (auto)
+- Sebastián Uchitel (auto)
+- Tomás Lozano-Pérez (auto)
 
 ## Bit Flip
 - Manuel Sadosky

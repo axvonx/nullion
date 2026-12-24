@@ -21,10 +21,6 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 ## Race condition
 - FISH (auto)
 - XChaCha20 (auto)
-- CipherSaber (auto)
-- A5/GMR-1 | GMR-1 (auto)
-- Geheimschreiber | T52 | Siemens T52 (auto)
-- Hagelin M-209 (auto)
 
 ## Heisenbug
 - SNOW 2.0 | SNOW2 (auto)
@@ -133,6 +129,10 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - Kreyvium (auto)
 - SOBER-t32 (auto)
 - ZipCrypto | PKZIP encryption | Traditional PKWARE encryption (auto)
+- CipherSaber (auto)
+- A5/GMR-1 | GMR-1 (auto)
+- Geheimschreiber | T52 | Siemens T52 (auto)
+- Hagelin M-209 (auto)
 
 ## Bit Flip
 - Content Scramble System | CSS cipher

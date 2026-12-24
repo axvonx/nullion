@@ -4,7 +4,6 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 
 ## Off-by-one
 - Cray-1 (auto)
-- Beowulf | Beowulf cluster | Beowulf class (auto)
 - Deep Blue | IBM Deep Blue (auto)
 
 ## Works on my machine
@@ -26,20 +25,8 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - Cray J90 | J90 (auto)
 - Cray T90 | T90 (auto)
 - Cray SV1 | SV1 (auto)
-- CM-1 | Connection Machine 1 (auto)
-
-## Memory leak
-- Connection Machine CM-5 | CM-5/1056, (auto)
-
-## Race condition
-- Atlas | Ferranti Atlas | Manchester Atlas (auto)
-- Connection Machine CM-200 | CM-200/64k, (auto)
-- ASCI Blue Mountain | Blue Mountain (auto)
-- ASCI Blue Pacific | Blue Pacific (auto)
-- IBM System/360 Model 195 | 360/195 | IBM 360/195 | S/360 Model 195 (auto)
+- Beowulf | Beowulf cluster | Beowulf class (auto)
 - Cray XMS (auto)
-- CDC Cyber | Control Data Cyber (auto)
-- IBM SP1 | Scalable POWERparallel 1 (auto)
 
 ## Heisenbug
 - Tera MTA | Cray MTA (auto)
@@ -158,6 +145,15 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - Shenwei I (auto)
 - Yinhe-I | Yinhe-1 (auto)
 - Yinhe-II | Yinhe-2 (auto)
+- CM-1 | Connection Machine 1 (auto)
+- Connection Machine CM-5 | CM-5/1056, (auto)
+- Atlas | Ferranti Atlas | Manchester Atlas (auto)
+- Connection Machine CM-200 | CM-200/64k, (auto)
+- ASCI Blue Mountain | Blue Mountain (auto)
+- ASCI Blue Pacific | Blue Pacific (auto)
+- IBM System/360 Model 195 | 360/195 | IBM 360/195 | S/360 Model 195 (auto)
+- CDC Cyber | Control Data Cyber (auto)
+- IBM SP1 | Scalable POWERparallel 1 (auto)
 
 ## Bit Flip
 - Heterogeneous Element Processor | HEP

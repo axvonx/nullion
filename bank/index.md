@@ -13,7 +13,7 @@
 | chart-type | Name a type of chart or plot | data-graphics-algorithms | draft | 209 | 207 | 3 |
 | clustering-algorithm | Name a clustering algorithm | data-graphics-algorithms | approved | 205 | 204 | 9 |
 | collision-detection-algorithm | Name a collision detection algorithm | data-graphics-algorithms | approved | 96 | 95 | 2 |
-| color-space | Name a color space | data-graphics-algorithms | approved | 229 | 228 | 27 |
+| color-space | Name a color space | data-graphics-algorithms | approved | 208 | 207 | 27 |
 | column-encoding-scheme | Name a column encoding scheme | data-graphics-algorithms | approved | 90 | 89 | 14 |
 | combinatorial-optimization-heuristic | Name a combinatorial optimization heuristic | data-graphics-algorithms | approved | 269 | 267 | 9 |
 | complexity-class | Name a complexity class | data-graphics-algorithms | approved | 478 | 476 | 27 |
@@ -71,7 +71,7 @@
 | texture-compression-format | Name a texture compression format | data-graphics-algorithms | approved | 59 | 58 | 8 |
 | time-series-database | Name a time-series database | data-graphics-algorithms | approved | 104 | 102 | 6 |
 | typeface | Name a font or typeface | data-graphics-algorithms | approved | 3660 | 3658 | 177 |
-| video-codec | Name a video codec | data-graphics-algorithms | approved | 358 | 357 | 22 |
+| video-codec | Name a video codec | data-graphics-algorithms | approved | 331 | 330 | 22 |
 | android-version | Name an Android version | everyday-computing | draft | 24 | 23 | 0 |
 | antivirus | Name an antivirus program | everyday-computing | draft | 83 | 82 | 4 |
 | app-store | Name an app store or game store | everyday-computing | draft | 79 | 77 | 5 |
@@ -188,7 +188,7 @@
 | block-cipher | Name a block cipher | hardware-security-history | approved | 160 | 159 | 2 |
 | bluetooth-profile | Name a Bluetooth profile | hardware-security-history | approved | 91 | 90 | 1 |
 | bootloader | Name a bootloader | hardware-security-history | approved | 142 | 141 | 6 |
-| bus-standard | Name a computer bus or peripheral interface standard | hardware-security-history | approved | 365 | 364 | 27 |
+| bus-standard | Name a computer bus or peripheral interface standard | hardware-security-history | approved | 343 | 342 | 27 |
 | calculator | Name a calculator | hardware-security-history | draft | 192 | 191 | 5 |
 | cartridge-chip | Name a cartridge enhancement chip or mapper | hardware-security-history | draft | 57 | 55 | 2 |
 | certificate-authority | Name a certificate authority | hardware-security-history | draft | 54 | 53 | 1 |
@@ -257,7 +257,7 @@
 | win32-api-function | Name a Windows API function | hardware-security-history | approved | 3423 | 3421 | 93 |
 | woman-in-computing | Name a woman in computing | hardware-security-history | approved | 309 | 308 | 3 |
 | x86-cpu-feature-flag | Name an x86 CPU feature flag | hardware-security-history | approved | 276 | 275 | 4 |
-| x86-instruction | Name an x86 instruction | hardware-security-history | approved | 1077 | 1075 | 0 |
+| x86-instruction | Name an x86 instruction | hardware-security-history | approved | 1071 | 1069 | 0 |
 | apache-project | Name an Apache Software Foundation project | languages-tools | draft | 295 | 294 | 2 |
 | apple-framework | Name an Apple framework | languages-tools | draft | 69 | 68 | 0 |
 | architectural-pattern | Name an architectural pattern | languages-tools | approved | 194 | 192 | 17 |
@@ -278,7 +278,7 @@
 | css-framework | Name a CSS framework | languages-tools | approved | 222 | 220 | 30 |
 | debugger | Name a debugger | languages-tools | approved | 161 | 159 | 6 |
 | dependency-injection-framework | Name a dependency injection framework | languages-tools | approved | 222 | 221 | 6 |
-| design-pattern | Name a design pattern | languages-tools | approved | 296 | 294 | 1 |
+| design-pattern | Name a design pattern | languages-tools | approved | 290 | 288 | 1 |
 | design-principle | Name a software design principle | languages-tools | approved | 141 | 139 | 4 |
 | documentation-generator | Name a documentation generator | languages-tools | approved | 158 | 157 | 4 |
 | domain-specific-language | Name a domain-specific language | languages-tools | approved | 706 | 705 | 14 |
@@ -295,7 +295,7 @@
 | javascript-builtin | Name a JavaScript built-in | languages-tools | draft | 321 | 320 | 0 |
 | javascript-engine | Name a JavaScript engine | languages-tools | approved | 84 | 83 | 13 |
 | language-designer | Name a programming language designer | languages-tools | approved | 329 | 328 | 25 |
-| language-feature | Name a programming language feature | languages-tools | approved | 680 | 679 | 178 |
+| language-feature | Name a programming language feature | languages-tools | approved | 661 | 660 | 178 |
 | logging-library | Name a logging library | languages-tools | approved | 157 | 156 | 7 |
 | markup-language | Name a markup language | languages-tools | approved | 346 | 345 | 10 |
 | nodejs-core-module | Name a Node.js core module | languages-tools | draft | 57 | 55 | 2 |
@@ -331,7 +331,7 @@
 | vim-command | Name a Vim command | languages-tools | draft | 687 | 686 | 4 |
 | vim-plugin | Name a Vim plugin | languages-tools | retired | 0 | 0 | 7 |
 | web-api | Name a Web API | languages-tools | draft | 183 | 182 | 2 |
-| web-framework | Name a web framework | languages-tools | approved | 296 | 295 | 5 |
+| web-framework | Name a web framework | languages-tools | approved | 285 | 284 | 5 |
 | web-server | Name a web server | languages-tools | approved | 163 | 162 | 5 |
 | android-permission | Name an Android permission | os-systems | draft | 0 | 0 | 0 |
 | aws-service | Name an AWS service | os-systems | draft | 237 | 236 | 8 |

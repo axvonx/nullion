@@ -1,0 +1,41 @@
+{
+ "since": "held for the owner on 2026-12-22; approved 2026-12-24",
+ "new": 6,
+ "flags": [
+  {
+   "name": "CAPABILITIES",
+   "v": "out",
+   "why": "Section heading or feature name, not an instruction mnemonic"
+  },
+  {
+   "name": "DECSTP",
+   "v": "same",
+   "why": "FDECSTP without its F prefix",
+   "of": "FDECSTP"
+  },
+  {
+   "name": "FCMOVcc",
+   "v": "same",
+   "why": "FCMOV written with its condition placeholder",
+   "of": "FCMOV"
+  },
+  {
+   "name": "UD",
+   "v": "out",
+   "why": "SDM heading grouping UD0, UD1, UD2; not a mnemonic itself"
+  },
+  {
+   "name": "VENDSCALEPH",
+   "v": "same",
+   "why": "Likely misspelling of VRNDSCALEPH; no VENDSCALE instruction known",
+   "of": "VRNDSCALEPH"
+  },
+  {
+   "name": "VENDSCALESH",
+   "v": "same",
+   "why": "Likely misspelling of VRNDSCALESH; no VENDSCALE instruction known",
+   "of": "VRNDSCALESH"
+  }
+ ],
+ "applied": true
+}

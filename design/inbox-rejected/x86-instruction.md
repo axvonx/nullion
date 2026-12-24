@@ -49,3 +49,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - LOADALLD (suggested: heisenbug) — Undocumented 386 LOADALL, not listed in Intel's SDM
 - MWAITX (suggested: heisenbug) — Real AMD instruction, but not listed in Intel's SDM
 - NOTRACK (suggested: leak) — CET prefix (3EH) on indirect branches; no SDM instruction entry, unlike LOCK/REP.
+
+## 2026-12-24, taken out of play by accepted-audit.py
+
+- CAPABILITIES | GETSEC[CAPABILITIES] — Section heading or feature name, not an instruction mnemonic
+- UD — SDM heading grouping UD0, UD1, UD2; not a mnemonic itself

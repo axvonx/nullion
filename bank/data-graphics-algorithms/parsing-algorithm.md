@@ -5,7 +5,6 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 ## Off-by-one
 - LL parser | LL(1) | LL parsing | LL(1) parser | LL(1) parsing | LL (auto)
 - recursive descent parser | recursive descent | recursive descent parsing | descent parsing (auto)
-- LR (auto)
 
 ## Works on my machine
 - Pratt parsing | Pratt parser | Pratt | TDOP | Top-down operator precedence
@@ -25,26 +24,16 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - shunting yard algorithm | shunting-yard (auto)
 - predictive parsing (auto)
 - Predictive parser (auto)
+- LR (auto)
+- SLL (auto)
+- LALR(k) (auto)
 
 ## Memory leak
-- Simple precedence parser | Precedence Simple | Wirth-Weber precedence parser (auto)
+- packrat parser | packrat parsing | Packrat | left-recursive packrat (auto)
 
 ## Race condition
 - Marpa | Marpa parser | Marpa algorithm (auto)
 - Earley parser | Earley | Earley parsing | Earley algorithm (auto)
-- Bounded-context parser (auto)
-- Canonical LR(1) parser | Canonical LR (auto)
-- GLL | GGLL (auto)
-- ALL(*) | basis of ANTLR 4 | Adaptive LL(*) (auto)
-- SLL (auto)
-- Burke–Fisher error repair (auto)
-- Scannerless parsing | lexerless parsing | Scannerless parser (auto)
-- Aycock–Horspool algorithm | Aycock–Horspool (auto)
-- Graham–Harrison–Ruzzo algorithm (auto)
-- LALR(k) (auto)
-- Samelson–Bauer algorithm | Bauer-Samelson algorithm (auto)
-- head-corner parsing (auto)
-- probabilistic CYK | probabilistic CKY (auto)
 - A* parsing (auto)
 
 ## Heisenbug
@@ -68,7 +57,6 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - precedence climbing (auto)
 - Kasami's algorithm (auto)
 - IELR(1) parsing | IELR | IELR(1) parser | Inadequacy elimination LR (auto)
-- packrat parser | packrat parsing | Packrat | left-recursive packrat (auto)
 - GLL parser | GLL parsing | Generalized LL parser (auto)
 - Left-corner chart parser | Chart Left corner (auto)
 - Augmented transition network | simulates augmented recursive transition networks | Augmented transition network parser (auto)
@@ -97,6 +85,18 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - SRNGLR | Scannerless right-nulled generalized LR (auto)
 - arc-eager parsing (auto)
 - arc-standard parsing (auto)
+- Simple precedence parser | Precedence Simple | Wirth-Weber precedence parser (auto)
+- Bounded-context parser (auto)
+- Canonical LR(1) parser | Canonical LR (auto)
+- GLL | GGLL (auto)
+- ALL(*) | basis of ANTLR 4 | Adaptive LL(*) (auto)
+- Burke–Fisher error repair (auto)
+- Scannerless parsing | lexerless parsing | Scannerless parser (auto)
+- Aycock–Horspool algorithm | Aycock–Horspool (auto)
+- Graham–Harrison–Ruzzo algorithm (auto)
+- Samelson–Bauer algorithm | Bauer-Samelson algorithm (auto)
+- head-corner parsing (auto)
+- probabilistic CYK | probabilistic CKY (auto)
 
 ## Bit Flip
 - parsing with derivatives | Derivative parsing | Brzozowski derivative parsing

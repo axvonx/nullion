@@ -19,6 +19,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Jint (auto)
 - Duktape (auto)
 - ExtendScript | Adobe ExtendScript (auto)
+- MicroQuickJS | MQuickJS (auto)
 
 ## Race condition
 - Espruino (auto)
@@ -29,11 +30,8 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Jurassic (auto)
 - Rhino | Rhino JavaScript engine | Mozilla Rhino (auto)
 - LibJS (auto)
-- Escargot | Samsung Escargot (auto)
 - Porffor (auto)
 - Js2Py | http://piter.io/projects/js2py (auto)
-- DynJS (auto)
-- Ejscript (auto)
 - IronJS (auto)
 
 ## Heisenbug
@@ -61,7 +59,6 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Narcissus (auto)
 - Chakra | Chakra JavaScript engine | Chakra JScript engine | Chakra (JScript engine) | jscript9.dll (auto)
 - Jsish (auto)
-- MicroQuickJS | MQuickJS (auto)
 - Besen (auto)
 - 42tiny-js | 42tiny-js branch (auto)
 - Reeva | https://github.com/ReevaJS/reeva (auto)
@@ -94,6 +91,9 @@ id: javascript-engine · domain: languages-tools · status: approved
 - JSRef (auto)
 - ArkCompiler JS Runtime (auto)
 - Managed JScript (auto)
+- Escargot | Samsung Escargot (auto)
+- DynJS (auto)
+- Ejscript (auto)
 
 ## Bit Flip
 - Nashorn | Nashorn JavaScript engine

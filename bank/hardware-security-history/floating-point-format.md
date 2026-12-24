@@ -14,19 +14,15 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - binary16 | Half-precision floating-point format | half | half precision | IEEE half | IEEE 754 half | fp16 | IEEE 754 binary16 | float16 | IEEE 754-2008 binary16 | IEEE 754-2008 half precision | Half-float | 16-bit floating-point format | 16-bit binary floating-point format (auto)
 - MXFP4 (auto)
 - NVFP4 | NVIDIA FP4 (auto)
+- FP4 | float4 (auto)
 
 ## Memory leak
 - bfloat16 | Bfloat16 floating-point format | bf16 | brain float | brain floating point | brain float16 (auto)
-- Double-extended | double-extended format (auto)
 
 ## Race condition
 - binary128 | Quadruple-precision floating-point format | quad precision | IEEE 754 binary128 | Quadruple precision | Quadruple | IEEE 754-2008 binary128 | fp128 | float128 | f128 | 128-bit floating point number | 128-bit floating point | 128-bit floating point format | 128-bit binary floating point format | Quad-precision floating-point (auto)
 - MXFP8 (auto)
-- FP4 | float4 (auto)
-- s10e5 | s10e5 C++ class (auto)
-- Binary Integer Decimal | BID (auto)
 - Minifloat | Floating point Reduced precision Minifloat | Float8 | 8-bit floating point (auto)
-- E8M0 (auto)
 - Python decimal (auto)
 
 ## Heisenbug
@@ -122,6 +118,10 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - TMS320C3x floating point (auto)
 - Unsigned 10-bit float (auto)
 - Unsigned 11-bit float (auto)
+- Double-extended | double-extended format (auto)
+- s10e5 | s10e5 C++ class (auto)
+- Binary Integer Decimal | BID (auto)
+- E8M0 (auto)
 
 ## Bit Flip
 - Microsoft Binary Format | MBF | MS Binary Format

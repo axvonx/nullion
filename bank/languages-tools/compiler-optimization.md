@@ -4,6 +4,7 @@ id: compiler-optimization · domain: languages-tools · status: approved
 
 ## Off-by-one
 - inlining | function inlining | AlwaysInliner | inline expansion | Inliner | procedure integration | In-line expand | In-line substitution (auto)
+- Loop optimization | loop optimisation (auto)
 
 ## Null pointer exception
 - dead store elimination | DSE | dead store | store elimination | Dead assignment (auto)
@@ -35,7 +36,6 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - peephole optimization | peephole optimisation (auto)
   note: The classic sliding-window instruction tweak everyone recalls from compilers class.
 - induction variable elimination | Induction variable (auto)
-- Loop optimization | loop optimisation (auto)
 - return value optimization (auto)
 - Null check elimination (auto)
 - Dead stripping (auto)
@@ -43,25 +43,15 @@ id: compiler-optimization · domain: languages-tools · status: approved
 ## Memory leak
 - escape analysis (auto)
 - copy elision (auto)
-- Identical code folding | ICF (auto)
-- Interprocedural constant propagation | IPCP (auto)
-- Value range propagation | VRP (auto)
 
 ## Race condition
 - whole-program devirtualization | devirtualization | WholeProgramDevirt (auto)
 - superoptimization | superoptimisation | Superoptimizer (auto)
 - partial evaluation | Partial evaluator (auto)
-- Loop fission and fusion | loop fusion and fission (auto)
-- Inline caching | inline cache | Polymorphic Inline Cache (auto)
-- Branch chaining (auto)
-- Delay slot filling | delay slot scheduling (auto)
-- Global code motion | GCM (auto)
-- Lock elision (auto)
-- Store-to-load forwarding | store forwarding (auto)
-- Tail merging | cross jumping (auto)
 - niche optimization (auto)
 - Eta expansion (auto)
 - named return value optimization (auto)
+- compile-time function execution | compile-time function evaluation | Compile time execution | CTFE (auto)
 
 ## Heisenbug
 - argument promotion (auto)
@@ -129,7 +119,6 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - rematerialization | remat (auto)
 - trace scheduling (auto)
 - code layout | Block layout (auto)
-- compile-time function execution | compile-time function evaluation | Compile time execution | CTFE (auto)
 - partial redundancy elimination | PRE (auto)
 - deforestation (auto)
 - loop nest optimization | LNO (auto)
@@ -206,6 +195,17 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - shortcut fusion | foldr/build fusion (auto)
 - store merging (auto)
 - switch conversion (auto)
+- Identical code folding | ICF (auto)
+- Interprocedural constant propagation | IPCP (auto)
+- Value range propagation | VRP (auto)
+- Loop fission and fusion | loop fusion and fission (auto)
+- Inline caching | inline cache | Polymorphic Inline Cache (auto)
+- Branch chaining (auto)
+- Delay slot filling | delay slot scheduling (auto)
+- Global code motion | GCM (auto)
+- Lock elision (auto)
+- Store-to-load forwarding | store forwarding (auto)
+- Tail merging | cross jumping (auto)
 
 ## Bit Flip
 - DFA jump threading

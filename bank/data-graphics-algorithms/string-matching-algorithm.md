@@ -3,8 +3,6 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 > Any named algorithm for finding occurrences of a pattern string in a text.
 
 ## Off-by-one
-- Boyer-Moore | Boyer–Moore string-search algorithm | Boyer-Moore search | Boyer-Moore string-search algorithm | Boyer-Moore algorithm | Boyer-Moore string searching algorithm (auto)
-- Knuth-Morris-Pratt | Knuth–Morris–Pratt algorithm | KMP | Knuth-Morris-Pratt algorithm | KMP algorithm | Morris–Pratt algorithm (auto)
 - Brute Force algorithm | Naive algorithm | brute force | naive search (auto)
 
 ## Works on my machine
@@ -12,20 +10,12 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 ## Null pointer exception
 - Rabin-Karp | Rabin–Karp algorithm | Rabin-Karp algorithm | Karp-Rabin | Rabin–Karp string matching | Karp-Rabin string matching | Rabin–Karp string-search algorithm (auto)
 - Boyer-Moore-Horspool | Boyer–Moore–Horspool algorithm | Horspool | Horspool algorithm | BMH | Horspool's algorithm for string matching (auto)
+- Boyer-Moore | Boyer–Moore string-search algorithm | Boyer-Moore search | Boyer-Moore string-search algorithm | Boyer-Moore algorithm | Boyer-Moore string searching algorithm (auto)
+- Knuth-Morris-Pratt | Knuth–Morris–Pratt algorithm | KMP | Knuth-Morris-Pratt algorithm | KMP algorithm | Morris–Pratt algorithm (auto)
 
 ## Memory leak
 - Aho-Corasick | Aho–Corasick algorithm | Aho-Corasick algorithm | Corasick (auto)
-- Sellers algorithm (auto)
 - Fast Search (auto)
-
-## Race condition
-- Galil–Giancarlo algorithm (auto)
-- KMP Skip Search | KMP Skip Search algorithm (auto)
-- Maximal Shift algorithm (auto)
-- Tuned Boyer-Moore algorithm (auto)
-- Turbo-BM algorithm | Turbo Boyer-Moore algorithm (auto)
-- Fischer–Paterson | Fischer (auto)
-- Teddy (auto)
 
 ## Heisenbug
 - Apostolico-Giancarlo | Apostolico–Giancarlo algorithm | Apostolico-Giancarlo algorithm (auto)
@@ -123,6 +113,14 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Generic SIMD (auto)
 - Tarhio-Ukkonen (auto)
 - Ukkonen cut-off (auto)
+- Sellers algorithm (auto)
+- Galil–Giancarlo algorithm (auto)
+- KMP Skip Search | KMP Skip Search algorithm (auto)
+- Maximal Shift algorithm (auto)
+- Tuned Boyer-Moore algorithm (auto)
+- Turbo-BM algorithm | Turbo Boyer-Moore algorithm (auto)
+- Fischer–Paterson | Fischer (auto)
+- Teddy (auto)
 
 ## Bit Flip
 - Weiner's algorithm

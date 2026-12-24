@@ -21,6 +21,8 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - TimescaleDB | Timescale | Postgres with Timescale | Timescale Cloud (auto)
 - Grafana Mimir | Mimir (auto)
 - RRDtool | rrd | Round Robin Database (auto)
+- Amazon Managed Service for Prometheus | Amazon Managed Prometheus (auto)
+- RedisTimeSeries | https://oss.redislabs.com/redistimeseries (auto)
 
 ## Memory leak
 - KairosDB (auto)
@@ -31,18 +33,15 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - GridDB (auto)
 - DolphinDB (auto)
 - Thanos (auto)
-- Amazon Managed Service for Prometheus | Amazon Managed Prometheus (auto)
 - Azure Time Series Insights | Azure TSI (auto)
-- Google Cloud Managed Service for Prometheus | Google Managed Prometheus (auto)
 - CnosDB (auto)
 
 ## Race condition
 - Riak TS | Riak TimeSeries (auto)
 - Warp 10 (auto)
-- Heroic | Spotify Heroic (auto)
-- RedisTimeSeries | https://oss.redislabs.com/redistimeseries (auto)
-- Argus (auto)
-- Informix TimeSeries | IBM Informix TimeSeries (auto)
+- Google Cloud Managed Service for Prometheus | Google Managed Prometheus (auto)
+- LinDB (auto)
+- Promscale (auto)
 
 ## Heisenbug
 - Beringei | Facebook Beringei (auto)
@@ -82,7 +81,6 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - Gorilla | Facebook Gorilla (auto)
 - BigGraphite (auto)
 - Khronus (auto)
-- LinDB (auto)
 - Metrictank (auto)
 - Tgres (auto)
 - Vaultaire (auto)
@@ -97,7 +95,6 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - TempoIQ | https://www.tempoiq.com/ | TempoDB (auto)
 - Lindorm | Alibaba Lindorm (auto)
 - μts | mu ts (auto)
-- Promscale (auto)
 - ByteSeries (auto)
 - Exaquantum (auto)
 - FlashDB (auto)
@@ -117,6 +114,9 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - Netdata dbengine (auto)
 - Oracle TimeSeries (auto)
 - Tencent CTSDB | Tencent Cloud TSDB | Tencent Cloud Time Series Database (auto)
+- Heroic | Spotify Heroic (auto)
+- Argus (auto)
+- Informix TimeSeries | IBM Informix TimeSeries (auto)
 
 ## Bit Flip
 - FAME | FAME (database)

@@ -27,15 +27,10 @@ id: memory-allocator · domain: os-systems · status: approved
 - jemalloc (auto)
   note: Jason Evans's arena allocator (Firefox, FreeBSD, Redis) — everyone's go-to beyond malloc.
 - Buddy system | Binary buddy system | binary buddy (auto)
-- obstack (auto)
 - good-fit (auto)
 - mozjemalloc (auto)
-
-## Memory leak
 - Worst fit (auto)
-- Apache APR pools | Apache Portable Runtime pools (auto)
-- TBB scalable allocator | Threading Building Blocks scalable allocator (auto)
-- Quick Fit (auto)
+- SLQB (auto)
 
 ## Race condition
 - talloc | Samba talloc (auto)
@@ -44,14 +39,6 @@ id: memory-allocator · domain: os-systems · status: approved
 - rpmalloc (auto)
 - TLSF | two-level segregated fit (auto)
 - Electric Fence | efence (auto)
-- Region-based memory management (auto)
-- PostgreSQL memory contexts | MemoryContext (auto)
-- Fibonacci buddy system (auto)
-- FreeRTOS heap_1 | heap_1 (auto)
-- FreeRTOS heap_2 | heap_2 (auto)
-- FreeRTOS heap_4 (auto)
-- Zephyr sys_heap | sys_heap (auto)
-- bmalloc (auto)
 - OffsetAllocator (auto)
 - bumpalo (auto)
 
@@ -86,7 +73,6 @@ id: memory-allocator · domain: os-systems · status: approved
   note: Google's hardened user-mode allocator built to mitigate heap exploitation in Android and Fuchsia.
 - Memory Pool System | MPS (auto)
 - Kingsley allocator (auto)
-- SLQB (auto)
 - UMA (auto)
 - bget (auto)
 - isoalloc (auto)
@@ -153,6 +139,18 @@ id: memory-allocator · domain: os-systems · status: approved
 - GSlice | GLib slice allocator (auto)
 - ThreadX byte pool (auto)
 - Lockless allocator (auto)
+- obstack (auto)
+- Apache APR pools | Apache Portable Runtime pools (auto)
+- TBB scalable allocator | Threading Building Blocks scalable allocator (auto)
+- Quick Fit (auto)
+- Region-based memory management (auto)
+- PostgreSQL memory contexts | MemoryContext (auto)
+- Fibonacci buddy system (auto)
+- FreeRTOS heap_1 | heap_1 (auto)
+- FreeRTOS heap_2 | heap_2 (auto)
+- FreeRTOS heap_4 (auto)
+- Zephyr sys_heap | sys_heap (auto)
+- bmalloc (auto)
 
 ## Bit Flip
 - Mesh | Mesh allocator

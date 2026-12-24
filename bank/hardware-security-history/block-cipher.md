@@ -12,17 +12,11 @@ id: block-cipher · domain: hardware-security-history · status: approved
 - Twofish | twofish_common | twofish_generic | Twofish encryption algorithm (auto)
   note: Bruce Schneier's AES finalist — the classic 'I know more than AES' pick.
 
-## Memory leak
-- Midori (auto)
-
 ## Race condition
 - XTEA | eXtended TEA (auto)
 - XXTEA | Corrected Block TEA | Corrected BTEA (auto)
-- CHAM (auto)
-- KATAN (auto)
-- RECTANGLE (auto)
-- SPARX (auto)
 - TWINE (auto)
+- Midori (auto)
 
 ## Heisenbug
 - Anubis (auto)
@@ -171,6 +165,10 @@ id: block-cipher · domain: hardware-security-history · status: approved
 - Saturnin (auto)
 - TANGRAM (auto)
 - mCrypton (auto)
+- CHAM (auto)
+- KATAN (auto)
+- RECTANGLE (auto)
+- SPARX (auto)
 
 ## Bit Flip
 - Khufu

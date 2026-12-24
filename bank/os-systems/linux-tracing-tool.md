@@ -38,12 +38,10 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - OProfile (auto)
 - function | Function Tracer | Function Tracer Design Introduction
 - function_graph | funcgraph | ftrace function graph tracer | Dynamic ftrace with the function graph tracer | function graph tracer
-- USDT | User Statically Defined Tracing (auto)
 - magic-trace (auto)
-- ACPICA Trace Facility (auto)
-- DTraceToolkit (auto)
-- Babeltrace (auto)
 - ViTE | Visual Trace Explorer (auto)
+- Systrace (auto)
+- LLVM XRay | XRay (auto)
 
 ## Race condition
 - Tracee | Aqua Tracee (auto)
@@ -58,22 +56,14 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - hwlat | hwlat_detector | Hardware Latency Detector
 - irqsoff
 - uprobes | uprobe | uprobetracer | uretprobes (auto)
-- Perfetto trace processor (auto)
-- Linux Trace Toolkit | LTT (auto)
-- LatencyTOP (auto)
 - mtrace (auto)
-- Kernel markers (auto)
-- usbmon (auto)
 - heaptrack (auto)
 - Bytehound (auto)
 - Palanteer (auto)
-- ftrace histogram triggers | 2. Histogram Trigger Command (auto)
-- trace_printk | Using trace_printk (auto)
-- Systrace (auto)
-- ETMv4 (auto)
 - Inspektor Gadget (auto)
 - NVIDIA Nsight Systems | Nsight Systems | nsys (auto)
 - lurk (auto)
+- Babeltrace (auto)
 
 ## Heisenbug
 - biolatpcts (auto)
@@ -267,7 +257,6 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - relayfs | relayfs or something (auto)
 - Arm ETE | Embedded Trace Extension (auto)
 - Branch Trace Store | BTS (auto)
-- LLVM XRay | XRay (auto)
 - LTTng Analyses (auto)
 - Undo LiveRecorder | LiveRecorder (auto)
 - hist triggers (auto)
@@ -303,6 +292,17 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - latency-collector (auto)
 - libipt (auto)
 - Kindling (auto)
+- USDT | User Statically Defined Tracing (auto)
+- ACPICA Trace Facility (auto)
+- DTraceToolkit (auto)
+- Perfetto trace processor (auto)
+- Linux Trace Toolkit | LTT (auto)
+- LatencyTOP (auto)
+- Kernel markers (auto)
+- usbmon (auto)
+- ftrace histogram triggers | 2. Histogram Trigger Command (auto)
+- trace_printk | Using trace_printk (auto)
+- ETMv4 (auto)
 
 ## Bit Flip
 - mmiotrace

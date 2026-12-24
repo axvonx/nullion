@@ -98,3 +98,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - Bluetooth | Bluetooth 1.1 | Bluetooth 2.0+EDR | Bluetooth 3.0 | Bluetooth 4.0 | Bluetooth 5.0 — Wireless network standard; the scope excludes wireless networks
+
+## 2026-12-24, taken out of play by accepted-audit.py
+
+- IrDA | IrDA GigaIR | IrDA SIR | IrDA UFIR | IrDA VFIR | IrDA Control | IrDA FIR | Infrared Data Association | IrDA port | IrSS — Wireless infrared link, excluded like Bluetooth
+- Gunning Transceiver Logic | GTL — A logic signalling level, not a bus or interface standard
+- HiSLIP | High Speed LAN Instrument Protocol — A TCP/IP instrument-control network protocol
+- Channel I/O — Generic I/O architecture concept, not a named interface standard
+- SPI-3 | SCSI Parallel Interface 3 — Numbered revision of SCSI Parallel Interface

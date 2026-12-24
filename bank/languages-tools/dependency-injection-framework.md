@@ -4,6 +4,7 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 
 ## Off-by-one
 - Spring Framework | Spring | Spring DI | Spring Boot | Spring IOC Framework | Java Spring (auto)
+- Angular (auto)
 
 ## Works on my machine
 
@@ -18,8 +19,6 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - injection-js (auto)
 - Symfony DI | Symfony DependencyInjection | Symfony (auto)
 - NestJS | Nest (auto)
-- Hilt | hilt-android (auto)
-- Angular (auto)
 - Laravel Service Container | Laravel container (auto)
 
 ## Memory leak
@@ -44,18 +43,19 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Ninject | Ninject DI (auto)
 - Google Wire | wire (auto)
 - laminas-servicemanager | Zend ServiceManager (auto)
-- Fx (auto)
 - Zenject | Extenject (auto)
-- Managed Extensibility Framework (MEF) | Managed Extensibility Framework Overview -- MSDN (auto)
-- League Container | https://github.com/thephpleague/container | thephpleague/container (auto)
 - Kodein | Kodein DI (auto)
-- Hyperf (auto)
 - Objection (auto)
 - RoboGuice (auto)
 - Funq (auto)
 - Robotlegs (auto)
 - Spring4D (auto)
 - ioc_container (auto)
+- Nette DI | nette (auto)
+- Apache Felix iPOJO | iPOJO (auto)
+- TinyIoC (auto)
+- Apache OpenWebBeans | OWB | OpenWebBeans (auto)
+- LoopBack (auto)
 
 ## Race condition
 - Boost.DI (auto)
@@ -64,19 +64,11 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - MacWire (auto)
 - sword (auto)
 - Grace (auto)
-- ObjectBuilder (auto)
-- S2Container.NET (auto)
-- Nette DI | nette (auto)
-- Bootique | https://github.com/bootique/bootique (auto)
-- GraphQL Modules | https://github.com/graphql-hive/graphql-modules (auto)
-- Ts.ED | https://github.com/tsedio/tsed (auto)
-- Apache Felix iPOJO | iPOJO (auto)
-- TinyIoC (auto)
-- dry-system (auto)
-- python-inject (auto)
 - Needle (auto)
 - get_it (auto)
 - Bread::Board (auto)
+- LinFu | LinFu.IOC (auto)
+- DroidParts | https://github.com/droidparts/droidparts (auto)
 
 ## Heisenbug
 - Uber dig | dig (auto)
@@ -98,7 +90,6 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - punq (auto)
 - dry-container (auto)
 - HiveMind (auto)
-- Apache OpenWebBeans | OWB | OpenWebBeans (auto)
 - Jodd Petite | Petite (auto)
 - Pinject (auto)
 - Hypodermic (auto)
@@ -192,14 +183,11 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Castle MicroKernel | MicroKernel (auto)
 - Auryn (auto)
 - Seasar2 | Java's Seasar2 (auto)
-- LinFu | LinFu.IOC (auto)
 - Puzzle.NFactory | NFactory (auto)
 - Airframe (auto)
 - Dirk | https://github.com/hjohn/Dirk (auto)
 - feather | https://github.com/zsoltherpai/feather (auto)
-- LoopBack (auto)
 - ActiveJ | https://github.com/activej/activej (auto)
-- DroidParts | https://github.com/droidparts/droidparts (auto)
 - PicoContainer.NET (auto)
 - NanoContainer (auto)
 - sarulabs/di (auto)
@@ -234,6 +222,18 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Resolver (auto)
 - Tapestry IoC (auto)
 - Yii DI (auto)
+- Hilt | hilt-android (auto)
+- Fx (auto)
+- Managed Extensibility Framework (MEF) | Managed Extensibility Framework Overview -- MSDN (auto)
+- League Container | https://github.com/thephpleague/container | thephpleague/container (auto)
+- Hyperf (auto)
+- ObjectBuilder (auto)
+- S2Container.NET (auto)
+- Bootique | https://github.com/bootique/bootique (auto)
+- GraphQL Modules | https://github.com/graphql-hive/graphql-modules (auto)
+- Ts.ED | https://github.com/tsedio/tsed (auto)
+- dry-system (auto)
+- python-inject (auto)
 
 ## Bit Flip
 - Apache Avalon | Avalon

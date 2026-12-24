@@ -1,6 +1,6 @@
 # Older answers the 2026-12-22 scopes and audit question
 
-Seven approved categories got their first written scope with the Opus 5.6 sweep. These answers were already in play, so nothing was changed: the owner decides. All are `(auto)` lines. Rulings: Opus 5.6 (`scripts/bank/accepted-audit.py`).
+Seven approved categories got their first written scope with the Opus 5.6 sweep. These answers were already in play, so the owner decided: applied 2026-12-24, except MIPI, which stays. All are `(auto)` lines. Rulings: Opus 5.6 (`scripts/bank/accepted-audit.py`).
 
 ## Not an answer under the scope
 

@@ -19,10 +19,6 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - Perlin-Worley noise (auto)
 - Inigo Quilez gradient noise | Inigo Quilez derivative noise (auto)
 
-## Race condition
-- Wavelet turbulence (auto)
-- Squirrel noise (auto)
-
 ## Heisenbug
 - OpenSimplex2S (auto)
 - wavelet noise (auto)
@@ -63,6 +59,8 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - Uber noise (auto)
 - Anisotropic noise (auto)
 - Better gradient noise (auto)
+- Wavelet turbulence (auto)
+- Squirrel noise (auto)
 
 ## Bit Flip
 - curl noise

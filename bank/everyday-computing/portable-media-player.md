@@ -22,9 +22,7 @@ id: portable-media-player · domain: everyday-computing · status: approved
 
 ## Memory leak
 - Yoto | Yoto (audio player) (auto)
-- Apple iPod OS | iPod OS (auto)
-- Cowon JetAudio | JetAudio (auto)
-- Sansa Clip (auto)
+- MiniDisc player | MiniDisc (auto)
 
 ## Race condition
 - Zune HD | Microsoft Zune HD | Zune HD 16, 32 (auto)
@@ -34,10 +32,6 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - Sansa | SanDisk Sansa | Sansa Fuze | Sansa Fuze+ | Sansa c200 series | Sansa e200 series | SanDisk portable media players | SanDisk Sansa Clip | SanDisk Sansa Fuze | Sansa Express | Sansa View | SanDisk Clip | Sansa m200 | Sansa Rhapsody | Sansa e200r series | Sansa Connect | Sansa c200 (auto)
 - Samsung Yepp | Yepp | Samsung YP-R0 | Samsung YP-R1 | Samsung YP-S3 | Samsung YP-P series | Samsung Yepp U Series (auto)
 - FiiO | FiiO X Series | FiiO X3 Portable Music Player (auto)
-- HipZip (auto)
-- Playaway (auto)
-- Samsung Pebble (auto)
-- VideoNow | Tiger VideoNow (auto)
 - HiFiMAN (auto)
 
 ## Heisenbug
@@ -87,7 +81,6 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - Notel | NoteTel (auto)
 - Sony Rolly | Rolly (auto)
 - Stereobelt (auto)
-- MiniDisc player | MiniDisc (auto)
 - S1 MP3 player (auto)
 - Toshiba Walky (auto)
 - Panasonic Shockwave (auto)
@@ -130,6 +123,13 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - emCORE (auto)
 - mobiBLU (auto)
 - xDuoo (auto)
+- Apple iPod OS | iPod OS (auto)
+- Cowon JetAudio | JetAudio (auto)
+- Sansa Clip (auto)
+- HipZip (auto)
+- Playaway (auto)
+- Samsung Pebble (auto)
+- VideoNow | Tiger VideoNow (auto)
 
 ## Bit Flip
 - Personal Jukebox | Compaq PJB | PJB-100

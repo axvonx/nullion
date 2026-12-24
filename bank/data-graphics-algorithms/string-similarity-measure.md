@@ -24,10 +24,12 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 - Word error rate (WER) | Word error rate (auto)
 - Quantitative cosine (auto)
 - Jaccard NM (auto)
-
-## Memory leak
 - Longest common subsequence distance | LCS distance (auto)
 - TF–IDF distance | TFIDF distance metric [ 6 ] (auto)
+- Manhattan distance | Block distance or L1 distance or City block distance | Block distance | Taxicab distance | Manhattan (auto)
+- Fuzzy score (auto)
+
+## Memory leak
 - BLEU | Bilingual Evaluation Understudy (auto)
 - NIST (auto)
 - Mutual information (auto)
@@ -37,12 +39,6 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 ## Race condition
 - Needleman-Wunsch | Needleman–Wunsch algorithm | Needleman (auto)
 - Smith-Waterman | Smith–Waterman algorithm (auto)
-- Manhattan distance | Block distance or L1 distance or City block distance | Block distance | Taxicab distance | Manhattan (auto)
-- Fuzzy score (auto)
-- ALINE (auto)
-- Kondrak N-gram distance (auto)
-- Lempel-Ziv distance (auto)
-- Smith-Waterman-Gotoh (auto)
 - Chebyshev distance | _chebyshev (auto)
 - Minkowski distance | _minkowski (auto)
 
@@ -259,6 +255,10 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 - Sokal-Sneath I (auto)
 - Sokal-Sneath V (auto)
 - Stiles (auto)
+- ALINE (auto)
+- Kondrak N-gram distance (auto)
+- Lempel-Ziv distance (auto)
+- Smith-Waterman-Gotoh (auto)
 
 ## Bit Flip
 - normalized compression distance | NCD

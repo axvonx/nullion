@@ -29,11 +29,6 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - ARMv7 (auto)
 - OpenMP memory model | OpenMP (auto)
 
-## Race condition
-- z/Architecture memory model | s390x memory model (auto)
-- UPC memory consistency model | A Proposal for a UPC Memory Consistency Model (auto)
-- RISC-V Ztso | RISC-V TSO (auto)
-
 ## Heisenbug
 - AMDGPU memory model (auto)
 - scope consistency (auto)
@@ -108,6 +103,9 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - SYCL memory model (auto)
 - WeakestMO (auto)
 - WebGPU memory model (auto)
+- z/Architecture memory model | s390x memory model (auto)
+- UPC memory consistency model | A Proposal for a UPC Memory Consistency Model (auto)
+- RISC-V Ztso | RISC-V TSO (auto)
 
 ## Bit Flip
 - entry consistency

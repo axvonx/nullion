@@ -15,6 +15,8 @@ id: code-smell · domain: languages-tools · status: approved
 - copy-paste programming | copy-paste | Copy-and-paste programming (auto)
 - global data (auto)
 - Deep Nesting | arrow code (auto)
+- Premature Optimization | premature optimisation (auto)
+- Circular Dependency | cyclic dependency (auto)
 
 ## Null pointer exception
 - message chains | message-chain (auto)
@@ -51,7 +53,6 @@ id: code-smell · domain: languages-tools · status: approved
 - spaghetti query (auto)
 - cargo cult programming | cargo cult | cargo cult code | Cargo cult software engineering (auto)
 - Magic Strings (auto)
-- Premature Optimization | premature optimisation (auto)
 - N+1 Query Problem | N plus one query problem (auto)
 - Ignored Test (auto)
 - Prop Drilling (auto)
@@ -73,25 +74,20 @@ id: code-smell · domain: languages-tools · status: approved
 - No API Versioning (auto)
 - Unnecessary Abstraction (auto)
 - Wide Hierarchy (auto)
+- Gold Plating (auto)
+- Busy waiting | busy-looping | busy-wait | busy loop | Busy spin | Busy-wait loop | Busy-wait loops (auto)
+- Reinventing the square wheel (auto)
 
 ## Memory leak
 - analysis paralysis | Paralysis by Analysis | Paralysis of analysis (auto)
 - erratic test | Flaky Test (auto)
-- Object Cesspool (auto)
-- Clever Code (auto)
-- Circular Dependency | cyclic dependency (auto)
 - Entity-Attribute-Value | EAV (auto)
-- Gold Plating (auto)
 - Exception Handling (auto)
+- Polymorphic Associations (auto)
+- comments as deodorant | Comments | Dispensables Comments | Comments explaining bad code (auto)
 
 ## Race condition
 - slow tests (auto)
-- Busy waiting | busy-looping | busy-wait | busy loop | Busy spin | Busy-wait loop | Busy-wait loops (auto)
-- Coding by Exception (auto)
-- Programming by permutation (auto)
-- Reinventing the square wheel (auto)
-- Polymorphic Associations (auto)
-- Soft Code (auto)
 - Retry Storm (auto)
 - Div Soup (auto)
 
@@ -144,7 +140,6 @@ id: code-smell · domain: languages-tools · status: approved
 - Boolean blindness (auto)
 - hidden dependencies (auto)
 - type embedded in name (auto)
-- comments as deodorant | Comments | Dispensables Comments | Comments explaining bad code (auto)
 - eager test (auto)
 - mystery guest (auto)
 - general fixture (auto)
@@ -267,6 +262,11 @@ id: code-smell · domain: languages-tools · status: approved
 - GenServer Envy (auto)
 - No API Gateway (auto)
 - Unnecessary Macros (auto)
+- Object Cesspool (auto)
+- Clever Code (auto)
+- Coding by Exception (auto)
+- Programming by permutation (auto)
+- Soft Code (auto)
 
 ## Bit Flip
 - jaywalking
