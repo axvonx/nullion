@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.28.0-alpha — 2026-12-24
+
 - New players get a 20-second intro before their first game: they type the name, it turns out to be a line of C that prints 7, and the lights come up on the real game for one rare answer's dive. Ready starts the day's first prompt; Skip (Esc) goes to the title. It plays once per browser, and as one still page under reduced motion. (minor)
 
 ## 0.27.1-alpha — 2026-12-21
