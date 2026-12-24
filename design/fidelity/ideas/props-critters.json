@@ -1,0 +1,205 @@
+{
+ "pairs": [
+  {
+   "prop": "app-trash",
+   "prop_name": "Trash bin",
+   "critter": "bin-bot@application",
+   "critter_name": "Bin bot",
+   "choice": "Wakes up"
+  },
+  {
+   "prop": "us-container",
+   "prop_name": "Shipping container",
+   "critter": "hermit@userspace+2",
+   "critter_name": "Container crab",
+   "choice": "Wakes up"
+  },
+  {
+   "prop": "fw-cmos",
+   "prop_name": "Coin cell",
+   "critter": "coin-snail@firmware",
+   "critter_name": "A snail with a coin-cell shell",
+   "choice": "Wakes up"
+  },
+  {
+   "prop": "fw-ucode",
+   "prop_name": "Chip with a glass window",
+   "critter": "sun-beetle@firmware",
+   "critter_name": "A beetle with a glass back",
+   "choice": "Wakes up"
+  },
+  {
+   "prop": "lib-catalogue",
+   "prop_name": "Card catalogue",
+   "critter": "card-bot@libraries",
+   "critter_name": "Symbol-drawer bot",
+   "choice": "Wakes up"
+  },
+  {
+   "prop": "vmm-ghostcard",
+   "prop_name": "Phantom card",
+   "critter": "b6-vmm-costume@vmm",
+   "critter_name": "Grandpa suit",
+   "choice": "Wakes up"
+  },
+  {
+   "prop": "vmm-balloon",
+   "prop_name": "Balloon pump",
+   "critter": "puffer@vmm",
+   "critter_name": "Bellows puffer",
+   "choice": "Wakes up"
+  },
+  {
+   "prop": "sm-dlck",
+   "prop_name": "Padlock",
+   "critter": "b6-r2-padlock@ring-2",
+   "critter_name": "The lock that eats its key",
+   "choice": "Wakes up"
+  },
+  {
+   "prop": "km-reclaim",
+   "prop_name": "Sweeper cart",
+   "critter": "night-sweeper@kernel-mm",
+   "critter_name": "The sweeper",
+   "choice": "Wakes up"
+  },
+  {
+   "prop": "km-reclaim",
+   "prop_name": "Sweeper cart",
+   "critter": "hahakigami@kernel-mm",
+   "critter_name": "The hahakigami",
+   "choice": "Wakes up"
+  },
+  {
+   "prop": "br-cookie",
+   "prop_name": "Cookie",
+   "critter": "cookie-mouse@browser",
+   "critter_name": "Cookie mouse",
+   "choice": "Comes to it"
+  },
+  {
+   "prop": "app-bell",
+   "prop_name": "Notification bell",
+   "critter": "bell-bird@application",
+   "critter_name": "Notification bird",
+   "choice": "Comes to it"
+  },
+  {
+   "prop": "app-spinner",
+   "prop_name": "Loading ring",
+   "critter": "loading-hen@application",
+   "critter_name": "Settling hen",
+   "choice": "Comes to it"
+  },
+  {
+   "prop": "bc-rt-interp",
+   "prop_name": "Instruction strip",
+   "critter": "tile-hopper@bytecode",
+   "critter_name": "The tile hopper",
+   "choice": "Comes to it"
+  },
+  {
+   "prop": "rt-safepoint-whistle",
+   "prop_name": "Whistle",
+   "critter": "whistle-bird@runtime",
+   "critter_name": "Whistle bird",
+   "choice": "Comes to it"
+  },
+  {
+   "prop": "kb-pallet",
+   "prop_name": "Pallet of crates",
+   "critter": "hedgehog@kernel-block",
+   "critter_name": "Request-merging hedgehog",
+   "choice": "Comes to it"
+  },
+  {
+   "prop": "vmm-snapshot",
+   "prop_name": "Instant camera",
+   "critter": "snapshot-stack@vmm",
+   "critter_name": "The instant photo",
+   "choice": "Comes to it"
+  },
+  {
+   "prop": "r1-trapdoor",
+   "prop_name": "Trapdoor",
+   "critter": "trapdoor-spider@ring-1",
+   "critter_name": "Trap spider",
+   "choice": "Comes to it"
+  },
+  {
+   "prop": "bg-tunnel-wall",
+   "prop_name": "Phantom wall",
+   "critter": "wall-ghost@bandgap",
+   "critter_name": "Wall slipper",
+   "choice": "Comes to it"
+  },
+  {
+   "prop": "bg-tunnel-wall",
+   "prop_name": "Phantom wall",
+   "critter": "wisp@bandgap",
+   "critter_name": "The will-o'-the-wisp",
+   "choice": "Comes to it"
+  },
+  {
+   "prop": "ept-r1-dolls",
+   "prop_name": "Nested domes",
+   "critter": "hermit@ept",
+   "critter_name": "Nested crab",
+   "choice": "Keep apart"
+  },
+  {
+   "prop": "r2-pause",
+   "prop_name": "Frozen drop",
+   "critter": "held-moth@ring-2",
+   "critter_name": "Grey moth",
+   "choice": "Keep apart"
+  }
+ ],
+ "bare": [
+  {
+   "critter": "bouncing-slab@application",
+   "critter_name": "The corner waiter",
+   "choice": "Make it a prop"
+  },
+  {
+   "critter": "self-ladder@runtime",
+   "critter_name": "The ladder that asks itself",
+   "choice": "Make it a prop"
+  },
+  {
+   "critter": "arch-tumble@kernel-arch",
+   "critter_name": "The three nets",
+   "choice": "Make it a prop"
+  },
+  {
+   "critter": "endless-roll@browser",
+   "critter_name": "The endless roll",
+   "choice": "Make it a prop"
+  },
+  {
+   "critter": "drag-trunk@application",
+   "critter_name": "The dragged trunk",
+   "choice": "Give it a face"
+  },
+  {
+   "critter": "dotted-route@internet",
+   "critter_name": "The dashed line",
+   "choice": "Give it a face"
+  },
+  {
+   "critter": "loop-unroller@jit",
+   "critter_name": "The unrolling drum",
+   "choice": "Give it a face"
+  },
+  {
+   "critter": "squeezebox@internet",
+   "critter_name": "Squeezebox walker",
+   "choice": "Give it a face"
+  },
+  {
+   "critter": "sum-nutcracker@bytecode",
+   "critter_name": "The early adder",
+   "choice": "Give it a face"
+  }
+ ]
+}
