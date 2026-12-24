@@ -45,9 +45,9 @@ ui.innerHTML = `<div class="pl-bar"><button type="button" class="big" data-a="da
   <h2>Props</h2><p class="pl-hint">Still, no face. Pick one to see it alone.</p><div class="pl-g pl-p"></div>
   <h2>Critters</h2><p class="pl-hint">Everyone who can turn up in Application, commonest first. Pick one to see it alone in its place.</p><div class="pl-g pl-c"></div>
   <div class="pl-foot"><textarea rows="1" aria-label="A note on the whole layer" placeholder="A note on the whole layer"></textarea><button type="button" data-a="queue">Queue my notes</button><span></span></div>`;
-const $ = (q) => ui.querySelector(q), insp = P3.inspector(sec.querySelector('.insp'), layer);
+const $ = (q) => ui.querySelector(q), insp = P3.inspector(sec.querySelector('.insp'), layer); $('.pl-note').append(sec.querySelector('.insp'));
 const tag = (r) => (r ? ` <i class="r ${r}">${r === 'error' ? 'Error' : r}</i>` : '');
-const card = (k, name, r, img) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'pl-t'; b.dataset.k = k; b.innerHTML = `${img ? `<img loading="lazy" alt="" src="${esc(img)}">` : '<canvas width="150" height="120"></canvas>'}<span>${esc(name)}${tag(r)}</span>`; b.onclick = () => solo(k); return b; };
+const card = (k, name, r, img) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'pl-t'; b.dataset.k = k; b.innerHTML = `<canvas width="150" height="120"></canvas><span>${esc(name)}${tag(r)}</span>`; b.onclick = () => solo(k); return b; };
 for (const d of props) $('.pl-p').append(card(d.id, d.name, pairOf(d.id) ? '' : ''));
 const all = [...by.values()].sort((a, b) => RAR.indexOf(a.r) - RAR.indexOf(b.r) || a.name.localeCompare(b.name));
 for (const c of all) $('.pl-c').append(card(c.k, c.name, c.r, c.webp ? 'ideas/' + c.webp.replace(/^ideas\//, '').replace(/\.webp$/, '-still.png') : null));
@@ -77,11 +77,31 @@ ui.addEventListener('click', (e) => { const b = e.target.closest('button'); if (
 $('.pl-note textarea').oninput = (e) => { (MARK[cur.solo] ??= {}).text = e.target.value; keep(); };
 $('.pl-foot textarea').value = MARK['*']?.text ?? ''; $('.pl-foot textarea').oninput = (e) => { (MARK['*'] ??= {}).text = e.target.value; keep(); };
 const fd = document.querySelector('#full .f-day'); if (fd) fd.onclick = () => { showDay(cur.solo ? cur.day : cur.day + 1); document.querySelector('#full .f-msg').textContent = `Day ${cur.day}`; };
-// the props' pictures: each alone at its place, cut out of the scene
-function thumbs() { const keepS = { out: S.out, props: S.props }, cv = sec.querySelector('canvas.main');
-  for (const d of [...props, ...Object.keys(own).map((k) => P3.defs[k])]) { const p = pairOf(d.id); S.out = d.mount === 'roam' ? [{ k: d.id }] : []; S.props = d.mount === 'roam' ? {} : { [P3.soloSeat(L.vid, d).id]: d.id };
-    window.SP_LAYERS[layer].repaint(); const [x0, y0, x1, y1] = P3.boxes[layer][d.id].box, h = Math.max(24, (y1 - y0) * 1.3, (x1 - x0) * 1.3 * 0.8), w = h * 1.25, g = ui.querySelector(`[data-k="${d.id}"] canvas`).getContext('2d'); g.imageSmoothingEnabled = false; g.drawImage(cv, (x0 + x1 - w) / 2, (y0 + y1 - h) / 2, w, h, 0, 0, 150, 120); }
-  Object.assign(S, keepS); window.SP_LAYERS[layer].repaint(); }
+// ---- the look (owner, 2026-12-24: "render the previews here at the same resolution/appearance/pixelation as fullscreen"): the picture and every card are
+// drawn by fullscreen's own renderer (paintHi), each drawn pixel as many of the screen's pixels as fullscreen's setting says
+const R = window.SP_LAYERS[layer], viewer = sec.querySelector('.viewer'), hi = document.createElement('canvas'), hg = hi.getContext('2d'); hi.className = 'hi'; viewer.append(hi);
+const pxOf = () => window.SP_FULL.get(), dprOf = () => window.devicePixelRatio || 1;
+function fineSize() { const s = pxOf(), d = dprOf(), room = Math.min(sec.clientWidth, Math.max(480, innerHeight - 270) * (300 / 170)), k = s.px || (room * d) / 300, w = Math.max(300, Math.floor((room * d) / k)); return { w, h: Math.round((170 * w) / 300), css: Math.min(room, (w * k) / d), k }; }
+function fit(c, w, h) { if (c.width !== w || c.height !== h) { c.width = w; c.height = h; } }
+function drawFine(t) { const z = fineSize(), r = R.paintHi(t, z.w, pxOf()); fit(hi, z.w, z.h); hg.imageSmoothingEnabled = false; hg.drawImage(r.canvas, 0, 0, z.w, z.h); if (r.fx) hg.drawImage(r.fx, 0, 0, z.w, z.h);
+  const css = z.css + 'px', ch = (z.css * z.h) / z.w + 'px'; if (viewer.style.width !== css || viewer.style.height !== ch) { viewer.style.setProperty('width', css); viewer.style.setProperty('height', ch); } }
+// a card: its critter or prop alone in the scene, cut out at the picture's own scale; only what would not fit is drawn smaller
+const stale = new Set(ui.querySelectorAll('.pl-t')), near = new Set(), eye = new IntersectionObserver((es) => { for (const e of es) near[e.isIntersecting ? 'add' : 'delete'](e.target); }, { rootMargin: '500px' }); for (const b of stale) eye.observe(b);
+function drawCard(b) {
+  const id = b.dataset.k, c = b.querySelector('canvas'), s = pxOf(), z = fineSize(), n = Math.max(24, Math.floor((c.clientWidth * dprOf()) / z.k)), m = Math.round(n * 0.8), keepS = { out: S.out, props: S.props }, cur0 = L.cur, d = P3.defs[id], prop = isProp(id);
+  const e = { k: id, spot: 'r3', at: 0, ...(pairOf(id) ? { asleep: false } : {}) }, secs = window.SP_SKETCH[id]?.secs, t = L.own?.[id] ? 0.3 : ['hermit-window', 'marmot-internet', 'kitsune-browser', 'mojibake-fish-libraries'].includes(id) ? 0.1 : secs ? secs / 3 : 2; // a third into its loop, as its picture on the critter page; these four are out of sight or half out of it then
+  const put = () => { S.out = prop ? [] : [{ ...e }]; S.props = prop ? { [P3.soloSeat(L.vid, d).id]: id } : {}; };
+  try { put(); R.paintAt(t); const q = S.out[0]?.px, [x0, y0, x1, y1] = q ? [q.x - q.w / 2, q.y - q.h, q.x + q.w / 2, q.y] : P3.boxes[layer][id].box, w = Math.min(z.w, Math.floor(Math.min((n * 300) / ((x1 - x0) * 1.1), (m * 300) / ((y1 - y0) * 1.1))));
+    put(); const r = R.paintHi(t, Math.max(300, w), s), f = r.canvas.width / 300, cw = Math.max(n, Math.ceil((x1 - x0) * 1.05 * f), Math.ceil(((y1 - y0) * 1.05 * f) / 0.8)), chh = Math.round(cw * 0.8), at = (v, o, all) => Math.round(Math.min(all - o, Math.max(0, v * f - o / 2)));
+    fit(c, cw, chh); c.getContext('2d').drawImage(r.canvas, -at((x0 + x1) / 2, cw, r.canvas.width), -at((y0 + y1) / 2, chh, r.canvas.height)); b.dataset.fine = r.canvas.width + ' ' + n; }
+  finally { Object.assign(S, keepS); L.cur = cur0; }
+}
+let lastFine = -Infinity, lookKey = '';
+function loopFine(ms) { requestAnimationFrame(loopFine); if (window.SP_FULL_ON || document.hidden) return;
+  const s = pxOf(), key = [sec.clientWidth, innerHeight, dprOf(), s.px, s.outline].join(); if (key !== lookKey) { lookKey = key; for (const b of ui.querySelectorAll('.pl-t')) stale.add(b); }
+  try { const r = viewer.getBoundingClientRect(); if (ms - lastFine >= 1000 / s.fps - 1 && r.bottom > 0 && r.top < innerHeight) { lastFine = ms; drawFine(ms / 1000); }
+    else { const b = [...stale].find((x) => near.has(x)); if (b) { stale.delete(b); drawCard(b); } } }
+  catch (e) { window.SP_ERRORS.push('fine: ' + e.message); throw e; } }
 window.SP_PLAYER = { out, showDay, solo, act, S, L, props, all, deal, cur: () => cur, clock, still: (o, pr) => { S.next = S.back = null; S.hold = true; S.out = o; S.props = pr; } };
-S.props = {}; showDay(1, false); thumbs(); render();
+S.props = {}; showDay(1, false); render(); window.SP_FINE = { drawFine, drawCard, fineSize, stale }; requestAnimationFrame(loopFine);
 }

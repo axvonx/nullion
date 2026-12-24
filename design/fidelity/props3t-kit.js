@@ -264,7 +264,7 @@ P3.inspector = (panel, layer) => {
     place(it);
     if (idle >= 0) idle += dt; if (!drag && (idle < 0 || idle > 1.5)) yaw += dt * 0.5;
     it.tick?.(now / 1000);
-    const w = cv.clientWidth, h = cv.clientHeight, dpr = Math.min(2, window.devicePixelRatio || 1); if (!w || !h) return;
+    const w = cv.clientWidth, h = cv.clientHeight, dpr = window.SP_PLAY ? (window.devicePixelRatio || 1) / (window.SP_FULL.get().px || 4) : Math.min(2, window.devicePixelRatio || 1); /* the layers page: fullscreen's pixels */ if (!w || !h) return;
     if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); }
     draw(it, cv.width, cv.height, cv);
   }

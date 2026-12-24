@@ -1066,7 +1066,7 @@ window.SP_BUILD_ALL = () => { for (const d of document.querySelectorAll('details
 const lastPaint = {};
 function loop(now) {
   requestAnimationFrame(loop);
-  if (window.SP_FULL_ON) return; // full.js paints the one layer showing
+  if (window.SP_FULL_ON || window.SP_PLAY) return; // full.js, or play.js on the layers page, paints the one layer showing
   let pick = null, oldest = Infinity;
   for (const [layer, b] of Object.entries(window.SP_LAYERS)) {
     if (!b.animating()) continue;

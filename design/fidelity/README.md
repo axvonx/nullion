@@ -104,3 +104,4 @@ accepted picture, and `props3t-critters.js` stands them on the floor, turned aga
 the billboard's own place and the three pairs (one drawing, prop at one end, critter at the other). Checks, all through `tools/props/slot.sh`: `dealcheck.mjs` (everybody turns up, the cursor's lane stays free), `hidecheck.mjs`
 (no critter hides more than half a prop), `playframe.mjs` (used as Lavish shows it), `playfull.mjs`, and `read-in-scene.sh` (blind readers; results in `ideas/readable/in-scene-application.json`). `read_glance.py` used to take
 every recording as 60 pictures a second; it now reads the real length. The bellows puffer, the request-merging hedgehog and the trap spider are back, paired with their props.
+The owner then asked for the page's previews "at the same resolution/appearance/pixelation as fullscreen": the picture and every card are drawn by fullscreen's own renderer at its pixel-size setting (`play.js`, "the look"; `playlook.mjs` checks it).
