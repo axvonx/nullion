@@ -1,0 +1,54 @@
+[
+ {
+  "id": "baku",
+  "name": "The baku",
+  "tagline": "The pillow that eats bad dreams.",
+  "look": "A green beast with an elephant's trunk, an ox's tail, tiger's paws and gold flowers on its coat lies asleep with a red cushion on its back, and on the cushion sleeps an old computer. The computer dreams of a smaller computer. The dream turns red and jagged, and the pillow opens one eye. It lifts its head, reaches up with its trunk and drinks the whole dream. The lump of light runs down the trunk, and he swells up like a ball, the bad machine kicking about inside him and the sleeper riding high on top. Then it crumbles, the light turns gold and shines out of the flowers, he sneezes a few sparks and is a pillow again. The computer never wakes, and starts a new dream.",
+  "why": "In Japan the baku eats bad dreams, and people really did sleep on pillows carved in its shape. A virtual machine is a computer that exists only inside another one, much like a dream. When it goes wrong you throw it away whole, and the real computer sleeps on.",
+  "source": "checked: https://www.mlit.go.jp/tagengo-db/common/001554760.pdf (the baku pillow said to be Toyotomi Hideyoshi's, wood with leather and cotton on top; elephant's trunk, rhinoceros's eyes, ox's tail, tiger's paws; also known for eating iron and bronze) | checked: https://ja.wikipedia.org/wiki/獏 (baku-shaped pillows were made in the Edo period) | checked: https://en.wikipedia.org/wiki/Baku_(mythology) (called three times to eat a bad dream) | checked: https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/ (a disposable virtual machine, isolated from the host; closing it deletes everything in it, and each start is a fresh one)",
+  "dup": "The other critters here pretend to be devices. This one gets rid of a whole pretend machine. The leshy and the gremlin leave only their eyes behind, and the hahakigami grows out of a broom; the baku is a pillow that wakes, fills up like a balloon and is a pillow again.",
+  "refs": [
+   {
+    "file": "refs/hideyoshi-baku-pillow.jpg",
+    "title": "Pillow of Baku.jpg (said to have been used by Toyotomi Hideyoshi)",
+    "author": "うぃき野郎 (photograph)",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pillow_of_Baku.jpg"
+   },
+   {
+    "file": "refs/konno-hachiman-baku.jpg",
+    "title": "KonnoHachiman-Sculpture-1.jpg (baku carving at the Konnō Hachimangū shrine, Tokyo)",
+    "author": "Momotarou2012 (photograph)",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:KonnoHachiman-Sculpture-1.jpg"
+   },
+   {
+    "file": "refs/hokusai-baku.jpg",
+    "title": "Baku by Katsushika Hokusai.jpg",
+    "author": "Katsushika Hokusai",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Baku_by_Katsushika_Hokusai.jpg"
+   },
+   {
+    "file": "refs/met-crouching-baku.jpg",
+    "title": "Crouching Baku (Mythical Creature)",
+    "author": "Sadatake, 18th century (The Metropolitan Museum of Art)",
+    "licence": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/59357"
+   }
+  ],
+  "took": "From Hideyoshi's pillow: the whole pose, lying down with the cushion on its back, the paws out in front and the end of the trunk curled up. From the shrine carving: the green coat with gold flowers, the red and white belly and the orange paws. From Hokusai and the small carving in New York: the pale mane, the heavy trunk and the tusks. Three ways of telling it were tried: he walks up beside the sleeper, he is the pillow it sleeps on, and he climbs out of the dream itself. The pillow won: it is a real thing, it makes one shape of the two, and it puts the sleeper where waking it would be easiest.",
+  "layers": [
+   {
+    "layer": "vmm",
+    "form": "The baku",
+    "differs": "He is the pillow under a sleeping computer. When its dream of another computer goes bad he drinks the dream through his trunk, swells up with it, sleeper and all, and lets it out as gold light.",
+    "rarity": "mythic",
+    "sketch": "baku-vmm",
+    "means": "Throwing away a virtual machine. The small computer in the dream is the virtual one: it exists only inside the big one. When it breaks, all of it is deleted at once, and the real computer underneath carries on as if nothing had happened. The next one starts fresh.",
+    "reason": "A real legend and a real pillow, telling the truest joke about virtual machines: a whole computer can be lost and the one it ran on never notices."
+   }
+  ],
+  "means": "Throwing away a virtual machine. The small computer in the dream is the virtual one: it exists only inside the big one. When it breaks, all of it is deleted at once, and the real computer underneath carries on as if nothing had happened. The next one starts fresh."
+ }
+]

@@ -1,0 +1,53 @@
+[
+ {
+  "id": "kitsune",
+  "name": "The kitsune",
+  "tagline": "Like Gecko. Apart from the nine tails.",
+  "look": "A white fox in a red bib with nine red-tipped tails spread like a fan, a small blue fire lighting on the end of each. She winks, the tails close round her like a flower and burn as one tall blue flame. The flame sinks and a green gecko stands there in the same red bib, under the words like Gecko, licking its own eye. Then its tail turns white and bushy, two more slip out, and with a start all nine burst open and the fox ears pop up. She grins, the tails close, and she is a fox again.",
+  "why": "In the tales a kitsune can pass for somebody else, but has trouble hiding her tail. Browsers do the same: nearly all of them tell every site that they are like Gecko, which is the engine of a different browser.",
+  "source": "checked: https://en.wikipedia.org/wiki/Kitsune (takes other shapes, has difficulty hiding the tail, up to nine tails, more with age, makes fox fire with the tail, white foxes belong to Inari) | checked: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/User-Agent (Chrome's line says \"KHTML, like Gecko\" and Safari, for compatibility) | checked: https://humanwhocodes.com/blog/2010/01/12/history-of-the-user-agent-string/ (Safari added \"like Gecko\" before its version 1.0, and developers took it for a trick) | from memory: the red bib of the stone foxes at Inari shrines, and geckos licking their eyes. In the tales she mostly turns into a person; the gecko is ours.",
+  "dup": "The no-trace fox is orange, wears a hat and dark glasses and sweeps up its paw prints. This one is white with nine tails and blue fire, and spends half her time as a gecko. The angler is a fake page out to rob you; she only wants to be let in.",
+  "refs": [
+   {
+    "file": "refs/nine-tails-qing.jpg",
+    "title": "NineTailsFox.JPG",
+    "author": "Unknown, Qing edition of the Classic of Mountains and Seas",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:NineTailsFox.JPG"
+   },
+   {
+    "file": "refs/kuniyoshi-nine-tails.jpg",
+    "title": "Prince Hanzoku terrorised by a nine-tailed fox",
+    "author": "Utagawa Kuniyoshi",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Prince_Hanzoku_terrorised_by_a_nine-_tailed_fox.jpg"
+   },
+   {
+    "file": "refs/kuniyoshi-kuzunoha.jpg",
+    "title": "Kuniyoshi Kuzunoha",
+    "author": "Utagawa Kuniyoshi",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Kuniyoshi_Kuzunoha.jpg"
+   },
+   {
+    "file": "refs/hiroshige-foxfires.jpg",
+    "title": "New Year's Eve foxfires at the changing tree, Oji, 1857",
+    "author": "Utagawa Hiroshige",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Hiroshige,_New_Year%27s_Eve_foxfires_at_the_changing_tree,_Oji,_1857.jpg"
+   }
+  ],
+  "took": "She was drawn from the written tales; the old pictures were opened afterwards and set beside her. They share the nine tails springing from one point (the Chinese drawing and Kuniyoshi's fox), pale foxes with small fires in the dark (Hiroshige) and a disguise that gives itself away (Kuzunoha, whose shadow is a fox). The wide fan is ours. Three ways of telling it were tried: a gecko mask on a stick, a lady with a fox's shadow, and a whole change of shape inside the tails. The last won: the mask covered her face and was too small to read, and the lady said nothing about browsers.",
+  "layers": [
+   {
+    "layer": "browser",
+    "form": "The kitsune",
+    "differs": "She shuts herself up in her own nine tails, burns as one fox fire and comes out as a gecko, until the tails will not stay in.",
+    "rarity": "mythic",
+    "sketch": "kitsune-browser",
+    "means": "The User-Agent line: with every request a browser tells the site what it is. Chrome, Edge and Safari all say \"like Gecko\" in it. Gecko is the engine inside Firefox; the others added the words so that sites made for it would treat them just as well, and nobody has dared to take them out.",
+    "reason": "The old tale and the browser fact are the same joke, a disguise with the tail showing, and it is told by the pictures and two words."
+   }
+  ]
+ }
+]

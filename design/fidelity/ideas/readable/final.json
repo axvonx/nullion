@@ -35049,6 +35049,214 @@
    }
   }
  },
+ "fate-kernel-sched": {
+  "v1": {
+   "name": "The fate",
+   "layer": "kernel-sched",
+   "rarity": "mythic",
+   "version": "v1",
+   "src": "ideas/h2/fate-kernel-sched.webp",
+   "seconds": 9.9,
+   "rule": "charm",
+   "sees": "yes",
+   "clicks": "partly",
+   "wait": 8.0,
+   "longest": 12.9,
+   "quick": true,
+   "fun": 4.0,
+   "took_for": "Scheduler time slicing and preemption",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "near",
+    "loop1": "near",
+    "named0": "near",
+    "named1": "near"
+   },
+   "reads": {
+    "see0": {
+     "card": 6,
+     "is": "a hooded old woman with a distaff and scissors, like one of the Fates",
+     "doing": "spinning a golden thread, the spindle dangling lower"
+    },
+    "see1": {
+     "card": 2,
+     "is": "an old woman in a red dress and teal hood with a distaff and big scissors, like one of the Fates",
+     "doing": "spinning and handling thread, which glows gold at first and then loops up over her head"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "an old spinner woman, like one of the Fates, with distaff, thread and scissors",
+     "happens": "She knits into view, draws out a golden thread, marks it off in equal ticks and snips it with big scissors, then fades to grey and unravels.",
+     "guess": "Time slicing: the scheduler gives each task a measured quantum of CPU time and preempts it when that runs out.",
+     "sure": "yes",
+     "beats": [
+      [
+       5.0,
+       7.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The slow spindle drop from 2.0 to 4.0 s could be shortened."
+    },
+    "loop1": {
+     "card": 4,
+     "is": "Old Fate spinning and cutting thread",
+     "happens": "A woman weaves into view, draws out a glowing thread, measures it off with tick marks, snips it with big scissors, and unravels as the thread goes dull.",
+     "guess": "The scheduler gives each thread a measured time slice, counted in timer ticks, and preempts it when the slice runs out.",
+     "sure": "yes",
+     "beats": [
+      [
+       4.5,
+       7.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The slow lowering of the thread from 2.0 to 4.0 s could be trimmed."
+    },
+    "named0": {
+     "card": 2,
+     "is": "an old woman with distaff, thread and scissors",
+     "happens": "She forms out of a golden pile, draws out a thread from her spindle, marks it off with little ticks, snips it with big scissors, and unravels back into a pile.",
+     "guess": "Preemptive time slicing: the scheduler gives a running thread a measured time quantum of ticks and then cuts it off.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       5.0,
+       7.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The slow thread drawing from 2.0 to 4.0 s."
+    },
+    "named1": {
+     "card": 4,
+     "is": "an old woman in a red dress with a spindle, thread and big scissors",
+     "happens": "She is knitted into being from a pile of golden thread, spins and draws out a length, marks it off into notches, snips it, then turns grey and unravels.",
+     "guess": "The scheduler gives each thread a measured time slice and cuts it off when the slice is used up, preempting it.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       4.5,
+       7.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The slow drawing-down of the spindle from 2.0 to 4.0 s."
+    }
+   }
+  }
+ },
+ "kitsune-browser": {
+  "v1": {
+   "name": "The kitsune",
+   "layer": "browser",
+   "rarity": "mythic",
+   "version": "v1",
+   "src": "ideas/h5/kitsune-browser.webp",
+   "seconds": 9.6,
+   "rule": "quick",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 4.5,
+   "longest": 9.3,
+   "quick": true,
+   "fun": 4.0,
+   "took_for": "Browser user-agent claiming to be \"like Gecko\"",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a baby green gecko hatched from a blue striped egg, with a \"like Gecko\" label",
+     "doing": "hatching out of its shell, then standing as a little lizard (a nod to browser user-agent strings)"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a green gecko-like lizard with a big red-and-white umbrella frill, dripping blue drops",
+     "doing": "bobbing with its frill fanned out, then folding up into a closed, umbrella-like bud that hides it"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a many-tailed fox spirit that shapeshifts into a green gecko",
+     "happens": "A nine-tailed fox summons blue flames, curls into a glowing ball and comes out as a gecko labelled \"like Gecko\", then its fox tails, ears and flames pop back out before it turns back into a fox.",
+     "guess": "The browser User-Agent string, where browsers that are not Gecko claim to be \"like Gecko\" so that sites serve them the same pages, a disguise that doesn't change what they really are.",
+     "sure": "yes",
+     "beats": [
+      [
+       7.0,
+       7.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The gecko's tongue flick and some of the long hold as a plain gecko (4.0 to 5.0 s), and part of the opening flame build-up, could be trimmed."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "nine-tailed fox shapeshifting into a gecko",
+     "happens": "A fox with red-tipped tails summons blue flames or drops, wraps into a blue orb and becomes a green gecko labelled \"like Gecko\", whose disguise then slips as fox tails and ears reappear before it turns back into the fox.",
+     "guess": "The browser user-agent string's \"like Gecko\": a browser that isn't Gecko claims to be like it so websites will treat it as compatible, while really being something else underneath.",
+     "sure": "yes",
+     "beats": [
+      [
+       5.5,
+       7.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The opening blue-drop flourish (0.5–1.5 s) could be shortened or cut, since the later one and the orb already show the magic."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a nine-tailed white and red fox that turns into a green gecko",
+     "happens": "The fox sprouts blue flames, curls into a glowing blue ball and comes out as a gecko labelled 'like Gecko', which then grows the fox's tails, ears and flames until it balls up again and turns back into the fox.",
+     "guess": "The browser user-agent string and spoofing: a browser claims to be 'like Gecko' (as in 'KHTML, like Gecko') to pass as another engine, while its real identity still shows through.",
+     "sure": "yes",
+     "beats": [
+      [
+       3.5,
+       4.0
+      ],
+      [
+       5.5,
+       7.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long stretch of plain gecko from 4.0 to 5.0 s could be shortened, and the initial idle fox could be trimmed."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a white nine-tailed fox that turns into a green gecko",
+     "happens": "A fox with a fan of red-tipped tails and blue flames wraps into a blue orb and comes out as a gecko labelled \"like Gecko\", which then sprouts the fox's tails and ears one stage at a time until it orbs back into the fox.",
+     "guess": "User-agent spoofing: a browser claims to be something else, as in the \"KHTML, like Gecko\" string, while its real identity still shows through.",
+     "sure": "yes",
+     "beats": [
+      [
+       4.0,
+       4.0
+      ],
+      [
+       3.0,
+       4.0
+      ],
+      [
+       5.5,
+       7.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long hold on the plain gecko from 4.0 to 5.0 s and the repeated flame stills at 1.0 to 1.5 s could be shortened."
+    }
+   }
+  }
+ },
  "hahakigami-kernel-mm": {
   "v1": {
    "name": "The hahakigami",
@@ -35143,6 +35351,426 @@
      ],
      "fun": 4,
      "extra": "Some of the repeated sweeping and the second raising of the broom at 8.0 s."
+    }
+   }
+  }
+ },
+ "baku-vmm": {
+  "v1": {
+   "name": "The baku",
+   "layer": "vmm",
+   "rarity": "mythic",
+   "version": "v1",
+   "src": "ideas/h4/baku-vmm.webp",
+   "seconds": 9.5,
+   "rule": "charm",
+   "sees": "yes",
+   "clicks": "partly",
+   "wait": 7.7,
+   "longest": 12.5,
+   "quick": true,
+   "fun": 4.0,
+   "took_for": "Catching guest crashes, or trapping guest faults",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "near",
+    "loop1": "near",
+    "named0": "near",
+    "named1": "near"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "a teal elephant-like beast in a flowery blanket, with a little old computer riding on it",
+     "doing": "the computer goes from a bad-dream error cloud to dozing, while the trunk holds a glowing red orb"
+    },
+    "see1": {
+     "card": 6,
+     "is": "a flowery elephant with a little old computer riding on it, both dozing",
+     "doing": "lowering its trunk and head to sleep while yellow bits scatter and the Zs fade"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "a patterned elephant carrying a sleeping beige computer",
+     "happens": "The computer's happy dream turns into a nightmare of a crashed computer, which the elephant grabs with its trunk, swallows and digests into sparkles while the computer sleeps on, until a happy dream returns.",
+     "guess": "A virtual device that takes in a guest machine's crash or panic so it is handled outside the guest, something like QEMU's pvpanic device.",
+     "sure": "no",
+     "beats": [
+      [
+       2.5,
+       3.5
+      ],
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The sparkles and the tail end of quiet sleeping after 7.5 s."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "Elephant-like dream eater carrying a sleeping computer",
+     "happens": "The computer's happy dream turns into a nightmare of a crashed computer, and the elephant sucks it up with its trunk, digests it in its glowing belly and puffs out sparkles while the computer sleeps on until a happy dream returns.",
+     "guess": "The layer beneath a virtual machine traps the guest's faulty or dangerous operations and handles them safely itself, so the guest carries on in its illusion of having real hardware.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long belly glow from 4.5 to 6.5 s could be much shorter."
+    },
+    "named0": {
+     "card": 2,
+     "is": "a teal elephant-like baku carrying a sleeping beige computer",
+     "happens": "The sleeping computer's happy dream turns into a nightmare of a crashed computer, which the baku grabs with its trunk, swallows and digests into sparkles while the computer sleeps on peacefully.",
+     "guess": "The layer under a virtual machine catching a guest's fault and absorbing it safely, so that a crash or bad operation is contained and doesn't spread.",
+     "sure": "no",
+     "beats": [
+      [
+       2.0,
+       3.5
+      ],
+      [
+       4.5,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long stretch of glowing belly could be shortened."
+    },
+    "named1": {
+     "card": 2,
+     "is": "a patchwork elephant-like baku carrying a sleeping beige computer",
+     "happens": "The computer on the baku's back has a nightmare about a crashed computer, the baku sucks it up with its trunk, digests it in its glowing belly and puffs it out as sparkles while the computer sleeps on happily.",
+     "guess": "The hypervisor traps a guest's faulting or dangerous operation and deals with it outside the virtual machine, so the guest carries on without noticing.",
+     "sure": "no",
+     "beats": [
+      [
+       1.0,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Much of the long digestion in the belly, from about 4.5 to 6.5 s."
+    }
+   }
+  }
+ },
+ "wisp-bandgap": {
+  "v1": {
+   "name": "The will-o'-the-wisp",
+   "layer": "bandgap",
+   "rarity": "mythic",
+   "version": "v1",
+   "src": "ideas/h3/wisp-bandgap.webp",
+   "seconds": 9.0,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 5.5,
+   "longest": 10.0,
+   "quick": true,
+   "fun": 3.8,
+   "took_for": "Quantum tunnelling",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 5,
+     "is": "a glowing green wisp spirit beside a stone pillar",
+     "doing": "diving into the pillar and lighting up its cracks from inside"
+    },
+    "see1": {
+     "card": 3,
+     "is": "a green glowing wisp spirit beside a stone pillar",
+     "doing": "waving, then shrinking into little sparks that drift around, leaving a wisp of smoke"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a glowing green flame-haired sprite beside a brick pillar",
+     "happens": "The sprite points at the pillar, melts into it and comes out on the other side, laughs and poses, then vanishes and regrows from a spark back on the left.",
+     "guess": "Quantum tunnelling: an electron gets through an energy barrier it couldn't climb over and appears on the far side.",
+     "sure": "yes",
+     "beats": [
+      [
+       3.0,
+       4.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "Most of the posing and laughing from 4.5 to 7.0 s, and some of the gesturing before it goes through."
+    },
+    "loop1": {
+     "card": 3,
+     "is": "a glowing green spirit and a stone pillar",
+     "happens": "A glowing sprite reaches toward a stone pillar, passes through it to the other side, laughs and poses, then shrinks away and reappears on the left.",
+     "guess": "Quantum tunnelling, where an electron gets through an energy barrier it could not classically climb over.",
+     "sure": "yes",
+     "beats": [
+      [
+       3.0,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Much of the posing and laughing from 4.5 to 7.0 s."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a glowing green flame sprite beside a brick wall",
+     "happens": "The sprite points at the stone pillar, vanishes, shows faintly inside the bricks, reappears on the other side, laughs and poses, then shrinks to a spark and returns to the left side.",
+     "guess": "Quantum tunnelling: a carrier passes through a potential barrier it lacks the energy to climb over, appearing on the other side.",
+     "sure": "yes",
+     "beats": [
+      [
+       3.0,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long laughing and posing from 4.5 to 7.0 s."
+    },
+    "named1": {
+     "card": 3,
+     "is": "green flame spirit beside a brick pillar",
+     "happens": "A glowing wisp points at a stone pillar, passes through it to the other side, laughs, then shrinks away and reappears on the left.",
+     "guess": "Quantum tunnelling, where an electron gets through a barrier it lacks the energy to climb over.",
+     "sure": "yes",
+     "beats": [
+      [
+       3.0,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The gesturing and laughing after the crossing, and the small drifting grey scrap."
+    }
+   }
+  }
+ },
+ "rowhammer-ept": {
+  "v1": {
+   "name": "The hammering woodpecker",
+   "layer": "ept",
+   "rarity": "error",
+   "version": "v1",
+   "src": "ideas/h6/rowhammer-ept.webp",
+   "seconds": 7.3,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 5.6,
+   "longest": 9.3,
+   "quick": false,
+   "fun": 3.0,
+   "took_for": "Rowhammer bit flips",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a little woodpecker with a red cap, beside a purple brick wall",
+     "doing": "pecking at the wall while yellow bricks light up, then pulling its head back to look"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a woodpecker, rainbow-glitching at first",
+     "doing": "clinging to a brick wall, pecking it, seeming to flip in from a mirrored rainbow shape into its normal blue self"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "A woodpecker with a red cap beside a purple brick wall",
+     "happens": "The woodpecker pecks at a highlighted row of bricks, bricks in the rows above and below turn yellow, and then the bird turns rainbow-coloured and tumbles upside down before returning to normal.",
+     "guess": "Rowhammer: repeatedly hammering one DRAM row flips bits in the neighbouring rows, which can corrupt extended page table entries and let a guest virtual machine reach host memory it shouldn't.",
+     "sure": "yes",
+     "beats": [
+      [
+       0,
+       2
+      ]
+     ],
+     "fun": 3,
+     "extra": "Much of the 4.0–6.5 s rainbow tumbling could be shortened, as could the second pair of yellow bricks."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a blue woodpecker with a red cap beside a purple brick wall",
+     "happens": "The woodpecker pecks while bricks turn yellow alternately below and above a pale row, then it turns rainbow, flips upside down and glitches back to normal.",
+     "guess": "Rowhammer: repeatedly hitting the memory rows on both sides of a victim row until a bit flips, here presumably in an extended page table entry to break out of a virtual machine.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       3.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "Some of the long rainbow stretch from 4.0 to 6.5 s could be shortened, since one clear flip would do."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a blue, red-capped woodpecker pecking a purple brick wall",
+     "happens": "It hammers one lighter row of bricks, bricks in the rows just above and below turn yellow, and then the bird goes rainbow, flips and glitches against the wall before returning to normal.",
+     "guess": "Rowhammer: repeatedly accessing one memory row flips bits in neighbouring rows, here corrupting extended page table entries so a virtual machine can reach memory it shouldn't.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "Most of the rainbow tumbling from 4.0 to 6.5 s could be cut or shortened, though it may hint at the escape that follows the bit flips."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a red-capped blue woodpecker pecking at a purple brick wall",
+     "happens": "The woodpecker hammers at one pale row of bricks, bricks in the rows just above and below it turn yellow one by one, and then the bird turns rainbow-glitchy and tumbles about beside the wall before returning to normal.",
+     "guess": "Rowhammer: repeatedly accessing one memory row flips bits in neighbouring rows, here corrupting extended page table entries so that a guest VM can break out into host memory.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       1.5
+      ],
+      [
+       1.5,
+       2.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "Much of the long rainbow tumble from 4.0 to 6.5 s could be cut or shortened; it suggests a payoff such as an escape but doesn't show clearly what was gained."
+    }
+   }
+  }
+ },
+ "yak-kernel": {
+  "v1": {
+   "name": "The endless yak",
+   "layer": "kernel",
+   "rarity": "error",
+   "version": "v1",
+   "src": "ideas/h6/yak-kernel.webp",
+   "seconds": 7.2,
+   "rule": "quick",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 2.3,
+   "longest": 4.2,
+   "quick": true,
+   "fun": 3.5,
+   "took_for": "Signed integer overflow",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "a pale blue buffalo with a number tag on its flank",
+     "doing": "walking along while its number counts from -4 toward zero, after shedding a rainbow dotted copy of itself"
+    },
+    "see1": {
+     "card": 2,
+     "is": "a chunky yak with a numbered tag",
+     "doing": "walking along, changing from brown-and-red to pale blue as its tag number drops from 3 to 2"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "A yak with a number on its saddle cloth, brown or icy blue",
+     "happens": "The yak's number counts up to 3, jumps to -4 as the yak turns blue with a rainbow afterimage, then counts up through the negatives to 0, where it is brown again.",
+     "guess": "Signed integer overflow in two's complement: adding one to the largest value (3 in a 3-bit number) wraps around to the most negative (-4).",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       2
+      ],
+      [
+       5,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The second lap repeats the first, and the rainbow ghost isn't needed to show the jump."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "a pixel yak with a number sign on its side",
+     "happens": "The number counts up to 3 and then jumps to -4 with a rainbow burst as the yak turns from brown to blue, and it keeps counting up through the negatives to 0, where it turns brown again.",
+     "guess": "Signed integer overflow in two's complement, where a 3-bit counter goes past its maximum of 3 and wraps around to -4.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       2.0
+      ],
+      [
+       5.0,
+       5.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second lap repeats the first, though it helps the loop read as a cycle."
+    },
+    "named0": {
+     "card": 2,
+     "is": "a walking pixel yak with a number on its flank, brown when positive and pale blue when negative",
+     "happens": "The number counts up 0, 1, 2, 3, then jumps to -4 as the yak turns blue with a rainbow glitch, and counts up through the negatives back to 0.",
+     "guess": "Signed counter wraparound: a fixed-width two's complement counter such as the kernel's jiffies overflows from its largest value to its most negative and just keeps going.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       2.0
+      ],
+      [
+       5.0,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The second lap repeats the first, and the rainbow ghost yak is decoration on top of the number and colour change."
+    },
+    "named1": {
+     "card": 2,
+     "is": "a chunky walking yak with a number sign on its side",
+     "happens": "The yak's number counts up from 0 to 3 while it is brown, then jumps to -4 with a rainbow burst as it turns blue, counts up again to 0 where it turns brown, and repeats.",
+     "guess": "Signed integer overflow in two's complement, where a kernel counter that passes its maximum wraps around to the most negative value and keeps counting.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       2.0
+      ],
+      [
+       5.0,
+       5.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second lap repeats the first, and the negative-to-zero stretch adds little beyond showing that the cycle never ends."
     }
    }
   }
@@ -35261,6 +35889,462 @@
    }
   }
  },
+ "cerberus-kernel-entry": {
+  "v1": {
+   "name": "Cerberus",
+   "layer": "kernel-entry",
+   "rarity": "mythic",
+   "version": "v1",
+   "src": "ideas/h1/cerberus-kernel-entry.webp",
+   "seconds": 9.6,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 7.8,
+   "longest": 12.6,
+   "quick": true,
+   "fun": 4.0,
+   "took_for": "System call checks at kernel entry",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 3,
+     "is": "A three-headed guard dog, Cerberus-style, with a snake tail",
+     "doing": "Sitting watch by a tiny white ghost-like thing while its side heads change colour and move, then a green check pops up, like it's approved something."
+    },
+    "see1": {
+     "card": 5,
+     "is": "a three-headed cerberus with a snake tail",
+     "doing": "shedding its fiery aura and extra heads until only one purple dog head is left"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "purple sleeping dog that sprouts three heads, with a snake tail",
+     "happens": "A ghost arrives, the dog wakes and grows two extra heads that each check it and show green ticks, then one shows a red cross, the dog flares up in flames at the ghost, the ghost vanishes, and the dog calms down and goes back to sleep.",
+     "guess": "Cerberus as the system call gatekeeper: each request from user space is validated by several checks (number, permissions, arguments) on entry to the kernel, and if any one fails the call is rejected.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       3.5,
+       6.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long sleeping stretch at the start and the settling down after the flames (about 8.0 to 9.0 s) could be shortened."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "Sleeping dog that becomes three-headed Cerberus",
+     "happens": "A little ghost arrives, the dog wakes and grows two extra heads that mark it with two ticks and then a cross, and the dog erupts in fire that drives the ghost off before settling back to sleep.",
+     "guess": "At system call entry, each request from a program must pass several permission and validity checks before the kernel acts on it, and a single failure gets it rejected.",
+     "sure": "yes",
+     "beats": [
+      [
+       3.5,
+       6.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The slow sleeping at the start and the wind-down after 7.5 s could be shortened."
+    },
+    "named0": {
+     "card": 1,
+     "is": "purple guard dog with a snake tail that sprouts two extra heads beside a little ghost",
+     "happens": "A sleeping dog wakes when a small ghost arrives, grows three heads that each mark it with a check or a cross, bursts into red flames when one head shows a cross, the ghost is blown away, and the dog calms down and goes back to sleep.",
+     "guess": "System call entry checking: when a user process asks to cross into the kernel, the request is validated on several counts (number, arguments, permissions), and if any check fails it is rejected.",
+     "sure": "yes",
+     "beats": [
+      [
+       3.5,
+       6.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long sleep at the start and the settling back down after the flames (about 7.5 to 9.0 s) could be shortened."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a purple guard dog with a snake tail that grows three heads",
+     "happens": "A sleeping dog wakes when a little white spirit arrives, sprouts extra heads that each show a tick or a cross, and after one cross it flares into flames that knock the spirit away before it settles back to sleep.",
+     "guess": "A system call is checked at the kernel's gate, with several validations such as call number, arguments and permissions, and if any one fails the request is rejected.",
+     "sure": "yes",
+     "beats": [
+      [
+       3.5,
+       6.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long sleep at the start, and the heads changing colour and shifting around before the ticks appear."
+    }
+   }
+  }
+ },
+ "mojibake-fish-libraries": {
+  "v1": {
+   "name": "The question-mark fish",
+   "layer": "libraries",
+   "rarity": "error",
+   "version": "v1",
+   "src": "ideas/h8/mojibake-fish-libraries.webp",
+   "seconds": 8.0,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 3.7,
+   "longest": 7.5,
+   "quick": true,
+   "fun": 3.0,
+   "took_for": "Mojibake: wrongly decoded text becoming replacement characters",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a chubby orange fish with puffy lips",
+     "doing": "swimming happily with a rainbow trail and music notes, then looking puzzled as question-mark boxes pop up"
+    },
+    "see1": {
+     "card": 4,
+     "is": "an orange fish with question-mark tiles",
+     "doing": "getting covered by a big black question-mark diamond that becomes its face, then winking"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a plump orange fish with puckered lips",
+     "happens": "The fish swims along singing music notes, then question-mark diamonds appear around it and pile up on its body until one giant diamond covers most of it.",
+     "guess": "Mojibake: a text-encoding library decoding bytes with the wrong or an unsupported encoding, so characters turn into the Unicode replacement character U+FFFD.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       4.0,
+       4.0
+      ],
+      [
+       5.5,
+       5.5
+      ],
+      [
+       7.0,
+       7.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The music notes and rainbow glitch bursts."
+    },
+    "loop1": {
+     "card": 4,
+     "is": "a singing goldfish swamped by question-mark diamonds",
+     "happens": "A goldfish sings musical notes, then black question-mark diamonds appear and stick to its body until one giant diamond covers most of it.",
+     "guess": "Text decoded with the wrong character encoding, so a library fills it with Unicode replacement characters (�) until it is unreadable.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       4.0,
+       4.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The rainbow bursts and part of the singing intro."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a chubby orange fish with puffy red lips",
+     "happens": "The fish swims while humming music notes, then black question-mark diamonds float up and stick to its body until one huge diamond covers most of it.",
+     "guess": "Text decoding gone wrong in a library: bytes read with the wrong or an invalid character encoding turn into the Unicode replacement character, U+FFFD (�).",
+     "sure": "yes",
+     "beats": [
+      [
+       4.0,
+       4.0
+      ],
+      [
+       5.5,
+       5.5
+      ],
+      [
+       7.0,
+       7.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The music notes and the rainbow glitch flashes."
+    },
+    "named1": {
+     "card": 4,
+     "is": "orange fish collecting question-mark tiles",
+     "happens": "A singing fish gets question-mark diamonds that stick to its body one after another until a single big one covers most of it.",
+     "guess": "Missing-glyph or unknown-character replacements (U+FFFD) spreading through text when a library decodes it with the wrong encoding.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       3.0,
+       6.0
+      ],
+      [
+       6.5,
+       7.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The music notes and the rainbow trails."
+    }
+   }
+  }
+ },
+ "nan-moth-microcode": {
+  "v1": {
+   "name": "The not-a-number moth",
+   "layer": "microcode",
+   "rarity": "error",
+   "version": "v1",
+   "src": "ideas/h8/nan-moth-microcode.webp",
+   "seconds": 8.5,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "named",
+   "wait": 2.4,
+   "longest": 5.0,
+   "quick": true,
+   "fun": 3.8,
+   "took_for": "A processor bug, or NaN",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "other",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "A fuzzy moth with \"NaN\" across its wings",
+     "doing": "Looking in a mirror that shows someone else each time, a frog then a fox, with a \"not equal\" sign and glitchy afterimages. It never sees itself."
+    },
+    "see1": {
+     "card": 2,
+     "is": "a yellow moth-bug with letters on its pink wings",
+     "doing": "looking at a mirror that shows a white bunny instead, with a not-equals sign; then the bunny vanishes and it faces us amid a rainbow pixel scatter"
+    },
+    "loop0": {
+     "card": 3,
+     "is": "a pink-winged moth with letters on it, looking into an oval mirror",
+     "happens": "The moth glitches in rainbow colours while the mirror shows a frog, then a cat, then a rabbit instead of its reflection, each marked with a not-equals sign.",
+     "guess": "A processor bug (erratum), where what the hardware actually does doesn't match what it should, the sort of thing a microcode update patches.",
+     "sure": "no",
+     "beats": [
+      [
+       1.5,
+       1.5
+      ],
+      [
+       4.0,
+       4.0
+      ],
+      [
+       6.0,
+       6.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The third animal and some of the rainbow trails."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "a moth marked NaN at a mirror",
+     "happens": "A moth with N, a, N on its wings and belly looks into a mirror that shows a frog, then a cat, then a rabbit, with a not-equal sign over each.",
+     "guess": "NaN (Not a Number), the floating-point value that never compares equal to anything, not even itself.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       1.5
+      ],
+      [
+       4.0,
+       4.0
+      ],
+      [
+       6.0,
+       6.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The rainbow trails, and one of the three reflections."
+    },
+    "named0": {
+     "card": 3,
+     "is": "a moth marked NaN facing a mirror",
+     "happens": "The moth looks in a mirror that shows a frog, then a cat, then a rabbit instead of itself, with a not-equals sign appearing each time.",
+     "guess": "NaN is not equal to anything, including itself, under IEEE 754 comparison.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       2.5
+      ],
+      [
+       3.5,
+       5.0
+      ],
+      [
+       5.5,
+       6.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The third reflection (rabbit), since two already make the point."
+    },
+    "named1": {
+     "card": 2,
+     "is": "pink-winged moth and a mirror",
+     "happens": "A moth marked with N's and a 3 looks into an oval mirror, sees a frog, then a cat, then a rabbit instead of itself, and a not-equals sign appears each time.",
+     "guess": "NaN in floating point, the value that never compares equal to anything, not even itself.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       2.5
+      ],
+      [
+       4.0,
+       5.0
+      ],
+      [
+       6.0,
+       6.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The rainbow afterimages, and two of the three reflected animals."
+    }
+   }
+  }
+ },
+ "domovoi-userspace": {
+  "v1": {
+   "name": "The domovoi",
+   "layer": "userspace",
+   "rarity": "mythic",
+   "version": "v1",
+   "src": "ideas/h0/domovoi-userspace.webp",
+   "seconds": 10.0,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 9.0,
+   "longest": 13.9,
+   "quick": true,
+   "fun": 3.8,
+   "took_for": "A daemon, a background service",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "A shaggy, bearded little house spirit beside a stove",
+     "doing": "Hanging around the fire, turning to face you, then happily holding a bowl of something red, with a heart above."
+    },
+    "see1": {
+     "card": 3,
+     "is": "a hairy, bearded little house spirit beside a stove",
+     "doing": "hugging something red with a heart, then the stove lights up and he cheers, glowing"
+    },
+    "loop0": {
+     "card": 4,
+     "is": "a shaggy, bearded house spirit tending a stove",
+     "happens": "The spirit comes out of the fire and feeds the stove, then holds out an empty bowl, sulks while the stove goes cold, gets the bowl filled, cheerfully relights the fire and melts back into it.",
+     "guess": "A daemon: a background process that quietly keeps a service running, which stops if it is starved of what it needs.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       3.0
+      ],
+      [
+       4.0,
+       8.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The celebrating from 8.0 to 9.0 s."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "shaggy bearded house spirit tending a stove",
+     "happens": "A flame turns into a shaggy, bearded creature that feeds the stove, holds out an empty bowl, sulks with its back half turned while the fire goes out, then gets the bowl filled, drinks happily as the fire returns, and turns back into a flame.",
+     "guess": "A daemon: a long-running background process, pictured as a house spirit, that quietly keeps a service running and needs to be looked after, or the service goes cold.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       4.0,
+       8.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The paper-feeding and turning around (2.0 to 3.5 s) and the closing cheer could be shortened or cut, though the flame transformations add charm."
+    },
+    "named0": {
+     "card": 4,
+     "is": "a shaggy bearded house spirit by a stove",
+     "happens": "The spirit appears from the fire, tends the stove with a stick, holds out an empty bowl, sulks while the stove goes cold, then gets the bowl filled, cheers up, relights the stove and turns back into flame.",
+     "guess": "A daemon: a background process that quietly keeps the system running and needs its resources, with service failing when it is starved of them.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       4.0,
+       8.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The stick poking from 2.0 to 3.0 s and the long celebration after 8.0 s."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a shaggy, bearded house spirit beside a brick stove",
+     "happens": "A spark from the stove turns into the shaggy old spirit, who feeds the fire, holds out an empty bowl, sulks while the stove goes cold, gets the bowl filled, cheers up as the fire returns, and melts back into a flame-like shape that goes into the stove.",
+     "guess": "A daemon: a long-running background process that quietly keeps the system going, and whose service stops if it is starved of what it needs, until it is supplied again.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       2.0,
+       3.0
+      ],
+      [
+       5.0,
+       7.0
+      ],
+      [
+       7.0,
+       8.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The turning and posing around 3.0–3.5 s and the extra celebrating at 8.5 s could be shortened."
+    }
+   }
+  }
+ },
  "gremlin-drivers": {
   "v1": {
    "name": "The gremlin",
@@ -35371,6 +36455,238 @@
      ],
      "fun": 4,
      "extra": "Some of the opening hold on the jammed propeller and one of the eyes-only frames could be trimmed."
+    }
+   }
+  }
+ },
+ "space-goose-smram": {
+  "v1": {
+   "name": "The goose from space",
+   "layer": "smram",
+   "rarity": "error",
+   "version": "v1",
+   "src": "ideas/h7/space-goose-smram.webp",
+   "seconds": 7.0,
+   "rule": "quick",
+   "sees": "partly",
+   "clicks": "named",
+   "wait": 2.8,
+   "longest": 4.5,
+   "quick": true,
+   "fun": 3.0,
+   "took_for": "SMRAM control bit toggled, or SMM guarding one",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "other",
+    "loop1": "other",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a pixel goose beside a 0111 bit readout, first digit dimmed",
+     "doing": "standing still, then popping its head up with a startled, cross-eyed look"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a plump grey-and-white duck with orange beak and feet, under the number 0011",
+     "doing": "standing mostly still, with its eye changing a little, maybe glancing or blinking"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a pixel-art goose under a four-bit number",
+     "happens": "A small spark falls in from the top left, the second bit flips from 0 to 1 with a glitchy flash and the goose stretches its neck up, then a second spark flips the bit back and the neck sinks down again.",
+     "guess": "A control bit in the SMRAM register, such as D_OPEN, being set to expose the normally hidden System Management RAM and then cleared to hide it again.",
+     "sure": "no",
+     "beats": [
+      [
+       1.0,
+       2.0
+      ],
+      [
+       4.5,
+       5.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second half of the long neck-up hold (about 2.5 to 4.0 s) could be shortened."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a pixel goose beneath a four-digit binary number",
+     "happens": "A small falling streak arrives, the second bit flips from 0 to 1 and the sitting goose stretches its neck up to look around, then after another streak the bit flips back to 0 and the goose settles down again.",
+     "guess": "An SMI handler in System Management Mode acting as watchdog over a protected control bit, such as BIOS write enable, waking when something sets it and staying alert until it is cleared back to 0.",
+     "sure": "no",
+     "beats": [
+      [
+       1.0,
+       2.0
+      ],
+      [
+       4.5,
+       5.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The long stretch from 2.5 to 4.0 s of the goose looking around could be shortened."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a pixel-art goose standing under a four-bit number, with a small falling comet",
+     "happens": "A streak falls from the sky, one bit flips from 0 to 1 with a glitch flash and the goose's neck shoots up, then a second streak comes and the bit flips back to 0 as the neck sinks down again.",
+     "guess": "A cosmic ray from space striking memory and flipping a single bit (a single-event upset, or soft error), here in protected SMRAM.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       2.0
+      ],
+      [
+       4.5,
+       5.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The long stretch from 2.0 to 4.0 s, where the goose only looks around, could be shortened."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a pixel-art goose standing beside a four-digit binary number",
+     "happens": "A little streak falls from the sky, the second bit flips from 0 to 1 with a glitch as the goose stretches its neck up to stare, then a second streak flips it back to 0 and the goose settles down again.",
+     "guess": "A cosmic ray causing a single-event upset, a random bit flip in memory, possibly one that firmware in System Management Mode catches and handles as a hardware memory error.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       2.0
+      ],
+      [
+       4.5,
+       5.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The long stretch from about 2.0 to 4.5 s of the goose looking around could be shortened, and the second flip back repeats the point."
+    }
+   }
+  }
+ },
+ "torn-chameleon-browser": {
+  "v1": {
+   "name": "The torn chameleon",
+   "layer": "browser",
+   "rarity": "error",
+   "version": "v1",
+   "src": "ideas/h7/torn-chameleon-browser.webp",
+   "seconds": 6.5,
+   "rule": "quick",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 1.4,
+   "longest": 3.2,
+   "quick": true,
+   "fun": 3.0,
+   "took_for": "screen tearing",
+   "grades": {
+    "see0": "partly",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a green pixel chameleon with red-blue glitchy edges",
+     "doing": "crouching behind a thin line, then stepping out with a rainbow dotted patch trailing behind it"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a green chameleon with a curled tail, in a browser-glitch style",
+     "doing": "glitching as it stands: a white line slices across and shifts its top half, then a rainbow pixel ghost flashes behind it before it looks normal again"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a pixel-art green chameleon with glitchy colored edges",
+     "happens": "The chameleon shifts left and right while a white horizontal line slices it so the top and bottom halves sit out of step, with rainbow dotted ghosts left where it was.",
+     "guess": "Screen tearing or a partial repaint, where the display shows parts of two different frames because drawing isn't synced to the refresh (what requestAnimationFrame and vsync help prevent).",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       1.0
+      ],
+      [
+       4.0,
+       4.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The eye movements and most of the held stills with the line (about 2.0–2.5 s and 4.5–5.0 s) could be shortened without losing the point."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a green pixel chameleon with glitchy colour fringes",
+     "happens": "The chameleon shifts right and later back left, and each time a white horizontal line cuts it so the top and bottom halves sit in different places for a moment, with rainbow dotted ghosts appearing around the moves.",
+     "guess": "Screen tearing, where the display shows parts of two different frames at once because drawing isn't synced to the refresh (vsync, or requestAnimationFrame in a browser).",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       1.0
+      ],
+      [
+       4.0,
+       4.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The long holds on the split pose (about 1.5 to 2.5 s and 4.5 to 5.0 s) could be shortened, and the red and cyan fringe isn't needed."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a green pixel chameleon with glitchy red-cyan edges",
+     "happens": "The chameleon shifts left and right while a white horizontal line slices it so the halves sit out of line, with rainbow dotted ghosts flashing as it jumps.",
+     "guess": "Screen tearing: the display shows parts of two different frames at once because drawing isn't synced to the screen refresh (vsync, which browser code follows with requestAnimationFrame).",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       1.0
+      ],
+      [
+       4.0,
+       4.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The rainbow dotted ghosts and the red-cyan fringe could go, since the sliced, offset body already shows the tear."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a green pixel-art chameleon with red and cyan glitch fringes",
+     "happens": "The chameleon shifts around while a white horizontal line repeatedly slices it so the top and bottom halves sit out of line, with rainbow dotted ghost copies flashing as it jumps position.",
+     "guess": "Screen tearing: the display shows parts of two different frames at once because drawing isn't synchronised with the screen refresh (vsync, which in a browser is what requestAnimationFrame is for).",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       1.0
+      ],
+      [
+       4.0,
+       4.0
+      ],
+      [
+       4.5,
+       4.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The rainbow dotted ghosts, and perhaps the red and cyan fringe, since the sliced and offset body already makes the point."
     }
    }
   }

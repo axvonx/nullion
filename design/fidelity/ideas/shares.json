@@ -1,0 +1,339 @@
+[
+ [
+  "hahakigami-kernel-mm",
+  [
+   "runtime"
+  ],
+  "A garbage collector sweeps too. Readers even took it for one."
+ ],
+ [
+  "leshy-runtime",
+  [
+   "browser",
+   "jit"
+  ],
+  "The same call, a different answer: true of a web page's scripts, and what the JIT compiler has to guess about."
+ ],
+ [
+  "golem-firmware",
+  [
+   "kernel-block"
+  ],
+  "The two bytes that wake him sit in the first sector of a disk."
+ ],
+ [
+  "gremlin-drivers",
+  [
+   "bus-fabric",
+   "firmware",
+   "kernel-block"
+  ],
+  "A fault that is gone when you look can sit in any hardware."
+ ],
+ [
+  "heisenbug-runtime",
+  [
+   "application",
+   "libraries",
+   "kernel",
+   "userspace"
+  ],
+  "Every programmer meets one, in every kind of program."
+ ],
+ [
+  "dead-beef-kernel-mm",
+  [
+   "libraries",
+   "drivers"
+  ],
+  "The same trick marks freed memory in libraries and in drivers."
+ ],
+ [
+  "half-flashed-dodo-firmware",
+  [
+   "drivers"
+  ],
+  "Gadgets with their own small software break the same way."
+ ],
+ [
+  "two-generals-internet",
+  [
+   "kernel-sched"
+  ],
+  "Two parties who can never be sure the other one knows."
+ ],
+ [
+  "cow-kernel-mm",
+  [
+   "userspace"
+  ],
+  "A program that starts a copy of itself shares its memory this way."
+ ],
+ [
+  "pointer-dog-runtime",
+  [
+   "libraries",
+   "kernel"
+  ],
+  "Libraries and kernels written in C are full of pointers."
+ ],
+ [
+  "hot-potato-runtime",
+  [
+   "browser",
+   "libraries"
+  ],
+  "Errors are thrown and caught there too."
+ ],
+ [
+  "self-ladder-runtime",
+  [
+   "browser",
+   "userspace"
+  ],
+  "Endless recursion fells scripts and programs alike."
+ ],
+ [
+  "one-key-runtime",
+  [
+   "kernel-sched"
+  ],
+  "One key, many who want it: any lock."
+ ],
+ [
+  "echo-hare-internet",
+  [
+   "userspace"
+  ],
+  "Ping is also a command people type."
+ ],
+ [
+  "marmot-internet",
+  [
+   "drivers",
+   "bus-fabric"
+  ],
+  "Try again later, and wait longer each time: devices do it as well."
+ ],
+ [
+  "shuffle-buntings-internet",
+  [
+   "uarch"
+  ],
+  "Out of order on the way, put back in order at the end."
+ ],
+ [
+  "rabbit",
+  [
+   "kernel"
+  ],
+  "The kernel is the one who has to feed them."
+ ],
+ [
+  "possum-userspace",
+  [
+   "kernel"
+  ],
+  "It is the kernel's list that the zombie stays on."
+ ],
+ [
+  "heron-kernel",
+  [
+   "kernel-mm",
+   "userspace"
+  ],
+  "It comes when memory runs out, and it takes a program."
+ ],
+ [
+  "panic-hen-kernel",
+  [
+   "drivers"
+  ],
+  "Most often a driver is the reason."
+ ],
+ [
+  "raccoon-kernel",
+  [
+   "kernel-mm",
+   "ept"
+  ],
+  "Memory is washed before anybody else gets it, there too."
+ ],
+ [
+  "tick-clock-kernel-arch",
+  [
+   "kernel-sched",
+   "firmware"
+  ],
+  "The tick is what lets the scheduler take turns."
+ ],
+ [
+  "sch-tongs-kernel-sched",
+  [
+   "runtime",
+   "kernel-vfs"
+  ],
+  "Two programs, two locks, nobody lets go: happens everywhere."
+ ],
+ [
+  "sheep-kernel-sched",
+  [
+   "internet"
+  ],
+  "Web servers know the same stampede."
+ ],
+ [
+  "b6-r1-key-ring-1",
+  [
+   "kernel-arch",
+   "drivers"
+  ],
+  "Spinning for a lock is what you do where you may not sleep."
+ ],
+ [
+  "tear-calendar-libraries",
+  [
+   "kernel",
+   "kernel-vfs"
+  ],
+  "File dates and clocks run out on the same day."
+ ],
+ [
+  "ant-libraries",
+  [
+   "internet"
+  ],
+  "One small service can hold up half the internet, too."
+ ],
+ [
+  "relay-moth-drivers",
+  [
+   "cmos"
+  ],
+  "A relay was the transistor of its day."
+ ],
+ [
+  "fever-haze-uarch",
+  [
+   "ring-2",
+   "drivers"
+  ],
+  "Something has to watch the temperature and turn the fans."
+ ],
+ [
+  "ghost-drawer-uarch",
+  [
+   "browser",
+   "kernel"
+  ],
+  "Browsers and kernels both had to be rebuilt because of it."
+ ],
+ [
+  "cricket-me-minix-user",
+  [
+   "ring-3"
+  ],
+  "That is where it hides."
+ ],
+ [
+  "b6-vmm-jack-vmm",
+  [
+   "ring-1"
+  ],
+  "One floor down is where it lands."
+ ],
+ [
+  "domovoi-userspace",
+  [
+   "me-minix-user"
+  ],
+  "MINIX is made of little helpers that work unseen."
+ ],
+ [
+  "cerberus-kernel-entry",
+  [
+   "internet",
+   "ring-2"
+  ],
+  "He gave the login system Kerberos its name."
+ ],
+ [
+  "fate-kernel-sched",
+  [
+   "runtime",
+   "userspace"
+  ],
+  "Threads are spun and cut there."
+ ],
+ [
+  "wisp-bandgap",
+  [
+   "cmos"
+  ],
+  "In very small transistors, tunnelling is a real leak."
+ ],
+ [
+  "baku-vmm",
+  [
+   "ring-1"
+  ],
+  "The hypervisor cleans up after the dream."
+ ],
+ [
+  "kitsune-browser",
+  [
+   "internet",
+   "vmm"
+  ],
+  "Pretending to be something else is an old habit there."
+ ],
+ [
+  "rowhammer-ept",
+  [
+   "kernel-mm",
+   "smram"
+  ],
+  "It is the memory itself that gives way."
+ ],
+ [
+  "yak-kernel",
+  [
+   "libraries",
+   "runtime"
+  ],
+  "Any counter can run out of room."
+ ],
+ [
+  "space-goose-smram",
+  [
+   "kernel-mm",
+   "uarch"
+  ],
+  "Particles do not care whose memory it is."
+ ],
+ [
+  "torn-chameleon-browser",
+  [
+   "application",
+   "drivers"
+  ],
+  "Any window can tear, and it is the graphics driver's job to stop it."
+ ],
+ [
+  "mojibake-fish-libraries",
+  [
+   "internet",
+   "browser",
+   "application"
+  ],
+  "Broken letters turn up wherever text travels."
+ ],
+ [
+  "nan-moth-microcode",
+  [
+   "runtime",
+   "bytecode"
+  ],
+  "In JavaScript, the first thing people learn about it is that it is not equal to itself."
+ ]
+]

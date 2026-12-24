@@ -1,0 +1,92 @@
+[
+ {
+  "id": "space-goose",
+  "name": "The goose from space",
+  "tagline": "One small change, seven steps up.",
+  "look": "A white and grey goose stands about, with the number 0011 over her back. A tiny spark falls from above and hits one of the noughts. It turns into a one, 0111, and in the same moment her neck is twice as long. She stares, and looks down at how far away the rest of her is. Another spark hits the same digit, and number and neck are as they were.",
+  "why": "A particle from space can flip one bit in a memory chip, and the computer goes on working with the wrong value.",
+  "means": "A single flipped bit. Inside a computer every number is a row of ones and noughts. Particles from space set off showers in the air, and now and then one of them turns a 0 in a memory chip into a 1. Nothing is broken, but the number is suddenly another one: here 0011, which is 3, becomes 0111, which is 7, and that number is how long her neck is. Memory with error correction finds such a flip and puts it right; ordinary memory usually cannot tell.",
+  "source": "checked: https://en.wikipedia.org/wiki/Soft_error, https://en.wikipedia.org/wiki/Single-event_upset and https://en.wikipedia.org/wiki/ECC_memory (one particle can change one memory cell without damaging it; most one-off memory errors come from cosmic rays, by way of neutrons; memory with error correction repairs single flips, most other memory cannot notice them) and https://en.wikipedia.org/wiki/System_Management_Mode (SMRAM is a hidden piece of ordinary memory)",
+  "dup": "The other glitches break the whole animal. Here one digit changes, and with it one thing about her.",
+  "refs": [
+   {
+    "file": "refs/goose-long-neck.jpg",
+    "title": "A hybrid goose standing in water",
+    "author": "Nils",
+    "licence": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/observations/53080280"
+   },
+   {
+    "file": "refs/goose-front.jpg",
+    "title": "Greylag goose, from the front",
+    "author": "olmagon",
+    "licence": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/observations/281640151"
+   },
+   {
+    "file": "refs/goose-head.jpg",
+    "title": "Head of a hybrid greylag goose",
+    "author": "Diego González Dopico",
+    "licence": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/observations/413979988"
+   }
+  ],
+  "took": "The straight upright neck on a heavy, boat-shaped body comes from the first photograph, the broad orange bill from the second, the grey head and the way the bill runs into it from the third. A grey head and orange feet keep her from looking like a swan when her neck is long. Three ways of telling it were drawn: longer legs, a sleeping goose struck by the spark herself, and the spark striking a number over her back. With long legs she looked like another bird, and asleep the spark only seemed to wake her. With the number you see what is hit, and what comes of it.",
+  "layers": [
+   {
+    "layer": "smram",
+    "form": "The goose from space",
+    "differs": "Two sparks and one digit: the length of her neck is the number over her back, 3 steps or 7, and the two are one bit apart. She stays where she is; it is her head that jumps, by 4 steps of the same length as in the other glitches, and it leaves a rainbow copy behind.",
+    "rarity": "error",
+    "sketch": "space-goose-smram",
+    "means": "A single flipped bit. Inside a computer every number is a row of ones and noughts. Particles from space set off showers in the air, and now and then one of them turns a 0 in a memory chip into a 1. Nothing is broken, but the number is suddenly another one: here 0011, which is 3, becomes 0111, which is 7, and that number is how long her neck is. Memory with error correction finds such a flip and puts it right; ordinary memory usually cannot tell.",
+    "reason": "A true and rather unbelievable fact, and cause and effect are both in the picture: one digit, one neck."
+   }
+  ]
+ },
+ {
+  "id": "torn-chameleon",
+  "name": "The torn chameleon",
+  "tagline": "Please wait. The rest of it is on its way.",
+  "look": "A green chameleon takes a step, but only below a sharp line: its legs are already over there, and its body and head are still here. The legs stop and tap a foot, the head looks down after them and shakes. Then it is whole again and very pleased. It steps back, and now everything below its eyebrows has gone back without its crest, and it looks up for it.",
+  "why": "When a new picture arrives while the screen is still being drawn, part of the screen shows the old one and part the new one.",
+  "means": "Screen tearing. The screen is drawn line by line, and if a new picture arrives while it is still being drawn, one part shows the old picture and the other the new one. Anything that has moved in between is cut in two, and the halves no longer line up. Browsers and games avoid it by waiting until the screen has finished before they swap pictures.",
+  "source": "checked: https://en.wikipedia.org/wiki/Screen_tearing (parts of several pictures in one drawing of the screen; the line moves; seen most in things that move sideways; prevented by waiting for the screen to finish) and https://en.wikipedia.org/wiki/Chameleon (its colour can shift from green to yellow, orange or red; each eye turns for itself) | from memory: browsers wait for the screen too",
+  "dup": "The guessing chameleon next door changes shape and colour to copy what it expects. This one stays green and whole in itself; it is the screen that shows two moments at once. The half-updated dodo is old below and new above, for good; here both halves are the same animal, the cut comes and goes, and it is at another height each time.",
+  "refs": [
+   {
+    "file": "refs/chameleon-panther.jpg",
+    "title": "Panther chameleon on a branch",
+    "author": "Flavien Saboureau",
+    "licence": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/observations/209806366"
+   },
+   {
+    "file": "refs/chameleon-road.jpg",
+    "title": "Veiled chameleon crossing a road",
+    "author": "Jacky Judas",
+    "licence": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/observations/98347793"
+   },
+   {
+    "file": "refs/chameleon-veiled.jpg",
+    "title": "Young veiled chameleon",
+    "author": "Daily Anole",
+    "licence": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/observations/88713640"
+   }
+  ],
+  "took": "The pale stripe along the side and the tail rolled up like a spring come from the first photograph, the bent legs and the walk on open ground from the second, the tall crest, arched back and two-toed feet from the third. Three ways of telling it were drawn: several narrow strips at once, a line that turned it from green to orange, and a plain shift. The strips hid the animal, and the change of colour drew all the attention to itself. With the shift alone you see what is wrong: the legs are here and the head is there.",
+  "layers": [
+   {
+    "layer": "browser",
+    "form": "The torn chameleon",
+    "differs": "Above and below the line it is in two places, 8 steps apart, and each part jumps for itself. Its jumps are always 1, 2, 4 or 8 steps of the same length, as when one bit of a number flips, and each leaves a rainbow copy behind.",
+    "rarity": "error",
+    "sketch": "torn-chameleon-browser",
+    "means": "Screen tearing. The screen is drawn line by line, and if a new picture arrives while it is still being drawn, one part shows the old picture and the other the new one. Anything that has moved in between is cut in two, and the halves no longer line up. Browsers and games avoid it by waiting until the screen has finished before they swap pictures.",
+    "reason": "Everybody has seen a torn picture and few know the word; legs that wait for their head explain it at once."
+   }
+  ]
+ }
+]

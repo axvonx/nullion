@@ -1,0 +1,54 @@
+[
+ {
+  "id": "domovoi",
+  "name": "The domovoi",
+  "tagline": "The house is warm. Did you ever ask why?",
+  "look": "A small hairy old man with yellow eyes, pointed ears, a long grey beard and bast shoes, beside a whitewashed stove. Embers fly out of the stove and cool into his hair. He pushes a birch log into the fire, then holds out an empty bowl under a grey, empty heart. Nobody thanks him, so he puts the bowl down, bristles, folds his arms and turns away, and the stove goes out and turns cold and blue. A pink heart and a bowl of milk appear; he peeks, drinks, and the fire leaps up again. Glowing, he goes back into it hair by hair.",
+  "why": "In the stories the domovoi lives behind the stove and looks after the house at night, and makes trouble when he is slighted. A daemon is a program that works in the background in the same way: nobody gives it a thought until it stops.",
+  "source": "checked by reading: https://en.wikipedia.org/wiki/Domovoy (old grey-haired man with flashing eyes, offered what is left of the evening meal, may leave when angered) | https://www.gw2ru.com/arts/1618-meet-domovoy-russian-home-spirit (lives behind or under the stove, tends the animals at night, throws things when offended, is carried to a new house in an old bast shoe or with burning coals) | https://en.wikipedia.org/wiki/Daemon_(computing) (runs in the background, not under a user's direct control; named at MIT's Project MAC around 1963 after Maxwell's demon) | from search summaries only: that he keeps the stove burning, does small chores at night and is offered milk. Ours: the fire going out when he sulks, and his hair being made of embers. The word daemon does not come from the domovoi.",
+  "dup": "The hahakigami is a broom that wakes and sweeps. This is a spirit who keeps a fire going, and the joke is what happens when he stops.",
+  "refs": [
+   {
+    "file": "refs/domovoi-bilibin.jpg",
+    "title": "Domovoi Bilibin.jpg",
+    "author": "Ivan Bilibin, 1934",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Domovoi_Bilibin.jpg"
+   },
+   {
+    "file": "refs/vladimirov.jpg",
+    "title": "Василий Владимиров. Домовой.jpg",
+    "author": "Vasily Vladimirov, early 20th century",
+    "licence": "Public domain (Russia)",
+    "url": "https://commons.wikimedia.org/wiki/File:Василий_Владимиров._Домовой.jpg"
+   },
+   {
+    "file": "refs/kustodiev.jpg",
+    "title": "Купчиха и домовой.jpg",
+    "author": "Boris Kustodiev, 1922",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Купчиха_и_домовой.jpg"
+   },
+   {
+    "file": "refs/stove.jpg",
+    "title": "Russian stove, Ignition 02.jpg",
+    "author": "Andrew Pertsev",
+    "licence": "CC0 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Russian_stove,_Ignition_02.jpg"
+   }
+  ],
+  "took": "The wild hair, staring eyes, big hands and the white stove with its arched mouth come from Bilibin's drawing, the long shaggy coat and yellow eyes from Vladimirov's postcard, the brown fur lit by a stove from Kustodiev's painting, and the fire laid deep inside white brick from the photograph. The stove version was drawn first and then held against two rough ones: he stacks the bowls and knocks them over, and he moves house in an old shoe. The stove stayed, because a fire that goes out shows what is lost when he stops; the bowls only showed a mess, and the shoe looked like a boat.",
+  "layers": [
+   {
+    "layer": "userspace",
+    "form": "The domovoi",
+    "differs": "He comes out of the fire, feeds it, waits with an empty bowl and sulks until the stove goes cold. A heart and a bowl of milk bring him and the fire back.",
+    "rarity": "mythic",
+    "sketch": "domovoi-userspace",
+    "means": "A background service, which Unix calls a daemon: a program that starts by itself, has no window and keeps something running for everybody else. Here that something is the fire. You notice the service only when it stops; get it going again and all is well.",
+    "reason": "The old house spirit and the background program do the same job, and one look at the cold stove tells you why both matter."
+   }
+  ],
+  "means": "A background service, which Unix calls a daemon: a program that starts by itself, has no window and keeps something running for everybody else. Here that something is the fire. You notice the service only when it stops; get it going again and all is well."
+ }
+]

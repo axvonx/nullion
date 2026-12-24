@@ -14,14 +14,16 @@ SIMPLE = {x['sketch']: dict(x, dir=f.parent.name) for f in R.glob('c[0-9]*/simpl
 SIGN = {x['sketch']: dict(x, dir=f.parent.name) for f in R.glob('d[0-9]*/signs.json') for x in json.loads(f.read_text())} # the redraws with a symbol or effect (BRIEF-SIGNS.md)
 REVD = {x['sketch']: dict(x, dir=f.parent.name) for f in R.glob('e[0-9]*/revised.json') for x in json.loads(f.read_text())} # redraws after the verdicts (BRIEF-REVISE.md)
 QUICK = {x['sketch']: dict(x, dir=f.parent.name) for f in R.glob('f[0-9]*/quick.json') for x in json.loads(f.read_text())} # shorter ones for what read slowly (BRIEF-QUICK.md)
-REDO = {x['sketch']: dict(x, dir=f.parent.name) for f in R.glob('g[0-9]*/redo.json') for x in json.loads(f.read_text())} # what the owner asked to change ('fix') and richer ones for the rarer critters ('grand') (BRIEF-RARITY.md)
+REDO = {x['sketch']: dict(x, dir=f.parent.name) for f in R.glob('[gh][0-9]*/redo.json') for x in json.loads(f.read_text())} # what the owner asked to change ('fix') and richer ones for the rarer critters ('grand') (BRIEF-RARITY.md)
 RARE = {k: (r, why) for r, d in json.loads((R / 'rarities.json').read_text()).items() for k, why in d.items()} # sketch -> its new rarity and why; the rest keep theirs
 READ = json.loads((R / 'readable/final.json').read_text()); SETTLED = json.loads((R / 'reviews/picks-1.json').read_text()) # sketch -> version -> what blind readers made of it (read_glance.py); the owner's picks a round earlier
 VD = json.loads((R / 'verdicts/final.json').read_text()); MOVES = json.loads((R / 'verdicts/moves.json').read_text()); PICK = json.loads((R / 'reviews/picks.json').read_text()) # sketch -> the reviewers' verdict; card -> the owner's pick
 RV = json.loads((R / 'reviews/final.json').read_text()) if (R / 'reviews/final.json').exists() else {} # sketch -> { default, comments: { v1: ..., simple: ... } }
 REV = {x['sketch'] for f in R.glob('revise/a*.json') for x in json.loads(f.read_text())} # yesterday's redraws: only their pick keys need this now
 def key_of(c, l): return f'{c["id"]}@{l["home"]}' + ('+2' if c['dir'][0] == 'a' and l['sketch'] in REV else '') # the same keys as before, so marks already made stay
-def fresh_(c, l): return l['sketch'] in REDO or c['dir'][0] == 'g' # drawn this round: waits for a pick, whatever the owner said about the version before
+def fresh_(c, l):
+    if l['sketch'] not in REDO and c['dir'][0] not in 'gh': return False
+    o = PICK.get(key_of(c, l)); return not o or o['pick'] == 'change' or l['sketch'] in REDO and o['version'] != REDO[l['sketch']]['kind'] # drawn this round: waits for a pick, whatever the owner said about the version before
 def gone(c, l):
     if fresh_(c, l): return False
     o = PICK.get(key_of(c, l)); return o['pick'] == 'drop' if o and o['pick'] != 'change' else VD.get(l['sketch'], {}).get('verdict') == 'drop' # removed: the owner dropped it, or the reviewers did and the owner has not kept it
@@ -38,14 +40,14 @@ def sc(t): # sentence case: the owner's rule for all page text
     return re.sub(r'(?<=[ -])([A-Z][a-z][\w\'’]*)', lambda m: m[1] if m[1] in PROPER else m[1].lower(), t)
 RAR = ['common', 'uncommon', 'rare', 'epic', 'legendary', 'mythic', 'error']
 HEAD = {}
-for d in sorted(R.glob('[abceg][0-9]*/'), key=lambda p: (p.name[0], int(p.name[1:]))):
+for d in sorted(R.glob('[abcegh][0-9]*/'), key=lambda p: (p.name[0], int(p.name[1:]))):
     f = d / 'final.json'
     if not f.exists():
-        if d.name[0] not in 'eg': bad.append(f'{d.name}: no final.json') # an e set may hold redraws only
+        if d.name[0] not in 'egh': bad.append(f'{d.name}: no final.json') # an e set may hold redraws only
         continue
     for c in json.loads(f.read_text()):
         c['dir'] = d.name
-        if d.name[0] == 'g': [VD.setdefault(l['sketch'], dict(verdict='keep', version='v1', means=l.get('means'), reason=l.get('reason'))) for l in c['layers']]
+        if d.name[0] in 'gh': [VD.setdefault(l['sketch'], dict(verdict='keep', version='v1', means=l.get('means'), reason=l.get('reason'))) for l in c['layers']]
         for l in c['layers']: l['rarity'] = RARE.get(l['sketch'], (l['rarity'],))[0]
         for l in c['layers']: l['home'] = l['layer']; l['layer'] = MOVES.get(l['sketch'], l['layer']); l['form'] = REVD.get(l['sketch'], {}).get('name') or l['form']; l['old'] = l['form']; l['form'] = QUICK[l['sketch']].get('name') or l['form'] if l['sketch'] in QUICK and (PICK[key_of(c, l)]['version'] if PICK.get(key_of(c, l), {}).get('pick') == 'keep' else VD[l['sketch']]['version']) == 'quick' else l['form'] # home: where it was when the owner picked
         for k in ('id', 'name', 'tagline', 'look', 'why', 'dup'):
@@ -95,7 +97,7 @@ def tile(c, l):
     rf = ''.join(f'<a href="{e(r["url"])}" target="_blank" rel="noopener"><img loading="lazy" src="{e(pic(c, r))}" alt="{e(r["title"])}"></a>' for r in c.get('refs', []) if pic(c, r))
     cr = '; '.join(f'{e(r["author"])}, {e(r["licence"])}' for r in c.get('refs', []) if pic(c, r))
     sk = l['sketch']; k = key_of(c, l); V = versions(c['dir'], l); com = RV.get(sk, {}).get('comments', {}); vd = VD.get(sk, {}); own = PICK.get(k); re_ = REDO.get(sk); now = fresh_(c, l); was = [x[0] for x in V if x[0] not in ('simple', 'sign', 'rev', 'quick', 'fix', 'grand')][-1]
-    dv = own['version'] if own and own['pick'] == 'keep' and not now else vd.get('version') or RV.get(sk, {}).get('default') or V[-1][0]; cur = next(x for x in V if x[0] == dv); new = c['dir'][0] == 'g'
+    dv = own['version'] if own and own['pick'] == 'keep' and not now else vd.get('version') or RV.get(sk, {}).get('default') or V[-1][0]; cur = next(x for x in V if x[0] == dv); new = c['dir'][0] in 'gh' and now
     tags = ' '.join(filter(None, ['differ' if differ(c, l) else '', 'new' if now else '', 'hard' if not gone(c, l) and READ.get(sk, {}).get(dv, {}).get('rule') in ('mend', 'cut') and not whole(READ[sk][dv]) else '', 'open' if now else '', 'gone' if gone(c, l) else '']))
     txt = lambda key: re_['differs'] if key in ('fix', 'grand') else QUICK[sk]['differs'] if key == 'quick' else REVD[sk]['differs'] if key == 'rev' else SIGN[sk]['differs'] if key == 'sign' else SIMPLE[sk]['differs'] if key == 'simple' else l['differs'] if key == was else '' # what happens is only written down for some versions
     called = lambda key: sc(re_.get('name') or l['form']) if key in ('fix', 'grand') else sc(QUICK[sk].get('name') or l['old']) if key == 'quick' else l['old'] # a redraw may have its own name and meaning; both follow the version shown
@@ -108,7 +110,7 @@ def tile(c, l):
     did = f'<p class="did"><b>Changed</b> {e(done)}</p>' if done else ''
     verdict = f'<p class="vd">{badge("bot", vd["verdict"])}{"Keep" if vd["verdict"] == "keep" else "Drop"}. {e(vd["reason"])}</p>' if vd else ''
     return f'''<article class="t{" gone" if gone(c, l) else ""}" data-k="{e(k)}" data-n="{e(l["form"])}" data-l="{e(NAME[l["layer"]])}" data-r="{l["rarity"]}" data-s="{tags}" data-v="{dv}" data-own="{own["pick"] if own and not now else ""}" data-note="{e(own["note"]) if own and not now else ""}" data-fill="{vd.get("verdict", "")}"><div class="pw"><img class="sp" loading="lazy" width="150" height="120" src="ideas/{e(cur[2])}" alt="{e(l["form"])}"><div class="bs">{badges}</div></div>{strip}
-<h3><span><span class="nm">{e(l["form"])}</span>{" <i>your idea</i>" if c.get("idea") == "owner" else " <i>new</i>" if new else " <i>changed</i>" if re_ and re_["kind"] == "fix" else " <i>grander</i>" if re_ else ""}</span><span class="r {l["rarity"]}" data-t="{l["rarity"]}">{l["rarity"]}</span></h3>{f'<p class="rw">{e(RARE[sk][1])}</p>' if RARE.get(sk, (0, ""))[1] else ""}{f'<p class="means"><b>What it means</b> <span class="mn">{e(means(dv))}</span></p>' if vd else ""}<p class="does">{e(txt(dv))}</p><p class="rd">{rd(sk, dv)}</p>{said}{did}{verdict}{f'<p class="also"><b>{e(c["name"])}</b>, also in {others}</p>' if others else ''}
+<h3><span><span class="nm">{e(l["form"])}</span>{" <i>your idea</i>" if c.get("idea") == "owner" else " <i>new</i>" if new else " <i>changed</i>" if now and re_["kind"] == "fix" else " <i>grander</i>" if now else ""}</span><span class="r {l["rarity"]}" data-t="{l["rarity"]}">{l["rarity"]}</span></h3>{f'<p class="rw">{e(RARE[sk][1])}</p>' if RARE.get(sk, (0, ""))[1] else ""}{f'<p class="means"><b>What it means</b> <span class="mn">{e(means(dv))}</span></p>' if vd else ""}<p class="does">{e(txt(dv))}</p><p class="rd">{rd(sk, dv)}</p>{said}{did}{verdict}{f'<p class="also"><b>{e(c["name"])}</b>, also in {others}</p>' if others else ''}
 <details><summary>More about it</summary><p class="com">{e(com.get(dv, ""))}</p><p>{e(REVD.get(sk, {}).get("look") or c["look"])}</p><p>{e(REVD.get(sk, {}).get("why") or c["why"])}</p><p><b>Duplicate check.</b> {e(c["dup"])}</p>{f'<div class="refs">{rf}</div><p class="cap">{e(c.get("took") or "")} Pictures: {cr}.</p>' if rf else '<p class="cap">Drawn without a reference picture.</p>'}</details>
 <div class="pick"><label><input type="radio" name="{e(k)}" value="keep"><span>Keep</span></label><label><input type="radio" name="{e(k)}" value="change"><span>Change</span></label><label><input type="radio" name="{e(k)}" value="drop"><span>Drop</span></label></div><details class="nd"><summary>Add a note</summary><input class="note" aria-label="Note on {e(l["form"])}" placeholder="Note"></details></article>'''
 whole = lambda x: x['rule'] in ('mend', 'charm') and x['clicks'] == 'alone' # nobody needed the name, but a half-second look at a bad moment was not enough
@@ -135,7 +137,7 @@ def sec(l, nm):
     say = f'Nothing changed. {len(on)} waiting for you' if on else 'Settled'
     return f'<section id="{l}" class="same"><details class="lay"><summary><header>{head}<span class="say">{say}</span></header></summary>' + ('<button class="all" type="button">Agree with all here</button>' if on else '') + f'{body}</details></section>'
 import rarity_ as RA
-secs = RA.section(C, NAME, dict(tile_src=lambda c, l: next(x for x in versions(c['dir'], l) if x[0] == ((PICK.get(key_of(c, l)) or {}).get('version') if (PICK.get(key_of(c, l)) or {}).get('pick') == 'keep' and not fresh_(c, l) else VD[l['sketch']]['version']))[2], key=key_of, fresh=fresh_, redo=REDO, called=lambda c, l: sc(REDO.get(l['sketch'], {}).get('name') or l['form']), txt=lambda c, l: REDO[l['sketch']]['differs'] if l['sketch'] in REDO else (QUICK.get(l['sketch']) or REVD.get(l['sketch']) or SIGN.get(l['sketch']) or SIMPLE.get(l['sketch']) or l)['differs']), partial) + ''.join(sec(l, nm) for l, nm in LAYERS)
+secs = RA.section(C, NAME, dict(tile_src=lambda c, l: next(x for x in versions(c['dir'], l) if x[0] == ((PICK.get(key_of(c, l)) or {}).get('version') if (PICK.get(key_of(c, l)) or {}).get('pick') == 'keep' and not fresh_(c, l) else VD[l['sketch']]['version']))[2], key=key_of, fresh=fresh_, live=lambda c, l: l['sketch'] not in GONE and not gone(c, l), why=lambda k: RARE.get(k, ('', ''))[1], called=lambda c, l: sc(REDO.get(l['sketch'], {}).get('name') or l['form']), txt=lambda c, l: REDO[l['sketch']]['differs'] if l['sketch'] in REDO else (QUICK.get(l['sketch']) or REVD.get(l['sketch']) or SIGN.get(l['sketch']) or SIMPLE.get(l['sketch']) or l)['differs']), partial) + ''.join(sec(l, nm) for l, nm in LAYERS)
 share = re.search(r'<ul class="share">.*?</ul>', (R / 'a0' / 'share.html').read_text(), re.S)[0]
 share = re.sub(r'<input[^>]*>\s*', '', share).replace('class="s"', 'class="yes"') # all five ticked by the owner, 2026-12-24
 page = (R / 'lib' / 'page.tpl.html').read_text().replace('%%SECS%%', secs).replace('%%NAV%%', ''.join(f'<a href="#{l}">{e(nm)}</a>' for l, nm in LAYERS)).replace('%%SHARE%%', share).replace('%%N%%', str(n)).replace('%%C%%', str(len(C)))

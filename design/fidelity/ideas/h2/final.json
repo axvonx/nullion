@@ -1,0 +1,54 @@
+[
+ {
+  "id": "fate",
+  "name": "The Fate",
+  "tagline": "She'll be with you for exactly this long.",
+  "look": "A heap of golden thread lies on the floor. It weaves an old woman, row by row from the hem up, in a red robe and a pointed green hood, with a bundle of wool stuck in her belt. She spins a thread down to the floor on a whirling spindle, holds it out at arm's length, marks it off with one finger, takes the big shears from her belt, shuts one eye and snips. The light goes out of the thread. She is pleased with herself, until her own hood starts to come undone, and all of her is pulled down again into a heap of thread.",
+  "why": "In Greek stories the Fates spin, measure and cut the thread of each life. The scheduler lives among threads too: it says which one runs and for how long, and it takes the finished ones away. It has no thread of its own either. It works on whichever one it is about to put aside.",
+  "source": "checked: https://en.wikipedia.org/wiki/Moirai (Clotho spins from distaff to spindle, Lachesis measures, Atropos cuts with her shears; in earlier times they were perhaps only one goddess) | checked: https://github.com/torvalds/linux/blob/master/kernel/sched/core.c (the function schedule() starts from the thread that is running now, and it switches from that one to the next) | checked: https://docs.kernel.org/scheduler/sched-design-CFS.html (the scheduler keeps count of how long each task has run)",
+  "dup": "The pruning shears in the linker are a tool that walks and cuts away dead code. This is a person who makes the thread herself, and the cut is the end of her too. No other critter is woven or comes undone.",
+  "refs": [
+   {
+    "file": "refs/vase-d13.jpg",
+    "title": "Woman spinning BM VaseD13.jpg",
+    "author": "Marie-Lan Nguyen (photograph)",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Woman_spinning_BM_VaseD13.jpg"
+   },
+   {
+    "file": "refs/flemish-fates.jpg",
+    "title": "The Triumph of Death, or The Three Fates.jpg",
+    "author": "Flemish workshop",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Triumph_of_Death,_or_The_Three_Fates.jpg"
+   },
+   {
+    "file": "refs/thumann-fates.jpg",
+    "title": "The Three Fates by Paul Thumann.jpg",
+    "author": "Paul Thumann",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Three_Fates_by_Paul_Thumann.jpg"
+   },
+   {
+    "file": "refs/parzen-relief.jpg",
+    "title": "Rundscheibe Drei Parzen KGM AE470.jpg",
+    "author": "Attributed to Hans Vischer the Younger, photograph by FA20",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Rundscheibe_Drei_Parzen_KGM_AE470.jpg"
+   }
+  ],
+  "took": "From the Greek jug: the raised hand, and the spindle hanging low on its thread. From the Flemish tapestry: the dark red robe with its light belt, and the idea that she is woven herself. From Thumann's painting: the old one in a hood, white hair at her cheeks, shears in her hand. From the glass panel: the fat bundle of wool on its stick, and the cut made on a stretched thread. Two ways of telling it were tried, one with the wool on a stick and one where she spins her own white hair. The stick won, because the other looked like somebody cutting her hair.",
+  "layers": [
+   {
+    "layer": "kernel-sched",
+    "form": "The Fate",
+    "differs": "She is woven out of a heap of thread, spins a new one, measures it, cuts it, and comes undone along with it.",
+    "rarity": "mythic",
+    "sketch": "fate-kernel-sched",
+    "means": "The life of a thread. A thread is one line of work inside a program: it is started, it gets its measured share of time on the processor, and it ends. The scheduler decides whose turn it is, and keeps count of how long each one has run. It is not a thread itself: its code runs on the thread that is just being put aside, so she is made of the thread she cuts.",
+    "reason": "The oldest story there is about threads, told by one woman with one thread, and she arrives and leaves as thread herself."
+   }
+  ],
+  "means": "The life of a thread. A thread is one line of work inside a program: it is started, it gets its measured share of time on the processor, and it ends. The scheduler decides whose turn it is, and keeps count of how long each one has run. It is not a thread itself: its code runs on the thread that is just being put aside, so she is made of the thread she cuts."
+ }
+]

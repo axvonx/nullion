@@ -1,0 +1,47 @@
+[
+ {
+  "id": "wisp",
+  "name": "The will-o'-the-wisp",
+  "tagline": "This way. No, over here.",
+  "look": "A small person made of marsh fire, with blazing hair and a tail where legs would be, floats beside an old stone wall. It looks at you, points at the wall and beckons. Then it pours itself head first into a crack: the gaps between the stones light up, the glow moves through, and it slips out on the other side. There it holds its belly laughing, beckons you again and pinches itself out like a candle. While the smoke still curls, a spark is already catching on this side.",
+  "why": "In the stories a will-o'-the-wisp is a light over the marsh that leads travellers off the path and is never where you go to look for it. An electron can do something close to that: now and then it turns up on the far side of a barrier it does not have the energy to climb.",
+  "source": "checked: https://en.wikipedia.org/wiki/Will-o%27-the-wisp (a light that draws back when followed and leads travellers into the bog; in a Welsh tale its bearer laughs and blows the light out) | checked: https://en.wikipedia.org/wiki/Quantum_tunnelling (a particle passes through a barrier; most of the wave is thrown back and some gets through, less the thicker the barrier; current leaks this way in very small transistors, and flash memory is written with it) | our own: that it pinches itself out rather than blowing.",
+  "dup": "The Wall slipper next door is a round blue blob that bumps into its wall and is surprised to get through. This one is a sly person of fire who does it on purpose, lights the wall up from inside and wants you to follow.",
+  "refs": [
+   {
+    "file": "refs/pape-story-without-an-end.jpg",
+    "title": "The Child sees the Will o' the Wisps, from The Story Without an End (1913)",
+    "author": "Frank C. Papé",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Story_Without_an_End_-_The_Child_sees_the_Will_o%E2%80%99_the_Wisps.jpg"
+   },
+   {
+    "file": "refs/hendrich-wisp-and-snake.jpg",
+    "title": "Will-o-the-wisp and snake",
+    "author": "Hermann Hendrich",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Will-o-the-wisp_and_snake_by_Hermann_Hendrich_1823.jpg"
+   },
+   {
+    "file": "refs/praetorius-1666.jpg",
+    "title": "Fire-folk and will-o'-the-wisps, from Anthropodemus Plutonicus (1666)",
+    "author": "Thomas Cross",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Praetorius(1666)-p0000-06Feuerm%C3%A4nner_Irrwische_T%C3%BCcke-bolde.jpg"
+   }
+  ],
+  "took": "From Papé's picture: the yellow-green fire, the hair that burns upwards and the long body that runs out into a tail. From Hendrich's painting: slim figures of light with arms, floating beside old stonework. From the print of 1666: a burning head on a thin, bent tail. Three ways of telling it were tried: the flame alone, beckoning to you; a traveller who follows it and walks into the wall; and the goblin of the Welsh tale holding up his lantern. The flame alone won. The traveller crowded the picture and took the joke for himself, and the goblin made the light too small. This way you are the one being led astray.",
+  "layers": [
+   {
+    "layer": "bandgap",
+    "form": "The will-o'-the-wisp",
+    "differs": "It beckons you to the wall, pours through the cracks so that the stones glow from inside, laughs at you from the far side and pinches itself out, only to catch light again where it began.",
+    "rarity": "mythic",
+    "sketch": "wisp-bandgap",
+    "means": "Quantum tunnelling: a particle as small as an electron can sometimes turn up on the far side of a barrier it does not have the energy to climb. The wisp is the electron and the wall is the barrier. The glow gets weaker on its way through the stones because the chance of getting through falls quickly with every bit of thickness, but what comes out is the whole wisp and not a part of it. You, who would like to follow, are far too big.",
+    "reason": "It is a real piece of folklore that fits the physics closely, and no other critter goes through a wall by lighting it up from inside."
+   }
+  ],
+  "means": "Quantum tunnelling: a particle as small as an electron can sometimes turn up on the far side of a barrier it does not have the energy to climb. The wisp is the electron and the wall is the barrier."
+ }
+]

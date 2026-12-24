@@ -5,7 +5,7 @@ say={}
 for l in pathlib.Path(sys.argv[1]).read_text().replace(' (theirs)]',']').split('\n=====\n')[0].split('\n')[1:]:
     if ' — ' in l: a,b=l.split(' — ',1); say[a]=b
 new={}
-for sid,s in re.findall(r'<section id="([^"]+)">(.*?)</section>',h,re.S):
+for sid,s in re.findall(r'<section id="([^"]+)"[^>]*>(.*?)</section>',h,re.S):
     if sid in('share','rarity'): continue
     nm=un(re.search(r'<h2>(.*?)</h2>',s)[1]); left=say.pop(nm,''); n0=len(new)
     if not left: continue

@@ -14,7 +14,7 @@ WHAT=dict(internet='networks and protocols',browser='web browsers and pages',app
 LIMIT=dict(common=3,uncommon=4,rare=6,epic=8,legendary=10,mythic=99,error=8) # seconds from any moment to the point. A guess until seen in the game.
 def cards():
     h=(F/('critter-ideas-draft.html' if '--draft' in sys.argv else 'critter-ideas.html')).read_text(); out=[]; un=lambda t:html.unescape(re.sub('<[^>]+>','',t))
-    for sid,s in re.findall(r'<section id="([^"]+)">(.*?)</section>',h,re.S):
+    for sid,s in re.findall(r'<section id="([^"]+)"[^>]*>(.*?)</section>',h,re.S):
         if sid in('share','rarity'): continue
         s=s.split('<details class="off ">')[0]; nm=un(re.search(r'<h2>(.*?)</h2>',s)[1])
         for a in re.findall(r'<article class="t.*?</article>',s,re.S):

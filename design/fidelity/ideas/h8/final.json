@@ -1,0 +1,106 @@
+[
+ {
+  "id": "mojibake-fish",
+  "name": "The question-mark fish",
+  "tagline": "It knows the tune. You cannot read it.",
+  "look": "A round orange goldfish that sings with its eyes shut, and yellow notes float out. Then a note turns into a black diamond with a question mark on the way up. The fish stares at it and sings on, but only diamonds come out now, and with each one a scale on its side turns into one too. At last the whole fish is one big diamond with a tail, an eye and a mouth.",
+  "why": "A program that finds bytes it cannot read as text puts a question mark in a diamond in their place.",
+  "means": "The replacement character. When a program meets bytes that make no sense as text, it puts a question mark in a black diamond in their place. If the result is then saved, every such place holds the same sign, and what stood there cannot be brought back. The notes are the text: they start out right and arrive as signs, and scale by scale the singer goes the same way. The Japanese word for text spoilt like this is mojibake, \"character transformation\".",
+  "source": "checked: https://en.wikipedia.org/wiki/Specials_(Unicode_block) (what the sign is for; once saved, the original text cannot be recovered) and https://en.wikipedia.org/wiki/Mojibake (the word means \"character transformation\"; the sign may appear in such text)",
+  "dup": "The other fish of the game carry, swallow or change shape for a purpose. This one is itself the text that gets spoilt, and it is the only one that sings.",
+  "refs": [
+   {
+    "file": "refs/goldfish-ranchu.jpg",
+    "title": "Goldfish Ranchu 2.jpg",
+    "author": "Lerdsuwa",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Goldfish_Ranchu_2.jpg"
+   },
+   {
+    "file": "refs/blue-ranchu.jpg",
+    "title": "Blue Ranchu.jpg",
+    "author": "Lawrencekhoo",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Blue_Ranchu.jpg"
+   },
+   {
+    "file": "refs/replacement-character.jpg",
+    "title": "Replacement character.svg",
+    "author": "Amit6",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Replacement_character.svg"
+   },
+   {
+    "file": "refs/mojibake-page.jpg",
+    "title": "Mojibake utf8 to euckr.png",
+    "author": "Raccoon Dog",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mojibake_utf8_to_euckr.png"
+   }
+  ],
+  "took": "The round body and small tail come from the orange goldfish, the net of diamond-shaped scales from the blue one, the sign from its drawing. The spoilt page has the same signs strewn through its text, as the scales are here. Two ways of telling it were tried: only signs from the first note on, and proper notes that go wrong halfway. The second won, because you have to see it done right before you can see that something broke.",
+  "layers": [
+   {
+    "layer": "libraries",
+    "form": "The question-mark fish",
+    "differs": "The fault spreads: first one note, then the notes and the scales, then the whole fish. Its jumps are always 1, 2, 4 or 8 steps of the same length, as when one bit of a number flips, and each leaves a rainbow copy behind.",
+    "rarity": "error",
+    "sketch": "mojibake-fish-libraries",
+    "means": "The replacement character. When a program meets bytes that make no sense as text, it puts a question mark in a black diamond in their place. If the result is then saved, every such place holds the same sign, and what stood there cannot be brought back. The notes are the text: they start out right and arrive as signs, and scale by scale the singer goes the same way. The Japanese word for text spoilt like this is mojibake, \"character transformation\".",
+    "reason": "Almost everybody has met this sign on a web page, and a fish has scales of just that shape."
+   }
+  ]
+ },
+ {
+  "id": "nan-moth",
+  "name": "The not-a-number moth",
+  "tagline": "Not equal to anything. Least of all itself.",
+  "look": "A woolly yellow and pink moth with an N on each wing and an a on its belly. It jumps up to a standing mirror and waves, and a frog waves back. A crossed-out equals sign pops up. It backs off, squeezes its eyes shut and looks again: now it is a cat. One step closer, and it is a rabbit. Then it turns to you and shrugs.",
+  "why": "NaN, the value for \"not a number\", is not equal to anything, not even to itself.",
+  "means": "NaN, \"not a number\", is what a computer writes when a sum has no answer, such as zero divided by zero. By rule it is equal to nothing, not even to itself, and so asking \"is this equal to itself?\" is a way to find one. The mirror asks just that, the moth is the NaN, and the crossed-out equals sign is the answer every time. The processor makes the comparison itself, which is why the moth lives this deep.",
+  "source": "checked: https://en.wikipedia.org/wiki/NaN (two NaN values never compare as equal; comparing x with itself is a test for NaN) and https://en.wikipedia.org/wiki/Silver_Y (a moth named after the letter on its wings) | from memory: zero divided by zero as the usual example, and that processors make this comparison themselves",
+  "dup": "The other moths, in JIT, Drivers and Ring −2, are grey or brass and are about warming up, a relay and being held still. This one is pink and yellow, wears its name and is about a mirror. The mirrored ducks of the block layer are always the same; here it is never the same.",
+  "refs": [
+   {
+    "file": "refs/rosy-maple-moth.jpg",
+    "title": "Dryocampa rubicunda 1.jpg",
+    "author": "Jacy Lucier",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dryocampa_rubicunda_1.jpg"
+   },
+   {
+    "file": "refs/rosy-maple-moth-open.jpg",
+    "title": "Rosy Maple Moth at Broad Creek Scout Reservation 20220726.jpg",
+    "author": "Jstuby",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rosy_Maple_Moth_at_Broad_Creek_Scout_Reservation_20220726.jpg"
+   },
+   {
+    "file": "refs/silver-y.jpg",
+    "title": "Autographa.gamma.6902.jpg",
+    "author": "Olei",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Autographa.gamma.6902.jpg"
+   },
+   {
+    "file": "refs/hawarden-mirror.jpg",
+    "title": "Camera reflection in a cheval mirror.jpg",
+    "author": "Lady Clementina Hawarden",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Camera_reflection_in_a_cheval_mirror.jpg"
+   }
+  ],
+  "took": "The yellow wool, pink legs and pink wings with a yellow field come from the rosy maple moth. The letters come from the silver Y, a real moth with a letter on each wing. The standing mirror with splayed feet, turned half towards you, comes from the old photograph. Two ways of telling it were tried: the moth seen from behind, and from the front. From the front you see its face and can read its wings.",
+  "layers": [
+   {
+    "layer": "microcode",
+    "form": "The not-a-number moth",
+    "differs": "Whoever is in the mirror waves when the moth waves, as a mirror picture should, but is somebody else at every look. Its jumps are always 1, 2, 4 or 8 steps of the same length, as when one bit of a number flips, and each leaves a rainbow copy behind.",
+    "rarity": "error",
+    "sketch": "nan-moth-microcode",
+    "means": "NaN, \"not a number\", is what a computer writes when a sum has no answer, such as zero divided by zero. By rule it is equal to nothing, not even to itself, and so asking \"is this equal to itself?\" is a way to find one. The mirror asks just that, the moth is the NaN, and the crossed-out equals sign is the answer every time. The processor makes the comparison itself, which is why the moth lives this deep.",
+    "reason": "The wrong face in the mirror is funny before you know why, and the reason is one of the strangest true rules in computing."
+   }
+  ]
+ }
+]

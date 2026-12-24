@@ -1,0 +1,85 @@
+[
+ {
+  "id": "rowhammer",
+  "name": "The hammering woodpecker",
+  "tagline": "It never touched those bricks.",
+  "look": "A woodpecker clings to the side of a brick wall and hammers one row of it, always the same one. That row stays as it is, but in the rows just above and below it bricks turn over from purple to yellow, one after another. It stops and stares at them, hammers a little more, and then it is flipped itself: upside down, in rainbow colours, two rows further down. It jumps about the wall until it is the right way up again, and starts over.",
+  "why": "Reading one row of a memory chip very fast can flip bits in the rows next to it, which nobody touched.",
+  "means": "Rowhammer, a real weakness of memory chips. Bits sit in rows, packed so tightly that opening one row very often disturbs the rows beside it, and bits there flip although no program ever touched them. The lighter row is the one being read; the yellow bricks are flipped bits in its neighbours. Flip the right bit in a page table, the list that says which memory a program may use, and that program can get at all of it.",
+  "source": "checked: https://en.wikipedia.org/wiki/Row_hammer (rapid access to one row changes nearby rows that were never accessed; first published in June 2014; Google showed two working attacks in March 2015, one of which changes page table entries and so reaches all memory) and https://en.wikipedia.org/wiki/Woodpecker (the stiff tail props the bird up on a wall). In the drawing the bricks turn back at the end so that the loop can start again; real bits do not mend themselves.",
+  "dup": "The other Error critters are wrong in themselves from the start. This one works perfectly well, and what goes wrong is next to it, until the fault reaches the bird too.",
+  "refs": [
+   {
+    "file": "refs/woodpecker-1876.jpg",
+    "title": "Dendrocopos major 1876.jpg",
+    "author": "John Gerrard Keulemans",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Dendrocopos_major_1876.jpg"
+   },
+   {
+    "file": "refs/woodpecker-durham.jpg",
+    "title": "Dendrocopos major -Durham, England -female-8 white background.jpg",
+    "author": "Peter Mulligan",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dendrocopos_major_-Durham,_England_-female-8_white_background.jpg"
+   },
+   {
+    "file": "refs/row-hammer.png",
+    "title": "Row hammer.svg",
+    "author": "Dsimic",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Row_hammer.svg"
+   }
+  ],
+  "took": "The red cap, white cheek, red under the tail and the tail pressed against the trunk come from the 1876 plate and the photograph; its black became blue so that it shows in the dark. The rows on both sides of the hammered one come from the diagram. Two ways of telling it were tried: the bird on the face of the wall, seen from behind, and the bird on its edge, seen from the side. From behind it hid its own beak and half of the bricks; from the side you see what it hits and what it does not.",
+  "layers": [
+   {
+    "layer": "ept",
+    "form": "The hammering woodpecker",
+    "differs": "The harm is done beside it, not where it pecks; then its own bit flips, and it hangs upside down. Its jumps are always 1, 2, 4 or 8 steps of the same length, as when one bit of a number flips, and each leaves a rainbow copy behind.",
+    "rarity": "error",
+    "sketch": "rowhammer-ept",
+    "means": "Rowhammer, a real weakness of memory chips. Bits sit in rows, packed so tightly that opening one row very often disturbs the rows beside it, and bits there flip although no program ever touched them. The lighter row is the one being read; the yellow bricks are flipped bits in its neighbours. Flip the right bit in a page table, the list that says which memory a program may use, and that program can get at all of it.",
+    "reason": "Rowhammer already has the bird in its name, and flipped page tables, which this layer is made of, are how it was used to break in."
+   }
+  ]
+ },
+ {
+  "id": "endless-yak",
+  "name": "The endless yak",
+  "tagline": "One step more and he was less.",
+  "look": "A yak trots to the right with a number on his blanket: 0, 1, 2, 3. One step further and he is suddenly at the far left, the number is minus 4 and all his colours are turned round, as in a photographic negative; where he was, a rainbow copy fades. He looks startled, trots on, and at 0 a line runs over him from nose to tail and gives him his brown coat back. Then comes 3 again.",
+  "why": "A number in a computer has only so many bits. One more than the largest is not larger: it is the lowest there is.",
+  "means": "Signed overflow. A computer keeps a number in a fixed count of bits, and one of them says whether it is below zero. Add one to the largest number that fits and that bit turns over: the largest becomes the lowest. This yak has three bits, so after 3 comes minus 4. With 32 bits it comes after 2,147,483,647; clocks that count the seconds since 1970 that way get there on 19 January 2038, and then believe it is December 1901.",
+  "source": "checked: https://en.wikipedia.org/wiki/Integer_overflow (a signed 32-bit number runs from minus 2,147,483,648 to 2,147,483,647) and https://en.wikipedia.org/wiki/Year_2038_problem (the sign bit flips at 03:14:08 UTC on 19 January 2038, and the clock reads 13 December 1901) and https://en.wikipedia.org/wiki/Domestic_yak (the long skirt of hair)",
+  "dup": "The other Error critters jump at random moments. He walks properly, and jumps only where the numbers end, always back by the same 8 steps.",
+  "refs": [
+   {
+    "file": "refs/yak-carrying.jpg",
+    "title": "A domestic yak carrying cooking gas cylinders on the way to the Everest Base Camp in Nepal, photographed on November 28, 2023.jpg",
+    "author": "Billjones94",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:A_domestic_yak_carrying_cooking_gas_cylinders_on_the_way_to_the_Everest_Base_Camp_in_Nepal,_photographed_on_November_28,_2023.jpg"
+   },
+   {
+    "file": "refs/yak-domestic.jpg",
+    "title": "Domestic yak (87748).jpg",
+    "author": "Gannu03",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Domestic_yak_(87748).jpg"
+   }
+  ],
+  "took": "The red load on his back became the blanket with the number; the humped shoulders, pale muzzle, upswept horns and skirt of hair come from both photographs. Three ways of telling it were tried: a plain yak who only jumps, one who is half in negative wherever he stands left of the middle, and one who turns as a whole. The plain one looked like a mistake in the drawing, and the half one hid his number. Turned as a whole, he shows at any moment which side of 0 he is on.",
+  "layers": [
+   {
+    "layer": "kernel",
+    "form": "The endless yak",
+    "differs": "His place is the number on his blanket, and below 0 he is his own negative. He walks 8 steps and then jumps back the same 8 at once, as when one bit of a number flips, and leaves a rainbow copy behind.",
+    "rarity": "error",
+    "sketch": "yak-kernel",
+    "means": "Signed overflow. A computer keeps a number in a fixed count of bits, and one of them says whether it is below zero. Add one to the largest number that fits and that bit turns over: the largest becomes the lowest. This yak has three bits, so after 3 comes minus 4. With 32 bits it comes after 2,147,483,647; clocks that count the seconds since 1970 that way get there on 19 January 2038, and then believe it is December 1901.",
+    "reason": "One of the oldest faults in computing, with a date in the calendar, told by one animal walking in one direction."
+   }
+  ]
+ }
+]

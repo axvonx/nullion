@@ -1,0 +1,47 @@
+[
+ {
+  "id": "cerberus",
+  "name": "Cerberus",
+  "tagline": "Two yeses and one no is a no.",
+  "look": "A dark violet dog with a green snake for a tail sleeps on the floor and has only one head. A small pale soul hops up. He opens his eyes and sits up, and a white head and a red one push out of his shoulders, glowing like iron from the forge, and cool to their own colours. The white head stares at the visitor and says yes, the red one bends down and sniffs and says yes, the black one shakes itself and says no. All three roar, a gate of fire shuts behind him and the visitor is blown away. Then the two heads glow, sink back into him and go out in a few sparks, and he yawns and lies down, an ordinary dog again.",
+  "why": "In the Greek stories Cerberus guards the gate of the underworld. The entry to the kernel is such a gate: nothing gets past it without being checked. The login system Kerberos, made at MIT, is named after him.",
+  "source": "checked: https://en.wikipedia.org/wiki/Cerberus (guards the gates of the underworld, usually three heads, a snake for a tail, eyes that flash like sparks from a blacksmith's forge; Kerberos is named after him) | checked: https://web.mit.edu/kerberos/dialogue.html (Kerberos takes its name from the three-headed watch dog of Hades) | checked: https://man7.org/linux/man-pages/man2/seccomp.2.html (if there are several filters, all of them are run and the strictest result is used) | from memory: the kernel's own checks of the call number, the pointers and the permission | our own: that he has one head while he sleeps, and that each head checks something different. In the stories his work is mostly to keep the dead from leaving.",
+  "dup": "Silent Bob's guard dog in Ring −3 has one head and is fooled by an empty answer. Cerberus has three heads that each decide for themselves, and he is not fooled.",
+  "refs": [
+   {
+    "file": "refs/caere-hydria.jpg",
+    "title": "Herakles Kerberos Eurystheus Louvre E701.jpg",
+    "author": "Bibi Saint-Pol (photograph); Greek vase from Caere, about 530 BC",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Herakles_Kerberos_Eurystheus_Louvre_E701.jpg"
+   },
+   {
+    "file": "refs/blake-cerberus.jpg",
+    "title": "Cerberus-Blake.jpeg",
+    "author": "William Blake",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Cerberus-Blake.jpeg"
+   },
+   {
+    "file": "refs/beham-hercules.jpg",
+    "title": "The Labors of Hercules: Hercules Dragging Cerberus from the Underworld",
+    "author": "Hans Sebald Beham (Cleveland Museum of Art)",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hans_Sebald_Beham_-_The_Labors_of_Hercules-_Hercules_Dragging_Cerberus_from_the_Underworld_-_1950.461_-_Cleveland_Museum_of_Art.jpg"
+   }
+  ],
+  "took": "One black, one white and one red head come from the vase in the Louvre, so they can be told apart at a glance; the fiery arch behind him and the three necks fanning out of one chest come from Blake; Beham's print of 1545, looked at last, agrees with it: an ordinary dog's body, three heads each busy with something else, and flames behind. Three ways of telling it were tried: all three say yes and the visitor walks in, two heads fall asleep on duty and the third stays awake, and two say yes while one says no. The last won, because it needs all three heads and the answer is plain to see.",
+  "layers": [
+   {
+    "layer": "kernel-entry",
+    "form": "Cerberus",
+    "differs": "An ordinary sleeping dog grows two more heads out of the glow of a forge, each head checks the visitor in its own way, and a single no shuts a gate of fire.",
+    "rarity": "mythic",
+    "sketch": "cerberus-kernel-entry",
+    "means": "A system call is checked at the door. Before the kernel does anything for a program, it checks the request: is there such a call, are the things it points to real, may this program do it. If any one check fails, the call is turned back with an error. On Linux a program can also be put behind several filters of its own; every filter is run, and the strictest answer wins, however many of the others said yes. The three heads are those checks: two say yes, one says no, and it is no.",
+    "reason": "Everybody knows him, a real login system carries his name, and his three heads are the clearest picture of a gate where every check has to agree."
+   }
+  ],
+  "means": "A system call is checked at the door. Before the kernel does anything for a program, it checks the request: is there such a call, are the things it points to real, may this program do it. If any one check fails, the call is turned back with an error. On Linux a program can also be put behind several filters of its own; every filter is run, and the strictest answer wins, however many of the others said yes. The three heads are those checks: two say yes, one says no, and it is no."
+ }
+]
