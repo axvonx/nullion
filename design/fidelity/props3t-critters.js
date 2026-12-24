@@ -51,13 +51,21 @@ function footprint(THREE, o, M, pair, box) {
 }
 /** A dark or tinted room would swallow the drawings: a layer says how much of their card's own light they keep (0 = only the scene's light, as in Application). */
 const GLOW = { value: 0 }, GAIN = { value: 1 }; // GAIN: brighter still, where the screen's own tint takes light away (Firmware)
-const NONE = { ramp: ['#000000', '#808080', '#ffffff'], keep: 1 }, toneOf = (layer, k) => { const L = P3C.L[layer], T = L.tone ?? NONE; return (L.tones ??= {})[k] ??= { ramp: { value: T.ramp.map((c) => new T3.THREE.Color(c)) }, keep: { value: T.keepOf?.[k] ?? T.keep } }; };
+const NONE = { ramp: ['#000000', '#808080', '#ffffff'], keep: 1 }, toneOf = (layer, k) => { const L = P3C.L[layer], T = L.tone ?? NONE; return (L.tones ??= {})[k] ??= { card: { cardIn: { value: new T3.THREE.Matrix4() }, cardOut: { value: new T3.THREE.Matrix4() }, cardUnit: { value: 1 } }, ramp: { value: T.ramp.map((c) => new T3.THREE.Color(c)) }, keep: { value: T.keepOf?.[k] ?? T.keep } }; };
 /** The scene's colours on a drawing (owner, 2026-12-24: "make sure to color everything accordingly"): its light and dark go onto the layer's own ramp, and it keeps a share of its own hues. */
 const GRADE = `float gl = clamp(pow(dot(max(outgoingLight, 0.0), vec3(0.3, 0.55, 0.15)), 0.5), 0.0, 1.0); outgoingLight = mix(gl < 0.5 ? mix(cardRamp[0], cardRamp[1], gl * 2.0) : mix(cardRamp[1], cardRamp[2], gl * 2.0 - 1.0), clamp(outgoingLight, 0.0, cardKeep < 0.99 ? 0.6 : 99.0), cardKeep);\n`;
+/** A drawing whose material works out its own light knows only its card: where it speaks of the world or of the picture, it now means its own space, wherever it stands. */
+const homely = (s, tone) => { Object.assign(s.uniforms, tone.card); const swap = (w, a, b) => { s[w] = s[w].replace(a, b); };
+  swap('vertexShader', '(modelMatrix * vec4(position, 1.0)).xyz', '(cardIn * modelMatrix * vec4(position, 1.0)).xyz'); if (s.vertexShader.includes('cardIn')) s.vertexShader = 'uniform mat4 cardIn;\n' + s.vertexShader;
+  swap('fragmentShader', '-vViewPosition.xy - (viewMatrix * vec4(gP, 1.0)).xy', '(-vViewPosition.xy - (viewMatrix * cardOut * vec4(gP, 1.0)).xy) / cardUnit'); if (s.fragmentShader.includes('cardOut')) s.fragmentShader = 'uniform mat4 cardOut; uniform float cardUnit;\n' + s.fragmentShader; };
 function studio(x, tone) { const lit = x.isMeshToonMaterial || x.isMeshLambertMaterial || x.isMeshPhongMaterial || x.isMeshStandardMaterial; if (!lit && !x.isMeshBasicMaterial) return;
-  x.onBeforeCompile = (s) => { Object.assign(s.uniforms, { cardLight: GLOW, cardGain: GAIN, cardRamp: tone.ramp, cardKeep: tone.keep });
-    s.fragmentShader = 'uniform float cardLight, cardGain, cardKeep; uniform vec3 cardRamp[3];\n' + s.fragmentShader.replace('#include <opaque_fragment>', (lit ? `float cl = dot(normalize(normal), normalize(vec3(-0.35, 0.75, 0.55))); outgoingLight = mix(outgoingLight, diffuseColor.rgb * (cl > 0.55 ? 1.15 : cl > 0.05 ? 0.92 : cl > -0.4 ? 0.62 : 0.4) + totalEmissiveRadiance, cardLight) * cardGain;\n` : '') + GRADE + '#include <opaque_fragment>'); if (!s.fragmentShader.includes('float gl =')) throw new Error('critters: the shader has no place for their light'); };
-  x.customProgramCacheKey = () => (lit ? 'card' : 'flat card'); }
+  const own = Object.hasOwn(x, 'onBeforeCompile') ? x.onBeforeCompile : null, name = Object.hasOwn(x, 'customProgramCacheKey') ? x.customProgramCacheKey() : own ? String(own) : ''; // a drawing's own light in its material stays
+  const LIT = `float cl = dot(normalize(normal), normalize(vec3(-0.35, 0.75, 0.55))); outgoingLight = mix(outgoingLight, diffuseColor.rgb * (cl > 0.55 ? 1.15 : cl > 0.05 ? 0.92 : cl > -0.4 ? 0.62 : 0.4) + totalEmissiveRadiance, cardLight) * cardGain;\n`, before = (s, code) => { const a = '#include <opaque_fragment>'; if (!s.fragmentShader.includes(a)) throw new Error('critters: the shader has no place for their light'); s.fragmentShader = s.fragmentShader.replace(a, code + a); };
+  x.onBeforeCompile = (s, r) => { if (lit) before(s, LIT); if (own) { own.call(x, s, r); homely(s, tone); } before(s, GRADE); // the card's light, then the drawing's own light on top of it, then the scene's colours
+    Object.assign(s.uniforms, { cardLight: GLOW, cardGain: GAIN, cardRamp: tone.ramp, cardKeep: tone.keep }); s.fragmentShader = 'uniform float cardLight, cardGain, cardKeep; uniform vec3 cardRamp[3];\n' + s.fragmentShader; };
+  x.customProgramCacheKey = () => (lit ? 'card' : 'flat card') + name;
+  if (own && String(own).includes('discard')) { // a body that is only partly there is only partly there in the scene's picture of who is where, too
+    const q = x.clone(), band = { value: 0 }; q.uniforms = { band }; q.onBeforeCompile = (s, r) => { own.call(x, s, r); homely(s, tone); s.uniforms.band = band; const end = s.fragmentShader.lastIndexOf('}'); s.fragmentShader = 'uniform float band;\n' + s.fragmentShader.slice(0, end) + 'gl_FragColor = vec4(normalize(normal) * 0.5 + 0.5, band / 255.0); }'; }; q.customProgramCacheKey = () => 'who' + name; x.userData.idAs = q; } }
 /** Every material of the drawing belongs to the scene's critter band and keeps its own colour; one the drawing swaps in later too. */
 const DONE = new WeakSet(); // a material the drawing copies takes the band along but not the shader, so the band alone does not say it is done
 function claim(G, band, tone) {
@@ -72,14 +80,40 @@ P3C.layer = (layer, d) => {
     P3.def(c.k, { layer, name: c.name, game: c.name, how: c.how || c.name, mount: 'roam', count: 1, guest: true, build: ({ THREE, M }) => build(layer, c.k, o, THREE, M(P3C.L[layer].band ?? 'critter').userData.band) });
   }
 };
+/** The light of a critter shown as its model, in the scene itself: what its drawing would have painted round it on the picture (owner, 2026-12-24: the ones that mainly glow become models, "with the glow rebuilt").
+ * Round all of it: every part again, a little larger and inside out, so that only the rim shows, dithered. From one spot: a round of light behind it, turned to the eye. */
+const BAY = 'float b2(vec2 p) { p = mod(floor(p), 2.0); return p.x * 2.0 + p.y * 3.0 - 4.0 * p.x * p.y; } float bay(vec2 p) { return (b2(p) * 4.0 + b2(floor(p / 2.0)) + 0.5) / 16.0; }\n';
+function light(THREE, band, tone, round) {
+  const U = { gR: { value: 0 }, gP: { value: 1 }, gK: { value: 0 } }, m = new THREE.MeshBasicMaterial({ side: round ? THREE.DoubleSide : THREE.BackSide }); m.userData = { band, prop: true, critter: true, own: true, flat: 0xffffff }; DONE.add(m); studio(m, tone);
+  const put = round ? 'vG = position.xy; vec4 gv = modelViewMatrix * vec4(0.0, 0.0, 0.0, 1.0); gv.xy += position.xy * gR; gv.z -= gP; gl_Position = projectionMatrix * gv;' // gP here: how far behind its spot it stands
+    : 'vec4 gv = modelViewMatrix * vec4(position, 1.0); float px = -gv.z / (projectionMatrix[1][1] * 85.0); gv.xyz += normalize(normalMatrix * normal) * max(gR, gP * px); gl_Position = projectionMatrix * gv;'; // never thinner than gP pixels
+  const cut = round ? 'float gq = length(vG); if (gq > 1.0 || bay(gl_FragCoord.xy) >= gK * (1.0 - gq) * 1.3) discard;' : 'if (bay(gl_FragCoord.xy) >= gK) discard;', vh = 'uniform float gR, gP; varying vec2 vG;\n', fh = 'uniform float gK; varying vec2 vG;\n' + BAY, had = m.onBeforeCompile;
+  m.onBeforeCompile = (s) => { had(s); Object.assign(s.uniforms, U); s.vertexShader = vh + s.vertexShader.replace('#include <project_vertex>', '#include <project_vertex>\n' + put); s.fragmentShader = fh + s.fragmentShader.replace('void main() {', 'void main() { ' + cut); if (!s.vertexShader.includes('gv =') || !s.fragmentShader.includes('discard')) throw new Error('critters: the shader has no place for their glow'); };
+  m.customProgramCacheKey = () => 'glow ' + round;
+  m.userData.idAs = new THREE.ShaderMaterial({ side: m.side, uniforms: { ...U, band: { value: 0 } }, vertexShader: vh + 'void main() { ' + put + ' }', fragmentShader: 'uniform float band; ' + fh + 'void main() { ' + cut + ' gl_FragColor = vec4(0.5, 0.5, 1.0, band / 255.0); }' });
+  return { m, U };
+}
+let blank = null; const asked = (post, u) => { blank ??= Object.assign(document.createElement('canvas'), { width: 150, height: 120 }); window.SP_PROBE = []; try { post(blank, u); return window.SP_PROBE; } finally { window.SP_PROBE = null; } };
+function lights(THREE, o, G, post, band, tone) { // -> (u, scale): sets the glow for this moment
+  const rims = [], discs = [], px = o.half / 60, solid = []; G.traverse((q) => { if (q.isMesh && q.geometry.attributes.normal) solid.push(q); });
+  const rim = (i) => rims[i] ??= (() => { const l = light(THREE, band, tone, false); l.on = solid.map((q) => { const s = new THREE.Mesh(q.geometry, l.m); s.userData.noShadow = true; s.userData.glow = true; s.frustumCulled = false; q.add(s); return [s, q]; }); return l; })();
+  const disc = (i, at) => discs[i] ??= (() => { const l = light(THREE, band, tone, true), s = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), l.m); s.userData.noShadow = true; s.userData.glow = true; s.frustumCulled = false; at.add(s); l.s = s; return l; })();
+  return (u, size) => { let r = 0, d = 0; const set = (l, col, R, P, k) => { l.m.color.set(col); l.U.gR.value = R; l.U.gP.value = P; l.U.gK.value = k; l.lit = true; }; for (const l of [...rims, ...discs]) l.lit = false;
+    for (const h of asked(post, u)) { if (!(h.k > 0.03)) continue;
+      if (h.key) { for (const q of solid) if (q.material.color?.getHexString() === h.key) set(disc(d++, q), h.col, (h.r + 4) * px * size, 0.45 * size, h.k); }
+      else if (h.spot) { const l = disc(d++, G), a = (h.spot[0] - 75) * px, b = (60 - h.spot[1]) * px; l.s.position.set(a * Math.cos(YAW) - b * Math.sin(PITCH) * Math.sin(YAW), o.cy + b * Math.cos(PITCH), -a * Math.sin(YAW) - b * Math.sin(PITCH) * Math.cos(YAW)); set(l, h.col, h.r * px * size, 0.3 * size, h.k); }
+      else for (const q of h.r > 1 ? [h.r / 2, h.r] : [1]) set(rim(r++), h.col, q * px * size, r, h.k * (1.15 - q / (h.r + 1))); } // two rims, the outer one thinner sown
+    for (const l of rims) for (const [s, q] of l.on) { s.visible = l.lit; s.geometry = q.geometry; } for (const l of discs) l.s.visible = l.lit; };
+}
 /** Moves a drawing to a moment of its loop. Some work out a rope's ends in the world, taking for granted that they stand at its middle, as on their card: so posed alone, out of the scene. */
 const tickAlone = (M, u) => { const p = M.G.parent; M.G.parent = null; try { M.G.updateMatrixWorld(true); M.tick(u); } finally { M.G.parent = p; } };
 /** A drawing that also works on the finished picture comes in two forms: that picture on a card, and its bare model (owner, 2026-12-24: "add a toggle so things like
- * the leshy and glitch have a 3D model form i can try out too"). P3C.model says which one is out. */
+ * the leshy and glitch have a 3D model form i can try out too"). P3C.model says which one is out; unset, each has its own: a model for the six the owner chose, the picture for the rest. */
+const SOLID = new Set(['cerberus-kernel-entry', 'kitsune-browser', 'hahakigami-kernel-mm', 'golem-firmware', 'gremlin-drivers', 'baku-vmm']), asModel = (k) => P3C.model ?? SOLID.has(k);
 function build(layer, k, o, THREE, band) {
   const a = buildForm(layer, k, o, THREE, band); if (!a.live.flat) return a;
-  const b = buildForm(layer, k, { ...o, make: () => ({ ...o.make(), post: null }) }, THREE, band, true), root = new THREE.Group(), forms = [a, b].map((q) => { const g = new THREE.Group(); g.add(q.obj); root.add(g); return g; }); a.live.alt = b.live;
-  return { obj: root, tick: (t) => { const m = P3C.model ? 1 : 0; forms.forEach((g, i) => { g.visible = i === m; }); (m ? b : a).tick(t); } };
+  const b = buildForm(layer, k, { ...o, make: () => { const m = o.make(); return { ...m, post: null, glow: m.post }; } }, THREE, band, true), root = new THREE.Group(), forms = [a, b].map((q) => { const g = new THREE.Group(); g.add(q.obj); root.add(g); return g; }); a.live.alt = b.live;
+  return { obj: root, tick: (t) => { const m = asModel(k) ? 1 : 0; forms.forEach((g, i) => { g.visible = i === m; }); (m ? b : a).tick(t); } };
 }
 P3C.measured = (layer) => Object.fromEntries(Object.entries(P3C.L[layer].live).flatMap(([k, [v]]) => [[k, v], ...(v.alt ? [[k + ' model', v.alt]] : [])]).map(([k, v]) => [k, { box: [...v.box], full: v.box.full, foot: v.foot }]));
 P3C.hasForms = (layer, k) => !!P3C.L[layer].live[k]?.[0]?.alt;
@@ -99,7 +133,10 @@ function buildForm(layer, k, o, THREE, band, alt = false) {
   const tone = toneOf(layer, k); claim(outer, band, tone);
   const walk = L.walk?.who[k] ?? null; live.walk = walk; // what it only had to walk on its card goes: here it walks on the scene's own floor
   for (const hex of walk?.hide ?? []) { let n = 0; G.traverse((m) => { if (m.isMesh && m.material.color?.getHexString() === hex) { m.layers.disableAll(); m.visible = false; m.userData.noShadow = true; n++; } }); if (!n) throw new Error(`critters: ${k} has no ground of colour ${hex} to hide`); }
-  const run = (u) => { tickAlone(M, u); walk?.after?.(M, u); for (const q of words) q.userData.word.material.color.copy(q.material.color); if (!plane) claim(G, band, tone); };
+  if (alt) { // its own lamps were set for its card; here the scene's light falls on it. What its material works out itself is told where it stands
+    const lamps = []; G.traverse((q) => { if (q.isLight) lamps.push(q); else if (q.isMesh) q.onBeforeRender = () => { tone.card.cardOut.value.copy(G.matrixWorld); tone.card.cardIn.value.copy(G.matrixWorld).invert(); tone.card.cardUnit.value = outer.scale.x; }; }); lamps.forEach((q) => q.removeFromParent()); }
+  const glow = M.glow ? lights(THREE, o, G, M.glow, band, tone) : null;
+  const run = (u) => { tickAlone(M, u); glow?.(u, outer.scale.x); walk?.after?.(M, u); for (const q of words) q.userData.word.material.color.copy(q.material.color); if (!plane) claim(G, band, tone); };
   const snap = (u) => { if (!plane) return; M.G.updateMatrixWorld(true); const g = tex.image.getContext('2d'); g.clearRect(0, 0, 150, 120); g.drawImage(M.post(picture(THREE, G, o.half, o.cy), u), 0, 0); tex.needsUpdate = true; };
   live.pose = (e, t) => { // e: this critter's place in the state, or null (the inspector): it just plays
     const h = (box[3] - box[2]); inner.position.set(0, 0, 0); inner.scale.setScalar(1); bits.forEach((b) => { b.visible = false; });
@@ -166,7 +203,7 @@ P3.choose = ({ vid, layer, items, seats, camera, t, THREE, scene, kit }) => {
     if (e.ev && t - e.ev0 >= DUR[e.ev]) { if (e.ev === 'leave') e.gone = true; if (e.ev === 'sleep') e.asleep = true; e.ev = null; }
     if (e.gone || (e.ev === 'arrive' && t < e.ev0)) continue;
     if (L.mine?.[e.k]) { const n = S.solo ? 9 : L.mine[e.k].day ?? 1, a = seats.filter((s) => s.mount === 'roam' && s.only?.includes(e.k)); show[e.k] = Array.isArray(n) ? a.filter((s) => n.includes(s.id)) : a.slice(0, Math.min(n, items[e.k].inst.length)); continue; } // the game's own keep their routes
-    const live0 = L.live[e.k]?.[0], live = (P3C.model && live0?.alt) || live0; if (!live) throw new Error(`critters: ${e.k} is not built`);
+    const live0 = L.live[e.k]?.[0], live = (asModel(e.k) && live0?.alt) || live0; if (!live) throw new Error(`critters: ${e.k} is not built`);
     if (live.walk) { if (e.form !== live) { e.form = live; e.walk_ = null; } const p = walkOn(e, L, S, live, camera, THREE, (e.big ?? 1) * (L.size?.[e.k] ?? 1), t); live.outer.scale.setScalar(p.u); L.cur[e.k] = e; show[e.k] = [{ id: e.lane, mount: 'roam', path: p.path }]; continue; }
     const spot = L.own?.[e.k] ?? L.spots.find((s) => s.id === e.spot); if (!spot) throw new Error(`critters: no spot ${e.spot}`);
     if (e.form !== live) { e.form = live; e.at_ = null; }

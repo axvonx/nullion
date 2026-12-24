@@ -1,0 +1,122 @@
+{
+ "barnacle-firmware": {
+  "name": "Flash barnacle",
+  "rarity": "legendary",
+  "version": "grand",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "no",
+  "wait": 5.3,
+  "took_for": "Firmware restarting and redrawing the screen"
+ },
+ "coin-snail-firmware": {
+  "name": "A snail with a coin-cell shell",
+  "rarity": "common",
+  "version": "quick",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 3.6,
+  "took_for": "Firmware handing over to the operating system"
+ },
+ "tortoise-firmware": {
+  "name": "Brick tortoise",
+  "rarity": "rare",
+  "version": "grand",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 4.8,
+  "took_for": "No idea"
+ },
+ "half-flashed-dodo-firmware": {
+  "name": "The half-updated dodo",
+  "rarity": "error",
+  "version": "v1",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 5.0,
+  "took_for": "Firmware update rewriting part of the image"
+ },
+ "sun-beetle-firmware": {
+  "name": "A beetle with a glass back",
+  "rarity": "epic",
+  "version": "grand",
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "partly",
+  "wait": 3.7,
+  "took_for": "Loading a microcode update at boot"
+ },
+ "gremlin-drivers": {
+  "name": "The gremlin",
+  "rarity": "mythic",
+  "version": "v1",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "partly",
+  "wait": 6.0,
+  "took_for": "A driver crashing and restarting"
+ },
+ "beep-wren-firmware": {
+  "name": "A wren with a speaker",
+  "rarity": "common",
+  "version": "quick",
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "alone",
+  "wait": 3.5,
+  "took_for": "Power-on self-test and its beep codes"
+ },
+ "golem-firmware": {
+  "name": "The golem",
+  "rarity": "mythic",
+  "version": "v1",
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "partly",
+  "wait": 3.9,
+  "took_for": "Waking from sleep, or firmware starting the machine"
+ },
+ "f2-key-firmware": {
+  "name": "The F2 key",
+  "rarity": "common",
+  "version": "quick",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 2.4,
+  "took_for": "Clearing boot-time memory for the OS"
+ },
+ "boot": {
+  "name": "Bootstrapper",
+  "rarity": "uncommon",
+  "version": "v2",
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "alone",
+  "wait": 5.0,
+  "took_for": "Booting by its own bootstraps"
+ },
+ "tick-clock-kernel-arch": {
+  "name": "Timer tick",
+  "rarity": "common",
+  "version": "v2",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 4.5,
+  "took_for": "An interrupt waking a halted CPU"
+ },
+ "watch-pup-firmware": {
+  "name": "A puppy bot with a ring lamp",
+  "rarity": "uncommon",
+  "version": "rev",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 5.0,
+  "took_for": "Firmware watchdog or reset rebooting the machine"
+ }
+}

@@ -1,11 +1,11 @@
-# python3 -I props3t/critters/manifest.py: which drawing each critter of a finished layer uses, read from the critter page (its draw list and the
+# python3 -I props3t/critters/manifest.py: which drawing each critter of a daily layer uses, read from the critter page (its draw list and the
 # owner's picks) -> manifest.json { layer: [{ k, name, r, l, a, src, id, webp }] }. A drawing the owner picked over a later one is taken from git (OLD).
 import json, re, glob, pathlib, os
 F = pathlib.Path(__file__).resolve().parents[2]; os.chdir(F)
-LAYERS = {'application': ['application', 'internet', 'browser'], 'runtime': ['runtime', 'bytecode', 'jit'], 'firmware': ['firmware'], 'ring-1': ['ring-1', 'vmm', 'ept']} # as NEAR in ideas/lib/roll.js: who may turn up
+LAYERS = json.loads(re.sub(r"'", '"', re.sub(r"([{,]\s*)([a-z]\w*):", r'\1"\2":', re.search(r'export const NEAR = (\{.*?\});', open('ideas/lib/roll.js').read(), re.S)[1]))) # every daily layer: who may turn up there, from the draw itself
 PROPS = {'bouncing-slab-application', 'self-ladder-runtime', 'endless-roll-browser'} # owner, 2026-12-24: these stay in their place, so they are props
 MEANS = {k: v.get('means', '') for k, v in json.load(open('ideas/verdicts/final.json')).items()}
-OLD = {('fetch-dog-browser', 'v1'): 'a1-v1', ('angler-browser', 'v2'): 'a1-v2', ('hoop-snake-browser', 'v2'): 'a1-2', ('ant-libraries', 'v2'): 'a3-2', ('tick-clock-kernel-arch', 'v2'): 'a5-2'} # props3t/critters/old/<file>.js
+OLD = {('fetch-dog-browser', 'v1'): 'a1-v1', ('angler-browser', 'v2'): 'a1-v2', ('hoop-snake-browser', 'v2'): 'a1-2', ('ant-libraries', 'v2'): 'a3-2', ('tick-clock-kernel-arch', 'v2'): 'a5-2', ('hedgehog-kernel-block', 'v2'): 'a5-2'} # props3t/critters/old/<file>.js
 R = json.loads(re.search(r'\{day,DAILY,R:(\[.*?\]),N:', open('critter-ideas.html').read())[1].replace('<\\/', '</'))
 src = {}
 for f in sorted(glob.glob('ideas/[a-h][0-9]*/sketches.js')):

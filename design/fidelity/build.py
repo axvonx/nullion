@@ -125,7 +125,8 @@ if a.props3t:
             _m = json.loads((d / 'props3t/critters/manifest.json').read_text()); js.append('window.SP_ROSTER = ' + json.dumps({layer: [c for c in _m[layer] if not c.get('prop')]}, ensure_ascii=False) + '; window.SP_POOL = ' + json.dumps(_m['pool']) + ';')
             # what each critter takes up over its loop, measured once (tools/props/measure.mjs) and kept until a drawing, a pair or the measuring changes; without it the page measures on opening, which took seconds
             import hashlib
-            _c = (d / 'props3t-critters.js').read_text(); _key = hashlib.sha256((_s + _c[_c.index('/** The room a drawing takes'):_c.index('/** A dark or tinted room')] + (d / 'props3t' / f'{layer}.play.js').read_text()).encode()).hexdigest()
+            _play = (d / 'props3t' / f'{layer}.play.js').read_text()  # only what stands before its places (how its pairs move): changing a place measures nothing again
+            _c = (d / 'props3t-critters.js').read_text(); _key = hashlib.sha256((_s + _c[_c.index('/** The room a drawing takes'):_c.index('/** A dark or tinted room')] + _play[:_play.index('P3C.layer(')]).encode()).hexdigest()
             _mf = d / 'props3t/critters/measured' / f'{layer}.json'; _have = json.loads(_mf.read_text()) if _mf.exists() else {}; measure = None if _have.get('key') == _key else (_mf, _key)
             if not measure: js.append('window.SP_MEASURED = ' + json.dumps(_have['m']) + ';')
             js.append((d / 'props3t' / f'{layer}.play.js').read_text())
@@ -163,7 +164,10 @@ if a.only and not a.index:
     if a.play: head = head.replace('</head>', '<style>' + (d / 'play.css').read_text() + '</style></head>'); head = re.sub(r'<title>.*?</title>', f'<title>Finished layers: {layer}</title>' + ('' if 'name="viewport"' in head else '<meta name="viewport" content="width=device-width,initial-scale=1">'), head)
     page = f'{head}<body{" class=play-page" if a.play else ""}>\n<div id="err"></div>\n{bundle}\n{frag}\n</body></html>'
     pathlib.Path(a.out).write_text(page)
-    if a.play: (d / 'layers.html').write_text((d / 'play-shell.html').read_text())  # the tabs: one page, a file for each layer beside it (layer-<layer>.html)
+    if a.play:
+        _T = [('application', 'Application'), ('runtime', 'Runtime'), ('libraries', 'Libraries'), ('userspace', 'Userspace'), ('kernel', 'Kernel'), ('drivers', 'Drivers'), ('firmware', 'Firmware'), ('ring-1', 'Ring \u22121'), ('ring-2', 'Ring \u22122'), ('ring-3', 'Ring \u22123')]
+        _T = [t for t in _T if (d / 'props3t' / f'{t[0]}.play.js').exists() and ((d / f'layer-{t[0]}.html').exists() or t[0] in wanted)]
+        (d / 'layers.html').write_text((d / 'play-shell.html').read_text().replace('/*LAYERS*/', json.dumps(_T, ensure_ascii=False)[1:-1]))  # the tabs: one page, a file for each layer beside it (layer-<layer>.html)
     print('built', a.out, len(page), 'bytes')
     if a.play and measure: # a drawing changed: measure on the page just built, then build again with the numbers in it
         measure[0].parent.mkdir(exist_ok=True); subprocess.run([str(d / 'tools/props/slot.sh'), 'node', str(d / 'tools/props/measure.mjs'), str(pathlib.Path(a.out).resolve()), str(measure[0]), measure[1]], check=True)

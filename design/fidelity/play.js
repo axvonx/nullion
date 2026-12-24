@@ -3,16 +3,18 @@
 {
 const RAR = ['common', 'uncommon', 'rare', 'epic', 'legendary', 'mythic', 'error'], layer = Object.keys(window.SP_ORDER)[0], ALONE = window.parent === window || !!window.lavish, ROST = window.SP_ROSTER[layer], POOL = window.SP_POOL, by = new Map(ROST.map((c) => [c.k, c]));
 const L = P3C.L[layer], S = P3C.state[layer], sec = document.getElementById('sp-' + layer) ?? (PENDING.get(layer)?.(), document.getElementById('sp-' + layer)), now = () => performance.now() / 1000;
-// the layers' critters from today's game: in every layer's draw alike, so that day 5 is one day in all four
+// the layers' critters from today's game: in every layer's draw alike, so that day 5 is one day in all of them
 const MINE = { application: { 'crit-songbird': { name: 'Sky Sprite', r: 'common' }, 'crit-butterfly': { name: 'Butterfly', r: 'rare' } }, runtime: { 'crit-helper': { name: 'Heap Hopper', r: 'common' } }, firmware: { 'crit-sentinel': { name: 'Sentinel Drone', r: 'common' } },
-  'ring-1': { 'r1-wisp': { name: 'Mirror-Wisp', r: 'common' }, 'r1-beetle': { name: 'Bus-Beetle', r: 'common' }, 'r1-sentinel': { name: 'Sentinel Drone', r: 'common' } } }, own = MINE[layer], T0 = L.title, SOLO = L.solo ?? 'r3', shell = (m) => { if (!ALONE) window.parent.postMessage({ nullion: layer, ...m }, '*'); };
+  'ring-1': { 'r1-wisp': { name: 'Mirror-Wisp', r: 'common' }, 'r1-beetle': { name: 'Bus-Beetle', r: 'common' }, 'r1-sentinel': { name: 'Sentinel Drone', r: 'common' } },
+  libraries: { 'crit-bookworm': { name: 'Bookworm Blob', r: 'common' } }, userspace: { 'crit-daemon': { name: 'Horned Daemon', r: 'common' } }, kernel: { 'crit-threadbot': { name: 'Thread-Bot', r: 'common' } }, drivers: { 'crit-beetle@drivers': { name: 'Bus-Beetle', r: 'common' } }, 'ring-2': { 'crit-ghost': { name: 'Frozen Ghost', r: 'common' } }, 'ring-3': { 'crit-mote': { name: 'Bit-Mote', r: 'common' } } }, own = MINE[layer], T0 = L.title, SOLO = L.solo ?? 'r3', shell = (m) => { if (!ALONE) window.parent.postMessage({ nullion: layer, ...m }, '*'); };
 for (const [k, c] of Object.entries(own)) by.set(k, { k, l: layer, a: [], how: P3.defs[k].how, ...c });
 for (const [l, cs] of Object.entries(MINE)) for (const [k, c] of Object.entries(cs)) POOL.push({ k, r: c.r, l, a: [] });
 const props = P3.of(layer).filter((d) => d.mount !== 'roam'), pairOf = (id) => Object.entries(L.pairs).find(([k, p]) => p.prop === id || k === id);
 const KEY = 'nullion.layers.1' + (layer === 'application' ? '' : '.' + layer), MARK = (() => { try { return JSON.parse(lsGet(KEY) ?? '{}'); } catch { return {}; } })(), keep = () => { lsSet(KEY, JSON.stringify(MARK)); shell({ marks: MARK }); };
+if (L.spots.length < 6) throw new Error(`${layer}: a day can have six critters, and there are only ${L.spots.length} places (props3t/${layer}.play.js)`);
 let cur = { day: 1, solo: null };
 const deals = [], shown = new Set(); // the days in order, so a grand critter waits its turn
-const deal = (n) => { while (deals.length < n) deals.push(day(POOL, 'few', deals.length + 1, 8, shown)[layer]); return deals[n - 1]; };
+const deal = (n) => { while (deals.length < n) deals.push(day(POOL, 'few', deals.length + 1, DAILY.length, shown)[layer]); return deals[n - 1]; };
 const spotsFor = (n) => { const r = rng(n * 7919), a = [...L.spots]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } const l = a.filter((s) => s.id[0] === 'l'), q = a.filter((s) => s.id[0] === 'r'), o = []; while (l.length || q.length) o.push(...(l.length >= q.length ? [l.shift(), q.shift()] : [q.shift(), l.shift()]).filter(Boolean)); return o; }; // left and right by turns
 function out(n) {
   const list = deal(n).map((x) => x.c.k), taken_ = new Set(list.flatMap((k) => L.mine?.[k]?.takes ?? [])), sp = spotsFor(n).filter((s) => !taken_.has(s.id)); let i = 0; // where one of the game's own walks, nobody stands
@@ -43,7 +45,7 @@ setInterval(clock, 60);
 
 // ---- the page
 const ui = document.createElement('div'); ui.className = 'play'; sec.querySelector('.viewer-wrap').after(ui);
-ui.innerHTML = `<div class="pl-bar"><button type="button" class="big" data-a="day">Another day</button><button type="button" data-a="back" hidden>Back to the day</button><span class="pl-acts"></span><span class="pl-form" hidden><span>Effect critters as</span><button type="button" data-f="0">Flat picture</button><button type="button" data-f="1">3D model</button></span></div>
+ui.innerHTML = `<div class="pl-bar"><button type="button" class="big" data-a="day">Another day</button><button type="button" data-a="back" hidden>Back to the day</button><span class="pl-acts"></span></div>
   <div class="pl-now" aria-live="polite"></div><div class="pl-note" hidden><div class="pl-m"><button type="button" data-m="good">Good as it is</button><button type="button" data-m="change">Change it</button></div><textarea rows="2" aria-label="A note on this one" placeholder="What should change?"></textarea></div>
   <h2>Props</h2><p class="pl-hint">Still, no face. Pick one to see it alone.</p><div class="pl-g pl-p"></div>
   <h2>Critters</h2><p class="pl-hint">Everyone who can turn up in ${T0}, commonest first. Pick one to see it alone in its place.</p><div class="pl-g pl-c"></div>
@@ -55,7 +57,6 @@ for (const d of props) $('.pl-p').append(card(d.id, d.name, pairOf(d.id) ? '' : 
 const all = [...by.values()].sort((a, b) => RAR.indexOf(a.r) - RAR.indexOf(b.r) || a.name.localeCompare(b.name));
 for (const c of all) $('.pl-c').append(card(c.k, c.name, c.r, c.webp ? 'ideas/' + c.webp.replace(/^ideas\//, '').replace(/\.webp$/, '-still.png') : null));
 const forms = all.filter((c) => P3C.hasForms(layer, c.k)).map((c) => c.k); for (const k of forms) ui.querySelector(`.pl-c [data-k="${k}"] span`).insertAdjacentHTML('beforeend', ' <i class="r">effect</i>');
-function setForm(m) { P3C.model = m; for (const b of ui.querySelectorAll('[data-f]')) b.setAttribute('aria-pressed', String((b.dataset.f === '1') === m)); $('.pl-form').hidden = !forms.length; for (const k of forms) window.SP_FINE?.stale.add(ui.querySelector(`.pl-c [data-k="${k}"]`)); }
 const isProp = (k) => props.some((d) => d.id === k);
 function render() {
   const s = cur.solo, p = s && pairOf(s), d = s && (isProp(s) ? P3.defs[s] : by.get(s)); ui.classList.toggle('one', !!s);
@@ -74,10 +75,9 @@ function solo(k) { cur.solo = k; S.solo = true; const p = pairOf(k), t = now(); 
 function showDay(n, move = true) { const was = cur.solo; cur = { day: n, solo: null }; S.solo = false; shell({ day: n }); S.hold = false; S.back = null; const { o, pr } = out(n); set(o, pr, move && !was); render(); }
 ui.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; const a = b.dataset.a, k = cur.solo && (pairOf(cur.solo)?.[0] ?? cur.solo);
   if (a === 'day') showDay(cur.solo ? cur.day : cur.day + 1); if (a === 'back') showDay(cur.day); if (['wake', 'sleep', 'arrive', 'leave'].includes(a)) act(k, a);
-  if (b.dataset.f) { setForm(b.dataset.f === '1'); shell({ model: P3C.model }); }
   if (b.classList.contains('pl-who')) solo(b.dataset.k);
   if (b.dataset.m) { const m = (MARK[cur.solo] ??= {}); m.mark = m.mark === b.dataset.m ? '' : b.dataset.m; keep(); render(); }
-  if (a === 'queue') { const nm = (q) => (isProp(q) ? P3.defs[q].name : by.get(q)?.name ?? q), L_ = Object.entries(MARK).filter(([q, m]) => q !== '*' && (m.mark || m.text)), text = [`${T0} on the layers page${P3C.model ? ' (effect critters shown as 3D models)' : ''}`, MARK['*']?.text ? `On the whole layer: ${MARK['*'].text}` : '', ...L_.map(([q, m]) => `${nm(q)} (${q}): ${m.mark || 'note'}${m.text ? `, "${m.text}"` : ''}`)].filter(Boolean).join('\n');
+  if (a === 'queue') { const nm = (q) => (isProp(q) ? P3.defs[q].name : by.get(q)?.name ?? q), L_ = Object.entries(MARK).filter(([q, m]) => q !== '*' && (m.mark || m.text)), text = [`${T0} on the layers page`, MARK['*']?.text ? `On the whole layer: ${MARK['*'].text}` : '', ...L_.map(([q, m]) => `${nm(q)} (${q}): ${m.mark || 'note'}${m.text ? `, "${m.text}"` : ''}`)].filter(Boolean).join('\n');
     const say = $('.pl-foot span'); if (!L_.length && !MARK['*']?.text) { say.textContent = 'Nothing written yet.'; return; } if (!ALONE) { shell({ queue: text }); return; } if (!window.lavish?.queuePrompt) { say.textContent = 'Open this page in Lavish to send notes.'; return; }
     window.lavish.queuePrompt(text, { tag: 'layers', text, queueKey: 'layers', element: $('.pl-foot'), data: { layer, marks: MARK } }); say.textContent = 'Queued. Press Send in Lavish.'; } });
 $('.pl-note textarea').oninput = (e) => { (MARK[cur.solo] ??= {}).text = e.target.value; keep(); };
@@ -111,6 +111,6 @@ function loopFine(ms) { requestAnimationFrame(loopFine); if (window.SP_FULL_ON |
   catch (e) { window.SP_ERRORS.push('fine: ' + e.message); throw e; } }
 window.SP_PLAYER = { out, showDay, solo, act, S, L, props, all, deal, cur: () => cur, clock, still: (o, pr) => { S.solo = false; S.next = S.back = null; S.hold = true; S.out = o; S.props = pr; } };
 addEventListener('message', (e) => { if (e.source !== window.parent || ALONE) return; const m = e.data; if (m?.nullion !== 'hello' && m?.nullion !== 'say') return; if (m.nullion === 'say') { $('.pl-foot span').textContent = m.text; return; } // the tabs keep the day and the notes
-  Object.assign(MARK, m.marks ?? {}); setForm(!!m.model); $('.pl-foot textarea').value = MARK['*']?.text ?? ''; if (m.day && m.day !== cur.day) showDay(m.day, false); render(); });
-S.props = {}; setForm(!!P3C.model); showDay(1, false); render(); shell({ ready: true }); window.SP_FINE = { mask: () => T3.lastPropMask(), drawFine, drawCard, fineSize, stale }; requestAnimationFrame(loopFine);
+  Object.assign(MARK, m.marks ?? {}); $('.pl-foot textarea').value = MARK['*']?.text ?? ''; if (m.day && m.day !== cur.day) showDay(m.day, false); render(); });
+S.props = {}; showDay(1, false); render(); shell({ ready: true }); window.SP_FINE = { mask: () => T3.lastPropMask(), drawFine, drawCard, fineSize, stale }; requestAnimationFrame(loopFine);
 }

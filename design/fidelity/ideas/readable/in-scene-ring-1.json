@@ -1,0 +1,232 @@
+{
+ "hermit-guest": {
+  "name": "Guest crab",
+  "rarity": "common",
+  "version": "rev",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 3.5,
+  "took_for": "Moving a device, or a running VM, between machines"
+ },
+ "trapdoor-spider-ring-1": {
+  "name": "Trap spider",
+  "rarity": "common",
+  "version": "v2",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "alone",
+  "wait": 6.0,
+  "took_for": "Hypervisor trapping and handling a guest's operation"
+ },
+ "big-slippers-ept": {
+  "name": "Big-slipper walker",
+  "rarity": "common",
+  "version": "rev",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 2.5,
+  "took_for": "Hypervisor's second-level page table"
+ },
+ "b6-vmm-cuckoo-vmm": {
+  "name": "The catch-up clock",
+  "rarity": "common",
+  "version": "sign",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 6.5,
+  "took_for": "VM clock catching up, or emulated device"
+ },
+ "raccoon-kernel": {
+  "name": "Washing raccoon",
+  "rarity": "common",
+  "version": "rev",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 5.5,
+  "took_for": "Copying data between buffers, or no idea"
+ },
+ "barreleye-ring-1": {
+  "name": "Barreleye",
+  "rarity": "epic",
+  "version": "v1",
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "alone",
+  "wait": 6.0,
+  "took_for": "Hypervisor trapping what a guest does"
+ },
+ "baku-vmm": {
+  "name": "The baku",
+  "rarity": "mythic",
+  "version": "v1",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "no",
+  "wait": 8.7,
+  "took_for": "Device emulation, or memory ballooning"
+ },
+ "b6-r1-disguise-ring-1": {
+  "name": "The plain chip",
+  "rarity": "uncommon",
+  "version": "rev",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 2.5,
+  "took_for": "Boxing up a VM, or suspending it"
+ },
+ "b6-ept-chalk-ept": {
+  "name": "The dripping paint tin",
+  "rarity": "common",
+  "version": "quick",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 3.6,
+  "took_for": "Translation shifting under a guest, or nothing"
+ },
+ "centipede-ept": {
+  "name": "A walk for every step",
+  "rarity": "uncommon",
+  "version": "quick",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 5.4,
+  "took_for": "No idea, or two-layer address translation"
+ },
+ "woodlouse-ring-1": {
+  "name": "Blue pill louse",
+  "rarity": "legendary",
+  "version": "v3",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 3.5,
+  "took_for": "Hidden hypervisor, or memory ballooning"
+ },
+ "b6-ept-screen-ept": {
+  "name": "Two-faced screen",
+  "rarity": "rare",
+  "version": "rev",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "alone",
+  "wait": 2.9,
+  "took_for": "Page with a hidden second view"
+ },
+ "b6-r1-knocker-ring-1": {
+  "name": "The suspicious stopwatch",
+  "rarity": "rare",
+  "version": "quick",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 3.4,
+  "took_for": "Hypervisor running a guest, or device passthrough"
+ },
+ "snapshot-stack-vmm": {
+  "name": "The instant photo",
+  "rarity": "common",
+  "version": "v1",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 8.5,
+  "took_for": "Hot-plugging with reboot, or device reset"
+ },
+ "foreshadow-ept": {
+  "name": "The cat with the early shadow",
+  "rarity": "epic",
+  "version": "v1",
+  "rule": "cut",
+  "sees": "partly",
+  "clicks": "no",
+  "wait": 5.3,
+  "took_for": "Nested (second-level) address translation"
+ },
+ "rowhammer-ept": {
+  "name": "The hammering woodpecker",
+  "rarity": "error",
+  "version": "v1",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 9.2,
+  "took_for": "EPT split view, or nested address translation"
+ },
+ "kitsune-browser": {
+  "name": "The kitsune",
+  "rarity": "mythic",
+  "version": "v1",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 7.8,
+  "took_for": "A page being torn down and rebuilt"
+ },
+ "puffer-vmm": {
+  "name": "Bellows puffer",
+  "rarity": "rare",
+  "version": "v2",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "alone",
+  "wait": 4.8,
+  "took_for": "The virtio memory balloon"
+ },
+ "b6-vmm-costume-vmm": {
+  "name": "Grandpa suit",
+  "rarity": "uncommon",
+  "version": "rev",
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 4.5,
+  "took_for": "Device emulation: software posing as hardware"
+ },
+ "b6-vmm-jack-vmm": {
+  "name": "The way out",
+  "rarity": "legendary",
+  "version": "sign",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "partly",
+  "wait": 6.0,
+  "took_for": "Virtqueue kick, or emulated device handling I/O"
+ },
+ "tile-hopper-ept": {
+  "name": "Missing-tile hopper",
+  "rarity": "common",
+  "version": "quick",
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "alone",
+  "wait": 2.9,
+  "took_for": "EPT violation: missing page mapped on demand"
+ },
+ "noisy-flat-ring-1": {
+  "name": "The noisy flat",
+  "rarity": "common",
+  "version": "quick",
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "named",
+  "wait": 2.5,
+  "took_for": "A hypervisor hosting a guest virtual machine"
+ },
+ "horse-vmm": {
+  "name": "Stage horse",
+  "rarity": "common",
+  "version": "rev",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "alone",
+  "wait": 6.0,
+  "took_for": "A split paravirtual driver, such as virtio"
+ }
+}

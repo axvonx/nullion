@@ -1,0 +1,53 @@
+# Adding a layer to the layers page
+
+Application, Runtime, Firmware and Ring −1 are finished and approved (owner, 2026-12-24: "everything else looks good though, greenlit and closing out for these layers"). They are the baseline. Left of the daily ten: Libraries, Userspace, Kernel, Drivers, Ring −2, Ring −3. One layer goes first and is shown to the owner; the rest follow in parallel.
+
+Work in `/Users/axvon/nullion/.lavish/fidelity` (not in git); the tracked copy is `design/fidelity/`. Before the first layer read `design/fidelity/README.md` (the parts on the layers page), the heads of `props3t-critters.js` and `props3t/application.play.js`, and `docs/art-process/README.md`.
+
+## What the owner asked for, in their words
+
+- "render the previews here at the same resolution/appearance/pixelation as fullscreen"
+- "just make sure nothing glitches out of view unintentionally, like the chicken (it vanishes, if it's intentional that's fine)"
+- "certain layers look rather busy, largely due to everything being right up against the camera and thus quite big. space them out and also make some critters and props naturally smaller and make sure to color everything accordingly (I see a lot of color in ring -1 from these screenshots)"
+- "are the critters being overlaid on top of the world or do they physically live in it? if it's the former, then it should be changed to the latter"
+- "make animals that should move, do so across the screen"
+- "props should never grow tiny, when too small, just make the model itself logically larger"; nothing "overlapping on top of things to create impossible geometry"; "no need for the dots and spikes"
+- "yes to the prop wakes up idea, and hold new critters": no new critters, and nobody proposes any
+
+A prop stays in its place and has no face. A critter has a face or limbs and does something. A settled pair (`ideas/props-critters.json`) is one thing made once.
+
+## Steps
+
+| | What | How | About |
+|---|---|---|---|
+| 1 | Start it | `python3 tools/props/start.py <layer>`: refuses a layer that cannot start, writes `props3t/<layer>.play.js` with places from the finder, builds the page, lists the pairs to make and whether there are 3D props | 10 s |
+| 2 | Props | one agent with `BRIEF-PROPS.md`, side by side with steps 3 to 5. Only Kernel has props already | 12 to 18 min |
+| 3 | Places | look: `tools/props/slot.sh node tools/props/days.mjs <layer> <out.png> 1,2,3,4,5,6`. Fewer than six places: give the scene something to stand on (`dress`, see `runtime.play.js` and `firmware.play.js`) and run `placefind.mjs <layer>` again | 3 to 8 min |
+| 4 | Sizes and colour | `size` for small animals and hand-held things; `tone` so that they take on the scene's colours (`ring-1.play.js`, `firmware.play.js` for scenes of one colour, `runtime.play.js` for a brown one) | 5 min |
+| 5 | Pairs and walkers | the settled pairs' `pose`; who walks: `walk` (`application.play.js`), its rows from the finder's list | 5 to 10 min |
+| 6 | Check while working | `python3 tools/props/check.py <layer>` | 10 to 20 s |
+| 7 | Check before anybody looks | `python3 tools/props/check.py <layer> --full`; then `python3 tools/props/readers.py <layer>` | 1 to 2 min each |
+| 8 | Show it | `layers.html` has a tab for every layer that has a `play.js`. The owner ended the last Lavish session of that page: open it again only when a new layer is there to be seen | |
+
+The finder proposes; a person or agent looks. On the four finished layers its places did as well as those made by hand, except one of Ring −1's, half behind a beam.
+
+## Done when
+
+- `check.py <layer> --full` finds nothing, or what it finds is an intended act, written into `tools/props/accepted.json` with its reason. An agent writes there only what it has looked at, and names it in its report.
+- Every settled pair wakes and goes back; everything that should walk crosses the scene.
+- The pictures of days 1 to 8 have been looked at against the owner's words above.
+- `readers.py` has been run and its result reported, good or bad. For comparison, seen at one second's glance: Application 18 of 44, Runtime 5 of 31, Firmware 0 of 12, Ring −1 1 of 23. Most were still understood after a whole loop and the name.
+- No browser is left running: `pgrep -fl 'user-data-dir=/private/tmp/nslot'` prints nothing.
+
+## Several layers at once
+
+- An agent writes only its own layer's files: `props3t/<layer>.play.js`, `props3t/<layer>.js`, `layer-<layer>.html`, its own part of `tools/props/accepted.json`, pictures under `tools/props/work/<layer>/`. A change to a shared file (`props3t-critters.js`, `props3t-kit.js`, `play.js`, the tools) goes through the coordinator, who then checks every finished layer again.
+- The Mac has 16 GB and four browser slots (`slot.sh`). Five layers' full checks take turns, so use the short one while working. Never run Blender. Always through `slot.sh`.
+- The coordinator copies files to `design/fidelity/`, commits explicit paths, and asks the owner before any push: a push to master puts the site online.
+
+## Known about the six
+
+- **Libraries:** its accepted scene (`libraries/y`) is drawn by `engine.js`, not three.js. The world the critters stand in does not exist there as geometry. `start.py` refuses it until it is settled how it goes on.
+- **Userspace, Ring −2:** six places straight away; the short check finds nothing on Userspace. Ring −2 is grey and needs a `tone`, and `meerkats-ring-2` reads as about 30 % hidden in every place, so that is the drawing or the measure, not the place.
+- **Kernel:** lacks one place, Drivers two, Ring −3 three. Kernel's hedgehog is an older version the owner picked (`props3t/critters/old/a5-2.js`): compare it with `ideas/versions/hedgehog-kernel-block/v2-still.png`.
+- **Effect critters:** six are 3D models with their glow in the scene (`SOLID` in `props3t-critters.js`): Cerberus, kitsune, hahakigami, golem, gremlin, baku. The rest stay flat pictures.

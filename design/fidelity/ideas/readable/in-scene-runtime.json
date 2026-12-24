@@ -1,0 +1,312 @@
+{
+ "hat-toad-bytecode": {
+  "name": "Hat-stack toad",
+  "rarity": "uncommon",
+  "version": "v1",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "alone",
+  "wait": 7.0,
+  "took_for": "Pushing and popping an operand stack"
+ },
+ "one-key-runtime": {
+  "name": "The only key",
+  "rarity": "common",
+  "version": "quick",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "partly",
+  "wait": 1.0,
+  "took_for": "Garbage collector visiting objects one by one"
+ },
+ "warmup-moth-jit": {
+  "name": "Warm-up moth",
+  "rarity": "common",
+  "version": "sign",
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 7.0,
+  "took_for": "Hot code getting JIT-compiled, then cooling off"
+ },
+ "pack-rat-runtime": {
+  "name": "Pack rat",
+  "rarity": "common",
+  "version": "quick",
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "named",
+  "wait": 4.2,
+  "took_for": "Memory leak, or heap filling until collection"
+ },
+ "hoop-snake-runtime": {
+  "name": "Hoop snakes",
+  "rarity": "rare",
+  "version": "grand",
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 2.8,
+  "took_for": "Reference cycle that counting never frees"
+ },
+ "sch-tongs-kernel-sched": {
+  "name": "The stuck pair",
+  "rarity": "rare",
+  "version": "rev",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "alone",
+  "wait": 7.0,
+  "took_for": "Deadlock broken by killing one task"
+ },
+ "leshy-runtime": {
+  "name": "The leshy",
+  "rarity": "mythic",
+  "version": "grand",
+  "rule": "quick",
+  "sees": "partly",
+  "clicks": "alone",
+  "wait": 3.5,
+  "took_for": "Polymorphism"
+ },
+ "sum-nutcracker-bytecode": {
+  "name": "The early adder",
+  "rarity": "rare",
+  "version": "fix",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 6.0,
+  "took_for": "Stack instruction or constant folding; peephole optimizer"
+ },
+ "hot-potato-runtime": {
+  "name": "The hot potato",
+  "rarity": "uncommon",
+  "version": "v1",
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "partly",
+  "wait": 5.5,
+  "took_for": "Generational garbage collection"
+ },
+ "tile-hopper-bytecode": {
+  "name": "The tile hopper",
+  "rarity": "common",
+  "version": "v1",
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 8.0,
+  "took_for": "The bytecode interpreter's dispatch loop"
+ },
+ "yak-kernel": {
+  "name": "The endless yak",
+  "rarity": "error",
+  "version": "v1",
+  "rule": "cut",
+  "sees": "partly",
+  "clicks": "partly",
+  "wait": 2.4,
+  "took_for": "A context switch"
+ },
+ "nan-moth-microcode": {
+  "name": "The not-a-number moth",
+  "rarity": "error",
+  "version": "v1",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 2.9,
+  "took_for": "Microcode emulating other machines"
+ },
+ "chameleon-jit": {
+  "name": "Guessing chameleon",
+  "rarity": "rare",
+  "version": "sign",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "alone",
+  "wait": 6.5,
+  "took_for": "Speculative optimisation and deoptimisation"
+ },
+ "loop-unroller-jit": {
+  "name": "The unrolling drum",
+  "rarity": "common",
+  "version": "fix",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "alone",
+  "wait": 4.5,
+  "took_for": "Loop unrolling by the JIT compiler"
+ },
+ "comment-mangle-bytecode": {
+  "name": "Comment wringer",
+  "rarity": "common",
+  "version": "quick",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 2.0,
+  "took_for": "An interpreter running bytecode instructions in turn"
+ },
+ "hahakigami-kernel-mm": {
+  "name": "The hahakigami",
+  "rarity": "mythic",
+  "version": "v1",
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "partly",
+  "wait": 9.7,
+  "took_for": "Garbage collection reclaiming unused memory"
+ },
+ "pointer-dog-runtime": {
+  "name": "The pointer",
+  "rarity": "uncommon",
+  "version": "v1",
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "named",
+  "wait": 5.0,
+  "took_for": "Garbage collector walking or sweeping the heap"
+ },
+ "rut-roller-jit": {
+  "name": "Rut roller",
+  "rarity": "common",
+  "version": "rev",
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "alone",
+  "wait": 6.5,
+  "took_for": "Hot code getting compiled by a JIT"
+ },
+ "blobfish-runtime": {
+  "name": "Shapeless",
+  "rarity": "uncommon",
+  "version": "v2",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 5.3,
+  "took_for": "Garbage collection of a shape-changing object, or nothing"
+ },
+ "hound-bytecode": {
+  "name": "Proof hound",
+  "rarity": "common",
+  "version": "sign",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 4.1,
+  "took_for": "Interpreter type guard, or inline cache"
+ },
+ "trusting-trust-bytecode": {
+  "name": "The doll that trusts itself",
+  "rarity": "legendary",
+  "version": "v1",
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "named",
+  "wait": 6.5,
+  "took_for": "New stack frame, or quickening"
+ },
+ "whistle-bird-runtime": {
+  "name": "Whistle bird",
+  "rarity": "common",
+  "version": "sign",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 3.3,
+  "took_for": "Stop-the-world pause; or garbage collector sweeping"
+ },
+ "sandbox-jerboa-runtime": {
+  "name": "Sandbox jerboa",
+  "rarity": "common",
+  "version": "v1",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 2.3,
+  "took_for": "Bounds checking; or the heap's young-object nursery"
+ },
+ "turnstile-libraries": {
+  "name": "The turnstile",
+  "rarity": "epic",
+  "version": "v1",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "partly",
+  "wait": 7.3,
+  "took_for": "Shared library taking turns; or no idea"
+ },
+ "newt-bytecode": {
+  "name": "Courier newt",
+  "rarity": "uncommon",
+  "version": "rev",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "no",
+  "wait": 7.5,
+  "took_for": "Interpreter's fetch-and-execute loop"
+ },
+ "fern-runtime": {
+  "name": "Lazarus fern",
+  "rarity": "epic",
+  "version": "grand",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 6.5,
+  "took_for": "Garbage collector reclaiming memory for reuse"
+ },
+ "moss-back-runtime": {
+  "name": "Moss back",
+  "rarity": "uncommon",
+  "version": "quick",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "alone",
+  "wait": 3.3,
+  "took_for": "Generational garbage collection sparing old objects"
+ },
+ "skate-bot-jit": {
+  "name": "Skating bot",
+  "rarity": "common",
+  "version": "sign",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 5.7,
+  "took_for": "JIT compiling and deoptimizing; hot loop compilation"
+ },
+ "heisenbug-runtime": {
+  "name": "The heisenbug",
+  "rarity": "error",
+  "version": "v1",
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "named",
+  "wait": 2.9,
+  "took_for": "Heisenbug, or runtime type inspection"
+ },
+ "sweep-shears-linker": {
+  "name": "Dead code shears",
+  "rarity": "uncommon",
+  "version": "quick",
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "alone",
+  "wait": 2.8,
+  "took_for": "Dead code elimination"
+ },
+ "fate-kernel-sched": {
+  "name": "The fate",
+  "rarity": "mythic",
+  "version": "v1",
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "partly",
+  "wait": 9.0,
+  "took_for": "A context switch"
+ }
+}
