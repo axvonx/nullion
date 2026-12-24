@@ -61,6 +61,8 @@ P3.seat = (vid, list) => {
   P3.seats[vid] = list;
 };
 const hash = (a, b) => { let h = (a * 374761393 + b * 668265263) | 0; h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+/** The box of what shows of an object: hidden parts (a prop's sleeping creature) do not count. */
+const boxOf = (THREE, o) => { const b = new THREE.Box3(), q = new THREE.Box3(); o.updateMatrixWorld(true); o.traverseVisible((m) => { if (!m.isMesh) return; m.geometry.boundingBox ?? m.geometry.computeBoundingBox(); if (m.isInstancedMesh) { m.computeBoundingBox(); q.copy(m.boundingBox); } else q.copy(m.geometry.boundingBox); b.union(q.applyMatrix4(m.matrixWorld)); }); return b; };
 const fits = (d, s) => (!s.only || s.only.includes(d.id)) && (!s.max || d.size.every((v, k) => v <= s.max[k] + 1e-6));
 /** The day's mix for a version: seat id -> prop id. Seats in order; each takes the day's next unused prop of its mount. */
 P3.mix = (vid, layer, day) => {
@@ -121,12 +123,12 @@ function built(scene, vid, layer, kit) {
       // a prop's pixels are marked (the kit's post pass keeps them out of the in-game dim and glows around them); a
       // material not made by M (a scene material borrowed) is cloned so the scene's own surfaces stay unmarked
       const crit = d.mount === 'roam'; // critters bloom less than props (the page's propBloom)
-      const mark = (x) => { if (x.userData.prop && !!x.userData.critter === crit) return x; if (x.userData.band === undefined) throw new Error(`props: ${d.id} has a material without a band (use M())`); const c = x.clone(); c.userData = { ...x.userData, prop: true, critter: crit }; return c; };
+      const mark = (x) => { if (x.userData.own) return x; if (x.userData.prop && !!x.userData.critter === crit) return x; if (x.userData.band === undefined) throw new Error(`props: ${d.id} has a material without a band (use M())`); const c = x.clone(); c.userData = { ...x.userData, prop: true, critter: crit }; return c; };
       m.material = Array.isArray(m.material) ? m.material.map(mark) : mark(m.material);
     });
     const pivot = new THREE.Group(); pivot.add(obj); pivot.visible = false; pivot.name = 'prop ' + d.id + (d.count ? ' ' + k : ''); scene.add(pivot);
     if (!d.size) { // the prop's own size (metres, w h d), measured once, unturned
-      const b = new THREE.Box3().setFromObject(obj), s = b.getSize(new THREE.Vector3());
+      const b = boxOf(THREE, obj), s = b.getSize(new THREE.Vector3());
       d.size = [s.x, s.y, s.z];
     }
     (items[d.id] ??= { d, inst: [] }).inst.push({ pivot, tick: got?.isObject3D ? null : got.tick ?? null });
@@ -145,7 +147,8 @@ P3.furnish = (vid, scene, camera, t, kit) => {
   if (!seats) throw new Error(`props: no seats for ${vid} (P3.seat in props3t/${layer}.js)`);
   const B = built(scene, vid, layer, kit), THREE = kit.K.THREE, want = window.SP_PROP?.[layer] ?? '*';
   const show = {}; // prop id -> [seat, ...] (one per individual)
-  if (want === '*') {
+  const own = P3.choose?.({ vid, layer, items: B.items, seats, camera, t, K: kit.K, THREE }); // the layers page says who is out (props3t-critters.js)
+  if (own) Object.assign(show, own); else if (want === '*') {
     const day = window.SP_PROP_DAY?.[layer] ?? 1, m = (P3.mixes[vid] ??= {})[day] ??= P3.mix(vid, layer, day);
     for (const [sid, pid] of Object.entries(m)) (show[pid] ??= []).push(seats.find((s) => s.id === sid));
   } else {
@@ -164,7 +167,7 @@ P3.furnish = (vid, scene, camera, t, kit) => {
       n.pivot.position.copy(kit.K.V(...p.at)); n.pivot.rotation.set(0, (p.yaw ?? 0) * DEG, 0);
       n.tick?.(t);
       n.pivot.updateMatrixWorld(true);
-      const b = new THREE.Box3().setFromObject(n.pivot);
+      const b = boxOf(THREE, n.pivot);
       for (let c = 0; c < 8; c++) {
         const v = (corner[c] ??= new THREE.Vector3()).set(c & 1 ? b.max.x : b.min.x, c & 2 ? b.max.y : b.min.y, c & 4 ? b.max.z : b.min.z);
         if (v.clone().applyMatrix4(camera.matrixWorldInverse).z > -camera.near) behind = true;
@@ -219,7 +222,7 @@ P3.inspector = (panel, layer) => {
     if (!obj?.isObject3D) throw new Error(`inspector: ${id}.build() returned no Object3D`);
     obj.traverse((m) => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } });
     const g = new THREE.Group(); g.add(obj);
-    const b = new THREE.Box3().setFromObject(obj), c = b.getCenter(new THREE.Vector3()), sz = b.getSize(new THREE.Vector3());
+    const b = boxOf(THREE, obj), c = b.getCenter(new THREE.Vector3()), sz = b.getSize(new THREE.Vector3());
     obj.position.set(-c.x, 0.03 - b.min.y, -c.z); // stood on the plinth, centred (a hung or wall prop too)
     const r = Math.max(sz.x, sz.z) * 0.5;
     return (cache[id] = { d, g, tick: got?.isObject3D ? null : got.tick ?? null, size: sz, r: Math.max(0.15, Math.hypot(sz.x, sz.y, sz.z) / 2), foot: r });

@@ -1,0 +1,2285 @@
+{
+ "application": [
+  {
+   "k": "hermit-window",
+   "name": "The minimised crab",
+   "r": "uncommon",
+   "l": "application",
+   "a": [],
+   "src": "ideas/f0/sketches.js",
+   "id": "hermit-window--quick",
+   "webp": "ideas/f0/hermit-window--quick.webp",
+   "how": "Minimising a window: a click on its yellow button shrinks the program to a small icon, but it is still there and still running. The crab keeps looking out of the icon until a click brings it back."
+  },
+  {
+   "k": "possum-internet",
+   "name": "Masquerade opossum",
+   "r": "uncommon",
+   "l": "internet",
+   "a": [],
+   "src": "ideas/c0/sketches.js",
+   "id": "possum-internet--simple",
+   "webp": "ideas/c0/possum-internet--simple.webp",
+   "how": "Network address translation (NAT, which Linux calls masquerading): a home router shows the internet one address for all the devices behind it, and hands each reply back to the device that asked. The masked mother is the router, and the young one that slips off and climbs back is a device's traffic going out and returning."
+  },
+  {
+   "k": "marmot-internet",
+   "name": "Backoff marmot",
+   "r": "rare",
+   "l": "internet",
+   "a": [
+    "drivers",
+    "bus-fabric"
+   ],
+   "src": "ideas/d0/marmot.js",
+   "id": "marmot-internet--sign",
+   "webp": "ideas/d0/marmot-internet--sign.webp",
+   "how": "Exponential backoff: when two machines send at the same moment on a shared line, both stop and wait a random time, and the range of that wait doubles after every new clash. The marmots bump heads, wait under a bigger hourglass each time, and at last come up one after the other."
+  },
+  {
+   "k": "fetch-dog-browser",
+   "name": "Fetch retriever",
+   "r": "common",
+   "l": "browser",
+   "a": [],
+   "src": "props3t/critters/old/a1-v1.js",
+   "id": "fetch-dog-browser",
+   "webp": "ideas/versions/fetch-dog-browser/v1.webp",
+   "how": "Fetching a page: the browser asks a server for a page and brings it back (a GET request, or fetch() in a script). The dog is the request, the cabinet is the server."
+  },
+  {
+   "k": "angler-browser",
+   "name": "Phishing angler",
+   "r": "rare",
+   "l": "browser",
+   "a": [],
+   "src": "props3t/critters/old/a1-v2.js",
+   "id": "angler-browser",
+   "webp": "ideas/versions/angler-browser/v2.webp",
+   "how": "Phishing: a fake page copies the signs you trust, such as a padlock, so that you click and hand over your password. The padlock is the bait and the pointer is you."
+  },
+  {
+   "k": "hoop-snake-browser",
+   "name": "Redirect hoop snake",
+   "r": "epic",
+   "l": "browser",
+   "a": [],
+   "src": "props3t/critters/old/a1-2.js",
+   "id": "hoop-snake-browser",
+   "webp": "ideas/versions/hoop-snake-browser/v2.webp",
+   "how": "Redirect loop: a page sends you to another address (reply 302), which sends you back again, until the browser stops with the message too many redirects. Each turn is one redirect, and the dizzy end is the browser giving up."
+  },
+  {
+   "k": "giraffe-internet",
+   "name": "Long-haul giraffe",
+   "r": "rare",
+   "l": "internet",
+   "a": [],
+   "src": "ideas/a1/sketches.js",
+   "id": "giraffe-internet",
+   "webp": "ideas/versions/giraffe-internet/v3.webp",
+   "how": "Bandwidth-delay product: on a fast connection over a long distance, a lot of data is on its way before the first acknowledgement can return, so a sender must not stop and wait after each piece. The long neck is the connection, the mouthfuls are the data in it, and the tick is the acknowledgement."
+  },
+  {
+   "k": "sloth-application",
+   "name": "Debounce sloth",
+   "r": "uncommon",
+   "l": "application",
+   "a": [],
+   "src": "ideas/c0/sketches.js",
+   "id": "sloth-application--simple",
+   "webp": "ideas/c0/sloth-application--simple.webp",
+   "how": "Debouncing: when many events come in a quick burst, a program waits until they stop and then acts once. The sloth lets the clicks go by, and presses its button a single time when all is quiet."
+  },
+  {
+   "k": "ant-libraries",
+   "name": "The load-bearing ant",
+   "r": "legendary",
+   "l": "libraries",
+   "a": [
+    "internet"
+   ],
+   "src": "props3t/critters/old/a3-2.js",
+   "id": "ant-libraries",
+   "webp": "ideas/versions/ant-libraries/v2.webp",
+   "how": "A critical dependency: one tiny package that a great many projects quietly rest on. In 2016 the removal of one called left-pad broke builds all over the world. The small ant carries the whole tower."
+  },
+  {
+   "k": "cat-application",
+   "name": "Responsive cat",
+   "r": "common",
+   "l": "application",
+   "a": [],
+   "src": "ideas/a4/sketches.js",
+   "id": "cat-application",
+   "webp": "ideas/versions/cat-application/v2.webp",
+   "how": "Responsive layout: a window can be any shape, and what is inside rearranges itself to fit. The cat lies long in a wide window, stands tall in a narrow one and curls up in a square one."
+  },
+  {
+   "k": "sheep-kernel-sched",
+   "name": "Thundering herd",
+   "r": "uncommon",
+   "l": "kernel-sched",
+   "a": [
+    "internet"
+   ],
+   "src": "ideas/g8/sketches.js",
+   "id": "sheep-kernel-sched--fix",
+   "webp": "ideas/g8/sheep-kernel-sched--fix.webp",
+   "how": "The thundering herd problem: many sleeping tasks are woken for one piece of work that only one can take, and the rest woke for nothing. The whole flock runs to a single tuft of grass."
+  },
+  {
+   "k": "squeezebox-internet",
+   "name": "Squeezebox walker",
+   "r": "uncommon",
+   "l": "internet",
+   "a": [],
+   "src": "ideas/h24/sketches.js",
+   "id": "squeezebox-internet--fix",
+   "webp": "ideas/h24/squeezebox-internet--fix.webp",
+   "how": "TCP congestion control: a sender speeds up a little at a time, and cuts its speed in half when a packet is lost. The concertina's length is the speed, and the button that pops off is the lost packet."
+  },
+  {
+   "k": "full-windsock-internet",
+   "name": "The stuffed windsock",
+   "r": "rare",
+   "l": "internet",
+   "a": [],
+   "src": "ideas/c0/sketches.js",
+   "id": "full-windsock-internet--simple",
+   "webp": "ideas/c0/full-windsock-internet--simple.webp",
+   "how": "Bufferbloat: network equipment with too large a queue holds on to everything, so even a small urgent packet waits behind the rest. The sock is meant to be that overfull queue, but in this version one gust goes in and straight out."
+  },
+  {
+   "k": "late-frame-browser",
+   "name": "The lazy picture",
+   "r": "common",
+   "l": "browser",
+   "a": [],
+   "src": "ideas/f0/sketches.js",
+   "id": "late-frame-browser--quick",
+   "webp": "ideas/f0/late-frame-browser--quick.webp",
+   "how": "Lazy loading: a page leaves an empty space for a picture and fetches it only when it is needed, showing a spinner until it arrives. The frame walks about with a spinner inside, then the picture pops in."
+  },
+  {
+   "k": "teapot-418-browser",
+   "name": "Error 418",
+   "r": "legendary",
+   "l": "browser",
+   "a": [],
+   "src": "ideas/d0/teapot.js",
+   "id": "teapot-418-browser--sign",
+   "webp": "ideas/d0/teapot-418-browser--sign.webp",
+   "how": "HTTP status 418, I'm a teapot: a joke reply from an April Fools' standard of 1998, sent by a teapot that is asked to brew coffee. This one refuses the coffee cup, shows its number and pours tea instead."
+  },
+  {
+   "k": "bouncing-slab-application",
+   "name": "The corner waiter",
+   "r": "epic",
+   "l": "application",
+   "a": [],
+   "src": "ideas/b0/sketches.js",
+   "id": "bouncing-slab-application",
+   "webp": "ideas/versions/bouncing-slab-application/v1.webp",
+   "how": "The bouncing screen saver: a shape drifts about an idle screen, at first so that a still picture would not burn into the glass. The joke is the wait for it to land exactly in a corner.",
+   "prop": true
+  },
+  {
+   "k": "drag-trunk-application",
+   "name": "The dragged trunk",
+   "r": "common",
+   "l": "application",
+   "a": [],
+   "src": "ideas/h24/sketches.js",
+   "id": "drag-trunk-application--fix",
+   "webp": "ideas/h24/drag-trunk-application--fix.webp",
+   "how": "Drag and drop: while you drag something, only a faint copy follows the pointer, and the real thing moves when you let go. The pointer pulls a dashed outline away and the trunk then jumps into it."
+  },
+  {
+   "k": "echo-hare-internet",
+   "name": "Echo hare",
+   "r": "common",
+   "l": "internet",
+   "a": [
+    "userspace"
+   ],
+   "src": "ideas/c0/sketches.js",
+   "id": "echo-hare-internet",
+   "webp": "ideas/c0/echo-hare-internet.webp",
+   "how": "Ping: a small message is sent to another machine, which answers it, and the time until the answer returns tells you roughly how far away it is. The blue arcs are the message, the gold ones the answer."
+  },
+  {
+   "k": "shuffle-buntings-internet",
+   "name": "Shuffling buntings",
+   "r": "uncommon",
+   "l": "internet",
+   "a": [
+    "uarch"
+   ],
+   "src": "ideas/d0/c.js",
+   "id": "shuffle-buntings-internet--sign",
+   "webp": "ideas/d0/shuffle-buntings-internet--sign.webp",
+   "how": "Packet reordering: the pieces of a message can take different routes and arrive out of order, and the receiver (TCP) puts them back in sequence. The birds land jumbled, hop into order from pale to dark, and only then move on."
+  },
+  {
+   "k": "cookie-mouse-browser",
+   "name": "Cookie mouse",
+   "r": "common",
+   "l": "browser",
+   "a": [],
+   "src": "ideas/c0/sketches.js",
+   "id": "cookie-mouse-browser",
+   "webp": "ideas/c0/cookie-mouse-browser.webp",
+   "how": "HTTP cookies: a site leaves a small piece of text in your browser, which the browser sends back on every visit so the site knows you again. The mouse carries its cookie in and takes it home with it."
+  },
+  {
+   "k": "dark-mode-pigeon-browser",
+   "name": "Two-tone pigeon",
+   "r": "common",
+   "l": "browser",
+   "a": [],
+   "src": "ideas/d0/c.js",
+   "id": "dark-mode-pigeon-browser--sign",
+   "webp": "ideas/d0/dark-mode-pigeon-browser--sign.webp",
+   "how": "Dark mode: sites and apps come in a light and a dark look, and the browser can tell a site which one you prefer. The pigeon changes from white to dark as the sun gives way to the moon, the same two signs used on the switch."
+  },
+  {
+   "k": "private-fox-browser",
+   "name": "No-trace fox",
+   "r": "uncommon",
+   "l": "browser",
+   "a": [],
+   "src": "ideas/f0/sketches.js",
+   "id": "private-fox-browser--quick",
+   "webp": "ideas/f0/private-fox-browser--quick.webp",
+   "how": "Private browsing (incognito): when you close a private window, the browser forgets its history and cookies. The fox in the hat and glasses walks along and sweeps its own paw prints away."
+  },
+  {
+   "k": "refresh-finch-browser",
+   "name": "Reload finch",
+   "r": "common",
+   "l": "browser",
+   "a": [],
+   "src": "ideas/d0/c.js",
+   "id": "refresh-finch-browser--sign",
+   "webp": "ideas/d0/refresh-finch-browser--sign.webp",
+   "how": "Reload: the button with the circling arrow asks for the page again and draws it fresh. The tired grey finch flies that very circle and lands bright and new."
+  },
+  {
+   "k": "bell-bird-application",
+   "name": "Notification bird",
+   "r": "common",
+   "l": "application",
+   "a": [],
+   "src": "ideas/c0/sketches.js",
+   "id": "bell-bird-application",
+   "webp": "ideas/c0/bell-bird-application.webp",
+   "how": "Notifications: an app sounds a bell and shows a red badge with the number of new things waiting for you. The bird rings the bell on its collar, and the badge counts up."
+  },
+  {
+   "k": "loading-hen-application",
+   "name": "Settling hen",
+   "r": "common",
+   "l": "application",
+   "a": [],
+   "src": "ideas/e1/sketches.js",
+   "id": "loading-hen-application--rev",
+   "webp": "ideas/e1/loading-hen-application--rev.webp",
+   "how": "The loading spinner: a ring of dots lights up in turn while you wait for something to be ready. The hen turns round and round with that ring for a tail, and it shines in full when she settles."
+  },
+  {
+   "k": "bin-bot-application",
+   "name": "Bin bot",
+   "r": "common",
+   "l": "application",
+   "a": [],
+   "src": "ideas/f0/sketches.js",
+   "id": "bin-bot-application--quick",
+   "webp": "ideas/f0/bin-bot-application--quick.webp",
+   "how": "The recycle bin: a deleted file is not gone at once, but waits in the bin and can be restored. The bin swallows a paper ball and gives it back whole."
+  },
+  {
+   "k": "slime-mould-internet",
+   "name": "Shortest-path slime",
+   "r": "uncommon",
+   "l": "internet",
+   "a": [],
+   "src": "ideas/f0/sketches.js",
+   "id": "slime-mould-internet--quick",
+   "webp": "ideas/f0/slime-mould-internet--quick.webp",
+   "how": "Shortest-path routing: routers compare the ways to a destination and send traffic along the cheapest. A real slime mould does something alike: it feels its way to food, thickens the short path and lets the long one wither."
+  },
+  {
+   "k": "syn-penguins-internet",
+   "name": "Three-nod penguins",
+   "r": "common",
+   "l": "internet",
+   "a": [],
+   "src": "ideas/e0/sketches.js",
+   "id": "syn-penguins-internet",
+   "webp": "ideas/e0/syn-penguins-internet.webp",
+   "how": "The TCP three-way handshake: before any data is sent, one side says hello (SYN), the other answers and says hello back (SYN-ACK), and the first confirms (ACK). The plank is the open connection."
+  },
+  {
+   "k": "tick-bot-browser",
+   "name": "Not-a-robot robot",
+   "r": "common",
+   "l": "browser",
+   "a": [],
+   "src": "ideas/e0/sketches.js",
+   "id": "tick-bot-browser",
+   "webp": "ideas/e0/tick-bot-browser.webp",
+   "how": "CAPTCHA: a site asks you to prove you are a person, often by ticking I'm not a robot. Here a robot is the one ticking it."
+  },
+  {
+   "k": "two-generals-internet",
+   "name": "Two generals",
+   "r": "epic",
+   "l": "internet",
+   "a": [
+    "kernel-sched"
+   ],
+   "src": "ideas/e0/sketches.js",
+   "id": "two-generals-internet",
+   "webp": "ideas/e0/two-generals-internet.webp",
+   "how": "The two generals problem: both must attack at the same moment, but any messenger may be lost, so no number of confirmations makes both of them sure. In the same way, two computers on a link that can lose messages can never be certain that they agree. The fog is the unreliable link."
+  },
+  {
+   "k": "frozen-snail-application",
+   "name": "Not-responding snail",
+   "r": "common",
+   "l": "application",
+   "a": [],
+   "src": "ideas/e1/sketches.js",
+   "id": "frozen-snail-application",
+   "webp": "ideas/e1/frozen-snail-application.webp",
+   "how": "A program that is not responding: it is busy and has stopped handling input, so the window goes pale. Your clicks wait in a queue (the event queue) and are all handled at once when it recovers."
+  },
+  {
+   "k": "hot-potato-runtime",
+   "name": "The hot potato",
+   "r": "uncommon",
+   "l": "runtime",
+   "a": [
+    "browser",
+    "libraries"
+   ],
+   "src": "ideas/e3/sketches.js",
+   "id": "hot-potato-runtime",
+   "webp": "ideas/e3/hot-potato-runtime.webp",
+   "how": "Exception handling: when something goes wrong, the error is thrown and passes down through each waiting function until one is ready to catch it. The steps are the functions, the one who ducks has no answer for it, and the pan is the catch."
+  },
+  {
+   "k": "ghost-drawer-uarch",
+   "name": "The ghost and the open drawer",
+   "r": "legendary",
+   "l": "uarch",
+   "a": [
+    "browser",
+    "kernel"
+   ],
+   "src": "ideas/e15/sketches.js",
+   "id": "ghost-drawer-uarch",
+   "webp": "ideas/e15/ghost-drawer-uarch.webp",
+   "how": "Spectre: a processor that guessed wrong throws the work away, but what it fetched can stay in the fast memory, and an attacker can work out secrets from that. The ghost is the cancelled work, and the open drawer is what it left behind."
+  },
+  {
+   "k": "leshy-runtime",
+   "name": "The leshy",
+   "r": "mythic",
+   "l": "runtime",
+   "a": [
+    "browser",
+    "jit"
+   ],
+   "src": "ideas/g0/sketches.js",
+   "id": "leshy-runtime--grand",
+   "webp": "ideas/g0/leshy-runtime--grand.webp",
+   "how": "Polymorphism: the same call can be made on different kinds of thing, and each kind answers in its own way. Each of his shapes stands for one kind. The call here is always speak(); what comes back depends on what he is at that moment, and the caller never has to change."
+  },
+  {
+   "k": "heisenbug-runtime",
+   "name": "The heisenbug",
+   "r": "error",
+   "l": "runtime",
+   "a": [
+    "application",
+    "libraries",
+    "kernel",
+    "userspace"
+   ],
+   "src": "ideas/g6/sketches.js",
+   "id": "heisenbug-runtime",
+   "webp": "ideas/g6/heisenbug-runtime.webp",
+   "how": ""
+  },
+  {
+   "k": "cerberus-kernel-entry",
+   "name": "Cerberus",
+   "r": "mythic",
+   "l": "kernel-entry",
+   "a": [
+    "internet",
+    "ring-2"
+   ],
+   "src": "ideas/h1/sketches.js",
+   "id": "cerberus-kernel-entry",
+   "webp": "ideas/h1/cerberus-kernel-entry.webp",
+   "how": ""
+  },
+  {
+   "k": "kitsune-browser",
+   "name": "The kitsune",
+   "r": "mythic",
+   "l": "browser",
+   "a": [
+    "internet",
+    "vmm"
+   ],
+   "src": "ideas/h5/sketches.js",
+   "id": "kitsune-browser",
+   "webp": "ideas/h5/kitsune-browser.webp",
+   "how": ""
+  },
+  {
+   "k": "torn-chameleon-browser",
+   "name": "The torn chameleon",
+   "r": "error",
+   "l": "browser",
+   "a": [
+    "application",
+    "drivers"
+   ],
+   "src": "ideas/h7/sketches.js",
+   "id": "torn-chameleon-browser",
+   "webp": "ideas/h7/torn-chameleon-browser.webp",
+   "how": ""
+  },
+  {
+   "k": "mojibake-fish-libraries",
+   "name": "The question-mark fish",
+   "r": "error",
+   "l": "libraries",
+   "a": [
+    "internet",
+    "browser",
+    "application"
+   ],
+   "src": "ideas/h8/sketches.js",
+   "id": "mojibake-fish-libraries",
+   "webp": "ideas/h8/mojibake-fish-libraries.webp",
+   "how": ""
+  },
+  {
+   "k": "runs-on-anything-application",
+   "name": "The imp that runs on anything",
+   "r": "legendary",
+   "l": "application",
+   "a": [],
+   "src": "ideas/h9/sketches.js",
+   "id": "runs-on-anything-application",
+   "webp": "ideas/h9/runs-on-anything-application.webp",
+   "how": ""
+  },
+  {
+   "k": "500-mile-mail-internet",
+   "name": "The 500-mile letter",
+   "r": "legendary",
+   "l": "internet",
+   "a": [],
+   "src": "ideas/h10/sketches.js",
+   "id": "500-mile-mail-internet",
+   "webp": "ideas/h10/500-mile-mail-internet.webp",
+   "how": ""
+  },
+  {
+   "k": "cowboy-internet",
+   "name": "The network cowboy",
+   "r": "rare",
+   "l": "internet",
+   "a": [],
+   "src": "ideas/h21/sketches.js",
+   "id": "cowboy-internet",
+   "webp": "ideas/h21/cowboy-internet.webp",
+   "how": ""
+  },
+  {
+   "k": "drone-internet",
+   "name": "The parcel drone",
+   "r": "common",
+   "l": "internet",
+   "a": [],
+   "src": "ideas/h22/sketches.js",
+   "id": "drone-internet",
+   "webp": "ideas/h22/drone-internet.webp",
+   "how": ""
+  },
+  {
+   "k": "satellite-internet",
+   "name": "The satellite",
+   "r": "uncommon",
+   "l": "internet",
+   "a": [],
+   "src": "ideas/h22/sketches.js",
+   "id": "satellite-internet",
+   "webp": "ideas/h22/satellite-internet.webp",
+   "how": ""
+  },
+  {
+   "k": "billboard-internet",
+   "name": "The billboard with eyes",
+   "r": "common",
+   "l": "internet",
+   "a": [],
+   "src": "ideas/h23/sketches.js",
+   "id": "billboard-internet",
+   "webp": "ideas/h23/billboard-internet.webp",
+   "how": ""
+  }
+ ],
+ "pool": [
+  {
+   "k": "hermit-window",
+   "r": "uncommon",
+   "l": "application",
+   "a": []
+  },
+  {
+   "k": "hermit-container",
+   "r": "common",
+   "l": "userspace",
+   "a": []
+  },
+  {
+   "k": "hermit-guest",
+   "r": "common",
+   "l": "vmm",
+   "a": []
+  },
+  {
+   "k": "rabbit",
+   "r": "rare",
+   "l": "userspace",
+   "a": [
+    "kernel"
+   ]
+  },
+  {
+   "k": "boot",
+   "r": "uncommon",
+   "l": "firmware",
+   "a": []
+  },
+  {
+   "k": "gecko",
+   "r": "common",
+   "l": "drivers",
+   "a": []
+  },
+  {
+   "k": "possum-internet",
+   "r": "uncommon",
+   "l": "internet",
+   "a": []
+  },
+  {
+   "k": "possum-userspace",
+   "r": "rare",
+   "l": "userspace",
+   "a": [
+    "kernel"
+   ]
+  },
+  {
+   "k": "marmot-internet",
+   "r": "rare",
+   "l": "internet",
+   "a": [
+    "drivers",
+    "bus-fabric"
+   ]
+  },
+  {
+   "k": "fetch-dog-browser",
+   "r": "common",
+   "l": "browser",
+   "a": []
+  },
+  {
+   "k": "angler-browser",
+   "r": "rare",
+   "l": "browser",
+   "a": []
+  },
+  {
+   "k": "hoop-snake-browser",
+   "r": "epic",
+   "l": "browser",
+   "a": []
+  },
+  {
+   "k": "hoop-snake-runtime",
+   "r": "rare",
+   "l": "runtime",
+   "a": []
+  },
+  {
+   "k": "giraffe-internet",
+   "r": "rare",
+   "l": "internet",
+   "a": []
+  },
+  {
+   "k": "newt-bytecode",
+   "r": "uncommon",
+   "l": "bytecode",
+   "a": []
+  },
+  {
+   "k": "hound-bytecode",
+   "r": "common",
+   "l": "bytecode",
+   "a": []
+  },
+  {
+   "k": "hound-ring-3",
+   "r": "legendary",
+   "l": "ring-3",
+   "a": []
+  },
+  {
+   "k": "sloth-application",
+   "r": "uncommon",
+   "l": "application",
+   "a": []
+  },
+  {
+   "k": "chameleon-jit",
+   "r": "rare",
+   "l": "jit",
+   "a": []
+  },
+  {
+   "k": "pack-rat-runtime",
+   "r": "common",
+   "l": "runtime",
+   "a": []
+  },
+  {
+   "k": "fern-runtime",
+   "r": "epic",
+   "l": "runtime",
+   "a": []
+  },
+  {
+   "k": "walrus-runtime",
+   "r": "uncommon",
+   "l": "kernel-mm",
+   "a": []
+  },
+  {
+   "k": "silverfish-libraries",
+   "r": "uncommon",
+   "l": "libraries",
+   "a": []
+  },
+  {
+   "k": "ant-libraries",
+   "r": "legendary",
+   "l": "libraries",
+   "a": [
+    "internet"
+   ]
+  },
+  {
+   "k": "cuckoo-linker",
+   "r": "rare",
+   "l": "linker",
+   "a": []
+  },
+  {
+   "k": "missing-piece-linker",
+   "r": "uncommon",
+   "l": "linker",
+   "a": []
+  },
+  {
+   "k": "mole-linker",
+   "r": "common",
+   "l": "linker",
+   "a": []
+  },
+  {
+   "k": "cat-application",
+   "r": "common",
+   "l": "application",
+   "a": []
+  },
+  {
+   "k": "cat-kernel",
+   "r": "uncommon",
+   "l": "kernel",
+   "a": []
+  },
+  {
+   "k": "cat-rtl",
+   "r": "rare",
+   "l": "rtl",
+   "a": []
+  },
+  {
+   "k": "heron-kernel",
+   "r": "epic",
+   "l": "kernel",
+   "a": [
+    "kernel-mm",
+    "userspace"
+   ]
+  },
+  {
+   "k": "puffer-vmm",
+   "r": "rare",
+   "l": "vmm",
+   "a": []
+  },
+  {
+   "k": "raccoon-kernel",
+   "r": "common",
+   "l": "kernel",
+   "a": [
+    "kernel-mm",
+    "ept"
+   ]
+  },
+  {
+   "k": "cow-kernel-mm",
+   "r": "epic",
+   "l": "kernel-mm",
+   "a": [
+    "userspace"
+   ]
+  },
+  {
+   "k": "hedgehog-kernel-block",
+   "r": "common",
+   "l": "kernel-block",
+   "a": []
+  },
+  {
+   "k": "sheep-kernel-sched",
+   "r": "uncommon",
+   "l": "kernel-sched",
+   "a": [
+    "internet"
+   ]
+  },
+  {
+   "k": "tick-clock-kernel-arch",
+   "r": "common",
+   "l": "kernel-arch",
+   "a": [
+    "kernel-sched",
+    "firmware"
+   ]
+  },
+  {
+   "k": "hamster-cmos",
+   "r": "uncommon",
+   "l": "cmos",
+   "a": []
+  },
+  {
+   "k": "ostrich-cmos",
+   "r": "common",
+   "l": "rtl",
+   "a": []
+  },
+  {
+   "k": "bat-bus-fabric",
+   "r": "rare",
+   "l": "uarch",
+   "a": []
+  },
+  {
+   "k": "eels-bus-fabric",
+   "r": "uncommon",
+   "l": "bus-fabric",
+   "a": []
+  },
+  {
+   "k": "centipede-bus-fabric",
+   "r": "rare",
+   "l": "bus-fabric",
+   "a": []
+  },
+  {
+   "k": "centipede-ept",
+   "r": "uncommon",
+   "l": "ept",
+   "a": []
+  },
+  {
+   "k": "barnacle-firmware",
+   "r": "legendary",
+   "l": "firmware",
+   "a": []
+  },
+  {
+   "k": "frog-drivers",
+   "r": "common",
+   "l": "drivers",
+   "a": []
+  },
+  {
+   "k": "horse-vmm",
+   "r": "common",
+   "l": "vmm",
+   "a": []
+  },
+  {
+   "k": "trapdoor-spider-ring-1",
+   "r": "common",
+   "l": "ring-1",
+   "a": []
+  },
+  {
+   "k": "woodlouse-ring-1",
+   "r": "legendary",
+   "l": "ring-1",
+   "a": []
+  },
+  {
+   "k": "meerkats-ring-2",
+   "r": "common",
+   "l": "ring-2",
+   "a": []
+  },
+  {
+   "k": "magpie-ring-2",
+   "r": "rare",
+   "l": "ring-2",
+   "a": []
+  },
+  {
+   "k": "snail-microcode",
+   "r": "uncommon",
+   "l": "microcode",
+   "a": []
+  },
+  {
+   "k": "goat-ring-2",
+   "r": "uncommon",
+   "l": "ring-2",
+   "a": []
+  },
+  {
+   "k": "elephant-ring-2",
+   "r": "rare",
+   "l": "ring-2",
+   "a": []
+  },
+  {
+   "k": "dormouse-kernel-sched",
+   "r": "common",
+   "l": "kernel-sched",
+   "a": []
+  },
+  {
+   "k": "dormouse-kernel",
+   "r": "rare",
+   "l": "kernel",
+   "a": []
+  },
+  {
+   "k": "dormouse-me-minix-user",
+   "r": "common",
+   "l": "me-minix-user",
+   "a": []
+  },
+  {
+   "k": "cricket-me-minix-user",
+   "r": "legendary",
+   "l": "me-minix-user",
+   "a": [
+    "ring-3"
+   ]
+  },
+  {
+   "k": "coelacanth-microcode",
+   "r": "legendary",
+   "l": "microcode",
+   "a": []
+  },
+  {
+   "k": "pelican-uarch",
+   "r": "uncommon",
+   "l": "uarch",
+   "a": []
+  },
+  {
+   "k": "tortoise-kernel-sched",
+   "r": "legendary",
+   "l": "kernel-sched",
+   "a": []
+  },
+  {
+   "k": "tortoise-firmware",
+   "r": "rare",
+   "l": "firmware",
+   "a": []
+  },
+  {
+   "k": "tortoise-smram",
+   "r": "rare",
+   "l": "smram",
+   "a": []
+  },
+  {
+   "k": "tortoise-uarch",
+   "r": "rare",
+   "l": "uarch",
+   "a": []
+  },
+  {
+   "k": "tortoise-cmos",
+   "r": "epic",
+   "l": "cmos",
+   "a": []
+  },
+  {
+   "k": "salamander-litho",
+   "r": "uncommon",
+   "l": "litho",
+   "a": []
+  },
+  {
+   "k": "firefly-litho",
+   "r": "rare",
+   "l": "litho",
+   "a": []
+  },
+  {
+   "k": "coil-bandgap",
+   "r": "rare",
+   "l": "bandgap",
+   "a": []
+  },
+  {
+   "k": "jellyfish-landauer",
+   "r": "uncommon",
+   "l": "landauer",
+   "a": []
+  },
+  {
+   "k": "mushroom-litho",
+   "r": "common",
+   "l": "litho",
+   "a": []
+  },
+  {
+   "k": "squeezebox-internet",
+   "r": "uncommon",
+   "l": "internet",
+   "a": []
+  },
+  {
+   "k": "full-windsock-internet",
+   "r": "rare",
+   "l": "internet",
+   "a": []
+  },
+  {
+   "k": "late-frame-browser",
+   "r": "common",
+   "l": "browser",
+   "a": []
+  },
+  {
+   "k": "teapot-418-browser",
+   "r": "legendary",
+   "l": "browser",
+   "a": []
+  },
+  {
+   "k": "drag-trunk-application",
+   "r": "common",
+   "l": "application",
+   "a": []
+  },
+  {
+   "k": "comment-mangle-bytecode",
+   "r": "common",
+   "l": "bytecode",
+   "a": []
+  },
+  {
+   "k": "sum-nutcracker-bytecode",
+   "r": "rare",
+   "l": "bytecode",
+   "a": []
+  },
+  {
+   "k": "loop-unroller-jit",
+   "r": "common",
+   "l": "jit",
+   "a": []
+  },
+  {
+   "k": "one-key-runtime",
+   "r": "common",
+   "l": "runtime",
+   "a": [
+    "kernel-sched"
+   ]
+  },
+  {
+   "k": "book-gap-libraries",
+   "r": "uncommon",
+   "l": "libraries",
+   "a": []
+  },
+  {
+   "k": "runaway-quill-libraries",
+   "r": "common",
+   "l": "libraries",
+   "a": []
+  },
+  {
+   "k": "tear-calendar-libraries",
+   "r": "epic",
+   "l": "libraries",
+   "a": [
+    "kernel",
+    "kernel-vfs"
+   ]
+  },
+  {
+   "k": "sweep-shears-linker",
+   "r": "uncommon",
+   "l": "jit",
+   "a": []
+  },
+  {
+   "k": "dangling-shadow-userspace",
+   "r": "uncommon",
+   "l": "kernel-vfs",
+   "a": []
+  },
+  {
+   "k": "stone-sleeper-kernel",
+   "r": "rare",
+   "l": "kernel",
+   "a": []
+  },
+  {
+   "k": "patch-walker-kernel",
+   "r": "uncommon",
+   "l": "kernel",
+   "a": []
+  },
+  {
+   "k": "card-swapper-kernel-entry",
+   "r": "rare",
+   "l": "kernel-entry",
+   "a": []
+  },
+  {
+   "k": "slip-mouth-kernel-entry",
+   "r": "common",
+   "l": "kernel-entry",
+   "a": []
+  },
+  {
+   "k": "lost-found-sack-kernel-vfs",
+   "r": "rare",
+   "l": "kernel-vfs",
+   "a": []
+  },
+  {
+   "k": "mm-tiles-kernel-mm",
+   "r": "uncommon",
+   "l": "kernel-mm",
+   "a": []
+  },
+  {
+   "k": "mm-squeeze-kernel-mm",
+   "r": "common",
+   "l": "kernel-mm",
+   "a": []
+  },
+  {
+   "k": "mm-wire-kernel-mm",
+   "r": "rare",
+   "l": "kernel-mm",
+   "a": []
+  },
+  {
+   "k": "blk-parity-kernel-block",
+   "r": "rare",
+   "l": "kernel-block",
+   "a": []
+  },
+  {
+   "k": "blk-retry-kernel-block",
+   "r": "common",
+   "l": "kernel-block",
+   "a": []
+  },
+  {
+   "k": "sch-sofa-kernel-sched",
+   "r": "common",
+   "l": "kernel-sched",
+   "a": []
+  },
+  {
+   "k": "sch-tongs-kernel-sched",
+   "r": "rare",
+   "l": "kernel-sched",
+   "a": [
+    "runtime",
+    "kernel-vfs"
+   ]
+  },
+  {
+   "k": "arch-tumble-kernel-arch",
+   "r": "rare",
+   "l": "kernel-arch",
+   "a": []
+  },
+  {
+   "k": "arch-shutter-kernel-arch",
+   "r": "common",
+   "l": "kernel-arch",
+   "a": []
+  },
+  {
+   "k": "arch-sign-kernel-arch",
+   "r": "uncommon",
+   "l": "kernel-arch",
+   "a": []
+  },
+  {
+   "k": "backstep-tower-drivers",
+   "r": "uncommon",
+   "l": "drivers",
+   "a": []
+  },
+  {
+   "k": "stuck-bell-drivers",
+   "r": "rare",
+   "l": "drivers",
+   "a": []
+  },
+  {
+   "k": "shim-bot-drivers",
+   "r": "common",
+   "l": "drivers",
+   "a": []
+  },
+  {
+   "k": "all-ones-bus-fabric",
+   "r": "rare",
+   "l": "bus-fabric",
+   "a": []
+  },
+  {
+   "k": "replay-reel-bus-fabric",
+   "r": "common",
+   "l": "bus-fabric",
+   "a": []
+  },
+  {
+   "k": "b6-vmm-cuckoo-vmm",
+   "r": "common",
+   "l": "vmm",
+   "a": []
+  },
+  {
+   "k": "b6-vmm-jack-vmm",
+   "r": "legendary",
+   "l": "vmm",
+   "a": [
+    "ring-1"
+   ]
+  },
+  {
+   "k": "b6-vmm-costume-vmm",
+   "r": "uncommon",
+   "l": "vmm",
+   "a": []
+  },
+  {
+   "k": "b6-r1-knocker-ring-1",
+   "r": "rare",
+   "l": "ring-1",
+   "a": []
+  },
+  {
+   "k": "b6-r1-key-ring-1",
+   "r": "common",
+   "l": "kernel-sched",
+   "a": [
+    "kernel-arch",
+    "drivers"
+   ]
+  },
+  {
+   "k": "b6-r1-disguise-ring-1",
+   "r": "uncommon",
+   "l": "ring-1",
+   "a": []
+  },
+  {
+   "k": "b6-ept-screen-ept",
+   "r": "rare",
+   "l": "ept",
+   "a": []
+  },
+  {
+   "k": "b6-ept-chalk-ept",
+   "r": "common",
+   "l": "ept",
+   "a": []
+  },
+  {
+   "k": "b6-r2-padlock-ring-2",
+   "r": "uncommon",
+   "l": "smram",
+   "a": []
+  },
+  {
+   "k": "pretend-typewriter-smram",
+   "r": "common",
+   "l": "ring-2",
+   "a": []
+  },
+  {
+   "k": "other-window-ring-3",
+   "r": "common",
+   "l": "ring-3",
+   "a": []
+  },
+  {
+   "k": "ghost-tray-me-minix-user",
+   "r": "uncommon",
+   "l": "me-minix-user",
+   "a": []
+  },
+  {
+   "k": "barrel-organ-me-minix-user",
+   "r": "uncommon",
+   "l": "me-minix-user",
+   "a": []
+  },
+  {
+   "k": "bolt-press-me-minix-kern",
+   "r": "uncommon",
+   "l": "me-minix-kern",
+   "a": []
+  },
+  {
+   "k": "sandglass-runner-me-minix-kern",
+   "r": "common",
+   "l": "me-minix-kern",
+   "a": []
+  },
+  {
+   "k": "pantograph-me-minix-kern",
+   "r": "common",
+   "l": "me-minix-kern",
+   "a": []
+  },
+  {
+   "k": "fine-work-cabinet-microcode",
+   "r": "rare",
+   "l": "microcode",
+   "a": []
+  },
+  {
+   "k": "three-dial-porter-microcode",
+   "r": "common",
+   "l": "microcode",
+   "a": []
+  },
+  {
+   "k": "finish-first-door-microcode",
+   "r": "uncommon",
+   "l": "uarch",
+   "a": []
+  },
+  {
+   "k": "hollow-bubble-uarch",
+   "r": "common",
+   "l": "uarch",
+   "a": []
+  },
+  {
+   "k": "unbuilder-uarch",
+   "r": "rare",
+   "l": "uarch",
+   "a": []
+  },
+  {
+   "k": "fever-haze-uarch",
+   "r": "common",
+   "l": "uarch",
+   "a": [
+    "ring-2",
+    "drivers"
+   ]
+  },
+  {
+   "k": "glitch-spike-rtl",
+   "r": "uncommon",
+   "l": "rtl",
+   "a": []
+  },
+  {
+   "k": "three-no-wheel-rtl",
+   "r": "common",
+   "l": "rtl",
+   "a": []
+  },
+  {
+   "k": "unknown-stain-rtl",
+   "r": "rare",
+   "l": "rtl",
+   "a": []
+  },
+  {
+   "k": "cm-leak-cmos",
+   "r": "common",
+   "l": "cmos",
+   "a": []
+  },
+  {
+   "k": "cm-darkblock-cmos",
+   "r": "uncommon",
+   "l": "cmos",
+   "a": []
+  },
+  {
+   "k": "li-droplet-litho",
+   "r": "epic",
+   "l": "litho",
+   "a": []
+  },
+  {
+   "k": "bg-bloch-bandgap",
+   "r": "uncommon",
+   "l": "bandgap",
+   "a": []
+  },
+  {
+   "k": "bg-wide-bandgap",
+   "r": "common",
+   "l": "bandgap",
+   "a": []
+  },
+  {
+   "k": "la-hide-landauer",
+   "r": "epic",
+   "l": "landauer",
+   "a": []
+  },
+  {
+   "k": "la-tweezer-landauer",
+   "r": "epic",
+   "l": "landauer",
+   "a": []
+  },
+  {
+   "k": "echo-hare-internet",
+   "r": "common",
+   "l": "internet",
+   "a": [
+    "userspace"
+   ]
+  },
+  {
+   "k": "shuffle-buntings-internet",
+   "r": "uncommon",
+   "l": "internet",
+   "a": [
+    "uarch"
+   ]
+  },
+  {
+   "k": "cookie-mouse-browser",
+   "r": "common",
+   "l": "browser",
+   "a": []
+  },
+  {
+   "k": "dark-mode-pigeon-browser",
+   "r": "common",
+   "l": "browser",
+   "a": []
+  },
+  {
+   "k": "private-fox-browser",
+   "r": "uncommon",
+   "l": "browser",
+   "a": []
+  },
+  {
+   "k": "refresh-finch-browser",
+   "r": "common",
+   "l": "browser",
+   "a": []
+  },
+  {
+   "k": "bell-bird-application",
+   "r": "common",
+   "l": "application",
+   "a": []
+  },
+  {
+   "k": "loading-hen-application",
+   "r": "common",
+   "l": "application",
+   "a": []
+  },
+  {
+   "k": "bin-bot-application",
+   "r": "common",
+   "l": "application",
+   "a": []
+  },
+  {
+   "k": "hat-toad-bytecode",
+   "r": "uncommon",
+   "l": "bytecode",
+   "a": []
+  },
+  {
+   "k": "warmup-moth-jit",
+   "r": "common",
+   "l": "jit",
+   "a": []
+  },
+  {
+   "k": "skate-bot-jit",
+   "r": "common",
+   "l": "jit",
+   "a": []
+  },
+  {
+   "k": "rut-roller-jit",
+   "r": "common",
+   "l": "jit",
+   "a": []
+  },
+  {
+   "k": "whistle-bird-runtime",
+   "r": "common",
+   "l": "runtime",
+   "a": []
+  },
+  {
+   "k": "moss-back-runtime",
+   "r": "uncommon",
+   "l": "runtime",
+   "a": []
+  },
+  {
+   "k": "book-flapper-libraries",
+   "r": "common",
+   "l": "libraries",
+   "a": []
+  },
+  {
+   "k": "card-bot-libraries",
+   "r": "common",
+   "l": "libraries",
+   "a": []
+  },
+  {
+   "k": "dust-sleeper-libraries",
+   "r": "uncommon",
+   "l": "libraries",
+   "a": []
+  },
+  {
+   "k": "two-trip-pigeon-linker",
+   "r": "common",
+   "l": "linker",
+   "a": []
+  },
+  {
+   "k": "dipping-bird-userspace",
+   "r": "common",
+   "l": "userspace",
+   "a": []
+  },
+  {
+   "k": "pipe-inchworm-userspace",
+   "r": "common",
+   "l": "userspace",
+   "a": []
+  },
+  {
+   "k": "idle-bot-kernel",
+   "r": "common",
+   "l": "kernel",
+   "a": []
+  },
+  {
+   "k": "panic-hen-kernel",
+   "r": "epic",
+   "l": "kernel",
+   "a": [
+    "drivers"
+   ]
+  },
+  {
+   "k": "mode-hat-kernel-entry",
+   "r": "common",
+   "l": "kernel-entry",
+   "a": []
+  },
+  {
+   "k": "picky-toad-kernel-entry",
+   "r": "uncommon",
+   "l": "kernel-entry",
+   "a": []
+  },
+  {
+   "k": "bottomless-bin-kernel-vfs",
+   "r": "common",
+   "l": "kernel-vfs",
+   "a": []
+  },
+  {
+   "k": "mount-pot-kernel-vfs",
+   "r": "uncommon",
+   "l": "kernel-vfs",
+   "a": []
+  },
+  {
+   "k": "gauge-crab-kernel-vfs",
+   "r": "uncommon",
+   "l": "kernel-vfs",
+   "a": []
+  },
+  {
+   "k": "night-sweeper-kernel-mm",
+   "r": "uncommon",
+   "l": "kernel-mm",
+   "a": []
+  },
+  {
+   "k": "mirror-ducks-kernel-block",
+   "r": "uncommon",
+   "l": "kernel-block",
+   "a": []
+  },
+  {
+   "k": "round-robin-kernel-sched",
+   "r": "common",
+   "l": "kernel-sched",
+   "a": []
+  },
+  {
+   "k": "relay-moth-drivers",
+   "r": "legendary",
+   "l": "drivers",
+   "a": [
+    "cmos"
+   ]
+  },
+  {
+   "k": "posted-swift-bus-fabric",
+   "r": "common",
+   "l": "bus-fabric",
+   "a": []
+  },
+  {
+   "k": "beep-wren-firmware",
+   "r": "common",
+   "l": "firmware",
+   "a": []
+  },
+  {
+   "k": "coin-snail-firmware",
+   "r": "common",
+   "l": "firmware",
+   "a": []
+  },
+  {
+   "k": "sun-beetle-firmware",
+   "r": "epic",
+   "l": "firmware",
+   "a": []
+  },
+  {
+   "k": "watch-pup-firmware",
+   "r": "uncommon",
+   "l": "firmware",
+   "a": []
+  },
+  {
+   "k": "big-slippers-ept",
+   "r": "common",
+   "l": "ept",
+   "a": []
+  },
+  {
+   "k": "held-moth-ring-2",
+   "r": "common",
+   "l": "ring-2",
+   "a": []
+  },
+  {
+   "k": "place-keeper-ring-2",
+   "r": "uncommon",
+   "l": "ring-2",
+   "a": []
+  },
+  {
+   "k": "peek-chest-smram",
+   "r": "common",
+   "l": "smram",
+   "a": []
+  },
+  {
+   "k": "dust-sheet-smram",
+   "r": "common",
+   "l": "smram",
+   "a": []
+  },
+  {
+   "k": "standby-bot-ring-3",
+   "r": "common",
+   "l": "ring-3",
+   "a": []
+  },
+  {
+   "k": "own-line-gull-ring-3",
+   "r": "common",
+   "l": "ring-3",
+   "a": []
+  },
+  {
+   "k": "rising-periscope-ring-3",
+   "r": "uncommon",
+   "l": "ring-3",
+   "a": []
+  },
+  {
+   "k": "tin-comeback-mouse-me-minix-user",
+   "r": "common",
+   "l": "me-minix-user",
+   "a": []
+  },
+  {
+   "k": "three-bead-tumbler-microcode",
+   "r": "uncommon",
+   "l": "microcode",
+   "a": []
+  },
+  {
+   "k": "stage-fish-uarch",
+   "r": "common",
+   "l": "uarch",
+   "a": []
+  },
+  {
+   "k": "tick-striders-rtl",
+   "r": "common",
+   "l": "rtl",
+   "a": []
+  },
+  {
+   "k": "hole-queue-cmos",
+   "r": "common",
+   "l": "cmos",
+   "a": []
+  },
+  {
+   "k": "fin-swimmer-cmos",
+   "r": "uncommon",
+   "l": "cmos",
+   "a": []
+  },
+  {
+   "k": "hover-gate-cmos",
+   "r": "uncommon",
+   "l": "cmos",
+   "a": []
+  },
+  {
+   "k": "bunny-suit-litho",
+   "r": "common",
+   "l": "litho",
+   "a": []
+  },
+  {
+   "k": "wafer-roller-litho",
+   "r": "common",
+   "l": "litho",
+   "a": []
+  },
+  {
+   "k": "seed-spider-litho",
+   "r": "uncommon",
+   "l": "litho",
+   "a": []
+  },
+  {
+   "k": "wall-ghost-bandgap",
+   "r": "common",
+   "l": "bandgap",
+   "a": []
+  },
+  {
+   "k": "spare-bead-bandgap",
+   "r": "common",
+   "l": "bandgap",
+   "a": []
+  },
+  {
+   "k": "slate-puff-landauer",
+   "r": "common",
+   "l": "landauer",
+   "a": []
+  },
+  {
+   "k": "retrace-crab-landauer",
+   "r": "uncommon",
+   "l": "landauer",
+   "a": []
+  },
+  {
+   "k": "blobfish-runtime",
+   "r": "uncommon",
+   "l": "runtime",
+   "a": []
+  },
+  {
+   "k": "blobfish-linker",
+   "r": "uncommon",
+   "l": "linker",
+   "a": []
+  },
+  {
+   "k": "blobfish-microcode",
+   "r": "rare",
+   "l": "microcode",
+   "a": []
+  },
+  {
+   "k": "barreleye-ring-1",
+   "r": "epic",
+   "l": "ring-1",
+   "a": []
+  },
+  {
+   "k": "slime-mould-internet",
+   "r": "uncommon",
+   "l": "internet",
+   "a": []
+  },
+  {
+   "k": "iron-snail-cmos",
+   "r": "epic",
+   "l": "cmos",
+   "a": []
+  },
+  {
+   "k": "syn-penguins-internet",
+   "r": "common",
+   "l": "internet",
+   "a": []
+  },
+  {
+   "k": "tick-bot-browser",
+   "r": "common",
+   "l": "browser",
+   "a": []
+  },
+  {
+   "k": "two-generals-internet",
+   "r": "epic",
+   "l": "internet",
+   "a": [
+    "kernel-sched"
+   ]
+  },
+  {
+   "k": "frozen-snail-application",
+   "r": "common",
+   "l": "application",
+   "a": []
+  },
+  {
+   "k": "tile-hopper-bytecode",
+   "r": "common",
+   "l": "bytecode",
+   "a": []
+  },
+  {
+   "k": "shared-socket-linker",
+   "r": "common",
+   "l": "linker",
+   "a": []
+  },
+  {
+   "k": "hot-potato-runtime",
+   "r": "uncommon",
+   "l": "runtime",
+   "a": [
+    "browser",
+    "libraries"
+   ]
+  },
+  {
+   "k": "pointer-dog-runtime",
+   "r": "uncommon",
+   "l": "runtime",
+   "a": [
+    "libraries",
+    "kernel"
+   ]
+  },
+  {
+   "k": "hoop-snake-libs-libraries",
+   "r": "uncommon",
+   "l": "libraries",
+   "a": []
+  },
+  {
+   "k": "tag-along-books-libraries",
+   "r": "common",
+   "l": "libraries",
+   "a": []
+  },
+  {
+   "k": "grep-magnet-userspace",
+   "r": "common",
+   "l": "userspace",
+   "a": []
+  },
+  {
+   "k": "hasty-disk-kernel-block",
+   "r": "uncommon",
+   "l": "kernel-block",
+   "a": []
+  },
+  {
+   "k": "cage-gerbil-userspace",
+   "r": "common",
+   "l": "userspace",
+   "a": []
+  },
+  {
+   "k": "sandbox-jerboa-runtime",
+   "r": "common",
+   "l": "runtime",
+   "a": []
+  },
+  {
+   "k": "tile-hopper-ept",
+   "r": "common",
+   "l": "ept",
+   "a": []
+  },
+  {
+   "k": "two-name-page-kernel-vfs",
+   "r": "common",
+   "l": "kernel-vfs",
+   "a": []
+  },
+  {
+   "k": "runaway-quill-mm-kernel-mm",
+   "r": "uncommon",
+   "l": "kernel-mm",
+   "a": []
+  },
+  {
+   "k": "book-gap-mm-kernel-mm",
+   "r": "common",
+   "l": "kernel-mm",
+   "a": []
+  },
+  {
+   "k": "two-armed-juggler-kernel-mm",
+   "r": "uncommon",
+   "l": "kernel-mm",
+   "a": []
+  },
+  {
+   "k": "fair-jug-kernel-sched",
+   "r": "common",
+   "l": "kernel-sched",
+   "a": []
+  },
+  {
+   "k": "unknown-device-drivers",
+   "r": "common",
+   "l": "drivers",
+   "a": []
+  },
+  {
+   "k": "sagging-card-bus-fabric",
+   "r": "common",
+   "l": "bus-fabric",
+   "a": []
+  },
+  {
+   "k": "f2-key-firmware",
+   "r": "common",
+   "l": "firmware",
+   "a": []
+  },
+  {
+   "k": "snapshot-stack-vmm",
+   "r": "common",
+   "l": "vmm",
+   "a": []
+  },
+  {
+   "k": "noisy-flat-ring-1",
+   "r": "common",
+   "l": "ring-1",
+   "a": []
+  },
+  {
+   "k": "half-hour-computer-ring-3",
+   "r": "rare",
+   "l": "ring-3",
+   "a": []
+  },
+  {
+   "k": "ghost-drawer-uarch",
+   "r": "legendary",
+   "l": "uarch",
+   "a": [
+    "browser",
+    "kernel"
+   ]
+  },
+  {
+   "k": "three-chicks-uarch",
+   "r": "common",
+   "l": "uarch",
+   "a": []
+  },
+  {
+   "k": "weather-house-cmos",
+   "r": "common",
+   "l": "cmos",
+   "a": []
+  },
+  {
+   "k": "leshy-runtime",
+   "r": "mythic",
+   "l": "runtime",
+   "a": [
+    "browser",
+    "jit"
+   ]
+  },
+  {
+   "k": "hahakigami-kernel-mm",
+   "r": "mythic",
+   "l": "kernel-mm",
+   "a": [
+    "runtime"
+   ]
+  },
+  {
+   "k": "golem-firmware",
+   "r": "mythic",
+   "l": "firmware",
+   "a": [
+    "kernel-block"
+   ]
+  },
+  {
+   "k": "gremlin-drivers",
+   "r": "mythic",
+   "l": "drivers",
+   "a": [
+    "bus-fabric",
+    "firmware",
+    "kernel-block"
+   ]
+  },
+  {
+   "k": "heisenbug-runtime",
+   "r": "error",
+   "l": "runtime",
+   "a": [
+    "application",
+    "libraries",
+    "kernel",
+    "userspace"
+   ]
+  },
+  {
+   "k": "dead-beef-kernel-mm",
+   "r": "error",
+   "l": "kernel-mm",
+   "a": [
+    "libraries",
+    "drivers"
+   ]
+  },
+  {
+   "k": "half-flashed-dodo-firmware",
+   "r": "error",
+   "l": "firmware",
+   "a": [
+    "drivers"
+   ]
+  },
+  {
+   "k": "domovoi-userspace",
+   "r": "mythic",
+   "l": "userspace",
+   "a": [
+    "me-minix-user"
+   ]
+  },
+  {
+   "k": "cerberus-kernel-entry",
+   "r": "mythic",
+   "l": "kernel-entry",
+   "a": [
+    "internet",
+    "ring-2"
+   ]
+  },
+  {
+   "k": "fate-kernel-sched",
+   "r": "mythic",
+   "l": "kernel-sched",
+   "a": [
+    "runtime",
+    "userspace"
+   ]
+  },
+  {
+   "k": "wisp-bandgap",
+   "r": "mythic",
+   "l": "bandgap",
+   "a": [
+    "cmos"
+   ]
+  },
+  {
+   "k": "baku-vmm",
+   "r": "mythic",
+   "l": "vmm",
+   "a": [
+    "ring-1"
+   ]
+  },
+  {
+   "k": "kitsune-browser",
+   "r": "mythic",
+   "l": "browser",
+   "a": [
+    "internet",
+    "vmm"
+   ]
+  },
+  {
+   "k": "rowhammer-ept",
+   "r": "error",
+   "l": "ept",
+   "a": [
+    "kernel-mm",
+    "smram"
+   ]
+  },
+  {
+   "k": "yak-kernel",
+   "r": "error",
+   "l": "kernel",
+   "a": [
+    "libraries",
+    "runtime"
+   ]
+  },
+  {
+   "k": "space-goose-smram",
+   "r": "error",
+   "l": "smram",
+   "a": [
+    "kernel-mm",
+    "uarch"
+   ]
+  },
+  {
+   "k": "torn-chameleon-browser",
+   "r": "error",
+   "l": "browser",
+   "a": [
+    "application",
+    "drivers"
+   ]
+  },
+  {
+   "k": "mojibake-fish-libraries",
+   "r": "error",
+   "l": "libraries",
+   "a": [
+    "internet",
+    "browser",
+    "application"
+   ]
+  },
+  {
+   "k": "nan-moth-microcode",
+   "r": "error",
+   "l": "microcode",
+   "a": [
+    "runtime",
+    "bytecode"
+   ]
+  },
+  {
+   "k": "runs-on-anything-application",
+   "r": "legendary",
+   "l": "application",
+   "a": []
+  },
+  {
+   "k": "trusting-trust-bytecode",
+   "r": "legendary",
+   "l": "bytecode",
+   "a": []
+  },
+  {
+   "k": "500-mile-mail-internet",
+   "r": "legendary",
+   "l": "internet",
+   "a": []
+  },
+  {
+   "k": "zip-bomb-userspace",
+   "r": "epic",
+   "l": "userspace",
+   "a": []
+  },
+  {
+   "k": "lost-film-userspace",
+   "r": "legendary",
+   "l": "userspace",
+   "a": []
+  },
+  {
+   "k": "leap-second-kernel-arch",
+   "r": "epic",
+   "l": "kernel-arch",
+   "a": []
+  },
+  {
+   "k": "lp0-on-fire-drivers",
+   "r": "epic",
+   "l": "drivers",
+   "a": []
+  },
+  {
+   "k": "foreshadow-ept",
+   "r": "epic",
+   "l": "ept",
+   "a": []
+  },
+  {
+   "k": "memory-sinkhole-smram",
+   "r": "epic",
+   "l": "smram",
+   "a": []
+  },
+  {
+   "k": "evolved-circuit-rtl",
+   "r": "legendary",
+   "l": "rtl",
+   "a": []
+  },
+  {
+   "k": "shouting-disks-kernel-block",
+   "r": "epic",
+   "l": "kernel-block",
+   "a": []
+  },
+  {
+   "k": "half-second-linker",
+   "r": "legendary",
+   "l": "linker",
+   "a": []
+  },
+  {
+   "k": "lost-time-ring-2",
+   "r": "mythic",
+   "l": "ring-2",
+   "a": []
+  },
+  {
+   "k": "opened-parcel-ring-2",
+   "r": "legendary",
+   "l": "ring-2",
+   "a": []
+  },
+  {
+   "k": "hydra-libraries",
+   "r": "mythic",
+   "l": "libraries",
+   "a": []
+  },
+  {
+   "k": "no-date-userspace",
+   "r": "error",
+   "l": "userspace",
+   "a": []
+  },
+  {
+   "k": "broken-pixels-drivers",
+   "r": "error",
+   "l": "drivers",
+   "a": []
+  },
+  {
+   "k": "turnstile-libraries",
+   "r": "epic",
+   "l": "libraries",
+   "a": [
+    "runtime",
+    "kernel-sched"
+   ]
+  },
+  {
+   "k": "tower-libraries",
+   "r": "legendary",
+   "l": "libraries",
+   "a": []
+  },
+  {
+   "k": "cowboy-internet",
+   "r": "rare",
+   "l": "internet",
+   "a": []
+  },
+  {
+   "k": "drone-internet",
+   "r": "common",
+   "l": "internet",
+   "a": []
+  },
+  {
+   "k": "satellite-internet",
+   "r": "uncommon",
+   "l": "internet",
+   "a": []
+  },
+  {
+   "k": "billboard-internet",
+   "r": "common",
+   "l": "internet",
+   "a": []
+  }
+ ]
+}

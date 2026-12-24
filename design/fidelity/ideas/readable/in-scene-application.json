@@ -1,0 +1,4558 @@
+{
+ "two-generals-internet": {
+  "name": "Two generals",
+  "layer": "internet",
+  "rarity": "epic",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/two-generals-internet.webp",
+  "seconds": 7.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 5.5,
+  "longest": 9.0,
+  "quick": false,
+  "fun": 3.0,
+  "took_for": "Two Generals problem",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 1,
+    "is": "two little soldiers in bicorne hats on grey stones",
+    "doing": "passing a letter between them, with puffs of white cloud or smoke in the way"
+   },
+   "see1": {
+    "card": 2,
+    "is": "two little generals on rocks, with a cloud and letter between",
+    "doing": "looking puzzled, question marks popping up, apparently unsure the message got through"
+   },
+   "loop0": {
+    "card": 1,
+    "is": "two uniformed officers on rocks passing letters through a cloud",
+    "happens": "Letters travel between the two officers through a middle cloud, then one drops out of the cloud to the ground and both officers turn about with question marks over their heads.",
+    "guess": "The Two Generals problem: over an unreliable network, messages and acknowledgements can be lost, so two parties can never be certain they agree.",
+    "sure": "yes",
+    "beats": [
+     [
+      3.5,
+      6.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "Some of the earlier successful trips could be cut, since one delivery and one reply are enough to set up the loss."
+   },
+   "loop1": {
+    "card": 2,
+    "is": "two admirals passing letters through a cloud",
+    "happens": "Two officers on separate rocks send letters back and forth through a cloud until one letter drops out underneath it, leaving both puzzled.",
+    "guess": "The Two Generals' Problem: over an unreliable network, neither side can ever be certain its message or acknowledgement arrived.",
+    "sure": "yes",
+    "beats": [
+     [
+      3.5,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The first round trip could be shortened, since one successful delivery is enough to set up the loss."
+   },
+   "named0": {
+    "card": 1,
+    "is": "two uniformed generals on rocks with a cloud between them",
+    "happens": "A letter passes from the left general through the cloud to the right one, a reply goes back into the cloud, then a later letter drops out below the cloud and both generals show question marks.",
+    "guess": "The Two Generals Problem: over a lossy network, neither side can ever be certain its message or acknowledgement arrived, so they can't reach guaranteed agreement.",
+    "sure": "yes",
+    "beats": [
+     [
+      4.0,
+      6.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The second half-second stills of idle waiting before the letter drops could be shortened; the first exchange is setup that helps but the dropped letter and question marks carry the point."
+   },
+   "named1": {
+    "card": 2,
+    "is": "two generals on rocks, cloud between",
+    "happens": "Two generals send envelopes back and forth through a cloud until one drops out of the bottom of the cloud, after which both stand puzzled under question marks.",
+    "guess": "The Two Generals problem: over a lossy network, neither side can ever be certain its message or acknowledgement arrived, so perfect agreement is impossible.",
+    "sure": "yes",
+    "beats": [
+     [
+      3.5,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "One of the earlier successful exchanges could be cut."
+   }
+  }
+ },
+ "frozen-snail-application": {
+  "name": "Not-responding snail",
+  "layer": "application",
+  "rarity": "common",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/frozen-snail-application.webp",
+  "seconds": 7.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 5.5,
+  "longest": 9.0,
+  "quick": false,
+  "fun": 3.0,
+  "took_for": "A program that is not responding",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 2,
+    "is": "a pale snail with a mouse pointer on it",
+    "doing": "sitting still under the cursor while little yellow sparks show, as if it's been clicked and is slow to respond"
+   },
+   "see1": {
+    "card": 3,
+    "is": "a snail with a pink swirly shell and orange body",
+    "doing": "creeping along, squashing and stretching as it goes"
+   },
+   "loop0": {
+    "card": 2,
+    "is": "pink-shelled snail turning to grey stone",
+    "happens": "A mouse cursor arrives, the snail turns pale grey and freezes while being clicked, then the cursor vanishes and the snail returns to colour and keeps moving.",
+    "guess": "A frozen, unresponsive app window: the program is busy with slow work on its UI thread, so it greys out and ignores clicks until it finishes.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.5,
+      4.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "Much of the idle crawling before and after the freeze."
+   },
+   "loop1": {
+    "card": 1,
+    "is": "pink-shelled orange snail with a mouse cursor",
+    "happens": "The snail bobs along until a cursor arrives, turns it pale grey like stone while resting on it, and its colour returns once the cursor is gone.",
+    "guess": "A program that has hung and is \"Not Responding\", with its window washing out pale when you click on it, and the snail standing for slowness.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.5,
+      2.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "Most of the long grey hold from 2.5 to 4.0 s, and some of the idle crawling after the colour returns."
+   },
+   "named0": {
+    "card": 2,
+    "is": "pink-shelled orange snail that turns grey",
+    "happens": "The snail bobs along, then turns washed-out white and freezes while a mouse cursor clicks on it, then regains its colour and moves again.",
+    "guess": "An application that is not responding: its UI thread is blocked, so the window greys out and ignores clicks until the work finishes.",
+    "sure": "yes",
+    "beats": [
+     [
+      2.0,
+      4.0
+     ]
+    ],
+    "fun": 3,
+    "extra": ""
+   },
+   "named1": {
+    "card": 1,
+    "is": "a snail with a pink shell and orange body",
+    "happens": "The snail shifts in place, then turns pale grey-white and frozen while a mouse pointer clicks on it, and then regains its colour and moves again.",
+    "guess": "A program that has stopped responding: its window goes washed-out white while the user's clicks do nothing, until it recovers.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.5,
+      2.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "Most of the idle crawling before and after the freeze could be shortened."
+   }
+  }
+ },
+ "echo-hare-internet": {
+  "name": "Echo hare",
+  "layer": "internet",
+  "rarity": "common",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/echo-hare-internet.webp",
+  "seconds": 6.0,
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 4.5,
+  "longest": 7.5,
+  "quick": false,
+  "fun": 2.8,
+  "took_for": "Loopback to the same machine",
+  "grades": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 3,
+    "is": "a white rabbit with blue-tipped ears",
+    "doing": "hopping in place inside a loop of blue cable"
+   },
+   "see1": {
+    "card": 2,
+    "is": "a white bunny with blue-tipped ears",
+    "doing": "hopping along, scattering little pale bits around its feet"
+   },
+   "loop0": {
+    "card": 3,
+    "is": "white rabbit with blue-tipped ears and a blue ring",
+    "happens": "A rabbit sits and hops among small pebbles while a blue loop grows around its feet and then shrinks away.",
+    "guess": "Possibly the loopback address (localhost), where traffic circles back to the same machine without going out to the network.",
+    "sure": "no",
+    "beats": [
+     [
+      1.0,
+      3.0
+     ]
+    ],
+    "fun": 2,
+    "extra": "The hop near the end and the idle sitting."
+   },
+   "loop1": {
+    "card": 4,
+    "is": "a white rabbit with blue-tipped ears among small pebbles",
+    "happens": "A blue ring spreads out around the rabbit and shrinks back into it, and later the rabbit makes a small hop.",
+    "guess": "Loopback: a network message a machine sends to its own address, which goes out and comes straight back without leaving it.",
+    "sure": "no",
+    "beats": [
+     [
+      1.5,
+      3.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The hop near the end."
+   },
+   "named0": {
+    "card": 3,
+    "is": "white hare with blue-tipped ears",
+    "happens": "The hare sits twitching its ears, a blue ring spreads out around it on the ground and closes back in, and then it hops.",
+    "guess": "Ping (ICMP echo): a signal is sent out and the reply comes back, showing a host is reachable and how long the round trip takes.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.5,
+      3.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The hop at the end adds charm but not the point."
+   },
+   "named1": {
+    "card": 4,
+    "is": "a white hare with blue-tipped ears on a wooden floor",
+    "happens": "A blue ring spreads out from around the hare and shrinks back to it, and then the hare twitches its ears and makes a small hop.",
+    "guess": "Ping (ICMP echo): a signal is sent out and the reply comes back, confirming the other end is reachable and timing the round trip.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.5,
+      3.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The idle time before the ring and much of the ear twitching afterwards."
+   }
+  }
+ },
+ "shuffle-buntings-internet": {
+  "name": "Shuffling buntings",
+  "layer": "internet",
+  "rarity": "uncommon",
+  "version": "sign",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/shuffle-buntings-internet.webp",
+  "seconds": 7.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 7.0,
+  "longest": 10.5,
+  "quick": false,
+  "fun": 3.2,
+  "took_for": "TCP putting out-of-order packets back in order",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 4,
+    "is": "a line of four small birds, blue, white, navy and pale blue",
+    "doing": "two at the back hop up and swap places in the line"
+   },
+   "see1": {
+    "card": 2,
+    "is": "a row of four little birds, white fading to navy",
+    "doing": "sitting in a diagonal line, and the white one lifts off or hops up"
+   },
+   "loop0": {
+    "card": 4,
+    "is": "a line of four little coloured birds",
+    "happens": "Birds pop in one at a time, hop over one another to rearrange from mixed order into a light-to-dark gradient, then leave.",
+    "guess": "TCP reassembly: packets that arrive out of order are put back into sequence before being delivered.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.5,
+      5.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The long hold on the sorted line could be shortened."
+   },
+   "loop1": {
+    "card": 4,
+    "is": "four plump little birds in different shades of blue and white",
+    "happens": "Birds fly in to form a diagonal line and then hop over one another until they are ordered from white through light blue and blue to navy, before flying off.",
+    "guess": "TCP putting packets that arrived out of order back into sequence.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.5,
+      5.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The empty start and the extra pause on the finished line from 5.0 to 6.0 s."
+   },
+   "named0": {
+    "card": 4,
+    "is": "four small birds in different shades of blue and white",
+    "happens": "Birds appear one by one in a diagonal line, hop over each other to swap places until they are ordered from white to dark navy, then fly off.",
+    "guess": "Packets arriving out of order and being reassembled into the right sequence by TCP using sequence numbers.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.5,
+      5.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The long hold after sorting, around 5.0 to 5.5 s, could be shortened."
+   },
+   "named1": {
+    "card": 4,
+    "is": "four small round birds in shades from white to navy, in a slanted line",
+    "happens": "The birds pop in one by one in mixed order, then hop past each other until they are lined up from lightest to darkest, and leave.",
+    "guess": "TCP reordering: packets that arrive out of order are put back into sequence before being handed on.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.5,
+      5.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The still pause from 5.0 to 6.0 s could be shorter."
+   }
+  }
+ },
+ "drone-internet": {
+  "name": "The parcel drone",
+  "layer": "internet",
+  "rarity": "common",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/drone-internet.webp",
+  "seconds": 5.5,
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "alone",
+  "wait": 5.7,
+  "longest": 8.5,
+  "quick": false,
+  "fun": 3.0,
+  "took_for": "Wi-Fi delivering data to a device",
+  "grades": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "near",
+   "named1": "near"
+  },
+  "reads": {
+   "see0": {
+    "card": 5,
+    "is": "a fiery orange deer-like creature with antlers, next to a router and a laptop",
+    "doing": "drifting from near the router over to the laptop, with a Wi-Fi symbol above it"
+   },
+   "see1": {
+    "card": 1,
+    "is": "a little red glowing bug-like critter with antennae",
+    "doing": "hopping by a laptop that shows a green check, then the screen goes dark; a blue gadget with a cord lies beside it"
+   },
+   "loop0": {
+    "card": 1,
+    "is": "a fiery antlered sprite, a router and a small laptop",
+    "happens": "The sprite lifts an orange block off the router, carries it under a Wi-Fi symbol to the laptop and drops it in, and the laptop shows a green check before the sprite drifts back.",
+    "guess": "Wi-Fi carrying data wirelessly from a router to a device, which receives it successfully.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.0,
+      4.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The sprite's trip back to the router after the check mark."
+   },
+   "loop1": {
+    "card": 3,
+    "is": "a fiery antlered sprite acting as a courier between a router and a laptop",
+    "happens": "The sprite lifts an orange parcel out of a router, flies it over under a teal signal symbol and drops it into a laptop, which then shows a green check mark.",
+    "guess": "A router delivering a data packet over Wi-Fi to the computer it is addressed to, which receives it successfully.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.0,
+      4.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The hovering after the check mark, from about 4.5 s to the end."
+   },
+   "named0": {
+    "card": 1,
+    "is": "a fiery little drone with rotors, a blue router and a small laptop",
+    "happens": "The drone lifts a parcel off the router, flies it over to the laptop and drops it in, the laptop shows a green check, and the drone heads back.",
+    "guess": "A data packet being carried over the network (apparently wirelessly) from a router to the destination computer, which confirms that it arrived.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.0,
+      4.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The return flight after the check mark could be shorter."
+   },
+   "named1": {
+    "card": 3,
+    "is": "a red flying drone creature carrying a parcel from a router to a laptop",
+    "happens": "The drone picks up a parcel at the router, flies it over to the laptop, drops it in, and a green check mark appears on the screen.",
+    "guess": "A data packet being delivered from the router to the destination computer, with confirmation that it arrived.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.0,
+      4.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The drone's hovering after the check mark appears."
+   }
+  }
+ },
+ "possum-internet": {
+  "name": "Masquerade opossum",
+  "layer": "internet",
+  "rarity": "uncommon",
+  "version": "simple",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/possum-internet.webp",
+  "seconds": 7.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "named",
+  "wait": 3.1,
+  "longest": 5.7,
+  "quick": false,
+  "fun": 3.5,
+  "took_for": "TCP-style loss recovery, or QUIC independent streams",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "other",
+   "loop1": "other",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 6,
+    "is": "a mother opossum with babies riding on her back",
+    "doing": "trudging along while one baby is down on the ground and little white scraps lie around"
+   },
+   "see1": {
+    "card": 4,
+    "is": "a mama opossum with purple eye markings, carrying babies on her back",
+    "doing": "trudging along while a fallen baby gets back up with the others"
+   },
+   "loop0": {
+    "card": 2,
+    "is": "a mother opossum carrying her babies",
+    "happens": "As the mother walks, the red-collared baby drops off the back of the line, scrambles along underneath her and climbs back into place.",
+    "guess": "TCP-style reliable delivery, where a packet lost along the way is recovered and put back in its proper place in the sequence.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.5,
+      6.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The extra walking before the baby falls and after it is back."
+   },
+   "loop1": {
+    "card": 2,
+    "is": "a mother opossum carrying her babies",
+    "happens": "As the opossum walks, the red-collared baby drops off her back, scrambles along beneath her and climbs back on while the other three stay put.",
+    "guess": "Independent streams sharing one connection, as in QUIC, where a lost piece is recovered without holding up the others.",
+    "sure": "no",
+    "beats": [
+     [
+      1.5,
+      5.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The plain walking before the fall and after the return could be shortened."
+   },
+   "named0": {
+    "card": 2,
+    "is": "a masked mother opossum carrying babies with coloured collars",
+    "happens": "The mother trots along with three babies on her back while the red-collared one climbs down, scurries underneath her and climbs back up.",
+    "guess": "NAT, or IP masquerading: many devices with their own private addresses travel behind one public address, and replies are matched back to the right one.",
+    "sure": "yes",
+    "beats": [
+     [
+      0,
+      0
+     ],
+     [
+      6.0,
+      6.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The red baby's long trip under the belly adds charm but isn't needed for the masquerade idea, and it could be shorter."
+   },
+   "named1": {
+    "card": 2,
+    "is": "a mother opossum in a purple mask carrying babies",
+    "happens": "The masked opossum walks with colour-collared babies on her back, and the red-collared one climbs down, scurries underneath and returns to its place.",
+    "guess": "NAT (IP masquerading): many private devices share one public address, and the router tracks each by port (the collar colour) so replies get back to the right one.",
+    "sure": "yes",
+    "beats": [
+     [
+      0,
+      0
+     ],
+     [
+      1.5,
+      6
+     ]
+    ],
+    "fun": 3,
+    "extra": "The scattered pale bits on the floor; some of the walking before the baby climbs down."
+   }
+  }
+ },
+ "mojibake-fish-libraries": {
+  "name": "The question-mark fish",
+  "layer": "libraries",
+  "rarity": "error",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/mojibake-fish-libraries.webp",
+  "seconds": 8.0,
+  "rule": "quick",
+  "sees": "partly",
+  "clicks": "alone",
+  "wait": 2.0,
+  "longest": 4.7,
+  "quick": true,
+  "fun": 3.8,
+  "took_for": "Garbled text shown as replacement characters",
+  "grades": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "near"
+  },
+  "reads": {
+   "see0": {
+    "card": 1,
+    "is": "an orange goldfish with a rainbow tail trail",
+    "doing": "swimming along, shedding the rainbow and showing a little chip or die badge on its side"
+   },
+   "see1": {
+    "card": 3,
+    "is": "an orange goldfish with a QR-code patch",
+    "doing": "getting covered by a big black diamond sign with a question mark, its eye winking on it"
+   },
+   "loop0": {
+    "card": 3,
+    "is": "a whistling goldfish overrun by question-mark diamonds",
+    "happens": "The goldfish whistles notes, slides partly off the right edge with rainbow glitches, collects small question-mark tiles on its side, and ends up hidden behind one big question-mark diamond.",
+    "guess": "Text encoding gone wrong, where bytes that a decoding library can't interpret turn into the Unicode replacement character.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      3.0,
+      3.5
+     ],
+     [
+      5.5,
+      6.0
+     ],
+     [
+      6.5,
+      6.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The opening stretch of whistling."
+   },
+   "loop1": {
+    "card": 1,
+    "is": "a plump orange goldfish with glitchy colored edges",
+    "happens": "The fish puffs out music notes, slides partly off the right edge in a rainbow smear, picks up small black question-mark diamonds on its side, spits one out, and ends with a huge question-mark diamond covering its body and eye.",
+    "guess": "Text decoded with the wrong character encoding, where a library can't read the bytes and shows the Unicode replacement character (�) in their place.",
+    "sure": "yes",
+    "beats": [
+     [
+      3.5,
+      3.5
+     ],
+     [
+      6.5,
+      6.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "Most of the off-screen stretch from 3.5 to 5.0 s, where little changes."
+   },
+   "named0": {
+    "card": 3,
+    "is": "a plump goldfish that gets covered in question-mark diamonds",
+    "happens": "The fish whistles notes, swims partly off the right edge in a rainbow glitch, collects little question-mark tiles on its side, and ends up hidden behind one big black question-mark diamond.",
+    "guess": "Text decoded with the wrong character encoding, where bytes a library can't interpret turn into the Unicode replacement character �.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      6.5,
+      6.5
+     ],
+     [
+      7.0,
+      7.0
+     ],
+     [
+      7.5,
+      7.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The long stretch half off screen from 3.0 to 5.0 s could be cut down."
+   },
+   "named1": {
+    "card": 1,
+    "is": "a plump orange goldfish with black question-mark tiles",
+    "happens": "The fish whistles music notes, darts to the right with a rainbow trail, collects question-mark tiles on its side, spits one out, and ends up covered by one big question-mark diamond over its face and body.",
+    "guess": "A missing-glyph or unresolved-dependency idea, most likely the replacement character shown when a font or text library cannot render something, spreading over the fish.",
+    "sure": "no",
+    "beats": [
+     [
+      5.5,
+      7.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The whistled notes in the first 2.5 s and the rainbow dash seem unnecessary."
+   }
+  }
+ },
+ "private-fox-browser": {
+  "name": "No-trace fox",
+  "layer": "browser",
+  "rarity": "uncommon",
+  "version": "quick",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/private-fox-browser.webp",
+  "seconds": 2.7,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 1.1,
+  "longest": 2.4,
+  "quick": true,
+  "fun": 2.5,
+  "took_for": "Private or incognito browsing",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 2,
+    "is": "an orange fox in a purple hat and dark glasses",
+    "doing": "trotting along a white stick or strip"
+   },
+   "see1": {
+    "card": 4,
+    "is": "an orange fox in a purple hat and dark round glasses",
+    "doing": "crouched low on a long silver strip, wagging its tail while it sniffs or creeps along"
+   },
+   "loop0": {
+    "card": 4,
+    "is": "a fox in a purple hat and dark glasses",
+    "happens": "The disguised fox walks in place along a white strip, its tail swishing.",
+    "guess": "Private or incognito browsing, with a nod to Firefox and its purple private-mode look.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0,
+      0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The white strip."
+   },
+   "loop1": {
+    "card": 2,
+    "is": "fox in purple hat and dark glasses",
+    "happens": "A disguised orange fox crouches over a white stick-like strip, wagging its tail and barely moving otherwise.",
+    "guess": "Private or incognito browsing, as in Firefox's purple-themed private window, where the fox goes about in disguise.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0,
+      0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The motion adds little, since a single still shows the disguise; the white strip did not help me read it."
+   },
+   "named0": {
+    "card": 4,
+    "is": "a fox in a purple hat and dark glasses",
+    "happens": "The disguised fox creeps along a white strip in place, moving its legs and tail, with its glasses glinting once.",
+    "guess": "Private or incognito browsing, where the browser keeps no history or cookies of your visit after you close it.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0,
+      0
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      1.0,
+      1.0
+     ],
+     [
+      1.5,
+      1.5
+     ],
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "fun": 2,
+    "extra": ""
+   },
+   "named1": {
+    "card": 2,
+    "is": "an orange fox in a purple hat and dark glasses",
+    "happens": "The fox walks in place along a pale strip, swishing its tail, wearing its disguise.",
+    "guess": "Private or incognito browsing, where the browser keeps no local history or cookies from the session.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0,
+      0.5
+     ]
+    ],
+    "fun": 2,
+    "extra": ""
+   }
+  }
+ },
+ "giraffe-internet": {
+  "name": "Long-haul giraffe",
+  "layer": "internet",
+  "rarity": "rare",
+  "version": "v3",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/giraffe-internet.webp",
+  "seconds": 10.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "named",
+  "wait": 4.9,
+  "longest": 7.5,
+  "quick": false,
+  "fun": 4.0,
+  "took_for": "TCP acknowledged delivery, or data in flight",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 3,
+    "is": "a giraffe with a very long neck and a bandage-like X on its back",
+    "doing": "stretching out to munch leaves off a branch"
+   },
+   "see1": {
+    "card": 4,
+    "is": "a very long-necked giraffe",
+    "doing": "passing a green checkmark bubble along its neck from body to head"
+   },
+   "loop0": {
+    "card": 1,
+    "is": "pixel giraffe with a stretchy neck",
+    "happens": "A giraffe stretches its neck to a branch, eats the leaves one by one so that lumps travel down the neck to its body, then a green check mark moves from the body up to the head before the neck retracts.",
+    "guess": "TCP reliable delivery: several chunks of data are in flight along a connection, and the receiver sends back one cumulative acknowledgement confirming they all arrived.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.5,
+      9.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The long empty hold from about 6.0 to 7.0 s could be shortened."
+   },
+   "loop1": {
+    "card": 4,
+    "is": "stretchy-necked giraffe eating leaves",
+    "happens": "A giraffe stretches its neck to a vine, eats the leaves one by one as lumps travel down the neck to its body, then a green check mark travels back up to the head.",
+    "guess": "Reliable data transfer in the style of TCP: data arrives in segments and the receiver sends back an acknowledgement that it got them.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.5,
+      9.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The pause from about 6.0 to 7.0 s, when nothing but the neck is on show."
+   },
+   "named0": {
+    "card": 1,
+    "is": "a giraffe with a very long stretchy neck eating leaves",
+    "happens": "The giraffe stretches to a vine and eats the leaves one by one, lumps travel slowly down its neck to its body, then a green check mark travels back up to its head before the neck retracts.",
+    "guess": "Sending data over a long, high-latency link: several packets are in flight at once before the acknowledgement makes its slow trip back to the sender (TCP windowing on a long fat network).",
+    "sure": "somewhat",
+    "beats": [
+     [
+      2.0,
+      4.5
+     ],
+     [
+      7.5,
+      9.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "Some of the pause between the last lump arriving and the check appearing (about 6.0 to 7.0 s) could be trimmed, though a little of it helps sell the delay."
+   },
+   "named1": {
+    "card": 4,
+    "is": "giraffe with a very long neck",
+    "happens": "A giraffe stretches its neck to a plant and swallows leaves that travel as several lumps spaced along the neck toward its body, and then a check mark travels back from the body to the head.",
+    "guess": "A long fat pipe with TCP-style windowing: many chunks of data are in flight at once over a long, high-latency link, and an acknowledgement takes a while to travel back to the sender.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.5,
+      5.0
+     ],
+     [
+      7.5,
+      9.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The empty-necked stretch from about 6.0 to 7.0 s could be shortened, though it does convey delay."
+   }
+  }
+ },
+ "full-windsock-internet": {
+  "name": "The stuffed windsock",
+  "layer": "internet",
+  "rarity": "rare",
+  "version": "simple",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/full-windsock-internet.webp",
+  "seconds": 6.0,
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "partly",
+  "wait": 7.0,
+  "longest": 10.0,
+  "quick": false,
+  "fun": 3.5,
+  "took_for": "Data squeezing through a network bottleneck",
+  "grades": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "near",
+   "named1": "near"
+  },
+  "reads": {
+   "see0": {
+    "card": 4,
+    "is": "a walking traffic cone with little legs",
+    "doing": "waddling along on its side, scattering little bits behind it"
+   },
+   "see1": {
+    "card": 4,
+    "is": "an orange-and-white traffic cone, or windsock, on little legs",
+    "doing": "lying sideways and puffing a white blob out of its narrow tip, with scraps scattered below"
+   },
+   "loop0": {
+    "card": 2,
+    "is": "tipped-over traffic cone on a little leg",
+    "happens": "A white puff goes into the cone's wide end, a bulge squeezes along the cone toward the tip, and the puff pops out of the narrow end.",
+    "guess": "A network bottleneck, where data arriving on a wide link has to squeeze through a narrower one.",
+    "sure": "no",
+    "beats": [
+     [
+      0.5,
+      5.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The scattered white bits on the ground, unless they are meant to be dropped packets."
+   },
+   "loop1": {
+    "card": 4,
+    "is": "striped traffic cone lying on a stand",
+    "happens": "A white puff goes into the cone's wide end, travels through as a shrinking bulge like food in a snake, and comes out of the narrow tip.",
+    "guess": "Data squeezing through a network bottleneck, where the narrowest link limits how fast it gets through.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.0,
+      5.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The scattered pebbles on the floor."
+   },
+   "named0": {
+    "card": 2,
+    "is": "an orange-and-white striped windsock on a stand",
+    "happens": "A white wad goes into the wide mouth, makes a big bulge that squeezes along the narrowing sock, and pops out of the thin tail.",
+    "guess": "A large chunk of data being forced through a bottleneck, where the path narrows and limits what can get through (like a path MTU or bandwidth bottleneck).",
+    "sure": "no",
+    "beats": [
+     [
+      2.0,
+      4.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The litter on the ground could go."
+   },
+   "named1": {
+    "card": 4,
+    "is": "an orange-and-white striped windsock on a stand",
+    "happens": "A white wad goes into the wide mouth, travels down as a big bulge that squeezes toward the thin tail, and pops out the far end.",
+    "guess": "A network bottleneck: data bigger than the path's narrow point has to be squeezed through slowly, much like an MTU or bandwidth limit.",
+    "sure": "no",
+    "beats": [
+     [
+      1.0,
+      5.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The scraps on the floor."
+   }
+  }
+ },
+ "refresh-finch-browser": {
+  "name": "Reload finch",
+  "layer": "browser",
+  "rarity": "common",
+  "version": "sign",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/refresh-finch-browser.webp",
+  "seconds": 6.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 4.5,
+  "longest": 7.5,
+  "quick": false,
+  "fun": 3.2,
+  "took_for": "Reloading a page for a fresh copy",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 5,
+    "is": "a small round green bird",
+    "doing": "sitting on a little T-shaped perch, then hopping off and flipping into the air"
+   },
+   "see1": {
+    "card": 4,
+    "is": "a green bird on a perch with a blue reload arrow overhead",
+    "doing": "sitting while the refresh arrow spins, shrinks and vanishes"
+   },
+   "loop0": {
+    "card": 3,
+    "is": "faded little bird on a perch",
+    "happens": "A dull, greyish bird flips off its perch along a circular arrow and lands bright green, with a reload symbol spinning above it.",
+    "guess": "Reloading a page, which replaces a stale cached copy with a fresh one.",
+    "sure": "yes",
+    "beats": [
+     [
+      2.0,
+      4.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "Most of the still waiting from 0.0 to 2.0 s and the repeated reload symbol after 4.5 s."
+   },
+   "loop1": {
+    "card": 2,
+    "is": "a small bird on a wooden perch",
+    "happens": "A faded olive bird sits on its perch, does a flip along a circular blue arrow, and lands bright green while the arrow spins above it and then vanishes.",
+    "guess": "Reloading a web page, which swaps a stale cached copy for a fresh one.",
+    "sure": "yes",
+    "beats": [
+     [
+      2.5,
+      3.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "Most of the first two seconds of sitting still."
+   },
+   "named0": {
+    "card": 3,
+    "is": "a drab little bird on a perch that turns bright green",
+    "happens": "The faded finch hops up, somersaults along a circular arrow, and lands fresh and bright green with the reload symbol spinning above it.",
+    "guess": "Reloading a page to replace a stale copy with a fresh one from the server.",
+    "sure": "yes",
+    "beats": [
+     [
+      2.5,
+      3.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "Most of the opening two seconds of sitting still, and the lingering arrow after 4.5 s."
+   },
+   "named1": {
+    "card": 2,
+    "is": "a small dull olive bird on a wooden perch",
+    "happens": "The faded bird sits, flips off its perch in a loop along a circular arrow, and lands bright green with a reload symbol spinning above it.",
+    "guess": "Reloading a web page, which replaces a stale cached copy with a fresh, up-to-date one.",
+    "sure": "yes",
+    "beats": [
+     [
+      2.5,
+      4.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "Most of the first two seconds of idle sitting and the last second or so of the spinning arrow."
+   }
+  }
+ },
+ "dark-mode-pigeon-browser": {
+  "name": "Two-tone pigeon",
+  "layer": "browser",
+  "rarity": "common",
+  "version": "sign",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/dark-mode-pigeon-browser.webp",
+  "seconds": 7.0,
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "alone",
+  "wait": 2.5,
+  "longest": 4.5,
+  "quick": false,
+  "fun": 3.0,
+  "took_for": "Light and dark mode",
+  "grades": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 6,
+    "is": "a duck with red boots",
+    "doing": "walking while switching from white with a sun to dark with a moon, like light and dark mode"
+   },
+   "see1": {
+    "card": 3,
+    "is": "a pigeon-like bird in red boots",
+    "doing": "switching from dark under a moon to white under a sun, like dark and light mode"
+   },
+   "loop0": {
+    "card": 4,
+    "is": "duck in red boots under sun or moon",
+    "happens": "A white duck under a sun turns dark grey as the sun becomes a crescent moon, pecks around, and later turns white again when the sun returns.",
+    "guess": "Dark mode: a page follows the light or dark colour-scheme preference (prefers-color-scheme), keeping the same content with different colours.",
+    "sure": "yes",
+    "beats": [
+     [
+      2.0,
+      3.0
+     ],
+     [
+      5.5,
+      6.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The head-down pecking and most of the holding time in each theme."
+   },
+   "loop1": {
+    "card": 3,
+    "is": "goose in red boots, sun and moon",
+    "happens": "A white goose under a sun pecks the ground, then turns dark grey as the sun becomes a moon, and later turns white again when the sun returns.",
+    "guess": "Dark mode: a web page switching its colour theme to match the light or dark preference (prefers-color-scheme).",
+    "sure": "yes",
+    "beats": [
+     [
+      2.0,
+      3.0
+     ],
+     [
+      5.5,
+      6.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The pecking and most of the long stretches in one theme."
+   },
+   "named0": {
+    "card": 4,
+    "is": "a white bird with a sun that turns into a dark bird with a moon",
+    "happens": "The white pigeon pecks under a sun, turns dark grey as the sun becomes a crescent moon, pecks again, then turns white when the sun returns.",
+    "guess": "Light and dark mode: the same page restyled to match the user's colour-scheme preference (CSS prefers-color-scheme).",
+    "sure": "yes",
+    "beats": [
+     [
+      2.0,
+      3.0
+     ],
+     [
+      5.5,
+      6.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The pecking and the long holds in each mode."
+   },
+   "named1": {
+    "card": 3,
+    "is": "pigeon changing with sun and moon",
+    "happens": "A white bird pecks under a sun, then the sun shrinks into a moon as the bird turns dark grey, and later both switch back.",
+    "guess": "Light and dark mode: a page follows the user's colour-scheme preference (CSS prefers-color-scheme) and restyles the same content.",
+    "sure": "yes",
+    "beats": [
+     [
+      2.0,
+      3.0
+     ],
+     [
+      5.5,
+      6.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The second peck and much of the idle standing could be left out."
+   }
+  }
+ },
+ "marmot-internet": {
+  "name": "Backoff marmot",
+  "layer": "internet",
+  "rarity": "rare",
+  "version": "sign",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/marmot-internet.webp",
+  "seconds": 8.0,
+  "rule": "charm",
+  "sees": "partly",
+  "clicks": "alone",
+  "wait": 9.0,
+  "longest": 13.0,
+  "quick": false,
+  "fun": 4.0,
+  "took_for": "Exponential backoff after a collision",
+  "grades": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 1,
+    "is": "two little bears on a white mattress-like slab",
+    "doing": "clinking or passing something, then an hourglass stands between empty holes, then they peek up from the holes"
+   },
+   "see1": {
+    "card": 6,
+    "is": "squirrel-like critters popping out of holes in a white block",
+    "doing": "one waits by an empty hole, then a second with a blue scarf pops up facing it"
+   },
+   "loop0": {
+    "card": 1,
+    "is": "two little bear-like critters in a two-holed white box",
+    "happens": "Two critters pop up together and bump, duck away while an hourglass runs, collide again after longer waits, and finally one comes up alone, followed later by the other.",
+    "guess": "Exponential backoff after a collision: two senders that transmit at once wait increasingly long, randomised times before retrying until one gets through.",
+    "sure": "yes",
+    "beats": [
+     [
+      2.0,
+      6.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The first small bump and tiny hourglass could be trimmed, since two collisions with a growing wait already show the pattern."
+   },
+   "loop1": {
+    "card": 2,
+    "is": "two little bear-like animals popping out of holes in a white block",
+    "happens": "The two pop up face to face, clash and duck back down, an hourglass waits longer and bigger each time, and at last they come up one at a time.",
+    "guess": "Exponential backoff: after two senders collide, each waits a longer, randomised time before retrying, until one gets through without clashing.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.5,
+      5.0
+     ]
+    ],
+    "fun": 4,
+    "extra": ""
+   },
+   "named0": {
+    "card": 1,
+    "is": "two marmots popping from holes on a white block",
+    "happens": "Two marmots pop up facing each other, clash with a spark, duck away while an hourglass stands there, each wait longer than the last, until finally only one comes up and then the other.",
+    "guess": "Exponential backoff after a collision: both senders wait, with growing and randomised delays, before retrying, until their transmissions no longer collide.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      6.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "One of the early short collision rounds could go, though the growing hourglass needs at least two."
+   },
+   "named1": {
+    "card": 2,
+    "is": "two marmots popping out of holes in a white block, with an hourglass",
+    "happens": "Two marmots pop up and collide, hide while an hourglass runs for longer each time, and finally one comes up alone first and the other appears after it has gone.",
+    "guess": "Exponential backoff with random jitter: after colliding, senders wait progressively longer, randomised delays before retrying until one gets through.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      5.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The last part of the longest wait (about 5.0–5.5 s) could be shortened."
+   }
+  }
+ },
+ "drag-trunk-application": {
+  "name": "The dragged trunk",
+  "layer": "application",
+  "rarity": "common",
+  "version": "fix",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/drag-trunk-application.webp",
+  "seconds": 9.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 5.7,
+  "longest": 8.0,
+  "quick": false,
+  "fun": 3.5,
+  "took_for": "Drag and drop, or outline window dragging",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "near",
+   "named1": "near"
+  },
+  "reads": {
+   "see0": {
+    "card": 2,
+    "is": "a little treasure-chest critter with eyes",
+    "doing": "being dragged by a mouse cursor into its ghostly teal outline, like drag and drop"
+   },
+   "see1": {
+    "card": 1,
+    "is": "a little treasure chest creature with eyes",
+    "doing": "being dragged by a cursor, leaving a dashed ghost outline behind, then hopping"
+   },
+   "loop0": {
+    "card": 2,
+    "is": "a googly-eyed treasure chest and a mouse cursor",
+    "happens": "A cursor drags a dashed teal outline of the chest to a new spot, and the chest then hops over and lands in it, first to the right and then back to the left.",
+    "guess": "Drag and drop with a drag ghost or outline: a preview follows the pointer, and the real item moves only when you let go.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.0,
+      4.0
+     ],
+     [
+      5.5,
+      8.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The return trip repeats the same point, though it does close the loop."
+   },
+   "loop1": {
+    "card": 1,
+    "is": "a treasure chest mimic and a mouse cursor",
+    "happens": "The cursor grabs the chest and drags a dashed teal outline of it to a new spot, and when it lets go the chest hops over and lands in the outline, then the same happens going back.",
+    "guess": "Drag and drop of a window using an outline preview, where only a wireframe follows the pointer and the real window moves once you release.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      4.0
+     ],
+     [
+      5.0,
+      8.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The return trip repeats the point, so it is only needed to close the loop."
+   },
+   "named0": {
+    "card": 2,
+    "is": "a treasure chest with eyes and a cursor",
+    "happens": "A cursor grabs the chest and drags off a dashed teal outline of it, and when the cursor lets go the chest hops over into the outline, then the same happens back the other way.",
+    "guess": "Outline dragging: while you drag a window, only a wireframe outline moves, and the real window jumps there when you release.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.0,
+      4.0
+     ],
+     [
+      5.5,
+      8.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The return trip repeats the first and could be left out."
+   },
+   "named1": {
+    "card": 1,
+    "is": "a treasure-chest creature with eyes, a mouse cursor and a teal dashed outline",
+    "happens": "A cursor drags a dashed teal outline of the chest away while the real chest stays put, and after the cursor releases, the chest hops over to the outline's spot and lands in it, then the same happens going back.",
+    "guess": "Dragging a window by its outline (wireframe or ghost dragging), where only a placeholder follows the pointer and the real window moves once you drop it.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.0,
+      4.5
+     ],
+     [
+      5.5,
+      8.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The return trip repeats the first drag, so one direction would make the point."
+   }
+  }
+ },
+ "kitsune-browser": {
+  "name": "The kitsune",
+  "layer": "browser",
+  "rarity": "mythic",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/kitsune-browser.webp",
+  "seconds": 9.6,
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "alone",
+  "wait": 8.8,
+  "longest": 13.6,
+  "quick": true,
+  "fun": 4.0,
+  "took_for": "Browser user-agent claiming \"like Gecko\"",
+  "grades": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 3,
+    "is": "a shapeshifting blob that turns into a lizard",
+    "doing": "morphing from a blue swirly ball into a squashed blob, then a green gecko with tiny unreadable text above"
+   },
+   "see1": {
+    "card": 3,
+    "is": "a spiky frilled lizard with a fan-like shell",
+    "doing": "pulling its spikes in and curling up into a closed bud or egg shape"
+   },
+   "loop0": {
+    "card": 3,
+    "is": "a fan-tailed white fox that turns into a green gecko",
+    "happens": "The fox curls into a blue striped ball, comes out as a gecko labelled \"Like Gecko\", then its fox tail fan sprouts back before it changes into a fox again.",
+    "guess": "User-agent spoofing, where a browser's identification string claims to be \"like Gecko\" so that sites treat it as a different browser engine.",
+    "sure": "yes",
+    "beats": [
+     [
+      5.5,
+      7.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The blue water drops around the fan and some of the long hold on the plain gecko."
+   },
+   "loop1": {
+    "card": 3,
+    "is": "a fan-tailed white fox that disguises itself as a green gecko",
+    "happens": "The fox turns inside a blue ball into a gecko labelled what reads as \"like Gecko\", then its fox tails pop back out of the disguise before it returns to being a fox.",
+    "guess": "The browser user-agent string, where browsers claim to be \"like Gecko\" so that websites treat them as something they are not.",
+    "sure": "yes",
+    "beats": [
+     [
+      2.0,
+      6.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The blue flames and the long hold on the gecko before the first tail appears could be trimmed."
+   },
+   "named0": {
+    "card": 3,
+    "is": "a nine-tailed fox that turns into a lizard",
+    "happens": "A white fox with a fan of tails and blue flames vanishes into a blue striped orb, comes out as a green lizard under a small label, then regrows the tail fan and flames and turns back into the fox.",
+    "guess": "User-agent spoofing: a browser claims to be another browser, saying it is \"like Gecko\", while underneath it is something else.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      3.5,
+      7.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The opening flame display before the first transformation could be shortened."
+   },
+   "named1": {
+    "card": 3,
+    "is": "a white fox with a fan of tails that turns into a green lizard",
+    "happens": "The fox lights blue flames, turns into a striped blue orb and comes out as a lizard with a text label above it, then its fox tails sprout back and it reverts through the orb to a fox.",
+    "guess": "User-agent spoofing: a browser claims to be a different one (the Gecko lizard, as in \"like Gecko\") while its true nature still shows underneath.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      3.5,
+      7.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The opening flame flicker and one of the orb transitions could be trimmed."
+   }
+  }
+ },
+ "syn-penguins-internet": {
+  "name": "Three-nod penguins",
+  "layer": "internet",
+  "rarity": "common",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/syn-penguins-internet.webp",
+  "seconds": 7.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 8.0,
+  "longest": 11.5,
+  "quick": false,
+  "fun": 3.0,
+  "took_for": "TCP three-way handshake",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 4,
+    "is": "two penguins on little ice floes, one holding a stick",
+    "doing": "one waves and says SYN ACK, like a network handshake"
+   },
+   "see1": {
+    "card": 3,
+    "is": "two penguins on ice floes joined by an orange pipe",
+    "doing": "flapping their flippers while the pipe links them, like a connection being made"
+   },
+   "loop0": {
+    "card": 4,
+    "is": "two penguins on ice floes with speech bubbles",
+    "happens": "The left penguin says SYN, the right one answers SYN ACK, the left replies ACK, and then an orange pipe joins their floes.",
+    "guess": "The TCP three-way handshake that opens a connection.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.0,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The idle second at the start and the penguins' flapping after the pipe connects."
+   },
+   "loop1": {
+    "card": 3,
+    "is": "two penguins on ice floes with speech signs",
+    "happens": "The left penguin says SYN, the right one replies SYN ACK, the left one answers ACK, and then an orange pipe links their floes.",
+    "guess": "The TCP three-way handshake that sets up a connection before any data is sent.",
+    "sure": "yes",
+    "beats": [
+     [
+      1,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The flipper waving after the pipe is in place, and the pause between SYN and SYN ACK could be shorter."
+   },
+   "named0": {
+    "card": 4,
+    "is": "two penguins on ice floes with speech signs",
+    "happens": "The left penguin says SYN, the right answers SYN ACK, the left says ACK, and then a plank joins their floes.",
+    "guess": "The TCP three-way handshake that sets up a connection before data flows.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.0,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The idle pause at the start and the flipper waving at the end."
+   },
+   "named1": {
+    "card": 3,
+    "is": "two penguins on ice floes with speech bubbles",
+    "happens": "One penguin says SYN, the other answers SYN ACK, the first replies ACK, and then an orange pipe joins their two floes.",
+    "guess": "The TCP three-way handshake (SYN, SYN-ACK, ACK) that sets up a connection before data is sent.",
+    "sure": "yes",
+    "beats": [
+     [
+      1,
+      1
+     ],
+     [
+      2.5,
+      2.5
+     ],
+     [
+      4,
+      4
+     ]
+    ],
+    "fun": 3,
+    "extra": "The quiet opening second and part of the celebration after the pipe connects could be shortened."
+   }
+  }
+ },
+ "runs-on-anything-application": {
+  "name": "The imp that runs on anything",
+  "layer": "application",
+  "rarity": "legendary",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/runs-on-anything-application.webp",
+  "seconds": 9.0,
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 3.5,
+  "longest": 6.7,
+  "quick": true,
+  "fun": 3.5,
+  "took_for": "A shared runtime, or a spreading computer virus",
+  "grades": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "other",
+   "loop1": "other",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 5,
+    "is": "a pink-and-white capsule thing between a calculator and a little machine",
+    "doing": "sprouting green leaves or legs and popping up, with a yellow sparkle above; I'm not sure what it is"
+   },
+   "see1": {
+    "card": 6,
+    "is": "green critters with a phone, a pink-and-white roll and a little orange cart",
+    "doing": "linking up into a line, passing the roll between the phone and the cart"
+   },
+   "loop0": {
+    "card": 1,
+    "is": "green horned sprite possessing desk gadgets",
+    "happens": "A green sprite leaves a calculator, hops into an eraser-like stick and then a little tractor, lighting each one up, then splits so that all three are alive at once.",
+    "guess": "One shared runtime or engine that brings separate programs or components to life, first one at a time and then several at once through multiple instances.",
+    "sure": "no",
+    "beats": [
+     [
+      1.5,
+      3.0
+     ],
+     [
+      4.0,
+      5.5
+     ],
+     [
+      6.0,
+      7.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The small knob that appears early and the long hold at the end with all three lit."
+   },
+   "loop1": {
+    "card": 2,
+    "is": "a green horned gremlin that possesses desk objects",
+    "happens": "A green sprite leaves a calculator, brings an eraser and then a little red tractor to life with a check mark each, then splits into copies so that all three are alive at once.",
+    "guess": "A computer virus that copies itself from one program into others until they are all infected.",
+    "sure": "no",
+    "beats": [
+     [
+      5.5,
+      7.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The opening wait from 0.0 to 1.5 s, where little happens."
+   },
+   "named0": {
+    "card": 1,
+    "is": "green horned imp possessing a calculator, pregnancy test and tractor",
+    "happens": "A green imp leaves a calculator, hops into what looks like a pregnancy test and then a tractor, and finally splits so that all three are green and lively at once.",
+    "guess": "Doom running on anything: software such as the game Doom gets ported to any device with a processor, including calculators, pregnancy tests and tractors.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.5,
+      3.0
+     ],
+     [
+      4.0,
+      5.5
+     ],
+     [
+      6.0,
+      7.0
+     ],
+     [
+      7.5,
+      7.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The small gold markers that appear before each jump, and some of the long opening wait."
+   },
+   "named1": {
+    "card": 2,
+    "is": "a green horned imp possessing a calculator, a test stick and a little tractor",
+    "happens": "The imp leaps from the calculator into the test stick and then the tractor, lighting each one up, and ends up running in all three at once.",
+    "guess": "Portability, specifically the Doom joke: the same program can be ported to run on almost any device, including calculators, pregnancy tests and tractors.",
+    "sure": "yes",
+    "beats": [
+     [
+      2.0,
+      5.5
+     ],
+     [
+      7.5,
+      7.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The first 1.5 s of waiting could be shortened."
+   }
+  }
+ },
+ "teapot-418-browser": {
+  "name": "Error 418",
+  "layer": "browser",
+  "rarity": "legendary",
+  "version": "sign",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/teapot-418-browser.webp",
+  "seconds": 8.5,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 5.8,
+  "longest": 10.0,
+  "quick": true,
+  "fun": 4.0,
+  "took_for": "HTTP 418, I'm a teapot",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 6,
+    "is": "a blue-and-white teapot with a small cup",
+    "doing": "turning around, then a red X appears over the cup, as if refusing to pour"
+   },
+   "see1": {
+    "card": 5,
+    "is": "a blue-and-white teapot",
+    "doing": "pouring into a little cup, with a cookie nearby at first that then vanishes"
+   },
+   "loop0": {
+    "card": 2,
+    "is": "blue and white walking teapot",
+    "happens": "A teapot is offered a coffee mug, turns away with a red X and a \"418\" sign, then happily pours tea into a teacup.",
+    "guess": "HTTP status 418 \"I'm a teapot\", where the server refuses to brew coffee because it is a teapot.",
+    "sure": "yes",
+    "beats": [
+     [
+      4.5,
+      4.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "Some of the wobbling before the refusal, between 1.5 and 2.5 s."
+   },
+   "loop1": {
+    "card": 1,
+    "is": "a blue-and-white teapot with little feet",
+    "happens": "A coffee cup appears beside the teapot, which turns away and gets a red X over that cup, shows a sign reading 418, then pours tea into a teacup.",
+    "guess": "HTTP status 418 \"I'm a teapot\": the server refuses to brew coffee because it is a teapot.",
+    "sure": "yes",
+    "beats": [
+     [
+      3.0,
+      5.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The long turning and shuffling before the red X, and much of the pouring after the 418."
+   },
+   "named0": {
+    "card": 2,
+    "is": "blue-and-white teapot with little feet",
+    "happens": "A teapot turns away from a brown cup that gets a red X, shows a 418 sign, then happily pours tea into a pale blue cup.",
+    "guess": "HTTP status 418 \"I'm a teapot\": the joke response where a server that is a teapot refuses a request to brew coffee.",
+    "sure": "yes",
+    "beats": [
+     [
+      4.0,
+      4.0
+     ],
+     [
+      4.5,
+      4.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The long turning-away before the X, and the little spin near the end."
+   },
+   "named1": {
+    "card": 1,
+    "is": "blue-and-white china teapot with little feet",
+    "happens": "A brown cup appears beside the teapot and gets a red X while a \"418\" sign pops up, then the teapot turns to a pale blue cup and pours tea into it.",
+    "guess": "HTTP status 418 \"I'm a teapot\": the server refuses to brew coffee because it is a teapot, though it happily serves tea.",
+    "sure": "yes",
+    "beats": [
+     [
+      3,
+      4.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "Some of the early waddling and turning before the refusal could be shortened."
+   }
+  }
+ },
+ "hermit-window": {
+  "name": "The minimised crab",
+  "layer": "application",
+  "rarity": "uncommon",
+  "version": "quick",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/hermit-window.webp",
+  "seconds": 4.0,
+  "rule": "quick",
+  "sees": "partly",
+  "clicks": "named",
+  "wait": 1.7,
+  "longest": 3.0,
+  "quick": true,
+  "fun": 3.5,
+  "took_for": "Resizing a window, or minimising and restoring it",
+  "grades": {
+   "see0": "no",
+   "see1": "yes",
+   "loop0": "near",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 1,
+    "is": "a little blue bird-like fish with a mouse pointer on it",
+    "doing": "getting poked by the cursor, which clicks around its face while it reacts"
+   },
+   "see1": {
+    "card": 6,
+    "is": "a pink hermit crab living in a blue computer-box shell",
+    "doing": "peeking out while a mouse cursor clicks on the box's screen"
+   },
+   "loop0": {
+    "card": 3,
+    "is": "hermit crab living in a window-shaped box",
+    "happens": "A mouse pointer shrinks the blue box until the crab is squeezed inside, then drags it large again and the crab comes back out.",
+    "guess": "Resizing a window, with the program inside adapting to whatever space the window gives it.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.5,
+      1.5
+     ],
+     [
+      2.5,
+      3.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The thin stick-like tail that shows while the box is small."
+   },
+   "loop1": {
+    "card": 4,
+    "is": "a pink hermit crab living in a blue box shaped like an app window",
+    "happens": "A mouse cursor clicks on the box, the crab pulls inside as the box shrinks, and then the box grows back and the crab comes out again.",
+    "guess": "Minimizing and restoring an application window, with the program still alive while it is tucked away.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.5,
+      1.5
+     ],
+     [
+      2.5,
+      3.0
+     ]
+    ],
+    "fun": 3,
+    "extra": ""
+   },
+   "named0": {
+    "card": 3,
+    "is": "pink hermit crab living in a blue app window",
+    "happens": "A cursor clicks the crab's window shell, the crab pulls inside as the window shrinks, and another click brings the window and crab back out.",
+    "guess": "Minimising a window: the program is tucked out of view but is still running and comes back as it was when restored.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      1.5
+     ],
+     [
+      2.5,
+      3.0
+     ]
+    ],
+    "fun": 3,
+    "extra": ""
+   },
+   "named1": {
+    "card": 4,
+    "is": "a pink hermit crab living in a blue app-window box",
+    "happens": "A mouse cursor clicks the crab's window-shell, the crab ducks inside as the box shrinks small, then another click restores it and the crab comes back out.",
+    "guess": "Minimising an application window, where the program is hidden but still running and can be restored.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      3.5
+     ]
+    ],
+    "fun": 4,
+    "extra": ""
+   }
+  }
+ },
+ "cerberus-kernel-entry": {
+  "name": "Cerberus",
+  "layer": "kernel-entry",
+  "rarity": "mythic",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/cerberus-kernel-entry.webp",
+  "seconds": 9.6,
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "alone",
+  "wait": 9.8,
+  "longest": 14.6,
+  "quick": true,
+  "fun": 3.5,
+  "took_for": "Security check at system call entry",
+  "grades": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 2,
+    "is": "a purple cat with extra cat heads, like a Cerberus",
+    "doing": "sitting while its side heads change colors, next to a little droplet"
+   },
+   "see1": {
+    "card": 5,
+    "is": "a purple cat loaded with a fiery bow-like thing and little animal hangers-on",
+    "doing": "shedding its extras one by one until it's just a plain purple cat"
+   },
+   "loop0": {
+    "card": 4,
+    "is": "purple cat that sprouts extra heads",
+    "happens": "A sleeping cat wakes when a small white drop appears, grows into a three-headed beast, bursts into a fiery arch as the drop vanishes, then calms down and goes back to sleep.",
+    "guess": "A system call filter or security check at the kernel's entry, a Cerberus-like guard that wakes for an incoming request, inspects it and destroys it if it is not allowed.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.5,
+      6.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The repeated head shuffling between 3.5 and 5.5 s."
+   },
+   "loop1": {
+    "card": 3,
+    "is": "a purple cat with a green tail that becomes a three-headed guard dog-like beast",
+    "happens": "A curled-up cat wakes beside a small drop-shaped thing, sits up, sprouts extra animal heads that change color, turns red under an arch of fire, then calms down and curls up again.",
+    "guess": "A security check at the system call gate, such as a seccomp filter or security module that wakes on each incoming call and inspects it before letting it into the kernel.",
+    "sure": "no",
+    "beats": [
+     [
+      2.0,
+      3.0
+     ],
+     [
+      6.0,
+      7.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "Some of the head color changes between 3.0 and 5.5 s."
+   },
+   "named0": {
+    "card": 4,
+    "is": "sleeping purple cat-like dog that sprouts three heads",
+    "happens": "A purple beast wakes when a small pale creature arrives, grows extra heads that change colour, flares up in red with an arch of fire as the visitor vanishes, then calms down and goes back to sleep.",
+    "guess": "The kernel's gatekeeping at system call entry, such as a seccomp filter or security checks that inspect each request from a program and block or kill a forbidden one.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.5,
+      7.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The repeated head shuffling between 3.0 and 5.5 s."
+   },
+   "named1": {
+    "card": 3,
+    "is": "a purple cat-like dog that sprouts extra heads",
+    "happens": "A sleeping purple beast wakes, sprouts side heads that change colour and get little green ticks, then turns red inside an arch of fire before returning to normal and lying down.",
+    "guess": "The kernel's system call entry checks, where a guard inspects each request from user space (number, arguments, permissions) before switching into privileged kernel mode.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      2.5,
+      7.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The long sleep at the start and the settling down after 7.5 s."
+   }
+  }
+ },
+ "ant-libraries": {
+  "name": "The load-bearing ant",
+  "layer": "libraries",
+  "rarity": "legendary",
+  "version": "v2",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/ant-libraries.webp",
+  "seconds": 6.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "named",
+  "wait": 2.0,
+  "longest": 4.0,
+  "quick": true,
+  "fun": 3.0,
+  "took_for": "Dependency bloat",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 3,
+    "is": "a teal bug-like critter beside a tall stack of colored blocks or books",
+    "doing": "standing by the wobbling stack, maybe carrying or guarding it"
+   },
+   "see1": {
+    "card": 1,
+    "is": "a teal bug-like critter carrying a tall stack of little blocky faces",
+    "doing": "standing there with the wobbly stack piled on its back, barely moving"
+   },
+   "loop0": {
+    "card": 1,
+    "is": "a teal ant carrying a tall stack of colored blocks",
+    "happens": "An ant holds a wobbly tower of stacked blocks on its back, the tower leans to one side for a couple of seconds, then straightens again.",
+    "guess": "A dependency tree or pile of packages that a small program has to carry, where the heavy stack of libraries threatens to topple it (dependency bloat).",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      2.0,
+      3.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The long upright stretches between wobbles add little."
+   },
+   "loop1": {
+    "card": 1,
+    "is": "teal ant under a tall stack of colored blocks",
+    "happens": "An ant stands beneath a wobbly tower of stacked colored blocks, which tips to the left around the middle of the loop and then straightens again.",
+    "guess": "Dependency bloat: a small program carrying a tall, precarious pile of libraries, each stacked on another, that is far bigger than itself.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      3.5
+     ]
+    ],
+    "fun": 3,
+    "extra": ""
+   },
+   "named0": {
+    "card": 1,
+    "is": "teal ant carrying a tall stack of colored blocks",
+    "happens": "The ant stands under a wobbly tower of blocks, which leans over to the left for a couple of seconds and then straightens again.",
+    "guess": "A tiny, overlooked library that a huge stack of dependencies rests on, so that if it wobbles everything built on it is at risk.",
+    "sure": "yes",
+    "beats": [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      3.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The long still stretches before and after the lean could be shortened."
+   },
+   "named1": {
+    "card": 1,
+    "is": "teal pixel ant under a tall stack of colorful blocks",
+    "happens": "A small ant holds up a teetering tower of blocks, which leans to one side midway through the loop and then straightens again.",
+    "guess": "A tiny, overlooked library that a whole tower of packages depends on, so if it wobbles or disappears, everything above it is at risk (the left-pad problem).",
+    "sure": "yes",
+    "beats": [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      3.5
+     ]
+    ],
+    "fun": 3,
+    "extra": ""
+   }
+  }
+ },
+ "slime-mould-internet": {
+  "name": "Shortest-path slime",
+  "layer": "internet",
+  "rarity": "uncommon",
+  "version": "quick",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/slime-mould-internet.webp",
+  "seconds": 3.6,
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "named",
+  "wait": 3.8,
+  "longest": 5.6,
+  "quick": false,
+  "fun": 3.5,
+  "took_for": "Setting up a connection, or choosing a path",
+  "grades": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "other",
+   "loop1": "near",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 4,
+    "is": "a yellow blob with googly eyes and long looping tube, holding an apple",
+    "doing": "passing lumps along its tube to or from the apple, then the loop lets go"
+   },
+   "see1": {
+    "card": 1,
+    "is": "a yellow caterpillar with an apple",
+    "doing": "stretching its body thin, its tail end staying with the apple while the head looks around"
+   },
+   "loop0": {
+    "card": 2,
+    "is": "a yellow caterpillar-like blob with a long cord and an apple",
+    "happens": "A yellow creature sends its long tail arching over to the apple, then its thin body fills out into plump segments reaching the apple and it smiles contentedly.",
+    "guess": "A network connection being upgraded or established, probing with a thin link to the far end until a full channel carries data (perhaps a handshake before transfer).",
+    "sure": "no",
+    "beats": [
+     [
+      0.5,
+      2.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The second smiling still could be shorter."
+   },
+   "loop1": {
+    "card": 1,
+    "is": "yellow caterpillar tethered to an apple",
+    "happens": "A yellow creature with a thin strand to an apple throws a second arching strand to it, then the lower strand swells into a chain of thick segments, the arch withdraws and the creature looks content.",
+    "guess": "Possibly trying a second network path to the same destination and then settling on the better one, as in Happy Eyeballs or connection migration.",
+    "sure": "no",
+    "beats": [
+     [
+      0.0,
+      2.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The last half second of contented face adds little."
+   },
+   "named0": {
+    "card": 2,
+    "is": "yellow slime reaching for a red apple",
+    "happens": "Already joined to an apple by a straight strand, the slime sends a second, long arching strand to it, then pulls the arch back and thickens the straight one as it closes its eyes contentedly.",
+    "guess": "Routing that tries paths to a destination, drops the longer one and reinforces the shortest, as in slime-mould shortest-path finding applied to network routing.",
+    "sure": "yes",
+    "beats": [
+     [
+      1,
+      3
+     ]
+    ],
+    "fun": 4,
+    "extra": "The second happy still at the end could be trimmed."
+   },
+   "named1": {
+    "card": 1,
+    "is": "yellow slime with an apple",
+    "happens": "A yellow slime, already joined to an apple by a thin strand, sends out a second, longer arching strand to it, then pulls the long one back while the short straight one thickens into a chunky tube.",
+    "guess": "Shortest-path routing (as in OSPF, or slime-mould path finding): several routes to a destination are discovered, the shortest is kept and reinforced, and the longer one is dropped.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.0,
+      2.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The long happy pause at the end could be shorter."
+   }
+  }
+ },
+ "hot-potato-runtime": {
+  "name": "The hot potato",
+  "layer": "runtime",
+  "rarity": "uncommon",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/hot-potato-runtime.webp",
+  "seconds": 6.0,
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "partly",
+  "wait": 5.0,
+  "longest": 8.0,
+  "quick": false,
+  "fun": 3.2,
+  "took_for": "Generational garbage collection",
+  "grades": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "other",
+   "loop1": "other",
+   "named0": "near",
+   "named1": "other"
+  },
+  "reads": {
+   "see0": {
+    "card": 5,
+    "is": "blue birds on a brick ramp with one red bird",
+    "doing": "the red one hops down the line past the others toward the hole"
+   },
+   "see1": {
+    "card": 4,
+    "is": "a wooden log tray of little blue birds with one orange one",
+    "doing": "sitting in a row, bobbing slightly, the orange one on a dark dish"
+   },
+   "loop0": {
+    "card": 3,
+    "is": "blue birds on a brick ledge passing a small orange creature down",
+    "happens": "A small orange figure appears on the top bird's head, gets bounced from bird to bird down the steps, and fades to brown as it goes into a dark hole at the bottom.",
+    "guess": "Generational garbage collection, where an object ages through successive generations until it is finally reclaimed.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      2.0,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The wait on the top bird's head from 1.0 to 1.5 s."
+   },
+   "loop1": {
+    "card": 4,
+    "is": "three blue birds on a tiered log passing a little orange creature",
+    "happens": "A small orange creature appears on the top bird's head, gets bumped down from bird to bird, then fades to brown and sinks into a hole at the bottom.",
+    "guess": "Generational garbage collection, where an object is moved through stages and is finally reclaimed once it is dead.",
+    "sure": "no",
+    "beats": [
+     [
+      0.5,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The pause at the top and the slow fade in the hole could be shorter."
+   },
+   "named0": {
+    "card": 3,
+    "is": "three blue birds on a log passing a glowing orange critter",
+    "happens": "An orange critter appears on the first bird's head and is tossed from bird to bird down the line until it lands in a dark hole by the last one, where it fades to brown.",
+    "guess": "Objects being handed along through generations or spaces by the garbage collector until they are finally reclaimed, though it could also be an exception propagating up callers until it is handled.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      2,
+      4
+     ]
+    ],
+    "fun": 4,
+    "extra": "The slow cooling in the hole from 4.5 to 5.5 s could be shorter."
+   },
+   "named1": {
+    "card": 4,
+    "is": "three blue birds on a log with a hole, passing a red-hot potato-like creature",
+    "happens": "A hot little creature lands on the first bird, is tossed from bird to bird while cooling from red to brown, and ends at the hole by the last bird.",
+    "guess": "Generational garbage collection, where an object that survives is passed along from one generation space to the next and cools from hot to cold until it is collected or settles.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.5,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The long hold on the first bird and the final still frames."
+   }
+  }
+ },
+ "tick-bot-browser": {
+  "name": "Not-a-robot robot",
+  "layer": "browser",
+  "rarity": "common",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/tick-bot-browser.webp",
+  "seconds": 6.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 4.0,
+  "longest": 7.0,
+  "quick": false,
+  "fun": 3.8,
+  "took_for": "A bot passing a CAPTCHA",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 6,
+    "is": "a teal robot next to an \"I'm not a robot\" checkbox sign",
+    "doing": "peeking around at the checkbox, eyeing it nervously"
+   },
+   "see1": {
+    "card": 6,
+    "is": "a small teal robot by an \"I'm not a robot\"-style checkbox sign",
+    "doing": "turning around from the ticked box to face you, looking rather sneaky"
+   },
+   "loop0": {
+    "card": 4,
+    "is": "a teal robot beside an 'I'm not a robot' style checkbox sign",
+    "happens": "A robot walks up to a checkbox sign, ticks the box with a green check, then walks back and faces the viewer.",
+    "guess": "A CAPTCHA being passed by a bot, getting through the 'I'm not a robot' check.",
+    "sure": "yes",
+    "beats": [
+     [
+      3.0,
+      4.0
+     ],
+     [
+      5.5,
+      5.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The hesitating shuffle from 1.5 to 2.5 s could be shortened."
+   },
+   "loop1": {
+    "card": 2,
+    "is": "a teal robot beside a checkbox sign",
+    "happens": "A robot walks up to a sign with an empty checkbox and apparently \"I'm not a robot\" text, ticks the box, and walks off.",
+    "guess": "A CAPTCHA \"I'm not a robot\" checkbox being ticked by a bot, showing that automated programs can get past human verification.",
+    "sure": "yes",
+    "beats": [
+     [
+      2.5,
+      4.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The hesitation and turning around before the tick."
+   },
+   "named0": {
+    "card": 4,
+    "is": "teal robot ticking an 'I'm not a robot' box",
+    "happens": "A robot walks up to a sign with an unchecked box, fiddles at it until a green check appears, then walks back and faces the viewer.",
+    "guess": "A CAPTCHA checkbox being passed by a bot, showing that the human-verification test can be fooled.",
+    "sure": "yes",
+    "beats": [
+     [
+      3,
+      4
+     ],
+     [
+      5.5,
+      5.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The turn with its back to us around 2 s and some of the walk back."
+   },
+   "named1": {
+    "card": 2,
+    "is": "teal robot beside an \"I'm not a robot\" checkbox sign",
+    "happens": "A robot sidles up to the checkbox, turns its face away and back, ticks the box with a green check, and walks off to face us.",
+    "guess": "A CAPTCHA \"I'm not a robot\" checkbox, being passed by a bot that defeats the human check.",
+    "sure": "yes",
+    "beats": [
+     [
+      3,
+      4
+     ]
+    ],
+    "fun": 3,
+    "extra": "The pacing back and forth before and after the tick."
+   }
+  }
+ },
+ "bin-bot-application": {
+  "name": "Bin bot",
+  "layer": "application",
+  "rarity": "common",
+  "version": "quick",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/bin-bot-application.webp",
+  "seconds": 3.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 4.0,
+  "longest": 5.5,
+  "quick": false,
+  "fun": 3.2,
+  "took_for": "Recycle bin for deleted files",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 1,
+    "is": "a little teal trash-can guy with a flip lid",
+    "doing": "popping his lid open and shut, with something pale puffing or tossing out the top"
+   },
+   "see1": {
+    "card": 3,
+    "is": "a little teal trash-can guy with a flip lid",
+    "doing": "shutting its lid after it was open, with a crumpled paper ball lying beside it"
+   },
+   "loop0": {
+    "card": 1,
+    "is": "a green pedal bin with eyes and a ball of crumpled paper",
+    "happens": "The bin flips its lid open and takes in the paper ball, shuts, then opens again and tosses the ball back out onto the floor.",
+    "guess": "The Recycle Bin or Trash: a deleted file is held there and can be restored.",
+    "sure": "yes",
+    "beats": [
+     [
+      0,
+      2.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The closed-lid pause around 1.5 s could be shorter, though it helps show the paper was really kept."
+   },
+   "loop1": {
+    "card": 3,
+    "is": "little teal trash can with eyes",
+    "happens": "The can flips its lid open and takes in a paper ball, shuts, then opens again and lets the ball back out onto the floor.",
+    "guess": "The recycle bin: a deleted file is only set aside and can be restored.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      2.5
+     ]
+    ],
+    "fun": 4,
+    "extra": ""
+   },
+   "named0": {
+    "card": 1,
+    "is": "a small teal trash-can robot with eyes",
+    "happens": "Its lid flips open, a crumpled paper ball hops up toward the can, the lid settles shut with a squint, and then it happens again.",
+    "guess": "The Recycle Bin or Trash: deleted files go into a holding bin and can come back out until it is emptied.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      1.5,
+      2.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The second throw repeats the first."
+   },
+   "named1": {
+    "card": 3,
+    "is": "a little green trash can with eyes",
+    "happens": "The bin flips its lid and swallows a paper ball, shuts, then opens again and tosses the ball back onto the floor.",
+    "guess": "The recycle bin: deleted files are only set aside and can be restored.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.0,
+      2.5
+     ]
+    ],
+    "fun": 3,
+    "extra": ""
+   }
+  }
+ },
+ "bell-bird-application": {
+  "name": "Notification bird",
+  "layer": "application",
+  "rarity": "common",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/bell-bird-application.webp",
+  "seconds": 6.0,
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "alone",
+  "wait": 2.7,
+  "longest": 5.0,
+  "quick": false,
+  "fun": 2.8,
+  "took_for": "A notification",
+  "grades": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 2,
+    "is": "a chubby bluebird with a red scarf and a bell",
+    "doing": "pecking or nudging at a little wooden post with a hook, like it's fiddling with a stand"
+   },
+   "see1": {
+    "card": 5,
+    "is": "a chubby blue bird with a red scarf",
+    "doing": "fiddling with a little wooden stand with a yellow thing, then backing away from it"
+   },
+   "loop0": {
+    "card": 2,
+    "is": "a plump blue bird with a red scarf beside a little wooden post with a light",
+    "happens": "The bird hovers over to the post, dips down and pokes at its base with something yellow while striped bits flicker there, does it again, then lifts away.",
+    "guess": "A notification, with the bird pinging a bell to get your attention, though the post is hard to read and this is a weak guess.",
+    "sure": "no",
+    "beats": [
+     [
+      2,
+      3
+     ],
+     [
+      4,
+      4.5
+     ]
+    ],
+    "fun": 2,
+    "extra": "The second round of poking and much of the hovering."
+   },
+   "loop1": {
+    "card": 3,
+    "is": "blue bird with red scarf beside a little post",
+    "happens": "The bird flutters down to a small wooden post with a light on it and dips at its base, where something yellow flashes, then lifts off again.",
+    "guess": "A notification, with the bird tapping a little bell or signal to tell you something has arrived, though this is a weak guess.",
+    "sure": "no",
+    "beats": [
+     [
+      2.0,
+      3.0
+     ],
+     [
+      4.0,
+      5.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The second dip at 4.5 s repeats the first."
+   },
+   "named0": {
+    "card": 2,
+    "is": "a plump blue bird with a red scarf by a little wooden post",
+    "happens": "The bird hovers down to a perch-like stand with a small light, pecks or taps at it with its yellow wing or bell a couple of times, then lifts off again.",
+    "guess": "A push notification: a messenger that flies in and rings to get your attention when an app has something new.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      2.0,
+      3.0
+     ],
+     [
+      4.0,
+      5.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The long hover before reaching the post and the second round of tapping."
+   },
+   "named1": {
+    "card": 3,
+    "is": "a blue bird with a red scarf beside a small wooden post",
+    "happens": "The bird flies down to a perch with a little light and repeatedly taps or rings at it with a yellow bell-like thing, then lifts off.",
+    "guess": "A push notification, where an app alerts you by ringing a bell to get your attention.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      2.5,
+      3.0
+     ],
+     [
+      4.5,
+      4.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The long hovering approach and the pause between rings could be trimmed."
+   }
+  }
+ },
+ "cat-application": {
+  "name": "Responsive cat",
+  "layer": "application",
+  "rarity": "common",
+  "version": "v2",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/cat-application.webp",
+  "seconds": 8.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 2.0,
+  "longest": 3.5,
+  "quick": false,
+  "fun": 4.0,
+  "took_for": "Responsive layout",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 3,
+    "is": "a cream-colored cat in a blue box frame, like a doorway",
+    "doing": "standing inside it and turning a bit, peering to the side"
+   },
+   "see1": {
+    "card": 2,
+    "is": "a cream-colored cat inside a blue app window frame",
+    "doing": "sitting in the frame, gently swaying or turning while the little corner dots change"
+   },
+   "loop0": {
+    "card": 3,
+    "is": "a cream cat squeezed inside a blue window frame",
+    "happens": "The window changes from long and flat to tall and narrow to nearly square, and the cat rearranges its body to fill each shape.",
+    "guess": "Responsive layout: a program's content reflows to fit whatever size and shape its window is given.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.5,
+      2.5
+     ],
+     [
+      4.5,
+      5
+     ],
+     [
+      7,
+      7.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The long holds in each shape, especially the flat one at the start and the square one near the end."
+   },
+   "loop1": {
+    "card": 4,
+    "is": "a cat squeezed inside a blue window frame",
+    "happens": "The window changes from wide and flat to tall and thin to nearly square, and the cat inside rearranges itself to fit each shape.",
+    "guess": "Responsive layout: an app's content reflows to fit whatever size and shape its window is resized to.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.5,
+      2.5
+     ],
+     [
+      4.5,
+      5.0
+     ],
+     [
+      7.0,
+      7.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The long holds in each shape."
+   },
+   "named0": {
+    "card": 3,
+    "is": "a cream cat inside a blue window frame",
+    "happens": "The window changes shape from wide to tall to nearly square, and the cat rearranges its body to fit each one.",
+    "guess": "Responsive layout: an app's content reflows to fit whatever size or orientation its window or screen takes.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.5,
+      2.5
+     ],
+     [
+      4.5,
+      5.0
+     ],
+     [
+      7.0,
+      7.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The long holds in each shape, especially the wide one at the start and the square one."
+   },
+   "named1": {
+    "card": 4,
+    "is": "a cat squeezed inside a resizing blue app window",
+    "happens": "The window changes from wide and flat to tall and narrow to small and squarish, and the cat rearranges its pose to fit each shape.",
+    "guess": "Responsive layout: the content rearranges itself to suit whatever size and shape the window is.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.5,
+      2.5
+     ],
+     [
+      4.0,
+      5.0
+     ],
+     [
+      7.0,
+      7.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The long holds in each shape could be shortened."
+   }
+  }
+ },
+ "torn-chameleon-browser": {
+  "name": "The torn chameleon",
+  "layer": "browser",
+  "rarity": "error",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/torn-chameleon-browser.webp",
+  "seconds": 7.0,
+  "rule": "quick",
+  "sees": "partly",
+  "clicks": "alone",
+  "wait": 2.3,
+  "longest": 4.0,
+  "quick": true,
+  "fun": 3.2,
+  "took_for": "Screen tearing",
+  "grades": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 4,
+    "is": "a green chameleon",
+    "doing": "lounging on a thin line with its eye looking around, barely moving"
+   },
+   "see1": {
+    "card": 2,
+    "is": "a green chameleon with big googly eyes",
+    "doing": "looking around and creeping along, with a glitchy line and colour fringe as if the screen is tearing"
+   },
+   "loop0": {
+    "card": 4,
+    "is": "a green chameleon with glitchy slices and rainbow dots",
+    "happens": "The chameleon is cut by a horizontal line so its top and bottom halves move out of step, with bursts of rainbow colour and dots as it shifts sideways and comes back.",
+    "guess": "Page rendering, where the browser repaints the screen in pieces and a half-updated frame shows as tearing.",
+    "sure": "no",
+    "beats": [
+     [
+      1,
+      1.5
+     ],
+     [
+      4.5,
+      5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The long still hold on the split body from 1.5 to 3.0 s."
+   },
+   "loop1": {
+    "card": 2,
+    "is": "green chameleon sliced by glitchy lines",
+    "happens": "A horizontal line cuts across the chameleon so its halves shift out of step, coloured dots and rainbow fringes flash as it moves sideways, and then it comes back whole.",
+    "guess": "The browser repainting the page in pieces, with a half-updated frame showing as tearing before the picture catches up.",
+    "sure": "no",
+    "beats": [
+     [
+      1.0,
+      2.0
+     ],
+     [
+      4.5,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The long hold from 1.5 to 3.0 s, where almost nothing changes."
+   },
+   "named0": {
+    "card": 4,
+    "is": "a green chameleon that glitches and splits",
+    "happens": "The chameleon walks to the right while its top and bottom halves slide out of line along a horizontal seam, with rainbow glitches, then it rejoins.",
+    "guess": "Screen tearing: the display shows parts of two different frames at once because drawing is not synchronised with the screen refresh (vsync).",
+    "sure": "yes",
+    "beats": [
+     [
+      1.0,
+      1.5
+     ],
+     [
+      4.5,
+      5.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The long static hold on the torn pose from 1.5 to 3.0 s and the colored dots."
+   },
+   "named1": {
+    "card": 2,
+    "is": "a green chameleon sliced in two by glitches",
+    "happens": "The chameleon is split along a horizontal line so its top and bottom halves sit out of step, with rainbow glitching, then it snaps back together.",
+    "guess": "Screen tearing, where the display shows parts of two different frames because drawing isn't synchronised with the screen refresh (vsync).",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.5,
+      1.5
+     ],
+     [
+      5.0,
+      5.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The long hold on the first tear from 1.5 to 3.0 s, and the second tear repeats the point."
+   }
+  }
+ },
+ "cookie-mouse-browser": {
+  "name": "Cookie mouse",
+  "layer": "browser",
+  "rarity": "common",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/cookie-mouse-browser.webp",
+  "seconds": 7.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 1.6,
+  "longest": 3.7,
+  "quick": false,
+  "fun": 3.0,
+  "took_for": "A browser cookie",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 5,
+    "is": "a brown mouse with a big cookie",
+    "doing": "hugging the cookie and hopping along with it"
+   },
+   "see1": {
+    "card": 6,
+    "is": "a brown mouse holding a cookie",
+    "doing": "turning away with its cookie and nibbling or carrying it off"
+   },
+   "loop0": {
+    "card": 1,
+    "is": "a mouse hugging a big cookie",
+    "happens": "A mouse carries a chocolate chip cookie to the right, hoists it up in front of its face partway, then turns around and carries it back to the left.",
+    "guess": "An HTTP cookie: a small piece of data a site gives your browser, which the browser keeps and carries back with it on later requests.",
+    "sure": "yes",
+    "beats": [
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      5,
+      6.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The lift that hides the mouse's face could go; the mouse with the cookie, plus the turn back, carries the idea."
+   },
+   "loop1": {
+    "card": 4,
+    "is": "brown mouse hugging a chocolate chip cookie",
+    "happens": "A mouse carries a cookie to the right, holds it up high, then turns around and carries it back the other way.",
+    "guess": "An HTTP cookie: a small piece of data a website gives the browser, which keeps it and carries it back on later requests.",
+    "sure": "yes",
+    "beats": [
+     [
+      0,
+      0
+     ],
+     [
+      3.0,
+      3.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The hold-up and the turnaround aren't needed to get \"cookie\", though the turnaround hints at sending it back."
+   },
+   "named0": {
+    "card": 1,
+    "is": "a brown mouse hugging a big chocolate chip cookie",
+    "happens": "The mouse carries the cookie to the right, lifts it high and turns its back around 2.5–3 s, nibbles a piece out of it, then turns and carries it back to the left.",
+    "guess": "A browser cookie: a small piece of data that gets carried along and brought back with you on later visits.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0,
+      1.5
+     ],
+     [
+      5.5,
+      6.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The overhead cookie lift and the nibbling add little to the idea."
+   },
+   "named1": {
+    "card": 4,
+    "is": "a brown mouse holding a chocolate chip cookie",
+    "happens": "The mouse carries a cookie, lifts it up high, takes it down, and then turns around and walks the other way with it.",
+    "guess": "A browser cookie: a small piece of data a site gives the browser, which keeps it and carries it back on later requests.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0,
+      0
+     ],
+     [
+      2.5,
+      3.0
+     ],
+     [
+      5.0,
+      6.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The lifting of the cookie overhead could be dropped, since carrying it away and back makes the point."
+   }
+  }
+ },
+ "ghost-drawer-uarch": {
+  "name": "The ghost and the open drawer",
+  "layer": "uarch",
+  "rarity": "legendary",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/ghost-drawer-uarch.webp",
+  "seconds": 7.0,
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "alone",
+  "wait": 7.0,
+  "longest": 10.5,
+  "quick": false,
+  "fun": 3.0,
+  "took_for": "Spectre speculative execution leak",
+  "grades": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 6,
+    "is": "a small white ghost in front of an orange block that looks like cheese or cake",
+    "doing": "peeking at the block, then spinning round to throw its arms up with a surprised 'boo'"
+   },
+   "see1": {
+    "card": 2,
+    "is": "a little wooden chest of drawers creature",
+    "doing": "sitting with a drawer open while a yellow ball bobs up and down inside"
+   },
+   "loop0": {
+    "card": 2,
+    "is": "a ghost rummaging in a dresser",
+    "happens": "A ghost flies in, pulls open a drawer with something glowing yellow inside, looks startled and vanishes, leaving the drawer open for a while before it shuts.",
+    "guess": "Spectre: speculative execution is thrown away as if it never happened, but what it pulled into the cache stays there and can be detected.",
+    "sure": "yes",
+    "beats": [
+     [
+      2,
+      4.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "Most of the long wait with the open drawer, about 4.5 to 6.0 s, could be shortened."
+   },
+   "loop1": {
+    "card": 4,
+    "is": "a white ghost at a drawer chest",
+    "happens": "A ghost pulls a paper-like strip from a chest of drawers, opening a drawer with a glowing yellow ball inside, then vanishes in surprise, leaving the drawer open for a while before it closes.",
+    "guess": "Spectre-style speculative execution: a ghostly, discarded operation leaves a trace in the cache that remains observable after it is rolled back.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.0,
+      5.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "Much of the long hold on the open drawer from 4.0 to 6.0 s."
+   },
+   "named0": {
+    "card": 2,
+    "is": "a small white ghost at a three-drawer dresser",
+    "happens": "A ghost floats in, pulls open a drawer with something glowing yellow inside, throws up its arms in surprise and vanishes, leaving the drawer open for a while before it shuts.",
+    "guess": "A Spectre-style speculative execution side channel: work that is thrown away still leaves a trace in the cache (the open drawer) that can be observed afterwards.",
+    "sure": "yes",
+    "beats": [
+     [
+      2,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "Much of the long hold on the open drawer from 4.0 to 6.0 s could be shortened."
+   },
+   "named1": {
+    "card": 4,
+    "is": "white ghost and a wooden chest of drawers",
+    "happens": "A ghost floats in, pulls open a drawer revealing a glowing yellow ball, gets startled and vanishes, leaving the drawer open for a while before it shuts.",
+    "guess": "Speculative execution (Spectre-style): instructions that are later squashed vanish, but the data they pulled into the cache stays behind as a trace.",
+    "sure": "yes",
+    "beats": [
+     [
+      2,
+      4.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "Much of the long static open drawer from 4.5 to 6 s."
+   }
+  }
+ },
+ "angler-browser": {
+  "name": "Phishing angler",
+  "layer": "browser",
+  "rarity": "rare",
+  "version": "v2",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/angler-browser.webp",
+  "seconds": 7.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 6.5,
+  "longest": 10.0,
+  "quick": false,
+  "fun": 3.5,
+  "took_for": "Phishing",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 1,
+    "is": "a purple anglerfish with big teeth and a glowing lure",
+    "doing": "bobbing in place, chomping a little, dangling its yellow light"
+   },
+   "see1": {
+    "card": 2,
+    "is": "a purple anglerfish with a glowing lure",
+    "doing": "bobbing near its lure, then opening its toothy mouth wide"
+   },
+   "loop0": {
+    "card": 3,
+    "is": "an anglerfish baiting a mouse pointer",
+    "happens": "An anglerfish waits beside its glowing lure until a mouse cursor drifts up to the light, then opens its jaws and gulps the cursor down.",
+    "guess": "Phishing: a tempting link or fake page lures you into clicking, and the click gets you caught.",
+    "sure": "yes",
+    "beats": [
+     [
+      2,
+      4.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The idle bobbing at the start and after the bite could be trimmed."
+   },
+   "loop1": {
+    "card": 2,
+    "is": "a purple anglerfish with a glowing lure and a small cursor",
+    "happens": "A cursor drifts toward the glowing lure, then the fish opens its huge mouth and swallows the cursor.",
+    "guess": "Phishing: a tempting link or button on a web page baits you into clicking, and the trap takes you.",
+    "sure": "yes",
+    "beats": [
+     [
+      2.0,
+      4.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "Much of the opening wait and the chewing after the bite could be shortened."
+   },
+   "named0": {
+    "card": 3,
+    "is": "a purple anglerfish beside a glowing lure on a rod",
+    "happens": "A mouse pointer drifts toward the glowing lure, and the anglerfish opens its huge mouth and swallows the pointer.",
+    "guess": "Phishing: an attractive fake link or page lures your click and then traps you.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.5,
+      4.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The closed-mouth idling after the gulp, about 5.0 to 6.0 s."
+   },
+   "named1": {
+    "card": 2,
+    "is": "a purple anglerfish with a glowing lure on a rod, beside a small cursor",
+    "happens": "A cursor creeps toward the glowing yellow lure, and the fish opens its jaws and snaps over the cursor, which disappears until a new one shows up at the end.",
+    "guess": "Phishing: a tempting fake link or page lures the user into clicking, and then they are caught.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.5,
+      4.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The long idle hovering before the cursor moves and the settling after the bite could be shortened."
+   }
+  }
+ },
+ "cowboy-internet": {
+  "name": "The network cowboy",
+  "layer": "internet",
+  "rarity": "rare",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/cowboy-internet.webp",
+  "seconds": 9.0,
+  "rule": "mend",
+  "sees": "no",
+  "clicks": "no",
+  "wait": 7.5,
+  "longest": 12.0,
+  "quick": false,
+  "fun": 3.0,
+  "took_for": "SSH tunnel, or SSH remote connection",
+  "grades": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "other",
+   "loop1": "other",
+   "named0": "other",
+   "named1": "other"
+  },
+  "reads": {
+   "see0": {
+    "card": 2,
+    "is": "a little cowboy-hatted guy tangled in blue cables",
+    "doing": "wriggling while the thick blue hose arches over him"
+   },
+   "see1": {
+    "card": 5,
+    "is": "a little cowboy in a big hat with a long blue jointed hose looped over him",
+    "doing": "holding the tube while something small and green, then a key-like bit, pops up near his hat"
+   },
+   "loop0": {
+    "card": 4,
+    "is": "a cowboy lassoing a broken pipe",
+    "happens": "A cowboy twirls a green lasso under an \"> ssh\" prompt, ropes the loose end of a leaking blue pipe and hauls it into one joined pipe, which carries little bits until it breaks apart again.",
+    "guess": "An SSH tunnel: using SSH to make a secure connection to a remote machine and pass other traffic through it.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.5,
+      3.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "Much of the stretch after the pipe is joined, about 4.5 to 7.5 s, adds little."
+   },
+   "loop1": {
+    "card": 1,
+    "is": "a little cowboy with a lasso beside a broken blue water pipe",
+    "happens": "The cowboy types \"> ssh\", twirls a green lasso, ropes the loose end of the pipe, pulls it into place and patches it, and the pipe comes apart again as the loop ends.",
+    "guess": "An SSH tunnel: using SSH to make a secure connection to a remote machine and carry traffic through it.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      3.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "Most of the stretch from 4.0 to 8.0 s, where the pipe is already joined and the cowboy just fusses with drips and little effects."
+   },
+   "named0": {
+    "card": 4,
+    "is": "a little cowboy with a lasso in front of a broken blue pipe",
+    "happens": "With \"ssh\" typed on screen, the cowboy lassoes the loose pipe end and pulls it into a joined pipe, sends things through it, and then the pipe comes apart again.",
+    "guess": "SSH opening a secure tunnel to a remote machine, connecting two ends so traffic can pass through until the session closes.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      3.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The long stretch of small puffs and bits from 4.0 to 7.5 s, which is hard to read."
+   },
+   "named1": {
+    "card": 1,
+    "is": "a little cowboy in an orange hat with a green lasso, in front of a blue pipe",
+    "happens": "A command is typed, the cowboy lassos the loose end of a broken pipe and pulls it into place, light pulses run along the joined pipe, and near the end it comes apart again.",
+    "guess": "SSH: typing a command to open a connection to a remote machine over the network and work on it from afar.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.5,
+      3.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The long stretch from about 4.5 to 7.5 s, where the cowboy fidgets beside the already joined pipe, adds little."
+   }
+  }
+ },
+ "500-mile-mail-internet": {
+  "name": "The 500-mile letter",
+  "layer": "internet",
+  "rarity": "legendary",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/500-mile-mail-internet.webp",
+  "seconds": 9.2,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "named",
+  "wait": 3.9,
+  "longest": 6.7,
+  "quick": true,
+  "fun": 3.0,
+  "took_for": "Retrying failed delivery",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "other",
+   "loop1": "other",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 3,
+    "is": "a walking envelope next to a blue mailbox",
+    "doing": "walking away from the mailbox to the left"
+   },
+   "see1": {
+    "card": 6,
+    "is": "a little envelope guy next to a blue mailbox",
+    "doing": "turning sideways and stepping away from the mailbox"
+   },
+   "loop0": {
+    "card": 1,
+    "is": "a walking envelope beside a blue mailbox",
+    "happens": "The envelope gets a white then green light, dashes along a golden arrow, turns red as it bumps or tumbles by the mailbox, walks back and tries again.",
+    "guess": "Retransmission: a message whose delivery fails is sent again until it gets through, though it could also be a server refusing a request.",
+    "sure": "no",
+    "beats": [
+     [
+      0.5,
+      4.0
+     ],
+     [
+      4.5,
+      8.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The second attempt mostly repeats the first, and the long walk back could be shortened."
+   },
+   "loop1": {
+    "card": 4,
+    "is": "a walking envelope beside a blue mailbox",
+    "happens": "The envelope gets a white then green light and dashes along a gold track toward the mailbox, the light turns red and it is stopped, so it walks back and tries again.",
+    "guess": "Email delivery that fails temporarily and is retried later, as with SMTP greylisting or a retry queue.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.5,
+      4.0
+     ],
+     [
+      4.5,
+      8.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The second attempt mostly repeats the first, and the walk back could be shorter."
+   },
+   "named0": {
+    "card": 1,
+    "is": "a walking envelope beside a blue mailbox",
+    "happens": "Twice, the envelope gets a timer bubble that goes white, green, then red as it dashes toward the mailbox along a yellow strip, then it is thrown off or flops, turns around and walks back to try again.",
+    "guess": "The \"500-mile email\" story: a mail server's connection timeout was set so near zero that it gave up on any server too far away for a reply to return in time at near light speed, so mail only reached about 500 miles.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      2.0
+     ],
+     [
+      4.5,
+      6.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "Most of the walk back (3.0–4.0 s and 7.5–8.5 s), and the second attempt, which mostly repeats the first."
+   },
+   "named1": {
+    "card": 4,
+    "is": "a walking envelope beside a blue mailbox",
+    "happens": "The envelope starts a timer, dashes along a yellow measuring strip toward the mailbox, is stopped when the timer turns red, and walks back to try again.",
+    "guess": "The 500-mile email: a mail server's connection timeout was set so short that signals could not get a reply from beyond about 500 miles, so farther mail failed.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      2
+     ],
+     [
+      4.5,
+      6
+     ]
+    ],
+    "fun": 3,
+    "extra": "The second attempt and most of the walk back."
+   }
+  }
+ },
+ "late-frame-browser": {
+  "name": "The lazy picture",
+  "layer": "browser",
+  "rarity": "common",
+  "version": "quick",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/late-frame-browser.webp",
+  "seconds": 2.8,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "named",
+  "wait": 2.4,
+  "longest": 3.8,
+  "quick": false,
+  "fun": 2.5,
+  "took_for": "An image loading in a web page",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 4,
+    "is": "a picture frame with googly eyes and feet",
+    "doing": "finishing loading: spinner turns into a landscape, with a little hop"
+   },
+   "see1": {
+    "card": 5,
+    "is": "a walking picture frame with googly eyes",
+    "doing": "spinning around, and its picture turns into a loading spinner"
+   },
+   "loop0": {
+    "card": 2,
+    "is": "a gold picture frame with eyes and feet",
+    "happens": "A loading spinner turns inside the frame and then a picture of hills and a sun appears.",
+    "guess": "An image loading in a web page, with a placeholder holding its space until the picture arrives.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      1.5
+     ]
+    ],
+    "fun": 2,
+    "extra": ""
+   },
+   "loop1": {
+    "card": 1,
+    "is": "a walking golden picture frame with googly eyes",
+    "happens": "A loading spinner turns inside the frame, then a picture of green hills and a sun appears in it.",
+    "guess": "An image loading in a web page: the space is held with a spinner until the picture's data arrives and it is shown.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.0,
+      1.5
+     ]
+    ],
+    "fun": 3,
+    "extra": ""
+   },
+   "named0": {
+    "card": 2,
+    "is": "a golden picture frame with eyes and feet",
+    "happens": "The frame shows a spinning loading ring, then a landscape picture of hills and sun appears inside it.",
+    "guess": "Lazy loading: the browser puts off fetching an image until it is about to be seen, so a placeholder spins before the picture arrives.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.0,
+      1.5
+     ]
+    ],
+    "fun": 2,
+    "extra": ""
+   },
+   "named1": {
+    "card": 1,
+    "is": "a little golden picture frame with eyes and feet",
+    "happens": "The frame shows a spinning ring of dots where its picture should be, then a landscape of hills and sun appears.",
+    "guess": "Lazy loading of images: the browser holds off fetching a picture until it is needed, showing a placeholder spinner until it arrives.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      1.5
+     ]
+    ],
+    "fun": 3,
+    "extra": ""
+   }
+  }
+ },
+ "sheep-kernel-sched": {
+  "name": "Thundering herd",
+  "layer": "kernel-sched",
+  "rarity": "uncommon",
+  "version": "fix",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/sheep-kernel-sched.webp",
+  "seconds": 5.0,
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "alone",
+  "wait": 5.5,
+  "longest": 8.0,
+  "quick": false,
+  "fun": 3.0,
+  "took_for": "The thundering herd problem",
+  "grades": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 5,
+    "is": "a few tiny fluffy sheep-like folk around one in green",
+    "doing": "crowding in close around the middle one"
+   },
+   "see1": {
+    "card": 4,
+    "is": "a huddle of five pastel fluffballs, like little sheep or chicks",
+    "doing": "bobbing around a small spot, then ducking or turning together"
+   },
+   "loop0": {
+    "card": 3,
+    "is": "five pastel sheep around a sprout",
+    "happens": "A green sprout appears by the middle sheep, all the others wake and crowd in on it, it gets eaten, and they trudge back to their places.",
+    "guess": "The thundering herd problem: one event wakes every waiting process, only one can use it, and the rest wasted the wake-up.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      4.0
+     ]
+    ],
+    "fun": 3,
+    "extra": ""
+   },
+   "loop1": {
+    "card": 4,
+    "is": "five pastel sheep around a green sprout",
+    "happens": "A sprout pops up in front of the cream sheep, the other four all rush toward it, it gets eaten and leaves only a hole, and everyone walks back to their places.",
+    "guess": "The thundering herd problem: one event wakes every waiting process, though only one can take it and the rest woke for nothing.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.5,
+      3.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "Most of the walk back after 4.0 s."
+   },
+   "named0": {
+    "card": 3,
+    "is": "five pastel sheep around a sprouting plant",
+    "happens": "A green sprout pops up, all the sheep wake and rush in to it, only one spot's worth gets eaten, and the rest wander back to their places.",
+    "guess": "Thundering herd: one event wakes every waiting process or thread at once, they all contend for it, only one gets it, and the others have woken for nothing.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      3.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The settling back after 4.0 s could be shortened."
+   },
+   "named1": {
+    "card": 4,
+    "is": "five pastel sheep around a green sprout",
+    "happens": "A sprout pops up, all the sheep wake and rush at it, it gets eaten, and they drift back to their places.",
+    "guess": "The thundering herd problem: many waiting processes or threads are all woken by one event, but only one can handle it, so the rest wasted a wakeup and go back to sleep.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      2
+     ]
+    ],
+    "fun": 3,
+    "extra": ""
+   }
+  }
+ },
+ "squeezebox-internet": {
+  "name": "Squeezebox walker",
+  "layer": "internet",
+  "rarity": "uncommon",
+  "version": "fix",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/squeezebox-internet.webp",
+  "seconds": 7.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 7.0,
+  "longest": 10.5,
+  "quick": false,
+  "fun": 3.5,
+  "took_for": "TCP congestion control",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 6,
+    "is": "a red accordion-bodied caterpillar with a face",
+    "doing": "squishing and stretching its body like a spring"
+   },
+   "see1": {
+    "card": 5,
+    "is": "an accordion-bodied caterpillar with a bready face",
+    "doing": "squeezing shorter and looking surprised as a yellow ball pops off its head and drops to the floor"
+   },
+   "loop0": {
+    "card": 4,
+    "is": "a red accordion caterpillar with a yellow knob",
+    "happens": "The caterpillar stretches longer and longer until the yellow knob on its head pops off, and it snaps back to being short.",
+    "guess": "TCP congestion control: the sending window grows step by step until a packet is lost, then is cut back sharply and starts growing again.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.0,
+      5.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The pebbles on the floor add little."
+   },
+   "loop1": {
+    "card": 1,
+    "is": "a red accordion-bodied caterpillar with a yellow knob",
+    "happens": "The accordion creature stretches longer and longer as it looks around, then its yellow knob pops off and flies away, it snaps back short and shuts its eyes.",
+    "guess": "A TCP congestion window that grows steadily until a packet is lost, then shrinks sharply and starts growing again.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      2.0,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The pebbles on the floor and most of the early wiggling before the steady stretch."
+   },
+   "named0": {
+    "card": 4,
+    "is": "a red accordion caterpillar with a yellow bobble",
+    "happens": "The accordion creature walks while stretching longer and longer, until its yellow bobble pops off and it snaps back to short.",
+    "guess": "TCP congestion control: the sending window keeps growing until a packet is lost, then is cut sharply and starts growing again, the sawtooth of additive increase, multiplicative decrease.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      2.0,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "Some of the middle stretching from 2.0 to 3.5 s, and the eyes-shut pause at 6.5 s."
+   },
+   "named1": {
+    "card": 1,
+    "is": "an accordion caterpillar with a face and a yellow knob on its head",
+    "happens": "It creeps along, its red bellows stretching longer, until it bumps its head down, the yellow knob flies off, and it snaps back to a short body.",
+    "guess": "TCP congestion control: the sending window grows gradually until a packet is lost, then is cut sharply and starts growing again (additive increase, multiplicative decrease).",
+    "sure": "somewhat",
+    "beats": [
+     [
+      4.0,
+      5.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The pebbles, and some of the early in-and-out wobbling, which muddies the steady growth."
+   }
+  }
+ },
+ "billboard-internet": {
+  "name": "The billboard with eyes",
+  "layer": "internet",
+  "rarity": "common",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/billboard-internet.webp",
+  "seconds": 10.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 3.6,
+  "longest": 5.9,
+  "quick": false,
+  "fun": 3.5,
+  "took_for": "Online ads that watch you",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 1,
+    "is": "a billboard with big googly eyes",
+    "doing": "flips from a '7 prompts a day!' ad to eyes glancing side to side"
+   },
+   "see1": {
+    "card": 3,
+    "is": "a street billboard with big cartoon eyes",
+    "doing": "switching to a dark screen and typing out \"nullion\""
+   },
+   "loop0": {
+    "card": 1,
+    "is": "street billboard with blinking cartoon eyes",
+    "happens": "A billboard cycles between a pair of eyes that blink and look around and ad screens reading \"7 prompts a day!\", \"7 kinds of rare!\" and \"nullion\".",
+    "guess": "An online display ad, served over the network and rotating creatives, that watches you (ad tracking).",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.0,
+      3.0
+     ],
+     [
+      3.5,
+      6.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The \"nullion\" screen and the second ad could go, since eyes followed by one ad already makes the point."
+   },
+   "loop1": {
+    "card": 1,
+    "is": "a street billboard with big cartoon eyes",
+    "happens": "The billboard's eyes blink and glance around, and between these it flips to ads reading \"7 prompts a day!\", \"7 kinds of rare!\" and \"nullion\".",
+    "guess": "Online display advertising: one ad slot that watches you and rotates through different ads.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.0,
+      2.0
+     ],
+     [
+      3.0,
+      5.0
+     ],
+     [
+      6.5,
+      8.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "One of the three ads and some of the eye-only time could go."
+   },
+   "named0": {
+    "card": 1,
+    "is": "a billboard with big cartoon eyes on a street",
+    "happens": "The billboard's eyes blink, look around and tilt the sign, and between these it flips to ads reading '7 prompts a day!', '7 kinds of rare!' and 'nullion'.",
+    "guess": "Online ad tracking: a web ad that watches you and serves you one ad after another, profiling your attention across the network.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0,
+      2.5
+     ],
+     [
+      3.5,
+      5.0
+     ],
+     [
+      6.5,
+      8.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The repeated eye-closing and one or two of the ad slides could go."
+   },
+   "named1": {
+    "card": 1,
+    "is": "a street billboard with big cartoon eyes",
+    "happens": "The billboard's eyes blink and glance around, and between looks it flips to ads reading \"7 prompts a day!\", \"7 kinds of rare!\" and \"nullion\".",
+    "guess": "Online advertising that watches you: trackers follow your behaviour across the web to decide which ads to show you.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0,
+      2
+     ],
+     [
+      3.5,
+      5
+     ],
+     [
+      7.5,
+      8.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The repeat ad cycles; one spell of watching followed by one ad would make the point."
+   }
+  }
+ },
+ "loading-hen-application": {
+  "name": "Settling hen",
+  "layer": "application",
+  "rarity": "common",
+  "version": "rev",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/loading-hen-application.webp",
+  "seconds": 7.0,
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "alone",
+  "wait": 6.0,
+  "longest": 9.5,
+  "quick": false,
+  "fun": 3.0,
+  "took_for": "A loading spinner",
+  "grades": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "other"
+  },
+  "reads": {
+   "see0": {
+    "card": 2,
+    "is": "a white chicken with a ring of beads",
+    "doing": "bobbing and pecking about while the ring hovers behind it"
+   },
+   "see1": {
+    "card": 1,
+    "is": "a white chicken with a flower-like ring behind it",
+    "doing": "standing around while the ring switches from dark to bright yellow, like something just lit up or loaded"
+   },
+   "loop0": {
+    "card": 2,
+    "is": "white chicken with a ring of dots",
+    "happens": "A chicken walks and turns around while a ring of dots above its tail has a lit segment circling it, until the whole ring turns yellow and the chicken settles down.",
+    "guess": "A loading spinner or busy indicator for a task running in an app, which lights up fully when the work is done, perhaps like an egg being incubated in the background.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.0,
+      6.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The turning around in the middle could be shortened without losing the spinner-then-done point."
+   },
+   "loop1": {
+    "card": 1,
+    "is": "white chicken with a bead ring for a tail",
+    "happens": "The chicken hops and turns around while a yellow light travels round the dark ring behind it, until the whole ring turns yellow and the chicken settles down, then the ring fades.",
+    "guess": "A loading spinner: the app is busy working, and then it finishes and is ready.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      4.5,
+      6.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "Most of the turning and hopping in the first four seconds; a shorter wait before the ring fills would still read."
+   },
+   "named0": {
+    "card": 2,
+    "is": "a white hen with a ring of dots over its tail",
+    "happens": "A hen turns around and shuffles while a loading-spinner-like ring of dots circles beside it, then it sits down and the ring lights up fully yellow.",
+    "guess": "A program still loading or starting up, with a busy spinner, until it settles into the ready state.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      3.5,
+      6.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "Several of the turns before it sits could be cut."
+   },
+   "named1": {
+    "card": 1,
+    "is": "a white hen trailing a ring of beads like a loading spinner",
+    "happens": "The hen fidgets and turns about while a light circles the dark ring, then it sits down, the whole ring glows yellow and then starts to fade.",
+    "guess": "Debouncing: the app waits until changes stop arriving and things have settled before it acts.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      3.0,
+      6.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "Some of the earlier turning and pacing; one or two turns would show the restlessness."
+   }
+  }
+ },
+ "heisenbug-runtime": {
+  "name": "The heisenbug",
+  "layer": "runtime",
+  "rarity": "error",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/heisenbug-runtime.webp",
+  "seconds": 7.5,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 3.9,
+  "longest": 7.0,
+  "quick": true,
+  "fun": 4.0,
+  "took_for": "A heisenbug",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 3,
+    "is": "a little red bug under a magnifying glass",
+    "doing": "sitting still as the glass slides over and centres on it"
+   },
+   "see1": {
+    "card": 2,
+    "is": "a ladybug with a big gold magnifying glass",
+    "doing": "being inspected under the lens, flashing from red into rainbow colors"
+   },
+   "loop0": {
+    "card": 3,
+    "is": "rainbow beetle under a magnifying glass",
+    "happens": "A flickering, multicoloured, glitchy beetle scurries about, but while the magnifying glass is over it, it holds still and looks like a plain red ladybug, then goes wild again once the glass leaves.",
+    "guess": "A heisenbug: a bug that behaves differently or vanishes when you observe it with a debugger.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.0,
+      3.0
+     ],
+     [
+      2.0,
+      5.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The last couple of seconds of wandering after the glass moves to the other side."
+   },
+   "loop1": {
+    "card": 2,
+    "is": "flickering rainbow beetle and a magnifying glass",
+    "happens": "A glitchy, color-shifting bug scrambles about, turns into a plain, calm red ladybug while the magnifying glass is over it, and goes wild again once the glass leaves.",
+    "guess": "A heisenbug: a fault such as a memory error that behaves differently or vanishes when you inspect it with a debugger.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.5,
+      2.5
+     ],
+     [
+      4,
+      4.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The lens drifting over to the left side from 6.0 s to 7.0 s."
+   },
+   "named0": {
+    "card": 3,
+    "is": "a rainbow beetle and a magnifying glass",
+    "happens": "A flickering, shape-shifting rainbow bug scurries about, turns into a plain still red ladybug while the magnifying glass is over it, and goes wild again when the glass moves away.",
+    "guess": "A heisenbug: a bug that changes its behaviour or disappears when you observe it with a debugger or instrumentation.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.0,
+      3.0
+     ],
+     [
+      3.5,
+      5.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The last stretch, where the glass moves to the other side, adds little."
+   },
+   "named1": {
+    "card": 2,
+    "is": "rainbow shimmering beetle and a magnifying glass",
+    "happens": "A glitchy, color-shifting bug scurries and splits about, turns into a plain still red ladybug while the magnifying glass is over it, and goes wild again when the glass leaves.",
+    "guess": "A heisenbug: a bug that changes its behavior or vanishes when you try to observe it, for example by attaching a debugger or adding logging.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.5,
+      2.5
+     ],
+     [
+      4,
+      4.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The last stretch from 5.5 to 7.0 s, where the glass wanders around the bug without looking through it, could be trimmed."
+   }
+  }
+ },
+ "hoop-snake-browser": {
+  "name": "Redirect hoop snake",
+  "layer": "browser",
+  "rarity": "epic",
+  "version": "v2",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/hoop-snake-browser.webp",
+  "seconds": 8.0,
+  "rule": "quick",
+  "sees": "partly",
+  "clicks": "named",
+  "wait": 4.5,
+  "longest": 7.0,
+  "quick": true,
+  "fun": 3.0,
+  "took_for": "A redirect loop, or a circular reference",
+  "grades": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "other",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 4,
+    "is": "a green-and-yellow snake in a loop",
+    "doing": "biting its own tail and wiggling around in a ring"
+   },
+   "see1": {
+    "card": 1,
+    "is": "a green and yellow striped snake",
+    "doing": "wiggling along, tongue out, with little gold sparkles popping over its head"
+   },
+   "loop0": {
+    "card": 4,
+    "is": "green-yellow snake biting its tail",
+    "happens": "A snake rolls around as a ring with its tail in its mouth, then lets go, stretches out with sparkles over its head, and curls back into a ring.",
+    "guess": "A redirect loop, where a page keeps sending the browser back to itself until the loop is broken.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.0,
+      2.0
+     ],
+     [
+      4.0,
+      7.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "Most of the long rolling stretch from 1.0 to 4.0 s."
+   },
+   "loop1": {
+    "card": 3,
+    "is": "a green-and-yellow snake biting its tail",
+    "happens": "A snake rolls around as a ring with its tail in its mouth, then lets go, stretches out wiggling with sparkles over its head, and curls back into a ring.",
+    "guess": "A circular reference or event loop, possibly a memory leak cycle that garbage collection has to break.",
+    "sure": "no",
+    "beats": [
+     [
+      0.0,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "Most of the repeated rolling while it stays a ring."
+   },
+   "named0": {
+    "card": 4,
+    "is": "a green and yellow snake biting its tail, rolling as a hoop",
+    "happens": "The snake rolls around as a ring with its tail in its mouth, then lets go, lies flat looking dazed with stars over its head, and curls back into a hoop.",
+    "guess": "A redirect loop, where a page keeps redirecting back to itself until the browser gives up with a 'too many redirects' error.",
+    "sure": "yes",
+    "beats": [
+     [
+      0,
+      7.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "Much of the first four seconds of rolling could be shortened."
+   },
+   "named1": {
+    "card": 3,
+    "is": "green-and-yellow striped snake curled into a hoop",
+    "happens": "A snake biting its own tail rolls around as a ring, then lets go, flops out dizzy with sparkles, and curls back into a hoop.",
+    "guess": "A redirect loop, where pages keep redirecting to each other until the browser gives up with a \"too many redirects\" error.",
+    "sure": "yes",
+    "beats": [
+     [
+      0,
+      3
+     ],
+     [
+      5,
+      7
+     ]
+    ],
+    "fun": 3,
+    "extra": "Some of the repeated rolling in the first five seconds."
+   }
+  }
+ },
+ "satellite-internet": {
+  "name": "The satellite",
+  "layer": "internet",
+  "rarity": "uncommon",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/satellite-internet.webp",
+  "seconds": 6.0,
+  "rule": "mend",
+  "sees": "partly",
+  "clicks": "alone",
+  "wait": 8.0,
+  "longest": 11.0,
+  "quick": false,
+  "fun": 3.0,
+  "took_for": "Ping latency over a satellite link",
+  "grades": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 5,
+    "is": "a little satellite above a globe-wheeled gadget",
+    "doing": "hovering and flapping its solar panels while the gadget spins its top"
+   },
+   "see1": {
+    "card": 6,
+    "is": "a tiny satellite creature above a globe stopwatch",
+    "doing": "opening its solar panels and lifting up while the timer reading turns green, like a ping getting faster"
+   },
+   "loop0": {
+    "card": 1,
+    "is": "a satellite with a face above a little globe",
+    "happens": "The satellite sends dark rings down to the globe, green rings travel back up while it folds its solar panels inward, and a millisecond counter beside the globe ticks and finally turns green.",
+    "guess": "A ping over a satellite link, measuring round-trip latency: the signal goes out, the reply comes back, and the long delay is counted in milliseconds.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The satellite folding and unfolding its panels."
+   },
+   "loop1": {
+    "card": 2,
+    "is": "a little satellite above a tiny globe",
+    "happens": "The satellite sends dark rings down to the globe, green rings come back up as it folds its panels, and a millisecond readout by the globe finally turns green.",
+    "guess": "Ping over a satellite link: a signal makes the round trip and the latency in milliseconds is measured, long because of the distance.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.5,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": ""
+   },
+   "named0": {
+    "card": 1,
+    "is": "a satellite with a smiling orange body and blue solar panels above a tiny globe",
+    "happens": "The satellite sends blue rings down to the globe, green rings travel back up as it folds its panels, and a millisecond counter by the globe runs until it turns green.",
+    "guess": "Network latency: the round-trip time (ping) of a request and reply, which is large over a satellite link because of the distance.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The panel folding, and some of the slow wait while the green rings climb."
+   },
+   "named1": {
+    "card": 2,
+    "is": "a little satellite over a small globe with a millisecond counter",
+    "happens": "The satellite sends dark rings down to the globe, green rings travel back up while it folds its panels, and the millisecond readout ends up green.",
+    "guess": "Ping or round-trip time: a signal going via satellite takes a long time to get there and back, so latency is high.",
+    "sure": "yes",
+    "beats": [
+     [
+      0.5,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The satellite folding its panels during the return trip."
+   }
+  }
+ },
+ "sloth-application": {
+  "name": "Debounce sloth",
+  "layer": "application",
+  "rarity": "uncommon",
+  "version": "simple",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/sloth-application.webp",
+  "seconds": 7.0,
+  "rule": "cut",
+  "sees": "no",
+  "clicks": "named",
+  "wait": 7.0,
+  "longest": 10.5,
+  "quick": false,
+  "fun": 2.8,
+  "took_for": "A slow, unresponsive app",
+  "grades": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "other",
+   "loop1": "other",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 6,
+    "is": "a sloth on a blue-edged window or scroll",
+    "doing": "hanging out lazily, slowly moving its head, next to a red flower"
+   },
+   "see1": {
+    "card": 1,
+    "is": "a little sloth on a blue-edged paper scroll or notepad",
+    "doing": "holding something red and bringing it up to its mouth, like snacking on an apple"
+   },
+   "loop0": {
+    "card": 2,
+    "is": "a sloth sitting in a tilted app window with a red flower",
+    "happens": "The sloth sits in the window, blinks and stirs a little while some grey bits flicker around it, then very slowly picks up the flower and holds it, after which the flower is gone and starts to reappear.",
+    "guess": "A slow, sluggish application that takes ages to do one simple action in its window.",
+    "sure": "no",
+    "beats": [
+     [
+      0.0,
+      6.0
+     ]
+    ],
+    "fun": 3,
+    "extra": "The grey flickering bits around 2.0 to 2.5 s."
+   },
+   "loop1": {
+    "card": 3,
+    "is": "a sloth sitting on a program window with a red flower",
+    "happens": "The sloth sits still through a brief flurry around the window, then slowly picks the flower, which vanishes and starts to grow back.",
+    "guess": "A slow, unresponsive app that reacts to input only long after it happens.",
+    "sure": "no",
+    "beats": [
+     [
+      2.0,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The flurry around the window at about 2 to 2.5 s is hard to read and seems unnecessary."
+   },
+   "named0": {
+    "card": 2,
+    "is": "a sleepy sloth perched on a tilted program window with a red flower",
+    "happens": "The sloth sits still, something jiggles at the window's edges around 2 to 2.5 s, and after a further quiet wait it picks the red flower, which then regrows.",
+    "guess": "Debouncing: a program waits until a burst of events, such as window resizing or typing, has stopped for a set time and only then acts once.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      2.0,
+      5.5
+     ]
+    ],
+    "fun": 2,
+    "extra": "The first 1.5 s of sitting still and the flower regrowing at the end."
+   },
+   "named1": {
+    "card": 3,
+    "is": "a sloth perched on an app window beside a red flower",
+    "happens": "The sloth sits still, stirs when something flickers around the window, settles again, and only after a long quiet stretch reaches for the red flower and takes it, after which a new one starts to sprout.",
+    "guess": "Debouncing: the app waits until a burst of events, such as resizing or typing, has been quiet for a set time before acting once.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      2.0,
+      5.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "The opening two seconds of stillness before the disturbance."
+   }
+  }
+ },
+ "leshy-runtime": {
+  "name": "The leshy",
+  "layer": "runtime",
+  "rarity": "mythic",
+  "version": "grand",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/leshy-runtime.webp",
+  "seconds": 10.0,
+  "rule": "quick",
+  "sees": "partly",
+  "clicks": "named",
+  "wait": 10.0,
+  "longest": 14.9,
+  "quick": true,
+  "fun": 4.0,
+  "took_for": "Polymorphism, or dynamic typing",
+  "grades": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "near",
+   "named0": "near",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 1,
+    "is": "a cream bear-like critter with green markings",
+    "doing": "standing still, then sprouting a ring of leafy green bits around itself, maybe sweeping up garbage"
+   },
+   "see1": {
+    "card": 1,
+    "is": "a little tree spirit with leafy antlers and a green beard",
+    "doing": "shedding its dark, murky coat to turn pale, arms spread, as leaf bits float off"
+   },
+   "loop0": {
+    "card": 3,
+    "is": "a leafy shapeshifting forest spirit",
+    "happens": "A green-bearded creature changes in bursts of leaves from an antlered figure to a bear, an owl, a small blob and a big tree-antlered giant, showing a different small coloured label in several forms before shrinking to a tiny one.",
+    "guess": "Polymorphism or dynamic typing: one value takes on different types, and each type responds in its own way.",
+    "sure": "no",
+    "beats": [
+     [
+      0.5,
+      5.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The dark giant stage and the final shrinking."
+   },
+   "loop1": {
+    "card": 3,
+    "is": "a leafy antlered spirit that changes into animals",
+    "happens": "A green and cream creature under a fixed label bursts into leaves, becomes a bear, then an owl, then dissolves into a swirl and regrows as a big tree-antlered form before shrinking to a tiny one.",
+    "guess": "Dynamic typing: one name stays the same while the value it holds changes into different types of object.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.5,
+      5.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "The dissolve and giant tree form after 6.0 s."
+   },
+   "named0": {
+    "card": 3,
+    "is": "a leafy forest spirit that changes shape under a small fixed sign",
+    "happens": "The spirit turns in a swirl of leaves from antlered figure to bear to owl to leaf pile to big tree-like form and then shrinks, with a differently coloured little label popping up beside several forms while the sign overhead stays put.",
+    "guess": "Dynamic typing: one variable keeps the same name while the value it holds changes type at run time.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.5,
+      3.0
+     ],
+     [
+      3.0,
+      5.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The later tree, big and tiny forms repeat the point of the earlier changes."
+   },
+   "named1": {
+    "card": 3,
+    "is": "a leafy forest spirit that keeps changing shape",
+    "happens": "It turns from a leaf-bearded figure into a bear, then an owl, then a swirl of leaves, a huge tree and a tiny sprout, giving a different coloured call in several forms, under an unchanging sign.",
+    "guess": "Polymorphism or dynamic typing: one name refers to objects of different types, and each responds in its own way.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      0.5,
+      3.0
+     ],
+     [
+      3.0,
+      5.0
+     ]
+    ],
+    "fun": 4,
+    "extra": "The giant tree and tiny sprout stages, since the bear and owl changes already show it."
+   }
+  }
+ },
+ "fetch-dog-browser": {
+  "name": "Fetch retriever",
+  "layer": "browser",
+  "rarity": "common",
+  "version": "v1",
+  "src": "/private/tmp/claude-501/s/567278182058/scratchpad/app/webp/fetch-dog-browser.webp",
+  "seconds": 7.0,
+  "rule": "clear",
+  "sees": "yes",
+  "clicks": "alone",
+  "wait": 8.5,
+  "longest": 12.0,
+  "quick": false,
+  "fun": 3.2,
+  "took_for": "The browser fetching something from a server",
+  "grades": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "reads": {
+   "see0": {
+    "card": 2,
+    "is": "an orange puppy with a curled-up tail",
+    "doing": "facing right, then turning around and trotting left past a small blue thing"
+   },
+   "see1": {
+    "card": 5,
+    "is": "a golden puppy",
+    "doing": "sitting, with a little document or web page popping up in front of it, then standing up"
+   },
+   "loop0": {
+    "card": 4,
+    "is": "a puppy and a tiny web page on a stand",
+    "happens": "The page vanishes from its stand as the puppy reaches it, the puppy trots off and comes back, sits, and produces the page, which flies back onto the stand.",
+    "guess": "Fetch: the browser goes off to request something from elsewhere and brings it back to put on the page.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1.5,
+      6.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "Some of the walking away between 2.5 and 4.0 s could be shortened."
+   },
+   "loop1": {
+    "card": 3,
+    "is": "a puppy and a little page on a stand",
+    "happens": "The puppy walks up to a small page on a stand, the page vanishes, the puppy wanders off and sits, and then the page pops out and returns to the stand.",
+    "guess": "The browser's Fetch request, where something goes to get a resource and brings back the response.",
+    "sure": "no",
+    "beats": [
+     [
+      1.0,
+      6.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "Most of the wandering with its back turned, about 2.5 to 4.5 s."
+   },
+   "named0": {
+    "card": 4,
+    "is": "a golden puppy beside a little web page on a stand",
+    "happens": "The puppy goes to the page on the stand, takes it, trots off, comes back and sits, then produces the page, which returns to the stand.",
+    "guess": "The Fetch API: a page's script sends a request for a resource and gets the response back later, asynchronously.",
+    "sure": "yes",
+    "beats": [
+     [
+      1.0,
+      5.5
+     ]
+    ],
+    "fun": 4,
+    "extra": "Some of the long walk with its back turned."
+   },
+   "named1": {
+    "card": 3,
+    "is": "a puppy and a page on a stand",
+    "happens": "The puppy walks to a page on a stand, the page vanishes as the puppy turns and trots away, then the puppy sits and the page pops out and goes back to the stand.",
+    "guess": "The browser's Fetch API, where a script requests a resource from a server and gets the response back later, asynchronously.",
+    "sure": "somewhat",
+    "beats": [
+     [
+      1,
+      2.5
+     ],
+     [
+      5,
+      6.5
+     ]
+    ],
+    "fun": 3,
+    "extra": "Much of the walk away with the puppy's back turned."
+   }
+  }
+ }
+}

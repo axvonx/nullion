@@ -594,6 +594,7 @@ function layerSection(host, layer, ids) {
   // the props (round 18): the day's mix first, then each prop alone at its seat, cropped close; each has its own marks
   // and note (owner, 2026-12-22: "bring in prop work so we can settle and tweak things there")
   function renderProps() {
+    if (window.SP_PLAY) return; // the layers page has its own list (play.js)
     const defs = thingsOf(layer), box = sec.querySelector('.tvars'), desc = sec.querySelector('.tdesc');
     if (!defs.length) throw new Error(`${layer}: no props (props3t/${layer}.js)`);
     window.SP_PROP_DAY[layer] ??= 1;
@@ -741,7 +742,7 @@ function layerSection(host, layer, ids) {
     return { canvas: c, fx: null };
   }
   return {
-    R, st, show, renderGrade, paintHi, repaint: () => paint(st.t ?? 0),
+    R, st, show, renderGrade, paintHi, repaint: () => paint(st.t ?? 0), paintAt: (t) => paint(t),
     refreshProps: () => { if (PROPS) { renderProps(); visRender(); } }, // the thumbnails again (visibility changed)
     /** for the checker: the last grade's regions and notes, and the material map the scoped effects used */
     gradeDebug: () => ({ grade: lastGrade, mat: lastMat && { ramp: lastMat.ramp.slice(), names: lastMat.names } }),

@@ -21,8 +21,10 @@ const SIZE = 1.25;                // the bird's model (0.7 m long) enlarged so t
 const FLAG_R = [11, 5, 12];       // the top of a flag pole on the right (flags() poles are y 0..5); the left ones stand behind the title
 const G0 = [-2.7, GY, 5.6], G1 = [2.9, GY, 5.0], G2 = [-0.3, GY, 7.8], G3 = [2.3, GY, 9.0], G4 = [-5.2, GY, 7.3];
 // legs: ['perch', at, seconds, face] (face: the yaw it sits at) or ['fly', to, seconds, via]
+// on the layers page other critters stand on the square, so there the bird goes from its flag pole round the sky and back
 const LOOPS = [
-  { phase: 6.3, legs: [['perch', FLAG_R, 2.8, -82], ['fly', G1, 3.8, [7.6, 6.2, 7.5]], ['perch', G1, 5.6, -70], ['fly', FLAG_R, 3.8, [8.2, 7.4, 8.5]]] },
+  window.SP_PLAY ? { phase: 1, legs: [['perch', FLAG_R, 4.6, -82], ['fly', [3.7, 4.3, 7.6], 3.8, [8.1, 7.2, 9.3]], ['fly', [-2.1, 4.5, 6], 3.8, [-0.2, 4.7, 7.6]], ['fly', FLAG_R, 3.8, [9, 6.1, 6.7]]] }
+    : { phase: 6.3, legs: [['perch', FLAG_R, 2.8, -82], ['fly', G1, 3.8, [7.6, 6.2, 7.5]], ['perch', G1, 5.6, -70], ['fly', FLAG_R, 3.8, [8.2, 7.4, 8.5]]] },
   { phase: 0, legs: [['perch', G4, 4.2, 65], ['fly', G0, 3.6, [-4.6, 3.6, 6.0]], ['perch', G0, 4.4, -65], ['fly', G4, 3.8, [-3.2, 3.2, 7.6]]] },
   { phase: 2.4, legs: [['perch', G2, 3.4, 65], ['fly', G3, 4.2, [0.4, 3.6, 9.6]], ['perch', G3, 3.8, -65], ['fly', G2, 4.6, [2.6, 2.9, 7.4]]] },
 ];
@@ -34,6 +36,9 @@ const BIRDS = LOOPS.map((Lp) => {
     at = p; t0 += dur; return leg;
   });
   if (Math.abs(t0 - TP) > 1e-6) throw new Error(`application critters: a bird's loop is ${t0} s, want ${TP}`);
+  // where one flight runs into the next, it faces halfway between the way it came and the way it goes
+  const head = (a, b) => yawOf(b[0] - a[0], b[2] - a[2]);
+  legs.forEach((g, i) => { const n = legs[(i + 1) % legs.length]; if (g.kind === 'fly' && n.kind === 'fly') g.out = n.in = lerpAng(head(g.via, g.to), head(n.from, n.via), 0.5); });
   return { legs, phase: Lp.phase };
 });
 const bez = (a, c, b, u) => [0, 1, 2].map((i) => (1 - u) * (1 - u) * a[i] + 2 * (1 - u) * u * c[i] + u * u * b[i]);
@@ -47,7 +52,8 @@ function bird(k, t) {
   const at = bez(g.from, g.via, g.to, e), ahead = bez(g.from, g.via, g.to, Math.min(1, e + 0.02)), behind = bez(g.from, g.via, g.to, Math.max(0, e - 0.02));
   const vx = ahead[0] - behind[0], vy = ahead[1] - behind[1], vz = ahead[2] - behind[2];
   let yaw = yawOf(vx, vz);
-  yaw = lerpAng(lerpAng(prev.face, yaw, sstep(0, 0.16, s)), next.face, sstep(0.8, 1, s));
+  yaw = lerpAng(lerpAng(g.in ?? prev.face, yaw, sstep(0, 0.16, s)), g.out ?? next.face, sstep(0.8, 1, s));
+  if (!Number.isFinite(yaw)) throw new Error(`application critters: bird ${k} has no heading at t ${t}`);
   const pitch = -Math.atan2(vy, Math.hypot(vx, vz)) * DEG * 0.55 * sstep(0, 0.12, s) * (1 - sstep(0.82, 1, s));
   return { at, yaw, mode: 'fly', s, w, pitch, dur: g.dur };
 }
@@ -205,6 +211,7 @@ P3.def('crit-butterfly', { layer: L, name: 'Butterfly', game: 'butterfly', mount
 
 // ---- the routes --------------------------------------------------------------------------------------------------------
 P3.seat(VID, [
+  ...(P3.PROP_SEATS?.[VID] ?? []), // the props' (props3t/application.js)
   ...[0, 1, 2].map((k) => ({ id: 'bird' + k, mount: 'roam', only: ['crit-songbird'], label: ['the right flag pole and the pavement', 'the pavement on the left, spot to spot', 'the middle of the square, spot to spot'][k], path: (t) => { const s = bird(k, t); return { at: s.at, yaw: s.yaw }; } })),
   { id: 'butterfly', mount: 'roam', only: ['crit-butterfly'], label: 'fluttering over the middle of the square', path: (t) => moth(t) },
 ]);

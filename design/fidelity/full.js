@@ -78,7 +78,7 @@ const real = () => { if (!document.fullscreenElement) el.requestFullscreen().cat
 function open(l) {
   if (document.fullscreenEnabled) { show(l); real(); return; }
   // Lavish's own address for the page (index.html?artifact_load_token=...) dies at its next reload; the file beside it does not
-  const at = location.href.replace(/#.*$/, '').replace(/\/index\.html\?.*artifact_load_token=.*$/, '/critters.html');
+  const at = location.href.replace(/#.*$/, '').replace(/\/index\.html\?.*artifact_load_token=.*$/, '/' + (window.SP_PAGE ?? 'critters.html'));
   popup = window.open(at + '#full=' + l + '&s=' + encodeURIComponent(JSON.stringify(get())), 'nullion-full');
   if (!popup) { show(l); msg.textContent = 'The browser blocked the new tab, so this fills the page’s frame only.'; }
 }

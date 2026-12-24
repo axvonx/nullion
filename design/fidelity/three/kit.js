@@ -354,7 +354,7 @@ float h21(vec2 p) { return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453
 vec3 toSRGB(vec3 c) { c = max(c, 0.0); return mix(c * 12.92, 1.055 * pow(c, vec3(1.0 / 2.4)) - 0.055, step(0.0031308, c)); }
 void main() {
   vec2 p = floor(gl_FragCoord.xy);
-  vec3 c = toSRGB(texture2D(tColor, vUv).rgb);
+  vec3 c = toSRGB(texture2D(tColor, vUv).rgb * (rawBand(p) > 191.5 ? 0.66 : 1.0)); // a critter in its own colours: the sun would wash its whites out
   float b = band(p), prop = isProp(p);
   if (b > 0.5) {
     // silhouettes: this pixel is the near side of a depth jump (inverse depth is planar in screen space, so planes give 0)
@@ -386,6 +386,7 @@ void main() {
     vec3 dd = q - e.rgb; float dist = dd.r * dd.r * 3.0 + dd.g * dd.g * 4.0 + dd.b * dd.b * 2.0;
     if (dist < best) { best = dist; outc = e.rgb; }
   }
+  if (rawBand(p) > 191.5) outc = floor(clamp(c, 0.0, 1.0) * 24.0 + 0.5) / 24.0; // a critter in its own colours (userData.own): the drawing's, lit by the scene, not matched to the palette
   gl_FragColor = vec4(outc, 1.0);
 }`;
 function stage(scale = 1) {
@@ -496,16 +497,18 @@ export function frame(scene, camera, img, o) {
   HI = null;
   const t0 = performance.now();
   const meshes = [];
-  scene.traverse((m) => { if (m.isMesh) meshes.push(m); });
+  scene.traverseVisible((m) => { if (m.isMesh) meshes.push(m); });
   for (const m of meshes) {
     m.userData.mat ??= m.material;
     m.material = Array.isArray(m.userData.mat) ? m.userData.mat.map((x) => variant(x, fl)) : variant(m.userData.mat, fl);
   }
   r.shadowMap.needsUpdate = true;
   r.setRenderTarget(S.rtColor); r.setClearColor(0x000000, 1); r.render(scene, camera);
-  const bandOf = (x) => { const b = x.userData.band; if (b === undefined) throw new Error('three kit: a material without a band'); return b + (x.userData.prop ? (x.userData.critter ? 128 : 64) : 0); };
+  const bandOf = (x) => { const b = x.userData.band; if (b === undefined) throw new Error('three kit: a material without a band'); return b + (x.userData.prop ? (x.userData.own ? 192 : x.userData.critter ? 128 : 64) : 0); };
+  // a picture on a plane (userData.cut): only where it has something counts as the critter
+  const idFor = (x, m) => { if (!x.userData.cut) return S.idMat(bandOf(x) + fxb(m), x.side); const c = (x.userData.cutId ??= new THREE.ShaderMaterial({ uniforms: { band: { value: 0 }, map: { value: x.map } }, vertexShader: 'varying vec2 vU; void main() { vU = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }', fragmentShader: 'uniform float band; uniform sampler2D map; varying vec2 vU; void main() { if (texture2D(map, vU).a < 0.5) discard; gl_FragColor = vec4(0.5, 0.5, 1.0, band / 255.0); }' })); c.uniforms.band.value = bandOf(x) + fxb(m); return c; };
   const fxb = (m) => (m.userData.fx ? 32 : 0); // an in-world indicator's mesh, or the prop it marks (props3t-fx.js)
-  for (const m of meshes) m.material = Array.isArray(m.material) ? m.material.map((x) => S.idMat(bandOf(x) + fxb(m), x.side)) : S.idMat(bandOf(m.material) + fxb(m), m.material.side);
+  for (const m of meshes) m.material = Array.isArray(m.material) ? m.material.map((x) => idFor(x, m)) : idFor(m.material, m);
   const fog = scene.fog; scene.fog = null;
   r.setRenderTarget(S.rtId); r.setClearColor(0x808080, 0); r.render(scene, camera);
   scene.fog = fog;

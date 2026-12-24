@@ -28,7 +28,7 @@ def cards():
         out=[dict(c,name=q.get('name') or c['name'],version='quick',src=f"ideas/{q['dir']}/{q['quick']}.webp",means=q.get('means') or c['means'],truth=q['differs']) for c in out if (q:=Q.get(c['sketch']))]
     assert not only or {c['sketch'] for c in out}==set(only),set(only)-{c['sketch'] for c in out}; return out
 def pic(c,kind):
-    im=Image.open(F/c['src']); n=im.n_frames; im.seek(1); ms=im.info.get('duration') or 1000/60; sec=n*ms/1000; fr=lambda t:int(t/sec*n)%n; see=kind[:3]=='see'; at=.3 if kind=='see0' else .75
+    im=Image.open(F/c['src']); n=im.n_frames; im.seek(1); im.load(); ms=im.info.get('duration') or 1000/60; sec=n*ms/1000; fr=lambda t:int(t/sec*n)%n; see=kind[:3]=='see'; at=.3 if kind=='see0' else .75
     T=[sec*at+i*.5 for i in range(3)] if see else [i*.5 for i in range(int(sec*2+.01))]; col=3 if see else 4; h=180 if see else 196; W=Image.new('RGB',(col*225,-(-len(T)//col)*h),(12,14,20)); d=ImageDraw.Draw(W)
     for i,t in enumerate(T):
         im.seek(fr(t)); f=im.convert('RGBA'); b=Image.new('RGBA',f.size,(43,48,66,255)); b.alpha_composite(f); x,y=i%col*225,i//col*h

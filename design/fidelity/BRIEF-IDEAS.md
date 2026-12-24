@@ -1,5 +1,8 @@
 # Brief: new critters for every layer, proposals only
 
+**Superseded in direction on 2026-12-22, evening:** the owner found this set too literally animals. `BRIEF-ABSTRACT.md` has the direction for
+what to propose now; the rules on motion, connections and readability below (Round 3) still hold.
+
 nullion is a daily computing trivia game whose cursor descends the software stack through 34 pixel-art places. Critters live in them.
 
 **The owner's direction (verbatim, 2026-12-22):**

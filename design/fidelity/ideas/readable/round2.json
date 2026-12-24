@@ -32458,5 +32458,307 @@
     }
    }
   }
+ },
+ "puffer-vmm": {
+  "v2": {
+   "name": "Bellows puffer",
+   "layer": "vmm",
+   "rarity": "rare",
+   "version": "v2",
+   "src": "ideas/versions/puffer-vmm/v2.webp",
+   "seconds": 9.0,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 8.5,
+   "longest": 13.0,
+   "quick": false,
+   "fun": 3.5,
+   "took_for": "Memory ballooning to reclaim guest memory",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a yellow fish puppet on marionette strings",
+     "doing": "bobbing and tilting as its wooden control bar moves it, with a bubble drifting by"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a chubby yellow pufferfish puppet on strings",
+     "doing": "dangling and bobbing from a wooden marionette crossbar, tail and beak wiggling a bit"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a yellow pufferfish marionette on strings",
+     "happens": "A small fish hanging from a wooden puppet cross gulps bubbles, swells into a big round puffer, then shrinks back to its thin shape.",
+     "guess": "Memory ballooning: a balloon driver (such as virtio-balloon), controlled by the hypervisor, inflates inside a guest to take memory back and deflates to return it.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       6.0
+      ],
+      [
+       7.5,
+       8.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Some of the long hold at full size (about 6.0 to 7.5 s) and the slow start before the first bubble could be cut."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a yellow fish marionette that puffs up",
+     "happens": "A fish hanging by strings from a wooden puppet cross blows a few bubbles, swells into a big round pufferfish, then shrinks back to its thin shape.",
+     "guess": "Memory ballooning: a virtual balloon device, controlled by the hypervisor from outside, inflates inside the guest to reclaim its memory and later deflates to give it back.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       6.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The bubbles add charm but aren't needed for the point."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a yellow pufferfish marionette hanging from strings",
+     "happens": "The limp, skinny fish puppet lets out bubbles and swells in stages into a big round puffer, then deflates back to thin.",
+     "guess": "Memory ballooning: a virtio balloon device in the guest inflates to claim guest memory back for the host and later deflates to return it.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       2.0,
+       6.0
+      ],
+      [
+       7.5,
+       8.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The bubbles, and some of the long hold at full size from 6.0 to 7.5 s."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a yellow pufferfish marionette hanging from a wooden control bar",
+     "happens": "The skinny fish on strings swells in stages into a big round puffer while letting out a few bubbles, then quickly deflates back to skinny.",
+     "guess": "Memory ballooning (virtio-balloon): the hypervisor, pulling the strings from outside, inflates a balloon driver inside the guest to reclaim its memory and later deflates it to give the memory back.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       6.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The bubbles, and much of the hold at full size from 6.0 to 7.5 s."
+    }
+   }
+  }
+ },
+ "trapdoor-spider-ring-1": {
+  "v2": {
+   "name": "Trap spider",
+   "layer": "ring-1",
+   "rarity": "common",
+   "version": "v2",
+   "src": "ideas/versions/trapdoor-spider-ring-1/v2.webp",
+   "seconds": 6.6,
+   "rule": "mend",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 7.8,
+   "longest": 11.1,
+   "quick": false,
+   "fun": 3.2,
+   "took_for": "Trap-and-emulate by the hypervisor",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "an orange bug or crab-like critter in a hatch",
+     "doing": "popping the round lid open and climbing out toward a floating red cube"
+    },
+    "see1": {
+     "card": 3,
+     "is": "an orange spider-crab bug on a hatch",
+     "doing": "sinking down into the open manhole and vanishing, while a little green cube flips up and away"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "an orange spider coming out of a hatch",
+     "happens": "A red cube with an exclamation mark appears, a lid flips open, a spider climbs out, handles the cube until it turns green, and goes back down.",
+     "guess": "A trap to the hypervisor (VM exit): a guest does something it can't handle itself, the hypervisor underneath steps in, deals with it and lets things carry on.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       5.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The closed lid at the start and the empty open hatch at the end could be shortened."
+    },
+    "loop1": {
+     "card": 3,
+     "is": "an orange spider popping out of a hatch",
+     "happens": "A red cube with an exclamation mark appears, a spider climbs out from under a lid, handles the cube until it turns green, and goes back down the hole.",
+     "guess": "A VM exit (trap-and-emulate): a guest operation it isn't allowed to do traps to the hypervisor underneath, which handles it and then lets the guest carry on.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       5.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The closed hatch at the start, 0 to 1.0 s, could be trimmed."
+    },
+    "named0": {
+     "card": 2,
+     "is": "an orange spider in a trapdoor hatch",
+     "happens": "A red cube floats near, the hatch opens, the spider climbs out, grabs the cube, turns it green, lets it go and sinks back into the hole.",
+     "guess": "Trap-and-emulate: a privileged guest instruction traps into the hypervisor (a VM exit), which handles it and hands back the result before resuming the guest.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The closed-hatch pause at the start and the empty open hole at 6.0 s."
+    },
+    "named1": {
+     "card": 3,
+     "is": "an orange spider under a hinged hatch in a grey box",
+     "happens": "A red cube with an exclamation mark drifts in, the hatch flips open, the spider climbs out and grabs the cube, turns it green, sends it back up and sinks into the hole.",
+     "guess": "Trap-and-emulate: a guest's privileged instruction traps into the hypervisor, which handles it on the guest's behalf and then hands control back.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.5,
+       5.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The closed-lid wait at the start and the slow lid lifting from 1.0 to 2.0 s."
+    }
+   }
+  }
+ },
+ "hedgehog-kernel-block": {
+  "v2": {
+   "name": "Request-merging hedgehog",
+   "layer": "kernel-block",
+   "rarity": "common",
+   "version": "v2",
+   "src": "ideas/versions/hedgehog-kernel-block/v2.webp",
+   "seconds": 8.8,
+   "rule": "mend",
+   "sees": "no",
+   "clicks": "alone",
+   "wait": 6.9,
+   "longest": 11.3,
+   "quick": false,
+   "fun": 4.0,
+   "took_for": "Merging adjacent I/O requests",
+   "grades": {
+    "see0": "partly",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 3,
+     "is": "a purple spiky hedgehog by a drive arm",
+     "doing": "curled up among teal blocks, then uncurling enough to show its face"
+    },
+    "see1": {
+     "card": 2,
+     "is": "a purple spiky hedgehog-like critter at a grey machine",
+     "doing": "standing by the post while a teal brick slides into its slot and disappears, under a long overhead arm"
+    },
+    "loop0": {
+     "card": 3,
+     "is": "a purple hedgehog rolling up blocks",
+     "happens": "A hedgehog curls into a ball, rolls over three neighbouring teal blocks, comes out carrying them as one long gold-bound block, and feeds it into a slot, leaving a lone distant block behind.",
+     "guess": "I/O request merging in the block layer: the scheduler combines adjacent small requests into one larger request before sending it to the device, while a non-adjacent one stays separate.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The curled-up pause before rolling (1.0 to 1.5 s) and some of the walk back to the slot could be trimmed."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "a purple hedgehog rolling up teal blocks",
+     "happens": "A hedgehog curls into a ball, rolls through three neighbouring teal blocks that join into one long gold-banded block, carries it on its back to a slot in a post, and leaves the lone far block behind.",
+     "guess": "I/O request merging in the block layer: requests for adjacent sectors are combined into one larger request before being sent to the device, while a non-adjacent one stays separate.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long walk back to the post from 5.5 to 7.0 s could be shortened."
+    },
+    "named0": {
+     "card": 3,
+     "is": "a purple hedgehog rolling up blocks by a gate",
+     "happens": "The hedgehog curls into a ball and rolls into three adjacent teal blocks, which fuse into one long block that it carries on its back into the slot in the post, leaving a lone distant block behind.",
+     "guess": "I/O scheduler request merging: adjacent block requests are coalesced into one larger request before being dispatched to the device, while a non-contiguous one stays separate.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The initial curled-up wait from 1.0 to 1.5 s and much of the slow carry from 5.5 to 7.0 s."
+    },
+    "named1": {
+     "card": 2,
+     "is": "a purple hedgehog rolling up teal disks beside a drive-like post with a slot",
+     "happens": "The hedgehog curls up, rolls into three neighbouring disks, which join into one long gold-strapped block on its back, and delivers it into the post's slot while a lone distant disk stays behind.",
+     "guess": "I/O request merging in the block layer: requests for adjacent sectors are combined into one larger request before being sent to the disk, while a non-adjacent one stays separate.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The opening pause with the hedgehog curled up and still, and some of the slow carry from 5.0 to 7.0 s."
+    }
+   }
+  }
  }
 }

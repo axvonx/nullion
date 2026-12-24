@@ -1792,5 +1792,23 @@
   "verdict": "keep",
   "reason": "The same speak() stays overhead while he turns from forest man to bear to owl, and each shape answers in its own voice: ha ha, roar, hoo hoo. That is the textbook example of polymorphism, picking the answer by type really does happen in the runtime, and the green beard and yellow eyes keep him recognisably one trickster.",
   "version": "v1"
+ },
+ "puffer-vmm": {
+  "verdict": "keep",
+  "version": "v2",
+  "means": "Memory ballooning: the host takes memory back from a guest by making something inside it swell up.",
+  "reason": "Brought back by the owner on 2026-12-24, as the critter that comes to the prop of the same idea."
+ },
+ "hedgehog-kernel-block": {
+  "verdict": "keep",
+  "version": "v2",
+  "means": "Request merging: neighbouring disk requests are gathered into one big one before they are sent.",
+  "reason": "Brought back by the owner on 2026-12-24, as the critter that comes to the prop of the same idea."
+ },
+ "trapdoor-spider-ring-1": {
+  "verdict": "keep",
+  "version": "v2",
+  "means": "Trap and emulate: a guest touches something forbidden, falls into a trap, and the hypervisor deals with it.",
+  "reason": "Brought back by the owner on 2026-12-24, as the critter that comes to the prop of the same idea."
  }
 }
