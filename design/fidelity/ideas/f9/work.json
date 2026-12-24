@@ -1,0 +1,212 @@
+[
+ {
+  "sketch": "peek-chest-smram",
+  "draw": "peek-chest-smram--quick",
+  "name": "Strongbox",
+  "layer": "smram",
+  "rarity": "common",
+  "means": "A closed region of memory: from outside, SMRAM is a sealed box, though something inside is awake and can see out. The strongbox lifts its lid, looks both ways and snaps shut.",
+  "picture": "ideas/c6/peek-chest-smram.webp",
+  "code": "ideas/c6/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "named",
+  "loop": 7.0,
+  "longest": 4.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "near",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a treasure chest on little feet; hopping up and waddling along",
+   "see1": "a treasure chest creature with eyes hiding inside; peeking out, snapping shut, then hopping along"
+  },
+  "took_for": {
+   "loop0": "System Management Mode code hidden in SMRAM, a locked area of memory the operating system can't see into, which runs out of sight.",
+   "loop1": "SMRAM is a locked-away region of memory that the operating system can't see into, where System Management Mode code hides and runs.",
+   "named0": "SMRAM is locked, hidden memory where System Management Mode code lives out of the operating system's sight, so this is a sealed box with something watching from inside.",
+   "named1": "SMRAM is a locked-away region of memory that the operating system cannot see into, where the System Management Mode code lives hidden."
+  },
+  "extra": [
+   "The second peek repeats the first.",
+   "The walking between the two openings.",
+   "The walk between the two openings.",
+   "The walk between the two openings, and the second opening itself, which repeats the first."
+  ]
+ },
+ {
+  "sketch": "dust-sheet-smram",
+  "draw": "dust-sheet-smram--quick",
+  "name": "Sheet over a box",
+  "layer": "smram",
+  "rarity": "common",
+  "means": "Hidden SMRAM: once this memory is closed, the operating system cannot read what is in it, although code is living there. The ghost flattens into nothing of interest whenever the magnifying glass comes by.",
+  "picture": "ideas/d11/dust-sheet-smram--sign.webp",
+  "code": "ideas/d11/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "named",
+  "loop": 6.6,
+  "longest": 8.1,
+  "fun": 3.5,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a sheet ghost with a magnifying glass over it; sinking and flattening into a puddle of cloth, hiding from the glass",
+   "see1": "a little ghost under a beige sheet, with big eyes and brown feet; waddling in place, rocking side to side"
+  },
+  "took_for": {
+   "loop0": "Code hiding in System Management Mode memory, such as an SMM rootkit, which the operating system and security scanners cannot see when they look.",
+   "loop1": "Code in SMRAM (System Management Mode) being hidden from the operating system and its scanners, which cannot see into that memory, so something like an SMM rootkit goes unnoticed.",
+   "named0": "SMRAM being hidden: System Management Mode memory is locked and concealed so that the OS or any outside inspection cannot see it.",
+   "named1": "SMRAM is locked and hidden from the operating system, so anything that tries to inspect it from outside sees nothing there."
+  },
+  "extra": [
+   "Most of the idle swaying before 1.5 s and after 4.5 s.",
+   "Some of the idle bobbing before the glass arrives and the long flat hold around 3.0 to 3.5 s.",
+   "The idle swaying before the glass arrives and after it leaves.",
+   "The long wandering before the glass arrives and the second hold at 3.5 s."
+  ]
+ },
+ {
+  "sketch": "dormouse-me-minix-user",
+  "draw": "dormouse-me-minix-user--quick",
+  "name": "One-eye dormouse",
+  "layer": "me-minix-user",
+  "rarity": "common",
+  "means": "Always-on management: the Management Engine runs while the computer is on and can keep running on standby power when it is switched off. The screen goes dark, and the eyes open.",
+  "picture": "ideas/e14/dormouse-me-minix-user--rev.webp",
+  "code": "ideas/e14/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "yes",
+  "clicks": "no",
+  "loop": 7.0,
+  "longest": 11.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "other",
+   "loop1": "other",
+   "named0": "other",
+   "named1": "other"
+  },
+  "see": {
+   "see0": "an orange hamster-like critter beside an old computer; dozing, then waking up wide-eyed once the screen's little cursor goes blank",
+   "see1": "a hamster-like critter curled beside an old computer; watching the screen boot up, then dozing off once the window appears"
+  },
+  "took_for": {
+   "loop0": "MINIX 3's reincarnation server, which watches for a crashed driver or service and restarts it so the system recovers without a reboot.",
+   "loop1": "MINIX 3's reincarnation server, which notices that a driver has died and restarts it while the rest of the system keeps running.",
+   "named0": "MINIX 3's reincarnation server, which watches drivers and services and restarts one that crashes.",
+   "named1": "MINIX 3's reincarnation server, which keeps watch over drivers and restarts one that crashes."
+  },
+  "extra": [
+   "Much of the dark-screen staring from about 3.5 to 5.5 s.",
+   "Much of the staring at the black screen, roughly 3.5 to 5.5 s.",
+   "The long stretch of dark screen from 3.5 to 5.5 s could be cut down.",
+   "Much of the long dark stare from about 3.0 to 5.5 s could be cut."
+  ]
+ },
+ {
+  "sketch": "ghost-tray-me-minix-user",
+  "draw": "ghost-tray-me-minix-user--quick",
+  "name": "Thread drive",
+  "layer": "me-minix-user",
+  "rarity": "uncommon",
+  "means": "Remote media redirection (part of Intel AMT, the remote management that runs here): an administrator far away can attach a disc image, and the computer treats it as a disc in its own drive. The cloud lowers the disc into the open tray.",
+  "picture": "ideas/d12/ghost-tray-me-minix-user--sign.webp",
+  "code": "ideas/d12/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "no",
+  "loop": 6.0,
+  "longest": 9.0,
+  "fun": 2.8,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "other",
+   "loop1": "other",
+   "named0": "other",
+   "named1": "other"
+  },
+  "see": {
+   "see0": "a little one-eyed box cart with a cloud overhead; catching or receiving a shiny disc that drops out of the cloud",
+   "see1": "a little boxy robot cart with one big eye, under a cloud; sitting and rolling a bit, squinting its eye shut while the cloud shrinks"
+  },
+  "took_for": {
+   "loop0": "Installing software in MINIX 3 by fetching a package from an online repository with pkgin.",
+   "loop1": "A MINIX 3 user-space disk or CD driver server that receives a device interrupt or request and handles the disc outside the kernel.",
+   "named0": "MINIX 3's driver or file-server threading library (mthread), where a userspace disk driver or virtual file system uses a thread to take a request and service it while staying responsive.",
+   "named1": "A multithreaded userspace disk driver in MINIX 3, which takes in requests using several threads, though the single disc doesn't really show the threading."
+  },
+  "extra": [
+   "The opening blink and idle rolling before the cloud arrives.",
+   "The blink at 0.5 s and the closed-eye ending after 5.0 s.",
+   "The opening blink and idle before the cloud arrives.",
+   "The opening second and a half of idling and blinking."
+  ]
+ },
+ {
+  "sketch": "sandglass-runner-me-minix-kern",
+  "draw": "sandglass-runner-me-minix-kern--quick",
+  "name": "The hourglass that asks",
+  "layer": "me-minix-kern",
+  "rarity": "common",
+  "means": "Time slices, with the policy kept outside the kernel: the MINIX kernel notices that a program has used up its turn, and a separate scheduler program decides what happens next. The sand running out is the turn ending; the hand is the scheduler.",
+  "picture": "ideas/e13/sandglass-runner-me-minix-kern--rev.webp",
+  "code": "ideas/e13/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "partly",
+  "loop": 6.9,
+  "longest": 12.9,
+  "fun": 3.5,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "other",
+   "named0": "near",
+   "named1": "other"
+  },
+  "see": {
+   "see0": "a one-eyed hourglass with spindly legs; squatting there until a hand comes down to grab or tap its top",
+   "see1": "a one-eyed hourglass with legs; doing a sort of push-up while a big gloved hand pulls away into the distance"
+  },
+  "took_for": {
+   "loop0": "A process's scheduling quantum running out and being refilled by the separate user-space scheduler, outside the microkernel.",
+   "loop1": "MINIX 3's reincarnation server notices a driver or server that has stopped responding and restarts it automatically.",
+   "named0": "The clock timer interrupt and scheduling quantum: when a process's time runs out, it asks the kernel to step in, much like an alarm or a watchdog being reset.",
+   "named1": "A user-space driver or server asking the kernel to act for it, such as a timer alarm request through a kernel call that the clock task serves and renews."
+  },
+  "extra": [
+   "Some of the slow draining before the hand arrives.",
+   "Much of the slow draining and waiting before the hand appears, from 0 to about 1.5 s.",
+   "Part of the sand draining at the start.",
+   "Most of the waiting between 1.5 and 2.5 s."
+  ]
+ }
+]

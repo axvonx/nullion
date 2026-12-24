@@ -1,0 +1,41 @@
+[
+ {
+  "sketch": "peek-chest-smram",
+  "quick": "peek-chest-smram--quick",
+  "differs": "It stays where it is: the lid lifts, two big eyes look left and right, and it snaps shut. Once every 2.8 seconds.",
+  "done": "You will no longer see it walk or peek twice: I cut both, took off its feet and made the eyes much bigger.",
+  "means": "A closed region of memory: from outside, SMRAM is a sealed box, though something inside is awake and can see out. The strongbox lifts its lid, looks both ways and snaps shut."
+ },
+ {
+  "sketch": "dust-sheet-smram",
+  "quick": "dust-sheet-smram--quick",
+  "name": "Nothing to see here",
+  "differs": "The magnifying glass is always there. It swings over, the ghost drops into a heap of cloth, it swings away, the ghost springs up.",
+  "done": "I cut the wandering and the long wait under the glass, so you see it hide within about three seconds whenever you arrive, and gave it a name that says what it is up to.",
+  "means": "Hidden SMRAM: once this memory is closed, the operating system cannot read what is in it, although code is living there. The ghost flattens into nothing of interest whenever the magnifying glass comes by."
+ },
+ {
+  "sketch": "dormouse-me-minix-user",
+  "quick": "dormouse-me-minix-user--quick",
+  "name": "Night-shift dormouse",
+  "differs": "The computer is switched off and snoring the whole time. Beside it the dormouse stands wide awake, looking about, a lantern hanging from its tail.",
+  "done": "I cut the screen going off and on again, which looked like a crash, so any moment now shows you the whole idea: the computer sleeps, the dormouse does not.",
+  "means": "Always-on management: the Management Engine runs while the computer is on and can keep running on standby power when it is switched off. The computer sleeps; the dormouse is on duty."
+ },
+ {
+  "sketch": "ghost-tray-me-minix-user",
+  "quick": "ghost-tray-me-minix-user--quick",
+  "name": "Disc from afar",
+  "differs": "A gloved hand reaches down out of the cloud, lays a disc in the computer's open tray, and the computer swallows it. Then the next one comes.",
+  "done": "I swapped the cart for a small computer and let a hand bring the disc, so you can see that somebody far away is putting it in; the idling before and after is gone.",
+  "means": "Remote media redirection (part of Intel AMT, the remote management that runs here): an administrator far away can attach a disc image, and the computer treats it as a disc in its own drive. The hand is the administrator; the tray is the computer's own drive."
+ },
+ {
+  "sketch": "sandglass-runner-me-minix-kern",
+  "quick": "sandglass-runner-me-minix-kern--quick",
+  "name": "One more turn",
+  "differs": "The sand runs out, a finger from above flicks the glass, it spins round and runs again. The hand is always waiting above.",
+  "done": "I cut the waiting and the slow turning over, which looked like a push-up, so you get a quick flick every three seconds, and the name now says what the hand gives it.",
+  "means": "Time slices, with the policy kept outside the kernel: the MINIX kernel notices that a program has used up its turn, and a separate scheduler program decides what happens next. The sand running out is the turn ending; the hand is the scheduler."
+ }
+]

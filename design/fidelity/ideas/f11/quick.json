@@ -1,0 +1,32 @@
+[
+ {
+  "sketch": "cm-darkblock-cmos",
+  "quick": "cm-darkblock-cmos--quick",
+  "differs": "A tower block with nine windows and only ever enough for three. Each time another window lights, the thermometer tops its mark and the window lit longest goes dark. This comes round about once a second.",
+  "done": "I cut the boiling over, so you see a tower that has to stay mostly dark: light one window and another must go out.",
+  "means": "Dark silicon: a chip now holds more transistors than it can power and cool at once, so part of it must always stay dark. The tower can keep three of its nine windows lit; when another lights, one must go out.",
+  "name": "Mostly-dark tower"
+ },
+ {
+  "sketch": "iron-snail-cmos",
+  "quick": "iron-snail-cmos--quick",
+  "differs": "A bolt drops from a storm cloud onto the snail's shell every two seconds. The shell glows, then the smooth iron skirt, then the shock runs away into the earth below. The soft snail goes on smiling.",
+  "done": "I cut the waiting and the hiding, smoothed the pointed plates into one iron skirt, and gave you a cloud above and earth below, so the shock plainly comes from outside and goes into the ground.",
+  "means": "ESD protection (electrostatic discharge): guard circuits at a chip's pins catch a static shock and lead it to ground before it reaches the delicate transistors. The shell takes the spark, the iron plates lead it down, and the soft snail is unharmed."
+ },
+ {
+  "sketch": "hamster-cmos",
+  "quick": "hamster-cmos--quick",
+  "differs": "The hamster faces you with both cheeks already full and glowing. The lamp goes out, everything goes dark but the cheeks, and it nods off until the lamp comes back.",
+  "done": "I cut the gathering and the spitting out, and turned the hamster towards you so both cheeks read as cheeks.",
+  "means": "Floating-gate transistor, the cell in much flash memory: charge is trapped on an insulated island, so the bit stays with the power off. The hamster's cheeks keep their glow when the lamp goes out."
+ },
+ {
+  "sketch": "cm-leak-cmos",
+  "quick": "cm-leak-cmos--quick",
+  "name": "Not-quite-off tap",
+  "differs": "A tap wrenches its own handle shut with both hands, and a little lightning bolt still swells at its spout, drips and bursts on the floor. It looks down at it, dismayed.",
+  "done": "I swapped your jug for a tap, because a jug losing beads looked like a store running empty, while a tap that is turned off and still drips is the idea itself.",
+  "means": "Leakage current: a transistor that is switched off still lets a little current through, and across billions of them that wastes real power. The tap is turned off hard, and electricity drips out anyway."
+ }
+]

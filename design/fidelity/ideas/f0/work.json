@@ -1,0 +1,253 @@
+[
+ {
+  "sketch": "mayfly-internet",
+  "draw": "mayfly-internet--quick",
+  "name": "Hop mayfly",
+  "layer": "internet",
+  "rarity": "common",
+  "means": "Time to live (TTL, called the hop limit in IPv6): every packet carries a count of how many more routers it may pass through. Each router takes one off, and at zero the packet is thrown away. The mayfly's lit beads are that count.",
+  "picture": "ideas/c0/mayfly-internet--simple.webp",
+  "code": "ideas/c0/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 10.5,
+  "fun": 3.2,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a firefly with a segmented glowing tail; hovering and flapping, blinking as its tail lights go out one by one",
+   "see1": "a bug that looks like a mayfly or firefly; flying along and molting from a dull grey shell into a bright glowing firefly"
+  },
+  "took_for": {
+   "loop0": "A packet's time to live (TTL), which drops by one at each router hop until the packet is discarded at zero.",
+   "loop1": "Time to live: each network hop lowers a packet's counter by one, and when it reaches zero the packet is discarded.",
+   "named0": "A packet's time-to-live (hop limit), which drops by one at each router until it reaches zero and the packet is discarded.",
+   "named1": "A packet's TTL or hop limit: each router hop lowers it by one, and when it reaches zero the packet is discarded."
+  },
+  "extra": [
+   "The fully lit hovering from 0.0 to 1.0, and the extra flight at 6.5.",
+   "The relit stretch after revival, apart from a brief reset, could be shortened.",
+   "The fully lit hovering at the start, apart from a moment to show the full count."
+  ]
+ },
+ {
+  "sketch": "slime-mould-internet",
+  "draw": "slime-mould-internet--quick",
+  "name": "Slime mould",
+  "layer": "internet",
+  "rarity": "uncommon",
+  "means": "Shortest-path routing: routers compare the ways to a destination and send traffic along the cheapest. A real slime mould does something alike: it feels its way to food, thickens the short path and lets the long one wither.",
+  "picture": "ideas/c12/slime-mould-internet.webp",
+  "code": "ideas/c12/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "yes",
+  "clicks": "partly",
+  "loop": 7.0,
+  "longest": 10.0,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "other",
+   "loop1": "near",
+   "named0": "near",
+   "named1": "near"
+  },
+  "see": {
+   "see0": "a yellow blob creature with big eyes; lying flat, stretching its arms out and grabbing at a crumbly little packet",
+   "see1": "a round yellow blob critter; munching a cookie, then smiling contentedly once it's gone"
+  },
+  "took_for": {
+   "loop0": "An HTTP cookie, a small piece of data handed to a client, though the stretching and eating don't clearly fit that.",
+   "loop1": "Happy Eyeballs: try two network paths at once, such as IPv6 and IPv4, keep the one that connects and drop the other.",
+   "named0": "Adaptive routing, like slime-mould or ant-colony path finding, where the network probes several directions, strengthens the path that reaches the destination and withdraws the dead ends.",
+   "named1": "Routing path discovery: probe in several directions, keep and reinforce the path that reaches the destination, and withdraw the ones that lead nowhere."
+  },
+  "extra": [
+   "The long leftward arm stretch from 1.5 to 3.5 s, which doesn't seem to lead to anything.",
+   "The contented chewing and settling after about 5.5 s.",
+   "The contented chewing and settling after 5.5 is charm rather than point.",
+   "The eating and contented face after 5.0 s."
+  ]
+ },
+ {
+  "sketch": "late-frame-browser",
+  "draw": "late-frame-browser--quick",
+  "name": "The late picture",
+  "layer": "browser",
+  "rarity": "common",
+  "means": "Lazy loading: a page leaves an empty space for a picture and fetches it only when it is needed, showing a spinner until it arrives. The frame walks about with a spinner inside, then the picture pops in.",
+  "picture": "ideas/d0/late-frame-browser--sign.webp",
+  "code": "ideas/d0/c.js",
+  "code_may_be_newer": false,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "yes",
+  "clicks": "partly",
+  "loop": 6.5,
+  "longest": 10.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "near",
+   "named0": "near",
+   "named1": "near"
+  },
+  "see": {
+   "see0": "a yellow picture-frame creature on stubby legs with a loading spinner inside; wobbling while the spinner goes round, apparently still waiting on something",
+   "see1": "a walking gold picture frame with little feet; getting up and trotting while its picture shrinks into a loading spinner"
+  },
+  "took_for": {
+   "loop0": "An image loading lazily in a web page, where a placeholder spinner holds the frame's space until the picture arrives.",
+   "loop1": "An image loading late in a web page without reserved space, causing a jolting layout shift, or more simply an img element waiting for its file to load.",
+   "named0": "An image loading late without reserved dimensions, causing a layout shift that jolts the page.",
+   "named1": "An image on a web page that is still downloading while the page is already shown, appearing late and jolting things when it arrives."
+  },
+  "extra": [
+   "Much of the first three seconds of spinner walking could be cut.",
+   "Most of the spinner walking from 0.0 to 2.5 s could be shortened.",
+   "Most of the three seconds of spinner before the picture arrives could be shortened.",
+   "Most of the first three seconds of spinner walking."
+  ]
+ },
+ {
+  "sketch": "private-fox-browser",
+  "draw": "private-fox-browser--quick",
+  "name": "No-trace fox",
+  "layer": "browser",
+  "rarity": "uncommon",
+  "means": "Private browsing (incognito): when you close a private window, the browser forgets its history and cookies. The fox in the hat and glasses walks along and sweeps its own paw prints away.",
+  "picture": "ideas/d0/private-fox-browser--sign.webp",
+  "code": "ideas/d0/c.js",
+  "code_may_be_newer": false,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "no",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 9.5,
+  "fun": 3.2,
+  "graded": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a fox detective in a purple hat and big glasses; standing over a trail of paw prints, turning to face you and swishing its tail",
+   "see1": "a fox in a purple hat and dark glasses; walking along a strip, leaving paw prints behind"
+  },
+  "took_for": {
+   "loop0": "Private browsing or clearing browsing data: wiping the traces of where you have been, such as history and cookies, so they are not kept.",
+   "loop1": "Clearing your browsing tracks, as in private browsing or deleting history and cookies so that no trail of your visits remains.",
+   "named0": "Private (incognito) browsing, where history, cookies and other local traces of the visit are wiped from your device.",
+   "named1": "Private (incognito) browsing: when the session ends, the browser erases the local history and traces it left."
+  },
+  "extra": [
+   "Most of the walking before the sweep (0.0 to 2.0 s) could be shorter.",
+   "Much of the walking before the sweep (0.0 to 2.0 s) could be trimmed.",
+   "Much of the opening walk (0.0 to 2.0 s) could be trimmed.",
+   "Much of the repeated walking before the sweep could be cut."
+  ]
+ },
+ {
+  "sketch": "bin-bot-application",
+  "draw": "bin-bot-application--quick",
+  "name": "Bin bot",
+  "layer": "application",
+  "rarity": "common",
+  "means": "The recycle bin: a deleted file is not gone at once, but waits in the bin and can be restored. The bin swallows a paper ball and gives it back whole.",
+  "picture": "ideas/c0/bin-bot-application.webp",
+  "code": "ideas/c0/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 10.5,
+  "fun": 3.5,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a teal trash can with eyes and orange feet; gulping a crumpled paper ball and shutting its lid",
+   "see1": "a teal trash can with eyes and orange feet; kicking a crumpled paper ball and then stepping back from it"
+  },
+  "took_for": {
+   "loop0": "The recycle bin or trash: a deleted file is kept there and can be restored before it is gone for good.",
+   "loop1": "The Recycle Bin or Trash: a deleted file is only held there and can be restored.",
+   "named0": "The recycle bin or trash: deleted files are held there and can be restored before being permanently removed.",
+   "named1": "The recycle bin or trash: a deleted file is only set aside and can still be restored."
+  },
+  "extra": [
+   "The initial idle waddle from 0.0 to 1.0 s.",
+   "The opening walk before the ball goes in and the walk at the end.",
+   "The closed-bin pause at 3.0 to 3.5 s and the walking at the start.",
+   "The waddling before the ball goes in and the foot nudging afterwards."
+  ]
+ },
+ {
+  "sketch": "hermit-window",
+  "draw": "hermit-window--quick",
+  "name": "Window crab",
+  "layer": "application",
+  "rarity": "uncommon",
+  "means": "Minimising a window: a click on its yellow button shrinks the program to a small icon, but it is still there and still running. The crab keeps looking out of the icon until a click brings it back.",
+  "picture": "ideas/versions/hermit-window/v2.webp",
+  "code": "ideas/d9/base-a0.js",
+  "code_may_be_newer": true,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "partly",
+  "loop": 7.0,
+  "longest": 9.0,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "other",
+   "loop1": "other",
+   "named0": "near",
+   "named1": "near"
+  },
+  "see": {
+   "see0": "a pink crab-like critter living in a little app window box; crawling out, getting startled with a '!', and ducking back in",
+   "see1": "a pink googly-eyed blob living in a little app window box; flopping partway out the side opening and looking around"
+  },
+  "took_for": {
+   "loop0": "Possibly an app that borrows a ready-made window as its home, like a web wrapper around someone else's engine, though the scare and retreat could also mean minimizing or hiding to the tray when something goes wrong.",
+   "loop1": "An app built as a wrapper, living inside a borrowed window shell the way a hermit crab does, though it could also be an app retreating to the background or tray when something happens.",
+   "named0": "An application living inside its window like a hermit crab in a borrowed shell, possibly pulling back when something alarms it, as when an app is minimised or hidden in the background.",
+   "named1": "An app being suspended or minimised to the background on a system event, with its state kept in its window until it is resumed."
+  },
+  "extra": [
+   "Much of the idle time before the alarm (0.0 to 2.0 s) and the long peek from 4.0 to 5.5 s could be shortened.",
+   "The idle stretch from 0.0 to 2.0 s and much of the hiding from 4.0 to 5.5 s.",
+   "Most of the idle stretch from 0 to 2 s and the long peeking from 4 to 5.5 s could be shortened.",
+   "The idle stretch from 0.0 to 2.0 s and the long peeking from 4.0 to 6.0 s."
+  ]
+ }
+]

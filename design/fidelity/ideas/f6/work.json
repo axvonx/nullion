@@ -1,0 +1,295 @@
+[
+ {
+  "sketch": "relay-moth-drivers",
+  "draw": "relay-moth-drivers--quick",
+  "name": "A brass moth with taped wing",
+  "layer": "drivers",
+  "rarity": "rare",
+  "means": "The first “actual case of bug being found”: in 1947 a moth was discovered in a relay of the Harvard Mark II computer and taped into the logbook. Hence the moth, the relay arm that hits it, and the strip of tape.",
+  "picture": "ideas/d8/relay-moth-drivers--sign.webp",
+  "code": "ideas/d8/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "partly",
+  "loop": 7.0,
+  "longest": 8.0,
+  "fun": 3.0,
+  "graded": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "near",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a moth with a bandaged wing, by a little lamp-post thing; sitting there blinking while the small arm with a yellow knob wiggles",
+   "see1": "a fuzzy brown moth with a bandage on its wing; fluttering up off its stand and bumping or tapping a little bell-like knob on a post"
+  },
+  "took_for": {
+   "loop0": "A hardware interrupt, where something touching a device immediately triggers its handler to respond (the moth is also a nod to the original computer bug).",
+   "loop1": "A driver bug, after the moth found in a relay: a hardware interrupt or fault hits the bug when the relay switches.",
+   "named0": "A hardware interrupt or device fault handled by a driver: the moth is a literal bug, patched with tape, that trips a contact and causes a jolt.",
+   "named1": "The original computer \"bug\", the moth caught in a Harvard Mark II relay and taped into the logbook, standing for a fault where hardware and its control meet."
+  },
+  "extra": [
+   "Much of the hovering before the landing and the long stretch of stars afterwards.",
+   "The initial hovering and the lingering stars could be trimmed.",
+   "The hovering before it settles and the lingering stars could be trimmed.",
+   "The long hover before landing (0–2 s) and some of the dazed stars."
+  ]
+ },
+ {
+  "sketch": "shim-bot-drivers",
+  "draw": "shim-bot-drivers--quick",
+  "name": "The wedger",
+  "layer": "drivers",
+  "rarity": "common",
+  "means": "Hardware quirks: some devices are made slightly wrong and cannot be changed, so the driver carries a small workaround for each. The box with the short leg is the faulty device and the wedge is the workaround.",
+  "picture": "ideas/d8/shim-bot-drivers--sign.webp",
+  "code": "ideas/d8/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "no",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 9.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a one-eyed white box robot with pink legs; sticking a foot out to step on a brown wedge-shaped thing",
+   "see1": "a one-eyed box guy on pink legs; getting a green check, opening its eye and stepping off a brown wedge that looks like a doorstop"
+  },
+  "took_for": {
+   "loop0": "A device driver adapting to the particular hardware it sits on, adjusting one side to fit the quirk so the system works correctly (a hardware quirk workaround or shim).",
+   "loop1": "A driver quirk or workaround: software adds a small fix to make up for a flaw in a particular piece of hardware so it works correctly.",
+   "named0": "A driver workaround or quirk fix: a small shim props up faulty hardware so it passes checks and works properly.",
+   "named1": "A driver workaround (quirk) that shims a flawed piece of hardware so that it behaves correctly."
+  },
+  "extra": [
+   "The initial walking wobble and the long hold on the check mark.",
+   "Most of the opening wobble before it reaches for the wedge could be shortened.",
+   "The initial wobbling before the leg reaches out could be shorter.",
+   "The long hold with the check mark and part of the opening wobble."
+  ]
+ },
+ {
+  "sketch": "replay-reel-bus-fabric",
+  "draw": "replay-reel-bus-fabric--quick",
+  "name": "The keep-a-copy reel",
+  "layer": "bus-fabric",
+  "rarity": "common",
+  "means": "Link-level retry (the replay buffer): each end of a PCI Express link keeps a copy of every packet until the other end confirms it arrived intact. The parcel is the packet and the spare on the reel's head is the copy.",
+  "picture": "ideas/e10/replay-reel-bus-fabric--rev.webp",
+  "code": "ideas/e10/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 7.5,
+  "longest": 12.5,
+  "fun": 3.5,
+  "graded": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a sad white spool-like creature with a pink gift on its head; losing its cable to a cracked block, which drops off with a red X",
+   "see1": "a cheerful white spool with pink arms and legs; sending a pink gift box out on a teal string, then getting a green check mark"
+  },
+  "took_for": {
+   "loop0": "PCI Express link-level replay: the sender keeps a copy of each packet in a replay buffer until it is acknowledged, and retransmits it if the receiver reports it was corrupted (NAK).",
+   "loop1": "PCI Express link-layer retry: each packet stays in a replay buffer until acknowledged, and is resent if the receiver returns a NAK.",
+   "named0": "The PCI Express data link layer's replay buffer: a copy of each packet is kept until the receiver acknowledges it, and is retransmitted if a NAK reports it arrived corrupted.",
+   "named1": "The PCIe data link layer's replay buffer: a copy of each packet is kept until it is acknowledged, and resent if the receiver sends a NAK."
+  },
+  "extra": [
+   "The sad and blank faces after the parcel breaks (about 3.0 to 3.5 s) could be shortened.",
+   "The second half-second of the red cross and the broken parcel lying around could be trimmed.",
+   "The second half of the successful flight and the pause before the loop restarts could be shorter."
+  ]
+ },
+ {
+  "sketch": "posted-swift-bus-fabric",
+  "draw": "posted-swift-bus-fabric--quick",
+  "name": "A swift with an envelope",
+  "layer": "bus-fabric",
+  "rarity": "common",
+  "means": "Posted write: on PCI Express, a write to memory is sent off and no answer ever comes back. The swift drops its letter in the box and flies on without waiting.",
+  "picture": "ideas/d8/posted-swift-bus-fabric--sign.webp",
+  "code": "ideas/d8/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "named",
+  "loop": 4.8,
+  "longest": 6.3,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "near",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a teal swallow carrying a pink-marked envelope; flying over a little mailbox slot, delivering mail, though it hasn't dropped it yet",
+   "see1": "a teal swallow with a pink throat; flapping above a little slot box, then flying off into the distance"
+  },
+  "took_for": {
+   "loop0": "A PCIe posted write: the sender fires off a memory write and carries on without waiting for any completion (message-signalled interrupts travel this way too).",
+   "loop1": "A message signaled interrupt (or a posted write): the device sends its message as a write to an address and flies on without waiting for any reply.",
+   "named0": "A PCIe posted write (perhaps a message-signalled interrupt): the message is sent off and the sender carries on without waiting for any reply.",
+   "named1": "A PCI Express posted write (possibly a message-signaled interrupt): the sender delivers the message and carries on without waiting for any reply."
+  },
+  "extra": [
+   "Some of the approach flight before 1.5 s could be trimmed.",
+   "The long approach before the drop could be shortened.",
+   "The stretch of flapping with the letter before the drop could be shorter.",
+   "Some of the approach flight before the drop could be shortened."
+  ]
+ },
+ {
+  "sketch": "b6-ept-chalk-ept",
+  "draw": "b6-ept-chalk-ept--quick",
+  "name": "The toe marker",
+  "layer": "ept",
+  "rarity": "common",
+  "means": "Dirty bits: the processor marks every page that has been written to, so a virtual machine can be moved to another host by copying again only what changed. The pink tiles are the changed pages.",
+  "picture": "ideas/e6/b6-ept-chalk-ept--rev.webp",
+  "code": "ideas/e6/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "no",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 6.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a can-shaped guy on legs standing on a row of blue and pink tiles; watching pink blocks pop up and shuffle around in the row, apparently remapping them",
+   "see1": "a tin-can robot on stilt legs with pink feet; stepping onto a row of floor tiles and watching a pink block pop up"
+  },
+  "took_for": {
+   "loop0": "Dirty-page tracking in the extended page tables: pages the guest writes get their dirty bit set, and the hypervisor periodically collects and clears those bits, as in live migration.",
+   "loop1": "Dirty-page logging with extended page tables: the hardware marks the guest pages that get written, and the hypervisor periodically collects those marks and clears them, for example during live migration.",
+   "named0": "Accessed/dirty bits in extended page tables: the hypervisor marks which guest pages have been touched, then periodically harvests and clears those flags to track the working set or changed pages.",
+   "named1": "The accessed and dirty bits in extended page tables: hardware marks each guest page that is touched (or written), and the hypervisor later collects and clears the marks, as in dirty-page logging for live migration."
+  },
+  "extra": [
+   "The return trip repeats the same idea, so one direction would be enough.",
+   "The second pass repeats the first in the other direction, so one of the two would be enough.",
+   "The second pass in the opposite direction repeats the first.",
+   "The second pass back repeats the first."
+  ]
+ },
+ {
+  "sketch": "tile-hopper-ept",
+  "draw": "tile-hopper-ept--quick",
+  "name": "Missing-tile hopper",
+  "layer": "ept",
+  "rarity": "common",
+  "means": "EPT violation: a virtual machine touches memory the host has not mapped yet, the processor hands over to the hypervisor, it fills in the page, and the same instruction is tried again.",
+  "picture": "ideas/e6/tile-hopper-ept.webp",
+  "code": "ideas/e6/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 6.9,
+  "longest": 9.4,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a little orange fox-like critter on a row of floor blocks with a gap; startled, with a big exclamation mark, as a green block appears above",
+   "see1": "a little orange bunny-eared critter; hopping along a row of tiles while the row shifts and the green tile moves"
+  },
+  "took_for": {
+   "loop0": "A page fault under extended page tables: the guest touches an unmapped page, the fault traps, and the hypervisor supplies the mapping before execution resumes.",
+   "loop1": "An EPT violation: a guest touches a page with no second-level mapping, the fault traps to the hypervisor, which supplies the page and fills in the entry so the guest can resume.",
+   "named0": "An EPT violation: the guest touches a page with no mapping, the hypervisor is alerted and fills in the missing entry on demand, and execution resumes.",
+   "named1": "An EPT violation: the guest touches a guest-physical page with no mapping in the extended page tables, so it stalls while the hypervisor fills in the entry and then resumes."
+  },
+  "extra": [
+   "The extra hops after the gap is filled (4.5 to 6.0 s).",
+   "The hopping and shifting of tiles after the gap is filled (about 4.5 to 6.9 s) adds little to the point.",
+   "The extra hops after the gap is filled.",
+   "The extra hops after the tile is in place (about 4.5 to 6.0 s) could be shortened."
+  ]
+ },
+ {
+  "sketch": "centipede-ept",
+  "draw": "centipede-ept--quick",
+  "name": "Nested centipede",
+  "layer": "ept",
+  "rarity": "uncommon",
+  "means": "Two-dimensional page walk: inside a virtual machine every step through the guest's page tables needs its own walk through the host's tables, up to 24 memory reads instead of 4. The big one is the guest's walk and the little one is the host's.",
+  "picture": "ideas/e6/centipede-ept--rev.webp",
+  "code": "ideas/e6/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "yes",
+  "clicks": "partly",
+  "loop": 7.0,
+  "longest": 4.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "near",
+   "named1": "near"
+  },
+  "see": {
+   "see0": "a small blue caterpillar riding on a big orange caterpillar; the orange one walks along blue blocks, carrying the little one on its back",
+   "see1": "a small blue caterpillar riding a big orange one; walking along a row of blocks, the passenger carried on top"
+  },
+  "took_for": {
+   "loop0": "Two-level address translation: the guest manages its own memory mapping on top of the hypervisor's second mapping to real memory, which can change underneath without the guest managing it.",
+   "loop1": "Nested paging: a guest walks its own address space on top of the host, which can remap the physical pages underneath through a second level of page tables without the guest managing it.",
+   "named0": "Nested address translation: a guest's page tables run on top of the host's extended page tables, so the guest walks its own mapping while the host maps it again underneath to physical memory.",
+   "named1": "Nested address translation: the guest manages its own page mappings on top of the hypervisor's second set, which can change underneath without the guest doing anything."
+  },
+  "extra": [
+   "Most of the back-and-forth walking between the two floor shifts could be cut.",
+   "The repeated pacing from 2.0 to 4.0 s and from 5.5 to 7.0 s.",
+   "The repeated second pass of the blue centipede adds nothing new.",
+   "Some of the little one's repeated pacing could be cut."
+  ]
+ }
+]

@@ -1,0 +1,170 @@
+[
+ {
+  "sketch": "cm-darkblock-cmos",
+  "draw": "cm-darkblock-cmos--quick",
+  "name": "Too-hot tower",
+  "layer": "cmos",
+  "rarity": "uncommon",
+  "means": "Dark silicon: a chip now holds more transistors than it can power at once without overheating, so part of it is always switched off. The tower can keep three windows lit; a fourth makes it overheat and one must close.",
+  "picture": "ideas/versions/cm-darkblock-cmos/v1.webp",
+  "code": "ideas/b9/sketches.js",
+  "code_may_be_newer": true,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 9.0,
+  "longest": 13.0,
+  "fun": 3.0,
+  "graded": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a little chip-like box of switches on stubby brown feet, with a thermometer on top; bobbing while its yellow lit squares change",
+   "see1": "a little chip-like block with a thermometer on top, grid of lit cells; hopping or jiggling, puffing steam as it runs hot, color cooling from pink to blue"
+  },
+  "took_for": {
+   "loop0": "A chip heating up as more of its transistors switch on and draw power, until it overheats and has to throttle or switch some off (power density, thermal limits, dark silicon).",
+   "loop1": "Dark silicon and thermal limits: a chip cannot have all its transistors switching at once without overheating, so some must stay or go dark.",
+   "named0": "A chip heating up as more of its transistors switch at once, so it hits a thermal limit (power density or dark silicon) and has to throttle or keep parts switched off.",
+   "named1": "Switching transistors make heat, so a chip can't keep too many active at once and must switch some off or throttle to stay within its thermal limit."
+  },
+  "extra": [
+   "The long all-dark opening and the slow cool-down tail after about 7.0 s.",
+   "The all-dark first second and the idle stretch after 7.0 s.",
+   "The quiet all-dark opening (0 to 1 s) and much of the cool-down tail (7 to 8.5 s).",
+   "The all-dark opening second and the cooled-down idling after 7.5 s."
+  ]
+ },
+ {
+  "sketch": "iron-snail-cmos",
+  "draw": "iron-snail-cmos--quick",
+  "name": "Iron snail",
+  "layer": "cmos",
+  "rarity": "uncommon",
+  "means": "ESD protection (electrostatic discharge): guard circuits at a chip's pins catch a static shock and lead it to ground before it reaches the delicate transistors. The shell takes the spark, the iron plates lead it down, and the soft snail inside is unharmed.",
+  "picture": "ideas/e16/iron-snail-cmos--rev.webp",
+  "code": "ideas/e16/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 6.0,
+  "longest": 7.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a snail riding on a scaly, toothed base; getting zapped by lightning, ducking into its shell, which then glows yellow",
+   "see1": "a snail with an orange spiral shell and googly eyes; crawling on a bumpy grey chain-like foot, barely moving its eyestalks"
+  },
+  "took_for": {
+   "loop0": "Electrostatic discharge protection: a sudden voltage spike is diverted safely to ground so the delicate transistors survive.",
+   "loop1": "ESD protection: a circuit that takes a static discharge spike and shunts it safely to ground so the delicate transistors survive.",
+   "named0": "Electrostatic discharge protection: a transistor circuit's guard structures take a static zap and drain it safely to ground before it damages the delicate gates.",
+   "named1": "Electrostatic discharge protection: a sudden voltage spike is diverted safely to ground so the delicate transistors survive."
+  },
+  "extra": [
+   "The still idling before and after the zap (0.0 to 1.5 s and 4.0 to 5.5 s) could be much shorter.",
+   "Much of the idle waiting before the bolt and after the snail recovers.",
+   "Much of the idle crawling before and after the zap.",
+   "The quiet idling before and after the strike could be much shorter."
+  ]
+ },
+ {
+  "sketch": "hamster-cmos",
+  "draw": "hamster-cmos--quick",
+  "name": "Floating-gate hamster",
+  "layer": "cmos",
+  "rarity": "uncommon",
+  "means": "Floating-gate transistor, the cell in much flash memory: charge is trapped on an insulated island, so the bit stays with the power off. The hamster keeps its glowing beads in its cheeks while it sleeps.",
+  "picture": "ideas/e16/hamster-cmos--rev.webp",
+  "code": "ideas/e16/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "named",
+  "loop": 7.0,
+  "longest": 10.0,
+  "fun": 3.5,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "near",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a chubby orange hamster holding a glowing blue orb, beside a floor lamp; hugging the blue blob while the lamp goes dim and everything darkens, like it's switching the light off",
+   "see1": "a chubby hamster with big blue bubble cheeks, by a lamp; waking up from a nap, sitting up and letting blue bubbles or drops out of its mouth"
+  },
+  "took_for": {
+   "loop0": "A capacitor or memory cell holding charge, possibly a latch or SRAM that keeps its stored value only while powered, or a decoupling capacitor that carries the circuit through a power dip by supplying stored charge.",
+   "loop1": "A floating-gate transistor (flash memory), which traps charge and so keeps its stored bit when the power is off, until it is erased.",
+   "named0": "A floating-gate transistor (flash memory) traps electrons and keeps them when the power is off, until they are deliberately erased.",
+   "named1": "A floating-gate transistor in flash memory traps electrons on an insulated gate, so the stored charge stays there even when the power is off (non-volatile storage)."
+  },
+  "extra": [
+   "The slow gathering at the start could be shortened.",
+   "Some of the time spent in the dark could be trimmed, since the ball visibly survives after about a second.",
+   "The spitting out and regathering could be shortened, since the power-off and power-on stretch carries the point.",
+   "The slow gathering could be shorter, and the middle of the dark stretch holds still longer than needed."
+  ]
+ },
+ {
+  "sketch": "cm-leak-cmos",
+  "draw": "cm-leak-cmos--quick",
+  "name": "Leaky jug",
+  "layer": "cmos",
+  "rarity": "common",
+  "means": "Leakage current: a transistor that is switched off still lets a little current through, and across billions of them that wastes real power. The jug is whole and corked, and its beads get out anyway.",
+  "picture": "ideas/e16/cm-leak-cmos--rev.webp",
+  "code": "ideas/e16/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "no",
+  "clicks": "partly",
+  "loop": 7.0,
+  "longest": 11.5,
+  "fun": 3.2,
+  "graded": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "near",
+   "named1": "near"
+  },
+  "see": {
+   "see0": "a clay jug guy with a porthole full of blue dots; juggling little dots around himself with his hands",
+   "see1": "a round orange clay flask with a porthole belly and little arms; sloshing blue bubbles in its window, then raising both hands up to its cork"
+  },
+  "took_for": {
+   "loop0": "A DRAM cell, a transistor and capacitor whose stored charge leaks away even when sealed off, so it has to be refreshed.",
+   "loop1": "A DRAM capacitor cell whose stored charge leaks away and must be periodically refreshed.",
+   "named0": "A DRAM cell's capacitor, whose charge leaks away through its transistor and must be periodically refreshed (transistor leakage current).",
+   "named1": "A DRAM cell, whose tiny capacitor leaks its charge and has to be refreshed periodically before the stored bit is lost."
+  },
+  "extra": [
+   "The head scratch at 3.5 to 4.0 s, and some of the slow leaking.",
+   "The head scratch around 3.5 to 4.0 s could be left out.",
+   "The hand scratching at the cork and some of the middle draining time.",
+   "The scratch at the cork around 3.5–4.0 s, and much of the long middle stretch of dripping, which could be shorter."
+  ]
+ }
+]

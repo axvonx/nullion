@@ -1,0 +1,31 @@
+[
+ {
+  "sketch": "comment-mangle-bytecode",
+  "quick": "comment-mangle-bytecode--quick",
+  "name": "Comment wringer",
+  "differs": "Paper with coloured lines and grey // lines runs down through the wringer's mouth. The coloured lines come out below; every grey one pops out at the side and drops into a bin marked //.",
+  "done": "I started from the newer face-on version, sped up the throwing out so one note goes every 1.3 seconds, and gave the notes a marked bin, so you can see they are thrown away.",
+  "means": "Comment stripping: the notes programmers write in their code are thrown away when it is compiled, so the bytecode does not contain them. The coloured bars are the code and pass through; the grey lines that start with //, the usual mark for a comment, are the notes and end up in the bin."
+ },
+ {
+  "sketch": "sweep-shears-linker",
+  "quick": "sweep-shears-linker--quick",
+  "differs": "The shears stand with their blades round a loose grey thread. They snip it, the piece drops, more thread comes down, and they snip again. The wire that lights the bulb is left alone.",
+  "done": "I cut the walk there and back that you had to sit through: the shears are always at the thread, and the snip comes round every 2.6 seconds.",
+  "means": "Dead code elimination: the compiler removes work whose result is never used. The bright wire lights a bulb, so it stays; the grey one leads to nothing, so it is snipped off."
+ },
+ {
+  "sketch": "cuckoo-linker",
+  "quick": "cuckoo-linker--quick",
+  "differs": "A small yellow bird pulls up a worm and holds it out to its own chick. The huge lilac chick in the same nest leans over, snaps it up and swallows it, while the little one is left with nothing.",
+  "done": "The white dots you asked about are gone, and so is the eggshell: the bird is one plain colour. I also cut the shoving out of the nest and the flying to and fro, which leaves only the stolen worm, every 3.2 seconds.",
+  "means": "Library preloading (LD_PRELOAD): a library loaded ahead of the others can answer calls meant for them. The big chick is the library that got in first; it takes the worm meant for the small one."
+ },
+ {
+  "sketch": "missing-piece-linker",
+  "quick": "missing-piece-linker--quick",
+  "differs": "The puzzle piece stands at a notched post and tries one side after another: a push, a red cross, a quarter turn, the next side. None of the four fits.",
+  "done": "I cut the walk in and out that you had to wait through, and the shrug: it is always at the post, and a new side fails every 0.85 seconds. The notch is smaller too, so you can see that nothing goes in.",
+  "means": "Undefined symbol: a program asks for a function that no loaded library provides, so it cannot start or stops with an error. The jigsaw piece tries every side against the post and nothing fits."
+ }
+]

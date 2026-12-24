@@ -1,0 +1,296 @@
+[
+ {
+  "sketch": "idle-bot-kernel",
+  "draw": "idle-bot-kernel--quick",
+  "name": "Idle bot",
+  "layer": "kernel",
+  "rarity": "common",
+  "means": "The idle task: what a processor runs when there is nothing else to run. The bot sleeps in the spot, and gives it up the moment real work (the gear) turns up.",
+  "picture": "ideas/d4/idle-bot-kernel--sign.webp",
+  "code": "ideas/d4/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "no",
+  "clicks": "named",
+  "loop": 7.0,
+  "longest": 5.0,
+  "fun": 3.0,
+  "graded": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a little gray robot in a blue nightcap, with a gear beside it; dozing off, sinking down with a Z",
+   "see1": "a little grey robot on wheels wearing a blue Santa-style hat, with an orange gear beside it; rolling along, then squashing down with its eyes shut, like it's dozing off"
+  },
+  "took_for": {
+   "loop0": "A kernel worker thread that sleeps until work is queued, wakes to handle it, and goes back to sleep.",
+   "loop1": "A kernel thread or daemon that sleeps until there is work to do, is woken to handle it, and then sleeps again.",
+   "named0": "The kernel's idle task, which halts the CPU to sleep until an interrupt or new work wakes it, then goes back to sleep.",
+   "named1": "The kernel's idle task: the CPU sleeps when there is nothing to run and wakes when an interrupt or new work arrives."
+  },
+  "extra": [
+   "The second sleep-and-wake cycle adds little.",
+   "The second wake-up cycle repeats the first.",
+   "The second wake cycle repeats the first.",
+   "The second nap-and-wake cycle mostly repeats the first."
+  ]
+ },
+ {
+  "sketch": "stone-sleeper-kernel",
+  "draw": "stone-sleeper-kernel--quick",
+  "name": "The one that will not wake",
+  "layer": "kernel",
+  "rarity": "rare",
+  "means": "Uninterruptible sleep (state D in ps and top): a program waiting on a disk that not even kill -9 can end until the disk answers. The red crosses are the kill orders, which wait; the bell is the disk answering, and then they take effect.",
+  "picture": "ideas/e6/stone-sleeper-kernel--rev.webp",
+  "code": "ideas/e6/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "yes",
+  "clicks": "partly",
+  "loop": 6.7,
+  "longest": 11.7,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "other",
+   "loop1": "other",
+   "named0": "same",
+   "named1": "near"
+  },
+  "see": {
+   "see0": "a sleepy stone lantern with a little bell; snoozing through red X error dots flying around it",
+   "see1": "a stone lantern creature with a yellow tassel; popping out of a puff of smoke, then looking around with a flat, unsure face"
+  },
+  "took_for": {
+   "loop0": "A kernel daemon that sleeps until woken (like kswapd or a reaper) and then cleans up the accumulated dead or unneeded items in one batch.",
+   "loop1": "A watchdog that stays quiet while failures build up until its alarm fires, then resets the system to a clean state.",
+   "named0": "A process in uninterruptible sleep (D state) that ignores kill signals until its awaited I/O completes, when the pending signals finally take effect.",
+   "named1": "A daemon or kernel task that sleeps while errors pile up until an alarm wakes it, perhaps a hung task stuck in uninterruptible sleep, or a watchdog that resets the system when it stops responding."
+  },
+  "extra": [
+   "Some of the early sleeping while the first badges arrive (0 to 2 s).",
+   "Some of the early flying X badges and the last second of looking around could be cut.",
+   "The final second of the awake lantern looking around.",
+   "Some of the early sleeping while X marks bounce around could be trimmed."
+  ]
+ },
+ {
+  "sketch": "card-swapper-kernel-entry",
+  "draw": "card-swapper-kernel-entry--quick",
+  "name": "The inspector",
+  "layer": "kernel-entry",
+  "rarity": "rare",
+  "means": "A time-of-check to time-of-use bug (a double fetch, when the kernel does it): the system checks a request, then reads it again, and somebody changed it in between. The tick is the check, the stamp is the use, and the hand is another thread or an attacker.",
+  "picture": "ideas/e7/card-swapper-kernel-entry--rev.webp",
+  "code": "ideas/e7/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "no",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 11.5,
+  "fun": 4.0,
+  "graded": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a white-headed character in a black hat and teal robe at a little wooden stand; holding something red out behind while a card on the stand flips from a coffee cup to a black blob",
+   "see1": "a one-eyed-monocle figure in a black hat and teal cloak; recoiling from a fiery poof out of a wooden box, holding a red thing on a stick, while the smoke clears"
+  },
+  "took_for": {
+   "loop0": "A time-of-check to time-of-use (double-fetch) bug, where user memory changes after the kernel has validated a system call argument but before it uses it.",
+   "loop1": "A time-of-check to time-of-use (double fetch) bug: the kernel validates a system call argument in user memory, which another thread changes before the kernel uses it.",
+   "named0": "A time-of-check to time-of-use race (double fetch), where user space changes a system call argument after the kernel has validated it but before the kernel uses it.",
+   "named1": "A time-of-check to time-of-use (TOCTOU, double fetch) race: the kernel validates a system call argument in user memory, which is changed before it is used."
+  },
+  "extra": [
+   "The smoke and reset after the explosion.",
+   "The pause with the stamp raised after the swap (about 3.5 to 4.5 s) and some of the sooty aftermath.",
+   "The long hold with the stamp raised from 3.5 s to 4.5 s could be shortened.",
+   "The sooty aftermath after the explosion (6.0 s) could be shortened."
+  ]
+ },
+ {
+  "sketch": "mode-hat-kernel-entry",
+  "draw": "mode-hat-kernel-entry--quick",
+  "name": "Two-hat runner",
+  "layer": "kernel-entry",
+  "rarity": "common",
+  "means": "User mode and kernel mode: when a program asks the system for something, the processor switches to a mode with full powers, then switches back. The runner is the same one on both sides of the line; only its cap changes.",
+  "picture": "ideas/c2/mode-hat-kernel-entry.webp",
+  "code": "ideas/c2/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 5.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a little round robot in a cap; hopping past a yellow line, and its cap switches from blue to red",
+   "see1": "a little round white robot in a blue cap; bobbing and looking sideways next to a small yellow slash, like it's about to step through or knock on something"
+  },
+  "took_for": {
+   "loop0": "A system call crosses from user mode into kernel mode, switching privilege at a controlled boundary, and drops back to user mode on return.",
+   "loop1": "A system call crossing from user mode into kernel mode, where the CPU's privilege level changes, and then returning to user mode.",
+   "named0": "A system call crossing from user mode into kernel mode and back: the same processor runs on both sides, but its privilege level changes at the controlled boundary.",
+   "named1": "A system call switches the same thread from user mode to kernel mode at the boundary and back on return, so it is one runner wearing two hats of privilege."
+  },
+  "extra": [
+   "The pause and blink before the first hop.",
+   "The waiting and blinking before the first hop (0.0-1.5 s) could be shortened.",
+   "The idle bouncing and blinking before and after each crossing.",
+   "The idle bobbing and blinking before the first crossing and after the last one could be shortened."
+  ]
+ },
+ {
+  "sketch": "bottomless-bin-kernel-vfs",
+  "draw": "bottomless-bin-kernel-vfs--quick",
+  "name": "Bottomless bin",
+  "layer": "kernel-vfs",
+  "rarity": "common",
+  "means": "/dev/null: a file that throws away whatever is written to it and is always empty when read. The bin swallows paper, tips itself over, and there is nothing inside.",
+  "picture": "ideas/c2/bottomless-bin-kernel-vfs.webp",
+  "code": "ideas/c2/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "named",
+  "loop": 7.0,
+  "longest": 9.0,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "other",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a googly-eyed metal bucket with feet; catching a small white disc that drops into it",
+   "see1": "a metal bucket with eyes and feet; hopping in place and looking around"
+  },
+  "took_for": {
+   "loop0": "/dev/null, the special file that swallows anything written to it and gives nothing back when read.",
+   "loop1": "A trash or recycle bin in a file system, where deleted files are only moved and held, so they can still be seen or recovered until the bin is emptied.",
+   "named0": "/dev/null, the special file that accepts any amount of written data and discards it.",
+   "named1": "/dev/null, the special device file that accepts anything written to it and throws it away, so nothing can ever be read back."
+  },
+  "extra": [
+   "The third paper ball and the final idle stretch after it stands up.",
+   "Repeated tosses after the first one or two.",
+   "The long tip-over, which muddies the point because scraps seem to be left inside.",
+   "Some of the repeated throws; one or two followed by the tip would do, and the settling after 5.5 s could be shorter."
+  ]
+ },
+ {
+  "sketch": "runaway-quill-mm-kernel-mm",
+  "draw": "runaway-quill-mm-kernel-mm--quick",
+  "name": "Fenced-in quill",
+  "layer": "kernel-mm",
+  "rarity": "uncommon",
+  "means": "A guard page: a strip of forbidden memory right after a buffer, so a write that runs past the end is stopped at once instead of spoiling what is stored beyond it.",
+  "picture": "ideas/e8/runaway-quill-mm-kernel-mm.webp",
+  "code": "ideas/e8/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "partly",
+  "loop": 6.5,
+  "longest": 7.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "near",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a blue ink-pot angel with a quill and halo; rolling on a plank toward a striped barrier, then a red X pops up",
+   "see1": "a blue pot with a halo and a wing, on wheels; rolling along a plank toward a striped barrier, wiping up or leaving a blue puddle that disappears"
+  },
+  "took_for": {
+   "loop0": "Memory protection, such as a guard page or bounds check, stopping a write from running past its buffer into neighbouring memory.",
+   "loop1": "Bounds checking against buffer overflow: a write is stopped at the end of its allocated memory so it can't scribble over the neighbouring data.",
+   "named0": "Memory protection, such as a guard page or bounds limit, that stops a write from running past its allocated region into neighbouring memory.",
+   "named1": "Memory protection against buffer overflow: a write that runs past the end of its allocated region into neighbouring memory is blocked, as with a guard page and segmentation fault."
+  },
+  "extra": [
+   "Much of the slow roll back (4.5–6.0 s).",
+   "The roll back and line erasing after the X, from about 4.5 s on.",
+   "The return trip (4.5–6.0 s).",
+   "The slow return trip and ink erasing after 4.5 s."
+  ]
+ },
+ {
+  "sketch": "walrus-runtime",
+  "draw": "walrus-runtime--quick",
+  "name": "Compacting walrus",
+  "layer": "kernel-mm",
+  "rarity": "uncommon",
+  "means": "Memory compaction (the job of kcompactd): the pages in use are pushed together, so the scattered gaps become one free space big enough for something large.",
+  "picture": "ideas/e8/walrus-runtime--rev.webp",
+  "code": "ideas/e8/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 11.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a walrus with a yellow block on its head, among blue cubes; shoving the blue cubes together into a tight row",
+   "see1": "a walrus with cargo blocks; tossing or lifting a yellow block off a row of blue ones on a tray"
+  },
+  "took_for": {
+   "loop0": "Memory compaction: moving allocated blocks together turns scattered free gaps into one contiguous region big enough for a large allocation.",
+   "loop1": "Memory compaction: moving allocated blocks together so that scattered free gaps merge into one contiguous region large enough for a new allocation.",
+   "named0": "Memory compaction: moving live blocks together to remove fragmentation, leaving one contiguous free region big enough for a large allocation.",
+   "named1": "Memory compaction: live allocations are slid together to remove fragmentation, so the free space becomes contiguous and a larger allocation that didn't fit before can be placed."
+  },
+  "extra": [
+   "The wait after the yellow block is placed (about 5.0 to 5.5 s) could be shortened.",
+   "The long hold after the yellow block is placed (about 5.0 to 5.5 s) could be shortened.",
+   "The opening attempts where the walrus lowers the block onto the gaps and lifts it again (0.0 to 1.5 s) could be shorter, and so could the repeated holding at 6.0 to 6.5 s.",
+   "The initial attempt to set the yellow block down (0.5–1.0 s) helps explain the need, and the long hold after placement (5.0–5.5 s) could be shortened."
+  ]
+ }
+]

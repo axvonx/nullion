@@ -1,0 +1,169 @@
+[
+ {
+  "sketch": "dust-sleeper-libraries",
+  "draw": "dust-sleeper-libraries--quick",
+  "name": "Old dust sleeper",
+  "layer": "libraries",
+  "rarity": "uncommon",
+  "means": "Deprecated code: old functions marked as out of date but left in place because some program still calls them. The sleeper gathers dust until a call comes, does its job, and goes back to sleep.",
+  "picture": "ideas/e4/dust-sleeper-libraries--rev.webp",
+  "code": "ideas/e4/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "yes",
+  "clicks": "partly",
+  "loop": 7.0,
+  "longest": 8.5,
+  "fun": 3.5,
+  "graded": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "near",
+   "loop1": "other",
+   "named0": "near",
+   "named1": "near"
+  },
+  "see": {
+   "see0": "a grumpy grey dust bunny with a bow, next to a red phone; dozing by the phone, peeking at it once, then shutting its eyes again",
+   "see1": "a grumpy grey dust-bunny blob with a red phone; hanging up, waiting, then dozing off"
+  },
+  "took_for": {
+   "loop0": "A library's code sits idle and does nothing on its own until a program calls it, then answers and goes quiet again.",
+   "loop1": "Lazy loading, where a library sits idle and does nothing until something actually calls it.",
+   "named0": "An old, dormant library that sits untouched gathering dust until some program calls it, when it still does its job.",
+   "named1": "An old, dormant legacy library that sits unused until something finally calls it, then goes back to sleep."
+  },
+  "extra": [
+   "The long stretch of dozing from 1.5 to 2.5 s could be shortened.",
+   "Some of the still, sleeping time between 1.5 and 2.5 s could go.",
+   "Much of the opening sleep from 0.5 to 2.0 s."
+  ]
+ },
+ {
+  "sketch": "card-bot-libraries",
+  "draw": "card-bot-libraries--quick",
+  "name": "Card-drawer bot",
+  "layer": "libraries",
+  "rarity": "common",
+  "means": "Symbol table: the list inside a library of every name it offers and where each one is found. The bot is asked for a name, flicks through its cards and holds up the one that matches.",
+  "picture": "ideas/d3/card-bot-libraries--sign.webp",
+  "code": "ideas/d3/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "yes",
+  "clicks": "partly",
+  "loop": 7.5,
+  "longest": 10.0,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "near",
+   "named1": "near"
+  },
+  "see": {
+   "see0": "a wooden cabinet creature with glowing eyes and a drawer mouth; wondering about something, then popping up a green-checked card as if it found it",
+   "see1": "a little wooden box robot, like a walking crate with glowing blue eyes; waddling along, rocking side to side"
+  },
+  "took_for": {
+   "loop0": "A library lookup: a program asks for a routine or package, and the library finds the ready-made one and hands it over.",
+   "loop1": "A package registry or dependency resolver looking up a requested library and finding the matching one.",
+   "named0": "A package manager or dynamic loader looking up a requested library in its index and resolving the dependency.",
+   "named1": "A library lookup: you ask for something and it finds ready-made, proven code in its collection so you don't have to write it yourself."
+  },
+  "extra": [
+   "The rolling about from 5.0 s to the end.",
+   "The waddle from 5.0 to 7.0 s.",
+   "The waddle from 5.0 to 7.0 s adds nothing to the point.",
+   "The wandering right and back after the card is found (5.0 to 7.0 s)."
+  ]
+ },
+ {
+  "sketch": "silverfish-libraries",
+  "draw": "silverfish-libraries--quick",
+  "name": "Propping silverfish",
+  "layer": "libraries",
+  "rarity": "uncommon",
+  "means": "Technical debt: taking a quick fix now and leaving the proper repair for later, until the quick fixes pile up and give way. The blocks are the quick fixes; new legs would be the proper repair.",
+  "picture": "ideas/e4/silverfish-libraries--rev.webp",
+  "code": "ideas/e4/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "no",
+  "loop": 7.0,
+  "longest": 5.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "other",
+   "loop1": "other",
+   "named0": "other",
+   "named1": "other"
+  },
+  "see": {
+   "see0": "a striped shrimp-like bug next to a little table of books; nudging at a stack of colored blocks that's propping up the table",
+   "see1": "a silverfish-like bug on a wooden shelf; lying by some colored blocks and leaning books, twitching its antennae"
+  },
+  "took_for": {
+   "loop0": "A shim: a small piece of library code slipped in to fill a gap or mismatch so that what sits on top works properly (the shrimp being a pun on it).",
+   "loop1": "A dependency chain, where a library's stuff rests on a stack of small packages and gives way when they collapse or are pulled out.",
+   "named0": "A small library that a lot of other code rests on, so that when it gives way or is pulled, everything depending on it breaks, as in the left-pad incident.",
+   "named1": "A shim or polyfill: a small piece wedged in to hold up a library that depends on something missing or mismatched, and things break when it is removed."
+  },
+  "extra": [
+   "The long hold from 3.0 to 4.5 s, where the table just stays level, and the idle stills at the end.",
+   "The long still pause with the stack standing, about 2.5 to 4.5 s, could be shortened.",
+   "The long hold from 2.5 to 4.5 s and the still rest from 5.5 s to the end could be shortened.",
+   "The long pause from 3.5 to 4.5 s while the stack just stands."
+  ]
+ },
+ {
+  "sketch": "book-gap-libraries",
+  "draw": "book-gap-libraries--quick",
+  "name": "Fragmented shelf",
+  "layer": "libraries",
+  "rarity": "uncommon",
+  "means": "External fragmentation: there is enough free memory in total, but it is split into pieces too small to use. The book is refused by every narrow gap, though the gaps together would hold it.",
+  "picture": "ideas/e4/book-gap-libraries--rev.webp",
+  "code": "ideas/e4/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "partly",
+  "loop": 7.0,
+  "longest": 4.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "other",
+   "loop1": "other",
+   "named0": "near",
+   "named1": "other"
+  },
+  "see": {
+   "see0": "a round yellow blob guy at a bookshelf; lifting a red book up to the shelf, and a red X pops up, so it seems it's not allowed or doesn't fit there",
+   "see1": "a yellow blob under a bookshelf; reading a big red book, peeking over the top"
+  },
+  "took_for": {
+   "loop0": "A dependency conflict: a package or version you want to add is incompatible with what is already installed, so it won't fit anywhere and installation fails.",
+   "loop1": "A dependency conflict: a new package or version that can't be installed alongside the libraries already there, wherever you try to fit it.",
+   "named0": "Fragmentation in package or dependency management: a library that needs one contiguous slot (or one compatible version) can't be placed because the free space or versions are scattered in small gaps, even though there seems to be room overall.",
+   "named1": "Dependency conflict: a package version that won't fit alongside what is already installed, wherever you try to put it."
+  },
+  "extra": [
+   "The third attempt and some of the walking could be cut, since two rejections already show that it fits nowhere.",
+   "One or two of the three attempts, since each makes the same point, and the slump at 5.5 s.",
+   "The third attempt and much of the walk back could be cut, since two rejections already show that it fits nowhere.",
+   "Two of the three attempts would do, though the repeats show that no gap anywhere is big enough, which fits fragmentation: free space split into pieces too small for the whole stack."
+  ]
+ }
+]

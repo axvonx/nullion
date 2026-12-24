@@ -1,0 +1,39 @@
+[
+ {
+  "sketch": "noisy-flat-ring-1",
+  "quick": "noisy-flat-ring-1--quick",
+  "differs": "A house where the tenant in the big bright window never stops singing. With every beat their window swells and the neighbours' small dark windows get squeezed.",
+  "done": "I cut the walk and the quiet start, so somebody is always hogging the building, and it now has a roof and a door so you can see at once that it is a house.",
+  "means": "Noisy neighbour: virtual machines on one computer share its processor and disks, so one greedy guest slows down all the others. Each window is one guest, and its size and light are its share."
+ },
+ {
+  "sketch": "b6-r1-knocker-ring-1",
+  "quick": "b6-r1-knocker-ring-1--quick",
+  "name": "The suspicious stopwatch",
+  "differs": "A stopwatch raps on a computer and waits for its answer. The hand runs past the green into the red, the computer lifts, and somebody purple is peeping out from underneath.",
+  "done": "I cut the walk, the jump and the filling dial, which looked like time running out, and made the hatch a computer that keeps you waiting with three dots.",
+  "means": "Timing check: a program can find out that it runs in a virtual machine because certain instructions take far too long, as the hidden layer steps in to handle them. The green slice is how long an honest answer takes, the red is too late, and the one under the computer is the hidden layer."
+ },
+ {
+  "sketch": "elephant-ring-2",
+  "quick": "elephant-ring-2--quick",
+  "differs": "It never stops fanning. The chip glows red and steams, cools to blue under its ears, and heats up again.",
+  "done": "I cut the noticing, the pleased look and the idle wait, so whenever you look it is fanning, and the chip is flatter with proper metal legs, so you can tell it is a chip.",
+  "means": "Hidden housekeeping: on many machines, laptops above all, the hidden mode has handled temperature and fan chores behind the operating system's back. The elephant cools a hot chip without being asked."
+ },
+ {
+  "sketch": "place-keeper-ring-2",
+  "quick": "place-keeper-ring-2--quick",
+  "differs": "It leaves its map pin standing, hurries over with a mop, wipes up a puddle, and hurries back to the very same spot.",
+  "done": "I cut the setting down and picking up of the pin and the sparkles, and gave it a mop it always carries, so you can see its job in any moment.",
+  "means": "Save state and the RSM instruction: on entering the hidden mode the processor stores exactly where it was, and on leaving it goes back to that very spot. The pin is the stored place and the mopping is the hidden chore."
+ },
+ {
+  "sketch": "other-window-ring-3",
+  "quick": "other-window-ring-3--quick",
+  "name": "The window onto memory",
+  "differs": "A window hangs behind a computer's memory stick. Its shutters open, the eye inside looks along the chips, copies of their noughts and ones float up into it, and the shutters close to a crack.",
+  "done": "I swapped the screen for a memory stick, because copying a screen told you a different story, cut the drifting in and out, and put the eye inside the window.",
+  "means": "Hidden access to main memory: the management processor can read the computer's memory directly, without the operating system seeing it. The eye behind the shutters is the management processor, and the noughts and ones are what it reads."
+ }
+]

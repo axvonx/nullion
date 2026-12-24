@@ -1,0 +1,170 @@
+[
+ {
+  "sketch": "comment-mangle-bytecode",
+  "draw": "comment-mangle-bytecode--quick",
+  "name": "The note wringer",
+  "layer": "bytecode",
+  "rarity": "common",
+  "means": "Comment stripping: the notes programmers write in their code are thrown away when it is compiled, so the bytecode does not contain them. The coloured bars are the code and pass through; the grey lines that start with //, the usual mark for a comment, are the notes and drop out at the side.",
+  "picture": "ideas/versions/comment-mangle-bytecode/v1.webp",
+  "code": "ideas/b1/sketches.js",
+  "code_may_be_newer": true,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "yes",
+  "clicks": "no",
+  "loop": 8.0,
+  "longest": 10.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "other",
+   "loop1": "other",
+   "named0": "other",
+   "named1": "other"
+  },
+  "see": {
+   "see0": "a little machine on legs with a red wheel, like a crank printer; cranking out a long paper tape of black marks",
+   "see1": "a little stool-legged machine with a red wheel, like a spinning contraption; turning its wheel while a pale strip trails out the side"
+  },
+  "took_for": {
+   "loop0": "A bytecode interpreter reading compiled instructions one after another and consuming each as it executes it.",
+   "loop1": "A bytecode interpreter reading compiled instructions one after another and consuming them as it executes.",
+   "named0": "A bytecode interpreter consuming instructions one by one, reading each and executing it so the program is used up as it runs.",
+   "named1": "An interpreter consuming bytecode instructions one at a time, reading and executing each so the stream is used up as it goes."
+  },
+  "extra": [
+   "The first three seconds of bobbing with the tape barely moving.",
+   "The crouching bobs in the first three seconds.",
+   "The initial idle cranking from 0 to 2.5 s and the hold from 5.5 to 7.0 s could be shortened.",
+   "The bobbing before the strip starts feeding and the long hold with the blank strip."
+  ]
+ },
+ {
+  "sketch": "sweep-shears-linker",
+  "draw": "sweep-shears-linker--quick",
+  "name": "Dead code shears",
+  "layer": "jit",
+  "rarity": "uncommon",
+  "means": "Dead code elimination: the compiler removes work whose result is never used. The bright wire lights a bulb, so it stays; the grey one leads to nothing, so it is snipped off.",
+  "picture": "ideas/e2/sweep-shears-linker--rev.webp",
+  "code": "ideas/e2/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 7.5,
+  "longest": 9.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a pair of red scissors with eyes, beside a lamp on a rack; shuffling sideways and snipping its blades open near a hanging cord",
+   "see1": "a pair of red scissors with googly eyes; snipping a spare string, leaving the lit bulb's cord alone"
+  },
+  "took_for": {
+   "loop0": "Dead code elimination: the compiler cuts out code whose result nothing uses while keeping the code the program depends on.",
+   "loop1": "Dead code elimination: the compiler cuts away code that contributes nothing while keeping the part that does useful work.",
+   "named0": "Dead code elimination: the compiler removes code that has no effect on the program's result, so behaviour is unchanged.",
+   "named1": "Dead code elimination: the JIT compiler cuts code that has no effect and keeps what is actually used."
+  },
+  "extra": [
+   "Much of the opening snipping and shuffling before the scissors approach the cords.",
+   "The snipping and hopping around before the approach and after the cut.",
+   "The opening two seconds of snipping in place could be cut.",
+   "The idle snipping and shuffling before 2.0 and after 5.0."
+  ]
+ },
+ {
+  "sketch": "cuckoo-linker",
+  "draw": "cuckoo-linker--quick",
+  "name": "Preload cuckoo",
+  "layer": "linker",
+  "rarity": "rare",
+  "means": "Library preloading (LD_PRELOAD): a library loaded ahead of the others can answer calls meant for them. The big chick has pushed into the nest and takes the worm meant for the small one.",
+  "picture": "ideas/versions/cuckoo-linker/v3.webp",
+  "code": "ideas/a3/sketches.js",
+  "code_may_be_newer": true,
+  "owner_kept": false,
+  "owner_note": "not sure what the white dots on the bird are",
+  "sees": "no",
+  "clicks": "alone",
+  "loop": 8.5,
+  "longest": 12.5,
+  "fun": 3.8,
+  "graded": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a purple mother bird on a nest with yellow chicks; a chick pulls a worm out of the dirt while the big bird opens its beak wide",
+   "see1": "a purple mother bird with an eggshell cap, sitting on a nest with chicks; sitting while little yellow chicks peck around; one seems to tuck in under her"
+  },
+  "took_for": {
+   "loop0": "Symbol interposition (as with LD_PRELOAD): an impostor library takes the real one's place, like a cuckoo chick, and receives the calls meant for the original.",
+   "loop1": "Symbol interposition (as with LD_PRELOAD): an intruding library's definition takes the place of the real one, so calls meant for the original go to the impostor.",
+   "named0": "LD_PRELOAD symbol interposition: a preloaded library sits in the nest, pushes the real one aside and receives the calls (the food) meant for the genuine symbol.",
+   "named1": "LD_PRELOAD symbol interposition: a library loaded first takes the place of the real one (like a cuckoo pushing out the rightful chick), so the calls and resources meant for the original go to the intruder."
+  },
+  "extra": [
+   "The closed-eyed rest and the parent's slow return from about 6.0 to 7.0 s.",
+   "Much of the parent's slow flight back down and the pause from 6.0 to 7.0 s.",
+   "The long sleepy settle and reset from about 6.0 to 8.5 s could be shortened.",
+   "The long closed-eyes rest and landing from 6.0 to 7.0 s could be shortened."
+  ]
+ },
+ {
+  "sketch": "missing-piece-linker",
+  "draw": "missing-piece-linker--quick",
+  "name": "Lost piece",
+  "layer": "linker",
+  "rarity": "uncommon",
+  "means": "Undefined symbol: a program asks for a function that no loaded library provides, so it cannot start or stops with an error. The jigsaw piece tries every side against the post and nothing fits.",
+  "picture": "ideas/d3/missing-piece-linker--sign.webp",
+  "code": "ideas/d3/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 8.0,
+  "longest": 6.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a green jigsaw-piece creature with legs; trying to plug into a grey post, getting a red X, changing its top bumps to retry",
+   "see1": "a green puzzle piece with eyes and legs; walking away from a grey post with a notch that looks like its matching slot"
+  },
+  "took_for": {
+   "loop0": "Symbol resolution: the dynamic linker tries to match a library or symbol to the slot that needs it, and fails when the interface or version does not fit (an unresolved symbol).",
+   "loop1": "A failed symbol resolution in dynamic linking, where no available definition matches the interface the program expects, as with an ABI or version mismatch.",
+   "named0": "Unresolved symbol: the dynamic linker searches for a matching definition, finds none that fits, and reports an undefined-symbol or load error.",
+   "named1": "An unresolved symbol: the dynamic linker finds no matching definition for a reference, so the library or symbol fails to link."
+  },
+  "extra": [
+   "The walk back and turning from 5.5 to 8.0 s could be shortened.",
+   "One of the three failed tries and part of the walk back could go.",
+   "The third rejection and some of the walking in and out.",
+   "The third attempt and some of the walking in and out."
+  ]
+ }
+]

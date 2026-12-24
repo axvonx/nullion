@@ -1,0 +1,56 @@
+[
+ {
+  "sketch": "relay-moth-drivers",
+  "quick": "relay-moth-drivers--quick",
+  "name": "The moth in the logbook",
+  "differs": "A moth is stuck to a page of a notebook dated 9/9 by a strip of tape. It flaps and tugs, the tape holds, and it gives you a tired look.",
+  "done": "I dropped the relay, the whack and the stars, which told a story about something being triggered, and drew you the famous page itself: the moth taped into the logbook.",
+  "means": "The first “actual case of bug being found”: on 9 September 1947 a moth was discovered in a relay of the Harvard Mark II computer and taped into the logbook. Hence the moth, the strip of tape and the date on the page."
+ },
+ {
+  "sketch": "shim-bot-drivers",
+  "quick": "shim-bot-drivers--quick",
+  "name": "The wobbly washing machine",
+  "differs": "A washing machine with one short leg bangs from side to side. It slides a yellow doorstop under the short leg, which lifts it level, and it purrs along with its eyes shut until the doorstop works loose.",
+  "done": "I turned the one-eyed box into a washing machine so you can tell at once what is wobbling, made the tilt big and the wedge a plain yellow doorstop, and cut the walk, the kick and the tick.",
+  "means": "Hardware quirks: some devices are made slightly wrong and cannot be changed, so the driver carries a small workaround for each. The machine with the short leg is the faulty device and the doorstop is the workaround."
+ },
+ {
+  "sketch": "replay-reel-bus-fabric",
+  "quick": "replay-reel-bus-fabric--quick",
+  "differs": "A parcel slides down the line and arrives broken. The copy hops off the reel's head, goes down the same line and gets in.",
+  "done": "I took away the arm, the winding up and the long sad pause, and gave the line a box at the far end, so you see the whole exchange in about three seconds instead of seven and a half.",
+  "means": "Link-level retry (the replay buffer): each end of a PCI Express link keeps a copy of every packet until the other end confirms it arrived intact. The parcel is the packet and the one on the reel's head is the copy."
+ },
+ {
+  "sketch": "posted-swift-bus-fabric",
+  "quick": "posted-swift-bus-fabric--quick",
+  "name": "The swift that never waits",
+  "differs": "A swift with a post bag flies past one post box after another and drops a letter into each without slowing down.",
+  "done": "I cut the approach and the exit: the bird is always in view, always delivering, and you get a new letter every two seconds or so.",
+  "means": "Posted write: on PCI Express, a write to memory is sent off and no answer ever comes back. The swift drops each letter in its box and flies on without waiting."
+ },
+ {
+  "sketch": "b6-ept-chalk-ept",
+  "quick": "b6-ept-chalk-ept--quick",
+  "name": "The dripping paint tin",
+  "differs": "A dripping tin of pink paint hops along a row of clean tiles. Every tile it lands on turns pink, and the one it jumps over stays clean.",
+  "done": "I made the tin can a paint tin, so you see why its feet leave marks, and cut the way back and the tiles that flew off.",
+  "means": "Dirty bits: the processor marks every page that has been written to, so a virtual machine can be moved to another host by copying again only what changed. The pink tiles are the changed pages and the clean ones need no second copy."
+ },
+ {
+  "sketch": "tile-hopper-ept",
+  "quick": "tile-hopper-ept--quick",
+  "differs": "It puts a foot out over a missing tile and gets a fright, the tile drops in, and it hops on to the next gap.",
+  "done": "I cut the hops before and after, so you always find it next to a gap, with the tile landing about a second into a three-second loop. I also gave it longer ears so it is plainly a bunny.",
+  "means": "EPT violation: a virtual machine touches memory the host has not mapped yet, the processor hands over to the hypervisor, it fills in the page, and the same instruction is tried again. The green tiles are the pages filled in on demand."
+ },
+ {
+  "sketch": "centipede-ept",
+  "quick": "centipede-ept--quick",
+  "name": "A walk for every step",
+  "differs": "The big centipede holds a foot in the air and looks back while a little one walks the row of tiles on its back. Only when the little one is across does the big one take a single step.",
+  "done": "I halved the loop, laid the same tiles on its back as on the floor so you see one walk inside another, and made the big one visibly wait. The new name says the rest.",
+  "means": "Two-dimensional page walk: inside a virtual machine every step through the guest's page tables needs its own walk through the host's tables, up to 24 memory reads instead of 4. The big one is the guest's walk and the little one is the host's."
+ }
+]

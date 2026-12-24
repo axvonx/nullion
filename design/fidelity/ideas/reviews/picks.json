@@ -1,9 +1,9 @@
 {
- "shuffle-buntings@internet": {
+ "giraffe@internet+2": {
   "pick": "keep",
-  "version": "sign",
+  "version": "v3",
   "note": "",
-  "sketch": "shuffle-buntings-internet"
+  "sketch": "giraffe-internet"
  },
  "full-windsock@internet": {
   "pick": "keep",
@@ -11,17 +11,23 @@
   "note": "",
   "sketch": "full-windsock-internet"
  },
- "marmot@internet+2": {
-  "pick": "keep",
-  "version": "sign",
-  "note": "",
-  "sketch": "marmot-internet"
- },
  "echo-hare@internet": {
   "pick": "keep",
   "version": "v1",
   "note": "",
   "sketch": "echo-hare-internet"
+ },
+ "syn-penguins@internet": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "syn-penguins-internet"
+ },
+ "two-generals@internet": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "two-generals-internet"
  },
  "slime-mould@internet": {
   "pick": "keep",
@@ -47,59 +53,29 @@
   "note": "",
   "sketch": "squeezebox-internet"
  },
- "giraffe@internet+2": {
-  "pick": "keep",
-  "version": "v3",
-  "note": "",
-  "sketch": "giraffe-internet"
- },
- "dark-mode-pigeon@browser": {
+ "shuffle-buntings@internet": {
   "pick": "keep",
   "version": "sign",
   "note": "",
-  "sketch": "dark-mode-pigeon-browser"
+  "sketch": "shuffle-buntings-internet"
  },
- "refresh-finch@browser": {
+ "marmot@internet+2": {
   "pick": "keep",
   "version": "sign",
   "note": "",
-  "sketch": "refresh-finch-browser"
- },
- "private-fox@browser": {
-  "pick": "keep",
-  "version": "sign",
-  "note": "",
-  "sketch": "private-fox-browser"
- },
- "late-frame@browser": {
-  "pick": "keep",
-  "version": "sign",
-  "note": "",
-  "sketch": "late-frame-browser"
- },
- "teapot-418@browser": {
-  "pick": "keep",
-  "version": "sign",
-  "note": "",
-  "sketch": "teapot-418-browser"
- },
- "cookie-mouse@browser": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "cookie-mouse-browser"
- },
- "endless-roll@browser": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "endless-roll-browser"
+  "sketch": "marmot-internet"
  },
  "fetch-dog@browser+2": {
   "pick": "keep",
   "version": "v1",
   "note": "",
   "sketch": "fetch-dog-browser"
+ },
+ "tick-bot@browser": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "tick-bot-browser"
  },
  "angler@browser+2": {
   "pick": "keep",
@@ -113,17 +89,53 @@
   "note": "",
   "sketch": "hoop-snake-browser"
  },
- "unsaved-door@application": {
+ "late-frame@browser": {
   "pick": "keep",
-  "version": "simple",
+  "version": "sign",
   "note": "",
-  "sketch": "unsaved-door-application"
+  "sketch": "late-frame-browser"
  },
- "sloth@application+2": {
+ "cookie-mouse@browser": {
   "pick": "keep",
-  "version": "simple",
+  "version": "v1",
   "note": "",
-  "sketch": "sloth-application"
+  "sketch": "cookie-mouse-browser"
+ },
+ "dark-mode-pigeon@browser": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "dark-mode-pigeon-browser"
+ },
+ "refresh-finch@browser": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "refresh-finch-browser"
+ },
+ "endless-roll@browser": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "endless-roll-browser"
+ },
+ "private-fox@browser": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "private-fox-browser"
+ },
+ "teapot-418@browser": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "teapot-418-browser"
+ },
+ "unsaved-door@application": {
+  "pick": "drop",
+  "version": "simple",
+  "note": "i feel like this is another abstract critter with a long time to pay off. critters should either be at least (1) instantly understandable visually, with the animation/payoff just being an extra detail for fun (so longer is ok) or (2) have the animation be quicker so the critter doesn't need to have immediate understanding. here, a door doesn't speak to \"exit application\" quickly and the animation is long, so we drop it, you can apply this critique to other critters and choose what else might need to get dropped",
+  "sketch": "unsaved-door-application"
  },
  "bell-bird@application": {
   "pick": "keep",
@@ -132,34 +144,16 @@
   "sketch": "bell-bird-application"
  },
  "loading-hen@application": {
-  "pick": "change",
-  "version": "v1",
-  "note": "I do not get why the hen has spikes, revise/remove that",
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
   "sketch": "loading-hen-application"
  },
- "bin-bot@application": {
+ "frozen-snail@application": {
   "pick": "keep",
   "version": "v1",
   "note": "",
-  "sketch": "bin-bot-application"
- },
- "drag-trunk@application": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "drag-trunk-application"
- },
- "bouncing-slab@application": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "bouncing-slab-application"
- },
- "cat@application": {
-  "pick": "keep",
-  "version": "v2",
-  "note": "",
-  "sketch": "cat-application"
+  "sketch": "frozen-snail-application"
  },
  "hermit@application+2": {
   "pick": "keep",
@@ -167,23 +161,35 @@
   "note": "",
   "sketch": "hermit-window"
  },
- "hat-toad@bytecode": {
+ "sloth@application+2": {
+  "pick": "keep",
+  "version": "simple",
+  "note": "",
+  "sketch": "sloth-application"
+ },
+ "cat@application": {
+  "pick": "keep",
+  "version": "v2",
+  "note": "",
+  "sketch": "cat-application"
+ },
+ "drag-trunk@application": {
   "pick": "keep",
   "version": "v1",
   "note": "",
-  "sketch": "hat-toad-bytecode"
+  "sketch": "drag-trunk-application"
  },
- "peephole-frame@bytecode": {
-  "pick": "drop",
-  "version": "sign",
-  "note": "feels more like browser than bytecode. but that's ok",
-  "sketch": "peephole-frame-bytecode"
- },
- "sum-nutcracker@bytecode": {
+ "bin-bot@application": {
   "pick": "keep",
   "version": "v1",
   "note": "",
-  "sketch": "sum-nutcracker-bytecode"
+  "sketch": "bin-bot-application"
+ },
+ "bouncing-slab@application": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "bouncing-slab-application"
  },
  "comment-mangle@bytecode": {
   "pick": "keep",
@@ -191,11 +197,41 @@
   "note": "",
   "sketch": "comment-mangle-bytecode"
  },
+ "tile-hopper@bytecode": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "tile-hopper-bytecode"
+ },
+ "newt@bytecode+2": {
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
+  "sketch": "newt-bytecode"
+ },
  "hound@bytecode+2": {
   "pick": "keep",
   "version": "sign",
   "note": "",
   "sketch": "hound-bytecode"
+ },
+ "hat-toad@bytecode": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "hat-toad-bytecode"
+ },
+ "sum-nutcracker@bytecode": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "sum-nutcracker-bytecode"
+ },
+ "peephole-frame@bytecode": {
+  "pick": "drop",
+  "version": "sign",
+  "note": "feels more like browser than bytecode. but that's ok",
+  "sketch": "peephole-frame-bytecode"
  },
  "coffee-beetle@bytecode": {
   "pick": "drop",
@@ -203,11 +239,23 @@
   "note": "kind of cheesy to do a java bean. reads as a coffee bug and the connection to a programming language isn't clear",
   "sketch": "coffee-beetle-bytecode"
  },
- "newt@bytecode+2": {
-  "pick": "change",
-  "version": "v1",
-  "note": "I like the animation and character, but crawling from water to land doesn't really give \"Write once, run anywhere\" vibes",
-  "sketch": "newt-bytecode"
+ "loop-unroller@jit": {
+  "pick": "keep",
+  "version": "simple",
+  "note": "",
+  "sketch": "loop-unroller-jit"
+ },
+ "rut-roller@jit": {
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
+  "sketch": "rut-roller-jit"
+ },
+ "sweep-shears@linker": {
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
+  "sketch": "sweep-shears-linker"
  },
  "warmup-moth@jit": {
   "pick": "keep",
@@ -221,11 +269,11 @@
   "note": "",
   "sketch": "skate-bot-jit"
  },
- "rut-roller@jit": {
-  "pick": "change",
-  "version": "v1",
-  "note": "haha, a silly guy. it just doesn't feel very \"active\"/dynamic in running",
-  "sketch": "rut-roller-jit"
+ "chameleon@jit+2": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "chameleon-jit"
  },
  "errand-smith@jit": {
   "pick": "drop",
@@ -239,59 +287,11 @@
   "note": "Doesn't read easily",
   "sketch": "snail-jit"
  },
- "chameleon@jit+2": {
-  "pick": "keep",
-  "version": "sign",
-  "note": "",
-  "sketch": "chameleon-jit"
- },
- "loop-unroller@jit": {
-  "pick": "keep",
-  "version": "simple",
-  "note": "",
-  "sketch": "loop-unroller-jit"
- },
  "stencil-walker@jit": {
   "pick": "drop",
   "version": "v2",
   "note": "I don't really get this as a means for the analogy",
   "sketch": "stencil-walker-jit"
- },
- "whistle-bird@runtime": {
-  "pick": "keep",
-  "version": "sign",
-  "note": "",
-  "sketch": "whistle-bird-runtime"
- },
- "moss-back@runtime": {
-  "pick": "keep",
-  "version": "sign",
-  "note": "",
-  "sketch": "moss-back-runtime"
- },
- "one-key@runtime": {
-  "pick": "keep",
-  "version": "simple",
-  "note": "",
-  "sketch": "one-key-runtime"
- },
- "lazy-parcel@runtime": {
-  "pick": "drop",
-  "version": "sign",
-  "note": "Looks like an amazon package or something. Unclear.",
-  "sketch": "lazy-parcel-runtime"
- },
- "blobfish@runtime": {
-  "pick": "keep",
-  "version": "v2",
-  "note": "",
-  "sketch": "blobfish-runtime"
- },
- "self-ladder@runtime": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "self-ladder-runtime"
  },
  "pack-rat@runtime+2": {
   "pick": "keep",
@@ -299,16 +299,40 @@
   "note": "",
   "sketch": "pack-rat-runtime"
  },
- "walrus@runtime+2": {
-  "pick": "change",
+ "sandbox-jerboa@runtime": {
+  "pick": "keep",
   "version": "v1",
-  "note": "Memory compaction? I don't think that fits so much for JIT compiler as much as it does MM in the OS or OS userspace (kcompactd)",
-  "sketch": "walrus-runtime"
+  "note": "",
+  "sketch": "sandbox-jerboa-runtime"
+ },
+ "moss-back@runtime": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "moss-back-runtime"
+ },
+ "blobfish@runtime": {
+  "pick": "keep",
+  "version": "v2",
+  "note": "",
+  "sketch": "blobfish-runtime"
+ },
+ "hot-potato@runtime": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "these blob folk seem to be a recurring character. maybe some potential for cross-layer overlap/sharing?",
+  "sketch": "hot-potato-runtime"
+ },
+ "pointer-dog@runtime": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "pointer-dog-runtime"
  },
  "hoop-snake@runtime": {
-  "pick": "change",
-  "version": "v1",
-  "note": "It reads to me as \"cyclic dependency\" but maybe you can play into that more",
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
   "sketch": "hoop-snake-runtime"
  },
  "fern@runtime+2": {
@@ -317,35 +341,77 @@
   "note": "",
   "sketch": "fern-runtime"
  },
- "card-bot@libraries": {
+ "leshy@runtime": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "leshy-runtime"
+ },
+ "one-key@runtime": {
+  "pick": "keep",
+  "version": "simple",
+  "note": "",
+  "sketch": "one-key-runtime"
+ },
+ "whistle-bird@runtime": {
   "pick": "keep",
   "version": "sign",
   "note": "",
-  "sketch": "card-bot-libraries"
+  "sketch": "whistle-bird-runtime"
  },
- "dust-sleeper@libraries": {
-  "pick": "change",
+ "self-ladder@runtime": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "self-ladder-runtime"
+ },
+ "lazy-parcel@runtime": {
+  "pick": "drop",
   "version": "sign",
-  "note": "It seems to just \"wake up\" on its own, not by an alarm or something. Old code doesn't just magically \"start\", something has to call it",
-  "sketch": "dust-sleeper-libraries"
+  "note": "Looks like an amazon package or something. Unclear.",
+  "sketch": "lazy-parcel-runtime"
  },
  "runaway-quill@libraries": {
-  "pick": "change",
-  "version": "simple",
-  "note": "maybe have it show up at MM too",
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
   "sketch": "runaway-quill-libraries"
  },
- "book-gap@libraries": {
-  "pick": "change",
-  "version": "sign",
-  "note": "more internal fragmentation analogies above MM? probably move it, though this analogy works in libraries so keep it here, same as the quill guy",
-  "sketch": "book-gap-libraries"
+ "stand-in@linker": {
+  "pick": "drop",
+  "version": "rev",
+  "note": "I think this is too specific and doesn't exactly mean polyfill, which itself is a niche, largely browser feature",
+  "sketch": "stand-in-linker"
+ },
+ "tag-along-books@libraries": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "tag-along-books-libraries"
  },
  "silverfish@libraries+2": {
-  "pick": "change",
-  "version": "sign",
-  "note": "again, bit rot seems to be a deeper layer thing to me. this could work but with a different analogy of tech debt",
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
   "sketch": "silverfish-libraries"
+ },
+ "book-gap@libraries": {
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
+  "sketch": "book-gap-libraries"
+ },
+ "dust-sleeper@libraries": {
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
+  "sketch": "dust-sleeper-libraries"
+ },
+ "hoop-snake-libs@libraries": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "hoop-snake-libs-libraries"
  },
  "book-flapper@libraries": {
   "pick": "keep",
@@ -353,11 +419,17 @@
   "note": "",
   "sketch": "book-flapper-libraries"
  },
- "hallucigenia@libraries": {
-  "pick": "drop",
-  "version": "v1",
-  "note": "doesn't really communicate that idea properly. you don't exactly just \"start executing a program backwards\"",
-  "sketch": "hallucigenia-libraries"
+ "card-bot@libraries": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "card-bot-libraries"
+ },
+ "ant@libraries+2": {
+  "pick": "keep",
+  "version": "v2",
+  "note": "",
+  "sketch": "ant-libraries"
  },
  "tear-calendar@libraries": {
   "pick": "keep",
@@ -371,10 +443,172 @@
   "note": "too abstract to communicate \"This is the vendor\"",
   "sketch": "kangaroo-libraries"
  },
- "ant@libraries+2": {
+ "hallucigenia@libraries": {
+  "pick": "drop",
+  "version": "v1",
+  "note": "doesn't really communicate that idea properly. you don't exactly just \"start executing a program backwards\"",
+  "sketch": "hallucigenia-libraries"
+ },
+ "mole@linker+2": {
   "pick": "keep",
-  "version": "v2",
+  "version": "rev",
   "note": "",
-  "sketch": "ant-libraries"
+  "sketch": "mole-linker"
+ },
+ "shared-socket@linker": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "shared-socket-linker"
+ },
+ "blobfish@linker": {
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
+  "sketch": "blobfish-linker"
+ },
+ "two-trip-pigeon@linker": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "two-trip-pigeon-linker"
+ },
+ "missing-piece@linker": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "missing-piece-linker"
+ },
+ "cuckoo@linker+2": {
+  "pick": "change",
+  "version": "v3",
+  "note": "not sure what the white dots on the bird are",
+  "sketch": "cuckoo-linker"
+ },
+ "section-needle@linker": {
+  "pick": "drop",
+  "version": "simple",
+  "note": "",
+  "sketch": "section-needle-linker"
+ },
+ "dipping-bird@userspace": {
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
+  "sketch": "dipping-bird-userspace"
+ },
+ "grep-magnet@userspace": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "grep-magnet-userspace"
+ },
+ "cage-gerbil@userspace": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "cage-gerbil-userspace"
+ },
+ "rabbit@userspace+2": {
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
+  "sketch": "rabbit"
+ },
+ "possum@userspace+2": {
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
+  "sketch": "possum-userspace"
+ },
+ "core-cast@userspace": {
+  "pick": "drop",
+  "version": "rev",
+  "note": "rather visually complex and busy, there is a long sequence to watch and payoff, same critique as the door from earlier",
+  "sketch": "core-cast-userspace"
+ },
+ "hermit@userspace+2": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "hermit-container"
+ },
+ "pipe-inchworm@userspace": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "pipe-inchworm-userspace"
+ },
+ "hangup-umbrella@userspace": {
+  "pick": "drop",
+  "version": "simple",
+  "note": "",
+  "sketch": "hangup-umbrella-userspace"
+ },
+ "raccoon@kernel+2": {
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
+  "sketch": "raccoon-kernel"
+ },
+ "cat@kernel+2": {
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
+  "sketch": "cat-kernel"
+ },
+ "dormouse@kernel+2": {
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
+  "sketch": "dormouse-kernel"
+ },
+ "stone-sleeper@kernel": {
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
+  "sketch": "stone-sleeper-kernel"
+ },
+ "panic-hen@kernel": {
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
+  "sketch": "panic-hen-kernel"
+ },
+ "heron@kernel+2": {
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
+  "sketch": "heron-kernel"
+ },
+ "idle-bot@kernel": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "idle-bot-kernel"
+ },
+ "two-part-porter@kernel": {
+  "pick": "drop",
+  "version": "sign",
+  "note": "",
+  "sketch": "two-part-porter-kernel"
+ },
+ "ring-lizard@kernel-entry+2": {
+  "pick": "drop",
+  "version": "v1",
+  "note": "",
+  "sketch": "ring-lizard-kernel-entry"
+ },
+ "two-face-post@kernel-entry": {
+  "pick": "drop",
+  "version": "sign",
+  "note": "",
+  "sketch": "two-face-post-kernel-entry"
+ },
+ "signal-jack@kernel-entry": {
+  "pick": "drop",
+  "version": "sign",
+  "note": "",
+  "sketch": "signal-jack-kernel-entry"
  }
 }

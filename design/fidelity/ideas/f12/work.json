@@ -1,0 +1,296 @@
+[
+ {
+  "sketch": "wafer-roller-litho",
+  "draw": "wafer-roller-litho--quick",
+  "name": "Flat-sided roller",
+  "layer": "litho",
+  "rarity": "common",
+  "means": "Silicon wafer: the thin round slice that chips are printed on. The flat edge is a real mark that shows which way the crystal runs; today's larger wafers use a small notch instead.",
+  "picture": "ideas/e17/wafer-roller-litho--rev.webp",
+  "code": "ideas/e17/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "yes",
+  "clicks": "partly",
+  "loop": 6.0,
+  "longest": 8.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "other",
+   "named0": "near",
+   "named1": "near"
+  },
+  "see": {
+   "see0": "a little round silicon wafer with a face, rainbow grid of chips; rocking and tilting side to side on the spot",
+   "see1": "a shiny silicon wafer with a face and a grid of chips; wobbling gently and going from wide-eyed to sleepy"
+  },
+  "took_for": {
+   "loop0": "A silicon wafer diced into a grid of chips, whose flat edge marks the orientation of the crystal lattice.",
+   "loop1": "Wafer spin coating, where the wafer is spun to spread a thin, even film of photoresist that shimmers with interference colours.",
+   "named0": "The wafer flat: a straight edge ground onto a silicon wafer to mark its crystal orientation so that machines can align it.",
+   "named1": "The wafer flat: a straight edge cut into a silicon wafer to mark its crystal orientation so machines can align it."
+  },
+  "extra": [
+   "The long dozing at the start, from 0.0 to 1.0 s.",
+   "The dashes underneath and the eyes closing.",
+   "The sleepy eyes at the start and end.",
+   "The long sleepy stillness from 0 to 1.5 s."
+  ]
+ },
+ {
+  "sketch": "seed-spider-litho",
+  "draw": "seed-spider-litho--quick",
+  "name": "Crystal puller",
+  "layer": "litho",
+  "rarity": "uncommon",
+  "means": "Czochralski process: the silicon for chips is grown by dipping a small seed crystal into molten silicon and slowly pulling it up, with one large crystal forming beneath it. The bead dips and draws the crystal out of the pool.",
+  "picture": "ideas/e17/seed-spider-litho--rev.webp",
+  "code": "ideas/e17/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 9.0,
+  "fun": 3.2,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "an orange bulb-headed guy hanging from a string over a molten dish; slowly pulling a silver crystal up out of the melt",
+   "see1": "an orange bulb-headed critter over a metal cylinder; looking down as the cylinder sinks into its base, leaving it floating"
+  },
+  "took_for": {
+   "loop0": "The Czochralski process, where a seed crystal is dipped into molten silicon and slowly pulled up to grow a single-crystal ingot.",
+   "loop1": "Czochralski crystal growth, where a seed crystal is dipped into molten silicon and slowly pulled up to form a single-crystal ingot for wafers.",
+   "named0": "The Czochralski process: a seed crystal is dipped in molten silicon and slowly pulled up to grow a single-crystal ingot.",
+   "named1": "Czochralski crystal growth, pulling a single-crystal silicon ingot from molten silicon to make wafers."
+  },
+  "extra": [
+   "The initial descent can be shortened, and the hold from 5.0 to 5.5 s could go.",
+   "The pause near the top from 5.0 to 5.5 s could be trimmed.",
+   "The waiting at the bottom around 1.0 to 2.0 s and the hold on the finished ingot from 5.0 to 5.5 s.",
+   "The hold on the fully grown ingot from 4.5 to 5.5 s."
+  ]
+ },
+ {
+  "sketch": "firefly-litho",
+  "draw": "firefly-litho--quick",
+  "name": "Safelight firefly",
+  "layer": "litho",
+  "rarity": "rare",
+  "means": "Yellow light in chip factories: the coating that takes the print (photoresist) reacts to blue and ultraviolet light, so those rooms are lit yellow. The yellow firefly may shine on a plate; the blue one spoils it.",
+  "picture": "ideas/e17/firefly-litho--rev.webp",
+  "code": "ideas/e17/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "named",
+  "loop": 6.0,
+  "longest": 8.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "near",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "two bees, one yellow and one blue, over little purple boxes; hovering and flapping while beaming light down onto the boxes",
+   "see1": "two bees, one yellow and one blue, each over a little screen; hovering while the blue one's blank screen rises and gets the same symbol as the yellow one's"
+  },
+  "took_for": {
+   "loop0": "Flash memory or EPROM-style erasing and rewriting, or possibly DRAM or radiation-induced bit changes, where one cell loses its stored data and another keeps it: perhaps photolithography, with light exposing a resist-covered mask.",
+   "loop1": "Photolithography: photoresist is exposed by short-wavelength (blue or UV) light but not by yellow light, which is why chip fabs are lit in yellow.",
+   "named0": "Photolithography: yellow safelight doesn't expose photoresist, while blue or UV light does, which is why fabs use yellow lighting.",
+   "named1": "Photolithography: resist is exposed by blue or UV light but is unaffected by yellow safelight, which is why fabs are lit yellow."
+  },
+  "extra": [
+   "The tile rising on its peg and the long hover after it.",
+   "The tile replacement at 5.0 to 5.5 s is only there to reset the loop.",
+   "The tile lifting and re-patterning at 5.0–5.5 s is only a reset.",
+   "The tile swap at 4.5–5.5 s, which only resets the loop."
+  ]
+ },
+ {
+  "sketch": "bg-dots-bandgap",
+  "draw": "bg-dots-bandgap--quick",
+  "name": "Nest of glass balls",
+  "layer": "bandgap",
+  "rarity": "uncommon",
+  "means": "Quantum dots: in a tiny enough speck of semiconductor, size alone sets the colour of its light, and the smaller the speck the bluer. The big ball lights red, the smallest blue.",
+  "picture": "ideas/c9/bg-dots-bandgap--simple.webp",
+  "code": "ideas/c9/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 6.0,
+  "longest": 6.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a stack of blue bubble balls with sleepy eyes, like a snowman; wobbling and swaying, with the bottom ball flushing pinkish",
+   "see1": "a stack of colored balls with googly eyes on top; wobbling, then all the color drains to gray"
+  },
+  "took_for": {
+   "loop0": "Quantum dots: the smaller the particle, the wider its band gap, so it glows with bluer, higher-energy light.",
+   "loop1": "Quantum dots: a smaller nanocrystal has a wider band gap, so it emits bluer light while a larger one emits redder light.",
+   "named0": "Electrons in quantum dots or energy levels emitting light whose colour depends on the band gap, with smaller balls having a wider gap and so bluer light.",
+   "named1": "Quantum dots, where the size of a nanocrystal sets its band gap, so larger ones glow red and smaller ones blue."
+  },
+  "extra": [
+   "Most of the grey wobbling in the first 2.5 s.",
+   "Most of the grey swaying before the colours start.",
+   "The long grey wobble from 0 to 2.5 s could be cut down.",
+   "The long grey wobble before the colours start (0 to 2.5 s) could be much shorter."
+  ]
+ },
+ {
+  "sketch": "bg-wide-bandgap",
+  "draw": "bg-wide-bandgap--quick",
+  "name": "Tall-step stools",
+  "layer": "bandgap",
+  "rarity": "common",
+  "means": "Wide band gap materials, such as the gallium nitride in small phone chargers: electrons need a bigger jump to get loose, so the material stays in control in heat that makes silicon conduct by itself. The same heat lifts the marble onto the near step but not onto the far one.",
+  "picture": "ideas/e17/bg-wide-bandgap--rev.webp",
+  "code": "ideas/e17/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "partly",
+  "loop": 5.6,
+  "longest": 8.6,
+  "fun": 2.8,
+  "graded": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "near",
+   "named1": "near"
+  },
+  "see": {
+   "see0": "two blocky pipe-like creatures with googly eyes, brown and teal, on a red base; watching little yellow balls hop up from their low seats",
+   "see1": "two blocky chair-like critters, short brown and tall teal; watching yellow balls drop onto seats as the floor cools red to blue"
+  },
+  "took_for": {
+   "loop0": "Semiconductor versus insulator: heat gives an electron enough energy to cross a small band gap into the conduction band, but not a large one.",
+   "loop1": "A band gap: with thermal energy, electrons can jump a small gap into the conduction band (semiconductor) but cannot cross a large one (insulator).",
+   "named0": "Band gap width: with thermal energy, electrons can jump a small gap into the conduction band (semiconductor) but not a large one (insulator).",
+   "named1": "A small versus a large band gap: thermal energy can lift electrons into the conduction band of a semiconductor but not across the wide gap of an insulator."
+  },
+  "extra": [
+   "The repeated hops from 3.0 to 4.5 s add little.",
+   "The second half of the hot phase, where the same hops repeat.",
+   "The eyes and the repeated hops after the first successful one.",
+   "The long warm-up before the first jump and some of the repeated hops."
+  ]
+ },
+ {
+  "sketch": "spare-bead-bandgap",
+  "draw": "spare-bead-bandgap--quick",
+  "name": "Spare bead",
+  "layer": "bandgap",
+  "rarity": "common",
+  "means": "Doping: a phosphorus atom placed in silicon has five outer electrons where the crystal needs four, so one is left over and free to carry current. Four hands are full, and the fifth bead keeps getting away.",
+  "picture": "ideas/c9/spare-bead-bandgap.webp",
+  "code": "ideas/c9/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "named",
+  "loop": 6.0,
+  "longest": 4.0,
+  "fun": 3.0,
+  "graded": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "other",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a blue atom-like guy with four bonds; getting bonked by a yellow ball, probably an electron, which bounces off as he goes wide-eyed",
+   "see1": "a round blue blob with knobbed arms and a yellow ball on top; waddling sideways on its little feet, probably some electron-ish critter"
+  },
+  "took_for": {
+   "loop0": "A donor atom in doped silicon: four arms are the bonds, and the yellow ball is the spare fifth electron, only loosely held and easily set free into the conduction band.",
+   "loop1": "An electron bound to a semiconductor atom gets small kicks of energy but not enough to cross the band gap into conduction, so it falls back.",
+   "named0": "An n-type donor atom such as phosphorus in silicon: four electrons make bonds and the fifth is spare, loosely held and easily freed to conduct.",
+   "named1": "An n-type donor atom such as phosphorus in silicon: four electrons go into bonds and the spare fifth is so loosely held that it easily breaks free to conduct."
+  },
+  "extra": [
+   "One of the two head bounces.",
+   "The roll down the side and recovery from 3.0 to 4.5 s, which muddies the idea.",
+   "The second head toss repeats the first and could go.",
+   "One of the two head bounces could go."
+  ]
+ },
+ {
+  "sketch": "la-hide-landauer",
+  "draw": "la-hide-landauer--quick",
+  "name": "Tiled bubble",
+  "layer": "landauer",
+  "rarity": "rare",
+  "means": "Holographic bound: the most information a region of space can hold depends on its surface, not its volume, and black holes reach that limit. The ball swallows a 1 and gains one tile of skin.",
+  "picture": "ideas/d16/la-hide-landauer--sign.webp",
+  "code": "ideas/d16/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "no",
+  "clicks": "named",
+  "loop": 6.0,
+  "longest": 8.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a dark ball covered in blue tiles with a single eyeball; rolling or turning, its eye and yellow bits drifting around the surface",
+   "see1": "a dark ball covered in blue tiles, with one eye; rolling around with a yellow \"1\" tag, then shrinking as the tag vanishes and its eye closes"
+  },
+  "took_for": {
+   "loop0": "Landauer's limit and the holographic-style idea of storing a bit: taking in and holding a 1, then erasing it costs energy, seen as the bit vanishing while a tiny speck of heat is given off.",
+   "loop1": "Landauer's principle: erasing a stored bit has an unavoidable minimum energy cost, released as heat.",
+   "named0": "The holographic or Landauer-style idea that each bit stored takes a patch of surface area, so adding one bit makes the bounding sphere (like a black hole horizon) grow by one tile, and erasing it has a cost.",
+   "named1": "Landauer's principle or the holographic bound: a bit of information is stored on the surface and grows it, and erasing it has an unavoidable energy cost."
+  },
+  "extra": [
+   "The long stretch of the eye wandering around while holding the 1 (about 3.0 to 4.5 s).",
+   "The eye wandering around while the 1 is stored, from about 3.0 to 4.5 s.",
+   "The eyeball's wandering between 3.5 and 5.0 s.",
+   "The eye wandering around from 3.5 to 5.0 s."
+  ]
+ }
+]

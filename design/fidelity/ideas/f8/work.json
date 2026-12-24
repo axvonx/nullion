@@ -1,0 +1,212 @@
+[
+ {
+  "sketch": "noisy-flat-ring-1",
+  "draw": "noisy-flat-ring-1--quick",
+  "name": "The noisy flat",
+  "layer": "ring-1",
+  "rarity": "common",
+  "means": "Noisy neighbour: virtual machines on one computer share its processor and disks, so one greedy guest slows down all the others. Each window is one guest, and its size and light are its share.",
+  "picture": "ideas/e12/noisy-flat-ring-1.webp",
+  "code": "ideas/e12/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "no",
+  "clicks": "named",
+  "loop": 6.2,
+  "longest": 7.2,
+  "fun": 3.0,
+  "graded": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a jukebox-like cabinet with eyes and feet; playing music, with more and bigger notes popping out",
+   "see1": "a little wooden drawer cabinet with eyes in each drawer; waddling on stubby feet, apparently humming a tune"
+  },
+  "took_for": {
+   "loop0": "A hypervisor reallocating resources among virtual machines, as in memory ballooning, giving one busy guest most of the machine while the others shrink, then evening them out.",
+   "loop1": "A hypervisor shares one machine among several virtual machines, shifting most of the resources to the busy one while the others are squeezed or paused.",
+   "named0": "The noisy neighbour problem: one virtual machine hogs the shared host's resources and starves the others on the hypervisor.",
+   "named1": "The noisy neighbour problem: one virtual machine on a hypervisor hogs the shared hardware and squeezes the other guests."
+  },
+  "extra": [
+   "Most of the long music stretch between 2.5 and 4.0 s.",
+   "Most of the long stretch of music notes while the big face holds.",
+   "Most of the sustained music from 3.0 to 4.5 s.",
+   "Some of the calm stretch with three equal windows, from 0 to 1.5 s and 4.5 to 6.2 s."
+  ]
+ },
+ {
+  "sketch": "b6-r1-knocker-ring-1",
+  "draw": "b6-r1-knocker-ring-1--quick",
+  "name": "The wall knocker",
+  "layer": "ring-1",
+  "rarity": "rare",
+  "means": "Timing check: a program can find out that it runs in a virtual machine because certain instructions take far too long, as the hidden layer steps in to handle them. The green slice is how long an answer should take, the red is how long it took, and the one under the floor is the hidden layer.",
+  "picture": "ideas/e12/b6-r1-knocker-ring-1--rev.webp",
+  "code": "ideas/e12/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "partly",
+  "loop": 7.0,
+  "longest": 10.0,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "near",
+   "named1": "near"
+  },
+  "see": {
+   "see0": "a gold alarm clock creature with eyes and a spring arm; swinging its spring fist down to smack a button, going a bit cross-eyed",
+   "see1": "a pocket-watch creature with a springy arm, next to a purple blob in a box; watching its time slice run down while the blob sinks away and the hatch shuts"
+  },
+  "took_for": {
+   "loop0": "A hypervisor's preemption timer or time slicing, where virtual machines get turns on the CPU and the time one spends waiting while another runs is counted as steal time.",
+   "loop1": "Steal time: the hypervisor keeps a guest virtual CPU off the real processor for a while and accounts for the time the guest lost while it wasn't running.",
+   "named0": "A hypervisor preemption timer, or a watchdog-like timer, that forces a VM exit when the guest's time slice runs out so the hypervisor gets control back.",
+   "named1": "A hypervisor's preemption timer, which forces a VM exit when a guest's time slice runs out so the hypervisor gets control back."
+  },
+  "extra": [
+   "The first two seconds of the watch just bobbing could be cut.",
+   "The first two seconds of the watch bobbing in place could be cut.",
+   "The two seconds of idle bobbing before the punch.",
+   "The first two seconds of idle standing."
+  ]
+ },
+ {
+  "sketch": "elephant-ring-2",
+  "draw": "elephant-ring-2--quick",
+  "name": "Fan-ear elephant",
+  "layer": "ring-2",
+  "rarity": "rare",
+  "means": "Hidden housekeeping: on many machines, laptops above all, the hidden mode has handled temperature and fan chores behind the operating system's back. The elephant cools a hot chip without being asked.",
+  "picture": "ideas/e13/elephant-ring-2--rev.webp",
+  "code": "ideas/e13/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 9.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a purple elephant with pink ears; flapping its ears, fanning or blowing at a small burning red box that fades to purple",
+   "see1": "a purple elephant with big pink ears; eyeing a little blue wheeled box, which turns purple with orange sparks as its eyes widen"
+  },
+  "took_for": {
+   "loop0": "Thermal management by firmware in System Management Mode, which steps in behind the operating system's back to run the fan and cool an overheating processor.",
+   "loop1": "Thermal management by firmware in System Management Mode, which steps in below the operating system to run the fans and stop the processor overheating.",
+   "named0": "System Management Mode firmware quietly handling thermal management, running the fan to cool an overheating processor without the operating system knowing.",
+   "named1": "Thermal management in System Management Mode: firmware quietly controls the fans and cools the processor, out of the operating system's sight."
+  },
+  "extra": [
+   "The idle stretch from 5.0 to 6.0 s.",
+   "The idle stretch with the chip already blue, from about 5.0 to 6.0 s.",
+   "Some of the idle standing after the chip turns blue (5.0–6.0 s).",
+   "The idle wait on the blue chip from about 5.0 to 6.0 s."
+  ]
+ },
+ {
+  "sketch": "place-keeper-ring-2",
+  "draw": "place-keeper-ring-2--quick",
+  "name": "Hooded walker",
+  "layer": "ring-2",
+  "rarity": "uncommon",
+  "means": "Save state and the RSM instruction: on entering the hidden mode the processor stores exactly where it was, and on leaving it goes back to that very spot. The hooded walker pins its place, does a small chore, and returns to the pin.",
+  "picture": "ideas/d11/place-keeper-ring-2--sign.webp",
+  "code": "ideas/d11/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 11.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a grey hooded ghost-like robot with glowing eyes, next to a map pin; shuffling about, then bending down to mop or wipe up a blue puddle",
+   "see1": "a gray hooded blob with a dark face; holding a red map pin, bobbing and ducking while a blue droplet falls nearby"
+  },
+  "took_for": {
+   "loop0": "A System Management Interrupt: the processor saves exactly where it was, drops into hidden SMM to deal with a hardware problem, then resumes as if nothing had happened.",
+   "loop1": "A System Management Interrupt: the processor bookmarks exactly where it was, slips into System Management Mode to deal with a hardware problem, then resumes from the same spot as if nothing happened.",
+   "named0": "A System Management Interrupt: the processor saves its place, slips into hidden System Management Mode to deal with a hardware problem, then resumes exactly where it left off.",
+   "named1": "System Management Mode: the processor saves its place (the pin), goes off to handle a hidden interrupt such as a hardware fix, then resumes exactly where it left off without the OS noticing."
+  },
+  "extra": [
+   "The wobbling walk and the closing water drop could be trimmed.",
+   "The sparkles after mopping, and some of the walking time.",
+   "The sparkles and some of the walking time could go.",
+   "The sparkles after mopping and some of the walking back and forth."
+  ]
+ },
+ {
+  "sketch": "other-window-ring-3",
+  "draw": "other-window-ring-3--quick",
+  "name": "The window with no wall",
+  "layer": "ring-3",
+  "rarity": "common",
+  "means": "Hidden access to main memory: the management processor can read the computer's memory directly, without the operating system seeing it. The window drifts up, takes a copy of the picture on the screen and closes.",
+  "picture": "ideas/d12/other-window-ring-3--sign.webp",
+  "code": "ideas/d12/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "yes",
+  "clicks": "partly",
+  "loop": 7.0,
+  "longest": 9.0,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "near",
+   "named1": "near"
+  },
+  "see": {
+   "see0": "a shuttered window with an eyeball on top, beside a small picture screen; hovering behind the screen and starting to open its shutters, like it's secretly peeking",
+   "see1": "an eyeball perched on a shuttered window, beside a little picture screen; watching from on top as the window closes its shutters and drifts away from the screen"
+  },
+  "took_for": {
+   "loop0": "The Management Engine's out-of-band remote screen access (AMT remote KVM), which can copy what is on your display from beneath the operating system without it noticing.",
+   "loop1": "Intel AMT remote KVM: the Management Engine can capture what is on your screen out of band, without the operating system taking part.",
+   "named0": "The Management Engine's remote KVM (Intel AMT), which covertly copies what is on the host's screen from below the operating system and shows it elsewhere without the host knowing.",
+   "named1": "The Management Engine's remote screen access (Intel AMT KVM), which can capture what your display shows and view it remotely, out of band and without the operating system being involved."
+  },
+  "extra": [
+   "Much of the slow approach from 0.0 to 2.5 s could be trimmed.",
+   "Most of the slow approach from 0 to 2.5 s and the drift back after 5.5 s.",
+   "The slow drift before and after the copy.",
+   "Much of the slow drifting in the first 2 s and after 5.5 s."
+  ]
+ }
+]

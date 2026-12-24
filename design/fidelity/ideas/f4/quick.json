@@ -1,0 +1,52 @@
+[
+ {
+  "sketch": "idle-bot-kernel",
+  "quick": "idle-bot-kernel--quick",
+  "differs": "The bot naps on a computer chip. An orange gear rolls up, the bot hops off, the gear spins on the chip for a second and is gone, and the bot flops back to sleep.",
+  "done": "I halved the loop, so work turns up once instead of twice, gave the bot properly closed eyes and a bigger nightcap, and put a chip under it so you can see whose place it gives up.",
+  "means": "The idle task: what a processor runs when there is nothing else to run. The bot sleeps on the chip, and gives it up the moment real work (the gear) turns up."
+ },
+ {
+  "sketch": "stone-sleeper-kernel",
+  "quick": "stone-sleeper-kernel--quick",
+  "differs": "It snores on while red close buttons fly in from left and right, bounce off its head and drop at its feet. It never wakes.",
+  "done": "I cut the bell, the waking, the smoke and the new lantern, and kept only the one thing its name says: whatever hits it, it sleeps on, twice in three seconds.",
+  "means": "Uninterruptible sleep (state D in ps and top): a program waiting on a disk that not even kill -9 can end until the disk answers. The red crosses are the kill orders: they bounce off and lie waiting at its feet."
+ },
+ {
+  "sketch": "card-swapper-kernel-entry",
+  "quick": "card-swapper-kernel-entry--quick",
+  "differs": "An officer in a peaked cap approves a picture of a cup, looks away to lift his stamp, a hand turns the picture into a bomb, and he stamps that: a bang, a puff of smoke, and his cap is knocked crooked.",
+  "done": "I redrew the inspector as a moustached officer with a proper rubber stamp, and took out the long pause with the stamp in the air and the slow aftermath, so the trick takes about two seconds.",
+  "means": "A time-of-check to time-of-use bug (a double fetch, when the kernel does it): the system checks a request, then reads it again, and somebody changed it in between. The tick is the check, the stamp is the use, and the hand is another thread or an attacker."
+ },
+ {
+  "sketch": "mode-hat-kernel-entry",
+  "quick": "mode-hat-kernel-entry--quick",
+  "differs": "It hops from the blue side to the red side and its cap flips from blue to red in the air; then it turns round and hops back to blue.",
+  "done": "I cut the running up, the bow and the waiting, so there is a hop every second and a half, and coloured the floor on either side of the line to match the caps.",
+  "means": "User mode and kernel mode: when a program asks the system for something, the processor switches to a mode with full powers, then switches back. The runner is the same one on both sides of the line; only its cap changes."
+ },
+ {
+  "sketch": "bottomless-bin-kernel-vfs",
+  "quick": "bottomless-bin-kernel-vfs--quick",
+  "differs": "Two written pages drop in, the bin jumps onto its head and shakes itself, and nothing falls out.",
+  "done": "I halved the loop and dropped a page and the idling at the end. The slow tip, which looked as if scraps were left inside, is now a quick headstand with nothing coming out.",
+  "means": "/dev/null: a file that throws away whatever is written to it and is always empty when read. The bin swallows the pages, stands on its head, and there is nothing inside."
+ },
+ {
+  "sketch": "runaway-quill-mm-kernel-mm",
+  "quick": "runaway-quill-mm-kernel-mm--quick",
+  "name": "Quill at the guard page",
+  "differs": "A feather pen writes in its four boxes, runs on, and is thrown back twice by the striped barrier before the neighbour's box. Then it leaps back to the start.",
+  "done": "I made it a plain feather pen with a face, without the pot, the wheels and the gold ring that looked like a halo, and cut the slow roll home. The new name says what stops it.",
+  "means": "A guard page: a strip of forbidden memory right after a buffer, so a write that runs past the end is stopped at once instead of spoiling what is stored beyond it."
+ },
+ {
+  "sketch": "walrus-runtime",
+  "quick": "walrus-runtime--quick",
+  "differs": "It leans in and shoves the blue blocks against the wall. The green gaps between them close, and all that green is one wide space in front of it. A slap on the floor spreads the blocks again.",
+  "done": "I took the yellow box off its head and made the shove the whole story, in three seconds instead of seven. The free floor is green, so you can watch small gaps turn into one big one.",
+  "means": "Memory compaction (the job of kcompactd): the pages in use are pushed together, so the scattered gaps become one free space big enough for something large."
+ }
+]

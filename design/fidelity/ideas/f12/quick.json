@@ -1,0 +1,54 @@
+[
+ {
+  "sketch": "wafer-roller-litho",
+  "quick": "wafer-roller-litho--quick",
+  "name": "Flat-footed wafer",
+  "differs": "It tips up over one corner, starts to roll, and clunks back down on its flat edge; then the same to the other side.",
+  "done": "I cut the dozing, the full turn and the dashes under it: now it just tries to roll and lands on its flat edge, about every second and a half.",
+  "means": "Silicon wafer: the thin round slice that chips are printed on. The flat edge is a real mark that shows which way the crystal runs; today's larger wafers use a small notch instead. The flat edge is what stops this one rolling away."
+ },
+ {
+  "sketch": "seed-spider-litho",
+  "quick": "seed-spider-litho--quick",
+  "differs": "It strains upwards with a silver crystal growing out of the melt beneath it, then drops, dunks the crystal back in and pulls again.",
+  "done": "I cut the empty trip down, the wait and the crystal falling off by itself, so you always see it holding a crystal, and a pull takes about two and a half seconds instead of four.",
+  "means": "Czochralski process: the silicon for chips is grown by dipping a small seed crystal into molten silicon and slowly pulling it up, with one large crystal forming beneath it. The dunk only starts the next pull."
+ },
+ {
+  "sketch": "firefly-litho",
+  "quick": "firefly-litho--quick",
+  "differs": "Two fireflies shine down on a moving belt of printed plates. Under the yellow light the print stays; under the blue one it washes out.",
+  "done": "I put the plates on a belt with both lamps always on, so there is no plate swap to sit through: each new plate comes safely past yellow and is spoiled under blue.",
+  "means": "Yellow light in chip factories: the coating that takes the print (photoresist) reacts to blue and ultraviolet light, so those rooms are lit yellow. The plates pass safely under the yellow firefly and are spoiled under the blue one."
+ },
+ {
+  "sketch": "bg-dots-bandgap",
+  "quick": "bg-dots-bandgap--quick",
+  "differs": "The four balls always have their colours, from big and red to small and blue, and a flash runs up the stack from one to the next.",
+  "done": "I cut the long grey wobble: the colours are there from the first moment, and the flash up the stack takes under three seconds.",
+  "means": "Quantum dots: in a tiny enough speck of semiconductor, size alone sets the colour of its light, and the smaller the speck the bluer. The big ball lights red, the smallest blue."
+ },
+ {
+  "sketch": "bg-wide-bandgap",
+  "quick": "bg-wide-bandgap--quick",
+  "name": "Wide-gap stool",
+  "differs": "Two step stools stand over the same flames. The marble on the low one hops onto its top step every time; the marble on the tall one hops and falls back.",
+  "done": "I cut the warming up and cooling down: the flames always burn, both marbles leap together, and it takes one hop to see which one gets up.",
+  "means": "Wide band gap materials, such as the gallium nitride in small phone chargers: electrons need a bigger jump to get loose, so the material stays in control in heat that makes silicon conduct by itself. The same flames lift the marble up the low step but not up the tall one."
+ },
+ {
+  "sketch": "spare-bead-bandgap",
+  "quick": "spare-bead-bandgap--quick",
+  "differs": "Each of its four hands holds a bead. A fifth has no hand to hold it and keeps hopping off its head, first to one side, then the other.",
+  "done": "I gave it a bead in every hand, so you can see at once that the fifth is left over, and cut the juggling and the walk to fetch it.",
+  "means": "Doping: a phosphorus atom placed in silicon has five outer electrons where the crystal needs four, so one is left over and free to carry current. Four hands are full, and the fifth bead keeps getting away."
+ },
+ {
+  "sketch": "la-hide-landauer",
+  "quick": "la-hide-landauer--quick",
+  "name": "Tiled black hole",
+  "differs": "A black ball in a skin of 0 and 1 tiles swallows a golden 1, swells, and the 1 turns up as a gold tile on its skin.",
+  "done": "I gave it a proper face and put a 0 or a 1 on every tile, and cut the wandering eye and the shrinking back, so you see the 1 go in and come out on the skin in under two seconds.",
+  "means": "Holographic bound: the most information a region of space can hold depends on its surface, not its volume, and black holes reach that limit. What the ball swallows ends up written on its skin."
+ }
+]

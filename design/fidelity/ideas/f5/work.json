@@ -1,0 +1,254 @@
+[
+ {
+  "sketch": "blk-parity-kernel-block",
+  "draw": "blk-parity-kernel-block--quick",
+  "name": "The four that are one",
+  "layer": "kernel-block",
+  "rarity": "rare",
+  "means": "Parity (as in RAID 5): several disks hold data and extra parity data is kept alongside, so any one lost disk can be worked out from the rest. The blue die shows the total of the three white ones; when one pops, the others bring back the right number of dots.",
+  "picture": "ideas/c3/blk-parity-kernel-block--simple.webp",
+  "code": "ideas/c3/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 10.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a little cluster of dice; jiggling while one die pops into a ring of bubbles and scatters, like it's being removed",
+   "see1": "four dice in a square, one of them cyan; jiggling and tumbling a bit in place, with the cyan six standing out as the odd one"
+  },
+  "took_for": {
+   "loop0": "RAID parity reconstruction: the cyan die holds the parity (6 = 2 + 3 + 1), so a lost disk's data can be rebuilt from the surviving disks and the parity.",
+   "loop1": "RAID parity rebuild: a failed disk's data is reconstructed from the surviving disks and the parity (the cyan six is the sum of 2, 3 and 1).",
+   "named0": "RAID with parity: four drives act as one volume, and when one fails its contents are rebuilt from the other three onto a replacement.",
+   "named1": "RAID parity (as in RAID 4 or 5): the cyan six is the parity of one, two and three, so any one lost disk can be rebuilt from the other three."
+  },
+  "extra": [
+   "The idle wobbling before the pop and after the rebuild could be shortened.",
+   "The idle wobbling before the burst could be shortened.",
+   "The idle wobbling before 2.0 s and after 5.5 s.",
+   "The idle wobbling before the burst and after the die is restored could be shorter."
+  ]
+ },
+ {
+  "sketch": "hasty-disk-kernel-block",
+  "draw": "hasty-disk-kernel-block--quick",
+  "name": "The disk that says done",
+  "layer": "kernel-block",
+  "rarity": "uncommon",
+  "means": "Write cache and flush: a disk may report \"written\" while the data is still in its quick memory, and only a flush makes sure it is stored. The tick comes first and the storing second.",
+  "picture": "ideas/e5/hasty-disk-kernel-block.webp",
+  "code": "ideas/e5/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 6.1,
+  "longest": 9.6,
+  "fun": 3.2,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a little hard drive character holding some papers; looking around as a green checkmark pops up, like a save or write got confirmed",
+   "see1": "a little hard drive guy with a platter for a belly; clutching his head, then dropping his arms and squinting, with a green check beside him as if all's done"
+  },
+  "took_for": {
+   "loop0": "Write-back caching, where the disk reports a write as done while the data is still only in its cache and not yet saved to the platter.",
+   "loop1": "A drive's volatile write-back cache: it reports a write as complete before the data is actually on the disk, and commits it later.",
+   "named0": "A disk with a volatile write cache reports a write as complete before the data is actually on stable storage, which is why flushes or FUA are needed.",
+   "named1": "A disk with a volatile write-back cache that reports a write as complete before the data is actually on the platter, which is why flush or FUA is needed."
+  },
+  "extra": [
+   "The last second of blinking and resting after the note is stored could be shortened.",
+   "The blinking and the settling pose after the note has been put away (about 5.0 to 6.1 s) could be trimmed.",
+   "The closing second of resting with its eyes shut.",
+   "The closing rest with closed eyes and the initial idle stance could be shortened."
+  ]
+ },
+ {
+  "sketch": "sch-sofa-kernel-sched",
+  "draw": "sch-sofa-kernel-sched--quick",
+  "name": "The long sofa",
+  "layer": "kernel-sched",
+  "rarity": "common",
+  "means": "The convoy effect: one long job holds the processor while many quick ones wait behind it, far longer than their own work takes. The doorway is the processor, the sofa is the long job and the three wind-up toys are the quick ones.",
+  "picture": "ideas/e9/sch-sofa-kernel-sched--rev.webp",
+  "code": "ideas/e9/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "no",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 6.0,
+  "fun": 3.0,
+  "graded": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a purple cushion-like creature with googly eyes at a doorway; letting a line of little jar guys through the gate, one at a time or in a burst",
+   "see1": "a purple crab-like critter with a metal gate and little colored blob guys; letting the little ones through the gate one at a time, or seeming to"
+  },
+  "took_for": {
+   "loop0": "The convoy effect: under first-come, first-served scheduling, one long job holds the CPU and short jobs pile up waiting behind it.",
+   "loop1": "The convoy effect: one long-running job holds the CPU while several short jobs queue up behind it.",
+   "named0": "The convoy effect: under first-come, first-served scheduling, one long job holds up all the short jobs queued behind it.",
+   "named1": "The convoy effect: one long-running job hogs the single doorway of the CPU while short jobs queue behind it."
+  },
+  "extra": [
+   "The return trip repeats the point, so one crossing would be enough.",
+   "The return trip repeats the same point.",
+   "The return trip repeats the same point, and the scattered hop-through at the doorway adds little.",
+   "The return trip, which repeats the same point in the other direction."
+  ]
+ },
+ {
+  "sketch": "round-robin-kernel-sched",
+  "draw": "round-robin-kernel-sched--quick",
+  "name": "The robin",
+  "layer": "kernel-sched",
+  "rarity": "common",
+  "means": "Round-robin scheduling: every task gets the same short turn, one after another, round and round. The robin makes the same number of hops each time, stops to be wound up, and carries on around its circle.",
+  "picture": "ideas/c3/round-robin-kernel-sched.webp",
+  "code": "ideas/c3/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 7.9,
+  "longest": 13.9,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a plump brown wind-up bird with a key on its back or head; standing facing away and bobbing a bit, like clockwork ticking",
+   "see1": "a wind-up robin; turning around and dozing off as its key spins"
+  },
+  "took_for": {
+   "loop0": "Round-robin scheduling: each task gets a timed turn, in a repeating circular order.",
+   "loop1": "Round-robin scheduling, where each task gets a timed turn in a repeating circular order (the robin is the pun, the wind-up key the timer).",
+   "named0": "Round-robin scheduling, where each task gets a timed turn in a repeating circle.",
+   "named1": "A round-robin scheduler, where each task gets a timed turn in rotation, driven by a timer like the wind-up key."
+  },
+  "extra": [
+   "Most of the pause from 2.5 to 4.0 s, where it barely changes.",
+   "The long pause with its back turned, from about 2.5 to 4.0 s.",
+   "Much of the pause with its back turned from 2.5 to 4.0 s.",
+   "The long still pause with its back turned, about 2.5 to 4.0 s."
+  ]
+ },
+ {
+  "sketch": "arch-sign-kernel-arch",
+  "draw": "arch-sign-kernel-arch--quick",
+  "name": "The flip sign",
+  "layer": "kernel-arch",
+  "rarity": "uncommon",
+  "means": "A torn read, and the sequence lock (seqlock) that catches it: a value read halfway through a change is nonsense, so the reader throws it away and reads again. The red cross marks the half-changed number and the green tick the finished one.",
+  "picture": "ideas/e9/arch-sign-kernel-arch--rev.webp",
+  "code": "ideas/e9/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 6.9,
+  "longest": 10.4,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a teal number display with googly eyes and legs, showing 29; standing there jiggling slightly under a red X, like something failed",
+   "see1": "A teal walking counter reading 20, with googly eyes; Standing and bobbing while a green check mark shows, then vanishes"
+  },
+  "took_for": {
+   "loop0": "A torn read: an interrupt lands partway through a non-atomic update of a multi-part value and sees a mix of old and new (29) that never really existed between 19 and 20.",
+   "loop1": "A torn read: an interrupt arriving midway through a non-atomic multi-part update sees a value (29) that is neither the old one (19) nor the new one (20).",
+   "named0": "Carry propagation, or a torn read of a multi-part counter: while 19 becomes 20 the tens digit updates before the ones, giving a bogus 29 that must be rejected and re-read, as when reading a timer that rolls over between two reads.",
+   "named1": "A torn read: an interrupt catches a multi-part value, such as a tick counter, halfway through an update and sees 29, which was never a real value, instead of 19 or 20."
+  },
+  "extra": [
+   "The opening blink and the tail after the check has appeared (about 5.0 s on) could be shortened.",
+   "The long hold on the green tick could be shortened.",
+   "The closed-eye blink at the start and the long hold on the green check.",
+   "The holds on the X and the check could be shorter, and the blink at the start could go."
+  ]
+ },
+ {
+  "sketch": "arch-shutter-kernel-arch",
+  "draw": "arch-shutter-kernel-arch--quick",
+  "name": "The shuttered ear",
+  "layer": "kernel-arch",
+  "rarity": "common",
+  "means": "Masked (disabled) interrupts: for a short while the processor refuses to listen, and anything that knocks has to wait. The spark is the interrupt. It is late but not lost, and three knocks are noticed once.",
+  "picture": "ideas/e9/arch-shutter-kernel-arch--rev.webp",
+  "code": "ideas/e9/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 6.8,
+  "longest": 11.3,
+  "fun": 3.2,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a horn or megaphone on little legs with a red no-entry sign over its mouth; wobbling a bit while a yellow sparkle twinkles, like it's being blocked or muted",
+   "see1": "a little brass horn creature on legs with a red lid; perking up with a sparkle, then an exclamation mark, like it's sounding an alert"
+  },
+  "took_for": {
+   "loop0": "Interrupt masking: an interrupt that arrives while masked is held pending and is delivered once interrupts are unmasked.",
+   "loop1": "Interrupt masking: while interrupts are disabled a signal stays pending, and it is delivered once they are re-enabled.",
+   "named0": "Interrupt masking: while interrupts are disabled a pending interrupt waits, and it is delivered once they are re-enabled.",
+   "named1": "Masking interrupts: one that arrives while they are disabled is not lost but stays pending and is delivered once they are re-enabled."
+  },
+  "extra": [
+   "The long hold with the lid shut (about 2.5 to 4.0 s) could be much shorter.",
+   "Much of the closed-lid wait from 2.5 to 4.0 s could be cut.",
+   "Much of the long closed wait from 2.5 to 4.0 s could be cut.",
+   "Much of the closed-lid wait (2.5 to 4.0 s) could be shortened."
+  ]
+ }
+]

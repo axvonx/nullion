@@ -1,0 +1,169 @@
+[
+ {
+  "sketch": "pack-rat-runtime",
+  "draw": "pack-rat-runtime--quick",
+  "name": "Pack rat",
+  "layer": "runtime",
+  "rarity": "common",
+  "means": "Memory leak: a program holds on to things it will never use again, so the garbage collector may not clear them and memory keeps filling up. The rat packs a sack that only grows, until it bursts: the program crashes and starts again with nothing.",
+  "picture": "ideas/versions/pack-rat-runtime/v1.webp",
+  "code": "ideas/a2/sketches.js",
+  "code_may_be_newer": true,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "named",
+  "loop": 8.0,
+  "longest": 11.0,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "other",
+   "loop1": "other",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a grey mouse with a big orange sack tied to its back; lugging the swelling sack and stretching down to nibble a green macaron-like treat",
+   "see1": "a grey mouse with a big sack and coloured blocks; hauling the sack, then tipping the blocks off its head into a pile as the sack shrinks"
+  },
+  "took_for": {
+   "loop0": "A garbage collector gathering objects from the heap, with the load building up until it is all released at once.",
+   "loop1": "A garbage collector going round picking up dead objects and then freeing what it has gathered so the memory can be used again.",
+   "named0": "A memory leak: a program keeps holding on to objects, so the garbage collector cannot free them and the heap keeps growing.",
+   "named1": "A memory leak, or garbage piling up as objects are held and never freed until the collector finally runs and reclaims them all at once."
+  },
+  "extra": [
+   "The long strain with the full sack from about 4.5 to 5.5 s.",
+   "The long sniffing with a full sack from 4.5 to 5.5 s.",
+   "The wait with the full sack from 4.5 s to 5.5 s adds little.",
+   "The stretch from 4.0 to 5.5 s, where the rat just strains with a full sack, could be shorter."
+  ]
+ },
+ {
+  "sketch": "one-key-runtime",
+  "draw": "one-key-runtime--quick",
+  "name": "The only key",
+  "layer": "runtime",
+  "rarity": "common",
+  "means": "Global interpreter lock (GIL): in ordinary Python many threads can exist, but only the one holding the lock may run Python code. Three drummers share one wind-up key, and only the one wearing it can drum.",
+  "picture": "ideas/c1/one-key-runtime--simple.webp",
+  "code": "ideas/c1/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 6.0,
+  "longest": 4.0,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "three little colored canisters with faces, plus a golden wind-up key with legs; the key hops down onto the blue one while they point or reach at each other",
+   "see1": "three thread spools with faces, red, blue and green, one with a wind-up key; the keyed green one reaches over to hold or tap the blue one as its key turns"
+  },
+  "took_for": {
+   "loop0": "A global interpreter lock, where threads take turns and only the one holding the lock can run.",
+   "loop1": "A global interpreter lock or run token: only the thread holding it may run, and it is passed around in turn.",
+   "named0": "A global interpreter lock: many threads exist, but only the one holding the single lock can run at a time, so they take turns.",
+   "named1": "A global interpreter lock: many threads exist, but only the one holding the single lock can run, and they take turns."
+  },
+  "extra": [
+   "One handover plus the next can's turn would be enough, so the third turn could go.",
+   "The third handover; two are enough to show that there is only one key and it takes turns.",
+   "The third handoff repeats the point, though it completes the loop."
+  ]
+ },
+ {
+  "sketch": "moss-back-runtime",
+  "draw": "moss-back-runtime--quick",
+  "name": "Moss back",
+  "layer": "runtime",
+  "rarity": "uncommon",
+  "means": "Generational garbage collection: most objects are thrown away young, so the collector sweeps the new ones often and leaves the old survivors mostly alone. The broom takes the fresh litter while the mossy one sleeps on and grows another sprig.",
+  "picture": "ideas/d2/moss-back-runtime--sign.webp",
+  "code": "ideas/d2/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "partly",
+  "loop": 9.0,
+  "longest": 11.5,
+  "fun": 3.2,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "near",
+   "loop1": "near",
+   "named0": "near",
+   "named1": "near"
+  },
+  "see": {
+   "see0": "a sleepy round blue critter with green bumps on its back; dozing with Zs while a broom sweeps up little bits of litter",
+   "see1": "a blue-grey turtle-hedgehog critter with a mossy, flowered back; trundling along with a little sparkle, apparently heading toward a small red crumb"
+  },
+  "took_for": {
+   "loop0": "A stop-the-world garbage collection pause: the program is suspended while the collector sweeps up unreachable objects, then resumes, and garbage builds up again.",
+   "loop1": "Stop-the-world garbage collection: the program pauses while the collector sweeps up unreferenced objects, then resumes with memory freed.",
+   "named0": "Garbage collection: unused objects are swept away automatically in the background while the program's creature isn't paying attention, possibly a pause, with the moss and bud hinting at long-lived objects surviving in an older generation.",
+   "named1": "Stop-the-world garbage collection: the program pauses while the collector sweeps unreachable objects, and long-surviving ones keep accumulating, as moss does on an old generation."
+  },
+  "extra": [
+   "The flower, sparkle and turning around (6.0–7.5 s) could go, and the opening wait could be much shorter.",
+   "The opening two seconds of standing still and some of the turning after waking could be trimmed.",
+   "The turn-around and flower sparkle after the sweeping.",
+   "The long still opening before the sleep, and the flower and turnaround, could be cut."
+  ]
+ },
+ {
+  "sketch": "hermit-container",
+  "draw": "hermit-container--quick",
+  "name": "Container crab",
+  "layer": "userspace",
+  "rarity": "common",
+  "means": "Container (as in Docker): a program is packed together with the files it needs and kept apart from everything else on the machine. The crab lives in a shipping container and carries it along.",
+  "picture": "ideas/versions/hermit-container/v1.webp",
+  "code": "ideas/d9/base-a0.js",
+  "code_may_be_newer": true,
+  "owner_kept": true,
+  "owner_note": "",
+  "sees": "no",
+  "clicks": "alone",
+  "loop": 6.0,
+  "longest": 7.5,
+  "fun": 3.5,
+  "graded": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a pink crab-like critter by a green dumpster; popping out of or lurking at its doorway, startled, with a yellow exclamation mark",
+   "see1": "a pink crab-like critter at a green dumpster; crawling into the dumpster, then bursting back out with eyes popping"
+  },
+  "took_for": {
+   "loop0": "A process running in a container, using it as a borrowed, isolated home the way a hermit crab uses a shell.",
+   "loop1": "A process running in a container, like a hermit crab living in a borrowed shell that isolates it from the outside.",
+   "named0": "A process running inside a container (like Docker), which lives in an isolated shell it can retreat into, much as a hermit crab borrows a home.",
+   "named1": "A container: a process runs isolated inside its own box, like a hermit crab in a borrowed shell, though the hiding suggests sandboxing from the outside."
+  },
+  "extra": [
+   "Much of the hiding wait from 3.5 to 5.0 s could be trimmed.",
+   "The idle sitting at the start (0 to 2.0 s) and part of the long hiding spell.",
+   "The floor pebbles and the long idle stretch from 0 to 2 s.",
+   "The long hiding stretch from 3.0 to 4.5 s."
+  ]
+ }
+]

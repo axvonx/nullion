@@ -1,0 +1,1796 @@
+{
+ "shuffle-buntings-internet": {
+  "means": "Packet reordering: the pieces of a message can take different routes and arrive out of order, and the receiver (TCP) puts them back in sequence. The birds land jumbled, hop into order from pale to dark, and only then move on.",
+  "verdict": "keep",
+  "reason": "Clear at a glance and true of this layer. The one risk is that it reads as a sorting algorithm, but birds landing jumbled one by one suggests arrivals.",
+  "version": "sign"
+ },
+ "full-windsock-internet": {
+  "means": "Bufferbloat: network equipment with too large a queue holds on to everything, so even a small urgent packet waits behind the rest. The sock is meant to be that overfull queue, but in this version one gust goes in and straight out.",
+  "verdict": "drop",
+  "reason": "You kept this one. I would drop it: the simpler version lost the queue and the waiting, so nothing is stuffed and nothing is late. Strangers saw a traffic cone or a megaphone, not a windsock, and the version that did show the queue was a muddle.",
+  "version": "simple"
+ },
+ "marmot-internet": {
+  "means": "Exponential backoff: when two machines send at the same moment on a shared line, both stop and wait a random time, and the range of that wait doubles after every new clash. The marmots bump heads, wait under a bigger hourglass each time, and at last come up one after the other.",
+  "verdict": "keep",
+  "reason": "Clash, wait, longer wait, turns taken: the whole idea is on screen without a word. Modern wired networks rarely clash like this, but Wi-Fi and every well-behaved retry still back off this way.",
+  "version": "sign"
+ },
+ "echo-hare-internet": {
+  "means": "Ping: a small message is sent to another machine, which answers it, and the time until the answer returns tells you roughly how far away it is. The blue arcs are the message, the gold ones the answer.",
+  "verdict": "keep",
+  "reason": "The hare calls out, the computer lights up and answers, and the call comes back: that is ping. You picked the earlier drawing, but there the hare only thumps the ground and nobody answers, so half the meaning is missing.",
+  "version": "rev"
+ },
+ "slime-mould-internet": {
+  "means": "Shortest-path routing: routers compare the ways to a destination and send traffic along the cheapest. A real slime mould does something alike: it feels its way to food, thickens the short path and lets the long one wither.",
+  "verdict": "keep",
+  "reason": "A friendly blob tries two ways to its food, thickens the short one and lets the long one wither, which is routing you can see. You liked the earlier drawing, but there it only grabs a biscuit; I would show the one with two visible paths.",
+  "version": "rev"
+ },
+ "mayfly-internet": {
+  "means": "Time to live (TTL, called the hop limit in IPv6): every packet carries a count of how many more routers it may pass through. Each router takes one off, and at zero the packet is thrown away. The mayfly's lit beads are that count.",
+  "verdict": "keep",
+  "reason": "Three lights, one fewer each time, then gone: a countdown anybody can read, on an animal known for its short life. The hoops of the other versions explain the routers better but cost the big clear face.",
+  "version": "simple"
+ },
+ "possum-internet": {
+  "means": "Network address translation (NAT, which Linux calls masquerading): a home router shows the internet one address for all the devices behind it, and hands each reply back to the device that asked. The masked mother is the router, and the young one that slips off and climbs back is a device's traffic going out and returning.",
+  "verdict": "keep",
+  "reason": "The mask is the name of the thing and the young on her back are the devices. It also works as a charming possum for somebody who has never heard of it.",
+  "version": "simple"
+ },
+ "squeezebox-internet": {
+  "means": "TCP congestion control: a sender speeds up a little at a time, and cuts its speed in half when a packet is lost. The concertina's length is the speed, and the button that pops off is the lost packet.",
+  "verdict": "keep",
+  "reason": "Slow growth and a sudden snap back to half is exactly the shape network people know from the graphs. Others get a cheerful walking concertina, which is enough.",
+  "version": "v1"
+ },
+ "giraffe-internet": {
+  "means": "Bandwidth-delay product: on a fast connection over a long distance, a lot of data is on its way before the first acknowledgement can return, so a sender must not stop and wait after each piece. The long neck is the connection, the mouthfuls are the data in it, and the tick is the acknowledgement.",
+  "verdict": "drop",
+  "reason": "You kept this one. I would drop it: everybody sees a giraffe eating leaves, and getting from there to data in flight takes a paragraph. The concertina next door already covers how fast to send, with far less machinery.",
+  "version": "v3"
+ },
+ "dark-mode-pigeon-browser": {
+  "means": "Dark mode: sites and apps come in a light and a dark look, and the browser can tell a site which one you prefer. The pigeon changes from white to dark as the sun gives way to the moon, the same two signs used on the switch.",
+  "verdict": "keep",
+  "reason": "Sun, moon, colour change: nothing to explain, and the pigeon belongs in the market square.",
+  "version": "sign"
+ },
+ "refresh-finch-browser": {
+  "means": "Reload: the button with the circling arrow asks for the page again and draws it fresh. The tired grey finch flies that very circle and lands bright and new.",
+  "verdict": "keep",
+  "reason": "The flight draws the button everybody knows, and the change from dull to bright says what the button is for.",
+  "version": "sign"
+ },
+ "private-fox-browser": {
+  "means": "Private browsing (incognito): when you close a private window, the browser forgets its history and cookies. The fox in the hat and glasses walks along and sweeps its own paw prints away.",
+  "verdict": "keep",
+  "reason": "The hat and glasses are the sign Chrome puts on its private window, so the link is immediate. It is also honest that only your own traces are swept: sites can still see you.",
+  "version": "sign"
+ },
+ "late-frame-browser": {
+  "means": "Lazy loading: a page leaves an empty space for a picture and fetches it only when it is needed, showing a spinner until it arrives. The frame walks about with a spinner inside, then the picture pops in.",
+  "verdict": "keep",
+  "reason": "Understood at once and very much a browser thing. The old reason describes something else, pages that jump about when a picture arrives late; this version does not show that, so the description should not claim it.",
+  "version": "sign"
+ },
+ "teapot-418-browser": {
+  "means": "HTTP status 418, I'm a teapot: a joke reply from an April Fools' standard of 1998, sent by a teapot that is asked to brew coffee. This one refuses the coffee cup, shows its number and pours tea instead.",
+  "verdict": "keep",
+  "reason": "The most quotable joke of the layer, told completely in one loop, and good even if you do not know the number.",
+  "version": "sign"
+ },
+ "cookie-mouse-browser": {
+  "means": "HTTP cookies: a site leaves a small piece of text in your browser, which the browser sends back on every visit so the site knows you again. The mouse carries its cookie in and takes it home with it.",
+  "verdict": "keep",
+  "reason": "It leans on the name, but unlike the coffee bean this is a name everybody links to browsers. As a picture it claims little and is pleasant company.",
+  "version": "v1"
+ },
+ "endless-roll-browser": {
+  "means": "Infinite scroll: a page loads more each time you come near the bottom, so you never reach the end. The pointer chases the END flag and the roll lets down more pictures each time.",
+  "verdict": "keep",
+  "reason": "Funny, exact and familiar to everybody with a phone. The pointer giving up is the best moment.",
+  "version": "v1"
+ },
+ "fetch-dog-browser": {
+  "means": "Fetching a page: the browser asks a server for a page and brings it back (a GET request, or fetch() in a script). The dog is the request, the cabinet is the server.",
+  "verdict": "keep",
+  "reason": "A dog that runs to a server and brings back a web page needs no explaining, and \"fetch\" is the actual word. You kept it already; the server cabinet in place of a stand makes it truer without adding clutter.",
+  "version": "rev"
+ },
+ "angler-browser": {
+  "means": "Phishing: a fake page copies the signs you trust, such as a padlock, so that you click and hand over your password. The padlock is the bait and the pointer is you.",
+  "verdict": "keep",
+  "reason": "An anglerfish dangling a padlock at the mouse pointer and then eating it explains phishing without a word. You liked the one with the tiny glowing lure, but there the padlock is too small to recognise, and the padlock is the whole trick; the big one reads at once.",
+  "version": "rev"
+ },
+ "hoop-snake-browser": {
+  "means": "Redirect loop: a page sends you to another address (reply 302), which sends you back again, until the browser stops with the message too many redirects. Each turn is one redirect, and the dizzy end is the browser giving up.",
+  "verdict": "keep",
+  "reason": "A snake rolling in a circle after its own tail until it falls over dizzy is a natural joke for a redirect loop. I would show it with the 302 number, though you picked it without: the number is what turns a silly snake into a browser joke for those who know it, and it costs nothing for those who don't.",
+  "version": "rev"
+ },
+ "unsaved-door-application": {
+  "means": "The unsaved changes prompt: a program will not close straight away while you have work you have not saved. The door sticks its foot out to stay open, and shuts only when the work is safe.",
+  "verdict": "keep",
+  "reason": "The door jams its own foot in the gap and will not shut until the floppy disk gets its green tick. Everyone has met the save-your-work question, and I agree with you that it is worth keeping.",
+  "version": "rev"
+ },
+ "sloth-application": {
+  "means": "Debouncing: when many events come in a quick burst, a program waits until they stop and then acts once. The sloth lets the clicks go by, and presses its button a single time when all is quiet.",
+  "verdict": "keep",
+  "reason": "Impatient clicks pile up on a button, the sloth lets them all pass, and then presses once, slowly, when it is quiet. A sloth is the right animal for waiting, and web developers will smile at once.",
+  "version": "rev"
+ },
+ "bell-bird-application": {
+  "means": "Notifications: an app sounds a bell and shows a red badge with the number of new things waiting for you. The bird rings the bell on its collar, and the badge counts up.",
+  "verdict": "keep",
+  "reason": "A blue bird ringing a bell while a red badge counts 1, 2 is a notification to anyone with a phone. You kept it already; the badge is the one thing that turns a bird with a bell into the real sign.",
+  "version": "rev"
+ },
+ "loading-hen-application": {
+  "means": "The loading spinner: a ring of dots lights up in turn while you wait for something to be ready. The hen turns round and round with that ring for a tail, and it shines in full when she settles.",
+  "verdict": "keep",
+  "reason": "The dark spots you took for spikes are gone, and now the ring of dots is the only odd thing about her, so it reads as a loading spinner. Turning round and round and then settling is what hens and spinners both do.",
+  "version": "rev"
+ },
+ "bin-bot-application": {
+  "means": "The recycle bin: a deleted file is not gone at once, but waits in the bin and can be restored. The bin swallows a paper ball and gives it back whole.",
+  "verdict": "keep",
+  "reason": "The bin and the paper are what is on everyone's desktop, and giving it back is the point of having one.",
+  "version": "v1"
+ },
+ "drag-trunk-application": {
+  "means": "Drag and drop: while you drag something, only a faint copy follows the pointer, and the real thing moves when you let go. The pointer pulls a dashed outline away and the trunk then jumps into it.",
+  "verdict": "keep",
+  "reason": "It shows exactly what happens on a screen, and the trunk watching its own outline leave is funny.",
+  "version": "v1"
+ },
+ "bouncing-slab-application": {
+  "means": "The bouncing screen saver: a shape drifts about an idle screen, at first so that a still picture would not burn into the glass. The joke is the wait for it to land exactly in a corner.",
+  "verdict": "keep",
+  "reason": "Everybody who has watched one knows this wait, and the confetti pays it off. No explanation needed.",
+  "version": "v1"
+ },
+ "cat-application": {
+  "means": "Responsive layout: a window can be any shape, and what is inside rearranges itself to fit. The cat lies long in a wide window, stands tall in a narrow one and curls up in a square one.",
+  "verdict": "keep",
+  "reason": "The best match of animal and idea in these three layers. It is just as true of web pages, but the frame is plainly an app window, so it can stay here.",
+  "version": "v2"
+ },
+ "hermit-window": {
+  "means": "Minimising a window: a click on its yellow button shrinks the program to a small icon, but it is still there and still running. The crab keeps looking out of the icon until a click brings it back.",
+  "verdict": "keep",
+  "reason": "A hermit crab whose shell is a program window is funny on sight, and clicking the yellow button to shrink it, then clicking to bring it back, is minimising exactly. You kept the older one; this one gives the same crab something true to do.",
+  "version": "rev"
+ },
+ "hat-toad-bytecode": {
+  "means": "Operand stack: many bytecode machines (Java's, Python's, WebAssembly's) keep the values they are working on in a pile, and only the top one can be taken. The toad puts a hat on top of its pile, and the hat that flies off is that same top one.",
+  "verdict": "keep",
+  "reason": "Last on, first off is visible without a word of explanation, and it is the most basic fact about this layer.",
+  "version": "v1"
+ },
+ "peephole-frame-bytecode": {
+  "means": "Peephole optimization: the compiler slides a small window over the finished instructions and removes neighbours that undo each other. The up and down arrows are such a pair, and they cancel out inside the frame.",
+  "verdict": "drop",
+  "reason": "The idea belongs here, but I agree with the drop. The picture is a browser window with arrows in it, and nothing says the arrows are instructions. The early adder already shows the compiler tidying up, and more clearly.",
+  "version": "sign"
+ },
+ "sum-nutcracker-bytecode": {
+  "means": "Constant folding: when the compiler meets a sum that can never change, such as 2 + 3, it works it out once and stores only the 5. The tongs squeeze the three blocks into one before anything runs.",
+  "verdict": "keep",
+  "reason": "The numbers make it exact: you see 2 + 3 become 5. The acorn versions lose that.",
+  "version": "v1"
+ },
+ "comment-mangle-bytecode": {
+  "means": "Comment stripping: the notes programmers write in their code are thrown away when it is compiled, so the bytecode does not contain them. The coloured bars are the code and pass through; the grey lines that start with //, the usual mark for a comment, are the notes and drop out at the side.",
+  "verdict": "keep",
+  "reason": "The page goes through the wringer, the coloured code comes out intact and the grey // notes are squeezed out at the side, so any programmer will get it in one look. You liked the earlier side view, but there the whole page comes out blank, which says that everything was erased rather than only the notes.",
+  "version": "rev"
+ },
+ "hound-bytecode": {
+  "means": "Bytecode verifier: before Java or WebAssembly code may run, a checker reads it through and refuses anything that breaks the rules. The hound sniffs each block, passes the good one and throws out the bad one.",
+  "verdict": "keep",
+  "reason": "Sniff, tick, cross: strangers got it at once, and checking code at the door is truly this layer's job.",
+  "version": "sign"
+ },
+ "coffee-beetle-bytecode": {
+  "means": "Java: the best-known language that compiles to bytecode, whose logo is a cup of coffee. The beetle is a coffee bean, and that is the whole link.",
+  "verdict": "drop",
+  "reason": "Agreed. It is a pun on a name, and what the beetle does (shutting up and opening again) says nothing about bytecode.",
+  "version": "v1"
+ },
+ "newt-bytecode": {
+  "means": "Write once, run anywhere: the same bytecode file runs unchanged on any computer that has a virtual machine for it. The card is the file, the square and round machines are two different computers, and the same star is the same result.",
+  "verdict": "keep",
+  "reason": "You were right that crossing from land to water said nothing by itself. One card that lights the same star in two very different machines does say \"write once, run anywhere\", and your newt still gets to crawl and swim.",
+  "version": "rev"
+ },
+ "warmup-moth-jit": {
+  "means": "JIT warm-up: a program compiled while it runs starts out slow and gets fast once its busy parts have been compiled. The moth shivers itself warm, turns orange and only then can fly.",
+  "verdict": "keep",
+  "reason": "Real moths do warm up by shivering before they fly, so the picture and the idea are the same story. The heat lines help.",
+  "version": "sign"
+ },
+ "skate-bot-jit": {
+  "means": "Deoptimization: fast compiled code rests on a guess, and when the guess fails the program steps back into the slow, careful interpreter. The bot skates until a pebble stops it, walks past on foot, then gets back on its skates.",
+  "verdict": "keep",
+  "reason": "Fast, trouble, slow, fast again: the change of pace is easy to see. It does not repeat the chameleon, which shows the guess; this shows what a wrong guess costs.",
+  "version": "sign"
+ },
+ "rut-roller-jit": {
+  "means": "Hot path: the stretch of code that runs most often is called hot, and it is the part worth compiling into fast machine code. The groove glows because the ball keeps running it, then turns into a rail that carries it much faster.",
+  "verdict": "keep",
+  "reason": "Running the same loop until it glows is a hot path made visible, and it is one body and one action. It now moves the way you asked: sparks, a rail and a speed streak make the run feel alive.",
+  "version": "rev"
+ },
+ "errand-smith-jit": {
+  "means": "Inlining: instead of jumping to a small routine every time, the compiler copies it into the place that calls it, which saves the trip. The smith stops going to the stand for its hammer and takes the stand along.",
+  "verdict": "drop",
+  "reason": "Agreed. Strangers saw a smith making a longer hammer. The saving is in trips that are hardly visible, and taking the stand away is not the same as making a copy of it.",
+  "version": "sign"
+ },
+ "snail-jit": {
+  "means": "W^X (write xor execute): for safety, a piece of memory may be written to or run as code, but never both at once. The shell is either upright being filled or turned over and moving.",
+  "verdict": "drop",
+  "reason": "Agreed. The rule is real and matters to JIT compilers, but it is a rule about something that never happens, and that is hard to draw. What people see is a snail being filled with syrup.",
+  "version": "v3"
+ },
+ "chameleon-jit": {
+  "means": "Speculative optimization: the compiler notices a spot has always met the same type of value, bets that it always will, and builds code to fit only that. The chameleon takes the shape of the box it expects, and is wrong when a ball turns up.",
+  "verdict": "keep",
+  "reason": "The bet, the match and the miss are all on screen, and the thought bubble earns its place. The best critter in this layer.",
+  "version": "sign"
+ },
+ "loop-unroller-jit": {
+  "means": "Loop unrolling: the compiler writes several rounds of a loop out one after another, so the program stops less often to ask whether it is finished. The wheel is the loop: rolled up it stops at every plate, unrolled it does four in one go.",
+  "verdict": "keep",
+  "reason": "The wheel first stamps four plates one at a time, then flattens out and stamps all four in a single go, so the saving is visible and the word unroll is acted out literally. You liked the plainer drawing; the one with a face and dark plates that light up shows the before and after, which the plainer one leaves out.",
+  "version": "rev"
+ },
+ "stencil-walker-jit": {
+  "means": "Copy-and-patch compilation: the compiler keeps ready-made pieces of machine code with holes in them, copies one out and fills in the holes. The plate is the piece, and the plugs fill its four holes.",
+  "verdict": "drop",
+  "reason": "Agreed. The technique is real (recent Python uses it), but few people know it, and what everyone sees is a waffle iron.",
+  "version": "v2"
+ },
+ "whistle-bird-runtime": {
+  "means": "Stop-the-world pause: before some garbage collection work, the runtime halts every thread of the program, then lets them carry on. The bird blows its whistle and the ball hangs still in mid-air.",
+  "verdict": "keep",
+  "reason": "The frozen ball says it in one look, and the pause sign confirms it.",
+  "version": "sign"
+ },
+ "moss-back-runtime": {
+  "means": "Generational garbage collection: most objects are thrown away young, so the collector sweeps the new ones often and leaves the old survivors mostly alone. The broom takes the fresh litter while the mossy one sleeps on and grows another sprig.",
+  "verdict": "keep",
+  "reason": "The broom clears the fresh bits round a mossy old creature that sleeps on and grows another sprig: new things go, old things stay. I agree with you on this simpler telling; the broom going back and forth only adds steps.",
+  "version": "sign"
+ },
+ "one-key-runtime": {
+  "means": "Global interpreter lock (GIL): in ordinary Python many threads can exist, but only the one holding the lock may run Python code. Three drummers share one wind-up key, and only the one wearing it can drum.",
+  "verdict": "keep",
+  "reason": "One key, three drummers, one drumming: that is the whole rule, and every Python programmer knows it.",
+  "version": "simple"
+ },
+ "lazy-parcel-runtime": {
+  "means": "Lazy evaluation: a value is not worked out until something asks for it, and then the answer is kept. The parcel stays shut until a pebble knocks.",
+  "verdict": "drop",
+  "reason": "Agreed. It reads as a delivery or a present. It also closes again and goes back to sleep, which loses the half about keeping the answer.",
+  "version": "sign"
+ },
+ "blobfish-runtime": {
+  "means": "Dynamic typing: in languages like Python and JavaScript the same variable can hold one kind of thing now and another a moment later, and the kind is only known while the program runs. The blobfish is the variable x: whatever it is told to be, it becomes.",
+  "verdict": "keep",
+  "reason": "The blobfish reads 'x = cat' and becomes a cat, then a mushroom, then a teapot. You already liked it; I would show the one with these assignments rather than the loose words 'if', 'class' and 'new' you picked, because now the caption explains the change by itself.",
+  "version": "rev"
+ },
+ "self-ladder-runtime": {
+  "means": "Stack overflow from endless recursion: a function that keeps calling itself uses up the space set aside for calls, and the program crashes. Each ladder brings out another ladder until they hit the beam and collapse.",
+  "verdict": "keep",
+  "reason": "The same thing coming out of itself, a hard limit, a crash. Every programmer has done this, and this layer is where they get the error.",
+  "version": "v1"
+ },
+ "pack-rat-runtime": {
+  "means": "Memory leak: a program holds on to things it will never use again, so the garbage collector may not clear them and memory keeps filling up. The rat packs a sack that only grows, until it bursts: the program crashes and starts again with nothing.",
+  "verdict": "keep",
+  "reason": "A rat that picks up everything and drags an ever larger sack is a memory leak anybody can follow. You kept the earlier one, but there the things simply come out of the sack again, which looks like memory being freed; the burst is the truer ending.",
+  "version": "rev"
+ },
+ "walrus-runtime": {
+  "means": "Memory compaction (the job of kcompactd): the pages in use are pushed together, so the scattered gaps become one free space big enough for something large.",
+  "verdict": "keep",
+  "reason": "The big box does not fit between the small ones, so the walrus shoves them together and then it does. That is memory compaction without a word, and it now lives with the operating system's memory, as you asked.",
+  "version": "rev"
+ },
+ "hoop-snake-runtime": {
+  "means": "Reference cycle: some runtimes count how many things point at each object and clear it away at zero. Two objects that point at each other never get there: when nothing outside points at them any more, each still holds the other, so both counts stay at 1 and they stay in memory.",
+  "verdict": "keep",
+  "reason": "Two snakes biting each other's tails is an instant picture of a cycle, and the counters that stop at 1 turn it from any cyclic dependency into the one that really happens in a runtime: two objects keeping each other in memory. Somebody who knows reference counting will get it; everybody else still gets a pleasant pair of snakes.",
+  "version": "rev"
+ },
+ "fern-runtime": {
+  "means": "Object resurrection: in some languages an object about to be cleared away gets one last call, and in it can make the program hold on to it again, so it survives. The dead fern rides towards the furnace and comes back to life just before the fire.",
+  "verdict": "keep",
+  "reason": "A dead plant on the way to the furnace that springs up green and walks off is a resurrection anybody can enjoy, and people who know garbage collectors will name it. You kept it already, and the simple telling beats adding a rail to grab.",
+  "version": "v1"
+ },
+ "card-bot-libraries": {
+  "means": "Symbol table: the list inside a library of every name it offers and where each one is found. The bot is asked for a name, flicks through its cards and holds up the one that matches.",
+  "verdict": "keep",
+  "reason": "It reads at once as looking something up and finding it, and a card catalogue is at home among the shelves.",
+  "version": "sign"
+ },
+ "dust-sleeper-libraries": {
+  "means": "Deprecated code: old functions marked as out of date but left in place because some program still calls them. The sleeper gathers dust until a call comes, does its job, and goes back to sleep.",
+  "verdict": "keep",
+  "reason": "The old telephone answers your complaint: the sleeper now wakes only because something calls it, does its bit and dozes off again. It reads at once as old, dusty and still being called, though not as 'marked out of date'.",
+  "version": "rev"
+ },
+ "runaway-quill-libraries": {
+  "means": "Buffer overflow: code writes more than the space set aside for it, and the extra lands on whatever is stored next door. The quill fills its own page and keeps going over its neighbour's.",
+  "verdict": "keep",
+  "reason": "The ink pot writes past the end of its own page and scribbles over the heart next door. The damage to a neighbour is what makes an overflow matter, and ink merely running off a table does not show it. Libraries, where careless copying functions live, is a fair home.",
+  "version": "rev"
+ },
+ "book-gap-libraries": {
+  "means": "External fragmentation: there is enough free memory in total, but it is split into pieces too small to use. The book is refused by every narrow gap, though the gaps together would hold it.",
+  "verdict": "keep",
+  "reason": "Someone tries a fat book against a shelf full of narrow gaps, and it fits in none of them although there is plenty of room overall. That is fragmentation in a single look, and I agree with you that the bookshelf earns its place in Libraries; the heap that program libraries manage has this very problem.",
+  "version": "rev"
+ },
+ "silverfish-libraries": {
+  "means": "Technical debt: taking a quick fix now and leaving the proper repair for later, until the quick fixes pile up and give way. The blocks are the quick fixes; new legs would be the proper repair.",
+  "verdict": "keep",
+  "reason": "It props a broken shelf with a stack of loose blocks, admires it, and the shelf falls down again: a quick fix that never lasts, which is the technical debt picture you asked for. It fits a libraries layer, books included.",
+  "version": "rev"
+ },
+ "book-flapper-libraries": {
+  "means": "Loading on demand (dlopen): a library stays on the shelf until a running program asks for it, and can be put away again afterwards. The book lies shut until something taps it, opens for a short flight, then shuts.",
+  "verdict": "keep",
+  "reason": "Few people would name the idea from the picture alone. But it claims nothing false, something does wake it, and a flying book is good company in a library.",
+  "version": "v1"
+ },
+ "hallucigenia-libraries": {
+  "means": "Misunderstood old code: the fossil Hallucigenia was first drawn upside down and back to front, like old code that people have the wrong way round. The worm shows it by tumbling onto its spines and back.",
+  "verdict": "drop",
+  "reason": "Agreed. The joke needs a fossil story first and a computing story second, and all one sees is a spiky worm falling over.",
+  "version": "v1"
+ },
+ "tear-calendar-libraries": {
+  "means": "The year 2038 problem: programs that count seconds since 1970 in a signed 32-bit number run out on 19 January 2038, and the date jumps back to 1901. The calendar tears off its last page, finds 1901 and falls over.",
+  "verdict": "keep",
+  "reason": "The dates on the pages tell the whole story, and they are correct. The C library is where that count of seconds is defined for most programs, so it is in the right place.",
+  "version": "v1"
+ },
+ "kangaroo-libraries": {
+  "means": "Vendoring: a project keeps its own private copy of a library instead of using the shared one. The kangaroo carries its own copy of the book in its pouch.",
+  "verdict": "drop",
+  "reason": "Agreed. The simple version is just a kangaroo with a book, and the versions that explain it turn into a lesson with a mouse, a shelf and a cross.",
+  "version": "v1"
+ },
+ "ant-libraries": {
+  "means": "A critical dependency: one tiny package that a great many projects quietly rest on. In 2016 the removal of one called left-pad broke builds all over the world. The small ant carries the whole tower.",
+  "verdict": "keep",
+  "reason": "Something tiny holding up everything is a picture programmers already use for this. The calm version says it without needing a collapse.",
+  "version": "v2"
+ },
+ "two-trip-pigeon-linker": {
+  "means": "Lazy binding: a program looks up where a library function lives only on the first call, writes the address down, and goes straight there from then on. The pigeon wanders the first time and flies dead straight the second.",
+  "verdict": "keep",
+  "reason": "This is the dynamic linker's best-known habit, and the two dotted trails show both halves of it at a glance.",
+  "version": "sign"
+ },
+ "stand-in-linker": {
+  "means": "Polyfill: a library that fills in for a feature the system lacks, and steps aside when the real one is there. The cardboard lever holds the place until the real lever rolls up.",
+  "verdict": "keep",
+  "reason": "A cardboard copy that keeps the spot and makes way when the real one rolls in is a fair, charming picture of a polyfill. It is understood as a stand-in at once, and turning edge-on proves it is only cardboard.",
+  "version": "rev"
+ },
+ "missing-piece-linker": {
+  "means": "Undefined symbol: a program asks for a function that no loaded library provides, so it cannot start or stops with an error. The jigsaw piece tries every side against the post and nothing fits.",
+  "verdict": "keep",
+  "reason": "Every programmer has met this error, and a piece that fits nowhere is the plainest picture of it. The red crosses make the refusal quicker to read than the version without them.",
+  "version": "sign"
+ },
+ "mole-linker": {
+  "means": "Address space layout randomisation (ASLR): libraries are loaded at a different random address each time a program runs, so an attacker cannot guess where they are. The die picks which hole the mole comes up from.",
+  "verdict": "keep",
+  "reason": "A die is thrown and a mole pops up from a different hole each time, so random place is clear at once. Somebody who knows how libraries are loaded will connect it with address randomisation, and it is a charming scene without that.",
+  "version": "rev"
+ },
+ "blobfish-linker": {
+  "means": "Program sections: a finished program file is divided into .text (its instructions), .data (values set at the start) and .bss (space that starts as zeros). The fish is halfway from the soft blob higher up to the firm fish far below, and sets into those three parts.",
+  "verdict": "keep",
+  "reason": "A blobfish marked up like a butcher's chart into .text, .data and .bss is what a linker person sees in a program file, and it is funny. The labels do the explaining, but here they are the real names, so that is fair.",
+  "version": "rev"
+ },
+ "section-needle-linker": {
+  "means": "Merging sections: when a program is built, the linker takes the same kind of piece from every file and packs them side by side. The needle strings three red scraps together and pulls them into one.",
+  "verdict": "drop",
+  "reason": "This happens when a program is built, not when it is loaded, so it is the wrong linker. It also looks like plain sewing: the simple version lost the other colours that showed it was sorting.",
+  "version": "simple"
+ },
+ "sweep-shears-linker": {
+  "means": "Dead code elimination: the compiler removes work whose result is never used. The bright wire lights a bulb, so it stays; the grey one leads to nothing, so it is snipped off.",
+  "verdict": "keep",
+  "reason": "A pair of scissors walks past the wire that lights a bulb and snips off the grey one that goes nowhere. You see at once why one stays and the other goes, which is the whole point of dead code elimination, and the optimising compiler is its home.",
+  "version": "rev"
+ },
+ "cuckoo-linker": {
+  "means": "Library preloading (LD_PRELOAD): a library loaded ahead of the others can answer calls meant for them. The big chick has pushed into the nest and takes the worm meant for the small one.",
+  "verdict": "keep",
+  "reason": "A cuckoo is an honest match for something that sneaks in first and takes what was meant for another, and the open mouth tells it at a glance. This trick belongs to the dynamic linker and nowhere else.",
+  "version": "v3"
+ },
+ "dipping-bird-userspace": {
+  "means": "The yes command: a tiny program that prints \"y\" over and over until something stops it, used to answer every \"are you sure?\". The toy bird nods without end, and every nod is one more \"y\".",
+  "verdict": "keep",
+  "reason": "The famous nodding bird, pecking out one y after another in an endless row: silly, simple and exactly what the command does. Without the letters it is only a toy.",
+  "version": "rev"
+ },
+ "hangup-umbrella-userspace": {
+  "means": "The nohup command: it lets a program keep running after the window it was started from is closed, by ignoring the \"hang up\" signal. The umbrella keeps its small flame alight through the gust.",
+  "verdict": "drop",
+  "reason": "One sees an umbrella in the wind, and nothing leads from there to a closed window. The version with the telephone tried to explain it and became the busiest of all. It needs the paragraph.",
+  "version": "simple"
+ },
+ "dangling-shadow-userspace": {
+  "means": "Dangling symbolic link: a shortcut stores only the path to a file, so when the file is moved or deleted it points at nothing. The arm is the shortcut, the square is the path, and if a folder turns up there again the link works again.",
+  "verdict": "keep",
+  "reason": "A pointing hand keeps pointing at the spot after its folder has walked off, pats the empty square and wonders. That is a broken shortcut in one look, and the puzzled hand is endearing.",
+  "version": "rev"
+ },
+ "possum-userspace": {
+  "means": "Zombie process: a finished program stays on the system's list until the one that started it collects its result. The little one lies \"dead\" with its 0, meaning finished without errors, until its mother takes it.",
+  "verdict": "keep",
+  "reason": "A small possum plays dead with its result card held up while the mother looks away, and it is gone only once she takes the card. People who know Unix will grin at the parent that forgets to collect, and a possum playing dead keeps it light.",
+  "version": "rev"
+ },
+ "pipe-inchworm-userspace": {
+  "means": "Pipe: the | on a command line, which feeds what one program writes straight into the next. The marble goes in at one end of the worm and comes out at the other.",
+  "verdict": "keep",
+  "reason": "It is a pipe that behaves like a pipe: one body, one action, and among the first things anyone learns at a command line.",
+  "version": "v1"
+ },
+ "core-cast-userspace": {
+  "means": "Core dump: when a program crashes, the system can save a copy of its memory at that moment, so that someone can find out what went wrong. The drummer is frozen in the pose it jammed in, and the magnifying glass finds the bug.",
+  "verdict": "keep",
+  "reason": "A wind-up drummer jams, sets into a white cast in that very pose, and a magnifying glass finds a bug inside. Programmers will read it as a crash being frozen and examined afterwards, and the story holds up for everybody else.",
+  "version": "rev"
+ },
+ "hermit-container": {
+  "means": "Container (as in Docker): a program is packed together with the files it needs and kept apart from everything else on the machine. The crab lives in a shipping container and carries it along.",
+  "verdict": "keep",
+  "reason": "A shipping container is already the sign people use for this, and a crab that takes its home along needs no explaining. The full retreat is funny as well.",
+  "version": "v1"
+ },
+ "rabbit": {
+  "means": "Fork bomb: a program that does nothing but start copies of itself until the machine is full. Old hacker slang even calls it a \"wabbit\". One rabbit becomes two, then four, and the red light is the machine giving up.",
+  "verdict": "keep",
+  "reason": "One rabbit becomes two, then four, until the machine they sit on is full and its light turns red. Rabbits already mean multiplying to everybody, and wabbit is real hacker slang, so the joke works twice.",
+  "version": "rev"
+ },
+ "idle-bot-kernel": {
+  "means": "The idle task: what a processor runs when there is nothing else to run. The bot sleeps in the spot, and gives it up the moment real work (the gear) turns up.",
+  "verdict": "keep",
+  "reason": "Sleeps when idle, moves over for work: that is the whole idea, and it shows without help. It could also live with the scheduler, but that layer is already full.",
+  "version": "sign"
+ },
+ "panic-hen-kernel": {
+  "means": "Kernel panic: Linux hits a fault it cannot recover from and stops everything until the machine is restarted. On many PCs the keyboard lights blink, which is what the hen's two lamps do.",
+  "verdict": "keep",
+  "reason": "A hen that goes stiff and grey with its lamps flashing, then only comes back after a restart arrow, says that everything stopped and nothing but a reboot helps. That is the point of a panic, whereas a hen that is merely startled and carries on would be untrue; the hen itself is funny at a glance.",
+  "version": "rev"
+ },
+ "two-part-porter-kernel": {
+  "means": "Interrupt handling in two halves (Linux calls them the top half and the bottom half): the urgent bit is done at once and the slow bit is left for later. The mask snatches the marble straight away, and the sack deals with it once it wakes.",
+  "verdict": "drop",
+  "reason": "The idea is right for the kernel, but the picture is a puppet fetching a ball for a sleeping pot. You need the paragraph to get from there to interrupts, and nothing shows the sack doing the slow half of the job.",
+  "version": "sign"
+ },
+ "stone-sleeper-kernel": {
+  "means": "Uninterruptible sleep (state D in ps and top): a program waiting on a disk that not even kill -9 can end until the disk answers. The red crosses are the kill orders, which wait; the bell is the disk answering, and then they take effect.",
+  "verdict": "keep",
+  "reason": "A stone lantern sleeps through every kill order thrown at it, and only when its bell rings do they take effect and it goes up in smoke. Anybody who has fought a stuck process will smile, and even without that, something that sleeps through everything reads straight away.",
+  "version": "rev"
+ },
+ "raccoon-kernel": {
+  "means": "Zeroing pages: before the kernel gives a program a piece of memory, it wipes it, so nothing left by the last owner can be read. The raccoon washes each scribbled page blank and stacks it.",
+  "verdict": "keep",
+  "reason": "A raccoon takes a written page, washes the writing off in a tub and puts the blank page on a pile: you can see that a page is being wiped for reuse. Raccoons are known for washing things, so the animal suits the job, and the kernel is where this happens.",
+  "version": "rev"
+ },
+ "dormouse-kernel": {
+  "means": "Hibernation (suspend to disk): the computer saves everything in memory to disk and switches off completely, then wakes up exactly where it was. The pulled plug is the power being off, and the acorns are what was in memory.",
+  "verdict": "keep",
+  "reason": "A sleeping dormouse gets snowed in with its plug pulled out, then the plug goes back in and it wakes with its acorns exactly where they were. That is hibernation in both senses at once, and the pulled plug shows that the power is really off and it is not just a nap.",
+  "version": "rev"
+ },
+ "heron-kernel": {
+  "means": "The OOM killer (out-of-memory killer): when memory runs out, Linux picks one program, usually the biggest, and kills it so the rest can go on. The tray is the memory and the blocks are the programs.",
+  "verdict": "keep",
+  "reason": "One block swells until the tray is crammed, and the heron plucks out that one so the others have room again. That is the out-of-memory killer in one glance, in the kernel where it really happens, and the faces make it funny.",
+  "version": "rev"
+ },
+ "patch-walker-kernel": {
+  "means": "Live patching: replacing a faulty piece of a running Linux kernel without restarting it. The walker swaps its rusty leg for a new one and never breaks stride.",
+  "verdict": "keep",
+  "reason": "The picture and the idea are the same: fix it while it runs. People described it correctly without being told.",
+  "version": "simple"
+ },
+ "cat-kernel": {
+  "means": "A tainted kernel: once Linux has loaded something it cannot vouch for, such as a closed-source driver (the locked box), it marks itself as tainted. The mark stays even if the driver is taken out again, until the machine restarts.",
+  "verdict": "keep",
+  "reason": "A cat dips its paw in what leaks from a locked box, the stain spreads, licking does not shift it, and only the restart arrow clears it. Anybody who has seen a tainted kernel message will get it, and the cat is charming to everybody else.",
+  "version": "rev"
+ },
+ "mode-hat-kernel-entry": {
+  "means": "User mode and kernel mode: when a program asks the system for something, the processor switches to a mode with full powers, then switches back. The runner is the same one on both sides of the line; only its cap changes.",
+  "verdict": "keep",
+  "reason": "This is what the layer is about, told with one line and one cap. I would not use the crown: it looks like winning a prize, or like being the root user, which is a different thing.",
+  "version": "v1"
+ },
+ "picky-toad-kernel-entry": {
+  "means": "Seccomp: a program can be limited to a short list of system calls, and the kernel refuses the rest. The toad's barred mouth lets the round ones in and blocks the square one.",
+  "verdict": "keep",
+  "reason": "A filter you can see working, at the exact spot where the real one sits.",
+  "version": "sign"
+ },
+ "slip-mouth-kernel-entry": {
+  "means": "Error codes (errno): when a system call fails, the program does not crash; it gets a small number back that says why. Here -2 means there is no such file and -13 means permission denied.",
+  "verdict": "keep",
+  "reason": "A red post box hands out a slip saying -2, then one saying -13. Anyone who has read system call results will recognise those numbers with a grin, and the kernel's door is where they are handed back.",
+  "version": "rev"
+ },
+ "two-face-post-kernel-entry": {
+  "means": "Kernel page-table isolation, the fix for the Meltdown flaw: a program sees a memory map with almost none of the kernel in it, and the full map is used only while the kernel is running. The post's sleepy side is the bare map, its wide-awake side the full one.",
+  "verdict": "drop",
+  "reason": "A drum with a padlock, a shutter and three eyes says nothing about memory maps, even to somebody who knows the fix. People saw a bin that locks and unlocks. The two-hat runner already covers the crossing itself.",
+  "version": "sign"
+ },
+ "ring-lizard-kernel-entry": {
+  "means": "io_uring: a program and the Linux kernel share ring-shaped queues, so many requests go in and many answers come back without a separate call for each. The lizard is the ring, the gate is the way into the kernel, blue balls are requests and green ones are answers.",
+  "verdict": "drop",
+  "reason": "A lizard bent into a ring, a gate and coloured balls do not add up to a story without the caption. You need to be told that the gate is the kernel and what each colour means, and that is too much for a creature seen in passing.",
+  "version": "v1"
+ },
+ "signal-jack-kernel-entry": {
+  "means": "Signal delivery: a signal sent to a program, such as Ctrl-C, waits until the kernel is about to hand control back to that program. The clown holds the letter until the visitor comes out of the house, which stands for the kernel.",
+  "verdict": "drop",
+  "reason": "The timing is correct, but it is a small play with a house, a clown, a visitor and a letter, and what people see is post being delivered. The slip-giver already handles letters here, and does it more simply.",
+  "version": "sign"
+ },
+ "card-swapper-kernel-entry": {
+  "means": "A time-of-check to time-of-use bug (a double fetch, when the kernel does it): the system checks a request, then reads it again, and somebody changed it in between. The tick is the check, the stamp is the use, and the hand is another thread or an attacker.",
+  "verdict": "keep",
+  "reason": "The inspector approves a picture of a cup, a hand swaps it for a bomb behind their back, and the stamp sets it off. Check, swap, use: that is the bug, told as a small joke.",
+  "version": "rev"
+ },
+ "bottomless-bin-kernel-vfs": {
+  "means": "/dev/null: a file that throws away whatever is written to it and is always empty when read. The bin swallows paper, tips itself over, and there is nothing inside.",
+  "verdict": "keep",
+  "reason": "Every programmer knows this one, and a bin that is always empty is just right. I prefer the version without dust: with it, people thought the bin was being emptied.",
+  "version": "v1"
+ },
+ "gauge-crab-kernel-vfs": {
+  "means": "The virtual file system: one common way to open, read and write files, whichever file system (ext4, NTFS, a network share) lies underneath. The trolley fits its wheels to each track and rolls on as before.",
+  "verdict": "keep",
+  "reason": "One trolley hops between a wide track marked NTFS and a narrow one marked ext4, and its wheels adjust each time. One way of travelling, whatever file system lies below: the labels make it plain, and it is just what this layer does.",
+  "version": "rev"
+ },
+ "lost-found-sack-kernel-vfs": {
+  "means": "lost+found: after a crash, the disk checker can find files that no longer have a name or a folder. It puts them in a folder called lost+found and names each by its number, such as #12. The lightning is the crash and the box is the folder.",
+  "verdict": "keep",
+  "reason": "Lightning knocks the name off a file, and a box marked lost+found gives it a number and tucks it away. It is almost a literal picture of what happens after a crash, and the box looks friendly.",
+  "version": "rev"
+ },
+ "puffer-kernel-vfs": {
+  "means": "Hard links: one file can have several names, and it is deleted only when the last name is gone. Each ribbon is a name, and the fish leaves when the last one is cut.",
+  "verdict": "drop",
+  "reason": "The idea is good but a fish, three crabs and leaking air bury it. It is also untrue in one respect: the fish shrinks with every cut, while a file loses nothing until its last name goes. I propose a plainer critter for the same idea.",
+  "version": "v3"
+ },
+ "mount-pot-kernel-vfs": {
+  "means": "Mounting: a disk's whole tree of files is attached at one spot in the main tree, and can be taken off again. The big tree is the main one, the pot is the disk, and the sawn-off branch is the mount point.",
+  "verdict": "keep",
+  "reason": "Folders for leaves make it a file tree at once, and a small pot that hops onto a branch and opens its own blue folders is exactly what mounting a disk does. Without the folders it is only a plant sitting on a stump.",
+  "version": "rev"
+ },
+ "long-shadow-kernel-vfs": {
+  "means": "Sparse files: a file can claim to be huge while its empty stretches take no room on the disk. The giant is all outline, with only small solid lumps.",
+  "verdict": "drop",
+  "reason": "The walk has charm, but what you see is a ghost or a dancer. Nothing suggests a file, a size or a disk, so even somebody who uses sparse files would need telling.",
+  "version": "simple"
+ },
+ "made-on-look-kernel-vfs": {
+  "means": "/proc: files in Linux that are stored nowhere and are written at the moment you read them. The label says 0 B because most of them show a size of zero, and the drawing of the reader is like /proc/self, which shows whoever is looking.",
+  "verdict": "drop",
+  "reason": "A walking book that draws its reader and the time when opened is charming, but almost nobody would get from there to the files Linux writes on the spot. The one real clue, a size of zero, is a small label that is gone as soon as the book opens.",
+  "version": "rev"
+ },
+ "night-sweeper-kernel-mm": {
+  "means": "kswapd: the Linux helper that sleeps while there is plenty of free memory and wakes to clear some out when it runs low. The dome sleeps until the crumbs pile up, sweeps, and dozes off again.",
+  "verdict": "keep",
+  "reason": "Sleep, too much, sweep, sleep: the real cycle in the real place, and understandable at a glance.",
+  "version": "sign"
+ },
+ "mm-wire-kernel-mm": {
+  "means": "Demand paging: a program is promised memory straight away, but gets real memory only when it first touches it. Memory that sits unused can be taken back.",
+  "verdict": "keep",
+  "reason": "A dotted outline of a box sits on the shelf until a hand touches it, and at that touch it turns solid. Promised first, real on first touch: that is demand paging without a word, in the layer that does it.",
+  "version": "rev"
+ },
+ "buddy-pair-kernel-mm": {
+  "means": "The buddy allocator: Linux hands out memory in blocks that split into two equal halves, and joins two free halves back into one. The pair are two such halves.",
+  "verdict": "drop",
+  "reason": "Pleasant, but they are always a pair, so you never see a block being split because somebody needs a smaller one, which is the point. The loose floor next door does joining and splitting better, and this layer is about to get more company.",
+  "version": "v1"
+ },
+ "mm-squeeze-kernel-mm": {
+  "means": "Compressed memory (zram and zswap in Linux): pages that are not in use are squashed and kept in memory, which is faster than sending them to disk. The press flattens a stack of paper, carries it about, and gives it back at full size.",
+  "verdict": "keep",
+  "reason": "Squash it, keep it, give it back whole: it all happens in one body with nothing to decode.",
+  "version": "simple"
+ },
+ "mm-tiles-kernel-mm": {
+  "means": "Huge pages: Linux can gather many small pages of memory into one big page that is quicker to look up, and split it again later. The little tiles line up, become one big tile, and burst apart.",
+  "verdict": "keep",
+  "reason": "Square pages turning into one big page is almost literal, and the single large eye makes the change land.",
+  "version": "simple"
+ },
+ "cow-kernel-mm": {
+  "means": "Copy-on-write, COW for short: two programs share one copy of memory until one of them changes something, and only then is a copy made. Really only the changed page is copied, not the whole animal.",
+  "verdict": "keep",
+  "reason": "The two-headed cow splits in two only when one half eats something that changes it, and only the changed half gets the orange patch. The pun on COW does half the work, and memory management is where this happens.",
+  "version": "rev"
+ },
+ "mirror-ducks-kernel-block": {
+  "means": "Disk mirroring (RAID 1): two disks hold exactly the same data, so either can stand in for the other. Whatever lands on one duck is copied to the other until they match.",
+  "verdict": "keep",
+  "reason": "Two identical ducks ending up in the same hat says “mirror” at a glance, and mirroring is done at this layer. Both strangers saw the copy happen.",
+  "version": "sign"
+ },
+ "blk-retry-kernel-block": {
+  "means": "Request timeout and retry: a disk request that gets no answer is given up after a set time and tried again, and in the end reported as an I/O error. Each knock is a try, the dial is the time limit, and the red cross on the drive is the error.",
+  "verdict": "keep",
+  "reason": "It taps a sleeping disk with its line, waits until the clock runs out, tries again, and after three goes slumps with a red cross on the drive. With the drive in the picture, try, time out and give up is easy to follow, and it is just what this layer does.",
+  "version": "rev"
+ },
+ "blk-flush-kernel-block": {
+  "means": "Write cache and flush: a disk may say “written” while the data is still in its own quick memory, and a flush makes it really store it. Here the tick is the promise and the box is the data.",
+  "verdict": "drop",
+  "reason": "The idea is one of the best at this layer, but the picture is only a table dropping a box and picking it up. The point is a tick that comes too early, and here the tick is honest. A new critter for the same idea is in the additions.",
+  "version": "sign"
+ },
+ "blk-parity-kernel-block": {
+  "means": "Parity (as in RAID 5): several disks hold data and extra parity data is kept alongside, so any one lost disk can be worked out from the rest. The blue die shows the total of the three white ones; when one pops, the others bring back the right number of dots.",
+  "verdict": "keep",
+  "reason": "One of four vanishes and the rest rebuild it: anybody who has met RAID will get it, and the dots really add up. The plain version needs no extra signs.",
+  "version": "simple"
+ },
+ "jumping-spider-kernel-block": {
+  "means": "Write-ahead logging (journaling): write down what you are about to do first, so that a crash halfway can be recovered from. The spider fixes its thread before it leaps, and climbs back along it when it falls short.",
+  "verdict": "drop",
+  "reason": "A lovely spider, but strangers only see one swinging after a fruit, and nothing is written down in the version that looks best. Journaling is also mostly the work of file systems and databases rather than the block layer.",
+  "version": "v2"
+ },
+ "round-robin-kernel-sched": {
+  "means": "Round-robin scheduling: every task gets the same short turn, one after another, round and round. The robin makes the same number of hops each time, stops to be wound up, and carries on around its circle.",
+  "verdict": "keep",
+  "reason": "It rests partly on the name, but unlike the coffee bean the picture also does the thing: equal turns, going round. It is the joke every programmer expects here, and it is charming without it.",
+  "version": "v1"
+ },
+ "furthest-behind-kernel-sched": {
+  "means": "Fair scheduling (Linux's Completely Fair Scheduler): the next turn goes to the task that has had the least processor time so far. Each leg is a task, and the one furthest behind steps next.",
+  "verdict": "drop",
+  "reason": "Any three-legged thing walks like this, so nobody would find the rule in it. The claim is also a little dated: since Linux 6.6 the fair scheduler weighs deadlines too. An easier picture of fairness is in the additions.",
+  "version": "v1"
+ },
+ "sch-sofa-kernel-sched": {
+  "means": "The convoy effect: one long job holds the processor while many quick ones wait behind it, far longer than their own work takes. The doorway is the processor, the sofa is the long job and the three wind-up toys are the quick ones.",
+  "verdict": "keep",
+  "reason": "A big slow sofa squeezing through a narrow doorway while three quick little toys pile up behind it is a situation everybody has stood in, and it matches one long job hogging the processor. The doorway and the queue are what make it a convoy; a lone toy bumping into a sofa only looks like a quarrel.",
+  "version": "rev"
+ },
+ "sch-livelock-kernel-sched": {
+  "means": "Livelock: two tasks keep making way for each other, always busy and never getting anywhere. The screens step the same way each time, until one pauses and the other gets past.",
+  "verdict": "drop",
+  "reason": "Four versions have been tried and strangers still see a contest or a dance. The usual picture is two people meeting in a corridor, and folding screens bobbing up and down hide it. The stuck pair covers its better-known neighbour, deadlock, much more clearly.",
+  "version": "sign"
+ },
+ "sch-tongs-kernel-sched": {
+  "means": "Deadlock: two tasks each hold something the other needs, and neither lets go, so both wait for ever. The padlock marks the moment they are stuck. The red cross is one of them being killed from outside, which frees what it held.",
+  "verdict": "keep",
+  "reason": "Two creatures each hold a ball and grab for the other's, and they stand locked together until one of them is removed. Anyone who knows deadlock will see it, and it belongs in the scheduler.",
+  "version": "rev"
+ },
+ "siphonophore-kernel-sched": {
+  "means": "Threads of one process, at the nearest: many workers, each with its own job, sharing the same resources as a single program. The swimmers and the fisher have separate jobs, and one catch feeds them all.",
+  "verdict": "drop",
+  "reason": "It explains a sea animal and never gets to computing. Nobody would think of threads or scheduling without a paragraph, and few people know the animal.",
+  "version": "v1"
+ },
+ "dormouse-kernel-sched": {
+  "means": "A blocked (sleeping) task: a task waiting for input takes no processor time and is woken only when something arrives for it. The dormouse sleeps until a letter comes, deals with it, and goes back to sleep.",
+  "verdict": "keep",
+  "reason": "The clearest one in this layer: asleep, letter, awake, asleep. It also wakes for a reason, which is what the old dust sleeper lacked.",
+  "version": "v2"
+ },
+ "sheep-kernel-sched": {
+  "means": "The thundering herd problem: many sleeping tasks are woken for one piece of work that only one can take, and the rest woke for nothing. The whole flock runs to a single tuft of grass.",
+  "verdict": "keep",
+  "reason": "A sleeping flock wakes for one tuft of grass, one sheep eats it, and the rest turn away with nothing. It is the textbook problem told by sheep, pleasant even without the meaning, and waking sleepers is the scheduler's business.",
+  "version": "rev"
+ },
+ "tortoise-kernel-sched": {
+  "means": "Priority inheritance: when an important task waits for a lock that an unimportant one holds, the holder borrows the higher priority until it lets go. The bird is the important task, the key is the lock and the crown is the priority.",
+  "verdict": "keep",
+  "reason": "A crowned bird waits for the key a slow tortoise is carrying, lends it the crown, and the tortoise speeds up. That is the whole idea in one short scene, and it is pleasant even if you do not know the term.",
+  "version": "rev"
+ },
+ "arch-mosaic-kernel-arch": {
+  "means": "Saving and restoring registers: when an interrupt arrives, the values the processor was holding are pushed onto a stack, then put back exactly as they were. The spark is the interrupt, the nine blocks are the values and the pole is the stack.",
+  "verdict": "drop",
+  "reason": "Coloured tiles that make a face pile up into a pole and then become a face again. Even somebody who knows about saving registers would see a sliding puzzle and a star, so it is too abstract to work at a glance.",
+  "version": "rev"
+ },
+ "arch-sign-kernel-arch": {
+  "means": "A torn read, and the sequence lock (seqlock) that catches it: a value read halfway through a change is nonsense, so the reader throws it away and reads again. The red cross marks the half-changed number and the green tick the finished one.",
+  "verdict": "keep",
+  "reason": "The counter goes from 19 to 20 but is caught halfway at 29, a number that never existed, which gets a cross and then a tick once it settles. That is a torn read in the plainest form there is, and the two-step number makes it easy to get.",
+  "version": "rev"
+ },
+ "arch-tumble-kernel-arch": {
+  "means": "Triple fault: on a PC processor, if handling an error fails, and handling that failure fails as well, the machine resets. The ball is the error, each net is one attempt to catch it, and after the third miss everything restarts.",
+  "verdict": "keep",
+  "reason": "Three nets, three tears, lights out and a restart arrow: anyone who has heard of a triple fault will get it, and anyone else still sees a small story of three failed catches. It is plain and in the right place.",
+  "version": "rev"
+ },
+ "two-step-beetle-kernel-arch": {
+  "means": "Top half and bottom half: an interrupt is answered at once with the least possible work, and the rest is finished a little later. The quick snatch is the first half and the slow nibbling is the second.",
+  "verdict": "drop",
+  "reason": "People see a beetle eating a spark, and nothing suggests two halves of one job. The snatch-and-sack in the kernel layer already tells this with two characters, one quick and one slow, and would be at home here if it ever needs a new place.",
+  "version": "v1"
+ },
+ "arch-shutter-kernel-arch": {
+  "means": "Masked (disabled) interrupts: for a short while the processor refuses to listen, and anything that knocks has to wait. The spark is the interrupt. It is late but not lost, and three knocks are noticed once.",
+  "verdict": "keep",
+  "reason": "An ear trumpet shuts its no-entry lid, a spark knocks and has to wait, and when the lid opens the spark gets in and is noticed. Late but not lost is the heart of masked interrupts, and it shows without words.",
+  "version": "rev"
+ },
+ "tick-clock-kernel-arch": {
+  "means": "The timer interrupt (the tick): a clock interrupts the processor at a steady beat so the system gets control back, and can stop while there is nothing to do. The clock rings, then dozes off.",
+  "verdict": "keep",
+  "reason": "An alarm clock that interrupts is as plain as it gets, and it is at the right layer. Version 3 tells more, with the chicks pushed off their stool, but it is too crowded.",
+  "version": "v2"
+ },
+ "bell-finch-drivers": {
+  "means": "Interrupt: a device speaks up when it needs attention, so the processor does not have to keep asking. The bell is the device calling.",
+  "verdict": "drop",
+  "reason": "It is a bird with a bell, and Application already has one that means a notification. Nothing here says device, and the stuck bell tells a better story about interrupts in the same layer.",
+  "version": "sign"
+ },
+ "relay-moth-drivers": {
+  "means": "The first “actual case of bug being found”: in 1947 a moth was discovered in a relay of the Harvard Mark II computer and taped into the logbook. Hence the moth, the relay arm that hits it, and the strip of tape.",
+  "verdict": "keep",
+  "reason": "Probably the most famous insect in computing, and many programmers will know it from the tape and the relay. It is history more than drivers, but it suits this room of gears and old machinery.",
+  "version": "sign"
+ },
+ "shim-bot-drivers": {
+  "means": "Hardware quirks: some devices are made slightly wrong and cannot be changed, so the driver carries a small workaround for each. The box with the short leg is the faulty device and the wedge is the workaround.",
+  "verdict": "keep",
+  "reason": "A lopsided box with one short leg gets a wedge under it, stands level and is content. The tilt makes the fault visible straight away, and a permanent little prop for something that can't be repaired is a fair picture of a driver workaround. The step from box to faulty device needs a hint, though.",
+  "version": "sign"
+ },
+ "backstep-tower-drivers": {
+  "means": "Undoing a failed setup (error unwinding): a driver brings a device up in steps, and if one fails it undoes the earlier ones in reverse order. The top block slips, so the robot takes the stack down from the top.",
+  "verdict": "keep",
+  "reason": "Strangers described the whole idea without help, down to the reverse order. Anybody who has written a driver knows this chore.",
+  "version": "sign"
+ },
+ "gecko": {
+  "means": "Hot-plugging: a device can be pulled out and plugged back in while the machine keeps running. The gecko loses its tail, carries on, and clicks it back in.",
+  "verdict": "keep",
+  "reason": "A gecko whose tail pulls out like a plug and clicks back in while it carries on is a happy fit, since geckos really do drop their tails. The large plug and socket make it clear before anything moves.",
+  "version": "rev"
+ },
+ "stuck-bell-drivers": {
+  "means": "Interrupt storm: a device keeps calling and no driver answers, until the kernel stops listening to that line. Linux really does log “nobody cared” and disables it. The bell is the device and the cup is the silencing.",
+  "verdict": "keep",
+  "reason": "Funny, immediate and true. The kernel's interrupt code drops the cup, but it is a driver failing to answer that causes it, so it can stay here.",
+  "version": "simple"
+ },
+ "frog-drivers": {
+  "means": "Switch debouncing: a pressed button bounces several times before it settles, so the software waits and counts one press. The frog bounces and bounces, and the lamp shows a single 1 once it is still.",
+  "verdict": "keep",
+  "reason": "It is a real bouncing button, a real count and the right layer: keyboard and button drivers do this. Application's debounce sloth is about waiting for a person to finish, so the two do not collide.",
+  "version": "v2"
+ },
+ "posted-swift-bus-fabric": {
+  "means": "Posted write: on PCI Express, a write to memory is sent off and no answer ever comes back. The swift drops its letter in the box and flies on without waiting.",
+  "verdict": "keep",
+  "reason": "It reads at once, and the real name is already a mail word, so the picture and the term explain each other.",
+  "version": "sign"
+ },
+ "replay-reel-bus-fabric": {
+  "means": "Link-level retry (the replay buffer): each end of a PCI Express link keeps a copy of every packet until the other end confirms it arrived intact. The parcel is the packet and the spare on the reel's head is the copy.",
+  "verdict": "keep",
+  "reason": "A parcel goes out, comes back broken, and the spare is sent instead: that is retry in one plain story, and the smile, frown and smile carry it even without the cross and tick.",
+  "version": "rev"
+ },
+ "waiting-rings-bus-fabric": {
+  "means": "Lane deskew: a fast link splits data over several lanes, the pieces arrive slightly out of step, and the receiver holds the early ones until the last is in. The wheels wait for the slowest one, then go together.",
+  "verdict": "drop",
+  "reason": "It needs its paragraph. Viewers saw grumpy eyes and an hourglass, and nothing shows that the three carry pieces of one thing or which one is late. The centipede already covers lanes here.",
+  "version": "sign"
+ },
+ "all-ones-bus-fabric": {
+  "means": "Reading from a missing device: when a PCI Express card is gone, reads from it come back with every bit set to one (0xFFFFFFFF). The hollow card is the one that is not there, and FF FF is the answer you get.",
+  "verdict": "keep",
+  "reason": "The hollow outline of a card is asked something and answers FF FF. People who have debugged hardware will smile at once, because that is just what a missing card tells you; for others it is an odd empty frame, so it only just earns its place.",
+  "version": "rev"
+ },
+ "bat-bus-fabric": {
+  "means": "Bus snooping: processor cores listen to each other's memory traffic. When one hears that another has changed some data, it throws away its own outdated copy and picks up the new one the next time it needs it. The bat is a listening core, and the note is its copy.",
+  "verdict": "keep",
+  "reason": "A big-eared bat hangs on the wire between two chips, hears a new note go by and throws its old one away. A bat is the perfect eavesdropper, and people who know caches will get it; others will see a bat swapping notes, which is still fun.",
+  "version": "rev"
+ },
+ "eels-bus-fabric": {
+  "means": "Differential signalling: each PCI Express lane sends its signal on two wires, one the mirror image of the other, and the receiver reads only the difference. The bolt knocks both eels the same way, so the gap between them does not change.",
+  "verdict": "keep",
+  "reason": "Two mirror-image eels with the gap between them measured, knocked by the same bolt while the gap stays put, is a differential pair as a hardware person would draw it. The eels swim nicely even for those who miss the point.",
+  "version": "rev"
+ },
+ "centipede-bus-fabric": {
+  "means": "Link width dropping: when some lanes of a PCI Express link fail, the link carries on with fewer, for example 8 instead of 16. The centipede loses its back half, walks on with the front, and later picks it up again.",
+  "verdict": "keep",
+  "reason": "The centipede's back half goes grey and drops off, its sign flips from x16 to x8, and it walks on with what is left. Anyone who has put a graphics card in a PC knows those numbers, and losing legs but still walking is exactly the idea.",
+  "version": "rev"
+ },
+ "beep-wren-firmware": {
+  "means": "Power-on self-test (POST): a starting computer checks its own parts, and on many machines one short beep means all is well. The wren checks each wing, then chirps once.",
+  "verdict": "keep",
+  "reason": "Everybody who has built a PC knows that beep, and check, check, chirp tells it without a word.",
+  "version": "sign"
+ },
+ "sun-beetle-firmware": {
+  "means": "EPROM: an old kind of chip that held start-up software and was wiped by ultraviolet light through a little window on top. The sun wipes the ones and zeros, the data, off the beetle’s glass back, and they are only back once somebody writes them in again.",
+  "verdict": "keep",
+  "reason": "A chip on pin legs with a glass window, sunlight fading the ones and zeros, and a stamp writing them back: anyone who has seen an EPROM will smile. With plain beetle spots instead of digits it was just an insect sunbathing.",
+  "version": "rev"
+ },
+ "watch-pup-firmware": {
+  "means": "Watchdog timer: a countdown that running software must keep resetting, which programmers call petting the watchdog. If the software hangs and the countdown runs out, the machine is restarted. The ring of lights is the countdown, and the pats reset it.",
+  "verdict": "keep",
+  "reason": "The machine pets the dog, freezes with crossed-out eyes, the pats stop, and the dog barks it into a restart: that is a watchdog timer from start to finish, using the words programmers really use. It has more parts than most, but each one is needed.",
+  "version": "rev"
+ },
+ "quick-shadow-firmware": {
+  "means": "BIOS shadowing: the start-up software is copied from its slow chip into fast memory and runs from there. The pale copy slides out from behind the sleepy chip and gets ahead of it.",
+  "verdict": "drop",
+  "reason": "The picture rests on the word shadow, and nobody who saw it mentioned copying or slowness. They saw two chips and some lights. Few people would know the term either.",
+  "version": "sign"
+ },
+ "boot": {
+  "means": "Booting, short for bootstrapping: a computer has to start itself with nothing running yet, like pulling yourself up by your own bootstraps. The boot hauls itself off the floor by its laces.",
+  "verdict": "keep",
+  "reason": "The best one in this layer: seen at once, simple, funny, and it is where the word really comes from. A second boot does the same trick in the hidden MINIX system further down; this is the one to keep if only one stays.",
+  "version": "v2"
+ },
+ "tortoise-firmware": {
+  "means": "Bricking: if a firmware update fails halfway, the device may never start again and is as useful as a brick. The tortoise’s update bar stops, it pulls in its head and legs, and only a brick is left, next to the last one.",
+  "verdict": "keep",
+  "reason": "A tortoise with a brick for a shell takes an update, the bar goes red, it pulls in its head and legs, and a brick is all that is left beside the last one. It is the word 'bricked' acted out, in the layer where it happens, and it stays bricked, as it should.",
+  "version": "rev"
+ },
+ "coin-snail-firmware": {
+  "means": "The clock battery (CMOS battery): a coin cell on the motherboard keeps the time while the computer is off. The computer goes dark, and the hand on the snail’s battery shell keeps turning.",
+  "verdict": "keep",
+  "reason": "A snail carries a coin cell for a shell, and its clock hand keeps turning while the computer beside it goes dark. The CR2032 print and the switched-off screen make it plain for anybody who has opened a computer.",
+  "version": "rev"
+ },
+ "folding-stair-firmware": {
+  "means": "ExitBootServices: the firmware helps the operating system to load, and that help is shut down for good once the system takes over. The walker unfolds a stair, lets one block climb it, and folds the stair away.",
+  "verdict": "drop",
+  "reason": "Neat to watch, but nobody would get from a folding stair to this, not even somebody who writes firmware. It also starts over again and again, when the point is that the help never comes back.",
+  "version": "simple"
+ },
+ "dormouse-firmware": {
+  "means": "Suspend to RAM: a sleeping computer turns nearly everything off but keeps its memory powered, so it wakes where it left off. The dormouse sleeps while the lamp is dark and wakes when it lights.",
+  "verdict": "drop",
+  "reason": "Sweet, but it says only that something sleeps and wakes. Nothing shows that memory is kept, which is what sets suspend apart, and the hibernating dormouse in the kernel does the same job better. One sleepy dormouse goes further than five.",
+  "version": "v2"
+ },
+ "barnacle-firmware": {
+  "means": "Firmware rootkit: malicious code in the chip that starts the computer, so reinstalling the system, or even changing the disk, does not remove it. The robot scrubs until its brush is ruined, and the chip is still there, watching.",
+  "verdict": "keep",
+  "reason": "An eye stares out of a chip on the board, a robot scrubs at it until the brush has no bristles left, and the eye is still there. Something nasty in the chip that no cleaning removes is easy to feel, and it sits in the right layer.",
+  "version": "rev"
+ },
+ "bead-roller-vmm": {
+  "means": "Virtqueue: a ring of memory slots that a virtual machine fills with requests and a pretend device hands back when done. The beetle pushes its ring of beads round.",
+  "verdict": "drop",
+  "reason": "It reads as a bug in a necklace. Nothing is filled or handed back, and the arrow only says that the ring turns. The stage horse shows the same conversation and is far more fun.",
+  "version": "sign"
+ },
+ "glass-sponge-vmm": {
+  "means": "Isolation of a virtual machine: whatever runs inside is not supposed to get out. A shrimp tries to squeeze out of its glass cage and has to turn back.",
+  "verdict": "drop",
+  "reason": "The real animal is wonderful, but viewers saw shrimps in a trap and a love story. It needs the sea facts and then the computing facts. The floppy disk that breaks out tells the same subject in one punch.",
+  "version": "sign"
+ },
+ "b6-vmm-cuckoo-vmm": {
+  "means": "Clock drift after a pause: a paused virtual machine misses the ticks of its clock, and has to catch up when it runs again. The cuckoo clock wakes with a start and its hands race forward.",
+  "verdict": "keep",
+  "reason": "Both viewers told it at once, it is true, and anybody who has woken a virtual machine with the wrong time will smile.",
+  "version": "sign"
+ },
+ "b6-vmm-costume-vmm": {
+  "means": "Emulated hardware: a virtual machine is often shown an old, well-known network card, such as the NE2000, because so many systems already have a driver for it. What does the work behind the front is modern.",
+  "verdict": "keep",
+  "reason": "An old network card with glasses and a moustache opens its door and a small modern robot is pedalling inside: an old face with something new doing the work. The NE2000 label lands the joke for anybody who has set up a virtual machine, and it is pleasant even if you have not.",
+  "version": "rev"
+ },
+ "b6-vmm-jack-vmm": {
+  "means": "Virtual machine escape: a bug in a pretend device lets a program break out into the real computer. It happened through a pretend floppy drive, in the 2015 bug called VENOM. The floppy disk punches its lock open.",
+  "verdict": "keep",
+  "reason": "One glove, one lock, understood at once by both viewers, and the real story behind it is as odd as the picture.",
+  "version": "sign"
+ },
+ "hermit-guest": {
+  "means": "Guest system: the operating system in a virtual machine lives in a borrowed computer that is only a shell, and it can be moved to another one while it runs (live migration). The crab moves to a second case, and its smile moves with it.",
+  "verdict": "keep",
+  "reason": "A hermit crab leaves one computer case for another and the smile on the screen goes with it: the guest is the crab, the machine is only a shell. It is a natural picture for moving a running system, and it belongs with the virtual machines.",
+  "version": "rev"
+ },
+ "horse-vmm": {
+  "means": "Split driver (paravirtual devices, such as virtio): the driver comes in two halves, one inside the virtual machine and one outside, which pass requests to each other. The horse comes apart and the person in front hands a parcel to the one behind.",
+  "verdict": "keep",
+  "reason": "A pantomime horse comes apart, the person in the front half hands a parcel to the one in the back, and it closes up into one horse. One driver from outside, two halves passing requests inside: it is the right idea in the right layer, and funny even if you know nothing.",
+  "version": "rev"
+ },
+ "gecko-wire": {
+  "means": "Emulated device: a part that exists only in software. This gecko is an outline with nothing inside, and it can lose its tail and grow it back while everything keeps running.",
+  "verdict": "drop",
+  "reason": "Viewers saw a green lizard shed its tail. That it is not real has to be told, and its tail trick is the story of the drivers' gecko, which tells it better. The old network card covers pretend hardware here.",
+  "version": "v2"
+ },
+ "tagged-stork-ring-1": {
+  "means": "The hypervisor bit: a virtual processor usually carries one mark that a real one never sets, so a system can look and learn that it is a guest. The stork finds a band on its own leg.",
+  "verdict": "drop",
+  "reason": "True, but it needs the paragraph. Viewers saw a gadget that buzzes, as if a message had come in. The clock that knocks on the floor tells the same discovery as a story.",
+  "version": "sign"
+ },
+ "b6-r1-key-ring-1": {
+  "means": "Spinlock: threads that wait for a lock do not sleep, they spin in place until it is free. Only the top with the key gets its turn; the others keep spinning.",
+  "verdict": "keep",
+  "reason": "One top has the key and stands calm, the others spin until the key reaches them: spinning tops for a spinlock is a plain, happy pun that also gets the behaviour right. The contented face on the holder makes the difference clear.",
+  "version": "rev"
+ },
+ "b6-r1-knocker-ring-1": {
+  "means": "Timing check: a program can find out that it runs in a virtual machine because certain instructions take far too long, as the hidden layer steps in to handle them. The green slice is how long an answer should take, the red is how long it took, and the one under the floor is the hidden layer.",
+  "verdict": "keep",
+  "reason": "A stopwatch knocks on a hatch, the wait runs far past the green slice, and somebody peeks out from under the floor. Knock, too long, someone is there: that is a timing check, and the hidden one is where it should be, below.",
+  "version": "rev"
+ },
+ "barreleye-ring-1": {
+  "means": "The hypervisor watching its guests: it sits underneath, and when a guest does something that it may not do by itself, the hypervisor catches it (a VM exit). The fish looks up through its own head and snaps up what comes down.",
+  "verdict": "keep",
+  "reason": "Good company above all: a real fish that is stranger than an invented one, with a single clear action. Looking up from below suits this place, and it need not claim more.",
+  "version": "v1"
+ },
+ "b6-r1-disguise-ring-1": {
+  "means": "Hiding processor features (CPU masking): the hypervisor can hide the newest abilities of a chip, such as AVX, so that a virtual machine can later move to an older computer. The lit sign is the new ability and the grey shell is the older chip it pretends to be.",
+  "verdict": "keep",
+  "reason": "A chip pulls a plain grey shell over its lit AVX sign and passes for a duller one: a disguise anybody can follow, and the sign names the hidden feature. Hiding features from guests is the hypervisor's job, so it is in the right place.",
+  "version": "rev"
+ },
+ "dormouse-ring-1": {
+  "means": "A virtual processor waiting its turn: the hypervisor lifts a guest off the real processor to let another one run, and the guest never notices. The claw carries the dormouse from the socket to a table and back, fast asleep.",
+  "verdict": "drop",
+  "reason": "A claw, a tray, a table, a sleeper and a green onlooker are too much to take in, and viewers saw a grabbing machine. The clock that catches up, one layer above, tells the same lost time with one character.",
+  "version": "v2"
+ },
+ "woodlouse-ring-1": {
+  "means": "Blue Pill: a 2006 demonstration that slid a hypervisor underneath a running system, which carried on without noticing. The louse slips under a sleeping house and stands up with it.",
+  "verdict": "keep",
+  "reason": "The famous story of this layer, told by one creature and one house that never wakes. I would show version 3: the bug is a piece of the floor and then stands up, so you see that what you stood on was never the ground.",
+  "version": "v3"
+ },
+ "b6-ept-drawers-ept": {
+  "means": "Guest-physical to host-physical address translation: a virtual machine believes its memory is one neat block in order (the front), while each piece really sits wherever the host had room (the back).",
+  "verdict": "drop",
+  "reason": "The chest turns round to show the same numbered drawers in another order, which is a correct picture of the idea, but it needs the explanation. Without it you see a chest whose numbers shuffle, and the ball that goes in and comes out explains nothing.",
+  "version": "rev"
+ },
+ "b6-ept-screen-ept": {
+  "means": "Split-view memory hooks: a hypervisor can use the extended page tables to show one copy of a page to whoever reads it and run a different copy. The screen shows a flower when looked at, and a saw blade when it goes to work.",
+  "verdict": "keep",
+  "reason": "The screen shows an innocent flower while the eye looks and a saw blade once the play sign comes up, which is exactly the trick: reading shows one thing, running does another. Somebody who knows hypervisors can get it, and anybody else still sees a two-faced thing with a nasty side.",
+  "version": "rev"
+ },
+ "centipede-ept": {
+  "means": "Two-dimensional page walk: inside a virtual machine every step through the guest's page tables needs its own walk through the host's tables, up to 24 memory reads instead of 4. The big one is the guest's walk and the little one is the host's.",
+  "verdict": "keep",
+  "reason": "A small caterpillar running up and down the back of a big one that is itself walking is a plain picture of a walk inside a walk, which is exactly what happens here. It is cheerful and easy to watch even if you never learn what it stands for.",
+  "version": "rev"
+ },
+ "cow-ept": {
+  "means": "Same-page merging: the host notices two pages with identical contents, keeps one copy, and splits it again when somebody writes to it. Two identical cows touch noses and become one.",
+  "verdict": "drop",
+  "reason": "The equals sign tells it well, but the merging is done by the host kernel's memory manager, not by the page tables here. The kernel memory layer already has a copy-on-write cow, and this is the other half of that cow's story.",
+  "version": "sign"
+ },
+ "big-slippers-ept": {
+  "means": "Huge pages: mapping memory in 2 MB pieces instead of 4 KB ones means one entry covers far more ground and the lookup is a step shorter. The small tiles are ordinary pages and each lit square is a huge one.",
+  "verdict": "keep",
+  "reason": "A little robot in enormous slippers lights up a whole block of small tiles with each step, so you can see that one step covers many pages. It is funny on its own, and somebody who knows page tables can get to huge pages from the big square among small ones.",
+  "version": "rev"
+ },
+ "b6-ept-chalk-ept": {
+  "means": "Dirty bits: the processor marks every page that has been written to, so a virtual machine can be moved to another host by copying again only what changed. The pink tiles are the changed pages.",
+  "verdict": "keep",
+  "reason": "A paint pot with wet feet hops along a row of clean tiles and leaves pink on just the ones it touched, so you see at a glance which ones changed. Somebody who knows this layer will get marked pages from that straight away.",
+  "version": "rev"
+ },
+ "held-moth-ring-2": {
+  "means": "System management interrupt: the processor drops into its hidden mode, every program stops mid-step, and then all of it carries on unaware. The moth and the drops are the programs, halted and resumed at the same instant; the gear is the hidden mode doing its work.",
+  "verdict": "keep",
+  "reason": "Moth and rain freeze and go grey together, a gear turns, and everything carries on as if nothing happened: someone who knows the hidden mode will recognise it, and others still see time stopping. It is a calm little creature and sits in the right layer.",
+  "version": "rev"
+ },
+ "place-keeper-ring-2": {
+  "means": "Save state and the RSM instruction: on entering the hidden mode the processor stores exactly where it was, and on leaving it goes back to that very spot. The hooded walker pins its place, does a small chore, and returns to the pin.",
+  "verdict": "keep",
+  "reason": "The map pin and the puddle make a complete little story that needs no telling: hold my place, I have something to do. It is also how this layer really works.",
+  "version": "sign"
+ },
+ "b6-r2-stride-ring-2": {
+  "means": "Detecting the hidden mode by timing: a program reads the clock in a tight loop and looks for a jump it cannot explain. The compass walks in even steps and finds a gap after a blackout.",
+  "verdict": "drop",
+  "reason": "The idea is true, but a one-eyed lamp on compass legs with rings and question marks has to be worked out. The bird that steals a slice of clock tells the same missing time at a glance.",
+  "version": "sign"
+ },
+ "b6-r2-press-ring-2": {
+  "means": "Authenticated variable writes: on many computers a change to the saved firmware settings is handed to the hidden mode, which checks the signature before storing it. The stamp presses down and a tick appears.",
+  "verdict": "drop",
+  "reason": "All that is left of the idea is a stamp approving nothing in particular; strangers saw a game pawn or a push button. The versions that do show the check are machinery with tiny papers, and the proof hound in bytecode already owns the tick and cross.",
+  "version": "sign"
+ },
+ "magpie-ring-2": {
+  "means": "SMI latency, or stolen time: while the hidden mode runs, the operating system loses that stretch and is never told. The magpie takes a slice of time, and the clock's hand skips the gap as if nothing were missing.",
+  "verdict": "keep",
+  "reason": "A magpie stealing a slice off a clock says \"stolen time\" straight away, and that is the name people use for it. The hand jumping over the hole is a neat touch, and the bird hiding behind the clock suits the hidden mode.",
+  "version": "rev"
+ },
+ "b6-r2-padlock-ring-2": {
+  "means": "The SMRAM lock bit (D_LCK): firmware locks the hidden memory while starting up, and nothing can unlock it until the machine is reset. The swallowed key is the lock being set, and the turning arrow is the reset.",
+  "verdict": "keep",
+  "reason": "A padlock swallows its own key and snaps shut, and only a restart brings the key back: funny, plain, and precisely how this lock behaves. The turning arrow and the brief blackout are needed, or it would seem the lock can simply spit the key out.",
+  "version": "rev"
+ },
+ "meerkats-ring-2": {
+  "means": "SMM rendezvous: when the interrupt arrives, every processor core is called in, and the work usually waits until the last one has turned up. The three staring at an empty hole are the cores that must wait for the late one.",
+  "verdict": "keep",
+  "reason": "Three meerkats are up and all stare at the empty hole until the last one turns up: waiting for the latecomer reads without words, and it is pleasant to watch. That they are processor cores called in by an interrupt has to be told, but someone who knows this layer will accept it readily.",
+  "version": "rev"
+ },
+ "goat-ring-2": {
+  "means": "The unmaskable system management interrupt: the operating system can hold off ordinary interrupts, but it has no way to refuse this one. The goat goes straight through the no-entry barrier.",
+  "verdict": "keep",
+  "reason": "A goat lowers its horns and smashes straight through a barrier with a no-entry sign. Something you cannot refuse is clear in a second, and the interrupt nobody can block is the very thing that opens this layer.",
+  "version": "rev"
+ },
+ "elephant-ring-2": {
+  "means": "Hidden housekeeping: on many machines, laptops above all, the hidden mode has handled temperature and fan chores behind the operating system's back. The elephant cools a hot chip without being asked.",
+  "verdict": "keep",
+  "reason": "An elephant fans a red-hot chip with its ears until it turns blue: pleasant, instantly readable, and the ears really are the fan. What does not show is that this happens behind the system's back, so the picture says cooling and only the text says hidden.",
+  "version": "rev"
+ },
+ "dust-sheet-smram": {
+  "means": "Hidden SMRAM: once this memory is closed, the operating system cannot read what is in it, although code is living there. The ghost flattens into nothing of interest whenever the magnifying glass comes by.",
+  "verdict": "keep",
+  "reason": "Strangers told the whole story at first sight: something is there and pretends not to be. That is this room in one gag.",
+  "version": "sign"
+ },
+ "shutting-tap-smram": {
+  "means": "BIOS write protection: when software unlocks the startup chip for writing, the hidden mode is woken and locks it again at once. The tap notices that it has come open and turns itself shut.",
+  "verdict": "drop",
+  "reason": "What anybody sees is a dripping tap; nothing suggests a chip, writing or protection. The act also concerns the startup chip and not this memory.",
+  "version": "simple"
+ },
+ "obliging-stamp-smram": {
+  "means": "Unchecked pointers in SMI handlers: hidden-mode code that writes wherever an outsider points can be tricked into overwriting its own protected memory. The stamp follows an arrow onto its own foot.",
+  "verdict": "drop",
+  "reason": "A true and well-known kind of flaw, and the arrow as pointer is a good joke, but only once somebody has explained it. Both strangers had to work it out and saw a creature hurting its foot.",
+  "version": "sign"
+ },
+ "missing-minute-smram": {
+  "means": "Time lost to the hidden mode: the whole computer is frozen while it runs, and afterwards can only tell that the clock has jumped. The door shuts over a clock and leaves it with an orange stretch.",
+  "verdict": "drop",
+  "reason": "This is about the mode stealing time, which belongs one layer up, where the magpie does it with fewer parts. A walking door that swallows a clock takes working out.",
+  "version": "sign"
+ },
+ "peek-chest-smram": {
+  "means": "A closed region of memory: from outside, SMRAM is a sealed box, though something inside is awake and can see out. The strongbox lifts its lid, looks both ways and snaps shut.",
+  "verdict": "keep",
+  "reason": "Pleasant company that claims little: one of the room's own crates come alive. One-way sight is also true here, because the hidden mode can read the rest of memory and not the other way round.",
+  "version": "v1"
+ },
+ "pretend-typewriter-smram": {
+  "means": "USB legacy keyboard emulation: the hidden mode catches old software reaching for an old-style keyboard and answers on behalf of a modern USB one. The antique typewriter is what the old software sees; the USB plug is what is really there.",
+  "verdict": "keep",
+  "reason": "An antique typewriter caught with a USB plug for a tail is the whole joke of legacy keyboard emulation in one look. The real USB sign means nobody has to guess what is hidden.",
+  "version": "rev"
+ },
+ "tortoise-smram": {
+  "means": "SMM callout: hidden-mode code must never run anything from outside its protected memory, because an attacker could have changed it. Newer processors can stop the machine if it tries. The turtle stretches out of its vault for a strawberry and sets off the alarm.",
+  "verdict": "keep",
+  "reason": "The sneaky neck, the line on the floor and the red light make the rule clear with no words, and it is the best-known mistake in this very memory.",
+  "version": "v2"
+ },
+ "standby-bot-ring-3": {
+  "means": "The always-on management processor: a small second computer in the chipset keeps running on standby power while the main one sleeps. The laptop is the main computer and the bot is the small one.",
+  "verdict": "keep",
+  "reason": "The laptop is fast asleep while a tiny robot with its light on keeps pacing in front of it. That is the hidden always-on computer in one picture, and it is charming as well.",
+  "version": "rev"
+ },
+ "own-line-gull-ring-3": {
+  "means": "Out-of-band management: the hidden processor can answer over the network by itself, even with the computer switched off but plugged in. The dozing gull takes a letter through its aerial and sends one back.",
+  "verdict": "keep",
+  "reason": "The envelope makes it plain at once, and a gull belongs on this shore beside the lighthouse. Mail that arrives while everything sleeps is just what this feature is.",
+  "version": "sign"
+ },
+ "lamp-ray-ring-3": {
+  "means": "An always-running processor: something down here keeps its own time while the rest of the computer sleeps. The fish swims with a ticking clock in its side.",
+  "verdict": "drop",
+  "reason": "A clock in a fish says 'clock', not 'still running while you sleep', and nothing in the picture is asleep. The box bot and the gull carry the idea better, and clocks belong to Ring -2.",
+  "version": "sign"
+ },
+ "other-window-ring-3": {
+  "means": "Hidden access to main memory: the management processor can read the computer's memory directly, without the operating system seeing it. The window drifts up, takes a copy of the picture on the screen and closes.",
+  "verdict": "keep",
+  "reason": "The flying copy makes the spying clear while the screen carries on unaware. Strangers told it correctly.",
+  "version": "sign"
+ },
+ "hound-ring-3": {
+  "means": "Silent Bob is Silent (CVE-2017-5689): Intel's remote management compared only as many characters of the login response as the visitor sent, so an empty one always passed. The dog barks at a wrong password and rolls over for a blank one.",
+  "verdict": "keep",
+  "reason": "A guard dog that barks at a password and rolls over for an empty one is funny on its own and tells the real bug exactly. It has the most parts of any scene here, but each beat is clear and the bug really lives this deep.",
+  "version": "rev"
+ },
+ "rising-periscope-ring-3": {
+  "means": "A watcher below the operating system: what runs down here can observe the machine, and nothing above can easily see it. The periscope comes up, looks round, notices you and sinks.",
+  "verdict": "keep",
+  "reason": "It claims little and does one clean thing, and it suits the water round the lighthouse. The window shows what is taken; this is only the feeling of being watched from below.",
+  "version": "v1"
+ },
+ "half-hour-house-ring-3": {
+  "means": "The management engine watchdog: on many Intel machines, if the hidden processor's firmware is missing or broken, the computer switches itself off after about 30 minutes. The house goes dark when its hourglass runs out.",
+  "verdict": "drop",
+  "reason": "A great fact, but this version leaves out the cause, so it is a house taking a nap. The versions that show something being removed are hard to follow. I would tell it with a real computer instead; see the additions.",
+  "version": "simple"
+ },
+ "quiet-snuffer-ring-3": {
+  "means": "The HAP bit: a little-documented setting asks Intel's management engine to start the computer and then stop. The lamp lights another lamp and folds itself away.",
+  "verdict": "drop",
+  "reason": "The fact is true, but nobody would get there from a desk lamp lighting a street lamp. It needs a paragraph even for people who know the setting.",
+  "version": "v1"
+ },
+ "tin-comeback-mouse-me-minix-user": {
+  "means": "Self-healing drivers: in MINIX 3 a helper called the reincarnation server notices when a driver or service has died and starts a fresh copy. The mouse is the service; the watching kennel is the helper.",
+  "verdict": "keep",
+  "reason": "A mouse conks out, goes up in a puff, and the watching kennel sends out a fresh one: that is a helper restarting a dead service, told in one simple loop. It belongs here, because MINIX is known for exactly this.",
+  "version": "rev"
+ },
+ "paper-dart-swift-me-minix-user": {
+  "means": "Message passing: programs in MINIX do not call each other directly, they send small messages. The paper bird carries one from one program's house to the next.",
+  "verdict": "drop",
+  "reason": "It reads as post or email, not as programs talking. The Bus Fabric already has a swift posting an envelope, and this place already has a pneumatic message station.",
+  "version": "sign"
+ },
+ "ghost-tray-me-minix-user": {
+  "means": "Remote media redirection (part of Intel AMT, the remote management that runs here): an administrator far away can attach a disc image, and the computer treats it as a disc in its own drive. The cloud lowers the disc into the open tray.",
+  "verdict": "keep",
+  "reason": "A disc that arrives from a cloud into a local drive is nearly the literal feature, and it belongs exactly here. Strangers got the picture at once.",
+  "version": "sign"
+ },
+ "barrel-organ-me-minix-user": {
+  "means": "Code signing: the Management Engine only loads programs that carry a valid signature, including the small add-on applets it can run. The organ spits out the unsealed card and plays the sealed one.",
+  "verdict": "keep",
+  "reason": "The organ inspects each card, throws out the plain one and plays only the one with a wax seal, so the rule is clear without words. The metal pipes make it an organ at once; the older pipes looked like chips in a box.",
+  "version": "rev"
+ },
+ "rebuilding-house-me-minix-user": {
+  "means": "Live update: MINIX 3 can replace a running service with a newer version without stopping the system. The house swaps its own walls while it keeps standing.",
+  "verdict": "drop",
+  "reason": "The Kernel's walker that swaps a leg without stopping says the same thing more simply. This one changes colour and back again, which looks like redecorating, and MINIX having the feature does not show that the Management Engine uses it.",
+  "version": "sign"
+ },
+ "boot-small": {
+  "means": "Bootstrapping: a computer has to start itself with nothing running yet, like pulling yourself up by your own bootstraps. The boot lifts itself by its laces.",
+  "verdict": "drop",
+  "reason": "A good joke in the wrong place. Starting up is Firmware's business, and Firmware already has a boot that tells it.",
+  "version": "sign"
+ },
+ "cricket-me-minix-user": {
+  "means": "The hidden operating system: Intel put MINIX inside the Management Engine of a great many PCs, and most owners never knew it was there. The cricket is the lodger in the computer that you may hear but hardly ever see.",
+  "verdict": "keep",
+  "reason": "A plain beige PC chirps to itself, the side panel swings open, and there is a cricket living inside. A secret lodger in your own computer is the best-known fact about this layer, and this says it with one good reveal.",
+  "version": "rev"
+ },
+ "dormouse-me-minix-user": {
+  "means": "Always-on management: the Management Engine runs while the computer is on and can keep running on standby power when it is switched off. The screen goes dark, and the eyes open.",
+  "verdict": "keep",
+  "reason": "The computer goes off and the little animal beside it opens its eyes: that is the uneasy fact about the Management Engine told in one beat. It is cute, simple and at the right depth.",
+  "version": "rev"
+ },
+ "metronome-toddler-me-minix-kern": {
+  "means": "The clock tick: a hardware timer interrupts the kernel at a steady rate so it can keep time and share out the processor. The metronome steps once per beat.",
+  "verdict": "drop",
+  "reason": "It is clear and sweet, but any kernel ticks, and the alarm clock in Kernel Arch already is the timer tick. The hourglass next to it says something closer to this kernel.",
+  "version": "v1"
+ },
+ "sandglass-runner-me-minix-kern": {
+  "means": "Time slices, with the policy kept outside the kernel: the MINIX kernel notices that a program has used up its turn, and a separate scheduler program decides what happens next. The sand running out is the turn ending; the hand is the scheduler.",
+  "verdict": "keep",
+  "reason": "An hourglass that runs out and has to wait for somebody else's hand to turn it over is a clear time slice, and the outside hand is exactly the MINIX point. The time part lands at once; the \"separate scheduler\" part needs the caption.",
+  "version": "rev"
+ },
+ "bolt-press-me-minix-kern": {
+  "means": "Interrupts turned into messages: when a device needs attention, the MINIX kernel sends an ordinary message to that device's driver, which is a normal program. The bolt is the interrupt, and the letter is what comes out.",
+  "verdict": "keep",
+  "reason": "A jolt goes in and a letter comes out: one body, one change, and it is precisely what this kernel does. The best of the set here.",
+  "version": "sign"
+ },
+ "penguin-me-minix-kern": {
+  "means": "Deadlock detection: if two programs would each wait on the other for ever, the MINIX kernel notices the circle and refuses one of the calls with an error. The chick turns one penguin back so the other can pass.",
+  "verdict": "drop",
+  "reason": "The claim is true, but the picture is a traffic warden taking turns, and it needs three characters, two kinds of arrow and a sign. Kernel Sched already has a tangled pair for deadlock.",
+  "version": "sign"
+ },
+ "glove-box-me-minix-kern": {
+  "means": "Drivers kept away from the hardware: a MINIX driver is an ordinary program, so it asks the kernel to touch the device's controls for it. A glove box is how you handle something without being able to touch it directly.",
+  "verdict": "drop",
+  "reason": "Green gloves inside a glass case flip a switch and a lamp comes on. Nobody is seen wearing the gloves or asking for anything, so even someone who knows this kernel would not think of a driver kept away from its device.",
+  "version": "rev"
+ },
+ "pantograph-me-minix-kern": {
+  "means": "Message copying: each program has its own memory and cannot see its neighbour's, so the kernel copies a message from one to the other. The wall keeps the two apart; the eye on top reads the house on one side and draws it on the other.",
+  "verdict": "keep",
+  "reason": "One hand follows the house on the left while the other draws the same house on the right, with a wall between. Copying across a wall is clear at once, and that is how a small kernel passes messages between programs that cannot see each other.",
+  "version": "rev"
+ },
+ "three-dial-porter-microcode": {
+  "means": "Interruptible string instructions, such as x86's rep movsb: one instruction copies a long run of memory, can be interrupted halfway and carries on, because its progress is kept in registers. The bar on the porter's chest is that progress, and the blocks are the copy so far.",
+  "verdict": "keep",
+  "reason": "The little unicycle robot lays down blocks one by one, pauses halfway with its progress bar half full, and carries on from the same spot. A long job that can stop and resume is clear at once, even if few will name the instruction behind it.",
+  "version": "rev"
+ },
+ "finish-first-door-microcode": {
+  "means": "Fence instructions, such as x86's lfence: later instructions must wait until the earlier ones have finished. The barrier holds the second cart until the first is done.",
+  "verdict": "keep",
+  "reason": "A gate holds the blue cart until the orange one ahead is ticked off as finished, which is exactly what a fence does to instructions. Two colours make it clear that they are two different things in order, and a level crossing needs no explaining.",
+  "version": "rev"
+ },
+ "fine-work-cabinet-microcode": {
+  "means": "Microcode assists: some awkward cases, such as extremely small floating-point numbers (subnormals), are too rare for the fast circuits on many chips, so a slow built-in routine takes over. The chest stops and gets out its magnifying glass. The number 0.0001 stands in for ones far smaller.",
+  "verdict": "keep",
+  "reason": "A walking chest meets a speck, stops, and takes out a big magnifying glass to find that it is a very small number. Tiny numbers needing special, slower care comes through, and the little chest is pleasant to watch.",
+  "version": "rev"
+ },
+ "snail-microcode": {
+  "means": "Microcode updates: a chip's mistakes can be mended with a patch, but the patch is lost at power-off and has to be loaded again at every start. The bent peg is the mistake built into the chip, and the plaster is the patch.",
+  "verdict": "keep",
+  "reason": "The snail's music-box shell plays a sour note, a plaster makes it play a good one, and at power-off the plaster is gone and the fault is back. That is the whole odd truth about microcode patches, though it takes a few signs to tell it.",
+  "version": "rev"
+ },
+ "coelacanth-microcode": {
+  "means": "Undocumented instructions: processors accept some instructions that the manual never mentions, and researchers find them by trying byte patterns one after another. The coelacanth was thought extinct until one turned up in 1938.",
+  "verdict": "keep",
+  "reason": "A dark shape turns out to be a strange fish when the torch finds it, and its name plate only says a question mark: something real that nobody wrote down. The living-fossil story is a pleasure to read, and it fits a layer about what is hidden in the processor.",
+  "version": "rev"
+ },
+ "three-bead-tumbler-microcode": {
+  "means": "Micro-operations: many processors split one complicated instruction into several simpler steps and carry those out. One toy comes apart into three hoppers and becomes one again.",
+  "verdict": "keep",
+  "reason": "One thing that is really three small things is the whole idea, with no sign needed. It is the first critter I would put in this layer.",
+  "version": "v1"
+ },
+ "blobfish-microcode": {
+  "means": "Things settle as you go down the stack: what a program can still change while it runs is more fixed the lower you look. This is the firm end of a fish that is soft higher up.",
+  "verdict": "keep",
+  "reason": "It is the last of the three depths you asked for, so it stays with the other two. One reviewer would drop it: alone it is a grey fish with three words, and microcode can still be patched, so “set” is not quite true.",
+  "version": "v2"
+ },
+ "stage-fish-uarch": {
+  "means": "The instruction pipeline and its flush: a processor keeps a line of instructions moving, and where the program can go two ways it guesses and starts on one. If the guess was wrong, the ones in line are thrown out and those from the right way are sent in. The fish are the instructions, and the holes are the two ways.",
+  "verdict": "keep",
+  "reason": "Orange fish swim in line for one hole, it slams shut with a cross, they vanish in bubbles, and blue fish set off for the other hole instead. A wrong guess, a thrown-out line and a fresh start are all visible, and people who know processors will recognise a flush; a line of fish that merely scatters says only that they were startled.",
+  "version": "rev"
+ },
+ "stubborn-puffin-uarch": {
+  "means": "Two-bit branch prediction: a simple predictor that is sure of itself has to be wrong twice running before it changes its guess. The puffin ignores the first fish and turns for the second.",
+  "verdict": "drop",
+  "reason": "It looks like a bird watching fish, and even the version with a counter did not help. The rule needs a paragraph, and the folding ruler already shows guessing.",
+  "version": "v1"
+ },
+ "unbuilder-uarch": {
+  "means": "Branch prediction and speculative execution: the processor guesses which way the program will go and runs ahead; if the guess is wrong it throws that work away and takes the other path. The ruler stretches out, folds back, and goes the other way.",
+  "verdict": "keep",
+  "reason": "Guess, wrong, fold up, right: strangers got it at once. This is the one thing most programmers would expect to meet here.",
+  "version": "sign"
+ },
+ "tortoise-uarch": {
+  "means": "Simultaneous multithreading (Intel calls it Hyper-Threading): one processor core runs two threads, and while one waits for memory the other can use the parts it leaves idle. Two heads share one body.",
+  "verdict": "keep",
+  "reason": "One body, two heads, and while one dozes waiting for its fish the other eats: that is one core running two threads, and the turtle is charming as well. Facing us, both heads can be seen at once.",
+  "version": "rev"
+ },
+ "hollow-bubble-uarch": {
+  "means": "Pipeline bubble: when one step has to wait, an empty slot travels down the processor's line and each stage has nothing to do as it passes. The ring is that empty slot.",
+  "verdict": "keep",
+  "reason": "On a small conveyor belt every box gets a red stamp, and when the empty ring comes along the stamper hits nothing. Anyone who knows processor pipelines will see the bubble, and everyone else sees a gap on a belt.",
+  "version": "rev"
+ },
+ "shortcut-tube-uarch": {
+  "means": "Operand forwarding: a fresh result is handed straight to the next instruction that needs it, without a trip through the registers first. The spring passes the bead ahead.",
+  "verdict": "drop",
+  "reason": "It reads as a slinky juggling a ball: nobody receives it and no detour is skipped. Adding those makes it as crowded as the first version, and Band Gap already has a spring toy that walks end over end.",
+  "version": "simple"
+ },
+ "fever-haze-uarch": {
+  "means": "Thermal throttling: a chip that gets too hot slows itself down until it has cooled. The heat sits on the machine, and its wheel slows to a crawl.",
+  "verdict": "keep",
+  "reason": "A chip works, the flame grows, sits down on it, the chip turns red and slows until it has cooled: everybody whose laptop has got hot knows this. The plain chip and flame say it far better than a machine with wheels and coils.",
+  "version": "rev"
+ },
+ "pelican-uarch": {
+  "means": "Cache lines: ask memory for one byte and the processor fetches the whole block around it, commonly 64 bytes, because the neighbours are likely to be wanted next. The pelican wants one fish and comes up with the row.",
+  "verdict": "keep",
+  "reason": "It thinks of one yellow fish and comes up with the whole row, which is a cache line in one mouthful. The thought bubble makes the \"only wanted one\" part plain, and a pelican is the perfect animal for it.",
+  "version": "rev"
+ },
+ "tick-striders-rtl": {
+  "means": "Synchronous logic: in a clocked circuit every part moves on the same tick and holds still in between. The metronome is the clock, the striders hop on its tick, and the one that hops late is a part that missed it.",
+  "verdict": "keep",
+  "reason": "With a metronome swinging and the striders moving in step to it, the idea of everything obeying one clock is easy to see, and this is the layer where that clock rules. Without the metronome it is only insects on a pond.",
+  "version": "rev"
+ },
+ "three-no-wheel-rtl": {
+  "means": "Ring oscillator: an odd number of inverters (gates that output the opposite of their input) joined in a loop can never agree, so the loop swings for ever and can serve as a clock. Each face wants to differ from its neighbour, and with three of them one pair always matches.",
+  "verdict": "keep",
+  "reason": "It is exactly how the circuit behaves, not a comparison, and strangers described the endless quarrel correctly. It takes a moment, but the moment pays off.",
+  "version": "sign"
+ },
+ "glitch-spike-rtl": {
+  "means": "Glitch (a hazard): when two signals reach a gate at slightly different times, its output can jump to a wrong value for an instant before it settles. The square pulse is a proper signal; the jagged bolt is the brief wrong spike, up and gone.",
+  "verdict": "keep",
+  "reason": "Along a clean square signal line a crooked pink spike jumps up where nothing should be, looks around and vanishes. Anyone who has looked at a signal trace will see a glitch, and the creature has a good mischievous look.",
+  "version": "rev"
+ },
+ "unknown-stain-rtl": {
+  "means": "Unknown values (X) in chip simulation: a register nobody ever set reads as X, and a result that hangs on it reads as X too. The blot touches one card and the X passes down the row.",
+  "verdict": "keep",
+  "reason": "A blob marked X touches a row of 0s and 1s and they turn into X one after another. Anybody who has simulated a chip will recognise it with a wince, and everybody else sees something spreading.",
+  "version": "rev"
+ },
+ "cat-rtl": {
+  "means": "Metastability: a flip-flop (a one-bit store) that is fed a change right on the clock tick can hang between 0 and 1 for a while before it falls to one of them. The cat wobbles on the post, then comes down on one side.",
+  "verdict": "keep",
+  "reason": "A cat teeters on a fence post between a 0 and a 1 and at last drops to one side, which lights up. It is the best everyday picture of metastability there is, and the two digits are all it takes to make it say so.",
+  "version": "rev"
+ },
+ "peacock-rtl": {
+  "means": "Fan-out: the number of other gates that one gate has to drive; each extra one slows it down. The bird raises one feather, then a few, then the whole tail.",
+  "verdict": "drop",
+  "reason": "All four strangers saw a peacock doing what peacocks do. Neither one signal driving many nor the slowing down can be seen, so what is left is mostly the word fan.",
+  "version": "v1"
+ },
+ "hole-queue-cmos": {
+  "means": "Holes: in silicon a missing electron behaves like a particle of its own. As electrons hop into the gap one by one, the gap travels the other way, and half of all transistors on a chip run on that.",
+  "verdict": "keep",
+  "reason": "The bugs hop one way and the dotted gap wanders the other way, which is the textbook picture of a hole, made cute. The arrow is worth having: without it you watch the bugs and miss that the empty place is the thing that moves.",
+  "version": "sign"
+ },
+ "hover-gate-cmos": {
+  "means": "Field effect: the gate of a transistor controls the current beneath it through an insulating layer, without touching it. Bird low, the current runs; bird gone, it stops. That is the switch.",
+  "verdict": "keep",
+  "reason": "When the bird hovers low, the yellow balls run under the bridge without being touched; when it leaves, they stop. That is a transistor switching, laid out much like the textbook drawing, and it is pretty to watch.",
+  "version": "rev"
+ },
+ "tortoise-cmos": {
+  "means": "Latch-up: two unwanted transistors hidden in the silicon switch each other on and form a short circuit that heats the chip until the power is cut. The two heads bite into a loop, glow hot, and only the blackout makes them let go.",
+  "verdict": "keep",
+  "reason": "Two halves that keep each other going is just what latch-up is, and anyone can see a short circuit happen. The best critter of this layer.",
+  "version": "sign"
+ },
+ "cm-antenna-cmos": {
+  "means": "Antenna effect: while a chip is being made, a long unfinished wire can gather electric charge and break through a transistor's thin insulation. The lantern's long tail collects sparks that crack its glass, until it gives them another way out.",
+  "verdict": "drop",
+  "reason": "It needs a paragraph, and strangers saw purple germs making a lamp ill. It also happens in the factory, not in a working transistor. The iron snail can carry the wider idea of protection from sparks far more simply.",
+  "version": "v1"
+ },
+ "ostrich-cmos": {
+  "means": "Inverter, or NOT gate: the simplest logic gate, which always gives out the opposite of what goes in. Lamp on, head down; lamp off, head up.",
+  "verdict": "keep",
+  "reason": "The lamp goes on and the ostrich's head goes down; the lamp goes off and the head comes up. Always the opposite is all an inverter does, and a stubborn ostrich makes it funny.",
+  "version": "rev"
+ },
+ "fin-swimmer-cmos": {
+  "means": "FinFET: in modern transistors the channel stands up as a thin fin, so the gate can wrap round three sides of it. The stone arch is the gate, and the fins light up as they pass beneath it.",
+  "verdict": "keep",
+  "reason": "A goldfish's tall fins slide through a gate and light up under it, and then its face pops out of the floor. A fin through a gate is a good pun on the real shape of the transistor; without the name most people will only see a fish and an arch, but it stays charming.",
+  "version": "v1"
+ },
+ "iron-snail-cmos": {
+  "means": "ESD protection (electrostatic discharge): guard circuits at a chip's pins catch a static shock and lead it to ground before it reaches the delicate transistors. The shell takes the spark, the iron plates lead it down, and the soft snail inside is unharmed.",
+  "verdict": "keep",
+  "reason": "A bolt hits the shell, the armour lights up, the ground sign appears below and the snail walks on unharmed: that is static protection from start to end in one small creature. The iron-footed snail is a real animal too, which is a nice extra.",
+  "version": "rev"
+ },
+ "hamster-cmos": {
+  "means": "Floating-gate transistor, the cell in much flash memory: charge is trapped on an insulated island, so the bit stays with the power off. The hamster keeps its glowing beads in its cheeks while it sleeps.",
+  "verdict": "keep",
+  "reason": "A hamster stuffs glowing beads in its cheeks, the lamp goes out, and the cheeks are still glowing when it comes back on. The lamp makes the difference between a sleeping pet and memory that survives the power going off, and it is the most charming way to say it.",
+  "version": "rev"
+ },
+ "cm-leak-cmos": {
+  "means": "Leakage current: a transistor that is switched off still lets a little current through, and across billions of them that wastes real power. The jug is whole and corked, and its beads get out anyway.",
+  "verdict": "keep",
+  "reason": "The jug corks itself tight, yet beads slip out through its whole sides, and it ends with a puzzled shrug. That is leakage as chip people know it: shut off, nothing broken, and still losing charge.",
+  "version": "rev"
+ },
+ "cm-darkblock-cmos": {
+  "means": "Dark silicon: a chip now holds more transistors than it can power at once without overheating, so part of it is always switched off. The tower can keep three windows lit; a fourth makes it overheat and one must close.",
+  "verdict": "keep",
+  "reason": "Lit windows, a thermometer and steam explain themselves, and the rule can be worked out by watching. It differs from the overheating machine higher up, which slows down where this one switches parts off.",
+  "version": "v1"
+ },
+ "bunny-suit-litho": {
+  "means": "Bunny suit: the hooded overall worn in the clean rooms where chips are made, because one flake of skin can ruin a chip. It sneezes, and the mess stays inside its own hood.",
+  "verdict": "keep",
+  "reason": "Read at once, funny, and it explains why the suit exists: it protects the chip from the person. Even the name is the real one.",
+  "version": "sign"
+ },
+ "li-opc-litho": {
+  "means": "Optical proximity correction: light blurs very small shapes, so the stencil (the mask) is deliberately drawn wrong for the print to come out right. The frame grows odd corners and its blob of light becomes a square.",
+  "verdict": "drop",
+  "reason": "True and clever, but the viewer has to link two shapes and a backwards reason. Strangers saw a bear making dough. The mushroom already covers printing with light.",
+  "version": "simple"
+ },
+ "li-droplet-litho": {
+  "means": "Extreme ultraviolet light source: the newest chip printers make their light by hitting falling droplets of molten tin with a laser, once to flatten each and again to turn it into glowing plasma. The drop goes flat, then bursts into violet light.",
+  "verdict": "keep",
+  "reason": "A shiny metal drop falls, a laser hits it, it goes flat and bursts into violet light. That is really how the newest chip printers make their light, so those who know will be delighted and the rest get a good pop.",
+  "version": "rev"
+ },
+ "li-etcher-litho": {
+  "means": "Anisotropic etching: some liquids eat silicon much faster along some crystal faces than others, so the pits always get the same slanted sides. The spinning pyramid leaves two pits with the same slope.",
+  "verdict": "drop",
+  "reason": "It shows the opposite of its point. The pits look pyramid-shaped because the tool is a pyramid, when the truth is that the crystal decides and the tool does not. Strangers saw a drill.",
+  "version": "v1"
+ },
+ "salamander-litho": {
+  "means": "Annealing: shooting atoms into silicon knocks its crystal out of order, and heating lets the atoms settle back into place. The hot salamander walks over crooked blocks and leaves them straight.",
+  "verdict": "keep",
+  "reason": "A fire salamander walks over crooked blocks, they glow and settle into a neat row: heat puts order back, which is exactly what annealing does, and a salamander is the right animal for it.",
+  "version": "rev"
+ },
+ "firefly-litho": {
+  "means": "Yellow light in chip factories: the coating that takes the print (photoresist) reacts to blue and ultraviolet light, so those rooms are lit yellow. The yellow firefly may shine on a plate; the blue one spoils it.",
+  "verdict": "keep",
+  "reason": "Two fireflies shine side by side: under yellow light the pattern stays, under blue it disappears. The comparison is plain at a glance, and it explains why these rooms are lit yellow in the layer where it happens.",
+  "version": "rev"
+ },
+ "wafer-roller-litho": {
+  "means": "Silicon wafer: the thin round slice that chips are printed on. The flat edge is a real mark that shows which way the crystal runs; today's larger wafers use a small notch instead.",
+  "verdict": "keep",
+  "reason": "A shiny disc with a grid of chips and a rainbow sheen is what everybody pictures as a silicon wafer, and the flat edge gives it a funny clunk as it rolls. It says one thing, simply, in the place where wafers belong.",
+  "version": "rev"
+ },
+ "seed-spider-litho": {
+  "means": "Czochralski process: the silicon for chips is grown by dipping a small seed crystal into molten silicon and slowly pulling it up, with one large crystal forming beneath it. The bead dips and draws the crystal out of the pool.",
+  "verdict": "keep",
+  "reason": "A bead dips into the melt and draws up a shining silicon ingot with the true shoulder and neck, so anyone who has seen a chip factory film knows it. It is calm, simple and lovely to watch even without that.",
+  "version": "rev"
+ },
+ "silicon-crystal-litho": {
+  "means": "Silicon crystal growth: the crystal starts from a small seed, passes through a thin neck that lets its flaws run out, and then widens into one flawless piece. This one is the crystal itself, growing and shrinking.",
+  "verdict": "drop",
+  "reason": "The same story as the crystal puller, with the interesting half missing: nothing melts and nothing pulls, so it simply swells and shrinks back. Its shape is the better of the two and should go to the puller.",
+  "version": "v1"
+ },
+ "mushroom-litho": {
+  "means": "Wafer stepper: the machine that prints one small patch of the wafer, steps along and prints the same patch again. The mushroom hops from plate to plate and leaves the same glowing print each time.",
+  "verdict": "keep",
+  "reason": "Hop, print, hop is understood at once and is exactly the machine's job. Mushrooms really do leave prints.",
+  "version": "v2"
+ },
+ "looper-climb": {
+  "means": "Phonon: a ripple passed from atom to atom, which is how heat and sound cross a crystal. The caterpillar's bend was meant to be that ripple.",
+  "verdict": "drop",
+  "reason": "What one sees is a caterpillar going up a pole. The version with the bending wall was not understood either. The spring one layer down has the same idea and a better body for it.",
+  "version": "v1"
+ },
+ "wall-ghost-bandgap": {
+  "means": "Quantum tunnelling: a particle as small as an electron can sometimes turn up on the far side of a barrier it has no energy to climb. The blob bumps, bumps, and on the third try is through, as surprised as anybody.",
+  "verdict": "keep",
+  "reason": "A blob bumps into a wall twice, then slips through on the third go and looks more surprised than anyone. It is the simplest picture of tunnelling there could be, and seeing it ghostly inside the wall shows it goes through and not behind.",
+  "version": "rev"
+ },
+ "bg-dots-bandgap": {
+  "means": "Quantum dots: in a tiny enough speck of semiconductor, size alone sets the colour of its light, and the smaller the speck the bluer. The big ball lights red, the smallest blue.",
+  "verdict": "keep",
+  "reason": "A row of sizes in a row of colours is how quantum dots are always shown, and the order here is right. For everybody else it is a cheerful stack that lights up.",
+  "version": "simple"
+ },
+ "bg-sidestep-bandgap": {
+  "means": "Indirect band gap: silicon is bad at giving off light, because its electrons need a sideways push at the same moment as they drop. The lantern shines only when it darts to the side.",
+  "verdict": "drop",
+  "reason": "Nobody could get from a hovering lantern to that sentence, and the version that tells the story has tiny figures and many steps.",
+  "version": "simple"
+ },
+ "spare-bead-bandgap": {
+  "means": "Doping: a phosphorus atom placed in silicon has five outer electrons where the crystal needs four, so one is left over and free to carry current. Four hands are full, and the fifth bead keeps getting away.",
+  "verdict": "keep",
+  "reason": "Four arms, four beads and one too many is the textbook picture made into a character. The loose bead is the whole point of doping, and the chase is fun without knowing any of it.",
+  "version": "v1"
+ },
+ "bg-wide-bandgap": {
+  "means": "Wide band gap materials, such as the gallium nitride in small phone chargers: electrons need a bigger jump to get loose, so the material stays in control in heat that makes silicon conduct by itself. The same heat lifts the marble onto the near step but not onto the far one.",
+  "verdict": "keep",
+  "reason": "The floor heats up, both marbles bounce, and one reaches the low step while the other cannot reach the tall one. Someone who knows band gaps will connect it straight away because the step heights are the gap itself; to others it is still a fair little contest.",
+  "version": "rev"
+ },
+ "bg-bloch-bandgap": {
+  "means": "Electrons in a crystal: an electron glides through a perfectly regular row of atoms without bumping, and only flaws and jitter get in its way. That is where electrical resistance comes from. The ring passes every bead except the crooked one.",
+  "verdict": "keep",
+  "reason": "Smooth, smooth, crash: strangers told it back correctly. It is one of the few pictures that shows what resistance is.",
+  "version": "v1"
+ },
+ "coil-bandgap": {
+  "means": "Phonon: heat and sound cross a crystal as a ripple passed from atom to atom, and it comes in countable packets. A squeeze that runs along a spring is the classroom picture of such a wave.",
+  "verdict": "keep",
+  "reason": "A squeeze running along a spring is the picture physics teachers use, so anyone who knows what a phonon is will connect it, and it is a pleasant thing to watch. Everybody else sees a friendly spring, which does no harm.",
+  "version": "rev"
+ },
+ "slate-puff-landauer": {
+  "means": "Landauer's principle: erasing a bit always gives off at least a tiny amount of heat, however good the machine. It wipes the 1 off its board, and the board gives off heat while it does.",
+  "verdict": "keep",
+  "reason": "The creature rubs a 1 off a board and the board glows hot while it does. That is the principle word for word, erasing makes heat, and it is simple enough for anyone to describe.",
+  "version": "rev"
+ },
+ "retrace-crab-landauer": {
+  "means": "Reversible computing: a calculation in which every step can be undone never has to erase anything, so in principle it escapes the heat that erasing costs. The crab steps back into each of its own footprints.",
+  "verdict": "keep",
+  "reason": "Read at once by both strangers. Running backwards is a real field of study here, unlike the backwards program that was dropped in the libraries, and it is the natural partner of the slate wiper.",
+  "version": "sign"
+ },
+ "la-tweezer-landauer": {
+  "means": "The 2012 experiment that tested Landauer's principle: a tiny glass bead in two dips made of laser light stood for one bit, and pushing it to 0 gave off the predicted heat. Wherever the marble starts, it ends in 0 and warms.",
+  "verdict": "keep",
+  "reason": "A marble sits in 0 or 1, the tray tips it into 0 whichever it was, and it comes out hot. That is erasing a bit and paying for it in heat, drawn almost exactly as the real experiment was, so it earns its place at the very bottom.",
+  "version": "rev"
+ },
+ "la-hide-landauer": {
+  "means": "Holographic bound: the most information a region of space can hold depends on its surface, not its volume, and black holes reach that limit. The ball swallows a 1 and gains one tile of skin.",
+  "verdict": "keep",
+  "reason": "This place has a black hole in the middle, so a small one that eats bits is at home. Eat a bit, grow a tile is the true rule, and it is fun without knowing it. Right as a rare one.",
+  "version": "sign"
+ },
+ "la-ratchet-landauer": {
+  "means": "Brownian ratchet: random jiggling cannot be turned into useful work when everything is equally warm, only when one part is colder. The wheel lifts its weight only while the catch is cold.",
+  "verdict": "drop",
+  "reason": "A wheel, a catch, a rope, a weight, frost and flying specks: far too much for one loop. It is also a lesson about heat engines and not about computing.",
+  "version": "v2"
+ },
+ "snail-landauer": {
+  "means": "Uncomputation: do the work, keep the answer, then run the work backwards so that no scratch notes are left to erase. The snail unrolls, leaves one bead and winds itself back in.",
+  "verdict": "drop",
+  "reason": "Strangers saw a snail laying an egg. The crab already shows undoing the steps, and much more plainly.",
+  "version": "v3"
+ },
+ "jellyfish-landauer": {
+  "means": "Thermal noise: anything warmer than absolute zero jitters, so even an idle wire carries a faint random signal, and a bit must stand out above it. Near the fire the jellyfish cannot keep still.",
+  "verdict": "keep",
+  "reason": "The closer the jellyfish drifts to the fire the more it trembles, which is heat making things jitter, plain to see. The word noise needs the caption, but the idea fits the bottom of the stack, where heat is the limit.",
+  "version": "rev"
+ },
+ "syn-penguins-internet": {
+  "means": "The TCP three-way handshake: before any data is sent, one side says hello (SYN), the other answers and says hello back (SYN-ACK), and the first confirms (ACK). The plank is the open connection.",
+  "verdict": "keep",
+  "reason": "Two penguins on ice floes call SYN, SYN ACK and ACK to each other, and only then does a plank drop between them. The order is right, the plank as an open connection is a lovely touch, and everybody who has met TCP will get it.",
+  "version": "v1"
+ },
+ "tick-bot-browser": {
+  "means": "CAPTCHA: a site asks you to prove you are a person, often by ticking I'm not a robot. Here a robot is the one ticking it.",
+  "verdict": "keep",
+  "reason": "A robot looks over its shoulder, ticks I'm not a robot, and walks off innocently. It is the joke everybody already knows, told perfectly, and it belongs in the browser.",
+  "version": "v1"
+ },
+ "two-generals-internet": {
+  "means": "The two generals problem: both must attack at the same moment, but any messenger may be lost, so no number of confirmations makes both of them sure. In the same way, two computers on a link that can lose messages can never be certain that they agree. The fog is the unreliable link.",
+  "verdict": "keep",
+  "reason": "Two generals, a winged letter that gets through the fog once and drops out of it the next time, and two question marks: the famous problem told almost literally. It suits the internet layer, where any message can be lost.",
+  "version": "v1"
+ },
+ "frozen-snail-application": {
+  "means": "A program that is not responding: it is busy and has stopped handling input, so the window goes pale. Your clicks wait in a queue (the event queue) and are all handled at once when it recovers.",
+  "verdict": "keep",
+  "reason": "The snail goes pale and stiff, the cursor clicks at it in vain, and then it wakes and jumps for every click at once. Anyone who has clicked at a frozen window knows this feeling, and it is in the right place.",
+  "version": "v1"
+ },
+ "tile-hopper-bytecode": {
+  "means": "Bytecode interpreter: a virtual machine runs bytecode by reading one instruction, doing it, and going on to the next. The tiles are the instructions, the lit one is the one being run, and the chick obeys them one by one.",
+  "verdict": "keep",
+  "reason": "A chick steps from tile to tile and does what each one says: jump, spin, duck. That is an interpreter anybody can follow, and it is one of the clearest ideas you could have for this place.",
+  "version": "v1"
+ },
+ "shared-socket-linker": {
+  "means": "Shared library (a .so or .dll file): one copy in memory serves every program that uses it, instead of each carrying its own. Three bulbs light up from one strip.",
+  "verdict": "keep",
+  "reason": "Three little bulbs plug into one shared power strip and light up one by one, a friendly scene that is clear at a glance. Somebody who knows libraries will read it as one thing serving many programs, though it says sharing more than it says a single copy.",
+  "version": "v1"
+ },
+ "hot-potato-runtime": {
+  "means": "Exception handling: when something goes wrong, the error is thrown and passes down through each waiting function until one is ready to catch it. The steps are the functions, the one who ducks has no answer for it, and the pan is the catch.",
+  "verdict": "keep",
+  "reason": "Throw, duck and catch is exactly how an exception travels, and it is funny before you know what it stands for. The one with the pan makes the catch plain.",
+  "version": "v1"
+ },
+ "pointer-dog-runtime": {
+  "means": "Pointer: a value that holds the address of something else in memory, so following it takes you to the thing. The dog is not the ball, but it knows where the ball is: it points there, and going where it points gets you to it.",
+  "verdict": "keep",
+  "reason": "A pointer dog freezing in its famous pose towards a ball, then running straight to it, is a pun and a true picture at once: it is not the thing, it tells you where the thing is. One dog, one ball, understood immediately and a pleasure to watch.",
+  "version": "v1"
+ },
+ "hoop-snake-libs-libraries": {
+  "means": "Circular dependency: package A needs package B, and B needs A, so neither can go anywhere without the other. Each snake holds the other's tail.",
+  "verdict": "keep",
+  "reason": "Two snakes labelled A and B, each with the other's tail in its mouth, is the drawing people already make for a circular dependency. One shape, two colours, understood at a glance.",
+  "version": "v1"
+ },
+ "tag-along-books-libraries": {
+  "means": "Transitive dependencies: you add one small library, and it brings along every library it needs, and all the ones those need. The tiny book comes in with a whole train behind it.",
+  "verdict": "keep",
+  "reason": "One tiny book walks in pulling a bigger one, then a bigger one, then a whole trolley of books. Anybody who has installed a small package will laugh, it needs no sign, and it is the library joke that belongs in Libraries.",
+  "version": "v1"
+ },
+ "grep-magnet-userspace": {
+  "means": "The grep command: it goes through a text line by line and prints only the lines that match what you asked for. The strips are the lines, the red word is the match, and the rest stay where they are.",
+  "verdict": "keep",
+  "reason": "A magnet that walks over lines of text and picks up only the ones with the red word is exactly what grep does. It is simple, cheerful and lives where the command is used.",
+  "version": "v1"
+ },
+ "hasty-disk-kernel-block": {
+  "means": "Write cache and flush: a disk may report \"written\" while the data is still in its quick memory, and only a flush makes sure it is stored. The tick comes first and the storing second.",
+  "verdict": "keep",
+  "reason": "The disk hides the page behind its back, shows a green tick, and only then quietly puts the page away. That is exactly the little lie a write cache tells, and the shifty look makes it a character.",
+  "version": "v1"
+ },
+ "cage-gerbil-userspace": {
+  "means": "Container, as in Docker: the program inside has a space that looks like a whole machine, and it can only reach outside where it has been allowed to. The cage is the container and every bump is a try at getting out.",
+  "verdict": "keep",
+  "reason": "A gerbil runs about in a cage built like a blue shipping container and bumps off each end, so you understand it at once and the ribbed blue points to Docker. Userspace is the right place for it, since containers are ordinary programs that have been walled off.",
+  "version": "v1"
+ },
+ "sandbox-jerboa-runtime": {
+  "means": "Sandbox: a language runtime, such as the one that runs JavaScript or WebAssembly in a browser, lets code run freely inside but blocks it from the rest of the computer. The sand is the sandbox and the glass is its limit.",
+  "verdict": "keep",
+  "reason": "A jerboa hops about on sand inside a glass box and bumps the glass whenever it tries to leave, so the word sandbox is almost spelled out. It is simple and charming, and the runtime is where this kind of sandbox really sits.",
+  "version": "v1"
+ },
+ "tile-hopper-ept": {
+  "means": "EPT violation: a virtual machine touches memory the host has not mapped yet, the processor hands over to the hypervisor, it fills in the page, and the same instruction is tried again.",
+  "verdict": "keep",
+  "reason": "A little hopper stops at a gap, waits while a tile is flown in from above, and then hops on: that is the whole idea in one simple action. Anybody enjoys it as a small game, and somebody who knows the layer sees missing memory being filled in so that the same step can go on.",
+  "version": "v1"
+ },
+ "cloakroom-crow-kernel-vfs": {
+  "means": "File descriptors: when a program opens a file, it gets back a small number to use from then on, always the lowest one free. 0, 1 and 2 are normally taken by input, output and errors; those are the three coats.",
+  "verdict": "keep",
+  "reason": "Hand in a file, get number 3 because 0, 1 and 2 are taken: anybody who knows file descriptors will get it, and a cloakroom is a picture everyone understands. One calm bird and one rack.",
+  "version": "v1"
+ },
+ "two-name-page-kernel-vfs": {
+  "means": "Hard links: one file can have several names. Deleting a name leaves the file untouched; it goes only when the last name does (and no program still has it open). The tags are the names and the page is the file.",
+  "verdict": "keep",
+  "reason": "One page hangs from two name tags; cut one and it still hangs, cut the last and it is gone. It is about the clearest picture of hard links I can think of, and the page's calm face makes it funny.",
+  "version": "v1"
+ },
+ "runaway-quill-mm-kernel-mm": {
+  "means": "A guard page: a strip of forbidden memory right after a buffer, so a write that runs past the end is stopped at once instead of spoiling what is stored beyond it.",
+  "verdict": "keep",
+  "reason": "The same ink pot runs up to a striped barrier and gets a red cross, and the writing beyond stays clean. It is a guard page plainly told, in the memory layer where it belongs, and it answers your wish to meet the pot there too.",
+  "version": "v1"
+ },
+ "book-gap-mm-kernel-mm": {
+  "means": "External memory fragmentation: there is enough free space in total, but it lies in pieces too small to use. Two gaps of one tile each cannot take one block of two.",
+  "verdict": "keep",
+  "reason": "Two gaps of one, a box of two, and a red cross at each: anybody can see the problem, and it is exactly what memory fragmentation is. It is the kind of picture that teaches the term without words.",
+  "version": "v1"
+ },
+ "two-armed-juggler-kernel-mm": {
+  "means": "Thrashing: when programs need more memory than there is, the computer keeps moving pages to and from the disk and hardly gets any work done. The work stays at 0%.",
+  "verdict": "keep",
+  "reason": "It can hold two pages, always needs the third, and runs to and from the shelf getting redder while the work stays at 0%. That is thrashing told honestly, and the panic is funny, though it takes one full round to follow.",
+  "version": "v1"
+ },
+ "fair-jug-kernel-sched": {
+  "means": "Fair scheduling: processor time goes to whichever task has had the least so far. The glasses are the tasks and the water is their time.",
+  "verdict": "keep",
+  "reason": "A jug looks over three glasses and always pours into the emptiest one until all are level. Fairness is clear with no signs at all, and it belongs exactly where the system shares out processor time.",
+  "version": "v1"
+ },
+ "unknown-device-drivers": {
+  "means": "A missing driver: the system can see that a device is there but cannot use it until the right driver is loaded. The yellow sign is the mark Windows puts on such a device, and the disc is the driver.",
+  "verdict": "keep",
+  "reason": "A dull grey box with a yellow warning sign swallows a disc, turns bright and dances. Everybody who ever installed a driver knows this feeling, and it needs no caption to be fun.",
+  "version": "v1"
+ },
+ "sagging-card-bus-fabric": {
+  "means": "Graphics card sag: big cards are so heavy that they droop from the PCI Express slot that holds them, and people prop them up with little stands. The yellow post is the stand.",
+  "verdict": "keep",
+  "reason": "A three-fan graphics card droops when its little stand wanders off and is pushed straight again when the stand returns. Anybody who has built a PC will laugh, and it happens right at the PCI Express slot.",
+  "version": "v1"
+ },
+ "f2-key-firmware": {
+  "means": "Press F2 to enter setup: a starting computer gives you a second or two to press the right key, and if you miss it you have to restart and try again.",
+  "verdict": "keep",
+  "reason": "An F2 key pops up like a whack-a-mole and ducks away just before the hand lands. Everyone who has tried to get into a computer's setup screen will laugh, and it is in the right place.",
+  "version": "v1"
+ },
+ "snapshot-stack-vmm": {
+  "means": "Snapshot: you save the whole state of a virtual machine, break something, and go back to the saved moment as if nothing had happened.",
+  "verdict": "keep",
+  "reason": "A photo is taken, the little block figure falls to pieces, and the photo puts it back exactly as it was. Anyone who has used a virtual machine will think of a snapshot straight away, and everyone else still gets a cheerful small story.",
+  "version": "v1"
+ },
+ "noisy-flat-ring-1": {
+  "means": "Noisy neighbour: virtual machines on one computer share its processor and disks, so one greedy guest slows down all the others. Each window is one guest, and its size and light are its share.",
+  "verdict": "keep",
+  "reason": "One window in a block of flats swells and blares music while its neighbours shrink and go dark. It is the noisy neighbour taken at its word and it shows the unfair share too, right where guests share one machine.",
+  "version": "v1"
+ },
+ "half-hour-computer-ring-3": {
+  "means": "The management engine watchdog: remove the hidden processor's firmware on many Intel machines and the computer switches itself off after about 30 minutes. The blue chip is the hidden processor and the hourglass is the watchdog.",
+  "verdict": "keep",
+  "reason": "A cheerful computer pulls out a watching chip, celebrates, and thirty minutes later it goes dark until the chip is put back. It has a real beginning, middle and end, and those who know Intel's hidden processor will recognise it at once.",
+  "version": "v1"
+ },
+ "ghost-drawer-uarch": {
+  "means": "Spectre: a processor that guessed wrong throws the work away, but what it fetched can stay in the fast memory, and an attacker can work out secrets from that. The ghost is the cancelled work, and the open drawer is what it left behind.",
+  "verdict": "keep",
+  "reason": "A ghost pulls a drawer open, is cancelled, and disappears, but the drawer stays open with the gold showing. Whoever knows Spectre will get it at once: the work was undone, the trace was not.",
+  "version": "v1"
+ },
+ "three-chicks-uarch": {
+  "means": "Out-of-order execution: a processor runs whichever instructions are ready first, but makes their results final in the program's order. The chicks finish in any order and leave in the right one.",
+  "verdict": "keep",
+  "reason": "Three numbered chicks each crack a nut, the last one finishes first, and yet they walk off as one, two, three. Finish in any order, leave in order: it is sweet, needs no explaining to anyone who knows processors, and is in the right layer.",
+  "version": "v1"
+ },
+ "blinking-owl-rtl": {
+  "means": "Flip-flop: the one-bit store that nearly all clocked logic is built from. It looks at its input, on or off, only on the clock tick and holds that value until the next one.",
+  "verdict": "keep",
+  "reason": "The owl opens its eyes, copies the lamp onto its belly, then sleeps through whatever the lamp does next. That is exactly how the part behaves, with one calm animal and one lamp, and it is pleasant even to somebody who does not know the term.",
+  "version": "v1"
+ },
+ "weather-house-cmos": {
+  "means": "Complementary transistors, the C in CMOS: they work in pairs, one that connects the output to power and one that connects it to ground. When one is on the other is off, so almost no current is wasted while nothing changes.",
+  "verdict": "keep",
+  "reason": "Two figures in a little weather house take turns: when one is out the other is always in. That is just how the paired transistors behave, it is quiet and pretty, and it stays a nice toy for anyone who misses the link.",
+  "version": "v1"
+ },
+ "leshy-runtime": {
+  "means": "Polymorphism: the same call can be made on different kinds of thing, and each kind answers in its own way. Each of his shapes stands for one kind. The call here is always speak(); what comes back depends on what he is at that moment, and the caller never has to change.",
+  "verdict": "keep",
+  "reason": "The same speak() stays overhead while he turns from forest man to bear to owl, and each shape answers in its own voice: ha ha, roar, hoo hoo. That is the textbook example of polymorphism, picking the answer by type really does happen in the runtime, and the green beard and yellow eyes keep him recognisably one trickster.",
+  "version": "v1"
+ }
+}

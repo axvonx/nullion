@@ -1,0 +1,336 @@
+[
+ {
+  "sketch": "blobfish-microcode",
+  "draw": "blobfish-microcode--quick",
+  "name": "Set",
+  "layer": "microcode",
+  "rarity": "rare",
+  "means": "Things settle as you go down the stack: what a program can still change while it runs is more fixed the lower you look. This is the firm end of a fish that is soft higher up.",
+  "picture": "ideas/versions/blobfish-microcode/v2.webp",
+  "code": "ideas/c10/sketches.js",
+  "code_may_be_newer": true,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "yes",
+  "clicks": "no",
+  "loop": 6.0,
+  "longest": 8.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "yes",
+   "loop0": "other",
+   "loop1": "other",
+   "named0": "other",
+   "named1": "other"
+  },
+  "see": {
+   "see0": "a chubby pale blue-grey fish; swimming after a gold pellet while little words like mov and add drift by",
+   "see1": "a round pale gray fish with bulging eyes; swimming in place, wagging its tail, with \"ret\" and \"add\" floating beside it"
+  },
+  "took_for": {
+   "loop0": "Possibly the processor's decoder taking in instructions such as mov, add and ret and breaking them into internal steps, though the fish eats a pellet rather than the words, so the link is weak.",
+   "loop1": "A microcode update: the processor takes in a small patch that changes how it carries out its instructions.",
+   "named0": "The instruction set: the fixed repertoire of instructions such as mov, add and ret that the processor accepts and that microcode carries out.",
+   "named1": "The instruction set: the fixed list of instructions such as mov, add and ret that the processor accepts and carries out through microcode."
+  },
+  "extra": [
+   "The first two seconds of plain swimming.",
+   "The pellet and the eating add charm but don't clearly help the idea of a set.",
+   "The first two seconds of swimming before the pellet appears."
+  ]
+ },
+ {
+  "sketch": "three-bead-tumbler-microcode",
+  "draw": "three-bead-tumbler-microcode--quick",
+  "name": "A stacking wind-up toy",
+  "layer": "microcode",
+  "rarity": "uncommon",
+  "means": "Micro-operations: many processors split one complicated instruction into several simpler steps and carry those out. One toy comes apart into three hoppers and becomes one again.",
+  "picture": "ideas/c7/three-bead-tumbler-microcode.webp",
+  "code": "ideas/c7/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 5.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "three pink blocks, one with eyes; hopping one after another in a little wave",
+   "see1": "a stack of three pink blocks with googly eyes and a yellow foot; wobbling as it shuffles to the left"
+  },
+  "took_for": {
+   "loop0": "A complex instruction being broken by microcode into several simple micro-operations that run individually and add up to the one instruction.",
+   "loop1": "Microcode splitting one machine instruction into several smaller micro-operations that execute separately and add up to the original instruction.",
+   "named0": "Microcode splitting one complex instruction into several micro-operations that run separately and then retire together as a single instruction.",
+   "named1": "A microcoded complex instruction being broken into several micro-operations that run step by step and then count as one instruction again."
+  },
+  "extra": [
+   "Some of the hopping in a row between splitting and restacking.",
+   "The stacked wobbling at the start and the trip back to the left could be much shorter.",
+   "The stacked wobbling before 1.5 s and the return walk after 5.5 s.",
+   "The wobbling while stacked, from 0.0 to 1.5 s and 5.0 to 7.0 s, could be shortened."
+  ]
+ },
+ {
+  "sketch": "three-dial-porter-microcode",
+  "draw": "three-dial-porter-microcode--quick",
+  "name": "Three-dial porter",
+  "layer": "microcode",
+  "rarity": "common",
+  "means": "Interruptible string instructions, such as x86's rep movsb: one instruction copies a long run of memory, can be interrupted halfway and carries on, because its progress is kept in registers. The bar on the porter's chest is that progress, and the blocks are the copy so far.",
+  "picture": "ideas/e14/three-dial-porter-microcode--rev.webp",
+  "code": "ideas/e14/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 9.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a teal robot head on a wheel, like a unicycle; waiting under a pause sign, which then shrinks away as it lifts its feet and starts rolling",
+   "see1": "a teal robot head on a unicycle; gobbling a row of purple blocks, its mouth meter emptying, then tipping over sleepily"
+  },
+  "took_for": {
+   "loop0": "An interruptible long-running microcoded instruction, such as a repeated block move, which does one element at a time, tracks its progress, and can pause for an interrupt and resume where it left off.",
+   "loop1": "An interruptible long-running microcoded instruction, such as a string copy, that moves data one step at a time, pauses partway, and resumes from where it left off.",
+   "named0": "An interruptible block-copy instruction such as x86 REP MOVS, where microcode moves one item at a time, keeps source, destination and count in three registers, and can pause for an interrupt and resume where it stopped.",
+   "named1": "An interruptible long microcoded instruction such as x86 REP MOVS, which keeps its progress in three registers (source, destination, count) so it can pause for an interrupt and then resume."
+  },
+  "extra": [
+   "The wobbling and tilting after 4.5 s, and possibly the last couple of blocks, since the resume is already clear by then.",
+   "The tilting at the end and the blocks shrinking away could go.",
+   "The stretch after the sixth block, with the blocks shrinking and the robot tilting, adds little beyond resetting the loop.",
+   "The blocks shrinking away and the final wobble at 5.5 to 6.0 s."
+  ]
+ },
+ {
+  "sketch": "fine-work-cabinet-microcode",
+  "draw": "fine-work-cabinet-microcode--quick",
+  "name": "Fine-work cabinet",
+  "layer": "microcode",
+  "rarity": "rare",
+  "means": "Microcode assists: some awkward cases, such as extremely small floating-point numbers (subnormals), are too rare for the fast circuits on many chips, so a slow built-in routine takes over. The chest stops and gets out its magnifying glass. The number 0.0001 stands in for ones far smaller.",
+  "picture": "ideas/e14/fine-work-cabinet-microcode--rev.webp",
+  "code": "ideas/e14/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "named",
+  "loop": 6.5,
+  "longest": 8.0,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "other",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a little wooden drawer-box creature with a magnifying glass; raising the lens to reveal a tiny number, 0.0001",
+   "see1": "a treasure chest with one eye and gold feet; shutting its lid and squinting as it shuffles around, eyeing a little white dot"
+  },
+  "took_for": {
+   "loop0": "A microcode patch or fix for a tiny rare error in the processor's arithmetic, like the division bug that only showed up past the fourth decimal place, though it could just be inspecting something very small.",
+   "loop1": "A microcode assist for tiny subnormal floating-point numbers, where the processor switches to a special slow routine to handle a very small value.",
+   "named0": "Microcode handling fine, rare precision cases such as very tiny (denormal) numbers through a slower, careful microcoded assist routine.",
+   "named1": "Microcode handling denormal (extremely tiny) floating-point numbers through a special slow assist path."
+  },
+  "extra": [
+   "The walking before and after could be shortened.",
+   "Most of the walking before and after the magnifier.",
+   "Most of the walking before and after the magnifier.",
+   "The walking before and after the magnifier."
+  ]
+ },
+ {
+  "sketch": "finish-first-door-microcode",
+  "draw": "finish-first-door-microcode--quick",
+  "name": "Finish-first crossing",
+  "layer": "uarch",
+  "rarity": "uncommon",
+  "means": "Fence instructions, such as x86's lfence: later instructions must wait until the earlier ones have finished. The barrier holds the second cart until the first is done.",
+  "picture": "ideas/e15/finish-first-door-microcode--rev.webp",
+  "code": "ideas/e15/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "no",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 10.0,
+  "fun": 3.0,
+  "graded": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "other",
+   "named1": "other"
+  },
+  "see": {
+   "see0": "a striped crossing-gate guy with red eyes over a little road; holding its barrier arm down while the orange and blue carts roll, orange getting past",
+   "see1": "a striped barrier-post guy with green eyes; watching a little blue car drive past on a road"
+  },
+  "took_for": {
+   "loop0": "A memory barrier (fence instruction), which makes the CPU finish earlier operations before any later ones are allowed to proceed.",
+   "loop1": "A memory or serialization barrier (fence): later instructions are held back until earlier ones have completed.",
+   "named0": "In-order retirement (commit) in an out-of-order processor, where a later instruction that has finished must wait until the earlier one completes and is checked off before it can leave.",
+   "named1": "In-order retirement (commit): instructions may finish out of order, but a later one that is done must not pass until the earlier one completes, or perhaps a memory-ordering barrier that holds the second access until the first is confirmed."
+  },
+  "extra": [
+   "The empty road at the start and the long drive-off of the blue car after 5.0 s.",
+   "The empty road at the start and the blue car's long drive off.",
+   "The empty road at the start and the slow drive off at the end.",
+   "The empty road at the start and the blue car's slow exit at the end."
+  ]
+ },
+ {
+  "sketch": "tick-striders-rtl",
+  "draw": "tick-striders-rtl--quick",
+  "name": "Three striders and a metronome",
+  "layer": "rtl",
+  "rarity": "common",
+  "means": "Synchronous logic: in a clocked circuit every part moves on the same tick and holds still in between. The metronome is the clock, the striders hop on its tick, and the one that hops late is a part that missed it.",
+  "picture": "ideas/e16/tick-striders-rtl--rev.webp",
+  "code": "ideas/e16/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "no",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 8.5,
+  "fun": 2.8,
+  "graded": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "three pale blue robot-like dogs in front of an orange metronome; moving in step to the metronome's beat, then turning their heads the other way",
+   "see1": "three little pale blue dogs in a row beside an orange cone with a stick; trotting in line, then turning to look at you as the stick swings like a baton"
+  },
+  "took_for": {
+   "loop0": "A clock signal driving several flip-flops or gates so they all change state together on the beat, as in synchronous logic.",
+   "loop1": "A clock signal driving a chain of flip-flops, such as a shift register, so that they all change state in step with the beat.",
+   "named0": "A clock signal keeping synchronous logic in step, so that all the flip-flops change state together on each tick.",
+   "named1": "Clocked synchronous logic: flip-flops in a chain, like a shift register, all stepping on the same clock signal."
+  },
+  "extra": [
+   "The yellow light on top of the cone and the purple shadow around its base.",
+   "The turnaround doesn't seem to add anything I can read.",
+   "The turnaround and the third strider; two moving in time with the metronome would likely do."
+  ]
+ },
+ {
+  "sketch": "unknown-stain-rtl",
+  "draw": "unknown-stain-rtl--quick",
+  "name": "Unknown",
+  "layer": "rtl",
+  "rarity": "rare",
+  "means": "Unknown values (X) in chip simulation: a register nobody ever set reads as X, and a result that hangs on it reads as X too. The blot touches one card and the X passes down the row.",
+  "picture": "ideas/e16/unknown-stain-rtl--rev.webp",
+  "code": "ideas/e16/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 8.5,
+  "fun": 2.5,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a purple blob with an X over its mouth, beside 0/1 tiles; looking at the bits as one tile flips to an X and the next gets nudged, maybe inverting or blocking them",
+   "see1": "a purple blob with an X over its mouth; eyeing a row of X cards as one flips to show a 0"
+  },
+  "took_for": {
+   "loop0": "The \"X\" value in digital logic, an unknown or don't-care bit that is neither a known 0 nor a known 1.",
+   "loop1": "The unknown value X in logic simulation, which spreads from one bit to the next until nothing can be read as 0 or 1.",
+   "named0": "The unknown value X in digital logic simulation, a signal that can't be determined to be 0 or 1 and that takes over values that were definite.",
+   "named1": "The unknown value X in logic simulation, where a signal could be 0 or 1 and nobody can say, and it shows up in place of known bits."
+  },
+  "extra": [
+   "The second and third flips repeat the first, and the blob's blink and bobbing add little.",
+   "The opening two seconds of the blob just looking at the cards could be cut to a moment.",
+   "The second and third flips repeat the first, and the blob's blink adds nothing to the point.",
+   "The second and third card flips repeat the first."
+  ]
+ },
+ {
+  "sketch": "blinking-owl-rtl",
+  "draw": "blinking-owl-rtl--quick",
+  "name": "Blinking owl",
+  "layer": "rtl",
+  "rarity": "common",
+  "means": "Flip-flop: the one-bit store that nearly all clocked logic is built from. It looks at its input, on or off, only on the clock tick and holds that value until the next one.",
+  "picture": "ideas/e16/blinking-owl-rtl.webp",
+  "code": "ideas/e16/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "no",
+  "clicks": "partly",
+  "loop": 6.1,
+  "longest": 5.0,
+  "fun": 2.2,
+  "graded": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "other",
+   "loop1": "other",
+   "named0": "same",
+   "named1": "other"
+  },
+  "see": {
+   "see0": "a purple owl beside a lamp; shuts its eyes and the lamp flashes on, then off again",
+   "see1": "a purple owl on a stump beside a lamp, probably a NOT gate; closing its eyes as its belly lights up and the lamp goes off"
+  },
+  "took_for": {
+   "loop0": "A NOT gate (inverter): the output is the opposite of the input, following after a short propagation delay.",
+   "loop1": "A NOT gate (inverter): the output is the opposite of the input, possibly with a short propagation delay.",
+   "named0": "A flip-flop or latch: the belly stores a bit and copies the lamp's input only when the owl opens its eyes or is clocked, holding it otherwise.",
+   "named1": "A NOT gate (inverter): the lamp outputs the opposite of the belly input after a short propagation delay."
+  },
+  "extra": [
+   "The second on-off flicker of the lamp around 3.0 s, which muddies the opposite-of-input rule.",
+   "The owl's opening eyes and side glance add nothing to the inversion, and the second off-and-on of the lamp around 3.0 s muddies it.",
+   "Some of the repeated lamp blinks while the belly does not change.",
+   "The eye movements and the repeated dozing stills."
+  ]
+ }
+]

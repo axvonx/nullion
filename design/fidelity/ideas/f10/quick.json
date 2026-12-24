@@ -1,0 +1,63 @@
+[
+ {
+  "sketch": "blobfish-microcode",
+  "quick": "blobfish-microcode--quick",
+  "name": "Set in stone",
+  "differs": "A brick drops on the grey fish's head and breaks in two. The fish does not dent and swims on, still trailing mov, add and ret.",
+  "done": "You no longer watch it swim, meet a pellet and eat it: one brick breaks on its head instead, because a fish that has set hard is the whole idea. It keeps its silver grey and its trail of instructions.",
+  "means": "Things settle as you go down the stack: what a program can still change while it runs is more fixed the lower you look. What the processor does for mov, add and ret was settled before the program started, so this is the firm end of a fish that is soft higher up."
+ },
+ {
+  "sketch": "three-bead-tumbler-microcode",
+  "quick": "three-bead-tumbler-microcode--quick",
+  "differs": "The top two blocks hop off the stack, each block does its own hop in turn, and they stack up again. The wind-up key now turns on its head, where you can see it.",
+  "done": "You no longer sit through the waddling before and after: it splits, takes three short steps and is one toy again in three seconds.",
+  "means": "Micro-operations: many processors split one complicated instruction into several simpler steps and carry those out. One toy comes apart into three hoppers and becomes one again."
+ },
+ {
+  "sketch": "three-dial-porter-microcode",
+  "quick": "three-dial-porter-microcode--quick",
+  "differs": "A small robot copies a row of four coloured blocks, one at a time, from its left to its right, and a bar on its chest fills up. A pause sign stops it with the third block in mid air, and then it carries on with that very block.",
+  "done": "I took away the wheel, the head and the rolling. You see the row and its copy side by side the whole time, and the pause catches it halfway. It has no three dials, so I gave it a truer name.",
+  "means": "Interruptible string instructions, such as x86's rep movsb: one instruction copies a long run of memory, can be interrupted partway and carries on, because its progress is kept in registers. The bar on the robot's chest is that progress, and the row on the right is the copy so far.",
+  "name": "The copier that keeps its place"
+ },
+ {
+  "sketch": "fine-work-cabinet-microcode",
+  "quick": "fine-work-cabinet-microcode--quick",
+  "differs": "Its big magnifying glass is always out. A white speck drifts up, the glass swings over it, and the speck is 0.0001.",
+  "done": "I cut all the walking and the opening and shutting of the lid, so you see a chest with a magnifying glass at any moment and the tiny number for most of the loop.",
+  "means": "Microcode assists: some awkward cases, such as extremely small floating-point numbers (subnormals), are too rare for the fast circuits on many chips, so a slow built-in routine takes over. The chest stops and gets out its magnifying glass. The number 0.0001 stands in for ones far smaller."
+ },
+ {
+  "sketch": "finish-first-door-microcode",
+  "quick": "finish-first-door-microcode--quick",
+  "name": "Finish-first fence",
+  "differs": "A garden fence stands across the road and keeps one cart waiting. When the cart ahead is over the finish line and gets its tick, the fence hops up and lets the next one under.",
+  "done": "I swapped the striped barrier for a garden fence, since a fence is what these instructions are called. You no longer start on an empty road: there is always a cart waiting, and the hop comes every two and a half seconds.",
+  "means": "Fence instructions, such as x86's lfence: later instructions must wait until the earlier ones have finished. The fence holds the next cart until the one before it is done."
+ },
+ {
+  "sketch": "tick-striders-rtl",
+  "quick": "tick-striders-rtl--quick",
+  "name": "Three frogs and a metronome",
+  "differs": "On every tick all three frogs hop to the next lily pad at the same moment, and in between they sit still.",
+  "done": "I turned the insects into frogs, which you know at a glance and which hop anyway. They go round the metronome, so the turning back is gone, and so is the one that hopped late.",
+  "means": "Synchronous logic: in a clocked circuit every part moves on the same tick and holds still in between. The metronome is the clock and the frogs are the parts."
+ },
+ {
+  "sketch": "unknown-stain-rtl",
+  "quick": "unknown-stain-rtl--quick",
+  "differs": "Cards with a 0 or a 1 bounce off the blob's head one after another, and each comes down as an X.",
+  "done": "I cut the crawl up to the cards and the turning back. You now see the numbers going in on one side and X coming out on the other at any moment.",
+  "means": "Unknown values (X) in chip simulation: a register nobody ever set reads as X, and a result that hangs on it reads as X too. The blob is that unknown, and whatever depends on it comes out as X."
+ },
+ {
+  "sketch": "blinking-owl-rtl",
+  "quick": "blinking-owl-rtl--quick",
+  "name": "Flip-flop",
+  "differs": "A beach sandal turns a somersault on every beat and lands holding the other digit: 0, then 1, then 0.",
+  "done": "I replaced the owl and its lamp altogether, because the two lights looked like one being the opposite of the other. You get the thing the circuit shares its name with, and it flips every 1.2 seconds.",
+  "means": "Flip-flop: the one-bit store that nearly all clocked logic is built from. It holds a 0 or a 1 and can change it only on the clock tick. This one is wired to change on every tick."
+ }
+]

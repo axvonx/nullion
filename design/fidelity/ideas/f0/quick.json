@@ -1,0 +1,47 @@
+[
+ {
+  "sketch": "mayfly-internet",
+  "quick": "mayfly-internet--quick",
+  "differs": "Flies in short hops. A light in its tail goes out at the end of each one, and with the last it turns grey and drops as a fresh one flies in with all three lit.",
+  "done": "I cut the hovering at the start and the slow change at the end: for you it is now three hops, three lights and down, in about three seconds instead of seven.",
+  "means": "Time to live (TTL, called the hop limit in IPv6): every packet carries a count of how many more routers it may pass through. Each router takes one off, and at zero the packet is thrown away. The mayfly's lit beads are that count."
+ },
+ {
+  "sketch": "slime-mould-internet",
+  "quick": "slime-mould-internet--quick",
+  "name": "Shortest-path slime",
+  "differs": "Holds an apple with a short arm while a long one feels its way over the top to the same apple. The long arm withers, and the short one swells and feeds.",
+  "done": "I gave both arms the same goal, so you can compare the two ways at a glance, swapped the oat that looked like a biscuit for an apple, and cut the hauling and chewing.",
+  "means": "Shortest-path routing: routers compare the ways to a destination and send traffic along the cheapest. A real slime mould does something alike: it finds food by several ways at once, thickens the short one and lets the long one wither."
+ },
+ {
+  "sketch": "late-frame-browser",
+  "quick": "late-frame-browser--quick",
+  "name": "The lazy picture",
+  "differs": "Stands with half-shut eyes while a spinner turns inside it. The picture pops in, its eyes open wide, and it twirls round to an empty frame again.",
+  "done": "I cut the long walk and the tumble, so you wait about a second for the picture, and gave it two sleepy eyes to make it a creature.",
+  "means": "Lazy loading: a page leaves an empty space for a picture and fetches it only when it is needed, showing a spinner until it arrives. The frame dozes with a spinner inside, then the picture pops in and wakes it."
+ },
+ {
+  "sketch": "private-fox-browser",
+  "quick": "private-fox-browser--quick",
+  "differs": "Walks along in its hat and dark glasses, and its tail wipes away each paw print just behind it. The path beyond the tail is always clean.",
+  "done": "I put the walk and the sweep together, so you see the prints being wiped whenever you look, with no stop and no turning round.",
+  "means": "Private browsing (incognito): when you close a private window, the browser forgets its history and cookies. The fox in the hat and glasses walks along and its tail wipes its own paw prints away."
+ },
+ {
+  "sketch": "bin-bot-application",
+  "quick": "bin-bot-application--quick",
+  "differs": "A paper ball hops into the bin, the lid shuts on it, and the bin gives it back whole to the same spot.",
+  "done": "I cut the walking and the pat with the foot, which looked like a kick, and turned its face so you and the ball are both in view.",
+  "means": "The recycle bin: a deleted file is not gone at once, but waits in the bin and can be restored. The bin swallows a paper ball and gives it back whole."
+ },
+ {
+  "sketch": "hermit-window",
+  "quick": "hermit-window--quick",
+  "name": "The minimised crab",
+  "differs": "A pointer clicks the yellow button. The crab ducks in and its window shrinks to an icon on the task bar, with the crab looking out. A click on the icon brings it back.",
+  "done": "I dropped the fright from nowhere and gave you the click, the shrink and the click back in four seconds. The crab stands on a task bar, and its claws and eyes are easier to make out.",
+  "means": "Minimising a window: a click on its yellow button shrinks the program to a small icon, but it is still there and still running. The crab keeps looking out of the icon until a click brings it back."
+ }
+]

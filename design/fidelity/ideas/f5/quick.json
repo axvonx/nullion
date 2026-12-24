@@ -1,0 +1,44 @@
+[
+ {
+  "sketch": "blk-parity-kernel-block",
+  "quick": "blk-parity-kernel-block--quick",
+  "differs": "The four dice are now one body on two legs. The white two pops, two of the blue die's dots hop across into the empty place, and the die is whole again.",
+  "done": "You get one body instead of four drifting dice, and one beat instead of the wobbling before and after: the loop is 3.4 seconds, down from 7.",
+  "means": "Parity (as in RAID 5): several disks hold data and extra parity data is kept alongside, so any one lost disk can be worked out from the rest. The blue die shows the total of the three white ones, 6 = 2 + 3 + 1. When the 2 is lost, 6 less the 3 and the 1 still there gives back its two dots."
+ },
+ {
+  "sketch": "hasty-disk-kernel-block",
+  "quick": "hasty-disk-kernel-block--quick",
+  "differs": "It says done, with a green tick in a speech bubble, while the page is still in its hand. Only then does it push the page into itself, and the next page arrives.",
+  "done": "I cut the hiding behind its back, the looking about and the rest at the end, so you see the tick and the unsaved page side by side; the loop is 3.6 seconds, down from 6.1.",
+  "means": "Write cache and flush: a disk may report \"written\" while the data is still in its quick memory, and only a flush makes sure it is stored. The tick comes first and the storing second."
+ },
+ {
+  "sketch": "sch-sofa-kernel-sched",
+  "quick": "sch-sofa-kernel-sched--quick",
+  "differs": "A long sofa is in the middle of a doorway, heaving and scrabbling. Three little wind-up toys hop with impatience behind it, and none of them can get past.",
+  "done": "I cut the crossing and the way back, so whenever you look the sofa is in the door and the three are waiting; it is now plainly a sofa and plainly a door, and the loop is 2.6 seconds, down from 7.",
+  "means": "The convoy effect: one long job holds the processor while many quick ones wait behind it, far longer than their own work takes. The doorway is the processor, the sofa is the long job and the three wind-up toys are the quick ones."
+ },
+ {
+  "sketch": "round-robin-kernel-sched",
+  "quick": "round-robin-kernel-sched--quick",
+  "differs": "The robin stands in a nest with three hungry chicks round the rim. Each gets one worm in turn, all the same, then it whirls round the back and starts again.",
+  "done": "You no longer wait while it is wound up with its back turned: the key is gone, and the chicks that take turns are now in the picture, with one worm every three quarters of a second in a 3 second loop, down from 7.9.",
+  "means": "Round-robin scheduling: every task gets the same short turn, one after another, round and round. The robin is the processor and the chicks are the tasks: one worm each, and nobody gets a second before everyone has had a first."
+ },
+ {
+  "sketch": "arch-sign-kernel-arch",
+  "quick": "arch-sign-kernel-arch--quick",
+  "differs": "The old number is on blue cards and the new one on orange. Half blue and half orange gets a red cross; all one colour gets a green tick. It goes from 19 to 20 and back, wrong halfway both times.",
+  "done": "The two colours let you see that 29 is half old and half new without having watched it change, and the way back is now the same beat again: about 2 seconds each, where the old loop took 6.9.",
+  "means": "A torn read, and the sequence lock (seqlock) that catches it: a value read halfway through a change is nonsense, so the reader throws it away and reads again. The red cross marks the half-changed number, 29 or 10, and the green tick the finished one."
+ },
+ {
+  "sketch": "arch-shutter-kernel-arch",
+  "quick": "arch-shutter-kernel-arch--quick",
+  "differs": "The ear trumpet has its lid shut and a spark knocks on it three times. The lid lifts, the spark is in at once, the trumpet jumps, and the lid claps shut on the next spark.",
+  "done": "I cut the humming at the start and most of the waiting, so the spark is at the shut lid nearly whenever you look; the loop is 3.4 seconds, down from 6.8.",
+  "means": "Masked (disabled) interrupts: for a short while the processor refuses to listen, and anything that knocks has to wait. The spark is the interrupt. It is late but not lost, and three knocks are noticed once."
+ }
+]

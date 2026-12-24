@@ -1,0 +1,38 @@
+[
+ {
+  "sketch": "barnacle-firmware",
+  "quick": "barnacle-firmware--quick",
+  "differs": "A mean red tick has its claws hooked into a chip. A rubber glove scrubs right over it three times, the foam slides off, and the tick is still there, laughing.",
+  "done": "The thing on the chip is now an ugly intruder instead of the chip’s own eye, and you see the brush go over it three times without shifting it; the robot and its worn-out brush are gone.",
+  "means": "Firmware rootkit: malicious code hidden in the chip that starts the computer, so reinstalling the system, or even changing the disk, does not remove it. The tick is the malware: however often the glove scrubs, it still clings to the chip.",
+  "name": "Flash tick"
+ },
+ {
+  "sketch": "beep-wren-firmware",
+  "quick": "beep-wren-firmware--quick",
+  "differs": "The wren lifts one wing, then the other, and gets a tick for each. Then it beeps once through the speaker in its belly.",
+  "done": "I cut the nap, the looking about and the hops, and turned the wren to face you, so you can see both wings and the speaker.",
+  "means": "Power-on self-test (POST): a starting computer checks its own parts, and on many machines one short beep means all is well. The wren checks each wing, then chirps once."
+ },
+ {
+  "sketch": "tortoise-firmware",
+  "quick": "tortoise-firmware--quick",
+  "differs": "The update bar on the tortoise’s brick shell stops and turns red. The tortoise drops to the ground and shuts its eyes inside, and the belt carries the brick away.",
+  "done": "I cut the second brick and the waiting, and you can now see the tortoise’s shut eyes inside the brick.",
+  "means": "Bricking: if a firmware update fails halfway, the device may never start again and is as useful as a brick. The tortoise’s update bar stops, and it pulls in its head and legs and is carried off as a brick."
+ },
+ {
+  "sketch": "coin-snail-firmware",
+  "quick": "coin-snail-firmware--quick",
+  "differs": "The computer beside the snail switches off, and the clock hand on its battery shell keeps ticking round.",
+  "done": "I cut the loop to under half its length, gave the shell a clock’s marks, and kept the snail bright and awake, so the only thing that stops is the computer.",
+  "means": "The clock battery (CMOS battery): a coin cell on the motherboard keeps the time while the computer is off. The computer goes dark, and the hand on the snail’s battery shell keeps turning."
+ },
+ {
+  "sketch": "f2-key-firmware",
+  "quick": "f2-key-firmware--quick",
+  "differs": "The F2 key stands up from a keyboard, sees a finger coming and ducks. The finger pokes an empty hole.",
+  "done": "You now see a keyboard with F1 and F3 beside the key and a pointing finger instead of the flat hand, and it all happens once instead of twice.",
+  "means": "Press F2 to enter setup: a starting computer gives you a second or two to press the right key, and if you miss it you have to restart and try again. The finger is just too late."
+ }
+]

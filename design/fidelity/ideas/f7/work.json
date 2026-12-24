@@ -1,0 +1,211 @@
+[
+ {
+  "sketch": "barnacle-firmware",
+  "draw": "barnacle-firmware--quick",
+  "name": "Flash barnacle",
+  "layer": "firmware",
+  "rarity": "mythic",
+  "means": "Firmware rootkit: malicious code in the chip that starts the computer, so reinstalling the system, or even changing the disk, does not remove it. The robot scrubs until its brush is ruined, and the chip is still there, watching.",
+  "picture": "ideas/e11/barnacle-firmware--rev.webp",
+  "code": "ideas/e11/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "no",
+  "clicks": "alone",
+  "loop": 6.5,
+  "longest": 10.5,
+  "fun": 3.5,
+  "graded": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a chip on a circuit board with an eye, and a grumpy little arm-creature; the arm is moving an orange piece across the eye, like flipping a jumper or poking at the chip",
+   "see1": "A chip on a circuit board with one big eye, next to a little hammer-wielding robot; The little guy swings the hammer around while the eye watches"
+  },
+  "took_for": {
+   "loop0": "Firmware stored in the board's flash chip survives attempts to wipe the machine, such as reformatting the disk or reinstalling the OS, which is also why a UEFI implant is so persistent.",
+   "loop1": "A firmware rootkit or implant in UEFI flash that survives every attempt to clean it out, such as reinstalling the operating system or wiping the disk.",
+   "named0": "Malware implanted in the UEFI flash chip that survives attempts to wipe it, such as reinstalling the OS or replacing the disk.",
+   "named1": "A UEFI firmware implant (bootkit) living in the SPI flash chip, which survives cleanup attempts such as reinstalling the operating system or wiping the disk."
+  },
+  "extra": [
+   "The second half of the slumped rest, around 5.0 s.",
+   "Some of the repeated scrubbing between 1.0 and 4.0 s could be cut.",
+   "The final rest with the brush raised again.",
+   "Some of the repeated scrubbing strokes and the pause while the robot stays slumped."
+  ]
+ },
+ {
+  "sketch": "beep-wren-firmware",
+  "draw": "beep-wren-firmware--quick",
+  "name": "A wren with a speaker",
+  "layer": "firmware",
+  "rarity": "common",
+  "means": "Power-on self-test (POST): a starting computer checks its own parts, and on many machines one short beep means all is well. The wren checks each wing, then chirps once.",
+  "picture": "ideas/d9/beep-wren-firmware--sign.webp",
+  "code": "ideas/d9/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 6.0,
+  "longest": 8.0,
+  "fun": 3.0,
+  "graded": {
+   "see0": "partly",
+   "see1": "yes",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a plump green bird with a dial or port on its belly; looking around and turning its head, getting a white checkmark of approval",
+   "see1": "a plump green songbird with a speaker in its belly; chirping a beep: a music note floats up and a ring pulses from the speaker, then it goes quiet"
+  },
+  "took_for": {
+   "loop0": "The power-on self-test (POST): the firmware checks the hardware and then gives a beep to say all is well.",
+   "loop1": "The firmware's power-on self-test (POST): the hardware is checked at startup, and a single beep reports that everything passed.",
+   "named0": "UEFI's power-on self-test: hardware checks pass and then the firmware gives a beep code through the speaker.",
+   "named1": "The firmware's power-on self-test: hardware checks pass and then the PC speaker gives one short beep to say all is well before booting."
+  },
+  "extra": [
+   "The glances around between the checks could go.",
+   "The closed-eyed opening could be shorter, and the glancing about between check marks isn't needed.",
+   "The closed-eye opening and the extra glances around.",
+   "The dozing at the start and the glance down around 2.0 s."
+  ]
+ },
+ {
+  "sketch": "tortoise-firmware",
+  "draw": "tortoise-firmware--quick",
+  "name": "Brick tortoise",
+  "layer": "firmware",
+  "rarity": "uncommon",
+  "means": "Bricking: if a firmware update fails halfway, the device may never start again and is as useful as a brick. The tortoise’s update bar stops, it pulls in its head and legs, and only a brick is left, next to the last one.",
+  "picture": "ideas/e11/tortoise-firmware--rev.webp",
+  "code": "ideas/e11/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 5.2,
+  "longest": 7.7,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a turtle wearing a brick as its shell, with a little battery-like bar; getting a blue arrow prompt, then the bar turns red with a big X, so it's refused or failing",
+   "see1": "a turtle wearing a brick as its shell; sneaking onto a conveyor, posing among real bricks"
+  },
+  "took_for": {
+   "loop0": "A failed or interrupted firmware update bricks the device.",
+   "loop1": "Bricking a device: a failed or interrupted firmware update leaves the machine unable to boot.",
+   "named0": "A failed firmware update bricking a device, with recovery from a backup firmware copy (A/B or dual BIOS).",
+   "named1": "A failed firmware update that bricks the machine."
+  },
+  "extra": [
+   "The walk-in of the next turtle after 4.0 s is only needed to restart the loop.",
+   "The second brick and the conveyor's cycling to the next creature.",
+   "The initial idle still at 0.0 s and some of the lingering X.",
+   "The second plain brick and the conveyor scrolling after the failure add little."
+  ]
+ },
+ {
+  "sketch": "coin-snail-firmware",
+  "draw": "coin-snail-firmware--quick",
+  "name": "A snail with a coin-cell shell",
+  "layer": "firmware",
+  "rarity": "common",
+  "means": "The clock battery (CMOS battery): a coin cell on the motherboard keeps the time while the computer is off. The computer goes dark, and the hand on the snail’s battery shell keeps turning.",
+  "picture": "ideas/e11/coin-snail-firmware--rev.webp",
+  "code": "ideas/e11/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "partly",
+  "clicks": "alone",
+  "loop": 7.0,
+  "longest": 11.5,
+  "fun": 3.0,
+  "graded": {
+   "see0": "yes",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a green snail by a coin battery clock and small monitor; dozing off as the screen goes dark and the battery's red hand sweeps down",
+   "see1": "a snail with a CR2032 coin battery for a shell, beside a tiny monitor; waking up as its clock hand turns, and the screen lights up with a smiley"
+  },
+  "took_for": {
+   "loop0": "The CMOS coin cell keeps the real-time clock running while the computer is powered off.",
+   "loop1": "The CMOS coin battery keeping the real-time clock running while the computer is powered off.",
+   "named0": "The real-time clock and CMOS settings run off the coin cell, so time keeps counting while the computer is powered off.",
+   "named1": "The CMOS battery keeps the real-time clock running while the computer is powered off."
+  },
+  "extra": [
+   "The snail isn't needed for the point; the battery, hand and monitor carry it.",
+   "Much of the dark stretch could be shortened, since the hand only needs to move visibly for a second or two.",
+   "The long dark middle could be shorter.",
+   "The slow lead-in before the screen goes off."
+  ]
+ },
+ {
+  "sketch": "f2-key-firmware",
+  "draw": "f2-key-firmware--quick",
+  "name": "The F2 key",
+  "layer": "firmware",
+  "rarity": "common",
+  "means": "Press F2 to enter setup: a starting computer gives you a second or two to press the right key, and if you miss it you have to restart and try again.",
+  "picture": "ideas/e11/f2-key-firmware.webp",
+  "code": "ideas/e11/sketches.js",
+  "code_may_be_newer": false,
+  "owner_kept": false,
+  "owner_note": "",
+  "sees": "no",
+  "clicks": "alone",
+  "loop": 6.0,
+  "longest": 5.5,
+  "fun": 3.2,
+  "graded": {
+   "see0": "partly",
+   "see1": "partly",
+   "loop0": "same",
+   "loop1": "same",
+   "named0": "same",
+   "named1": "same"
+  },
+  "see": {
+   "see0": "a little F2 keycap with eyes, over a green socket; getting pushed down by a gloved finger, with a flash as it's pressed, like hitting F2 at boot to get into setup",
+   "see1": "a white gloved hand and a little box-guy in a green bin; slapping the peeking fellow down into the slot"
+  },
+  "took_for": {
+   "loop0": "The brief window at boot in which you must press F2 to enter UEFI setup, which is easy to miss.",
+   "loop1": "The brief window during boot when you must press F2 to enter UEFI setup, which is easy to miss.",
+   "named0": "The brief window during boot when you must hit F2 to enter firmware setup, which is easy to miss.",
+   "named1": "The brief window during boot in which you must press F2 to enter the UEFI setup, which is easy to miss."
+  },
+  "extra": [
+   "The second round repeats the first.",
+   "The second round repeats the first and could be dropped.",
+   "The second round mostly repeats the first."
+  ]
+ }
+]

@@ -1,0 +1,33 @@
+[
+ {
+  "sketch": "dust-sleeper-libraries",
+  "quick": "dust-sleeper-libraries--quick",
+  "name": "Retired dust bunny",
+  "differs": "A dusty old ball dozes beside a sign with its function name struck through. The phone rings, it jolts awake in a puff of dust, answers, and dozes off again, all in under three and a half seconds.",
+  "done": "I cut the long sleep, the slow wake-up and the wait after the call, so the phone you kept rings every three and a half seconds, and I added a sign with its name struck through, because nothing said it was out of date.",
+  "means": "Deprecated code: old functions marked as out of date but left in place because some program still calls them. The name on the sign is struck through, as code editors show such functions, yet the phone still rings and it still answers."
+ },
+ {
+  "sketch": "card-bot-libraries",
+  "quick": "card-bot-libraries--quick",
+  "name": "Symbol-drawer bot",
+  "differs": "Somebody asks for a star; the drawer shoots open and the card with the star and its number comes up. Then the same for a moon. One question and answer takes about two seconds.",
+  "done": "I cut all the waddling and the green tick, and the card now shows what a lookup gives you: the symbol you asked for and where it is.",
+  "means": "Symbol table: the list inside a library of every name it offers and where each one is found. The bot is asked for a symbol and holds up its card, with the number of the place where it is."
+ },
+ {
+  "sketch": "silverfish-libraries",
+  "quick": "silverfish-libraries--quick",
+  "name": "Quick-fix silverfish",
+  "differs": "A big book has split across the middle and is covered in sticking plasters. It cracks open again, a plaster flies off, and the silverfish slaps on the next one, already in its hands.",
+  "done": "I replaced the blocks and the tipping shelf with sticking plasters on a split book, since a plaster says \"quick fix\" by itself, and cut the building up, so your silverfish now has one thing to do every three seconds.",
+  "means": "Technical debt: taking a quick fix now and leaving the proper repair for later, until the quick fixes pile up and give way. The plasters are the quick fixes; the split underneath is never mended."
+ },
+ {
+  "sketch": "book-gap-libraries",
+  "quick": "book-gap-libraries--quick",
+  "differs": "The wide book is now the critter. It hops along a row of books and tries each free place, but only its legs go in: every gap is one book wide and it needs two side by side.",
+  "done": "I cut the yellow carrier, the red crosses and the walking, and made the book itself try a new gap every second, with three equal gaps in view so you can see there is room enough in all, only never together.",
+  "means": "External fragmentation: there is enough free memory in total, but it is split into pieces too small to use. The book needs two places side by side; three are free, and no two of them touch."
+ }
+]

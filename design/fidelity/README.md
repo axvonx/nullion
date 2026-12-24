@@ -64,3 +64,13 @@ generals); `e18` is a fourth, the leshy (`BRIEF-LESHY.md`). Readers who drew non
 (`ideas/BRIEF-READERS-VERDICTS.md`, `lib/deal_read_rev.py`); 19 were mended (`BRIEF-MEND.md`) and read again. The result is `verdicts/final.json` and `readings-rev.json`.
 On the page the owner's picks stay theirs and the reviewers' fill in the rest as outlines; a critter is under "Removed" only if nobody wants to keep it.
 Limits: readers are agents who saw stills, not motion; some had the owner's own ideas in their background, so those readings were not blind.
+
+Refreshed 2026-12-23 (critters, glance or quick): the owner made 102 picks (`ideas/reviews/picks.json`; the earlier ones in `picks-1.json`) and set the rule for all
+critters: clear at once, or quick to the point; slow and unclear gets compressed or dropped. Refined by the owner: recognising the creature and getting the
+computing meaning are two questions, and the second may wait for the name; the wait is counted from any moment, not the loop's start; rarity buys time only;
+charm can be enough. `ideas/lib/read_glance.py` measures it with readers who know the layer but not the critter (two one-second glimpses, two loops without the
+name, two with it, then a judge). Before use it was tried on 16 settled critters: it passed 7 of the 8 the owner had kept and none of the 8 dropped.
+`ideas/readable/round1.json` holds the first reading of all 237 in play; 72 failed and were redrawn (`BRIEF-QUICK.md`, `ideas/f0` to `f12`, most loops now 2.5 to 4 s) and
+read again; 59 pass now. `lib/settle_quick.py` picks the better version, with two last rulings in `readable/rulings.json` (flip-flop and glass balls dropped); `readable/final.json` is what
+the page shows as each critter's readability. The owner's kept versions stay shown, with the quicker one beside them. Limits: the readers are one model looking at stills
+at half-second steps; they are told the layer, which a player may not know so well; the seconds allowed (3 common, 4 uncommon, 6 rare) are a guess until seen in the game.
