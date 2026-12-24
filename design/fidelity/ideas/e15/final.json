@@ -1,0 +1,44 @@
+[
+ {
+  "id": "ghost-drawer-uarch",
+  "name": "The ghost and the open drawer",
+  "tagline": "Gone, but the drawer is open.",
+  "look": "A small pale ghost with a wavy hem and two dark eyes, and a low wooden chest with three drawers in a row.",
+  "why": "The most famous thing ever to happen at this layer: undoing the work did not undo what it had touched.",
+  "source": "from memory: Spectre, published in January 2018",
+  "dup": "The tidy chest is a chest that walks about; here the ghost is the creature and the drawer is only its trace.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "uarch",
+    "form": "The ghost and the open drawer",
+    "differs": "It pulls the middle drawer open and a gold ball shows inside. The ghost is crossed out and goes in a puff, and the drawer stays open.",
+    "rarity": "rare",
+    "sketch": "ghost-drawer-uarch"
+   }
+  ],
+  "means": "Spectre: a processor that guessed wrong throws the work away, but what it fetched can stay in the fast memory, and an attacker can work out secrets from that. The ghost is the cancelled work, and the open drawer is what it left behind."
+ },
+ {
+  "id": "three-chicks-uarch",
+  "name": "Three out of order",
+  "tagline": "Done in any order, out in the right one.",
+  "look": "Three round yellow chicks in a line with 1, 2 and 3 on their sides, each with a nut to crack. The one in front has the biggest.",
+  "why": "Modern processors do this all the time: they get on with whatever is ready, and nobody outside can tell.",
+  "source": "from memory: out-of-order execution with in-order retirement",
+  "dup": "The shoal in single file is about throwing work away; this is about finishing early and still waiting your turn.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "uarch",
+    "form": "Three out of order",
+    "differs": "3 cracks its small nut first, then 2, and 1 is last with the big one. Each gets a tick and waits in its place, and they walk off as 1, 2, 3.",
+    "rarity": "common",
+    "sketch": "three-chicks-uarch"
+   }
+  ],
+  "means": "Out-of-order execution: a processor runs whichever instructions are ready first, but makes their results final in the program's order. The chicks finish in any order and leave in the right one."
+ }
+]

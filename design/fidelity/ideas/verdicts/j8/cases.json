@@ -1,0 +1,1503 @@
+[
+ {
+  "sketch": "tick-striders-rtl",
+  "name": "Three striders on a pool",
+  "layer": "rtl",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The matching movement and the ripples say everything, and the pond is peaceful. There is plenty of empty water around the small insects."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The stopwatch hints that they move to a beat. It pulls the eye away from the insects, and the exclamation mark does not say what is wrong."
+   }
+  ],
+  "owner": null,
+  "does": "All dart forward together; one looks out at you, misses a beat, jumps and hurries to catch up.",
+  "look": "Three pale water striders with big eyes skate across a dark pool, all pushing off on the same beat. Now and then the nearest one misses the beat and has to dash after the others.",
+  "why": "In a clocked circuit everything changes on the same tick and holds still in between.",
+  "dup": "Duplicate check. The game has a lone scuttler stepping a grid; these move as one flock.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "three pale blue water-strider bugs on a pond under a stopwatch. The stopwatch ticks round while the three walk about making ripples, and twice one notices something with a '!'. (after a moment)",
+    "Three little blue water-strider or dog bugs on a pond with a stopwatch. The three step around making ripples while the stopwatch ticks, one looks startled, they turn and go back the other way. (had to work it out)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "three-no-wheel-rtl",
+  "name": "Never-settles",
+  "layer": "rtl",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Without faces it is abstract and unreadable."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Bars and squiggles clutter the faces."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Clean, but the reason for the frowns takes working out."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The sparks make it clear that two of a kind quarrel."
+   }
+  ],
+  "owner": null,
+  "does": "Three faces in a hoop, and two of them always match. A red spark flares between that pair, one of them flips, and the quarrel moves on round the wheel for ever.",
+  "look": "Three two-faced tiles with faces of their own, held in a blue hoop that rocks like a clock. Each wants to show the opposite of its neighbour, and with three of them that can never work.",
+  "why": "An odd number of flippers joined in a circle can never come to rest, so it swings for ever and can be used as a clock.",
+  "dup": "Duplicate check. No other round or looping creature carries this idea.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "square faces, blue and cream, inside a blue ring. Three squares jostle in a ring; whenever two of the same colour meet they get angry and spark, then one flips over to the other colour and it starts again. (after a moment)",
+    "a round window or wheel holding little square faces in two colours. Three square faces jostle; whenever two of the same colour are together they get angry and spark, and then one flips over to the other colour. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "glitch-spike-rtl",
+  "name": "Glitch",
+  "layer": "rtl",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "A tiny diagram that has to be studied and loses the creature."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "A clear and charming appear-and-disappear."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The bolts add energy but suggest an electric shock that may muddle the pop."
+   }
+  ],
+  "owner": null,
+  "does": "A jagged pink bolt jumps out of the floor, looks wildly about and is gone, leaving a little spark.",
+  "look": "A jagged pink bolt with one eye and a red flag. It leaps out of a gate and vanishes back into it.",
+  "why": "When two paths to a gate take different times, its answer can be briefly wrong before it settles.",
+  "dup": "Duplicate check. The fence cat is one signal caught halfway; this is two arriving apart.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a pink zigzag worm with one big eye coming out of a hole. It pops up from the hole, gets surrounded by lightning bolts, then glitches and vanishes into a sparkle, leaving just a nub in the hole. (after a moment)",
+    "a pink one-eyed zigzag worm coming out of a hole. It pops up from the hole, lightning crackles around it, then it glitches apart into bars and sparkles and drops back into the hole. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "unknown-stain-rtl",
+  "name": "Unknown",
+  "layer": "rtl",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The damage and the clean-up are both there, but the full board of digits and scattered blobs is very busy. The creature itself gets lost."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "One lump, one trail and one wiper make a pleasant chase. What the lump is, and why the bar hits it, stays a little vague."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The spread from ticks to question marks is understood at once, and each card is big enough to read. It is simple and tidy."
+   }
+  ],
+  "owner": null,
+  "does": "A blot with a question mark on it oozes up to three tiles that each show a tick. It touches the first, which turns into a question mark, and the doubt tips down the row from tile to tile. Then they come right again.",
+  "look": "A dark blot with a pink X in its middle, seeping from the one square that was never set. Every square it covers turns grey and loses its mark.",
+  "why": "In a simulation of a chip, a value nobody ever set is marked unknown, and everything worked out from it becomes unknown too.",
+  "dup": "Duplicate check. No other spreading shadow is in the game.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A purple blob with a question mark on it, next to three cards. The blob shuffles up to three cards with green ticks. One after another they flip to purple question marks, then it backs off and they flip back to ticks. (after a moment)",
+    "A purple blob with a question mark on it, next to three cards. The blob shuffles up to three cards with green ticks and they flip one by one to purple question marks. It moves back and they flip back to ticks. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "cat-rtl",
+  "name": "Fence cat",
+  "layer": "rtl",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The arched pose is cat-like, but it is tiny and the thin rail, disc and orange bit read as litter."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The tumbling is lively, but the giant digits shout an idea and pull the eye off the cat."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The spring middle is a real surprise, but the colour swap and the two digits feel like a puzzle to solve."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "It reads at once and the face has charm; the fence is all the set it needs."
+   }
+  ],
+  "owner": null,
+  "does": "A cream cat teeters on a fence post for far too long, drops to one side, washes and hops back up.",
+  "look": "A cat with bright green eyes, plum ears and a ringed tail, usually cream. The face and tail stay the same everywhere, while what the body is made of and how it holds together change with the place: hollow glass in one, two halves on a spring in another.",
+  "why": "A cat is read at a glance by anyone, and cats are famous for filling containers, walking through ink and hovering on fences. Each of those habits matches something a computer really does.",
+  "dup": "Duplicate check. No cat among the current critters or props (the Card Catalogue is a cabinet). An unbuilt \"taint indicators\" lamp panel was once suggested for the kernel.",
+  "strangers": [
+   {
+    "of": "simple",
+    "saw": "A round cat with green eyes sits on a fence post, hops down and sits grooming beside it."
+   },
+   {
+    "of": "v3",
+    "saw": "A cat on a stool stretches like a spring between a 0 and a 1, its front end turning orange."
+   },
+   {
+    "of": "v2",
+    "saw": "A cat on a stool flails and drops to one side while a big 0 and 1 swell in turn."
+   },
+   {
+    "of": "v1",
+    "saw": "A cat stands on a seesaw-like rail with two bowls below, shuffles, leaps and ends up caught across the bar."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "peacock-rtl",
+  "name": "Fan-out peacock",
+  "layer": "rtl",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Just the bird showing off in growing steps; the build-up works without any prop."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The fan is fine, but the stopwatch is a label that explains the timing and takes attention from the bird."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The big fan is glorious, but the accordion body is a second idea that muddies the bird."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A blue peacock with a red accordion bellows on its chest and a tail of lamps on tubes. It pumps once and one lamp pops up; it pumps and pumps and the whole fan rises slowly and lights.",
+  "why": "In a chip one gate can feed several others, and each extra one it feeds slows it down (fan-out). A tail full of eyes is one bird driving many, and the word fan is already in it.",
+  "dup": "Duplicate check. No peacock and no fan-out prop or critter found in the game; the other logic-gate props do not cover it.",
+  "strangers": [
+   {
+    "of": "v3",
+    "saw": "A peacock wearing an accordion tries out one tail feather, then spreads the whole fan with glowing eyes."
+   },
+   {
+    "of": "v2",
+    "saw": "A peacock raises a few feathers at a time beside a stopwatch until the full fan opens."
+   },
+   {
+    "of": "v1",
+    "saw": "A peacock raises one feather, then three, lowering them in between, and finally opens its full tail."
+   },
+   {
+    "of": "v1",
+    "saw": "A peacock tries to raise its tail a few feathers at a time, drops it, and finally fans it out."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "hole-queue-cmos",
+  "name": "A row of bugs with a space",
+  "layer": "cmos",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The moving gap is visible on its own, but it takes a moment to notice what is travelling."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The circle and arrow make it obvious that the empty space is what moves, without much clutter."
+   }
+  ],
+  "owner": null,
+  "does": "Each bug still hops into the space. A dashed ring now marks the space, with an arrow showing it walking the opposite way.",
+  "look": "Six round teal bugs in a row with one space among them.",
+  "why": "When electrons hop one by one into a vacant place, the vacancy travels the opposite way.",
+  "dup": "Duplicate check. The teal mite in the game drifts alone; here the character is the gap in a marching row.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a teal caterpillar made of a row of identical little bugs. A dashed empty circle moves through the line one slot at a time as each bug hops into the gap, then it goes back the other way. (after a moment)",
+    "a teal caterpillar made of separate little bugs, with a dotted empty slot. The empty slot moves along the line one bug at a time as each bug hops forward into it, to one end, then back the other way. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "hover-gate-cmos",
+  "name": "A hummingbird over a ledge",
+  "layer": "cmos",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Clean, but the link between bird and grains is easy to miss."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The waves show that the bird's humming is what lines the grains up."
+   }
+  ],
+  "owner": null,
+  "does": "The bird hovers above the ledge and sends waves down to it, and the lights underneath line up.",
+  "look": "A tiny violet hummingbird hovers over a stone ledge with little yellow lights drifting underneath.",
+  "why": "The gate of a transistor controls the current below it through an insulating layer, without touching it.",
+  "dup": "Duplicate check. The long-tailed lantern gathers sparks along its tail; this one steers them from above.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a purple hummingbird over a slotted rail with yellow beads. It hovers along beaming waves down, and the scattered yellow balls follow it and bunch into a line, then scatter again when it turns away. (after a moment)",
+    "a purple hummingbird over a box of yellow beads. It hovers along the box beating a wave downward, and the loose yellow balls line up in a row under it; when it leaves they scatter again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "tortoise-cmos",
+  "name": "Latch-up snapper",
+  "layer": "cmos",
+  "off_the_page": false,
+  "rarity": "mythic",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Simple, but the hot bar means little on its own."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Biting the wire is understandable, but the parts are small and packed."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The blackout is visible but cables, lamp and necks tangle."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Biting itself into a loop that overheats and shuts down reads cleanly."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The bolt and smoke make the short circuit unmistakable while staying tidy."
+   }
+  ],
+  "owner": null,
+  "does": "When the two heads lock together a lightning bolt flashes inside the ring, which glows hot and then smokes.",
+  "look": "A green tortoise with a yellow cheek patch and big sleepy eyes, the same face in every place. What changes is the body around it: borrowed bird legs, a brick shell, a vault with a folding neck, a swivelling set of flippers under two heads, or a second head for a tail.",
+  "why": "A tortoise is slow, patient and hard to move, which suits things that are stuck, stalled or hiding inside a shell. Everyone can tell what it is, so each new shell reads as a change to someone already known.",
+  "dup": "Duplicate check. No turtle or tortoise is in the game; only unused name proposals mention one. The firmware capsule prop is the update itself, not the failed one.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a two-headed turtle. The two heads stretch round and bite each other's beaks into a loop, a lightning bolt charges while the necks heat up orange, then it goes dark, smokes and resets. (after a moment)",
+    "a two-headed turtle dinosaur. The two heads meet and bite each other to form a loop, electricity builds and the necks heat up, it goes dark and smokes, then they separate. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "cm-antenna-cmos",
+  "name": "Long-tail lantern",
+  "layer": "cmos",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Gentle and clean, but where the sparks end up is hard to follow."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The arrow draws the eye but covers the cable and feels stuck on."
+   }
+  ],
+  "owner": null,
+  "does": "Sparks run down its tail and crack it, until it grounds itself.",
+  "look": "A small orange lantern on stubby legs with a flame that has eyes, trailing a very long wire that curls up high. Violet sparks land on the curl and run down the wire into it until its pane cracks; the next time it stamps a yellow spike into the floor first and the sparks drain away.",
+  "why": "While a chip is being made, a long loose wire can collect electric charge and punch through the very thin insulation of a transistor. Giving the charge another way out protects it.",
+  "dup": "Duplicate check. Nothing in the game shows this. Two other sketches use lightning for other ideas.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a lantern creature with a cord and purple germs. Purple spiky bugs run along the cord into the lamp and it blows out; on the second try a green arrow pins the cord and catches them in a ring so the lamp stays lit. (after a moment)",
+    "a lantern with a light bulb face and a looped cable. Purple germs crawl along the cable into the lantern and make the bulb sick until it cracks; after it recovers, a green arrow plants something on the cable that traps the next germs. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "ostrich-cmos",
+  "name": "Contrary ostrich",
+  "layer": "cmos",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Without sand or a moon the dark lamp reads as an unlit ball and the dip looks like pecking."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Head in the sand is clear, but whether it sleeps or hides is open and the dark lamp is not obviously a moon."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "Far too much at once; it is hard to know which head or lamp to watch."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Moon, sun, sand and Zzz make it instantly clear that it is a night creature sleeping by day."
+   }
+  ],
+  "owner": null,
+  "does": "It does the opposite of the sky: awake under the moon, and when the sun comes out it buries its head and sleeps.",
+  "look": "A round brown bird with no tail: one long pink neck runs right through it, with a head at each end. One head holds the pull cord of a lamp on the far side; the other watches the lamp on the near side.",
+  "why": "The smallest useful circuit on a chip gives out the opposite of what goes in: on becomes off and off becomes on. Here one neck is a seesaw, so when one lamp lights and that head dives into the sand, the other head rises and lets the far lamp go out.",
+  "dup": "Duplicate check. No ostrich and no inverter creature or prop found. The layer’s complementary tub and FinFET props are about the transistors themselves.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an ostrich next to a lamp post with a moon on it and a mound of sand. It stands at night, then the lamp turns into a sun and it sticks its head in the sand and sleeps; when the moon comes back it pulls its head out. (at once)",
+    "an ostrich with a moon/sun sign on a pole and a sand mound. The moon turns into a sun, the ostrich sticks its head in the sand and sleeps, then the moon comes back and it gets up. (at once)"
+   ]
+  },
+  "missed": "Both readers saw two heads taking turns, not that one going down pushes the other up."
+ },
+ {
+  "sketch": "fin-swimmer-cmos",
+  "name": "Fins in the quarry floor",
+  "layer": "cmos",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "Glides under the arch, then surfaces and yawns.",
+  "look": "Three tall orange fins cruise through the floor under a stone arch, lighting up as they pass. At the far side a small round head surfaces.",
+  "why": "Modern transistors raise their channel into a thin fin so the gate can wrap round three sides of it.",
+  "dup": "Duplicate check. No other critter here swims through the floor.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "Fins pass through a stone arch one after another until a long orange fish's head slides out and gapes."
+   },
+   {
+    "of": "v1",
+    "saw": "An orange finned serpent swims into an archway, changes on the way through and pokes its head out the other side."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "iron-snail-cmos",
+  "name": "Iron snail",
+  "layer": "cmos",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "Creeps along, flares its scales and tucks in when a stone falls, lets the stone clang off its shell, then peeps out and goes on.",
+  "look": "A dark snail with an orange spiral on its shell. Two rows of broad, dark iron plates with pale edges overlap round its foot.",
+  "why": "It is a real snail from hot vents that builds iron into its scales and shell. Metal plates on a soft body suit the floor where the transistors are.",
+  "dup": "Duplicate check. Another snail is already proposed for other layers; this one is told apart by its scaled skirt and dark striped shell.",
+  "strangers": [],
+  "missed": ""
+ },
+ {
+  "sketch": "hamster-cmos",
+  "name": "Floating-gate hamster",
+  "layer": "cmos",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Full cheeks and a nap in the dark read well; the lamp is a small, fair cue."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The hand, plug, bolts and chip turn a cute nap into a lesson about memory and power."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The jars cover most of the hamster, and together with the hand and bolts it is far too crowded."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Large, soft and obvious: the swelling cheek and the Z are all it needs."
+   }
+  ],
+  "owner": null,
+  "does": "A hamster packs glowing beads into its cheeks and curls up to sleep, cheeks still glowing.",
+  "look": "A ginger and cream hamster with a pink nose and big black eyes, the same face everywhere. It runs a wheel with a rocket in one place, stuffs pages into its cheeks in another, and in a third its cheeks are two sealed glass jars that hold charge while it sleeps on an unplugged chip.",
+  "why": "Each home shows a different way a computer works ahead or holds on: speeding up code that runs often, reading pages before they are asked for, and keeping data with the power off. A hamster’s habit of running and hoarding covers all three.",
+  "dup": "Duplicate check. No hamster found. Related props: the just-in-time layer’s heating-up hearth and bellows, the memory layer’s read-ahead hopper and page shelves.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A hamster on a chip stuffs blue drops into its cheeks, falls asleep when the lamp goes out and wakes."
+   },
+   {
+    "of": "v2",
+    "saw": "A hamster on a chip stores bolts in its cheeks while a gloved hand unplugs the power and it sleeps."
+   },
+   {
+    "of": "simple",
+    "saw": "A big hamster stuffs blue balls into its cheeks and dozes off."
+   },
+   {
+    "of": "v3",
+    "saw": "A hamster holding two battery jars charges them while a gloved hand pulls the plug."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "cm-leak-cmos",
+  "name": "Leaky jug",
+  "layer": "cmos",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "The beads slip out through its walls faster than it can plug the places.",
+  "look": "A round clay jug sitting flat on its base, with a window in its belly full of glowing blue beads. It rams its cork home, but beads burst out through cracks in its sides; it claps a hand over one place and then another, more break out lower down, and it watches its window run empty.",
+  "why": "A transistor that is switched off still lets a little current through. Billions of them add up to real wasted power.",
+  "dup": "Duplicate check. No jug or leak creature in the game. The nearest scenery shows metal wearing away, which is a different fault.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A clay jar with a porthole of blue beads springs leaks, plugs them with its hands, and drains anyway."
+   },
+   {
+    "of": "v1",
+    "saw": "A round clay jug creature with a window belly full of blue beads leaks them out through cracks until it is empty."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "cm-darkblock-cmos",
+  "name": "Too-hot tower",
+  "layer": "cmos",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "Opening a fourth window overheats it, so another must shut.",
+  "look": "A walking apartment block on two brick legs, whose lit windows are open eyes and dark windows are shut ones, with a thermometer on the roof. It opens one eye, then another, then another; at the fourth it turns red and steams, and one has to close again.",
+  "why": "A chip holds more transistors than it can power at once without overheating. Part of it is always kept dark.",
+  "dup": "Duplicate check. No creature or scenery in this place shows it.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A little building on two feet with a thermometer lights its windows, overheats red, steams and cools."
+   },
+   {
+    "of": "v1",
+    "saw": "A little building on legs lights its windows one by one, turns red and steams, then cools."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "bunny-suit-litho",
+  "name": "Bunny suit",
+  "layer": "litho",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Pleasant walk but the gesture means little by itself."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The red dot and blue splash suggest a sneeze or a fogged visor, which is something, though small."
+   }
+  ],
+  "owner": null,
+  "does": "Its nose turns red, it sneezes, and the spray covers the inside of its own visor.",
+  "look": "A small round white hooded suit with only two eyes showing, on two soft boots. It shuffles along, stops dead, holds in a sneeze with its whole body and lets it go safely inside the hood.",
+  "why": "Chips are made in very clean rooms, where people are covered up so that nothing falls off them onto the work.",
+  "dup": "Duplicate check. A soft person-shape, unlike the kernel bot and the speck that lives in the lattice.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A tiny astronaut or kid in a snowsuit. It walks, its nose turns red, it sneezes hard and fogs or spatters its visor, then turns around and walks back. (at once)",
+    "a little person in a white snowsuit or spacesuit. It walks, its nose goes red, it sneezes hard with a spray, and then walks back the other way. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "li-opc-litho",
+  "name": "Lumpy stencil",
+  "layer": "litho",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The screen and wires add a lot of parts and the change is split between two places."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Clean and clear shape change, but nothing says whether that was the point."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The dashed outline and tick make the goal and success obvious, though it is slightly busier."
+   }
+  ],
+  "owner": null,
+  "does": "The golden frame walks on its own, pinches little bites into its corners, and the blob of light in front of it snaps into a square.",
+  "look": "A golden frame walking on its own corner knobs, with a lamp on a jointed stalk, beside a small screen. Its square hole throws a lumpy blob, so it pushes little square bites into every corner and the shape on the screen turns into a crisp square.",
+  "why": "Chip patterns are printed smaller than light likes to draw. So the mask is deliberately drawn wrong for the print to come out right.",
+  "dup": "Duplicate check. The layer has mask scenery, but none of it shows the correcting.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an orange teddy-bear machine sitting over a tray of dough or cream. Crumbs drop into a wobbly blob inside a dashed outline until the blob snaps into a neat rectangle, gets a green tick, and goes wobbly again. (after a moment)",
+    "an orange bear-shaped box or machine with eyes over a dashed blue outline. Little bits drip from it into a dashed box where a wobbly cream blob keeps changing shape until it fills the box exactly, gets a green tick, and goes wobbly again. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "li-droplet-litho",
+  "name": "Flattened drop",
+  "layer": "litho",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "It looks like a machine setting something off, which is exciting. Claws, beam, box, plate and flying cap are too many parts, and the little character is lost among them."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The stretch and splat are fun, and it stays a single character. The cap makes me unsure if it is a bulb, a bottle or an ornament, and it covers the spark."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "One body and one clear chain of motion, with a strong burst at the end. Why a drop should turn into a star is not explained, but it is pleasant to watch."
+   }
+  ],
+  "owner": null,
+  "does": "A silver drop hops, lands flat as a plate and bursts into violet light, and the next drop falls in.",
+  "look": "A silver drop wearing its nozzle as a hat, between two dish mirrors on stick legs. A small gun taps it flat like a plate, a second shot bursts it into a violet star, the dishes bounce the light down, and a new drop grows under the hat.",
+  "why": "The newest chip printers make their light by hitting falling droplets of tin twice with a laser. The light is then steered with mirrors.",
+  "dup": "Duplicate check. The layer has a stray speck of light as a critter, which is a different idea.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A water drop with eyes. It squashes down, jumps, lands as a flat puddle that turns pink, and bursts into a purple star. Then a new drop grows and falls into place. (after a moment)",
+    "A pale water drop with eyes. It squashes down, jumps up, and lands so hard that it goes flat as a puddle. It turns pink, bursts into a purple star, and then a new drop falls in. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "li-etcher-litho",
+  "name": "Pyramid top",
+  "layer": "litho",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "A cute stamp that makes a dent and does it again harder: understood immediately. The clean dents are the whole result and are enough."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The pressing is clear, and the equals sign tries to compare the two dents. The two dents are visibly different sizes, so the equals sign confuses more than it helps."
+   }
+  ],
+  "owner": null,
+  "does": "Its holes always have the same slanted sides.",
+  "look": "A green glass pyramid, point down, spinning under a single eye above a block of crystal. It dives in once, leans over to try a different angle, and leaves a second hole with exactly the same slopes.",
+  "why": "Some etching liquids eat a silicon crystal much faster along some faces than others. So the crystal, not the tool, decides the shape of the hole.",
+  "dup": "Duplicate check. The layer has a scenery of straight-walled trenches, the other kind of etching.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a green spinning top with one eye on a stalk. The top drills a small notch into the slab, then a bigger one beside it, and an equals sign appears between them. (had to work it out)",
+    "a green spinning top with one eye on a stalk. It hops and stamps two V-shaped dents into a block, each gets a yellow ring at the bottom, and an equals sign appears between them. (after a moment)"
+   ]
+  },
+  "missed": "One of two readers saw a top drilling pits and no joke."
+ },
+ {
+  "sketch": "salamander-litho",
+  "name": "Annealing salamander",
+  "layer": "litho",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "It is calm and tidy, but the salamander never gets anywhere and the crumbling end looks like rubble rather than something it causes. Nothing says heat or repair."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The crumpled path turning into neat bright tiles is a clear before and after. The salamander itself is a dark knot on the rocks and is hard to read."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The iron is a funny idea, but salamander, flames, iron, rocks and rubble all crowd one small space. It takes real work to see what is riding on what."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The heat squiggles and glowing blocks make it clear that its warmth joins the broken path together. The flat side view is easy to follow."
+   }
+  ],
+  "owner": null,
+  "does": "It walks along a row of crooked blocks and leaves them flat and glowing hot; they jolt crooked again and it irons its way back.",
+  "look": "A black fire salamander arched like a handle over a hot iron that is its own belly, with yellow furnace doors along its back. The crooked blocks it slides over come out flat.",
+  "why": "Firing atoms into silicon knocks its crystal out of order, and warming it lets the atoms settle back (annealing). The salamander is the old animal of fire, so it makes a natural mender by heat.",
+  "dup": "Duplicate check. No salamander and no annealing prop in the game.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A black and yellow salamander, or a fat log with legs, on a row of purple blocks. It walks along a crumpled row of blocks, and the blocks flatten and glow orange under its feet. At the end it turns round, the other side is crumpled, and it does the same going back. (had to work it out)",
+    "A black and yellow spotted salamander, or a log with legs, on a row of purple blocks. It walks along a crumpled row of blocks and flattens them with its feet, which glow orange with heat. At the end it turns round and does the same going back. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "firefly-litho",
+  "name": "Safelight firefly",
+  "layer": "litho",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Pleasant, but it is only flying and landing."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The contrast of pass and fail is very clear, though the elements are small."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The giant eye-like bulb hides the insect and it is hard to tell what happens."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "It reads as choosing a tile and settling correctly, with little clutter."
+   }
+  ],
+  "owner": null,
+  "does": "Its amber light falls on the printed plate, and when it lands the plate is ticked as unharmed.",
+  "look": "A dark firefly with clear wings and a huge lamp for a tail, with a round half-amber, half-blue dial across the lamp. Turning the dial changes its light from one that leaves a printed plate alone to one that burns it.",
+  "why": "The coating used to print chips reacts to blue and ultraviolet light, so those rooms are lit yellow. A yellow-tailed insect can sit right on the plate and spoil nothing.",
+  "dup": "Duplicate check. No firefly; the photoresist trench and mask props are about the printing itself, not the safe light.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a firefly or bee over three keyboard-like tiles. The bug hovers and flashes while a ring pulses on the middle tile, then lands on it and gets a green tick before taking off again. (after a moment)",
+    "a bee or firefly over three floor tiles. It hovers and glows while orange rings appear on the tiles, then lands on the middle tile, gets a green tick, and takes off again. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "wafer-roller-litho",
+  "name": "Flat-sided roller",
+  "layer": "litho",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "It rolls and settles back on its flat side.",
+  "look": "A shiny violet disc with one flat edge, a face in the middle and two tiny arms. It naps on its flat side, heaves itself over, rolls with a wobble and clunks down on the flat again.",
+  "why": "The thin slices of silicon that chips are made on can carry a flat edge or a notch that shows which way the crystal runs.",
+  "dup": "Duplicate check. No other rolling disc in the lattice.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A sleeping purple blob with a flat side wakes with a gasp and rolls over before settling."
+   },
+   {
+    "of": "v1",
+    "saw": "A sleeping purple dome creature is startled awake, rolls over and settles."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "seed-spider-litho",
+  "name": "Crystal puller",
+  "layer": "litho",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "It draws a long crystal up out of the pool.",
+  "look": "An amber bead with eyes hangs on a thread with a silver point under it. It dips into a glowing pool and rises very slowly, a silver crystal growing beneath it until it lets go with a chime.",
+  "why": "The silicon for chips is grown by dipping a small seed into molten silicon and slowly pulling it up while it turns.",
+  "dup": "Duplicate check. It grows a crystal, where the flattened drop is a splash of tin.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "An orange eyed bobbin on a string lowers into a dish and draws up a growing white cone, then lets it go."
+   },
+   {
+    "of": "v1",
+    "saw": "An orange bulb creature with eyes dips on a string into a dish and draws up a growing wax candle beneath it."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "silicon-crystal-litho",
+  "name": "Silicon crystal",
+  "layer": "litho",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "It grows from a seed into a shiny bullet and settles back.",
+  "look": "A tiny grey crystal with big eyes sits on the floor. It draws up a thin neck, a pointed shoulder opens out at its foot and a flat-sided body lengthens under it; it hops while a mirror flash runs round its faces, then shrinks back the same way.",
+  "why": "The silicon for chips is grown from a small seed, first through a thin neck that lets the flaws run out at its sides, and then as one wide flawless crystal.",
+  "dup": "Duplicate check. The crystal puller is a bead that draws a crystal out of a pool; this one is the crystal itself, and nothing pulls it.",
+  "strangers": [],
+  "missed": ""
+ },
+ {
+  "sketch": "mushroom-litho",
+  "name": "Step-and-repeat mushroom",
+  "layer": "litho",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "A likeable mushroom, but it only bobs and the tile markings look like random symbols."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Hop, print, hop: you get it instantly and the trail filling up is satisfying, even at its tiny size."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "Printing with its own cap is inventive, but the big cap reads like a mirror or dish and takes a while to parse."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A red spotted mushroom bent over like a desk lamp, glowing down its stem, with a cut-out pattern under its cap. It hops along a row of plates and flashes the same small print onto each.",
+  "why": "Chips are printed by a machine that shines light through a pattern onto one patch, shrinking it, then steps along and does the next (a wafer stepper). A mushroom is known for leaving prints from under its cap, and this one is calm enough to meet every day.",
+  "dup": "Duplicate check. No mushroom in the game, and the list of creatures already taken has none; the reticle and mask props are the pattern itself, not the step-and-repeat machine.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A red-capped mushroom hops in place on tiles with glowing markings."
+   },
+   {
+    "of": "v3",
+    "saw": "A tall mushroom with a lamp-like cap shines light down to print mushroom shapes on tiles."
+   },
+   {
+    "of": "v2",
+    "saw": "A small mushroom hops along a row of tiles, leaving a glowing mushroom print on each."
+   },
+   {
+    "of": "v1",
+    "saw": "A red mushroom bounces on three tiles, leaving glowing patterns where it lands."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "looper-climb",
+  "name": "Climbing looper",
+  "layer": "litho",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The bend and stretch is a readable climb, though the dark pole and pegs nearly disappear."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The blue pegs show the climb better, but the body hides against the pole and moves very little."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "An unusual creature that knits or unzips its own body; the lattice gives it a big shape and clear motion."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A creature that is a bend travelling through a crystal: atoms swing out, carry its face for a moment and go back. On flat ground it loops along as a chain of atoms, the ground rising under each hump.",
+  "why": "Heat and sound cross a crystal as a ripple passed from atom to atom, called a phonon. It brings colour and a living shape to very bare places.",
+  "dup": "Duplicate check. Only the word “worm” overlaps with the Bookworm Blob in Libraries.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A banded caterpillar with an orange head inches up a thin pole, bunching and stretching."
+   },
+   {
+    "of": "v3",
+    "saw": "An orange head pulls threads out of a knitted column, zipping it upward, then drops and starts again."
+   },
+   {
+    "of": "v2",
+    "saw": "A banded caterpillar climbs a pole with blue leaf pegs, head up."
+   },
+   {
+    "of": "v3",
+    "saw": "An orange bug head pulls threads out of a wall of blue beads and travels up it, then restarts at the bottom."
+   }
+  ],
+  "missed": "Both readers saw a head pulling at a net, not a bend in the wall that climbs."
+ },
+ {
+  "sketch": "wall-ghost-bandgap",
+  "name": "Wall slipper",
+  "layer": "bandgap",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The hide and surprised face are clear and pleasant with nothing extra."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The rings suggest passing through, but the big star and circles cover the creature and add noise."
+   }
+  ],
+  "owner": null,
+  "does": "It passes through the wall on its third try and looks surprised.",
+  "look": "A small round pale blue blob with two eyes and a tall dark wall in its way. It bumps into the wall twice, comes out the other side on the third go, then leans on it and falls back through.",
+  "why": "Very small things such as electrons can sometimes get through a barrier they do not have the energy to climb over.",
+  "dup": "Duplicate check. The drifting square of this place never meets a wall.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a light blue round blob next to a pillar or pipe. The blob bumps into the pillar twice, then slips through to the other side with ripple rings, looking surprised, and comes back the same way. (after a moment)",
+    "a round blue blob beside a vertical tube or post. The blob bumps the post with a spark, then slips behind it to the other side with ripple rings, looks surprised, and goes back through. (had to work it out)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "bg-dots-bandgap",
+  "name": "Nest of glass balls",
+  "layer": "bandgap",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The lever shows a cause, but thin wireframe balls are hard to see and the colours look noisy."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Cleanest of all: solid balls filling with colour says it without extras."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The bottom-up light-up reads at once and the glow marks give it life."
+   }
+  ],
+  "owner": null,
+  "does": "Four solid balls stacked like a toy hop, then light up one by one in red, amber, green and blue.",
+  "look": "Four hollow wire globes stacked from big to tiny, with a bead rattling in each and eyes on top. A small lamp sweeps one white beam over it, and the globes answer in turn in red, amber, green and blue.",
+  "why": "In a tiny enough speck of semiconductor, size alone sets the colour of the light it gives back. The smaller the speck, the bluer the light.",
+  "dup": "Duplicate check. Light going in and out is in the scenery already, but nothing about size setting colour.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a stack of grey balls with eyes, like a snowman or caterpillar. It wobbles, then lights up one ball at a time from the bottom in red, yellow, green and blue, then goes grey again. (at once)",
+    "a stack of grey balls, like a snowman with a small head. It wobbles, then lights up segment by segment from bottom to top in red, orange, green and blue, then turns grey again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "bg-sidestep-bandgap",
+  "name": "Sidestep lantern",
+  "layer": "bandgap",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "There is a real story of trying to cross, but the figure and ledges are tiny and the steps are hard to follow."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Clean and cosy; the flash is an easy, pleasant beat."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The arrows underline the back and forth but add little and look like a label."
+   }
+  ],
+  "owner": null,
+  "does": "The propeller lantern bobs along dim and blazes only when it darts sideways.",
+  "look": "A yellow lantern with a flame for a face and a little propeller, on a high ledge with a lower ledge off to the right. It drops, misses and only gives off warmth; on its second try a passing wave of blue beads shoves it sideways, it lands and blazes.",
+  "why": "Silicon is bad at making light because its electrons need a sideways kick at the same moment as they drop. Without the kick the energy mostly ends up as heat.",
+  "dup": "Duplicate check. A diode in the scenery shows light from a drop, but not why silicon is poor at it.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a little lantern with a propeller and a face inside. The lantern hovers, flares brightly and slides one way following an arrow, goes dim, then flares and slides back. (after a moment)",
+    "a little flying lantern with a propeller and a creature inside. It flies left and right; while moving it lights up and shines, and when it stops it goes dim with a sleepy orange face. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "spare-bead-bandgap",
+  "name": "Spare bead",
+  "layer": "bandgap",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "It juggles its spare bead, loses it and fetches it back.",
+  "look": "A round blue crystal creature with four little arms, a bead in each, and a golden fifth bead on its head. It tosses the spare, drops it, watches it roll away and scurries after it.",
+  "why": "A phosphorus atom put into silicon has one electron more than it needs to bond with its neighbours, and that one can move about.",
+  "dup": "Duplicate check. All about its one extra bead, unlike the plain box of the kernel bot.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A round blue critter with knobbed spikes balances a yellow ball, drops it, and gets it back."
+   },
+   {
+    "of": "v1",
+    "saw": "A round blue bot with knobbed limbs balances a yellow ball on its head, drops it and gets it back."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "bg-wide-bandgap",
+  "name": "Tall-step stool",
+  "layer": "bandgap",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The calm one against the panicking one is a much better joke, and both are still just chairs with eyes."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "One big figure doing a hot-foot dance is clear and lively, though the loop barely changes."
+   }
+  ],
+  "owner": null,
+  "does": "Heat sends the low step’s marble up, and leaves the tall one alone.",
+  "look": "A tall teal stool with one big eye and a marble on its low step, next to a squat brown stool with its own marble, both on a hot plate. The plate glows, the squat one’s marble leaps up and it hops about wildly, while the tall one only glances across.",
+  "why": "Materials with a wider band gap keep working at temperatures where silicon starts to conduct on its own.",
+  "dup": "Duplicate check. Scenery shows the gap itself, not what a bigger one is for.",
+  "strangers": [
+   {
+    "of": "simple",
+    "saw": "A one-eyed chair walks on the spot over little flames, blinking."
+   },
+   {
+    "of": "v1",
+    "saw": "A tall chair sits calmly while a small chair beside it hops as the floor turns to lava."
+   },
+   {
+    "of": "simple",
+    "saw": "A teal chair with one big eye and a yellow ball tiptoes over little flames."
+   },
+   {
+    "of": "v1",
+    "saw": "A tall teal chair stays calm while a small wooden chair hops about when the floor turns red hot."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "bg-bloch-bandgap",
+  "name": "Ghost ring",
+  "layer": "bandgap",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "It passes every atom but the crooked one.",
+  "look": "A hoop of blue beads with two eyes, pinching and swelling as it glides along a straight row of atoms. When one atom jolts out of line it smashes into it, scatters, gathers itself and carries on.",
+  "why": "An electron slips through a perfectly regular crystal without bumping. It is the flaws and the shaking that get in its way.",
+  "dup": "Duplicate check. A ripple tank and a wall-passing drifter are near, but neither is about moving through a crystal.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A bead ring with eyes rolls along a string of beads, hits an orange one, scatters, and reassembles."
+   },
+   {
+    "of": "v1",
+    "saw": "A ring of blue beads with eyes rolls along a purple bead wire, hits an orange bead, scatters and re-forms."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "coil-bandgap",
+  "name": "Phonon spring",
+  "layer": "bandgap",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Bigger, so the coils and eyes look great, and the half-bent poses feel like it is peering around. It goes nowhere."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "It really travels, and the alternation of squat stack and tall arch is delightful."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A rainbow coil-spring toy with two eyes on its top coil walks end over end. A squeeze travels along its coils with every step.",
+  "why": "Heat and sound cross a crystal as little packets of vibration that can be counted like particles (phonons). The spring is the toy everyone has watched pass a wobble along.",
+  "dup": "Duplicate check. No spring critter and no phonon prop.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A rainbow spring with eyes walks end over end along a mat."
+   },
+   {
+    "of": "v1",
+    "saw": "A larger rainbow spring with eyes arches from side to side on a patch of pebbles."
+   },
+   {
+    "of": "v2",
+    "saw": "A rainbow spring toy with eyes walks end over end across a mat."
+   },
+   {
+    "of": "v1",
+    "saw": "A rainbow spring toy with eyes flips over from side to side in roughly one spot."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "slate-puff-landauer",
+  "name": "Slate wiper",
+  "layer": "landauer",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Simple, but the squiggle and flame puff are vaguer."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Eraser and number make wiping memory and its cost clear."
+   }
+  ],
+  "owner": null,
+  "does": "It rubs a 1 off its slate with a pink eraser, crumbs fall, and wavy heat lines rise off its head. Then a new 1 fades in.",
+  "look": "A small dim blue round creature floats hugging a slate with one glowing mark. It wipes the slate clean with its sleeve, a warm orange puff pops out of its head, and a new mark fades in.",
+  "why": "Erasing a bit of information always gives off a little heat.",
+  "dup": "Duplicate check. One creature and one wipe, with no stand or numbers.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a round blue creature holding a small chalkboard with a number 1 and a pink eraser. It wipes the 1 off its board, then strains or thinks hard with squiggles over its head until the 1 comes back. (after a moment)",
+    "a round blue bird-like blob holding a slate with a number 1, with a pink eraser. It wipes the 1 off the slate, feels hot or dizzy with squiggles over its head, and the 1 comes back. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "retrace-crab-landauer",
+  "name": "Retracing crab",
+  "layer": "landauer",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Very clean, but it can look like an ordinary there and back walk."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The rewind sign makes clear that the walk is being undone."
+   }
+  ],
+  "owner": null,
+  "does": "When it turns for home a rewind sign pops up over it and stays while it walks backwards, taking its glowing dots with it.",
+  "look": "A small dark crab with cyan claws scuttles out, leaving glowing footprints. Then it walks exactly backwards into each one, and they vanish as it goes.",
+  "why": "A calculation that can be run backwards does not have to erase anything, so in principle it need not give off that heat.",
+  "dup": "Duplicate check. The snail winds its body back in; the crab un-walks its steps.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A purple crab with cyan pincers. It walks sideways leaving a trail of footprints, then a rewind sign appears and it walks back, the prints disappearing as it goes. (at once)",
+    "a purple crab with cyan claws. It walks sideways leaving a trail of footprints, then rewinds, walking back and sucking the footprints up. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "la-tweezer-landauer",
+  "name": "Light hands",
+  "layer": "landauer",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Hands moving a bit between 0 and 1 is clear, but the thin arms are busy."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Pleasant but without labels it is just a marble in a dip."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The numbers and lit 0 make the two states clear with little clutter."
+   }
+  ],
+  "owner": null,
+  "does": "A 0 and a 1 sit under the two hollows. When the glass ball settles in the left one the 0 turns gold and heat lines rise off the ball.",
+  "look": "Two hands made of light hold a glass bead with one eye over a saddle with two hollows, marked 0 and 1. They press the ridge flat, tip the bead into the 0 side, and rings of warmth rise from it.",
+  "why": "In 2012 a laboratory held a tiny bead with laser light, erased the one bit it stood for and measured the heat that had to come out.",
+  "dup": "Duplicate check. A bellows in the scenery also shows erasing; this one shows the experiment that measured it.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a glassy eyeball marble sitting in a two-dip trough labelled 0 and 1. The ball sits in the 0 dip, hops to the 1 dip and back, then heats up orange with wavy lines and the 0 lights up. (at once)",
+    "an eyeball marble rolling in a double-dip cradle labelled 0 and 1. The ball rolls between the 0 and 1 dips, then settles in 0, heats up, turns orange and the 0 lights up. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "la-hide-landauer",
+  "name": "Tiled bubble",
+  "layer": "landauer",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The many digits make the single changing one hard to spot."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Pretty, but the white tile does not say what changed."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "A one being caught and stored as a single tile is very clear."
+   }
+  ],
+  "owner": null,
+  "does": "It opens its mouth and swallows a golden 1, swells, and the 1 turns up on a new gold tile on its skin.",
+  "look": "A dark floating ball covered in little tiles marked 0 and 1, with one eye. It swallows a glowing bit, swells and sprouts one bright new tile; later it gives off a spark, sheds a tile and shrinks.",
+  "why": "The most information a region can hold grows with the area of its surface, not its volume, and black holes reach that limit. Black holes are also expected to shrink slowly by giving off radiation.",
+  "dup": "Duplicate check. A ring in the scenery marks the limit of the place, not this rule.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a dark sphere covered in blue tiles with one eye. A yellow 1 flies in, the eye eats it, then the ball swells and one tile turns into a yellow 1, and later goes back. (after a moment)",
+    "A dark disco-ball planet of tiles with one eye. A 1 flies in, it looks at it and gobbles it, the 1 then shows up as a lit yellow tile and it grows bigger, then it goes back to normal. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "la-ratchet-landauer",
+  "name": "Stuck winch",
+  "layer": "landauer",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "It reads as cooling down, but with no faces or result it feels busy."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The colour change and weight tell the story without extra arrows."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Cold lifts and heat drops is spelled out clearly by the arrows, though the scene is full."
+   }
+  ],
+  "owner": null,
+  "does": "The wheel winds the weight up while its catch is cold; the catch heats to the colour of the specks, the wheel slips and the weight sinks to the floor and stays; cooled again, it climbs.",
+  "look": "A toothed wheel with paddles winds a gold weight up on a rope, held by a catch with one big eye. Hot specks batter the paddles the whole time: while the catch is frosty blue the weight climbs click by click, and when it turns as red as the specks it rattles loose and the weight sinks back down.",
+  "why": "Random jiggling cannot be turned into work when everything is at the same temperature. It can once one part is colder than another.",
+  "dup": "Duplicate check. Other places have ordinary ratchets; none is about heat.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a frost-and-fire bird head on a gear wheel contraption pulling a weight. While the head is cold and blue the yellow weight goes up, when it turns hot and red the weight drops, then it cools again. (after a moment)",
+    "a purple gear wheel with a key-shaped one-eyed head, winding a weight on a pulley. When the head is cold and blue it hauls the yellow weight up; when it turns hot and red the weight drops back down, and then it cools again. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "snail-landauer",
+  "name": "Uncompute snail",
+  "layer": "landauer",
+  "off_the_page": false,
+  "rarity": "mythic",
+  "version": "v3",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Simple and pretty, though the little light does not say much."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Gentle and tidy; the trail reads well but the glowing dot's meaning is vague."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The stretch is a clear, funny action you get immediately. The straight stripes look more like rails than a body."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The tick and loop arrow pile two signs on a small action and it is unclear what is being repeated."
+   }
+  ],
+  "owner": null,
+  "does": "Its body is one long zip that unwinds from the spire as it goes; it leaves one bright bead at the far end, then winds all of itself back in.",
+  "look": "A butter-yellow snail with a coral stripe and two big eyes on stalks. Where it lives changes what it is made of: a shell that turns over between a mouth and a foot, a music-box drum with a bent pin, or a spire that pays out its body as a zip.",
+  "why": "Each shell carries one idea: code that is filled or run but never both at once, a fix that has to be stuck on again at every start, and work tidied away by running it backwards. A snail takes its house with it, so what the house is made of can carry the idea.",
+  "dup": "Duplicate check. No snail animal in the game (an unused 'Flux Snail' name proposal in rtl). No patch or writable-or-runnable prop found; the Ballistic Pendulum and Phase Bellows props (la-pendulum, la-bellows) touch reversibility.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a snail with a drill-like striped shell. The snail glides along leaving a sparkly trail, a green tick pops up over a white dot, and a circular arrow spins above its shell. (had to work it out)",
+    "a snail with a purple and pink drill-like shell. The snail crawls leaving sparkly bits, a green tick appears over a white dot in front of it, and a circular arrow spins over its shell. (after a moment)"
+   ]
+  },
+  "missed": "Both readers thought the stretching snail lays an egg."
+ },
+ {
+  "sketch": "jellyfish-landauer",
+  "name": "Noise jelly",
+  "layer": "landauer",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Pretty and soft, but nothing really happens beyond floating."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The jolt from sleepy to startled is very readable, and the fire gives it something to react to."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The resistor body and the trace are there to explain an idea and lose all the charm of a creature."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A jellyfish whose bell is a striped electrical resistor with a stiff wire leg out of each end and ragged violet threads below. A thread draws a line under it that is flat in the cool and jagged by the campfire.",
+  "why": "Anything warmer than the coldest possible temperature jitters, so even an idle wire carries a faint random signal (thermal noise). A creature that cannot keep still shows that without a word.",
+  "dup": "Duplicate check. No jellyfish; the thermometer prop is about temperature setting the cost of erasing, a neighbouring idea.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A jellyfish drifts up to a campfire, then shivers with wide eyes and wavy tentacles."
+   },
+   {
+    "of": "v1",
+    "saw": "A jellyfish bobs and drifts in front of a glowing orange portal."
+   },
+   {
+    "of": "v3",
+    "saw": "A resistor with legs and tentacles stands by a fire, drawing a green signal line that gets jagged."
+   },
+   {
+    "of": "v2",
+    "saw": "A blue jellyfish drifts by a campfire, then suddenly trembles with huge eyes and settles down."
+   }
+  ],
+  "missed": ""
+ }
+]

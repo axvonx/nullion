@@ -1,0 +1,18 @@
+[
+ {
+  "layer": "ept",
+  "name": "Missing-tile hopper",
+  "does": "A small round creature hops along a row of square tiles, stops short at a hole with an exclamation mark over it, a tile drops in from above, and it hops onto that very square and on.",
+  "means": "EPT violation: a virtual machine touches memory the host has not mapped yet, the processor hands over to the hypervisor, it fills in the page, and the same instruction is tried again.",
+  "why_here": "It is the event everybody who works on hypervisors meets first in this layer, and none of the critters here shows it.",
+  "simple_because": "One creature, one row of tiles, one gap. Everybody knows what a missing step is."
+ },
+ {
+  "layer": "ring-3",
+  "name": "Half-hour computer",
+  "does": "A little desktop computer on two legs plucks a small chip out of its own side and tosses it away, looking pleased. An hourglass runs out over its head and the screen goes black; the chip hops back in and it lights up again.",
+  "means": "The management engine watchdog: remove the hidden processor's firmware on many Intel machines and the computer switches itself off after about 30 minutes.",
+  "why_here": "It is the best-known fact about trying to get rid of this layer, and it takes the place of the half-hour house.",
+  "simple_because": "The thing that switches off is a computer, and the cause happens in front of you: part out, sand runs, screen dark."
+ }
+]

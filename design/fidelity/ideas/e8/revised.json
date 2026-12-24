@@ -1,0 +1,23 @@
+[
+ {
+  "sketch": "walrus-runtime",
+  "rev": "walrus-runtime--rev",
+  "differs": "It carries a wide yellow block on its head. The gaps between the blue pages are too narrow for it, so the walrus shoves the pages up against the wall, and the block fits in the space that opens up.",
+  "done": "Moved to Memory management, as you said, and given a payoff: the space it clears is what the wide block needed. Nothing flies into the air any more; a slap on the floor makes the pages slide apart again.",
+  "means": "Memory compaction (the job of kcompactd): the pages in use are pushed together, so the scattered gaps become one free space big enough for something large."
+ },
+ {
+  "sketch": "mm-wire-kernel-mm",
+  "rev": "mm-wire-kernel-mm--rev",
+  "differs": "A dashed outline of a box sits inside the cage. It reaches in with a small hand, and at the touch the outline becomes a solid box. When it dozes off, the box is taken away and only the outline is left.",
+  "done": "The daydream is gone. The box is now promised from the start, as an outline in its place, and the cage makes it real by touching it.",
+  "means": "Demand paging: a program is promised memory straight away, but gets real memory only when it first touches it. Memory that sits unused can be taken back."
+ },
+ {
+  "sketch": "cow-kernel-mm",
+  "rev": "cow-kernel-mm--rev",
+  "differs": "One of the two heads bites an orange flower, one black patch turns orange, and at that moment the shared body comes apart into two cows. Only one of them has the orange patch.",
+  "done": "The change now causes the split: bite, one orange patch, then two cows. Before, the colour came while the body was already tearing.",
+  "means": "Copy-on-write, COW for short: two programs share one copy of memory until one of them changes something, and only then is a copy made. Really only the changed page is copied, not the whole animal."
+ }
+]

@@ -1,0 +1,322 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "panic-hen-kernel--rev",
+  "sketch": "panic-hen-kernel",
+  "layer": "kernel",
+  "moved_from": "",
+  "name": "Panic hen",
+  "start_from": "sign",
+  "picture": "ideas/d4/panic-hen-kernel--sign.webp",
+  "code": "ideas/d4/sketches.js",
+  "older": false,
+  "means": "Kernel panic: Linux hits a fault it cannot recover from and stops everything. On many PCs the keyboard lights blink, which is what the hen's two lamps do.",
+  "does_now": "When the hen freezes, a yellow warning triangle pops up and pulses with her two lamps. It goes as she shakes herself and carries on.",
+  "look": "A plump iron-red hen with two green lamps for a comb. It pecks about, freezes mid-step with both lamps flashing together, then shakes itself and starts over.",
+  "reviewer": "Everyone who has met Linux knows the word, and a hen that freezes with flashing lights gives it a face. One thing is untrue: she shakes it off and carries on, and a panicked kernel never does.",
+  "work": "Do not let her recover. She freezes in mid-step and stays stiff with the lamps blinking, then a restart arrow spins over her and she starts again from the first peck.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a red hen with two green antenna bobbles. It walks and pecks, then suddenly its bobbles light up bright and a warning sign appears, then it calms down. (at once)",
+    "a fat red hen with green antenna bobbles. It pecks the ground, then its antennae light up and a warning sign appears, then it carries on walking. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "stone-sleeper-kernel--rev",
+  "sketch": "stone-sleeper-kernel",
+  "layer": "kernel",
+  "moved_from": "",
+  "name": "The one that will not wake",
+  "start_from": "sign",
+  "picture": "ideas/d4/stone-sleeper-kernel--sign.webp",
+  "code": "ideas/d4/sketches.js",
+  "older": false,
+  "means": "Uninterruptible sleep (state D in ps and top): a program waiting on a disk that not even kill -9 can end until the disk answers. The red crosses are the kill orders, and the bell is the disk.",
+  "does_now": "Red close buttons bounce off the sleeping lantern and pile up at its foot while it snores. Only its own bell wakes it.",
+  "look": "A squat grey stone lantern, sound asleep under a heavy roof, while stop signs bounce off it and pile at its foot. An arm slowly brings it a brown parcel tied with string.",
+  "reviewer": "Anyone who has tried to kill a stuck program will recognise the crosses piling up in front of a sleeping face. The ending is wrong, though: once the disk answers, the waiting kill takes effect, so it should not doze off again.",
+  "work": "When the bell rings, the lantern opens its eyes, looks down at the crosses, and its light goes out with a small puff that takes the crosses with it. A fresh one then lights up. No toppling: that looked like breakage.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a stone lantern or shrine that is asleep, with a bell. It sleeps while red X marks bounce off it, then the bell rings, it wakes with a start, and goes back to sleep. (after a moment)",
+    "a stone lantern sleeping with a bell on its side. Red X dots fly at it and pile up while it sleeps on; then the bell rings, it wakes with a shock, and dozes off again as the dots vanish. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "raccoon-kernel--rev",
+  "sketch": "raccoon-kernel",
+  "layer": "kernel",
+  "moved_from": "",
+  "name": "Washing raccoon",
+  "start_from": "sign",
+  "picture": "ideas/d4/raccoon-kernel--sign.webp",
+  "code": "ideas/d4/sketches.js",
+  "older": false,
+  "means": "Zeroing pages: before the kernel gives a program a piece of memory, it wipes it, so nothing left by the last owner can be read. The raccoon washes each scribbled page blank and stacks it.",
+  "does_now": "As before, and each washed sheet glints when it comes out blank and again on the clean pile.",
+  "look": "A grey raccoon with a black mask whose ringed tail ends in a long felt board eraser. It draws a scribbled page onto its little desk, swings the tail down to wipe it in a cloud of chalk dust, and lays the blank page on the clean pile.",
+  "reviewer": "The clearest action in this layer, and a raccoon washing things needs no explaining. It could also live in Memory management, but in the daily game this layer stands for the whole kernel.",
+  "work": "Make the dirty item plainly a page covered in writing, since people took it for a waffle or a biscuit; the writing should come off in the water.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a raccoon washing things in a tub. It takes a dirty waffle-like item, scrubs it in the water until it is white and sparkling, and stacks it on the clean pile. (at once)",
+    "a raccoon washing something in a tub. It takes a biscuit or dirty thing, scrubs it in the water until it is a clean white slab, and puts it on a stack. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "dormouse-kernel--rev",
+  "sketch": "dormouse-kernel",
+  "layer": "kernel",
+  "moved_from": "",
+  "name": "Hibernating dormouse",
+  "start_from": "sign",
+  "picture": "ideas/d4/dormouse-kernel--sign.webp",
+  "code": "ideas/d4/sketches.js",
+  "older": false,
+  "means": "Hibernation (suspend to disk): the computer saves everything in memory to disk and switches off completely, then wakes up exactly where it was. The dormouse sleeps out the winter under the snow and wakes in the same nest.",
+  "does_now": "As before, but the Z's keep rising from the snow while the dormouse is buried.",
+  "look": "A plump ginger dormouse with round ears, black bead eyes and long whiskers, whose tail is a thick golden power cord ending in a big cream plug with two prongs. Each layer uses the plug and the body differently: its belly can even open as a trunk.",
+  "reviewer": "The computing word and the animal's habit are the same thing, so it is understood at once. What is missing is the difference from ordinary sleep: the power is really off.",
+  "work": "Show the power cord tail with its plug lying pulled out beside the nest, and stop the Z's once the snow has covered it. When the snow melts, every acorn is where it was.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a curled-up sleeping red squirrel or fox with a scarf in a nest with acorns. It sleeps, snow falls and buries it completely, the snow melts away, it peeks its eyes open and goes back to sleep. (at once)",
+    "a squirrel or fox sleeping in a nest with acorns. It sleeps as snow falls and buries it completely, the snow melts away, it opens its eyes briefly and goes back to sleep. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "heron-kernel--rev",
+  "sketch": "heron-kernel",
+  "layer": "kernel",
+  "moved_from": "",
+  "name": "Reaper heron",
+  "start_from": "sign",
+  "picture": "ideas/d4/heron-kernel--sign.webp",
+  "code": "ideas/d4/sketches.js",
+  "older": false,
+  "means": "The OOM killer (out-of-memory killer): when memory runs out, Linux picks one program, usually the biggest, and kills it so the rest can go on. The heron picks out the biggest parcel and swallows it.",
+  "does_now": "",
+  "look": "A blue-grey heron on one leg whose neck is a long steel spring, with a big scale dial set in its chest and a hook on its beak. It hangs each parcel from the hook, the needle swings, and the one that pulls furthest goes down the coil of its neck.",
+  "reviewer": "A famous piece of Linux, and a heron taking the biggest one is the right gesture. It could also live in Memory management, but in the daily game this layer stands for the whole kernel.",
+  "work": "Swap the parcels for small blocks with eyes, packed into a tray; one swells until the tray is jammed, the heron eats that one, and the others spread out with relief. The red arrow can then go.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a heron standing by some parcels. It gets a red arrow over the biggest box, reaches down, picks it up, swallows it, and you see the lump go down its neck; then a new box appears. (at once)",
+    "a heron with some small parcels. An arrow points at the big box, the heron picks it up and swallows it, you see the lump go down its neck, and the box reappears. (at once)"
+   ]
+  },
+  "missed": "Both readers saw a bird weighing parcels, not one that picks the heaviest when room runs out."
+ },
+ {
+  "kind": "redraw",
+  "draw": "cat-kernel--rev",
+  "sketch": "cat-kernel",
+  "layer": "kernel",
+  "moved_from": "",
+  "name": "Tainted cat",
+  "start_from": "v2",
+  "picture": "ideas/versions/cat-kernel/v2.webp",
+  "code": "ideas/a4/sketches.js",
+  "older": false,
+  "means": "A tainted kernel: once Linux has loaded something it cannot vouch for, such as a closed-source driver, it marks itself as tainted, and the mark stays even if the driver is taken out again. The ink climbs into the glass cat and no amount of licking removes it.",
+  "does_now": "A hollow glass cat dips a paw in violet ink, and the ink climbs into its body to a level line. It licks and licks, the line only sloshes and never drops, and it leaves prints as it walks: once the kernel loads code it cannot vouch for, it stays marked until restart.",
+  "look": "A cat with bright green eyes, plum ears and a ringed tail, usually cream. The face and tail stay the same everywhere, while what the body is made of and how it holds together change with the place: hollow glass in one, two halves on a spring in another.",
+  "reviewer": "Tainted is Linux's own word, and the cat shows the part that matters: it does not wash off. Strangers just see a cat in paint, which is still fun to watch.",
+  "work": "Let the ink leak from a small sealed black box, so the stain comes from something nobody can look inside. End with a quick off-and-on blink that brings the clear cat back, as only a restart does.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A pale cat dips a paw in purple paint, turns purple from below as it licks, then walks off dripping."
+   },
+   {
+    "of": "v1",
+    "saw": "A cream cat steps in something purple and walks about leaving paw prints, crouching and turning."
+   },
+   {
+    "of": "v2",
+    "saw": "A pale cat dips a paw in purple paint, the colour climbs up its body, and it walks off half purple."
+   },
+   {
+    "of": "v1",
+    "saw": "A cream cat steps in something purple, licks its paw and walks off leaving prints."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "b6-ept-drawers-ept--rev",
+  "sketch": "b6-ept-drawers-ept",
+  "layer": "ept",
+  "moved_from": "",
+  "name": "The tidy chest",
+  "start_from": "simple",
+  "picture": "ideas/c5/b6-ept-drawers-ept--simple.webp",
+  "code": "ideas/c5/sketches.js",
+  "older": false,
+  "means": "Guest-physical to host-physical address translation: a virtual machine believes its memory is one neat block starting at zero, while each piece really sits wherever the host had room. The chest should show a tidy front with a muddle behind it.",
+  "does_now": "The chest of drawers drops a ball into its top drawer, walks off, and pops it back out of the bottom one.",
+  "look": "A chest of drawers with dots counting down its front catches a ball in its top drawer. Round the back, that drawer travels off on a long arm and hides the ball under a table, while the front stays perfectly in order.",
+  "reviewer": "This is the first thing extended page tables are for, so the layer wants it. Today it only shows a chest swallowing a ball, and the bead trail in the version with a sign looks like a glitch.",
+  "work": "Give the front three drawers numbered 1, 2, 3 and drop the ball into 1. Then the chest turns round: the back has the same drawers numbered 3, 1, 2, and the ball comes out of 1 in its other place. No arm, no table.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a dresser with two eyes on top and three drawers. It juggles or tosses a yellow ball, swallows it, the ball travels a zigzag path down through its drawers, comes out and goes back up to the top. (after a moment)",
+    "a walking chest of drawers with googly eyes. It bounces a yellow ball on its head, the ball goes in at the top and traces a zigzag trail down the drawer fronts, pops out near the bottom and ends up back on top being juggled again. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "b6-ept-screen-ept--rev",
+  "sketch": "b6-ept-screen-ept",
+  "layer": "ept",
+  "moved_from": "",
+  "name": "Two-faced screen",
+  "start_from": "sign",
+  "picture": "ideas/d10/b6-ept-screen-ept--sign.webp",
+  "code": "ideas/d10/sketches.js",
+  "older": false,
+  "means": "Split-view memory hooks: a hypervisor can use the extended page tables to show one copy of a page to whoever reads it and run a different copy. The screen shows a flower when looked at, and a saw blade when it goes to work.",
+  "does_now": "The folding screen strolls about showing its flower, checks left and right, and spins round to show a saw blade.",
+  "look": "A folding screen shows a flower to a magnifying glass that comes to check. As soon as the glass leaves it spins round, saws a block with the blade on its back, and flips again before the glass returns.",
+  "reviewer": "A real trick that belongs to this layer, and a nice picture hiding something nasty is understood at once. The sparks make the working side clearer.",
+  "work": "Say which side is which: a small open eye over the flower, a small play triangle over the saw. Nothing else added.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A walking easel painting of a flower with an eyeball on top. It strolls about showing a flower, then the picture flips to a buzzsaw that spits sparks, then back to the flower. (at once)",
+    "a walking easel picture of a pink flower with an eye on top. It walks along showing the flower, suddenly flips to a spinning saw blade that throws sparks, then flips back to the flower. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "new idea",
+  "draw": "centipede-ept--rev",
+  "sketch": "centipede-ept",
+  "layer": "ept",
+  "moved_from": "",
+  "name": "Nested centipede",
+  "start_from": "sign",
+  "picture": "ideas/d10/centipede-ept--sign.webp",
+  "code": "ideas/d10/sketches.js",
+  "older": false,
+  "means": "Two-dimensional page walk: inside a virtual machine every step through the guest's page tables needs its own walk through the host's tables, up to 24 memory reads instead of 4. The centipede should show a walk inside a walk.",
+  "does_now": "A spark hops along its back from tail to head, lighting one part at a time, and a tick appears when it arrives.",
+  "look": "An orange and cream striped thing that is a row of parts. As a train of little contact carts it unhooks its dead half; as a chain of card drawers it opens them one after another, each pointing to the next; as a many-legged millipede it rears up at a flag and waits for a glowing ball before it can step past.",
+  "reviewer": "The character is lovely, but legs that turn green with a tick read as a progress bar, and nothing in it is nested. The slow walk within a walk is what this layer is known for, so it is worth a truer action.",
+  "work": "Put a tiny centipede on the big one's back. For every single step the big one takes, the small one must first run the whole length of its back; then the big one takes the next step. Four steps are enough; drop the tick and the green legs.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an orange caterpillar or centipede. It curls round and its brown legs turn green one section at a time, gets a tick, and then the legs fade back to brown. (at once)",
+    "an orange centipede. It curls round and as a sparkle passes along its body each leg turns from brown to green, then a check, and they fade back. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "big-slippers-ept--rev",
+  "sketch": "big-slippers-ept",
+  "layer": "ept",
+  "moved_from": "",
+  "name": "Big-slipper walker",
+  "start_from": "v1",
+  "picture": "ideas/c5/big-slippers-ept.webp",
+  "code": "ideas/c5/sketches.js",
+  "older": false,
+  "means": "Huge pages: mapping memory in 2 MB pieces instead of 4 KB ones means one entry covers far more ground and the lookup is a step shorter. The little bot covers the floor in a few enormous footsteps.",
+  "does_now": "It flaps across the floor in three great slaps, waves its arms to catch its balance, turns and flaps back.",
+  "look": "A tiny dark bot with a mint visor in enormous fluffy pink slippers.",
+  "reviewer": "A silly, simple figure whose one trait is the point. Large pages matter more here than anywhere else, because each lookup costs so much, but without a floor the slippers are only slippers.",
+  "work": "Lay a strip of small square tiles under it and let each slipper cover a whole block of them, which lights up as one square on the slap.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A small boxy robot in oversized fluffy pink slippers shuffles back and forth and waves."
+   },
+   {
+    "of": "v1",
+    "saw": "A small dark robot in oversized pink slippers shuffles back and forth and waves."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "b6-ept-chalk-ept--rev",
+  "sketch": "b6-ept-chalk-ept",
+  "layer": "ept",
+  "moved_from": "",
+  "name": "The toe marker",
+  "start_from": "simple",
+  "picture": "ideas/c5/b6-ept-chalk-ept--simple.webp",
+  "code": "ideas/c5/sketches.js",
+  "older": false,
+  "means": "Dirty bits: the processor marks every page that has been written to, so a virtual machine can be moved to another host by copying again only what changed. The can leaves a pink mark wherever it has stepped.",
+  "does_now": "The tin can trots across, leaving pink footprints, looks back at them and watches them fade.",
+  "look": "A tin can on three legs trots after a bouncing ball and stamps a pink dot on each tile it lands on. A little cart then takes a copy of the dotted tiles only and wipes the dots.",
+  "reviewer": "Paint on its feet and a trail behind it say 'touched here' with no explanation. The hardware really keeps these marks in this layer's tables.",
+  "work": "Put the prints on square floor tiles, one tinted tile per step, so they read as marked pages and not only as footprints.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A paint can on a conveyor stamps pink dots on tiles as a cart and a purple ball shuttle around."
+   },
+   {
+    "of": "simple",
+    "saw": "A paint can on three legs walks back and forth leaving pink footprints."
+   },
+   {
+    "of": "simple",
+    "saw": "A can with eyes and three pink feet walks, leaving pink footprints that clear."
+   },
+   {
+    "of": "v1",
+    "saw": "A can creature lays pink blobs into blue trays by a cart and posts."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "ept",
+  "name": "Missing-tile hopper",
+  "does": "A small round creature hops along a row of square tiles, stops short at a hole with an exclamation mark over it, a tile drops in from above, and it hops onto that very square and on.",
+  "means": "EPT violation: a virtual machine touches memory the host has not mapped yet, the processor hands over to the hypervisor, it fills in the page, and the same instruction is tried again.",
+  "why_here": "It is the event everybody who works on hypervisors meets first in this layer, and none of the critters here shows it.",
+  "simple_because": "One creature, one row of tiles, one gap. Everybody knows what a missing step is."
+ }
+]

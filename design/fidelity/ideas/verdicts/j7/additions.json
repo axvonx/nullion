@@ -1,0 +1,18 @@
+[
+ {
+  "layer": "uarch",
+  "name": "The ghost and the open drawer",
+  "does": "A little ghost darts up to a row of three shut drawers and pulls one open. It vanishes in a puff, and the drawer stays open.",
+  "means": "Spectre: a processor that guessed wrong throws the work away, but what it fetched can stay in the fast memory, and an attacker can work out secrets from that. The ghost is the cancelled work, and the open drawer is what it left behind.",
+  "why_here": "Spectre is the most famous thing ever to happen at this layer, and no critter tells it now. The folding ruler shows the guess and the undoing; this shows what the undoing misses.",
+  "simple_because": "One small body, one row of drawers, and one thing that has changed when it is gone."
+ },
+ {
+  "layer": "uarch",
+  "name": "Three out of order",
+  "does": "Three chicks numbered 1, 2 and 3 set off to peck open a seed each. 3 finishes first and 1 last, but the early ones wait at the gate, and they leave as 1, 2, 3.",
+  "means": "Out-of-order execution: a processor runs whichever instructions are ready first, but makes their results final in the program's order. The chicks finish in any order and leave in the right one.",
+  "why_here": "It is a basic trick of modern processors and nothing alive here shows it since the octopus went. The ticket rail prop is only the waiting list.",
+  "simple_because": "Everybody can count to three, and the numbers are the only sign it needs."
+ }
+]

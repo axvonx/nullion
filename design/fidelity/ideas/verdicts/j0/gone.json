@@ -1,0 +1,20 @@
+[
+ {
+  "name": "The dashed line",
+  "layer": "internet",
+  "does": "An icicle cuts the line, the loose end gropes around, arches over the ice, and the dot carries on.",
+  "why": "A network has many paths, so when one breaks the data goes another way. The dot never has to know."
+ },
+ {
+  "name": "Worker bee",
+  "layer": "browser",
+  "does": "Fills two cells, then drops a letter in the page's tray without ever touching the page itself.",
+  "why": "A web page can hand slow work to a helper that runs on the side, so the page you are using does not freeze. The helper cannot touch the page itself and reports back by sending messages."
+ },
+ {
+  "name": "Undo lobster",
+  "layer": "application",
+  "does": "Walks forward leaving marks, then tail-flicks backwards three times and each flick wipes the newest mark.",
+  "why": "Undo steps back through your changes starting with the newest. Lobsters really do escape backwards with a flick of the tail."
+ }
+]

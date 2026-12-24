@@ -1,0 +1,38 @@
+[
+ {
+  "sketch": "echo-hare-internet",
+  "rev": "echo-hare-internet--rev",
+  "differs": "It thumps a foot and three blue arcs run to a small computer. The screen lights up, three gold arcs run back, and one ear flicks up as they arrive.",
+  "done": "The return is now plain: the message leaves in blue, a small computer lights up when it gets there, and the answer comes back in gold.",
+  "means": "Ping: a small message is sent to another machine, which answers it, and the time until the answer returns tells you roughly how far away it is. The blue arcs are the message, the gold ones the answer."
+ },
+ {
+  "sketch": "slime-mould-internet",
+  "rev": "slime-mould-internet--rev",
+  "differs": "It feels its way to one oat flake by two routes, straight and round a wide bend. The straight feeler thickens and pulls the flake in, while the long one dries up.",
+  "done": "It now chooses between two ways to the same food and keeps the short one, where before it only found a snack.",
+  "means": "Shortest-path routing: routers compare the ways to a destination and send traffic along the cheapest. A real slime mould does something alike: it feels its way to food, thickens the short path and lets the long one wither."
+ },
+ {
+  "sketch": "fetch-dog-browser",
+  "rev": "fetch-dog-browser--rev",
+  "name": "Fetch retriever",
+  "differs": "It trots to a small server, a page comes up out of the top, and it carries the page all the way home, lays it down facing you and wags.",
+  "done": "It is called plain fetching now, the page comes out of a server and not off a stand, and the dog brings it all the way back to where it started.",
+  "means": "Fetching a page: the browser asks a server for a page and brings it back (a GET request, or fetch() in a script). The dog is the request, the cabinet is the server."
+ },
+ {
+  "sketch": "angler-browser",
+  "rev": "angler-browser--rev",
+  "differs": "It dangles a big closed padlock. The mouse pointer comes up and clicks it, and the fish gulps the pointer and chews.",
+  "done": "The lure is now a large, plain, closed padlock, so it no longer looks like a lamp or a bell; the pointer is swallowed for good and not dropped again.",
+  "means": "Phishing: a fake page copies the signs you trust, such as a padlock, so that you click and hand over your password. The padlock is the bait and the pointer is you."
+ },
+ {
+  "sketch": "hoop-snake-browser",
+  "rev": "hoop-snake-browser--rev",
+  "differs": "It rolls along as a hoop, and 302 pops up above it on every turn. After three turns it lets go and lies there seeing stars.",
+  "done": "The number 302, the reply that means go elsewhere, now pops up on each turn; the snake also really rolls round, three full turns, before it gives up.",
+  "means": "Redirect loop: a page sends you to another address (reply 302), which sends you back again, until the browser stops with the message too many redirects. Each turn is one redirect, and the dizzy end is the browser giving up."
+ }
+]

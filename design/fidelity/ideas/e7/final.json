@@ -1,0 +1,44 @@
+[
+ {
+  "id": "cloakroom-crow",
+  "name": "Cloakroom crow",
+  "tagline": "The lowest free number, please.",
+  "look": "A dark blue crow beside a coat rail with pegs numbered 0 to 4. Three coats always hang on 0, 1 and 2, and number tags hang on the free pegs.",
+  "why": "Open a file and you get a small number, not the file itself. The first one a program opens is nearly always 3, because 0, 1 and 2 are taken before it starts.",
+  "source": "checked: https://man7.org/linux/man-pages/man2/open.2.html (the lowest-numbered descriptor not open)",
+  "dup": "No other critter here hands out numbers; Lost property box puts a number on a file that lost its name.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-vfs",
+    "form": "Cloakroom crow",
+    "differs": "It takes a page, hangs it on peg 3 and hands back the tag with a 3. When the tag comes back it returns the page, and the next page gets 3 again.",
+    "rarity": "common",
+    "sketch": "cloakroom-crow-kernel-vfs"
+   }
+  ],
+  "means": "File descriptors: when a program opens a file, it gets back a small number to use from then on, always the lowest one free. 0, 1 and 2 are normally taken by input, output and errors; those are the three coats."
+ },
+ {
+  "id": "two-name-page",
+  "name": "The page with two names",
+  "tagline": "One name is enough.",
+  "look": "A sheet of paper with a face, hung on strings from two yellow name tags, a.txt and b.txt.",
+  "why": "Deleting a file really deletes one of its names. The file itself goes only when no name is left.",
+  "source": "checked: https://man7.org/linux/man-pages/man2/unlink.2.html (deleted when the last link goes and nothing has it open)",
+  "dup": "The same idea as Tethered pufferfish, with a file that looks like a file and does not shrink.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-vfs",
+    "form": "The page with two names",
+    "differs": "Scissors snip a.txt: the page swings across, unharmed, and hangs from b.txt. They snip b.txt, and it drops and is gone.",
+    "rarity": "common",
+    "sketch": "two-name-page-kernel-vfs"
+   }
+  ],
+  "means": "Hard links: one file can have several names. Deleting a name leaves the file untouched; it goes only when the last name does (and no program still has it open). The tags are the names and the page is the file."
+ }
+]

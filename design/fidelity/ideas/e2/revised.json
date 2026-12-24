@@ -1,0 +1,37 @@
+[
+ {
+  "sketch": "rut-roller-jit",
+  "rev": "rut-roller-jit--rev",
+  "differs": "It plods one lap, then runs faster as the groove heats up and sparks fly. The glowing groove turns into a smooth steel rail, it tucks in its feet and rolls round as a blur, then skids to a stop, dizzy.",
+  "done": "You said it did not feel active in running, so it now goes from a plod to a leaning run to a rolling blur, and the nap is gone.",
+  "means": "Hot path: the stretch of code that runs most often is called hot, and it is the part worth compiling into fast machine code. The groove glows because the ball keeps running it, then turns into a rail that carries it much faster."
+ },
+ {
+  "sketch": "loop-unroller-jit",
+  "rev": "loop-unroller-jit--rev",
+  "differs": "A round face looks out from the middle of a wheel. The wheel hops from plate to plate, stopping at each to press it until it glows. Then it leaps, uncurls flat in the air and presses all four in one go, and rolls itself up again.",
+  "done": "It keeps the movement you liked and now has a face. It shows the slow way first, one plate and one stop at a time, so the four at once has something to be compared with.",
+  "means": "Loop unrolling: the compiler writes several rounds of a loop out one after another, so the program stops less often to ask whether it is finished. The wheel is the loop: rolled up it stops at every plate, unrolled it does four in one go."
+ },
+ {
+  "sketch": "sweep-shears-linker",
+  "rev": "sweep-shears-linker--rev",
+  "differs": "The shears look at a bright wire that lights a bulb and leave it alone, walk on to a grey wire that leads to nothing, and snip that one. The bulb stays lit.",
+  "done": "It moved to the JIT compiler, where this job is done, and there are now two wires, so you can see why one is cut and the other is not.",
+  "means": "Dead code elimination: the compiler removes work whose result is never used. The bright wire lights a bulb, so it stays; the grey one leads to nothing, so it is snipped off."
+ },
+ {
+  "sketch": "mole-linker",
+  "rev": "mole-linker--rev",
+  "differs": "A big die tumbles onto one of three lids and lies still for a moment. Then that lid opens and the mole pops up there.",
+  "done": "The die is half as large again and rests on the chosen lid before it opens; the mole is unchanged.",
+  "means": "Address space layout randomisation (ASLR): libraries are loaded at a different random address each time a program runs, so an attacker cannot guess where they are. The die picks which hole the mole comes up from."
+ },
+ {
+  "sketch": "blobfish-linker",
+  "rev": "blobfish-linker--rev",
+  "differs": "A soft, dusty pink blobfish firms up one part at a time, head, middle and tail. Each stops wobbling, rounds out behind a dark seam and gets its name: .text, .data and .bss. Then it goes dizzy, sags and is one soft fish again.",
+  "done": "The three names no longer float about: each is tied by a line to its own part of the fish, and they are twice as large. It keeps its faded pink, between the pink fish above and the grey one below, and it no longer turns round, so the names can always be read.",
+  "means": "Program sections: a finished program file is divided into .text (its instructions), .data (values set at the start) and .bss (space that starts as zeros). The fish is halfway from the soft blob higher up to the firm fish far below, and sets into those three parts."
+ }
+]

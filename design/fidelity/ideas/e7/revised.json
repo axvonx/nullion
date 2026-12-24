@@ -1,0 +1,61 @@
+[
+ {
+  "sketch": "slip-mouth-kernel-entry",
+  "rev": "slip-mouth-kernel-entry--rev",
+  "differs": "A letter goes in at the slot, the box chews on it, and a yellow slip with a number comes back the way the letter came. The first letter gets -2, the second gets -13.",
+  "done": "The slip now carries the number of the error instead of a red cross. Two letters get two different numbers, so it says which no it is, and nothing is thrown away.",
+  "means": "Error codes (errno): when a system call fails, the program does not crash; it gets a small number back that says why. Here -2 means there is no such file and -13 means permission denied."
+ },
+ {
+  "sketch": "ring-lizard-kernel-entry",
+  "rev": "ring-lizard-kernel-entry--rev",
+  "differs": "The lizard walks round and round after its own tail, half on each side of a gate. Blue balls hop on, ride through on its back and roll away; green balls ride home on the far side at the same time.",
+  "done": "It no longer rolls through the gate and back. The ring stays in the gateway and turns on the spot, lying flat so that both streams can be seen, and it has no spikes, cups or boxes.",
+  "means": "io_uring: a program and the Linux kernel share ring-shaped queues, so many requests go in and many answers come back without a separate call for each. The lizard is the ring, the gate is the way into the kernel, blue balls are requests and green ones are answers."
+ },
+ {
+  "sketch": "card-swapper-kernel-entry",
+  "rev": "card-swapper-kernel-entry--rev",
+  "name": "The inspector",
+  "differs": "It checks a card with a cup on it and gives it a green tick. While it admires its stamp, a hand from behind the desk turns the card round to a bomb, and it stamps that without looking.",
+  "done": "The bomb card now stands in plain sight for more than a second while the inspector looks the other way, and you can see whose hand turned the card. There is no shadow in it, so it is now called The inspector.",
+  "means": "A time-of-check to time-of-use bug (a double fetch, when the kernel does it): the system checks a request, then reads it again, and somebody changed it in between. The tick is the check, the stamp is the use, and the hand is another thread or an attacker."
+ },
+ {
+  "sketch": "dangling-shadow-userspace",
+  "rev": "dangling-shadow-userspace--rev",
+  "differs": "A long blue arm in a white glove points at a folder on its square. The folder walks off, and the glove goes on pointing at the empty square, pokes it and wonders.",
+  "done": "It moved to the Virtual file system. The arm is now a light blue that shows up in the dark, and it never looks away: the folder leaves while it is still being pointed at.",
+  "means": "Dangling symbolic link: a shortcut stores only the path to a file, so when the file is moved or deleted it points at nothing. The arm is the shortcut, the square is the path, and if a folder turns up there again the link works again."
+ },
+ {
+  "sketch": "gauge-crab-kernel-vfs",
+  "rev": "gauge-crab-kernel-vfs--rev",
+  "differs": "It hops from a narrow yellow track marked ext4 to a wide blue one marked NTFS, its wheels spread to fit, and it rolls on; then it hops back and they close up.",
+  "done": "The two tracks have different colours, borrowed from the gates in the scene, and each has a board with the name of a real file system. The arrows stayed.",
+  "means": "The virtual file system: one common way to open, read and write files, whichever file system (ext4, NTFS, a network share) lies underneath. The trolley fits its wheels to each track and rolls on as before."
+ },
+ {
+  "sketch": "lost-found-sack-kernel-vfs",
+  "rev": "lost-found-sack-kernel-vfs--rev",
+  "name": "Lost property box",
+  "differs": "Lightning knocks the name a.txt off a page and leaves an empty space. The box sticks the number #12 there and lowers the page in beside #11.",
+  "done": "The sack looked like a monster, so it is now a plain wooden box labelled lost+found, with eyes and one arm. You see the page lose its name, get a number and go into the box.",
+  "means": "lost+found: after a crash, the disk checker can find files that no longer have a name or a folder. It puts them in a folder called lost+found and names each by its number, such as #12. The lightning is the crash and the box is the folder.",
+  "look": "A wide open wooden box on two feet, with two eyes, one arm and a label that says lost+found. A page numbered #11 already sticks out of the top."
+ },
+ {
+  "sketch": "mount-pot-kernel-vfs",
+  "rev": "mount-pot-kernel-vfs--rev",
+  "differs": "It hops onto the sawn-off branch of a big tree with yellow folders for leaves and opens out blue folders of its own. Later it folds up and walks off.",
+  "done": "The stump is now a branch of a bigger tree, and both trees have folders for leaves, yellow on one and blue on the other, so you see one tree join another.",
+  "means": "Mounting: a disk's whole tree of files is attached at one spot in the main tree, and can be taken off again. The big tree is the main one, the pot is the disk, and the sawn-off branch is the mount point."
+ },
+ {
+  "sketch": "made-on-look-kernel-vfs",
+  "rev": "made-on-look-kernel-vfs--rev",
+  "differs": "A visitor comes up and the covers open on a blank page. The visitor's portrait and the time are drawn line by line, then fade while it is still open. The next look says 4:05 instead of 3:15.",
+  "done": "The page is plainly blank before the drawing starts and blank again after it. The clock is now written in figures, so the later time on the second look is easy to see, and the label on the cover says 0 B.",
+  "means": "/proc: files in Linux that are stored nowhere and are written at the moment you read them. The label says 0 B because most of them show a size of zero, and the drawing of the reader is like /proc/self, which shows whoever is looking."
+ }
+]

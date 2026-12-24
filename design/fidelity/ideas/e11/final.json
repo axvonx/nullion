@@ -1,0 +1,44 @@
+[
+ {
+  "id": "f2-key",
+  "name": "The F2 key",
+  "tagline": "Too late again.",
+  "look": "A big grey keyboard key marked F2, with two round eyes, lives in a square hole. It pops up, looks left and right and ducks, and a white glove slaps down on the empty hole.",
+  "why": "A starting computer gives you a second or two to press the right key, and nearly everybody has missed it.",
+  "source": "checked: https://www.dell.com/support/kbdoc/000126121 (F2 opens setup on a Dell; other makers use other keys)",
+  "dup": "No other critter is a key.",
+  "refs": [],
+  "took": "",
+  "means": "Press F2 to enter setup: a starting computer gives you a second or two to press the right key, and if you miss it you have to restart and try again.",
+  "layers": [
+   {
+    "layer": "firmware",
+    "form": "The F2 key",
+    "differs": "It pops up twice, and the glove comes down just too late both times.",
+    "rarity": "common",
+    "sketch": "f2-key-firmware"
+   }
+  ]
+ },
+ {
+  "id": "snapshot-stack",
+  "name": "The instant photo",
+  "tagline": "As if nothing had happened.",
+  "look": "Three toy blocks with a face, standing beside an instant camera. The camera flashes and a photo comes up, the stack wobbles and falls to pieces, then the photo lights up and the blocks fly back exactly as in the picture.",
+  "why": "You save a virtual machine, break it, and go back to the saved moment.",
+  "source": "checked: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/configuring_and_managing_linux_virtual_machines/saving-and-restoring-virtual-machine-state-by-using-snapshots (saving and restoring a virtual machine)",
+  "dup": "There is a snapshot prop, but no creature.",
+  "refs": [],
+  "took": "",
+  "means": "Snapshot: you save the whole state of a virtual machine, break something, and go back to the saved moment as if nothing had happened.",
+  "layers": [
+   {
+    "layer": "vmm",
+    "form": "The instant photo",
+    "differs": "It has its photo taken, wobbles, falls apart, and is put back as the photo shows.",
+    "rarity": "common",
+    "sketch": "snapshot-stack-vmm"
+   }
+  ]
+ }
+]

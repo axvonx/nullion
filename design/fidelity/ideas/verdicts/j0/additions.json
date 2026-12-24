@@ -1,0 +1,34 @@
+[
+ {
+  "layer": "internet",
+  "name": "Three-nod penguins",
+  "does": "Two penguins stand on two ice floes. The first waves, the second waves back with a nod, the first nods in return, and a plank drops into place between them.",
+  "means": "The TCP three-way handshake: before any data is sent, one side says hello (SYN), the other answers and says hello back (SYN-ACK), and the first confirms (ACK). The plank is the open connection.",
+  "why_here": "Almost every connection people learn about starts this way, and nothing in this layer shows one being opened. It also fills the space left by the giraffe and the windsock.",
+  "simple_because": "Wave, wave back, nod, and a bridge appears. It reads as two friends greeting even if you count nothing."
+ },
+ {
+  "layer": "browser",
+  "name": "Not-a-robot robot",
+  "does": "A small robot walks up to a card with an empty tick box, looks left and right, and ticks it with one finger. A green tick appears and it hurries off, relieved.",
+  "means": "CAPTCHA: a site asks you to prove you are a person, often by ticking I'm not a robot. Here a robot is the one ticking it.",
+  "why_here": "Everybody who browses has met this box, and no critter or prop in the layer mentions it.",
+  "simple_because": "One robot, one box, one tick. The joke is in who is doing the ticking."
+ },
+ {
+  "layer": "browser",
+  "name": "Too-many-tabs dinosaur",
+  "does": "A small round dinosaur has browser tabs for back plates. Another tab pops up, and another, and each time all of them squeeze narrower, until it sneezes and most of them fly off.",
+  "means": "Browser tabs: every page you leave open adds a tab to the row, and they shrink until you cannot tell them apart. The plates are the tabs.",
+  "why_here": "Tabs are the most familiar part of a browser and no critter proposed here has them. The layer is already full, so it should take a place only if one is dropped.",
+  "simple_because": "One body with one odd trait, and the only action is more of the same until it bursts."
+ },
+ {
+  "layer": "application",
+  "name": "Not-responding snail",
+  "does": "A bright snail crawls along, stops dead in mid-step and turns pale. A pointer clicks it three times and nothing happens. Then its colour returns and it gives three hops in a row.",
+  "means": "A program that is not responding: it is busy and has stopped handling input, so the window goes pale. Your clicks wait in a queue (the event queue) and are all handled at once when it recovers.",
+  "why_here": "A frozen app is the thing every user and programmer expects to meet here, and nothing in the layer shows it.",
+  "simple_because": "It freezes, fades and catches up. Three clicks and three hops explain each other."
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "id": "missing-tile-hopper",
+  "name": "Missing-tile hopper",
+  "tagline": "Mind the gap. Now try again.",
+  "look": "A round orange hopper with stubby ears and two flat feet, on a row of square tiles. It leans out for the next hop, finds a hole and stops under an exclamation mark. A green tile drops into the hole, and it makes that same hop.",
+  "why": "A virtual machine touches memory that has not been handed to it yet. Everything stops, the missing piece is put in place, and the very same step is tried again.",
+  "source": "from memory: an EPT violation makes the processor exit to the hypervisor, which maps the page and resumes the guest at the same instruction",
+  "dup": "The loose floor (kernel-mm) is tiles joining and coming apart; here one tile is missing and arrives when it is needed.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "ept",
+    "form": "Missing-tile hopper",
+    "differs": "It stops at a hole in the row, a tile drops in, and it makes the hop it could not make before.",
+    "rarity": "common",
+    "sketch": "tile-hopper-ept"
+   }
+  ],
+  "means": "EPT violation: a virtual machine touches memory the host has not mapped yet, the processor hands over to the hypervisor, it fills in the page, and the same instruction is tried again."
+ }
+]

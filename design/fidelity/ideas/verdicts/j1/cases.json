@@ -1,0 +1,1042 @@
+[
+ {
+  "sketch": "hat-toad-bytecode",
+  "name": "Hat-stack toad",
+  "layer": "bytecode",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Just as clear and a touch cleaner; the hat returning to the floor is easy to follow."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The tongue grab is clear and the small puff shows the top hat being thrown off."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "Hops over, adds a cap to the top and sneezes it off again.",
+  "look": "A squat olive toad wearing a tower of coloured caps. It picks up one more, then sneezes, and only that top one flies off.",
+  "why": "Bytecode keeps its working values on a stack, where the last thing put down is the first taken up.",
+  "dup": "Duplicate check. The early adder folds a sum; this shows the order of a pile.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a frog wearing a stack of hats. The frog grabs a purple hat with its tongue and puts it on top of its stack, then sneezes or spits and the hat flies back off. (at once)",
+    "a frog wearing a stack of coloured hats. It licks up a purple hat from the ground with its tongue and puts it on top of the stack, then shakes it off and the hat flies back to the ground. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "peephole-frame-bytecode",
+  "name": "The two-tile window",
+  "layer": "bytecode",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The cards are half covered by the frame, so what vanished is easy to miss. The lashes and thin legs make it a little unpleasant."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The red balls stand out, so their loss is noticeable. The dark lashes over the balls and the spidery legs keep it from being pleasant or quick to read."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Bold, front-on and friendly, and the two opposite arrows cancelling out can be seen at once. The ring of sparkles is a little busy, but it is brief."
+   }
+  ],
+  "owner": {
+   "pick": "drop",
+   "version": "sign",
+   "note": "feels more like browser than bytecode. but that's ok"
+  },
+  "does": "A little window on two legs holds an up arrow and a down arrow. It squeezes them together, they cancel out in a burst of sparks, and it hops with the window empty until a new pair drops in.",
+  "look": "A brass window walking on two compass legs, with a lashed eyelid that lowers over the glass. It is just wide enough to see two tiles at once.",
+  "why": "Before code runs, a tidying pass looks at a few instructions at a time and throws out pairs that undo each other. An up straight followed by a down gets you nowhere, so both can go.",
+  "dup": "Duplicate check. Nothing in the game looks at a few instructions at a time. The branch switch and the token guillotine are near in subject, not in idea.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A yellow picture frame with eyes and feet, holding an up arrow and a down arrow. The frame squeezes inwards until the two arrows meet and burst into sparkles. The frame springs back empty, then two new arrows grow in it. (after a moment)",
+    "A yellow picture frame with eyes and feet, holding an up arrow and a down arrow. The frame squeezes inwards until the orange up arrow and blue down arrow meet and burst into stars. It stands empty for a moment, then two new arrows grow back. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "sum-nutcracker-bytecode",
+  "name": "The early adder",
+  "layer": "bytecode",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Says exactly what it does with almost nothing on screen."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Charming and clean, the merge reads well."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The plus helps say adding, but it sits on top of the acorns."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "It reads a two, a plus and a three, claps them between its cups and stands back from a five.",
+  "look": "A tall pair of wooden tongs that walks on its two handles, with square cups for feet and a small lamp on the hinge. The lamp leans in to read before it bites.",
+  "why": "A sum whose answer can never change is worked out once, before the program runs. After that only the answer is kept.",
+  "dup": "Duplicate check. The constant cubbies keep constants; nothing in the game works one out early.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a wooden roof or clothes-peg frame with a red cap over two acorns. A green plus shows between two acorns, the frame squeezes them into one big acorn with sparkles, then it splits back into two. (at once)",
+    "a wooden roof frame or pair of legs with a red hat over two acorns. Two acorns with a green plus get squeezed together by the frame into one big acorn, which then splits back into two. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "comment-mangle-bytecode",
+  "name": "The note wringer",
+  "layer": "bytecode",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "A lovely little machine creature with one job, clearly seen: marks on one side, none on the other. It has no eyes, but its legs give it life."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The printed sheet and the turning wheel are easy to recognise. The yellow bubble covers the rollers and its lines do not say anything in particular."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "It sniffs a scrawled ribbon, winds it through while ink drips into a puddle, gets a short clean strip out the back and shakes itself.",
+  "look": "A walking laundry mangle with two fat rollers and a red crank wheel. A long scribbled ribbon goes in at the front.",
+  "why": "The notes people write in code are thrown away before the machine ever sees it. Only the short, plain part goes on.",
+  "dup": "Duplicate check. Nothing in the game shows notes being thrown away. The token guillotine cuts text into pieces; this drops part of it.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a little printing press or typewriter on wooden legs with a red wheel. A long printed sheet comes out one side; it gets pulled back through, a yellow speech bubble pops up, and the sheet comes out the other side blank, then a printed one comes out again. (had to work it out)",
+    "a printing press or typewriter on legs with a red crank wheel. It cranks out a printed sheet, then says something in a speech bubble, the paper flips over to the other side blank, and then new print comes out. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "hound-bytecode",
+  "name": "Proof hound",
+  "layer": "bytecode",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The tick helps but the rejection is weak without a matching sign."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The body as a fence is strange and the blocks overlap it into noise."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The sniff, tick and cross make inspection obvious immediately."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "sign",
+   "note": ""
+  },
+  "does": "The hound gives the good block a green tick and lets it pass. The spiky one gets a red cross and is thrown out.",
+  "look": "A dog with a slate-blue back, a white blaze and a big black nose, in three builds: one whose body is an open ribbed gauge, a tall one on a chain and a guard whose middle is a row of loose slices, each with a shaped hole in its side. Each one checks what arrives before letting it through.",
+  "why": "Before code is allowed to run, something checks that it is safe, and the deeper the place the more that check matters. The guard at the bottom remembers a real flaw where an empty password was accepted.",
+  "dup": "Duplicate check. No dog as a critter; the two watchdog props (me-minix) are a bell and a clock about restarting, not checking. No guard dog in the game (checked: kernel.ts notes a literal watchdog dog was replaced by a timer rack; a 'hound' is only a naming proposal).",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a beagle sniffing things on a conveyor belt. A blue box comes, the dog sniffs and approves it; a red spiky box comes, the dog rejects it, barks and knocks it off. (at once)",
+    "a beagle at a conveyor belt. The dog sniffs a blue box and approves it with a tick, then sniffs a red spiky box, gets a cross, barks and knocks it off the belt. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "coffee-beetle-bytecode",
+  "name": "Coffee beetle",
+  "layer": "bytecode",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": {
+   "pick": "drop",
+   "version": "v1",
+   "note": "kind of cheesy to do a java bean. reads as a coffee bug and the connection to a programming language isn't clear"
+  },
+  "does": "Walks, pulls everything in to look like any other bean, then pops open and walks back.",
+  "look": "A big glossy coffee bean with a curling crease, eyes on stalks and six little legs. It walks sideways, shuts itself up into a plain bean, rocks, and opens again.",
+  "why": "The Java language, nicknamed for coffee, is turned into bytecode before it runs.",
+  "dup": "Duplicate check. The woodlouse rolls up; this bean walks.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A round brown bun-like crab with stalk eyes walks, pulls legs and eyes in to become a smooth loaf, then pops them out again."
+   },
+   {
+    "of": "v1",
+    "saw": "A round brown bean on spindly legs with stalk eyes walks, pulls everything in to become a plain pebble, then pops back out."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "newt-bytecode",
+  "name": "Mill newt",
+  "layer": "bytecode",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Just the creature, the bank and the water: the pop-eyes and the slide carry it completely."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The animal reads well, but the wheel behind it does nothing and clutters the head."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "Two wheels and a fish inside one of them merge into a knot of spokes; the fish is lost."
+   }
+  ],
+  "owner": {
+   "pick": "change",
+   "version": "v1",
+   "note": "I like the animation and character, but crawling from water to land doesn't really give \"Write once, run anywhere\" vibes"
+  },
+  "does": "",
+  "look": "A teal newt with an orange belly and two big eyes on top of its head has two wooden paddle wheels, with spokes for toes, where its legs should be. It rolls down the boards, churns round the millrace on the same wheels and rolls back out.",
+  "why": "Bytecode is written once and runs on any machine that has a virtual machine for it, much as a newt gets along both on land and in water. It also suits a layer built around a water mill.",
+  "dup": "Duplicate check. No newt, axolotl, salamander or frog found in writing/manual, src/layers or design/naming; no portability idea found.",
+  "strangers": [
+   {
+    "of": "v3",
+    "saw": "A round-eyed teal fish wearing a paddle wheel rolls from a ramp into water and back beside a second wheel."
+   },
+   {
+    "of": "v2",
+    "saw": "A teal mudskipper climbs a ribbed bank, puffs and slides into the water beside a water wheel."
+   },
+   {
+    "of": "v1",
+    "saw": "A teal mudskipper climbs a mud bank, puffs and slides into the water."
+   },
+   {
+    "of": "v2",
+    "saw": "A teal lizard walks down a ramp and slides into water beside a waterwheel."
+   }
+  ],
+  "missed": "Both readers saw a paddle-wheel newt taking a dip. They missed that the same wheels work on land and in water."
+ },
+ {
+  "sketch": "warmup-moth-jit",
+  "name": "Warm-up moth",
+  "layer": "jit",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The colour change and take-off read clearly as warming up and coming to life."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The squiggles explain that warmth wakes it."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "sign",
+   "note": ""
+  },
+  "does": "While it shivers, wavy lines of heat rise off it as its colour turns from grey to orange. Then it flies.",
+  "look": "A fat grey moth that sits shivering until its wings glow orange. Then it darts round a loop, settles and cools back to grey.",
+  "why": "A program compiled while it runs starts slowly and speeds up once it has warmed up.",
+  "dup": "Duplicate check. Firefly (litho) carries a lamp; this one changes its own colour and speed.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a grey moth that turns orange. A sleepy grey moth warms up, turns bright orange, flaps about, then cools back to grey and dozes. (at once)",
+    "a moth. A grey sleepy moth heats up, turns into an orange butterfly, flutters around, then fades back to grey and dozes. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "skate-bot-jit",
+  "name": "Skating bot",
+  "layer": "jit",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Clean, but the pebble is so small the reason for stepping off can be missed."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The exclamation mark points to the pebble as the problem, which helps the little action."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "sign",
+   "note": ""
+  },
+  "does": "It zips along with speed lines, spots the pebble, steps out and tiptoes past, then speeds off again.",
+  "look": "A little orange box robot on bright roller skates. At a pebble it hops out, tiptoes past while the empty skates roll round, and steps back in.",
+  "why": "Fast compiled code drops back to the careful slow way when its guess turns out wrong.",
+  "dup": "Duplicate check. Kernel bot darts and stops; this one changes how it moves.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an orange box robot on a roller skate. It rolls along, sees a pebble, trips and steps off the skate, hops back on and goes, then does the same coming back. (at once)",
+    "a little orange box robot on a roller skate. It skates, hits a pebble with a surprised mark, stumbles off the skate, hops back on and rolls the other way, then trips again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "rut-roller-jit",
+  "name": "Rut roller",
+  "layer": "jit",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The glow says warming up with no clutter."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The flames make wearing a path hot obvious and the Zs show cooling rest."
+   }
+  ],
+  "owner": {
+   "pick": "change",
+   "version": "v1",
+   "note": "haha, a silly guy. it just doesn't feel very \"active\"/dynamic in running"
+  },
+  "does": "It runs its ring faster each lap until the groove glows, then naps.",
+  "look": "A round iron ball on two little feet that trots round one small ring. The groove starts to glow, the ball goes quicker, then it stops for a nap while the groove cools.",
+  "why": "The path a program runs most is the one that gets hot, and that is the code worth compiling.",
+  "dup": "Duplicate check. Hamster wheel (taken off) used lamps and a rocket; this is only a ball and its own groove.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A grey round one-eyed-pair bird or ball on a ring track. It runs laps around the ring, which heats up and catches fire, then it stops and falls asleep and the fire dies down. (at once)",
+    "a grey round bot walking a circular stove burner. It walks round and round, the ring heats up into flames, it gets tired and falls asleep, and the fire dies down. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "errand-smith-jit",
+  "name": "The errand arm",
+  "layer": "jit",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The number and overlapping parts turn the smith into a jumble that is hard to read."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The action is there, but why the smith switches from peg to anvil is not explained."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Very clean and readable as picking up a heavy hammer, though little comes of it."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The sweat and lightbulb make the change of idea very clear without much clutter."
+   }
+  ],
+  "owner": {
+   "pick": "drop",
+   "version": "sign",
+   "note": "I can't really tell that this is hot path optimization"
+  },
+  "does": "It sweats on its trips to fetch the hammer, has a bright idea, and takes the whole stand with it.",
+  "look": "A tall box of a smith on one fat wheel, with two big eyes and a socket low on its side. Its hammer rests on a red stand across the floor.",
+  "why": "A small routine that is called again and again can be copied into the place that calls it. That saves the trip there and back.",
+  "dup": "Duplicate check. The hot key hook is a remembered lookup, a different idea despite the name.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an orange block robot blacksmith on a wheel, with an anvil and a red-handled tool. He swings a hammer at the anvil, sweats and gets nowhere, has an idea, then grabs the red stand thing to use as a new hammer handle and strikes sparks. (after a moment)",
+    "An orange toast-or-bin robot on one wheel, a little blacksmith with an anvil. It struggles and sweats swinging a small hammer at its anvil, gets an idea, grabs the red thing from the floor as a longer handle and whacks the anvil with sparks. (after a moment)"
+   ]
+  },
+  "missed": "Both readers saw a smith making its hammer longer. They missed that it saves the trips to the stand."
+ },
+ {
+  "sketch": "snail-jit",
+  "name": "Either-or snail",
+  "layer": "jit",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v3",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The change of shell is visible, but the floating lid and drops are vague."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "As muddy as it looks: filling and then a disc stack do not connect clearly."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "Clean and pleasant: fill up, close, set off."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Filled, sealed and sent off is a readable sequence."
+   }
+  ],
+  "owner": {
+   "pick": "drop",
+   "version": "v3",
+   "note": "Doesn't read easily"
+  },
+  "does": "Its shell is a turning drum with a pouring mouth on one side and its walking foot on the other: it fills under a tap with its foot in the air, claps the lid, turns over and runs off, then turns back to be filled.",
+  "look": "A butter-yellow snail with a coral stripe and two big eyes on stalks. Where it lives changes what it is made of: a shell that turns over between a mouth and a foot, a music-box drum with a bent pin, or a spire that pays out its body as a zip.",
+  "why": "Each shell carries one idea: code that is filled or run but never both at once, a fix that has to be stuck on again at every start, and work tidied away by running it backwards. A snail takes its house with it, so what the house is made of can carry the idea.",
+  "dup": "Duplicate check. No snail animal in the game (an unused 'Flux Snail' name proposal in rtl). No patch or writable-or-runnable prop found; the Ballistic Pendulum and Phase Bellows props (la-pendulum, la-bellows) touch reversibility.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a snail whose shell is a jug or pot, under a tap. Syrup pours into the shell, the lid shuts and a padlock closes, then the snail tips over and walks around with it sealed before returning to the tap. (after a moment)",
+    "a snail whose shell is a pot or jar, under a tap. Stuff pours into the shell, the lid closes, a padlock snaps shut, and the snail walks off and turns around with it. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "chameleon-jit",
+  "name": "Guessing chameleon",
+  "layer": "jit",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Clean and funny, but the joke that it stays cube-like is easy to miss."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The body dissolving into pieces is busy and stops looking like a chameleon."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The thought bubble and cross make plain that it can only copy the cube."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "sign",
+   "note": ""
+  },
+  "does": "It pictures a box and turns itself into one. Next time it pictures a box again, a ball turns up and the idea is crossed out.",
+  "look": "A green and yellow chameleon whose skin is hinged flat tiles on a bare rod frame, with big turret eyes and a curled tail. The tiles fold out into a box to fit what it expects, and fly off when something else turns up.",
+  "why": "A just-in-time compiler guesses that a spot in the program will keep seeing the same kind of thing and shapes the code to fit it. When the guess is wrong it has to take that shape apart again.",
+  "dup": "Duplicate check. No chameleon found. Related props: Uncommon Trap (jit-deopt, the bail-out) and Hot Key Hook (jit-inline-cache, the remembered lookup).",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a chameleon on a branch. It thinks of an orange cube, an orange cube appears and it turns into an orange block shape; next a pink ball appears, it turns orange anyway, gets a red X and goes back to green. (at once)",
+    "a chameleon on a branch. It sees an orange cube while thinking of one and turns orange to match; then a pink ball shows up, it still turns orange, gets a red X and goes back to green. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "loop-unroller-jit",
+  "name": "The unrolling drum",
+  "layer": "jit",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The wheel-to-strip change is good, and the pads lighting make the result clear. The flag is extra weight."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "A clean shape-changing creature with no props; the unrolling is a pleasure. It has no face, so it feels a bit mechanical."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "simple",
+   "note": ""
+  },
+  "does": "The wheel rolls, uncurls flat, stamps four glowing prints at once and curls up again, with no flag and no slabs.",
+  "look": "A drum of iron links with a heavy stamp on every other one and a chequered flag on its hub. It can uncoil into a long flat bar.",
+  "why": "A repeated step can be rewritten to do several rounds in one go. Then the program stops far less often to ask whether it is done.",
+  "dup": "Duplicate check. The spark reel records a loop; nothing in the game reshapes one.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A wheel of orange feet with a flag rolls over purple pads, unrolls into a flat strip and stamps all four."
+   },
+   {
+    "of": "simple",
+    "saw": "A wheel of orange feet rolls, flattens into a walking strip, then curls back up leaving yellow prints."
+   },
+   {
+    "of": "v1",
+    "saw": "A wheel with red pads and a flag rolls onto tiles, flattens into a bar and lights all four at once."
+   },
+   {
+    "of": "simple",
+    "saw": "A wheel with red feet rolls along, lays itself flat, then curls back into a wheel and leaves glowing marks."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "stencil-walker-jit",
+  "name": "The punch-out",
+  "layer": "jit",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The squash is lively, but I cannot tell what the orange pieces are meant to be doing."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "It reads as a walking waffle iron that serves you, which is warm and funny, though the pieces are small."
+   }
+  ],
+  "owner": {
+   "pick": "drop",
+   "version": "v2",
+   "note": "I don't really get this as a means for the analogy"
+  },
+  "does": "It flops flat on the sand and flicks a glowing plug from its sack into each of its four holes. When it stands up it leaves a finished block with the four plugs set in it, which slides away.",
+  "look": "A thick rusty iron plate with four square holes, two eyes and two feet, with a sack of orange plugs on its head. You can see straight through it.",
+  "why": "One kind of fast compiler keeps ready-made pieces of machine code with gaps in them. It copies a piece out and fills the gaps.",
+  "dup": "Duplicate check. Nothing in the game fills ready-made code with gaps.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A grey building-shaped creature squashes flat and pushes out orange window blocks before standing up."
+   },
+   {
+    "of": "v2",
+    "saw": "A waffle-bodied creature with a bun head flops forward, bakes little cakes in its squares and slides out a tray."
+   },
+   {
+    "of": "v2",
+    "saw": "A waffle iron with eyes and a bun on top flops open in front of a striped awning, bakes four little squares and slides them away on a tray."
+   },
+   {
+    "of": "v1",
+    "saw": "A little building with four windows and feet folds flat and pushes out glowing orange slabs, then stands up again."
+   }
+  ],
+  "missed": "Both readers saw a waffle iron baking small cakes: a ready-made shape with the gaps filled in, but as food."
+ },
+ {
+  "sketch": "whistle-bird-runtime",
+  "name": "Whistle bird",
+  "layer": "runtime",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The bird is bigger and very appealing, and the feather is a gentle touch. The link between the whistle and the feather is hard to see."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The whistle and pause sign together say stop, and the frozen ball proves it. The ball is easy to see and makes the effect clear."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "sign",
+   "note": ""
+  },
+  "does": "A ball bounces beside it. It blows its whistle, the ball stops dead in mid-air under a pause sign, then drops again and the bird walks on.",
+  "look": "A plump teal bird with a brass whistle round its neck. It blows one peep and everything halts mid-step, even a falling feather, then carries on.",
+  "why": "Before some clean-ups of memory, the whole program is told to stop where it is.",
+  "dup": "Duplicate check. Early Rooster (ring-3) wakes first; this bird stops things.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A teal pigeon with a camera or whistle round its neck, beside a bouncing ball. A bird stands next to a bouncing red ball, turns away and puts the thing round its neck to its beak. It blows and a pause sign appears while the ball hangs still, then it turns to look and the ball bounces again. (after a moment)",
+    "A teal bird with a whistle round its neck, and a red ball. A ball bounces beside the bird. The bird puts the whistle to its beak and blows, the ball stops in mid-air under a pause sign, then the bird lets go and turns to watch the ball bounce again. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "moss-back-runtime",
+  "name": "Moss back",
+  "layer": "runtime",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Calm and simple, but the swirls do not obviously do anything."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The sweeping while asleep tells a clear little story of tidying up."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "sign",
+   "note": ""
+  },
+  "does": "While it naps, a broom sweeps the litter away from beside it. It stays put and wakes with a new sprig.",
+  "look": "A low round creature with tufts of moss on its back. A gust sweeps past while it naps, and it wakes with one more sprig.",
+  "why": "Things that survive many clean-ups of memory are checked less often, like old furniture that has gathered moss.",
+  "dup": "Duplicate check. Barnacle (firmware) stays after a clean-up stuck in place; this one walks and grows moss with age.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A round blue-grey tortoise or mole with a little bush garden on its back. It dozes off while a broom sweeps up the litter beside it, then it wakes with a flower sprouting on its back, turns around and the litter is back. (after a moment)",
+    "a round blue mole or turtle with bushes on its back. It dozes while a broom sweeps away the bits of litter around it, then wakes with a new flower growing on its back, turns around, and litter turns up again. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "one-key-runtime",
+  "name": "The only key",
+  "layer": "runtime",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The key is so big it hides the characters and the turn-taking is lost."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Clean turn-passing that already reads without notes."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Taking turns is very clear with the key and notes."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "simple",
+   "note": ""
+  },
+  "does": "A wind-up key hops between three little drummers, and only the one wearing it drums.",
+  "look": "A big brass key that walks on the two loops of its own handle. Three tin drummers stand waiting for it.",
+  "why": "In the usual Python, many threads share one lock, so only one of them runs the program's code at any moment. The others wait their turn.",
+  "dup": "Duplicate check. The safepoint whistle stops everyone; this lets exactly one go.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "three little drums with a wind-up key hopping on them. The key hops from drum to drum and whichever drum it sits on plays music, one after another. (at once)",
+    "Three little drum tins and a wind-up key with legs. The key hops from drum to drum, and whichever it winds plays its drum with notes. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "lazy-parcel-runtime",
+  "name": "The unopened parcel",
+  "layer": "runtime",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The lamp adds a second actor and the trigger is less obvious."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Clean, but without sleep it is less clear it was waiting."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Zzz and the pebble make it clear it only wakes when poked."
+   }
+  ],
+  "owner": {
+   "pick": "drop",
+   "version": "sign",
+   "note": "Looks like an amazon package or something. Unclear."
+  },
+  "does": "It dozes shut until a pebble knocks, then opens in a burst of sparkles to show what is inside.",
+  "look": "A brown paper parcel tied with string, with a bow that perks like feelers, shuffling on its four corners. It stays shut until a lamp turns on it.",
+  "why": "Some programs put off working out a value until something needs it. Once it has been worked out, the answer is kept.",
+  "dup": "Duplicate check. The async promise is a value still on its way; this one has not been started.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a cardboard gift box with a bow and little feet. It waddles and dozes, a pebble bonks it, it opens up to show a teal lollipop-like bauble with sparkles, then closes and sleeps. (at once)",
+    "a cardboard gift box with feet. It sleeps, a pebble lands on it, it opens up and a teal lollipop-like ball rises with sparkles, then sinks back and it closes and sleeps again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "blobfish-runtime",
+  "name": "Shapeless",
+  "layer": "runtime",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The shapeshifting is delightful, and the cat and teapot read at once. The pointed shape with the orange piece is unclear."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Cat, mushroom and teapot are three instantly readable shapes. The small words compete with the shapes and don't visibly cause them."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "v2",
+   "note": ""
+  },
+  "does": "Wobbles on the floor, keeps half turning into a cat, a mushroom and a teapot, then slumps back, while the words class, new and if rise off it.",
+  "look": "A soft fellow with small dark eyes, a big droopy nose and a downturned mouth. High up it is a pink wobbling lump, lower down it has set halfway and faded to a dusty pink, and at the bottom it is a firm little silver-grey fish.",
+  "why": "A real blobfish holds a fishier shape in the deep and sags when hauled up, and the same change runs through the stack: what can still be anything at run time is more fixed the further down it goes. The stack loses its colour on the way down, and the fish loses it too.",
+  "dup": "Duplicate check. Not the helper blobs or gel blob: those are round, plain jelly that hops; this one has a nose and a frown, and changes shape.",
+  "strangers": [],
+  "missed": ""
+ },
+ {
+  "sketch": "self-ladder-runtime",
+  "name": "The ladder that asks itself",
+  "layer": "runtime",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v1",
+  "versions": [],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "It opens its top rung and a smaller ladder climbs out, which does the same, until the pile bumps the beam and clatters down.",
+  "look": "A short wooden ladder on its own two feet, whose red top rung opens like a jaw. A smaller ladder is inside it, so to speak.",
+  "why": "A routine that keeps calling itself with no way to stop uses up the space kept for calls. Then the program crashes.",
+  "dup": "Duplicate check. The frame runner is the ordinary stack of calls; this is the stack running out.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A small stool-like ladder unfolds itself rung by rung up to a beam, then buckles and drops back to a stool."
+   },
+   {
+    "of": "v1",
+    "saw": "A small stool unfolds itself rung by rung into a tall ladder to reach a beam, then collapses."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "pack-rat-runtime",
+  "name": "Pack rat",
+  "layer": "runtime",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The fat sack getting huge behind a tiny mouse reads at once and is very funny."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The growing cage is dense with thin lines, so mouse and blocks tangle at small size."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "",
+  "look": "A grey rat whose whole back half is an open string net, with its tail as the drawstring. Every box it swallows shows through the mesh, and the net swells until its feet leave the floor.",
+  "why": "A program leaks memory when it keeps hold of things it will never use again, so the cleaner is not allowed to take them. The pile only grows.",
+  "dup": "Duplicate check. No rat or mouse animal (dr-mouse is a computer mouse); no leak prop found. 'Memory leak' is also a tier name.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A mouse in a wire ball fills it with coloured blocks until it swells and bursts them out."
+   },
+   {
+    "of": "v1",
+    "saw": "A mouse drags a sack that swells as blocks go in, until it spits them out again."
+   },
+   {
+    "of": "v1",
+    "saw": "A mouse picks up blocks and the sack on its back swells until a little stack pops out of the top."
+   },
+   {
+    "of": "v2",
+    "saw": "A mouse with a wire cage on its back collects coloured blocks until the cage grows and bursts them out."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "walrus-runtime",
+  "name": "Compacting walrus",
+  "layer": "runtime",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Bigger blocks and the pop into the air give the clearest setup and payoff."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Good heavy walrus shape and an easy push. The parcels are small and the bubble reset is weak."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The ringed telescope body stops it being a walrus and looks like pipe fittings."
+   }
+  ],
+  "owner": {
+   "pick": "change",
+   "version": "v1",
+   "note": "Memory compaction? I don't think that fits so much for JIT compiler as much as it does MM in the OS or OS userspace (kcompactd)"
+  },
+  "does": "",
+  "look": "A big brown walrus whose middle is a telescope of three sleeves and whose tusks are joined into one wide pusher bar. It stretches the length of the floor, packs the crates into a tight row and draws back.",
+  "why": "When a program's memory is full of small gaps, some cleaners move everything still in use together so the free space is one large piece, which is called compaction. The gaps open up again as the program carries on.",
+  "dup": "Duplicate check. No walrus and no compaction item found in writing/manual, src/layers or design/naming; claimed in ideas/claims/walrus. Prop The Collector (gc-sweeper) covers mark and sweep, not moving things together. Another agent's vmm puffer is about a balloon driver, a different idea.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A walrus pushes three small parcels to a wall, rears back, and they burst into bubbles and reset."
+   },
+   {
+    "of": "v1",
+    "saw": "A walrus shoves three coloured blocks against a wall until they spring up into the air."
+   },
+   {
+    "of": "v3",
+    "saw": "A walrus built from tube segments stretches out to push three tiny boxes."
+   },
+   {
+    "of": "v1",
+    "saw": "A walrus shoves three parcels against a wall, then they fly into the air."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "hoop-snake-runtime",
+  "name": "Hoop snakes",
+  "layer": "runtime",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Clean stripes make the two halves and two faces easy to separate as it turns."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The frills and shadow add fuss round the heads and make the faces harder to find."
+   }
+  ],
+  "owner": {
+   "pick": "change",
+   "version": "v1",
+   "note": "It reads to me as \"cyclic dependency\" but maybe you can play into that more"
+  },
+  "does": "",
+  "look": "A snake with big amber eyes. In the browser it is a chain of arrows with a socket for a mouth and a plug for a tail, rolling as a hoop; as a pair of banded snakes, each holds the other's tail and they never stop.",
+  "why": "A web page that keeps sending you back to itself goes round until the browser gives up. Two objects that point at each other can keep each other alive for a computer that only counts who is pointing.",
+  "dup": "Duplicate check. No snake found in the game. The Reference Counter and Weak Reference props cover neighbouring ideas but do not show the loop.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A two-headed striped worm curled into a ring on a walkway rolls and sways, its two faces peering at each other."
+   },
+   {
+    "of": "v2",
+    "saw": "A two-headed striped ring creature with yellow frills and a shadow rocks on a walkway."
+   },
+   {
+    "of": "v1",
+    "saw": "A two-headed striped snake forms a ring on a walkway and rolls so the heads trade places."
+   },
+   {
+    "of": "v2",
+    "saw": "A two-headed striped snake with yellow frills forms a ring and rolls on a walkway."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "fern-runtime",
+  "name": "Lazarus fern",
+  "layer": "runtime",
+  "off_the_page": false,
+  "rarity": "mythic",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The tumbleweed bursting into a leafy walker with eyes is a clear, happy change."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The ring on a post feels placed there to explain the revival, and the plant has no face."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "",
+  "look": "A potted fern with coiled cords for fronds, each ending in a hook, rides the belt towards the furnace brown and limp. Just short of the fire one cord shoots out, hooks a ring, turns green and reels the pot back.",
+  "why": "In some languages an object that is being cleaned up can make itself reachable again during its last moments, and survive. The resurrection fern is a real plant that looks dead when dry and greens again.",
+  "dup": "Duplicate check. No fern and no resurrection found. Prop Finalizer Queue (rt-finalizer) is where it happens.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A dry brown potted plant by a fire sprouts green fronds and legs."
+   },
+   {
+    "of": "v2",
+    "saw": "A potted plant by a fire stretches a tendril to a yellow ring and turns green."
+   },
+   {
+    "of": "v1",
+    "saw": "A dry brown bush in a pot by a fire sprouts green fronds and stands up on root legs with eyes."
+   },
+   {
+    "of": "v2",
+    "saw": "A wilted pot plant by a fire stretches a long tendril to a yellow ring lamp and turns green."
+   }
+  ],
+  "missed": ""
+ }
+]

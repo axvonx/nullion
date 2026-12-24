@@ -54,3 +54,13 @@ their words, mostly by taking something away (`BRIEF-SIGNS-2.md`), two more for 
 voted where the first two differed. The new version is the reviewers' favourite for 110 of 156; where an older one won, the
 usual reason was that the plain one already says it. `ideas/reviews/asked.json` lists redraws the owner asked for: they show first whatever the
 reviewers starred. `critter-rundown.html` is from before this round.
+
+Refreshed 2026-12-23 (critters, verdicts): the owner made 63 picks in the first seven layers (`ideas/reviews/picks.json`, readable in
+`ideas/verdicts/owner-picks.md`) and asked for reviewers' own keep or drop on every critter, a plain "What it means", revisions in the other layers from the same
+through-lines (too abstract, wrong layer), and removals marked. Nine reviewers judged 267 critters (`BRIEF-VERDICTS.md`, `ideas/verdicts/j*`); `verdicts/first.json` holds
+their verdicts with the coordinator's rulings, `moves.json` the ten that changed layer. `ideas/e0` to `e17` hold what came of it (`BRIEF-REVISE.md`): redraws in
+`revised.json` (`<sketch>--rev`), new creatures in `final.json`, what was left alone in `left.json`. Three of the new ones are the owner's ideas (pointer dog, caged rodent, two
+generals); `e18` is a fourth, the leshy (`BRIEF-LESHY.md`). Readers who drew none of them said what they saw, others judged the drawing against its meaning
+(`ideas/BRIEF-READERS-VERDICTS.md`, `lib/deal_read_rev.py`); 19 were mended (`BRIEF-MEND.md`) and read again. The result is `verdicts/final.json` and `readings-rev.json`.
+On the page the owner's picks stay theirs and the reviewers' fill in the rest as outlines; a critter is under "Removed" only if nobody wants to keep it.
+Limits: readers are agents who saw stills, not motion; some had the owner's own ideas in their background, so those readings were not blind.

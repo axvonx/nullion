@@ -1,0 +1,51 @@
+[
+ {
+  "sketch": "bat-bus-fabric",
+  "rev": "bat-bus-fabric--rev",
+  "differs": "A note travels along the pipe from one chip to another. The bat hears it, crosses out its own old note, drops it and takes a copy of the new one.",
+  "done": "It now lives on the processor layer between two chips, stays awake to listen, and ends every turn wearing the newest note.",
+  "means": "Bus snooping: processor cores listen to each other's memory traffic. When one hears that another has changed some data, it throws away its own outdated copy and picks up the new one the next time it needs it. The bat is a listening core, and the note is its copy."
+ },
+ {
+  "sketch": "finish-first-door-microcode",
+  "rev": "finish-first-door-microcode--rev",
+  "differs": "The orange cart goes through and the arm comes down behind it. The blue cart waits until the orange one has reached the end and got its tick, and then the arm lifts.",
+  "done": "It moves to Microarchitecture, the two carts have their own colours, and the first one's tick comes just before the arm lifts.",
+  "means": "Fence instructions, such as x86's lfence: later instructions must wait until the earlier ones have finished. The barrier holds the second cart until the first is done."
+ },
+ {
+  "sketch": "stage-fish-uarch",
+  "rev": "stage-fish-uarch--rev",
+  "differs": "Orange fish swim in single file for the upper of two holes. A lid drops over it, and each one bumps into the lid and bursts. Blue fish then line up for the lower hole and go through.",
+  "done": "There are now two ways to go. The first fish pick the one that shuts, so you see what they got wrong and what bursts them.",
+  "means": "The instruction pipeline and its flush: a processor keeps a line of instructions moving, and where the program can go two ways it guesses and starts on one. If the guess was wrong, the ones in line are thrown out and those from the right way are sent in. The fish are the instructions, and the holes are the two ways."
+ },
+ {
+  "sketch": "tortoise-uarch",
+  "rev": "tortoise-uarch--rev",
+  "differs": "Two equal heads on long necks share one shell. One eats and looks about while the other dozes, until a fish swims up and bumps its nose. Then they swap.",
+  "done": "Both heads now face you, well clear of the shell, and the sleeper wakes because its own fish has arrived.",
+  "means": "Simultaneous multithreading (Intel calls it Hyper-Threading): one processor core runs two threads, and while one waits for memory the other can use the parts it leaves idle. Two heads share one body."
+ },
+ {
+  "sketch": "hollow-bubble-uarch",
+  "rev": "hollow-bubble-uarch--rev",
+  "differs": "Crates hop along in a line and a stamp comes down on each. One place in the line is only a ring, the stamp goes straight through it, and the ring pops at the end.",
+  "done": "The ring now stands where a crate should be, so you see the stamp come down on nothing.",
+  "means": "Pipeline bubble: when one step has to wait, an empty slot travels down the processor's line and each stage has nothing to do as it passes. The ring is that empty slot."
+ },
+ {
+  "sketch": "fever-haze-uarch",
+  "rev": "fever-haze-uarch--rev",
+  "differs": "The chip's hand spins fast, the chip turns red and the flame above it swells. It drops on to the chip, the hand slows to a crawl, and as the chip cools the flame shrinks away.",
+  "done": "The machine is now one square chip with pins and a single hand, the heat grows out of the chip's own hard work, and it is a plain flame instead of a stack of hoops.",
+  "means": "Thermal throttling: a chip that gets too hot slows itself down until it has cooled. The heat sits on the machine, and its wheel slows to a crawl."
+ },
+ {
+  "sketch": "pelican-uarch",
+  "rev": "pelican-uarch--rev",
+  "differs": "It thinks of a gold fish, stares at it, and scoops up the whole row it swims in. It swallows the gold one first, then the others straight from its pouch.",
+  "done": "The gold one is now the same shape as the others and shown in a thought bubble first, so it is plainly the fish the pelican wanted.",
+  "means": "Cache lines: ask memory for one byte and the processor fetches the whole block around it, commonly 64 bytes, because the neighbours are likely to be wanted next. The pelican wants one fish and comes up with the row."
+ }
+]

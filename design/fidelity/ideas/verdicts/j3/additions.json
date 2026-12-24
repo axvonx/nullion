@@ -1,0 +1,26 @@
+[
+ {
+  "layer": "kernel-vfs",
+  "name": "Cloakroom crow",
+  "does": "A crow stands by a rail of pegs numbered 0 to 4. Pegs 0, 1 and 2 are always taken. It is handed a sheet, hangs it on peg 3 and gives back a tag with a 3; when the tag returns, the peg is free and the next sheet gets 3 again.",
+  "means": "File descriptors: when a program opens a file, it gets back a small number to use from then on, always the lowest one free. 0, 1 and 2 are already taken by input, output and errors.",
+  "why_here": "Every programmer has met these numbers, and nothing in this layer shows them.",
+  "simple_because": "One bird, one rail, one number. A cloakroom ticket already works this way."
+ },
+ {
+  "layer": "kernel-vfs",
+  "name": "The page with two names",
+  "does": "A sheet of paper with eyes hangs from two name tags. Scissors snip one, and it swings but stays exactly as it was. They snip the other, and it drops out of sight.",
+  "means": "Hard links: one file can have several names. Deleting a name leaves the file untouched; it goes only when the last name does (and no program still has it open).",
+  "why_here": "It replaces the pufferfish: the same idea, now with a file that looks like a file and does not shrink.",
+  "simple_because": "One sheet, two tags, two snips. No crabs, no air."
+ },
+ {
+  "layer": "kernel-mm",
+  "name": "Two-armed juggler",
+  "does": "A small bot can hold only two pages but needs three. It runs to a far shelf to swap one, finds it needs the one it just put down, runs back, and gets redder and more breathless without ever reading a line.",
+  "means": "Thrashing: when programs need more memory than there is, the computer spends its time moving pages to and from the disk and hardly gets any work done.",
+  "why_here": "Everybody has sat in front of a machine doing this, and the critters here only show memory management going well.",
+  "simple_because": "One body and one habit: running to and fro with its arms full."
+ }
+]

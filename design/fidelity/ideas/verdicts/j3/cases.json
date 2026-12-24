@@ -1,0 +1,1122 @@
+[
+ {
+  "sketch": "idle-bot-kernel",
+  "name": "Idle bot",
+  "layer": "kernel",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Tidy and small, but without Zs the sleeping is weaker."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Zs and gear make sleep and wake-for-work very clear."
+   }
+  ],
+  "owner": null,
+  "does": "The bot snores until a gear turns up beside it, shuffles aside so the gear can take its spot and spin, and dozes off again.",
+  "look": "A wide, low grey bot in a nightcap, asleep with its antenna drooping. When a spark lands beside it, it hops awake, shuffles out of the way and flops down again.",
+  "why": "A processor with nothing to do runs the idle task, which gives way the moment real work arrives.",
+  "dup": "Duplicate check. Thread-bot darts and pauses; this one is nearly always asleep and gives way at once.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a small grey box robot in a nightcap with a gear. It sleeps until a gear buzzes near it, wakes and rolls after or with the gear, then falls asleep again, and the same happens going the other way. (at once)",
+    "a small grey robot box in a nightcap. It sleeps, a gear comes by and wakes it, it rolls a bit on its wheels, then goes back to sleep, and repeats the other way. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "panic-hen-kernel",
+  "name": "Panic hen",
+  "layer": "kernel",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The alert moment is pretty but what it means is unclear."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The warning sign makes it clear the hen spotted danger."
+   }
+  ],
+  "owner": null,
+  "does": "When the hen freezes, a yellow warning triangle pops up and pulses with her two lamps. It goes as she shakes herself and carries on.",
+  "look": "A plump iron-red hen with two green lamps for a comb. It pecks about, freezes mid-step with both lamps flashing together, then shakes itself and starts over.",
+  "why": "When Linux panics it can do nothing more, and may blink the keyboard lamps to say so.",
+  "dup": "Duplicate check. Spurious bug is already in the layer as an insect; this is a bird with a freeze.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a red hen with two green antenna bobbles. It walks and pecks, then suddenly its bobbles light up bright and a warning sign appears, then it calms down. (at once)",
+    "a fat red hen with green antenna bobbles. It pecks the ground, then its antennae light up and a warning sign appears, then it carries on walking. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "two-part-porter-kernel",
+  "name": "The snatch-and-sack",
+  "layer": "kernel",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The action is muddled and the bell post adds nothing."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Too many props and steps for one glance."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The pickup is visible but the sleeping pot is easy to miss."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The Z and exclamation make sleep and discovery clear at once."
+   }
+  ],
+  "owner": null,
+  "does": "The sack snores while an exclamation mark pops up over a new marble and the mask leaps to deal with it. Then the sack wakes and waddles.",
+  "look": "A small quick diamond-shaped mask in a purple cape sits on a huge slow patched sack. The top half can leap off; the bottom half takes its time.",
+  "why": "When a device calls for attention, the system does only the urgent bit straight away. The long job is left for a slower part to finish a moment later.",
+  "dup": "Duplicate check. Nothing else splits the job in two. Near it: the interrupt bell prop, which is only the call, and the two-part stage horse.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A little diamond-headed puppet riding a sleeping sack creature. The big one sleeps, a ball rolls by, the rider hops off to fetch it and climbs back, the big one wakes and looks around, then sleeps again. (at once)",
+    "a red diamond-headed puppet sitting in a sleeping clay pot. The pot snoozes, a teal ball drops in, the puppet hops out to grab it and climbs back, and then the pot wakes up for a while and dozes off again. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "stone-sleeper-kernel",
+  "name": "The one that will not wake",
+  "layer": "kernel",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Crosses, parcel and collapse pile up and the face is hard to read."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Too many events and the ending looks like it broke."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Calm and nicely drawn, but the pebbles look like dirt and the point is soft."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Z's, crosses and the bell show clearly that it ignores junk and answers the real call."
+   }
+  ],
+  "owner": null,
+  "does": "Red close buttons bounce off the sleeping lantern and pile up at its foot while it snores. Only its own bell wakes it.",
+  "look": "A squat grey stone lantern, sound asleep under a heavy roof, while stop signs bounce off it and pile at its foot. An arm slowly brings it a brown parcel tied with string.",
+  "why": "A program waiting on a disk can fall into a sleep that even an order to quit cannot interrupt. The order is held until the disk answers, and then the program ends.",
+  "dup": "Duplicate check. Nothing in the game or the earlier proposals is about this kind of sleep. Near it: the signal jack-in-the-box and the two sleeping dormice.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a stone lantern or shrine that is asleep, with a bell. It sleeps while red X marks bounce off it, then the bell rings, it wakes with a start, and goes back to sleep. (after a moment)",
+    "a stone lantern sleeping with a bell on its side. Red X dots fly at it and pile up while it sleeps on; then the bell rings, it wakes with a shock, and dozes off again as the dots vanish. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "raccoon-kernel",
+  "name": "Washing raccoon",
+  "layer": "kernel",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Washing is instantly recognisable and warm."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The brush tail over the head is odd and the scrubbing is cramped."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The sparkles make clear the sheet is now clean, a small welcome touch."
+   }
+  ],
+  "owner": null,
+  "does": "As before, and each washed sheet glints when it comes out blank and again on the clean pile.",
+  "look": "A grey raccoon with a black mask whose ringed tail ends in a long felt board eraser. It draws a scribbled page onto its little desk, swings the tail down to wipe it in a cloud of chalk dust, and lays the blank page on the clean pile.",
+  "why": "Before the kernel hands a program a fresh piece of memory, it wipes it, so nothing left by the last user can be read. A raccoon is known for washing things, and a tail that ends in a board eraser leaves no doubt what this one does.",
+  "dup": "Duplicate check. No raccoon among the current critters or the other ideas, and no prop about wiping memory.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a raccoon washing things in a tub. It takes a dirty waffle-like item, scrubs it in the water until it is white and sparkling, and stacks it on the clean pile. (at once)",
+    "a raccoon washing something in a tub. It takes a biscuit or dirty thing, scrubs it in the water until it is a clean white slab, and puts it on a stack. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "dormouse-kernel",
+  "name": "Hibernating dormouse",
+  "layer": "kernel",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The squirrel is crammed among nuts and hard to make out."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Nearly as clear, but once covered there is no sign it is still asleep."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "Many small objects make it unclear what the squirrel is doing."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Instantly readable as sleeping through winter, and very sweet."
+   }
+  ],
+  "owner": null,
+  "does": "As before, but the Z's keep rising from the snow while the dormouse is buried.",
+  "look": "A plump ginger dormouse with round ears, black bead eyes and long whiskers, whose tail is a thick golden power cord ending in a big cream plug with two prongs. Each layer uses the plug and the body differently: its belly can even open as a trunk.",
+  "why": "Computers are full of things that sleep in different ways: waiting tasks, suspended and hibernating machines, parked virtual processors, and a hidden processor that never quite sleeps. One animal that everyone knows as a sleeper lets a player tell those apart by how it lies.",
+  "dup": "Duplicate check. No dormouse in the game (searched; the drivers layer has a computer mouse prop, a different thing). Nearest props: the ACPI Power Relay (a switch, not sleep), the vCPU Cartridge and the Escapement Watchdog. The sleeping theme is close to the layer sound that stands for the reader going to sleep.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a curled-up sleeping red squirrel or fox with a scarf in a nest with acorns. It sleeps, snow falls and buries it completely, the snow melts away, it peeks its eyes open and goes back to sleep. (at once)",
+    "a squirrel or fox sleeping in a nest with acorns. It sleeps as snow falls and buries it completely, the snow melts away, it opens its eyes briefly and goes back to sleep. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "heron-kernel",
+  "name": "Reaper heron",
+  "layer": "kernel",
+  "off_the_page": false,
+  "rarity": "mythic",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Clean and easy to follow from start to end."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The swallowing reads well, but the pipe stand has no visible role."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The gauge and coiled spring hide the bird and confuse the action."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The arrow makes the choice of the big one clear without much clutter."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A blue-grey heron on one leg whose neck is a long steel spring, with a big scale dial set in its chest and a hook on its beak. It hangs each parcel from the hook, the needle swings, and the one that pulls furthest goes down the coil of its neck.",
+  "why": "When memory runs out and nothing can be freed, the kernel picks one program and kills it to save the rest, usually a big one. A patient hunter that takes one large catch shows that in a single movement.",
+  "dup": "Duplicate check. No heron, stork or crane bird among the current critters or props. The crash-report stone in the kernel is a different idea.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a heron standing by some parcels. It gets a red arrow over the biggest box, reaches down, picks it up, swallows it, and you see the lump go down its neck; then a new box appears. (at once)",
+    "a heron with some small parcels. An arrow points at the big box, the heron picks it up and swallows it, you see the lump go down its neck, and the box reappears. (at once)"
+   ]
+  },
+  "missed": "Both readers saw a bird weighing parcels, not one that picks the heaviest when room runs out."
+ },
+ {
+  "sketch": "patch-walker-kernel",
+  "name": "The stride-mender",
+  "layer": "kernel",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The head on a fishing pole is a funny idea, but the pole, struts, braces and swapping legs pile into a tangle of thin lines."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "One solid body and one clear gag: it swaps in a spare leg as it goes. The colours make the old and new legs easy to follow."
+   }
+  ],
+  "owner": null,
+  "does": "A blue four-legged walker swaps its rusty leg for the green spare on its back without stopping.",
+  "look": "A tall open walking frame with a lamp hung from a crane arm for a head, four jointed legs and one of them rusted and cracked. A new bright green leg rides folded on its back.",
+  "why": "A running Linux system can have a faulty piece of its core swapped for a fixed one without restarting. The work it was doing carries on meanwhile.",
+  "dup": "Duplicate check. Nothing else is about fixing the running core. Near it: the plug-swapping gecko and the patched snail.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A blue four-legged frame walks on a strip with an orange one-eyed head dangling from a crane arm, while a green limb folds down to become a leg and an orange leg drops off."
+   },
+   {
+    "of": "simple",
+    "saw": "A blue four-legged creature walks on sleepers, unfolding a green leg from its back as an old brown leg falls away behind it."
+   },
+   {
+    "of": "v1",
+    "saw": "A blue four-legged frame with a lamp head on a boom walks a treadmill while a green spare leg swings down to replace its cracked brown one."
+   },
+   {
+    "of": "simple",
+    "saw": "A blue four-legged beast walks along while the green leg folded on its back swings down and replaces the brown one, which drops behind."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "cat-kernel",
+  "name": "Tainted cat",
+  "layer": "kernel",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Nicely animated, but it is just a cat with muddy paws and the prints are very faint."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The colour creeping up is a striking, strange thing to watch and clearly more than a cat being silly."
+   }
+  ],
+  "owner": null,
+  "does": "A hollow glass cat dips a paw in violet ink, and the ink climbs into its body to a level line. It licks and licks, the line only sloshes and never drops, and it leaves prints as it walks: once the kernel loads code it cannot vouch for, it stays marked until restart.",
+  "look": "A cat with bright green eyes, plum ears and a ringed tail, usually cream. The face and tail stay the same everywhere, while what the body is made of and how it holds together change with the place: hollow glass in one, two halves on a spring in another.",
+  "why": "A cat is read at a glance by anyone, and cats are famous for filling containers, walking through ink and hovering on fences. Each of those habits matches something a computer really does.",
+  "dup": "Duplicate check. No cat among the current critters or props (the Card Catalogue is a cabinet). An unbuilt \"taint indicators\" lamp panel was once suggested for the kernel.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A pale cat dips a paw in purple paint, turns purple from below as it licks, then walks off dripping."
+   },
+   {
+    "of": "v1",
+    "saw": "A cream cat steps in something purple and walks about leaving paw prints, crouching and turning."
+   },
+   {
+    "of": "v2",
+    "saw": "A pale cat dips a paw in purple paint, the colour climbs up its body, and it walks off half purple."
+   },
+   {
+    "of": "v1",
+    "saw": "A cream cat steps in something purple, licks its paw and walks off leaving prints."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "mode-hat-kernel-entry",
+  "name": "Two-hat runner",
+  "layer": "kernel-entry",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Clean and simple: which side of the line it is on sets its colour."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Crossing the line to get a crown is unmistakably a promotion or win."
+   }
+  ],
+  "owner": null,
+  "does": "Hops the line, changes cap, bows and hops home.",
+  "look": "A small round bot in a blue cap beside a painted yellow line. It hops over, the cap spins round to red, it takes a quick bow and hops back into blue.",
+  "why": "A program asking the system for something switches into a more powerful mode, and switches back afterwards.",
+  "dup": "Duplicate check. Syscall clerk walks the floor and never crosses anything; the hooded courier hops without changing.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a white ball robot with a blue cap, next to a yellow dash. It waddles along, hops over the dash, its cap swaps for a golden crown, it shows off, then the cap comes back. (after a moment)",
+    "A round white robot in a blue baseball cap. It walks by a yellow line, hops over it and its cap turns into a crown with sparkles, then on the way back it turns into a cap again. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "picky-toad-kernel-entry",
+  "name": "Picky toad",
+  "layer": "kernel-entry",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The filtering reads fine from shape and colour alone."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The cross makes the refusal unmistakable and adds very little."
+   }
+  ],
+  "owner": null,
+  "does": "When the square one bounces off, a red cross pops up and stays while the toad keeps its mouth shut.",
+  "look": "A squat toad with bars across its mouth. Small round flies slip between them, a square one bonks off, and the toad shuts its mouth flat.",
+  "why": "A program can be limited to a short list of requests, and anything else is turned away.",
+  "dup": "Duplicate check. Proof hound inspects what arrives; the toad never inspects, its mouth just only fits some. The seccomp prop is a fixture.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a frog whose mouth is a grille or sieve. A blue drop passes through its barred mouth, then a red block gets stuck, is rejected with an X and it shuts its mouth. (after a moment)",
+    "a frog with a barred slot mouth. It takes a small blue dot and swallows it fine, then a big red square that does not fit, gets an X, spits it out and clamps its mouth shut. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "slip-mouth-kernel-entry",
+  "name": "The slip-giver",
+  "layer": "kernel-entry",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The exchange is there but the cards, visitor and numbers are tiny and busy."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "A clean in and out that is easy to follow."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The red X makes it clear the request came back refused."
+   }
+  ],
+  "owner": null,
+  "does": "As its lid jumps a red cross pops up, drops onto the yellow ticket and is handed back with it.",
+  "look": "A squat red post box with one round dial for an eye, a flap for a mouth and two thin arms. Its belly is a little cupboard of numbered tags.",
+  "why": "When a program asks the system for something it cannot do, it does not crash. It gets back a minus number that says what went wrong.",
+  "dup": "Duplicate check. Nothing else shows a refused request. Near it: the signal jack, also a box, and the crash tombstone prop.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a red post box with one eye and arms. A letter flies into its slot, it thinks, then its lid pops with a red cross and it pulls out a yellow envelope marked with an X and throws it away. (at once)",
+    "a red British postbox with one eye and arms. A letter flies in and it swallows it, then it blows its lid off and spits out a yellow letter marked with a cross, which it throws away. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "two-face-post-kernel-entry",
+  "name": "The turncoat post",
+  "layer": "kernel-entry",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The fuzzy visitor and tiles add much to watch and the link is unclear."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "A nice clean peek but what it shows is unexplained."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The lock turning green says unlocked at a glance."
+   }
+  ],
+  "owner": null,
+  "does": "It wears a padlock that is shut and red on the sleepy face, and springs open and green when it turns to the wide-awake one.",
+  "look": "A striped gate post with a big drum for a head. One side is a sleepy face with a single shuttered window; the other has three wide eyes and a lit map.",
+  "why": "Some processors leaked secrets, so the system keeps two maps of its memory. A program sees the nearly empty one, and the full one appears only while the system is working.",
+  "dup": "Duplicate check. Nothing else is about keeping two maps. Near it: the filing cabinet prop for the maps themselves.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a lidded bin robot with a padlock on its head. It dozes locked, turns round, the padlock opens green and a face with eyes and teeth-like lights shows, then it locks and sleeps again. (after a moment)",
+    "a canister robot with a padlock on top. The padlock turns green and unlocks, the can spins around to show a face with three eyes and green teeth, then it turns back and locks red. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "ring-lizard-kernel-entry",
+  "name": "Ring lizard",
+  "layer": "kernel-entry",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Clear and gentle: it goes through the arch and what it carries changes. Why it changes is left open."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The tumbling is lively but the sorting is hard to see and the small legs make a noisy silhouette."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "Sorting is suggested but there are far too many cups and balls to follow."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The question turning into a tick reads instantly as being checked. It feels more like an icon doing the work than the creature."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A sand-and-brown lizard curled into a standing wheel with its tail in its mouth, with a belt of little cups running round its back. It stands between two boxes while blue balls ride over the top one way and green balls ride home underneath.",
+  "why": "Modern Linux lets a program and the kernel pass work through two shared ring-shaped queues, one for requests and one for results, without a separate call for each item. The armadillo lizard really does bite its tail to make a ring.",
+  "dup": "Duplicate check. No rolling or armoured lizard among the current critters; the gecko is a different shape.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a spiky caterpillar curled into a ring, like a hoop, around a question mark. The ring rolls through a little gate frame with a blue light on top; on the far side the question mark turns into a green check, and it rolls back. (after a moment)",
+    "a spiky caterpillar curled into a ring like a wheel. With a question mark in its middle it rolls through a narrow gate, the question mark turns into a green tick, then it rolls back. (at once)"
+   ]
+  },
+  "missed": "Both readers saw a sorting wheel, not requests going out and answers coming home at once."
+ },
+ {
+  "sketch": "signal-jack-kernel-entry",
+  "name": "Signal jack",
+  "layer": "kernel-entry",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "There are few parts, but the bare frame doesn't say door and the green ball doesn't say someone. The letter is too small to notice."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The clown peeking out with the letter shows nicely that it is waiting. The creature seems not to take the letter in the end, so the point is weaker."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The letter really changes hands, which makes a complete story. The bush adds nothing, and because the box stays shut you don't know it is waiting."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The waiting, the big readable letter and the handover are all easy to follow. The door and the two characters are enough, with nothing spare."
+   }
+  ],
+  "owner": null,
+  "does": "A letter flies into the box, which waits with its eyes over the rim and the letter sticking out. When the visitor comes out of the house, the clown springs up, hands it over, and the visitor takes it indoors.",
+  "look": "A pink and blue box on two stubby yellow feet. A letter drops into it and the lid stays shut while a visitor goes indoors, then it springs open with a clown holding out the letter once the visitor is back.",
+  "why": "A message sent to a running program waits, and is handed over at the moment the kernel is about to give control back to it. A wound-up toy that holds its surprise until the right moment shows that wait.",
+  "dup": "Duplicate check. No jack-in-the-box among the current critters. The signals flagpole in userspace is a prop in another layer.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A jack-in-the-box clown delivering a letter to a small house. A letter drops into the box, and the clown peeks out holding it and waits by the door. A little green alien comes out, the clown springs up in a party hat and hands the letter over, and the alien takes it inside. (after a moment)",
+    "A jack-in-the-box clown delivering mail to a little green alien's house. A letter drops into a toy box, a clown peeks out holding it and waits at a door. A green alien comes out, the clown springs up on his coil and hands over the letter, and the alien takes it back indoors. (after a moment)"
+   ]
+  },
+  "missed": "One of two readers didn’t see that the box waits for the visitor to come back out."
+ },
+ {
+  "sketch": "card-swapper-kernel-entry",
+  "name": "The inspector and its shadow",
+  "layer": "kernel-entry",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The grinning shadow makes the trick readable and gives a villain worth returning to, though the stage is busy."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The two-sided card delivers the surprise with just one character, and the sooty face lands the joke. The flip is brief to catch."
+   }
+  ],
+  "owner": null,
+  "does": "An inspector reads a card with a cup on it, looks away while it flips to a bomb, stamps it without looking and jumps.",
+  "look": "A tall robed inspector with a white round face, a monocle and a rubber stamp. Behind it, its own shadow on the wall grins and has long fingers.",
+  "why": "If a system checks a request and then goes back to read it again, the asker can change it in between. The fix is to take one copy and use only that.",
+  "dup": "Duplicate check. Nothing else is about a change between checking and using. Near it: the inspection desk prop for copying across the line.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A monocled figure with a red stamp inspects a mug picture while a horned shadow swaps in a bomb that blows up on them."
+   },
+   {
+    "of": "simple",
+    "saw": "A monocled figure looks at a mug card that flips into a bomb, stamps it and gets blasted."
+   },
+   {
+    "of": "simple",
+    "saw": "A monocled figure in a hat inspects a picture of a cup that turns out to be a bomb and blows up in its face."
+   },
+   {
+    "of": "v1",
+    "saw": "The same inspector works in front of a grinning shadow, gets blown up, then copies the cup and ticks it, and the shadow sulks."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "bottomless-bin-kernel-vfs",
+  "name": "Bottomless bin",
+  "layer": "kernel-vfs",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Simple and cute; the disc going in and then nothing inside is readable."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The puff shows what became of the thing inside, which finishes the story."
+   }
+  ],
+  "owner": null,
+  "does": "When it tips itself out to look, only puffs of dust fall where the paper should be.",
+  "look": "A dented tin bucket with two eyes and its handle for a brow, gulping crumpled paper. It tips itself upside down to check, finds nothing, and hops on.",
+  "why": "Anything written to /dev/null is simply thrown away.",
+  "dup": "Duplicate check. Empty Answer says yes to questions; this one swallows.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a bucket with eyes and feet. Little discs drop into the bucket one by one, then it tips over to dump them out in a puff of dust and stands up empty. (at once)",
+    "a grey metal bucket with eyes and feet. Bits of paper get tossed into it, then it tips over and dumps a cloud out, and stands up again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "gauge-crab-kernel-vfs",
+  "name": "Any-rail trolley",
+  "layer": "kernel-vfs",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Simple, but the wheel change is easy to miss and it looks like just hopping."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The arrows make the gauge change readable at a glance."
+   }
+  ],
+  "owner": null,
+  "does": "Arrows push outwards as its wheels spread to fit the wide track, and inwards as they close up again.",
+  "look": "A low orange bot on two pairs of wheels. It hops from a narrow track to a wide one, its wheels click outwards to fit, and it rolls on as before.",
+  "why": "One layer lets very different file systems be used in the same way.",
+  "dup": "Duplicate check. Snail changes house on each floor; this one changes only its wheels, in one place.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an orange rail handcart robot with eyes, on two pieces of track. It hops from the right track to the left, stretches its wheels wider to fit the wider rails, hops back and pulls them in again. (at once)",
+    "a little orange rail cart with eyes and big wheels. It sits on narrow track, hops over to a wider gap, stretches its axle out to fit the wide track, then hops back and squeezes narrow again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "lost-found-sack-kernel-vfs",
+  "name": "Old nameless-keeper",
+  "layer": "kernel-vfs",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The boxes ending up in numbered order is a clear result. The lamp, shelf, flying labels and numbers make a busy scene, and the sack hardly matters."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "A sack that hooks a parcel and stuffs it in is understood immediately. The puzzled look is carried by the eye alone, which is enough."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The sack is a funny character and the question mark shows it does not know what is in the parcel. The mark sits close to the parcel and is not really needed."
+   }
+  ],
+  "owner": null,
+  "does": "A patched sack waddles to a stray box, hooks it, turns it over to look for a name and tucks it inside.",
+  "look": "A huge patched sack with a stitched mouth, one button eye, thin legs and a long hooked arm. Spare boxes poke out of its seams.",
+  "why": "After a crash, a disk checker can find files that no folder points to any more. It puts them in a folder called lost+found and names each one by its number.",
+  "dup": "Duplicate check. Nothing else is about lost files. Near it: the lost puzzle piece in the linker.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A green money sack with one eye, a stitched mouth and a hook arm. It reaches out with the hook, picks up a small parcel, wonders about it, swings it up over its head and the parcel is gone; later a new one drops in. (after a moment)",
+    "a one-eyed patched green sack with a hook arm and stitched mouth. It hooks a little wrapped box, lifts it up beside itself and over its head, puzzles over it, and then the box is back on the ground. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "puffer-kernel-vfs",
+  "name": "Tethered pufferfish",
+  "layer": "kernel-vfs",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v3",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Pieces falling off is visible but the stick legs and debris look broken rather than intended."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Charming and fairly clear: the fish leaves its three carriers and comes back. The flat deflated pose is a bit odd."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The tethers and matching colours make the letting-go obvious at once. The thin flat shape in flight is weak."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Same pleasant action, but the sparkle and puff add nothing to it."
+   }
+  ],
+  "owner": null,
+  "does": "Three crabs snip its name ribbons one by one, and each cut lets out a puff of air. It stays up while one name is left; the last snip flattens it and it drifts away.",
+  "look": "A yellow pufferfish with big white eyes and orange fins. In one place it is a paper balloon with its own name ribbons, held down by crabs; in the other a pleated bellows hanging from puppet strings.",
+  "why": "A file can have several names and lasts until the last name is gone and nothing still holds it open. In a virtual machine, a driver can swell up to claim memory so the real machine can hand it elsewhere.",
+  "dup": "Duplicate check. No pufferfish among the current critters. The memory balloon idea already has two props (Balloon Pump in the virtual machine monitor, Balloon Compactor one ring down).",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a pufferfish on stilts or balloon strings held up by three crabs. Three crabs hold a pufferfish up by coloured tags, let go one after another, the fish drifts up, deflates with a puff and sinks back into their claws. (after a moment)",
+    "a pufferfish on three flags/sticks held up by three little crabs. The crabs let go of the sticks one by one, the puffer floats up with its sticks, then deflates with a puff of air and sinks back down for the crabs to catch it again. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "mount-pot-kernel-vfs",
+  "name": "Walking tree pot",
+  "layer": "kernel-vfs",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "Climbs onto a stump, opens its tree, folds it and leaves.",
+  "look": "A clay pot on two feet with a small folded tree. It hops onto a stump, the tree opens wide, and later it folds up and walks off.",
+  "why": "Mounting hangs a whole tree of files at one spot in the big tree, and it can be taken down again.",
+  "dup": "Duplicate check. Fern is saved by being held; nothing else carries a tree.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A walking flower pot with a sapling climbs onto a tree stump and briefly bursts into a full tree."
+   },
+   {
+    "of": "v1",
+    "saw": "A walking flowerpot with eyes sits on a stump and its sapling swells into a full tree, then shrinks back."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "long-shadow-kernel-vfs",
+  "name": "The mostly-gap giant",
+  "layer": "kernel-vfs",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The gauge, digits, lamp and lever bury a likeable face."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The big figure and small helper compete, and the hole and ring feel like symbols I am meant to decode."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The floppy dance alone has charm and reads at once."
+   }
+  ],
+  "owner": null,
+  "does": "A tall hollow outline walks with slow floating steps, stops, and watches a mote drift straight through its middle.",
+  "look": "A very tall lilac giant that is only an outline, with two small solid lumps and empty space everywhere else. A small dark visitor keeps it company beside a seesaw with a rock on it.",
+  "why": "A file can claim to be huge while taking very little room on the disk. Its empty stretches are never stored, and reading them gives zeros.",
+  "dup": "Duplicate check. Nothing else is about files with holes in them.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A purple outline figure bounces on a seesaw while a tiny dark critter below ends up holding a blue ring."
+   },
+   {
+    "of": "v1",
+    "saw": "A ladder-like purple creature hops on a seesaw beside a gauge, with a small critter and blue digits."
+   },
+   {
+    "of": "simple",
+    "saw": "A purple outline person dances loosely while a small yellow cog drifts past and through it."
+   },
+   {
+    "of": "v2",
+    "saw": "A hollow outline figure hops on a lever while a small dark imp underneath climbs into its middle and leaves with a ring."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "made-on-look-kernel-vfs",
+  "name": "The empty book",
+  "layer": "kernel-vfs",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "A visitor peers in, the covers swing open and draw its portrait and the time; it steps back and the page wipes, and the next look shows a later time.",
+  "look": "A walking lectern with a fat closed book for a head and two sleeping eyes on its covers. The spine reads zero.",
+  "why": "Some files in Linux are not stored anywhere. The system writes them at the moment you read them, so they always show how things are now.",
+  "dup": "Duplicate check. Nothing else is about files written as you read them. Near it: the log tape prop, which is a stored record.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A walking book with a sleeping face swings its covers open to show a dark sprite and a clock while a fuzzball watches."
+   },
+   {
+    "of": "v1",
+    "saw": "A walking book on a lectern-like pair of legs opens to show a creature and a clock while a small fuzzball watches from the side."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "night-sweeper-kernel-mm",
+  "name": "The sweeper",
+  "layer": "kernel-mm",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Still readable, but the closed eyes alone are faint."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The Zs make the sleep and wake cycle obvious."
+   }
+  ],
+  "owner": null,
+  "does": "Zs drift off it while it sleeps, stop as the crumbs pile up, and come back when it has swept them all and dozes off.",
+  "look": "A round blue dome with a broom for a skirt and one lamp on top. Asleep it is just a still dome.",
+  "why": "The kernel has a helper that sleeps while there is plenty of free memory and wakes to clear some out when it runs low.",
+  "dup": "Duplicate check. The thread bot zips and perches; this one sleeps and then shuffles slowly from side to side.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a woolly bobble hat creature. It sleeps while confetti falls, its bobble turns orange and it wakes, shuffles off the confetti, then dozes off again as the bobble goes dark. (at once)",
+    "a sleeping blue woolly hat or jellyfish dome with a fringe. It sleeps while coloured cubes gather around, wakes with its bobble lit orange, shuffles around cleaning up the cubes, then sleeps again. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "mm-wire-kernel-mm",
+  "name": "The empty promise",
+  "layer": "kernel-mm",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The wind blowing through is a nice way to say empty. The mass of thin wires is hard to look at, and the ball turning into a block is puzzling."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "It looks heavy and turns out to be hollow, which is a good idea. The panels, grid, ball and filling cells are too many steps to take in."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "A thought, then the wish fulfilled, is understood immediately and is sweet. One block and one box is all it needs."
+   }
+  ],
+  "owner": null,
+  "does": "An open cage with eyes daydreams of a box. The box drops out of the thought into the cage, it enjoys it for a moment, and then the box floats back to being only a thought.",
+  "look": "What looks like one massive golden block with a weight painted on it, four rod legs and one proud eye on a stalk. The paint is only a shell over nine empty compartments, and a compartment turns solid only when something lands in it.",
+  "why": "A program can be promised far more memory than it really gets. A real page is handed over only at the moment the program first uses it.",
+  "dup": "Duplicate check. Nothing with this idea found. The read-ahead hopper prop fetches early, which is the opposite.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "An empty glass box or cage with eyes, thinking of a yellow parcel. The box walks along thinking of a yellow parcel. The parcel drops into it, it closes its eyes contentedly, then the parcel rises out again and it goes back to thinking of it. (at once)",
+    "An empty glass tank or table frame with eyes. An open frame dreams of a yellow block in a thought bubble. The block drops into it, it closes its eyes contentedly, then the block floats out and it goes back to dreaming. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "buddy-pair-kernel-mm",
+  "name": "The pair",
+  "layer": "kernel-mm",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "They hop along in exact step, click together into one square, rest, split and hop back.",
+  "look": "Two golden halves with a teal stripe down the side where they meet, one eye and two feet each. They are mirror images.",
+  "why": "The kernel hands out memory in blocks that split into two matching halves. When both halves are free again, they join back into one.",
+  "dup": "Duplicate check. The buddy rack in this layer is a still prop, and the loose floor is a whole crowd of tiles.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "Two yellow half-blocks with eyes shuffle together, merge briefly and part again."
+   },
+   {
+    "of": "v1",
+    "saw": "Two halves of a yellow block creature with eyes hop together, squeeze into one and part again."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "mm-squeeze-kernel-mm",
+  "name": "The squeeze-box",
+  "layer": "kernel-mm",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The press is just as good, but the grey stand is one more thing to decode and sits empty for half the loop."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Walking up and swallowing the stack makes the creature do the work, and it reads as eating."
+   }
+  ],
+  "owner": null,
+  "does": "It crouches, scoops a page off the floor, screws itself flat, waddles back, then springs open and tosses the page out at full size. No shelf.",
+  "look": "A walking flower press: two wooden boards for jaws, wing nuts that screw themselves down, and one eye on top. A fat page goes in and is pressed to a sliver.",
+  "why": "Before moving memory out to the slow disk, the system can squash it and keep it close by. When it is wanted again it is unsquashed.",
+  "dup": "Duplicate check. No compression idea found in this layer. The swap tank prop is the disk this avoids.",
+  "strangers": [
+   {
+    "of": "simple",
+    "saw": "A little wooden table-creature raises its top, walks over a paper stack and presses it flat inside itself."
+   },
+   {
+    "of": "v1",
+    "saw": "A wooden table-creature takes a paper stack off a tipping stand and presses it flat inside itself."
+   },
+   {
+    "of": "simple",
+    "saw": "A one-eyed walking desk lifts its lid, takes in a stack of paper and presses it flat."
+   },
+   {
+    "of": "v1",
+    "saw": "The same desk takes its paper from a small stand that tips to hand it over."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "mm-tiles-kernel-mm",
+  "name": "The loose floor",
+  "layer": "kernel-mm",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The merge still lands, but the post just stands there and reads as a part someone forgot to explain."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The big single eye is a real payoff after the fidgety crowd, and nothing else competes with it."
+   }
+  ],
+  "owner": null,
+  "does": "The tiles gather into one big square with one eye, which takes a deep breath and sneezes itself apart. No post or arm.",
+  "look": "Little cream tiles with a lamp each and two stubby feet mill about on the floor. When they climb into a square they close up into one slab with one big lamp.",
+  "why": "Memory is handed out in small pages, and the system can gather many of them into one huge page that is quicker to look up. It can split it again when it has to.",
+  "dup": "Duplicate check. No huge page idea found in the game. The buddy rack prop splits and joins blocks by halves, a near idea.",
+  "strangers": [
+   {
+    "of": "simple",
+    "saw": "A crowd of little one-eyed tiles shuffles about, lines up into a grid and fuses into one big eyed block that splits apart again."
+   },
+   {
+    "of": "v1",
+    "saw": "The same crowd of tiles gathers into one big eyed block beside a post with a red knob."
+   },
+   {
+    "of": "simple",
+    "saw": "A crowd of small one-eyed tiles on legs marches, lines up, merges into one big eyed square, splits into strips and scatters."
+   },
+   {
+    "of": "v1",
+    "saw": "The same kind of tile crowd assembles into a block with a big eye beside a lamp post with a red light."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "cow-kernel-mm",
+  "name": "Copy-on-write cow",
+  "layer": "kernel-mm",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The splitting into two proper cows is cheerful and easy to read, with the grass shrinking as they eat."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The rising block is visible, but it reads as a part being swapped rather than something a creature does."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The floating cards look like interface panels stuck on a cow."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The head disappearing into the flank is strange and the single orange square is easy to miss."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A cow built out of square tiles, cream and black, with a square head, yellow horns and a pink muzzle at each end of one body. It never tears in two: only the one square that somebody changes is made twice.",
+  "why": "Computers let two programs share one copy of memory and only make a second copy when one of them writes to it. You can watch that happen without knowing the word, and the initials spell cow.",
+  "dup": "Duplicate check. No cow, and no copy-on-write creature or prop, found in the game.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A cow with a head at each end grazes and splits into two cows, one patched orange."
+   },
+   {
+    "of": "simple",
+    "saw": "A blocky two-headed cow tucks one head into its body and one patch turns orange."
+   },
+   {
+    "of": "v3",
+    "saw": "A blocky two-headed cow carries a framed tile that duplicates into an orange one."
+   },
+   {
+    "of": "v2",
+    "saw": "A blocky two-headed cow raises a cube from its back that turns orange."
+   }
+  ],
+  "missed": ""
+ }
+]

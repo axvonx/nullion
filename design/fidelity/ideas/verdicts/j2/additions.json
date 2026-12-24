@@ -1,0 +1,26 @@
+[
+ {
+  "layer": "libraries",
+  "name": "The tag-along books",
+  "does": "One tiny book trots in on two feet with a string tied to its back. The string pulls in a bigger book, then a bigger one, then a whole toppling cartload. The tiny one looks round, surprised.",
+  "means": "Transitive dependencies: you add one small library, and it brings along every library it needs, and all the ones those need. The tiny book comes in with a whole train behind it.",
+  "why_here": "Everyone who has installed a package has watched this happen, and nothing in the Libraries shows it. The ant shows how much can rest on one small thing; this is the other half, how much one small thing drags in.",
+  "simple_because": "One little walker, one string, one surprise. No signs needed."
+ },
+ {
+  "layer": "linker",
+  "name": "The shared socket",
+  "does": "A low, long power strip on stubby legs lies dozing. Three little lamps run up one after another and plug in their tails, and each lights up. It stays the same one strip under all three.",
+  "means": "Shared library (a .so or .dll file): one copy in memory serves every program that uses it, instead of each carrying its own. Three lamps light up from one strip.",
+  "why_here": "It is the reason a dynamic linker exists, and none of the critters here show it. It also suits a room full of cables and sockets.",
+  "simple_because": "Everybody knows what plugging in does, and the only event is a lamp coming on."
+ },
+ {
+  "layer": "userspace",
+  "name": "The grep magnet",
+  "does": "A red horseshoe magnet on two feet walks along a row of mixed blocks. Only the steel ones jump up and stick to it, and the others stay where they are. It shakes them off in a neat row.",
+  "means": "The grep command: it goes through a text line by line and prints only the lines that match what you asked for. The magnet passes over everything and picks up only one kind.",
+  "why_here": "After the pipe, grep is the tool most people meet first at a command line, and with the umbrella gone there is room for one more everyday command. It would make a good neighbour for the pipe inchworm.",
+  "simple_because": "A magnet that picks out the metal is understood by anyone, with no sign."
+ }
+]

@@ -1,0 +1,165 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "rut-roller-jit--rev",
+  "sketch": "rut-roller-jit",
+  "layer": "jit",
+  "moved_from": "",
+  "name": "Rut roller",
+  "start_from": "v1",
+  "picture": "ideas/c1/rut-roller-jit.webp",
+  "code": "ideas/c1/sketches.js",
+  "older": false,
+  "means": "Hot path: the stretch of code that runs most often is called hot, and it is the part worth compiling into fast machine code. The ball goes round the same ring until the groove glows.",
+  "does_now": "It runs its ring faster each lap until the groove glows, then naps.",
+  "look": "A round iron ball on two little feet that trots round one small ring. The groove starts to glow, the ball goes quicker, then it stops for a nap while the groove cools.",
+  "reviewer": "Wear and heat are the right picture and he is funny. I agree he lacks go: he waddles upright at every speed, and the nap ends it on the wrong note. Nothing happens because the path got hot, either.",
+  "work": "Start with one plodding lap on foot. As the groove heats up he leans in and leaves sparks; when it glows brightest the groove snaps into a smooth steel rail, he tucks in his feet and rolls as a blur. End with a skid and a dizzy wobble, no nap.",
+  "owner": {
+   "pick": "change",
+   "version": "v1",
+   "note": "haha, a silly guy. it just doesn't feel very \"active\"/dynamic in running"
+  },
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A grey round one-eyed-pair bird or ball on a ring track. It runs laps around the ring, which heats up and catches fire, then it stops and falls asleep and the fire dies down. (at once)",
+    "a grey round bot walking a circular stove burner. It walks round and round, the ring heats up into flames, it gets tired and falls asleep, and the fire dies down. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "loop-unroller-jit--rev",
+  "sketch": "loop-unroller-jit",
+  "layer": "jit",
+  "moved_from": "",
+  "name": "The unrolling drum",
+  "start_from": "simple",
+  "picture": "ideas/c1/loop-unroller-jit--simple.webp",
+  "code": "ideas/c1/sketches.js",
+  "older": false,
+  "means": "Loop unrolling: the compiler writes several rounds of a loop out one after another, so the program stops less often to ask whether it is finished. The wheel is the loop, and it literally unrolls to do four prints in one go.",
+  "does_now": "The wheel rolls, uncurls flat, stamps four glowing prints at once and curls up again, with no flag and no slabs.",
+  "look": "A drum of iron links with a heavy stamp on every other one and a chequered flag on its hub. It can uncoil into a long flat bar.",
+  "reviewer": "Anyone who knows the term will smile, and it is a fine movement even for those who do not.",
+  "work": "Show the slow way first: while it is still a wheel, let it leave one print per turn. Then the four at once has something to be compared with.",
+  "owner": {
+   "pick": "keep",
+   "version": "simple",
+   "note": ""
+  },
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A wheel of orange feet with a flag rolls over purple pads, unrolls into a flat strip and stamps all four."
+   },
+   {
+    "of": "simple",
+    "saw": "A wheel of orange feet rolls, flattens into a walking strip, then curls back up leaving yellow prints."
+   },
+   {
+    "of": "v1",
+    "saw": "A wheel with red pads and a flag rolls onto tiles, flattens into a bar and lights all four at once."
+   },
+   {
+    "of": "simple",
+    "saw": "A wheel with red feet rolls along, lays itself flat, then curls back into a wheel and leaves glowing marks."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "sweep-shears-linker--rev",
+  "sketch": "sweep-shears-linker",
+  "layer": "jit",
+  "moved_from": "linker",
+  "name": "Dead code shears",
+  "start_from": "simple",
+  "picture": "ideas/c1/sweep-shears-linker--simple.webp",
+  "code": "ideas/c1/sketches.js",
+  "older": false,
+  "means": "Dead code elimination: the compiler removes work whose result is never used. The shears find the one thread that leads to nothing and snip it off.",
+  "does_now": "The shears walk up to a loose thread tied to nothing, snip it and trot on.",
+  "look": "A tall pair of shears that walks on its red handles with its blades held up like a beak. It minds a hanging mobile of paper shapes.",
+  "reviewer": "A fine character in the wrong place: a dynamic linker loads whole libraries and does not trim them. An optimising JIT compiler removes dead code all the time, and nobody there shows it yet.",
+  "work": "Move it to the JIT compiler. Hang two threads instead of one: a bright one that ends in a small lit bulb, and the grey one that ends in nothing. The shears look at both, snip only the grey one, and the bulb stays lit.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A pair of red scissors hops between a coloured mobile and a grey one, and snips the grey one down."
+   },
+   {
+    "of": "simple",
+    "saw": "Scissors with little eyes stand on a block, lean over, cut a string holding a grey bead, and watch it fall before it hangs again."
+   },
+   {
+    "of": "v1",
+    "saw": "Red scissors walk along a shelf and snip the string of a grey hanging mobile while a coloured one stays."
+   },
+   {
+    "of": "simple",
+    "saw": "Scissors with eyes hop along a block and snip the string that holds up a grey bead."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "mole-linker--rev",
+  "sketch": "mole-linker",
+  "layer": "linker",
+  "moved_from": "",
+  "name": "Shuffle mole",
+  "start_from": "sign",
+  "picture": "ideas/d3/mole-linker--sign.webp",
+  "code": "ideas/d3/sketches.js",
+  "older": false,
+  "means": "Address space layout randomisation (ASLR): libraries are loaded at a different random address each time a program runs, so an attacker cannot guess where they are. The die picks which hole the mole comes up from.",
+  "does_now": "A die tumbles from one shut hole to another, that lid opens and the mole pops up there.",
+  "look": "A plum-coloured mole with a big pink nose and pink digging paws. In one place it carries its own hole about, a flat black disc it peels off the floor and slaps down somewhere else; in the other it tunnels into a fence, surfaces seeing stars and presses a button to get through.",
+  "reviewer": "Popping up somewhere new each time is exactly the idea, and the die shows that the place is chosen by chance.",
+  "work": "Make the die about half as large again, and hold it still on the chosen lid for a moment before the lid opens. Otherwise leave it alone.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a mole popping out of holes, with a die. A die rolls and the mole pops up from whichever hole, as if the die picks it. (after a moment)",
+    "a mole popping out of holes, with a die. A die is thrown and then the mole pops out of one of the three lids, different each time. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "blobfish-linker--rev",
+  "sketch": "blobfish-linker",
+  "layer": "linker",
+  "moved_from": "",
+  "name": "Half set",
+  "start_from": "v2",
+  "picture": "ideas/versions/blobfish-linker/v2.webp",
+  "code": "ideas/c10/sketches.js",
+  "older": false,
+  "means": "Program sections: a finished program file is divided into .text (its instructions), .data (values set at the start) and .bss (space that starts as zeros). The fish is halfway from the soft blob higher up to the firm fish far below, as code settles into fixed parts.",
+  "does_now": "Faded to a dusty pink, with a proper head and one fin, it rows itself once round under the section names .text, .data and .bss, then sags, dizzy, and pops back up.",
+  "look": "A soft fellow with small dark eyes, a big droopy nose and a downturned mouth. High up it is a pink wobbling lump, lower down it has set halfway and faded to a dusty pink, and at the bottom it is a firm little silver-grey fish.",
+  "reviewer": "It is the middle step of your fish that firms up on the way down, and the three names are right for this place. On its own it says little, because the words float about without belonging to the fish.",
+  "work": "Attach the words to the fish: three evenly spaced labels that stream from its tail in the fixed order .text, .data, .bss and follow it round. Make them a little larger and never fade one halfway. Keep the dizzy sag at the end.",
+  "owner": null,
+  "strangers": [],
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "linker",
+  "name": "The shared socket",
+  "does": "A low, long power strip on stubby legs lies dozing. Three little lamps run up one after another and plug in their tails, and each lights up. It stays the same one strip under all three.",
+  "means": "Shared library (a .so or .dll file): one copy in memory serves every program that uses it, instead of each carrying its own. Three lamps light up from one strip.",
+  "why_here": "It is the reason a dynamic linker exists, and none of the critters here show it. It also suits a room full of cables and sockets.",
+  "simple_because": "Everybody knows what plugging in does, and the only event is a lamp coming on."
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "name": "Request-merging hedgehog",
+  "layer": "kernel-block",
+  "does": "",
+  "why": "Before asking a disk for data, the system glues requests for neighbouring places into one bigger request. Only neighbours join, which is why the lone crate stays."
+ },
+ {
+  "name": "Many-queue octopus",
+  "layer": "kernel-block",
+  "does": "Sits upright with eight numbered parcels held high, then lets them go one at a time in a jumbled order.",
+  "why": "An animal with many arms is a natural picture of many things handled at once. The same face turns up wherever the computer is juggling."
+ },
+ {
+  "name": "Queueing rabbits",
+  "layer": "kernel-sched",
+  "does": "The copies line up and take turns hopping, only one moving at a time.",
+  "why": "“Wabbit” is old hacker slang for a program that does nothing but copy itself. Catching it at three is a small event."
+ },
+ {
+  "name": "Spinlock pup",
+  "layer": "kernel-arch",
+  "does": "Spins after its tail until it blurs into a ring, stops when the bone is let out, then trots off with it.",
+  "why": "Computers like to get ahead of you: a browser loads the next page early, and a processor guesses which way a program will go. Waiting can look just as busy, as when a processor spins in a loop asking whether it may go yet."
+ },
+ {
+  "name": "Grace-period snake",
+  "layer": "kernel-arch",
+  "does": "Slides out of its sleeve of old skin and waits behind it while three passengers still ride on top; they climb down one by one, only then does the empty skin crumple, and the snake comes round into a fresh one.",
+  "why": "The kernel can put a new version of some data in place at once, while programs that are still reading the old one carry on undisturbed. The old version is thrown away only after the last of them has finished."
+ },
+ {
+  "name": "Plug octopus",
+  "layer": "drivers",
+  "does": "Walks on its arms, several ending in big plugs; rears one up and drives it into a wall socket, which sparks and lights green.",
+  "why": "An animal with many arms is a natural picture of many things handled at once. The same face turns up wherever the computer is juggling."
+ }
+]

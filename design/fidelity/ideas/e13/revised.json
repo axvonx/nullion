@@ -1,0 +1,65 @@
+[
+ {
+  "sketch": "held-moth-ring-2",
+  "rev": "held-moth-ring-2--rev",
+  "differs": "It flutters among falling drops until moth and drops all stop dead in the air and lose their colour, while a small gear turns. Then the colour comes back and it finishes the very same wingbeat.",
+  "done": "The stop is now long and total, with falling water frozen beside the moth, and a gear shows that something else is at work meanwhile.",
+  "means": "System management interrupt: the processor drops into its hidden mode, every program stops mid-step, and then all of it carries on unaware. The moth and the drops are the programs, halted and resumed at the same instant; the gear is the hidden mode doing its work."
+ },
+ {
+  "sketch": "magpie-ring-2",
+  "rev": "magpie-ring-2--rev",
+  "differs": "It slips out from behind the clock, pulls a gold slice out of the face and carries it back behind. The hand comes round to the dark gap and jumps straight over it.",
+  "done": "The slice no longer grows back: the thief hides behind the clock with it, the hand skips the hole, and the dial then turns to a fresh side for the next round.",
+  "means": "SMI latency, or stolen time: while the hidden mode runs, the operating system loses that stretch and is never told. The magpie takes a slice of time, and the clock's hand skips the gap as if nothing were missing."
+ },
+ {
+  "sketch": "meerkats-ring-2",
+  "rev": "meerkats-ring-2--rev",
+  "differs": "Three pop up at once, then turn and stare at the fourth hole, which stays empty. When the last one finally appears, all four duck down together.",
+  "done": "The last meerkat is now late, the others visibly wait for it, and the full row goes down together.",
+  "means": "SMM rendezvous: when the interrupt arrives, every processor core is called in, and the work usually waits until the last one has turned up. The three staring at an empty hole are the cores that must wait for the late one."
+ },
+ {
+  "sketch": "goat-ring-2",
+  "rev": "goat-ring-2--rev",
+  "differs": "It paws the ground, lowers its head and smashes through a barrier with a no-entry sign on it. It strolls back through the hole, and only then does the barrier go up again.",
+  "done": "One smash per round, with a long look at the wreck, and a no-entry sign so that it is plainly being refused.",
+  "means": "The unmaskable system management interrupt: the operating system can hold off ordinary interrupts, but it has no way to refuse this one. The goat goes straight through the no-entry barrier."
+ },
+ {
+  "sketch": "elephant-ring-2",
+  "rev": "elephant-ring-2--rev",
+  "differs": "It flaps its big ears like fans at a red-hot chip until the chip turns blue, then shuts its eyes, pleased.",
+  "done": "The ice cube is gone; the ears are bigger and do the cooling themselves, which earns the name back.",
+  "means": "Hidden housekeeping: on many machines, laptops above all, the hidden mode has handled temperature and fan chores behind the operating system's back. The elephant cools a hot chip without being asked."
+ },
+ {
+  "sketch": "pretend-typewriter-smram",
+  "rev": "pretend-typewriter-smram--rev",
+  "differs": "It types away until a USB plug on a cord slips out from under its skirt like a tail. All its keys look round at the plug, and it whips it back out of sight.",
+  "done": "It moves to Ring -2, and the sneakers have become a USB plug, so what it hides is that it is really a modern keyboard.",
+  "means": "USB legacy keyboard emulation: the hidden mode catches old software reaching for an old-style keyboard and answers on behalf of a modern USB one. The antique typewriter is what the old software sees; the USB plug is what is really there."
+ },
+ {
+  "sketch": "sandglass-runner-me-minix-kern",
+  "rev": "sandglass-runner-me-minix-kern--rev",
+  "differs": "Its sand runs out, so it stops, looks up and taps a foot. A gloved hand comes down from above, turns it over, and the sand runs again.",
+  "done": "It no longer turns itself over: it waits, and a hand from outside does it.",
+  "means": "Time slices, with the policy kept outside the kernel: the MINIX kernel notices that a program has used up its turn, and a separate scheduler program decides what happens next. The sand running out is the turn ending; the hand is the scheduler."
+ },
+ {
+  "sketch": "glove-box-me-minix-kern",
+  "rev": "glove-box-me-minix-kern--rev",
+  "differs": "One glove throws a big switch inside the glass and a lamp on the roof lights up. The box rocks with delight, and the other glove switches it off again.",
+  "done": "The ball is gone; the gloves now work a real switch, and the lamp shows that it did something.",
+  "means": "Drivers kept away from the hardware: a MINIX driver is an ordinary program, so it asks the kernel to touch the device's controls for it. A glove box is how you handle something without being able to touch it directly."
+ },
+ {
+  "sketch": "pantograph-me-minix-kern",
+  "rev": "pantograph-me-minix-kern--rev",
+  "differs": "One arm follows a house that is already drawn, while the other draws the same house on the empty slate across the wall. Then it tips the copy's slate over to a clean side.",
+  "done": "The left house is there from the start and stays, so you can tell the original from the copy.",
+  "means": "Message copying: each program has its own memory and cannot see its neighbour's, so the kernel copies a message from one to the other. The wall keeps the two apart; the eye on top reads the house on one side and draws it on the other."
+ }
+]

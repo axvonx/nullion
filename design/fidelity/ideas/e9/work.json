@@ -1,0 +1,278 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "sch-sofa-kernel-sched--rev",
+  "sketch": "sch-sofa-kernel-sched",
+  "layer": "kernel-sched",
+  "moved_from": "",
+  "name": "The long sofa",
+  "start_from": "sign",
+  "picture": "ideas/d7/sch-sofa-kernel-sched--sign.webp",
+  "code": "ideas/d7/sketches.js",
+  "older": false,
+  "means": "The convoy effect: one long job holds the processor while many quick ones wait behind it, far longer than their own work takes. The sofa is the long job and the little wind-up toy is a quick one.",
+  "does_now": "The little block runs at the long sofa twice and bumps off it, because the sofa is in the way. The sofa wakes up, steps aside and the block zips past.",
+  "look": "A very long plum sofa on eight little legs, inching through a narrow door. Three small wind-up cubes hop up and down behind it.",
+  "reviewer": "The bump and the dash are funny and clear, and it is a real scheduling problem. With a single toy, though, it shows somebody in the way and not a queue.",
+  "work": "Have three little toys pile up behind the dozing sofa one after another, then all zip under it in a row when it lifts. Keep the straight front view and leave out the door.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A purple sofa with big eyes, and a little yellow wind-up toy. The sofa is dozing. The toy bumps into it twice, the sofa wakes and lifts itself, and the toy dashes underneath to the other side. Then it all happens again the other way. (after a moment)",
+    "A purple sofa with big eyes, and a small yellow wind-up toy. The wind-up toy bumps into the dozing sofa until it wakes up and lifts itself, then the toy zooms underneath to the other side. The sofa dozes off and it happens again the other way. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "sch-tongs-kernel-sched--rev",
+  "sketch": "sch-tongs-kernel-sched",
+  "layer": "kernel-sched",
+  "moved_from": "",
+  "name": "The stuck pair",
+  "start_from": "sign",
+  "picture": "ideas/d7/sch-tongs-kernel-sched--sign.webp",
+  "code": "ideas/d7/sketches.js",
+  "older": false,
+  "means": "Deadlock: two tasks each hold something the other needs, and neither lets go, so both wait for ever. Each figure holds a ball and grabs for the other's, and the padlock marks the moment they are stuck.",
+  "does_now": "When neither will let go, a padlock snaps shut over the tangle. It springs open and drops as the blue one dozes off.",
+  "look": "Two tall pairs of tongs walking on their handles, each with one big eye at the rivet. Each holds one ball and grabs for the other.",
+  "reviewer": "Strangers saw who holds what and that they are stuck, which is the whole idea. The only untrue part is that one of them politely gives in: a real deadlock does not end by itself.",
+  "work": "Hold the locked moment for about half the loop. End it from outside: the blue one vanishes in a puff, as a killed task would, the lock opens, and a fresh blue one walks in with its ball.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "two one-eyed stick creatures, orange and blue, each holding a ball. They reach for each other's ball and get tangled with a padlock over them, then the blue one gives up and lets go, the orange one gets both, and hands it back. (at once)",
+    "two stick-limbed eye creatures, orange and blue, each holding a ball. They reach for each other's ball and get tangled, a padlock appears, the blue one gives up and collapses, the lock opens and the orange takes the ball, then they reset. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "sheep-kernel-sched--rev",
+  "sketch": "sheep-kernel-sched",
+  "layer": "kernel-sched",
+  "moved_from": "",
+  "name": "Thundering herd",
+  "start_from": "v2",
+  "picture": "ideas/versions/sheep-kernel-sched/v2.webp",
+  "code": "ideas/a5/sketches.js",
+  "older": true,
+  "means": "The thundering herd problem: many sleeping tasks are woken for one piece of work that only one can take, and the rest woke for nothing. The whole flock runs to a single tuft of grass.",
+  "does_now": "",
+  "look": "One woolly cloud on a dozen thin legs, with five sleeping heads on long necks, each neck its own colour. A tuft of grass appears, all five necks lunge at once and knot across the cloud, one mouth gets it and the rest untangle.",
+  "reviewer": "The real name and the picture agree, and it comes from how the kernel wakes sleeping tasks. Strangers saw the rush, but not that only one sheep gets to eat.",
+  "work": "Let one sheep swallow the whole tuft in one bite while the other four arrive, stare at the bare ground and trudge back. No signs needed.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "Five pastel sheep doze, wake to gather round a tuft of grass, then drift back to sleep."
+   },
+   {
+    "of": "v1",
+    "saw": "Pastel sheep, some stuck together in pairs, wake and crowd a tuft of grass."
+   },
+   {
+    "of": "v3",
+    "saw": "One large woolly body with five coloured heads on long necks tangles itself reaching for grass."
+   },
+   {
+    "of": "v1",
+    "saw": "Five pastel sheep sleep, wake, crowd a tuft of grass and drift back to sleep, turning their heads about."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "tortoise-kernel-sched--rev",
+  "sketch": "tortoise-kernel-sched",
+  "layer": "kernel-sched",
+  "moved_from": "",
+  "name": "Priority-inheritance tortoise",
+  "start_from": "v1",
+  "picture": "ideas/versions/tortoise-kernel-sched/v1.webp",
+  "code": "ideas/a10/sketches.js",
+  "older": true,
+  "means": "Priority inheritance: when an important task waits for a lock that an unimportant one holds, the holder borrows the higher priority until it lets go. The key is the lock, the crown is the borrowed priority, and the tortoise hurries while it wears it.",
+  "does_now": "",
+  "look": "A green tortoise with a yellow cheek patch and big sleepy eyes, the same face in every place. What changes is the body around it: borrowed bird legs, a brick shell, a vault with a folding neck, a swivelling set of flippers under two heads, or a second head for a tail.",
+  "reviewer": "Key, crown and speed are a good simple chain, and it is the cure that rescued the Mars Pathfinder lander in 1997. But the crown now falls from the sky, so the “inheritance” is missing.",
+  "work": "Add only the red bird from version 2, waiting at one side with the crown on. It tosses the crown to the tortoise and gets it back together with the key. No gate, no lock.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v3",
+    "saw": "A long-legged red bird and a turtle with a key in its mouth swap legs while a striped barrier with a padlock goes up."
+   },
+   {
+    "of": "v2",
+    "saw": "A turtle with a key trades a crown with a red bird at a barrier until the bar lifts."
+   },
+   {
+    "of": "v1",
+    "saw": "A turtle with a key in its mouth trudges along, catches a falling crown and speeds up."
+   },
+   {
+    "of": "v1",
+    "saw": "A tortoise with a key in its mouth gets a crown that drops on it and speeds off, then loses the crown."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "b6-r1-key-ring-1--rev",
+  "sketch": "b6-r1-key-ring-1",
+  "layer": "kernel-sched",
+  "moved_from": "ring-1",
+  "name": "The key keeper",
+  "start_from": "sign",
+  "picture": "ideas/d10/b6-r1-key-ring-1--sign.webp",
+  "code": "ideas/d10/sketches.js",
+  "older": false,
+  "means": "Spinlock: threads that wait for a lock do not sleep, they spin in place until it is free. Only the top with the key gets its turn; the others keep spinning.",
+  "does_now": "Three spinning tops drift about, and the key one of them wears as a hat hops on to the next.",
+  "look": "Four spinning tops share a turntable and one big key. A crane lifts away the top that has the key, and the others spin themselves into a steaming wobble until it comes back and passes the key on.",
+  "reviewer": "It was made for a rarer trouble, a virtual processor paused while holding the lock, and nothing in the picture shows a pause. What it does show, spinning while you wait for the key, is a spinlock, which every kernel programmer knows. I would let it be that, among the other locks in the scheduler.",
+  "work": "Move it. Show the version with the spin marks, and let the top that has the key stand still and look pleased while the others whirl, so that it does not repeat the drummers' key in the runtime.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "three spinning tops with a golden key. Three tops spin and take turns wearing the key, which hops from one to the next. (at once)",
+    "three spinning tops with faces and one gold key. The key hops from one spinning top to another, taking turns. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "kernel-sched",
+  "name": "The fair jug",
+  "does": "A plump jug walks along three glasses, one red, one yellow, one blue. It always pours a little into the emptiest one, looks again, and pours into whichever is lowest now.",
+  "means": "Fair scheduling: processor time goes to whichever task has had the least so far. The glasses are the tasks and the water is their time.",
+  "why_here": "Replaces the three-legged walker. Fairness is the main idea of the Linux scheduler, and the robin only shows equal turns.",
+  "simple_because": "Everybody knows how to share out a drink fairly, and the levels show the rule without a sign."
+ },
+ {
+  "kind": "redraw",
+  "draw": "arch-mosaic-kernel-arch--rev",
+  "sketch": "arch-mosaic-kernel-arch",
+  "layer": "kernel-arch",
+  "moved_from": "",
+  "name": "The bookmark face",
+  "start_from": "simple",
+  "picture": "ideas/c3/arch-mosaic-kernel-arch--simple.webp",
+  "code": "ideas/c3/sketches.js",
+  "older": false,
+  "means": "Saving and restoring registers: when an interrupt arrives, the values the processor was holding are pushed onto a stack, then put back exactly as they were. The nine blocks are the values and the pole is the stack.",
+  "does_now": "Halfway through a blink the face stacks itself into a pole, hops aside and back, rebuilds, and finishes the blink. No caller or stand-in.",
+  "look": "A face made of nine floating blocks, with two dark ones for eyes. It can stack itself into a pole and put itself back exactly.",
+  "reviewer": "Blocks going onto a stack and coming back in reverse is close to the real thing, and the unfinished blink is a neat touch. At present it has no reason to do it, so it reads as a toy.",
+  "work": "Give it a cause: a small spark zips in, the blocks stack up out of its way, the spark spins once in the free space and leaves, and the face rebuilds and finishes its blink. No warning sign or white grid.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a block of coloured bars with two eyes, like stacked Tetris pieces. Its pieces fly off one by one and rebuild into a single tall column, a red warning appears, then they go back to the wide block. (after a moment)",
+    "three columns of coloured blocks with eyes. The three side-by-side stacks take themselves apart and pile into one tall tower, set off a red alert, then unstack back to three. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "arch-sign-kernel-arch--rev",
+  "sketch": "arch-sign-kernel-arch",
+  "layer": "kernel-arch",
+  "moved_from": "",
+  "name": "The flip sign",
+  "start_from": "sign",
+  "picture": "ideas/d7/arch-sign-kernel-arch--sign.webp",
+  "code": "ideas/d7/sketches.js",
+  "older": false,
+  "means": "A torn read, and the sequence lock (seqlock) that catches it: a value read halfway through a change is nonsense, so the reader throws it away and reads again. The red cross marks the half-changed number and the green tick the finished one.",
+  "does_now": "Caught halfway through a flip, the number board gets a red cross. Once the flip is finished it gets a green tick.",
+  "look": "A two-digit flip sign on jointed legs, with a lamp that lights while it is changing. A camera on a stalk grows out of the same frame.",
+  "reviewer": "Half-changed is wrong, finished is right: that reads without words. It suits the subject well, since Linux guards its own clock this way. The wrong number is only a smear now and should be a number you can read.",
+  "work": "Flip one digit at a time: 19, then 29 under the red cross, then 20 under the tick. That way the wrong value looks real, which is the danger.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a teal flip clock on legs. It shows 17, flips to a jumbled number with a red X, finishes on 24 with a green check, and flips back to 17. (after a moment)",
+    "a teal flip-clock creature with eyes and legs. Its number flips from 17 to 24, shows a red cross while mid-flip, then a green tick on 24, and flips back to 17. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "arch-tumble-kernel-arch--rev",
+  "sketch": "arch-tumble-kernel-arch",
+  "layer": "kernel-arch",
+  "moved_from": "",
+  "name": "The three nets",
+  "start_from": "sign",
+  "picture": "ideas/d7/arch-tumble-kernel-arch--sign.webp",
+  "code": "ideas/d7/sketches.js",
+  "older": false,
+  "means": "Triple fault: on a PC processor, if handling an error fails, and handling that failure fails as well, the machine resets. Each net is one attempt to catch the ball, and after the third miss everything restarts.",
+  "does_now": "All three nets miss the ball, the tower goes dark and vanishes, and a restart arrow spins while it builds itself again from the foot.",
+  "look": "A thin blue tower with three netted hoops one above another and a lamp eye on top. It bounces a white ball in the highest net.",
+  "reviewer": "Three chances and then a restart is exactly right, and people who know the term will smile. Strangers had to work it out, because the nets seem to pass the ball down on purpose.",
+  "work": "Make each net visibly fail: the bottom rips open as the ball drops through. After the third, go fully dark for a beat, then show the restart arrow.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a blue rack of basketball hoops with an eyeball on top. A ball is dropped in, it falls down through the hoops as each arm stretches out, the stand collapses, a circular arrow appears and it is rebuilt. (had to work it out)",
+    "a basketball-hoop stand or ball-catching toy with three nets and a yellow eye on top. A ball drops into the top net and gets passed down the baskets as they stretch out, then everything vanishes and a restart arrow brings it back. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "arch-shutter-kernel-arch--rev",
+  "sketch": "arch-shutter-kernel-arch",
+  "layer": "kernel-arch",
+  "moved_from": "",
+  "name": "The shuttered ear",
+  "start_from": "simple",
+  "picture": "ideas/c3/arch-shutter-kernel-arch--simple.webp",
+  "code": "ideas/c3/sketches.js",
+  "older": false,
+  "means": "Masked (disabled) interrupts: for a short while the processor refuses to listen, and anything that knocks has to wait. The ear trumpet claps its no-entry lid shut, gets knocked on, then opens again.",
+  "does_now": "The ear trumpet hums and taps a foot, claps its shutter closed while something knocks three times, then opens and listens. No lamp, hands, blocks or callers.",
+  "look": "A great brass ear trumpet on three legs, with a red shutter marked with a white bar and one lamp on top. Two gloved hands build a stack of blocks on a little bench beside it.",
+  "reviewer": "One object, one move, and it belongs exactly here. The missing half is that the knock is not lost, only late.",
+  "work": "When the lid opens, let the trumpet give one start with a single exclamation mark: three knocks, noticed once.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "simple",
+    "saw": "A brass horn on a tripod claps a red no-entry lid over its mouth, something bumps it, and it opens again."
+   },
+   {
+    "of": "v2",
+    "saw": "The horn with a lid, lamp, arms and a block table stops three little flying things while stacking blocks."
+   },
+   {
+    "of": "v1",
+    "saw": "A horn on a cart shuts a target-like lid against little coloured flyers that pile up, then puffs a ring at them."
+   },
+   {
+    "of": "v1",
+    "saw": "A horn on legs with a lid shows a target while little coloured flyers queue up and coloured blocks sit beside it."
+   }
+  ],
+  "missed": ""
+ }
+]

@@ -1,0 +1,1061 @@
+[
+ {
+  "sketch": "mirror-ducks-kernel-block",
+  "name": "The mirrored pair",
+  "layer": "kernel-block",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The ducks are pleasant and nothing is in the way. I could not tell what they are doing: it reads as two birds turning about, with one falling out of step."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Sharing the spare hat is clear at once and charming. The hats come from nowhere and fly off by themselves, but that is easy to accept."
+   }
+  ],
+  "owner": null,
+  "does": "Two ducks face each other, treading in step like a mirror. A hat drops on one, a copy of it flies over to the other, and they hop together wearing the same hat.",
+  "look": "Two teal ducks that are exact copies, waddling the same way at the same moment. Each is a mirror of the other down to the blink.",
+  "why": "Two disks can hold exactly the same data, so whatever changes on one has to be copied to the other until they match again.",
+  "dup": "Duplicate check. The four dice work a lost one out from the others; these simply copy.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "Two teal ducks facing each other, with woolly hats. A red bobble hat drops onto the left duck. A second hat lands on top of the first, bounces off to the right duck, and both ducks shut their eyes happily in matching hats before the hats fly off. (at once)",
+    "Two teal ducks facing each other. A red bobble hat drops onto the left duck, then a second hat lands on it and bounces over to the right duck. Both now wear one, close their eyes contentedly, and then the hats fly off and vanish. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "blk-retry-kernel-block",
+  "name": "The reel that will not wait",
+  "layer": "kernel-block",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Hourglass, flag, tub and load are too many parts."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Repeated casting then giving up is simple and clear."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The timer and X show that each try timed out and it finally gave up."
+   }
+  ],
+  "owner": null,
+  "does": "Each cast starts a countdown dial that fills and goes red when the time is up. After the third, it sits down under a red cross.",
+  "look": "A big fishing reel on two legs with a sand glass on its head and a long rod for an arm. It dangles a crate into a well.",
+  "why": "A request that the disk never answers is not waited on for ever. It is timed out, tried again, and in the end reported as an error.",
+  "dup": "Duplicate check. No timeout idea found in this layer. The watchdog prop restarts the machine instead.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an orange wheel-bodied creature with a crane arm and hook. It casts its hook out and waits while a timer fills, pulls it back empty, tries again, and finally collapses with a cross. (at once)",
+    "an orange wheel creature with a crane arm and hook. It lowers its hook while a timer fills; three times it pulls back in when the timer is full and tries again, and after the last one it gives up and collapses with a cross. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "blk-flush-kernel-block",
+  "name": "The early stamper",
+  "layer": "kernel-block",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The batching then dumping is logical but bell, check, plunger and boxes are too much."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "A simple clean action, though it is unclear whether dropping the box is an accident."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The check coming and going makes it plain that holding the box is the good state."
+   }
+  ],
+  "owner": null,
+  "does": "It stands proud under a green tick, then the box falls out and the tick falls with it. The tick only comes back once the box is inside again.",
+  "look": "An open-framed chest on four legs with a stamping arm on its back and a bell on its side. Every crate it takes in stays in plain sight inside it.",
+  "why": "A disk may report that a write is finished while the data is still in its own quick memory. A flush forces it to really put the data away.",
+  "dup": "Duplicate check. The plug prop holds requests before they are sent and claims nothing. This one claims to be done.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a table-like frame robot with eyes carrying a box. It holds a box with a green tick, the box drops, the tick vanishes, it looks down, squats to scoop it up and the tick returns. (at once)",
+    "a blue table-like walking frame with eyes, carrying a yellow box. It holds the box up with a tick, the box drops to the floor, the frame squats and picks it up again, tick returns. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "blk-parity-kernel-block",
+  "name": "The four that are one",
+  "layer": "kernel-block",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The swinging block gives an obvious knock that changes a die, but the dice become small."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The loading ring says one value is being decided, and the rest stays calm."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The gold dots add noise without saying much."
+   }
+  ],
+  "owner": null,
+  "does": "The four dice bob along as a little flock, one pops like a bubble, the others lean in and it grows back with the same dots. No swinging crate.",
+  "look": "Four floating cubes move together like one head. Three show dots and the fourth shows how many dots they have altogether.",
+  "why": "Data can be spread over several disks with a running total kept on the side. If any one disk dies, the others can work out what was on it.",
+  "dup": "Duplicate check. No prop rebuilds lost data. The dot total stands in for the real sum, which works bit by bit.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "four dice in a two by two block. One die with three pops like a bubble, the others huddle, yellow dots gather and rebuild the missing die. (after a moment)",
+    "Four dice huddled together. The die with three pops like a bubble, the others tumble into the space, yellow bits gather and rebuild it. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "jumping-spider-kernel-block",
+  "name": "Write-ahead spider",
+  "layer": "kernel-block",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The big eyes and dangling swing are clear, and the fruit gives the trip a point."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "A plain dangle with expressive eyes that is pleasant to watch, with the fruit a touch further down and easy to see."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The huge reel hides the spider and turns a creature into a tool."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A bright green spider with two enormous front eyes, whose back half is a tape reel. It pins the end of a ticked paper strip, writes it out along the ledge, jumps for a yellow berry, falls short and is wound home along what it wrote.",
+  "why": "Databases and file systems write down what they are about to do before doing it, so a crash halfway can be recovered from. Real jumping spiders really do lay a safety line before they leap.",
+  "dup": "Duplicate check. No spider found. The userspace layer has a journal printer prop on a related idea; this form lives in another layer.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A green spider on a block drops on its thread toward a gap with a yellow fruit and climbs back."
+   },
+   {
+    "of": "v3",
+    "saw": "A spider with a tape-measure reel on its back lowers itself on a marked tape toward the fruit."
+   },
+   {
+    "of": "v2",
+    "saw": "A green spider swings down from its block on a thread, hangs below the fruit, and hauls back up."
+   },
+   {
+    "of": "v2",
+    "saw": "A green spider hops off its block on a thread, dangles between the blocks near a yellow fruit and climbs back."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "round-robin-kernel-sched",
+  "name": "The robin",
+  "layer": "kernel-sched",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "A clockwork robin turning round is charming and clear at once. The bird is large and all attention is on it."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The green line proves that it goes full circle. The bird's turning already shows that, and the bright line ends up tangled around its feet."
+   }
+  ],
+  "owner": null,
+  "does": "It hops exactly four equal hops, stands dead still while its key winds, and hops four more.",
+  "look": "A plump robin with a wind-up key in its back. It hops round in a circle.",
+  "why": "Round-robin scheduling gives every task the same short turn, one after another.",
+  "dup": "Duplicate check. A hopper told by its count, unlike the notification bird, which flies with a bell.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a wind-up toy robin. It walks a full circle, drawing a green arrow loop behind it, and stops tired where it started. (at once)",
+    "a wind-up toy robin. It walks a full circle, drawing a green loop behind it, and ends where it started with its eyes shut. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "furthest-behind-kernel-sched",
+  "name": "The walker",
+  "layer": "kernel-sched",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "A very clean, pleasant three legged walk that already reads well."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The rings make the stepping order visible without much extra."
+   }
+  ],
+  "owner": null,
+  "does": "It lifts one leg at a time, always the one left furthest behind, then stops to even them up and walks back.",
+  "look": "A white drum with one big eye on three long legs: red, yellow and blue. It rolls along with a lolloping tripod walk.",
+  "why": "The fair scheduler gives the next turn to whichever task has had the least time so far.",
+  "dup": "Duplicate check. The thread bot darts about on two feet; nothing else walks on three legs by one rule.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a white can with one eye and three coloured legs. It walks on three legs and a green ring marks whichever foot is planted or about to step. (after a moment)",
+    "A white drum or tin can with one eye on three coloured legs, a tripod walker. It walks along, placing one foot at a time on green rings that appear where it will step. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "sch-sofa-kernel-sched",
+  "name": "The long sofa",
+  "layer": "kernel-sched",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "A sofa going through a door is a familiar joke. Everything is small, the sofa has no face, and I could not tell what the blocks have to do with it."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The big lazy sofa and the tiny pusher are charming, and both have clear faces. The push itself is soft, so it can look as if the box is just standing there."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The bump and the hop are understood at once, and the straight front view keeps both characters clear. The burst and speed lines are small and well placed."
+   }
+  ],
+  "owner": null,
+  "does": "The little block runs at the long sofa twice and bumps off it, because the sofa is in the way. The sofa wakes up, steps aside and the block zips past.",
+  "look": "A very long plum sofa on eight little legs, inching through a narrow door. Three small wind-up cubes hop up and down behind it.",
+  "why": "When one long job gets the processor first and keeps it, many quick jobs queue behind it and wait far longer than their own work takes. Taking turns cures this.",
+  "dup": "Duplicate check. No prop shows the queue that builds up. The turn-taking wheel and lift are the cure.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A purple sofa with big eyes, and a little yellow wind-up toy. The sofa is dozing. The toy bumps into it twice, the sofa wakes and lifts itself, and the toy dashes underneath to the other side. Then it all happens again the other way. (after a moment)",
+    "A purple sofa with big eyes, and a small yellow wind-up toy. The wind-up toy bumps into the dozing sofa until it wakes up and lifts itself, then the toy zooms underneath to the other side. The sofa dozes off and it happens again the other way. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "sch-livelock-kernel-sched",
+  "name": "The polite screens",
+  "layer": "kernel-sched",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Without eyes they look like folded screens and the pegs explain nothing."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Busy and confusing, with shrinking and cut-off moments."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Charming and uncluttered, but what the bobbing and swapping is for is unclear."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The arrows and pause sign make the rhythm readable, though they feel a bit like instructions."
+   }
+  ],
+  "owner": null,
+  "does": "At every dodge an arrow shows both screens stepping the same way. One sits down under a pause button and the other gets past.",
+  "look": "Two folding screens with eyes, one orange and one violet, walking on the bottoms of their hinges. They meet in a passage with two lanes.",
+  "why": "Two tasks can keep stepping out of each other's way, busy all the time and getting nowhere. A pause by one of them breaks it.",
+  "dup": "Duplicate check. No prop or critter with this idea found.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "two fuzzy little creatures, orange and purple, with googly eyes. They bob down and up together, then one pauses while the other walks over it, and they swap places. (at once)",
+    "two little curtain-like or accordion creatures with eyes, one orange and one purple. They hop together following down and up arrows, then one shows a pause sign and stops while the other passes in front, and they end up swapped. It repeats the other way. (after a moment)"
+   ]
+  },
+  "missed": "Both readers saw a contest that one of them loses, not two that keep politely dodging the same way."
+ },
+ {
+  "sketch": "sch-tongs-kernel-sched",
+  "name": "The stuck pair",
+  "layer": "kernel-sched",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The clock and trapdoor explain the timeout, but it is a lot of parts."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The tug and give-up are visible but the stuck moment just looks like a hug."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The padlock makes the standoff read as locked, and its opening marks the release."
+   }
+  ],
+  "owner": null,
+  "does": "When neither will let go, a padlock snaps shut over the tangle. It springs open and drops as the blue one dozes off.",
+  "look": "Two tall pairs of tongs walking on their handles, each with one big eye at the rivet. Each holds one ball and grabs for the other.",
+  "why": "If two tasks each hold something the other needs, and neither will let go, neither ever moves again. Something from outside has to step in.",
+  "dup": "Duplicate check. The signal lamp and lock props are the locks themselves, not the standoff. The hatch is a stand-in: a real system does not always rescue itself.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "two one-eyed stick creatures, orange and blue, each holding a ball. They reach for each other's ball and get tangled with a padlock over them, then the blue one gives up and lets go, the orange one gets both, and hands it back. (at once)",
+    "two stick-limbed eye creatures, orange and blue, each holding a ball. They reach for each other's ball and get tangled, a padlock appears, the blue one gives up and collapses, the lock opens and the orange takes the ball, then they reset. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "siphonophore-kernel-sched",
+  "name": "Siphonophore",
+  "layer": "kernel-sched",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "Each member does one job, and one catch feeds them all.",
+  "look": "A slanting orange stem carries a lookout at the front, four blue swimming bells that all have the same face and a frilly fisher at the back. The fisher pops a glowing crumb into its mouth, the lump travels up the stem lighting each one in turn, and they all blush together.",
+  "why": "A siphonophore is a colony of genetically identical members, each built for one job, that behaves as a single animal.",
+  "dup": "Duplicate check. A chain like the looper, but it is many faces sharing one stem rather than one body.",
+  "strangers": [],
+  "missed": ""
+ },
+ {
+  "sketch": "dormouse-kernel-sched",
+  "name": "Blocked dormouse",
+  "layer": "kernel-sched",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The cup and the striped tail are enough, and the lap around the cup is lively."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The nap, the letter and the grumpy read make a small story, with the mailbox flag helping."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The wire outline becoming an animal is confusing, and the plug looks like a metaphor to decode."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A plump ginger dormouse with round ears, black bead eyes and long whiskers, whose tail is a thick golden power cord ending in a big cream plug with two prongs. Each layer uses the plug and the body differently: its belly can even open as a trunk.",
+  "why": "Computers are full of things that sleep in different ways: waiting tasks, suspended and hibernating machines, parked virtual processors, and a hidden processor that never quite sleeps. One animal that everyone knows as a sleeper lets a player tell those apart by how it lies.",
+  "dup": "Duplicate check. No dormouse in the game (searched; the drivers layer has a computer mouse prop, a different thing). Nearest props: the ACPI Power Relay (a switch, not sleep), the vCPU Cartridge and the Escapement Watchdog. The sleeping theme is close to the layer sound that stands for the reader going to sleep.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A dormouse sleeping in a teacup is woken by a letter from a mailbox, reads it and goes back to sleep."
+   },
+   {
+    "of": "v1",
+    "saw": "A dormouse asleep in a teacup gets bonked by a letter, pops out, circles the cup and settles again."
+   },
+   {
+    "of": "v3",
+    "saw": "A cable and plug creature by a mailbox turns into a dormouse when a letter arrives, then back."
+   },
+   {
+    "of": "v3",
+    "saw": "A wire outline lying by a mailbox turns into a plump furry animal when a letter arrives, reads it, and curls back into wire."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "sheep-kernel-sched",
+  "name": "Thundering herd",
+  "layer": "kernel-sched",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The coloured flock is cheerful, but they overlap into a lump at the grass and heads turn up in odd places."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Well spaced, so every sheep and the wake-eat-sleep loop can be followed easily."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The knot of necks is striking, but it looks like a diagram of something sharing and turns into spaghetti when small."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "One woolly cloud on a dozen thin legs, with five sleeping heads on long necks, each neck its own colour. A tuft of grass appears, all five necks lunge at once and knot across the cloud, one mouth gets it and the rest untangle.",
+  "why": "A computer can wake many waiting workers for one job that only one of them can take, wasting everyone’s effort. This is known as the thundering herd, and here the whole herd is one animal.",
+  "dup": "Duplicate check. No sheep or herd creature found.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "Five pastel sheep doze, wake to gather round a tuft of grass, then drift back to sleep."
+   },
+   {
+    "of": "v1",
+    "saw": "Pastel sheep, some stuck together in pairs, wake and crowd a tuft of grass."
+   },
+   {
+    "of": "v3",
+    "saw": "One large woolly body with five coloured heads on long necks tangles itself reaching for grass."
+   },
+   {
+    "of": "v1",
+    "saw": "Five pastel sheep sleep, wake, crowd a tuft of grass and drift back to sleep, turning their heads about."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "tortoise-kernel-sched",
+  "name": "Priority-inheritance tortoise",
+  "layer": "kernel-sched",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The tortoise and key are lovely and the falling crown is a light, clear event."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The exchange is a tidy little story, but the bird, gate, lock and crown are packed tight and overlap."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "There is a lot of leg swapping, ducking and lock business; it is hard to read who does what."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A green tortoise with a yellow cheek patch and big sleepy eyes, the same face in every place. What changes is the body around it: borrowed bird legs, a brick shell, a vault with a folding neck, a swivelling set of flippers under two heads, or a second head for a tail.",
+  "why": "A tortoise is slow, patient and hard to move, which suits things that are stuck, stalled or hiding inside a shell. Everyone can tell what it is, so each new shell reads as a change to someone already known.",
+  "dup": "Duplicate check. No turtle or tortoise is in the game; only unused name proposals mention one. The firmware capsule prop is the update itself, not the failed one.",
+  "strangers": [
+   {
+    "of": "v3",
+    "saw": "A long-legged red bird and a turtle with a key in its mouth swap legs while a striped barrier with a padlock goes up."
+   },
+   {
+    "of": "v2",
+    "saw": "A turtle with a key trades a crown with a red bird at a barrier until the bar lifts."
+   },
+   {
+    "of": "v1",
+    "saw": "A turtle with a key in its mouth trudges along, catches a falling crown and speeds up."
+   },
+   {
+    "of": "v1",
+    "saw": "A tortoise with a key in its mouth gets a crown that drops on it and speeds off, then loses the crown."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "arch-mosaic-kernel-arch",
+  "name": "The bookmark face",
+  "layer": "kernel-arch",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "It gives the block a reason to change: it hides from the visitor. The visitor and the white grid are puzzling and split the attention."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The same squares become a tower and then a block again: clear, playful and tidy. The eyes are squeezed when it is a tower, but come back at the end."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The rearranging squares are bright and satisfying to watch. The red sign warns of something that is not shown and is larger than the creature's face."
+   }
+  ],
+  "owner": null,
+  "does": "Halfway through a blink the face stacks itself into a pole, hops aside and back, rebuilds, and finishes the blink. No caller or stand-in.",
+  "look": "A face made of nine floating blocks, with two dark ones for eyes. It can stack itself into a pole and put itself back exactly.",
+  "why": "Before dealing with an interruption the processor saves what it was holding. Afterwards it puts every value back where it was.",
+  "dup": "Duplicate check. The coat rack in the scheduler swaps between tasks, a near idea in another layer.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a block of coloured bars with two eyes, like stacked Tetris pieces. Its pieces fly off one by one and rebuild into a single tall column, a red warning appears, then they go back to the wide block. (after a moment)",
+    "three columns of coloured blocks with eyes. The three side-by-side stacks take themselves apart and pile into one tall tower, set off a red alert, then unstack back to three. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "arch-sign-kernel-arch",
+  "name": "The flip sign",
+  "layer": "kernel-arch",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Too many parts and scraps to follow."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The flip reads cleanly but has no visible reason."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Cross then tick shows broken in between and right at the end, very clear."
+   }
+  ],
+  "owner": null,
+  "does": "Caught halfway through a flip, the number board gets a red cross. Once the flip is finished it gets a green tick.",
+  "look": "A two-digit flip sign on jointed legs, with a lamp that lights while it is changing. A camera on a stalk grows out of the same frame.",
+  "why": "A reader can look without locking anything. If the data was changing while it looked, it throws the result away and reads again.",
+  "dup": "Duplicate check. The switch prop keeps old and new copies side by side, a near idea; the padlock prop is for writers.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a teal flip clock on legs. It shows 17, flips to a jumbled number with a red X, finishes on 24 with a green check, and flips back to 17. (after a moment)",
+    "a teal flip-clock creature with eyes and legs. Its number flips from 17 to 24, shows a red cross while mid-flip, then a green tick on 24, and flips back to 17. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "arch-tumble-kernel-arch",
+  "name": "The three nets",
+  "layer": "kernel-arch",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The ball dropping through works, but the whole thing vanishing into a mound and coming back with two hoops is baffling."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The arrow explains the reset so the loop reads as intentional."
+   }
+  ],
+  "owner": null,
+  "does": "All three nets miss the ball, the tower goes dark and vanishes, and a restart arrow spins while it builds itself again from the foot.",
+  "look": "A thin blue tower with three netted hoops one above another and a lamp eye on top. It bounces a white ball in the highest net.",
+  "why": "If handling an error fails, and handling that failure fails too, the processor gives up and restarts the machine.",
+  "dup": "Duplicate check. No prop with this idea found. The watchdog restarts after a timeout, not after a fault.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a blue rack of basketball hoops with an eyeball on top. A ball is dropped in, it falls down through the hoops as each arm stretches out, the stand collapses, a circular arrow appears and it is rebuilt. (had to work it out)",
+    "a basketball-hoop stand or ball-catching toy with three nets and a yellow eye on top. A ball drops into the top net and gets passed down the baskets as they stretch out, then everything vanishes and a restart arrow brings it back. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "two-step-beetle-kernel-arch",
+  "name": "The beetle",
+  "layer": "kernel-arch",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "It darts at a falling spark and snatches it in a blink, then ambles home and nibbles it at leisure.",
+  "look": "A black beetle with a red back and long feelers with yellow tips.",
+  "why": "When hardware interrupts, the kernel does the urgent part at once and leaves the rest to be finished a little later.",
+  "dup": "Duplicate check. The spark mite dashes and stops the same way every time; this one has a fast half and a slow half.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A black ant with a red back spots a glowing spark, grabs it in its jaws, turns round with it and eats it with shut eyes."
+   },
+   {
+    "of": "v1",
+    "saw": "A red-backed beetle with long feelers catches a spiky yellow spark, turns about with it and eats it."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "arch-shutter-kernel-arch",
+  "name": "The shuttered ear",
+  "layer": "kernel-arch",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The flyers and target are cheerful but it is unclear who is doing what."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Arms, blocks, sign, lamp and flyers make a whole traffic lesson."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "One object, one surprising move; you get it immediately."
+   }
+  ],
+  "owner": null,
+  "does": "The ear trumpet hums and taps a foot, claps its shutter closed while something knocks three times, then opens and listens. No lamp, hands, blocks or callers.",
+  "look": "A great brass ear trumpet on three legs, with a red shutter marked with a white bar and one lamp on top. Two gloved hands build a stack of blocks on a little bench beside it.",
+  "why": "While the processor is not taking interruptions, knocks have to wait. Several on the same line are remembered as just one.",
+  "dup": "Duplicate check. No prop with this idea found. The barrier gate is about order, not interruption.",
+  "strangers": [
+   {
+    "of": "simple",
+    "saw": "A brass horn on a tripod claps a red no-entry lid over its mouth, something bumps it, and it opens again."
+   },
+   {
+    "of": "v2",
+    "saw": "The horn with a lid, lamp, arms and a block table stops three little flying things while stacking blocks."
+   },
+   {
+    "of": "v1",
+    "saw": "A horn on a cart shuts a target-like lid against little coloured flyers that pile up, then puffs a ring at them."
+   },
+   {
+    "of": "v1",
+    "saw": "A horn on legs with a lid shows a target while little coloured flyers queue up and coloured blocks sit beside it."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "tick-clock-kernel-arch",
+  "name": "Timer tick",
+  "layer": "kernel-arch",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The same nice cycle, but the face and hands merge in the middle so the expression is weaker."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Wake, ring and doze with the eyes sitting high on the face is warm and clear; the clock hands stay readable."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The chicks taking turns on the stool add a gag, but the red arm and several small parts split your attention."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A round teal alarm clock on stubby legs, with one red hand that grows far past its rim. While only one worker is there it dozes with its bells sunk into its head; when another waits, the bells pop up and the hand sweeps the first off its stool.",
+  "why": "A timer interrupts the processor at a steady beat so the system gets control back. When there is nothing to do, it can stop ticking and let the processor rest.",
+  "dup": "Duplicate check. No clock creature found. Watchdog timers are props elsewhere and the scheduler’s scene has a time-slice clock.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A teal alarm clock with arms rings and then sits down to sleep."
+   },
+   {
+    "of": "v2",
+    "saw": "A teal alarm clock with a ticking dial on its belly rings and nods off."
+   },
+   {
+    "of": "v3",
+    "saw": "An alarm clock wakes and its long red arm knocks little blobs off a stool in turn."
+   },
+   {
+    "of": "v3",
+    "saw": "An alarm clock sleeps, rings and swings a long red hand to knock small chicks off a stool."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "bell-finch-drivers",
+  "name": "A cyan finch with a bell collar",
+  "layer": "drivers",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The bell is so small it reads as a necklace and nothing seems to happen."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The big bell is easy to see and the little ring marks show it sounding."
+   }
+  ],
+  "owner": null,
+  "does": "A bird with a bell on its collar lands on a cog and rings it, loud and clear.",
+  "look": "A round cyan bird with a magenta wing and a brass bell on its collar. It flies a loop, lands on a cog, hops, rings once and looks at you.",
+  "why": "The bell is an interrupt: a device speaks up, so nobody has to keep asking it.",
+  "dup": "Duplicate check. stuck-bell: that one cannot stop ringing and gets covered; this one is a free bird that rings once.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a blue and pink bird with a bell round its neck. It flies in, lands on a round stump or button, the bell rings, and it flies off. (at once)",
+    "a turquoise bird wearing a bell round its neck. It flies to a stump, lands, rings its bell, and flies off. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "relay-moth-drivers",
+  "name": "A brass moth with taped wing",
+  "layer": "drivers",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The landing and tap are quiet enough to miss."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The burst shows the hit and daze at once."
+   }
+  ],
+  "owner": null,
+  "does": "The moth gets whacked by the little arm, sees stars, shakes it off and flies on.",
+  "look": "A dusty brass moth with feathery feelers and a strip of pale tape across one wing. It flutters about, settles on a contact, gets a gentle clack, shakes itself and flies on.",
+  "why": "In 1947 a moth found in a relay of the Harvard Mark II was taped into the logbook as an actual bug.",
+  "dup": "Duplicate check. a10 firefly: that carries a light; this is about the taped moth, and it has no lamp.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a moth with a bandage on its wing. It flutters over, settles on a switch stand, gets zapped by the arm coming down, sees stars, and flies off. (after a moment)",
+    "A moth with a plaster on its wing, by an electric switch. It flutters over to the contact, settles on it, gets zapped by the arm, sees stars and flies off. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "shim-bot-drivers",
+  "name": "The wedger",
+  "layer": "drivers",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Two characters and a ramp make it unclear who is doing what."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The wobble then the wedge fix can be followed, though the parts are small."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Clean, but it is not clear the step matters."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The tick makes it clear the step succeeded."
+   }
+  ],
+  "owner": null,
+  "does": "A wobbly box wedges a block of wood under its short leg and now stands straight, job done.",
+  "look": "A small cart with a fan of wedges on its back and a lamp that peers at things. It flicks one wedge out and slides it under whatever wobbles.",
+  "why": "Some hardware is made slightly wrong and cannot be changed. Drivers keep a list of those parts and apply a matching fix to each.",
+  "dup": "Duplicate check. Searched writing/manual, src/layers, design/naming and the earlier final.json files. Nothing on quirks or workarounds in drivers.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a one-eyed box on two legs, facing a step. It wobbles along, stretches a leg onto the step, a green tick appears, and it goes back to wobbling. (at once)",
+    "a one-eyed box with pink legs and a brown wedge-shaped step. It wobbles, stretches one leg out to rest on the wedge, gets a green check, then goes back. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "backstep-tower-drivers",
+  "name": "The backstep",
+  "layer": "drivers",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The pieces are too abstract to know what is what, though the stacking is visible."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Clear and pleasant: blocks go on, then come off from the top."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The arrow underlines that it is now undoing in reverse order."
+   }
+  ],
+  "owner": null,
+  "does": "A robot stacks blocks, the top one slips, and it undoes the stack one block at a time.",
+  "look": "Three blocks on little legs, a drum, a box and a white cap with one big lens, that climb on top of each other. Each one lights up when it is in place.",
+  "why": "A device is set up in steps, and one of them can fail. The program then undoes the steps already done, the last one first, so nothing is left half set up.",
+  "dup": "Duplicate check. Searched writing/manual, src/layers, design/naming and the earlier final.json files. No creature or prop about undoing setup. Near: the Undo lobster in Application (user undo, a different thing).",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a little robot with one arm stacking blocks. It stacks three blocks on its head, the top one wobbles, then it unstacks them in reverse order back onto the floor. (after a moment)",
+    "a white robot with one arm stacking coloured blocks on its head. It stacks three blocks on its head, the top one wobbles, then an undo arrow appears and it puts them all back in reverse order. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "gecko",
+  "name": "Hot-plug gecko",
+  "layer": "drivers",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "A clear tail drop with a small alarm, very easy to follow."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Clear drop and regrowth; the ledge adds nothing."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The box hides the tail and it no longer reads as a lizard dropping anything."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The plug ends are tiny and the meaning takes a closer look."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A cyan and magenta gecko on the wall that can swap a piece of itself while it runs. Where it is built as a part, its tail is a drive that clicks out on a latch and a fresh one slides out of its back.",
+  "why": "Hardware can be pulled out while the machine runs, and the system carries on. It brings magenta and cyan back to Drivers as a creature.",
+  "dup": "Duplicate check. No lizard in the game. Close to two props: a drive bay in Drivers and a hot-plug latch in PCI Express.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a gecko with a striped tail, seen from above. Its tail pops off and drifts away, then comes back and clicks on again. (at once)",
+    "A teal gecko with a striped tail on a board. Its tail snaps off as a plug, it waits, then the tail comes back and plugs in again with a green flash. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "stuck-bell-drivers",
+  "name": "The stuck bell",
+  "layer": "drivers",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "You see the cover coming, so the muting is well set up, though the crane makes it look like apparatus."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The cup landing on it is a sudden, funny silencing with a great peek afterwards."
+   }
+  ],
+  "owner": null,
+  "does": "A bell bot rings harder and harder until a cup drops over it, then shuffles about underneath.",
+  "look": "A round magenta bell on two feet with a clapper sticking up like a cowlick and one eye on its belly. It hops about while it rings.",
+  "why": "A part can keep calling for attention when nobody knows what it wants. The computer then stops listening to that line altogether.",
+  "dup": "Duplicate check. Searched writing/manual, src/layers, design/naming and the earlier final.json files. No interrupt-storm creature. Near: the drivers desk timer with a hammer and dome bell (similar silhouette, so give this one legs and a lid), and the Signal jack (waiting messages, another idea).",
+  "strangers": [
+   {
+    "of": "simple",
+    "saw": "A pink one-eyed bell critter rings, then gets an upturned grey cup dropped over it and peeks out from under."
+   },
+   {
+    "of": "v1",
+    "saw": "A pink bell critter rings under a grey cover hanging from a crane arm, which then lowers over it."
+   },
+   {
+    "of": "simple",
+    "saw": "A pink one-eyed bell creature buzzes, then an upturned cup drops over it and it peeks out underneath."
+   },
+   {
+    "of": "v1",
+    "saw": "A pink one-eyed bell creature rings while a small dome hangs on a stand above, then the dome swings down and covers it."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "frog-drivers",
+  "name": "Bounce frog",
+  "layer": "drivers",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Same pleasing bounce, but the pale button looks like a cushion or plate, so the point is softer."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The springy jumps and the eventual ding are a clear little game, and the red button reads well."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "Folding frog, spring and button into one body is hard to parse, and the poking finger looks like a stray object."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A frog with big gold eyes and three spots: in one place its back is a push button and its hind legs are one coil spring, in the other it is an ordinary frog on a ledge. Poked once, the spring frog bounces again and again, and counts one only when it is still; the other ignores a dim beam and is sent to the top by a bright one.",
+  "why": "A switch bounces several times when pressed, so software waits for it to settle before counting one press. In a chip material an electron sits on a lower or an upper energy level and never between them.",
+  "dup": "Duplicate check. No frog in the game and no debouncing creature. The band gap form shares its idea with the Valence Viaduct and Promotion Prism props and is close to the Recombination Diode.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A frog jumps up and down on a big red button until a lamp beside it lights with a 1."
+   },
+   {
+    "of": "v1",
+    "saw": "A frog bounces on a white button until a lamp lights."
+   },
+   {
+    "of": "v3",
+    "saw": "A frog on a spring body wears the red button as a hat while a small finger pokes it."
+   },
+   {
+    "of": "v2",
+    "saw": "A frog bounces on a big red button until a lamp lights with a 1."
+   }
+  ],
+  "missed": ""
+ }
+]

@@ -1,0 +1,88 @@
+[
+ {
+  "id": "grep-magnet",
+  "name": "The grep magnet",
+  "tagline": "Only the lines that match.",
+  "look": "A red horseshoe magnet with two eyes and two thin legs. It walks over a row of little strips of text, and only the ones with a red word jump up and hang from it, one under the other.",
+  "why": "After the pipe, grep is the tool most people meet first at a command line: it searches text and shows only the matching lines, often with the match in red.",
+  "source": "from memory: what grep does, and that it can colour the match red",
+  "dup": "The pipe inchworm passes everything through; this one picks and leaves the rest.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "userspace",
+    "form": "The grep magnet",
+    "differs": "It walks over the strips, two with a red word leap up to it, and it shakes them off side by side in front.",
+    "rarity": "common",
+    "sketch": "grep-magnet-userspace"
+   }
+  ],
+  "means": "The grep command: it goes through a text line by line and prints only the lines that match what you asked for. The strips are the lines, the red word is the match, and the rest stay where they are."
+ },
+ {
+  "id": "hasty-disk",
+  "name": "The disk that says done",
+  "tagline": "Saved! Well, nearly.",
+  "look": "A small blue hard drive on two feet, with its round platter for a belly, a slot in its head and two thin arms.",
+  "why": "A disk may say that something is written while it is still only in its quick memory. That is why databases insist on a flush.",
+  "source": "from the early stamper: https://docs.kernel.org/block/writeback_cache_control.html",
+  "dup": "The early stamper drops its box and mends it; this one shows its tick before it has stored anything.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-block",
+    "form": "The disk that says done",
+    "differs": "It takes a page, hides it behind its back under a green tick, glances left and right, then pushes the page into its slot, and only then does its platter turn.",
+    "rarity": "uncommon",
+    "sketch": "hasty-disk-kernel-block"
+   }
+  ],
+  "means": "Write cache and flush: a disk may report \"written\" while the data is still in its quick memory, and only a flush makes sure it is stored. The tick comes first and the storing second."
+ },
+ {
+  "id": "cage-gerbil",
+  "name": "Container gerbil",
+  "tagline": "Nice place. Any doors?",
+  "look": "A small orange gerbil with a dark tuft on its tail, in a roomy cage with the ribbed blue floor and roof of a shipping container.",
+  "why": "A program in a container runs freely inside it but is kept away from the rest of the machine.",
+  "source": "from memory: general knowledge of the layer",
+  "dup": "The container crab carries everything it needs with it; this one shows that it cannot get out.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "userspace",
+    "form": "Container gerbil",
+    "differs": "It dashes across the cage, bumps the bars, bounces off, and tries the other end.",
+    "rarity": "common",
+    "sketch": "cage-gerbil-userspace"
+   }
+  ],
+  "means": "Container, as in Docker: the program inside has a space that looks like a whole machine, and it can only reach outside where it has been allowed to. The cage is the container and every bump is a try at getting out.",
+  "idea": "owner"
+ },
+ {
+  "id": "sandbox-jerboa",
+  "name": "Sandbox jerboa",
+  "tagline": "Looks open. Is not.",
+  "look": "A sandy jerboa with tall ears and a white tuft on its tail, in a big glass tank with sand on the floor.",
+  "why": "Code that nobody has checked is run in a sandbox, where it can do as it likes without touching anything outside.",
+  "source": "from memory: general knowledge of the layer",
+  "dup": "The container gerbil can see its bars; this one runs into glass, and it hops where the gerbil scurries.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "runtime",
+    "form": "Sandbox jerboa",
+    "differs": "It hops across the sand, bumps the glass, bounces off, and tries the other end.",
+    "rarity": "common",
+    "sketch": "sandbox-jerboa-runtime"
+   }
+  ],
+  "means": "Sandbox: a language runtime, such as the one that runs JavaScript or WebAssembly in a browser, lets code run freely inside but blocks it from the rest of the computer. The sand is the sandbox and the glass is its limit.",
+  "idea": "owner"
+ }
+]

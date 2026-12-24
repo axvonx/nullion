@@ -1,0 +1,58 @@
+[
+ {
+  "sketch": "tin-comeback-mouse-me-minix-user",
+  "rev": "tin-comeback-mouse-me-minix-user--rev",
+  "differs": "It rolls out, runs down, tips onto its side and goes in a puff. The one-eyed kennel sees it and sends out another just like it.",
+  "done": "The fallen mouse no longer gets up by itself: it is gone, and the kennel that was watching sends out a new one, because in MINIX 3 something else does the restarting.",
+  "means": "Self-healing drivers: in MINIX 3 a helper called the reincarnation server notices when a driver or service has died and starts a fresh copy. The mouse is the service; the watching kennel is the helper."
+ },
+ {
+  "sketch": "barrel-organ-me-minix-user",
+  "rev": "barrel-organ-me-minix-user--rev",
+  "differs": "It reads a plain sheet, shows a cross and throws it well clear. Then a sheet with a big red seal arrives, gets a tick and is played.",
+  "done": "The wax seal is bigger and has ribbons, the refused sheet flies right away from the cart, and the pipes are grey metal organ pipes instead of yellow sticks.",
+  "means": "Code signing: the Management Engine only loads programs that carry a valid signature, including the small add-on applets it can run. The organ spits out the unsealed card and plays the sealed one."
+ },
+ {
+  "sketch": "cricket-me-minix-user",
+  "rev": "cricket-me-minix-user--rev",
+  "differs": "Notes drift out of a shut computer. Its side swings open on a cricket singing among the cables, which sees you, stops, and the side swings shut again.",
+  "done": "The matchbox is now a computer, so the cricket is hidden where the system it stands for is hidden. The matches are gone and it is a plain green cricket: building it out of parts was one trick too many.",
+  "means": "The hidden operating system: Intel put MINIX inside the Management Engine of a great many PCs, and most owners never knew it was there. The cricket is the lodger in the computer that you may hear but hardly ever see."
+ },
+ {
+  "sketch": "dormouse-me-minix-user",
+  "rev": "dormouse-me-minix-user--rev",
+  "differs": "It dozes beside a lit computer screen with one eye half open. The screen goes dark and both eyes open wide; it looks about until the screen comes back.",
+  "done": "The lamp is now a computer screen, and the dormouse is never quite asleep, because this processor runs while the computer is on as well.",
+  "means": "Always-on management: the Management Engine runs while the computer is on and can keep running on standby power when it is switched off. The screen goes dark, and the eyes open."
+ },
+ {
+  "sketch": "three-dial-porter-microcode",
+  "rev": "three-dial-porter-microcode--rev",
+  "differs": "It sets down a purple block for each notch of the bar on its chest. Halfway it sits under a pause sign, then carries on from the same block.",
+  "done": "You can now see the copying: one block is laid for each notch of the bar, none while it is paused, and the pause sign stays.",
+  "means": "Interruptible string instructions, such as x86's rep movsb: one instruction copies a long run of memory, can be interrupted halfway and carries on, because its progress is kept in registers. The bar on the porter's chest is that progress, and the blocks are the copy so far."
+ },
+ {
+  "sketch": "fine-work-cabinet-microcode",
+  "rev": "fine-work-cabinet-microcode--rev",
+  "differs": "It walks up to a speck, gets out a big magnifying glass, and the speck turns out to be the number 0.0001.",
+  "done": "The speck is now a number: a dot at normal size, and 0.0001 in a larger glass.",
+  "means": "Microcode assists: some awkward cases, such as extremely small floating-point numbers (subnormals), are too rare for the fast circuits on many chips, so a slow built-in routine takes over. The chest stops and gets out its magnifying glass. The number 0.0001 stands in for ones far smaller."
+ },
+ {
+  "sketch": "snail-microcode",
+  "rev": "snail-microcode--rev",
+  "differs": "Its bent red peg plays a wrong note. A plaster drops on, and the next turn plays a good one. A power sign blinks, the snail nods off and the plaster falls away.",
+  "done": "The patch is back, as a sticking plaster over the bent peg, and it is lost when the power goes. The cross is gone.",
+  "means": "Microcode updates: a chip's mistakes can be mended with a patch, but the patch is lost at power-off and has to be loaded again at every start. The bent peg is the mistake built into the chip, and the plaster is the patch."
+ },
+ {
+  "sketch": "coelacanth-microcode",
+  "rev": "coelacanth-microcode--rev",
+  "differs": "A torch finds a splendid blue fish in the dark. The name label that comes up beside it has only a question mark. Then the light moves on.",
+  "done": "The exclamation mark is now a name label with a question mark where the name should be, and the railing is gone. A quite blank label said too little, so it has the question mark.",
+  "means": "Undocumented instructions: processors accept some instructions that the manual never mentions, and researchers find them by trying byte patterns one after another. The coelacanth was thought extinct until one turned up in 1938."
+ }
+]

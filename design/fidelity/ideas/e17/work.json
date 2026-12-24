@@ -1,0 +1,327 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "li-droplet-litho--rev",
+  "sketch": "li-droplet-litho",
+  "layer": "litho",
+  "moved_from": "",
+  "name": "Flattened drop",
+  "start_from": "sign",
+  "picture": "ideas/d15/li-droplet-litho--sign.webp",
+  "code": "ideas/d15/sketches.js",
+  "older": false,
+  "means": "Extreme ultraviolet light source: the newest chip printers make their light by hitting falling droplets of molten tin with a laser, once to flatten each and again to turn it into glowing plasma. The drop goes flat, then bursts into violet light.",
+  "does_now": "A silver drop hops, lands flat as a plate and bursts into violet light, and the next drop falls in.",
+  "look": "A silver drop wearing its nozzle as a hat, between two dish mirrors on stick legs. A small gun taps it flat like a plate, a second shot bursts it into a violet star, the dishes bounce the light down, and a new drop grows under the hat.",
+  "reviewer": "The best-known marvel of chip making, and it belongs right beside the scanner in this place. But the laser is gone from this version, so the drop seems to explode by itself, which is not true.",
+  "work": "Let the drop fall. A thin red flash from the side flattens it in mid-air, and a second, stronger one bursts it. No machine, only the two flashes. Make the drop shiny metal, not water.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A water drop with eyes. It squashes down, jumps, lands as a flat puddle that turns pink, and bursts into a purple star. Then a new drop grows and falls into place. (after a moment)",
+    "A pale water drop with eyes. It squashes down, jumps up, and lands so hard that it goes flat as a puddle. It turns pink, bursts into a purple star, and then a new drop falls in. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "salamander-litho--rev",
+  "sketch": "salamander-litho",
+  "layer": "litho",
+  "moved_from": "",
+  "name": "Annealing salamander",
+  "start_from": "sign",
+  "picture": "ideas/d15/salamander-litho--sign.webp",
+  "code": "ideas/d15/sketches.js",
+  "older": false,
+  "means": "Annealing: shooting atoms into silicon knocks its crystal out of order, and heating lets the atoms settle back into place. The hot salamander walks over crooked blocks and leaves them straight.",
+  "does_now": "It walks along a row of crooked blocks and leaves them flat and glowing hot; they jolt crooked again and it irons its way back.",
+  "look": "A black fire salamander arched like a handle over a hot iron that is its own belly, with yellow furnace doors along its back. The crooked blocks it slides over come out flat.",
+  "reviewer": "Heat puts things in order, and that is what one sees. The old fire animal suits the job, and programmers know the word from simulated annealing. The blocks going crooked by themselves is the weak spot.",
+  "work": "Show why the row breaks: two or three bright specks strike the far blocks and knock them crooked before it turns round. Lift the head and enlarge the eye, since it was taken for a log.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A black and yellow salamander, or a fat log with legs, on a row of purple blocks. It walks along a crumpled row of blocks, and the blocks flatten and glow orange under its feet. At the end it turns round, the other side is crumpled, and it does the same going back. (had to work it out)",
+    "A black and yellow spotted salamander, or a log with legs, on a row of purple blocks. It walks along a crumpled row of blocks and flattens them with its feet, which glow orange with heat. At the end it turns round and does the same going back. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "firefly-litho--rev",
+  "sketch": "firefly-litho",
+  "layer": "litho",
+  "moved_from": "",
+  "name": "Safelight firefly",
+  "start_from": "v2",
+  "picture": "ideas/versions/firefly-litho/v2.webp",
+  "code": "ideas/a10/sketches.js",
+  "older": true,
+  "means": "Yellow light in chip factories: the coating that takes the print (photoresist) reacts to blue and ultraviolet light, so those rooms are lit yellow. The yellow firefly may shine on a plate; the blue one spoils it.",
+  "does_now": "Its amber light falls on the printed plate, and when it lands the plate is ticked as unharmed.",
+  "look": "A dark firefly with clear wings and a huge lamp for a tail, with a round half-amber, half-blue dial across the lamp. Turning the dial changes its light from one that leaves a printed plate alone to one that burns it.",
+  "reviewer": "Yellow rooms are the best-known sight of chip printing. The version on the page shows only a bee that lands and gets a tick; the one with two insects shows the reason. Its smoke is wrong, though: blue light spoils the print, it does not burn it.",
+  "work": "Use the two insects, larger, over one plate each. Under yellow light the pattern stays; under blue it fades to a blank. No smoke, tick or cross.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a firefly or bee over three keyboard-like tiles. The bug hovers and flashes while a ring pulses on the middle tile, then lands on it and gets a green tick before taking off again. (after a moment)",
+    "a bee or firefly over three floor tiles. It hovers and glows while orange rings appear on the tiles, then lands on the middle tile, gets a green tick, and takes off again. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "wafer-roller-litho--rev",
+  "sketch": "wafer-roller-litho",
+  "layer": "litho",
+  "moved_from": "",
+  "name": "Flat-sided roller",
+  "start_from": "v1",
+  "picture": "ideas/c9/wafer-roller-litho.webp",
+  "code": "ideas/c9/sketches.js",
+  "older": false,
+  "means": "Silicon wafer: the thin round slice that chips are printed on. The flat edge is a real mark that shows which way the crystal runs; today's larger wafers use a small notch instead.",
+  "does_now": "It rolls and settles back on its flat side.",
+  "look": "A shiny violet disc with one flat edge, a face in the middle and two tiny arms. It naps on its flat side, heaves itself over, rolls with a wobble and clunks down on the flat again.",
+  "reviewer": "A wafer is what everybody expects to meet here, and rolling onto its flat side is a good joke. It is not yet a wafer to the eye: strangers saw a purple blob.",
+  "work": "Make it a thin, mirror-bright disc with the grid of little square chips printed across it and a rainbow sheen that slides as it rolls. Keep the face, the flat edge and the clunk.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A sleeping purple blob with a flat side wakes with a gasp and rolls over before settling."
+   },
+   {
+    "of": "v1",
+    "saw": "A sleeping purple dome creature is startled awake, rolls over and settles."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "seed-spider-litho--rev",
+  "sketch": "seed-spider-litho",
+  "layer": "litho",
+  "moved_from": "",
+  "name": "Crystal puller",
+  "start_from": "v1",
+  "picture": "ideas/c9/seed-spider-litho.webp",
+  "code": "ideas/c9/sketches.js",
+  "older": false,
+  "means": "Czochralski process: the silicon for chips is grown by dipping a small seed crystal into molten silicon and slowly pulling it up, with one large crystal forming beneath it. The bead dips and draws the crystal out of the pool.",
+  "does_now": "It draws a long crystal up out of the pool.",
+  "look": "An amber bead with eyes hangs on a thread with a silver point under it. It dips into a glowing pool and rises very slowly, a silver crystal growing beneath it until it lets go with a chime.",
+  "reviewer": "One slow action that is the real process, and strangers described it correctly. The shape is the weak part: a plain cone looks like a candle.",
+  "work": "Give what it pulls the look of the other silicon crystal: a thin neck, a sloping shoulder, then a straight shiny body, turning slowly as it rises.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "An orange eyed bobbin on a string lowers into a dish and draws up a growing white cone, then lets it go."
+   },
+   {
+    "of": "v1",
+    "saw": "An orange bulb creature with eyes dips on a string into a dish and draws up a growing wax candle beneath it."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "wall-ghost-bandgap--rev",
+  "sketch": "wall-ghost-bandgap",
+  "layer": "bandgap",
+  "moved_from": "",
+  "name": "Wall slipper",
+  "start_from": "v1",
+  "picture": "ideas/c9/wall-ghost-bandgap.webp",
+  "code": "ideas/c9/sketches.js",
+  "older": false,
+  "means": "Quantum tunnelling: a particle as small as an electron can sometimes turn up on the far side of a barrier it has no energy to climb. The blob bumps, bumps, and on the third try is through, as surprised as anybody.",
+  "does_now": "It passes through the wall on its third try and looks surprised.",
+  "look": "A small round pale blue blob with two eyes and a tall dark wall in its way. It bumps into the wall twice, comes out the other side on the third go, then leans on it and falls back through.",
+  "reviewer": "The most famous oddity of this scale, told in one gag. That it works only sometimes is the true part, and it is there.",
+  "work": "Show it faintly inside the wall as it goes through; one stranger thought it slipped behind.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a light blue round blob next to a pillar or pipe. The blob bumps into the pillar twice, then slips through to the other side with ripple rings, looking surprised, and comes back the same way. (after a moment)",
+    "a round blue blob beside a vertical tube or post. The blob bumps the post with a spark, then slips behind it to the other side with ripple rings, looks surprised, and goes back through. (had to work it out)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "bg-wide-bandgap--rev",
+  "sketch": "bg-wide-bandgap",
+  "layer": "bandgap",
+  "moved_from": "",
+  "name": "Tall-step stool",
+  "start_from": "v1",
+  "picture": "ideas/versions/bg-wide-bandgap/v1.webp",
+  "code": "ideas/b9/sketches.js",
+  "older": false,
+  "means": "Wide band gap materials, such as the gallium nitride in small phone chargers: electrons need a bigger jump to get loose, so the material stays in control in heat that makes silicon conduct by itself. The high step keeps its marble; the low one loses it.",
+  "does_now": "Heat sends the low step’s marble up, and leaves the tall one alone.",
+  "look": "A tall teal stool with one big eye and a marble on its low step, next to a squat brown stool with its own marble, both on a hot plate. The plate glows, the squat one’s marble leaps up and it hops about wildly, while the tall one only glances across.",
+  "reviewer": "Strangers saw one stay calm and one panic when the floor turned hot, which is the actual advantage. It is also the only critter here about the gap the layer is named after.",
+  "work": "Drop the flames and let the plate simply glow. Give both stools the same upper shelf idea, one near and one far, so it is clear that the small marble makes the jump and the other cannot.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "simple",
+    "saw": "A one-eyed chair walks on the spot over little flames, blinking."
+   },
+   {
+    "of": "v1",
+    "saw": "A tall chair sits calmly while a small chair beside it hops as the floor turns to lava."
+   },
+   {
+    "of": "simple",
+    "saw": "A teal chair with one big eye and a yellow ball tiptoes over little flames."
+   },
+   {
+    "of": "v1",
+    "saw": "A tall teal chair stays calm while a small wooden chair hops about when the floor turns red hot."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "new idea",
+  "draw": "coil-bandgap--rev",
+  "sketch": "coil-bandgap",
+  "layer": "bandgap",
+  "moved_from": "",
+  "name": "Phonon spring",
+  "start_from": "v2",
+  "picture": "ideas/versions/coil-bandgap/v2.webp",
+  "code": "ideas/a10/sketches.js",
+  "older": false,
+  "means": "Phonon: heat and sound cross a crystal as a ripple passed from atom to atom, and it comes in countable packets. A squeeze that runs along a spring is the classroom picture of such a wave.",
+  "does_now": "",
+  "look": "A rainbow coil-spring toy with two eyes on its top coil walks end over end. A squeeze travels along its coils with every step.",
+  "reviewer": "A lovely toy, but walking end over end is not the ripple, and a pink spring already walks that way higher up. Standing still and passing a squeeze along would be both true and different.",
+  "work": "Stretch it out lying down with its eyes at one end. It gives a little shove, one tight bunch of coils runs to the other end and back, and the eyes follow it.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A rainbow spring with eyes walks end over end along a mat."
+   },
+   {
+    "of": "v1",
+    "saw": "A larger rainbow spring with eyes arches from side to side on a patch of pebbles."
+   },
+   {
+    "of": "v2",
+    "saw": "A rainbow spring toy with eyes walks end over end across a mat."
+   },
+   {
+    "of": "v1",
+    "saw": "A rainbow spring toy with eyes flips over from side to side in roughly one spot."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "slate-puff-landauer--rev",
+  "sketch": "slate-puff-landauer",
+  "layer": "landauer",
+  "moved_from": "",
+  "name": "Slate wiper",
+  "start_from": "sign",
+  "picture": "ideas/d16/slate-puff-landauer--sign.webp",
+  "code": "ideas/d16/sketches.js",
+  "older": false,
+  "means": "Landauer's principle: erasing a bit always gives off at least a tiny amount of heat, however good the machine. It wipes the 1 off its slate and heat rises from it.",
+  "does_now": "It rubs a 1 off its slate with a pink eraser, crumbs fall, and wavy heat lines rise off its head. Then a new 1 fades in.",
+  "look": "A small dim blue round creature floats hugging a slate with one glowing mark. It wipes the slate clean with its sleeve, a warm orange puff pops out of its head, and a new mark fades in.",
+  "reviewer": "This is the layer's own law in one small action. Because the heat comes after the wiping, strangers thought it was thinking hard.",
+  "work": "Let the heat rise from the slate itself while the eraser moves, and stop when it stops. A warm glow where the 1 used to be would help.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a round blue creature holding a small chalkboard with a number 1 and a pink eraser. It wipes the 1 off its board, then strains or thinks hard with squiggles over its head until the 1 comes back. (after a moment)",
+    "a round blue bird-like blob holding a slate with a number 1, with a pink eraser. It wipes the 1 off the slate, feels hot or dizzy with squiggles over its head, and the 1 comes back. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "la-tweezer-landauer--rev",
+  "sketch": "la-tweezer-landauer",
+  "layer": "landauer",
+  "moved_from": "",
+  "name": "Light hands",
+  "start_from": "sign",
+  "picture": "ideas/d16/la-tweezer-landauer--sign.webp",
+  "code": "ideas/d16/sketches.js",
+  "older": false,
+  "means": "The 2012 experiment that tested Landauer's principle: a tiny glass bead in two dips made of laser light stood for one bit, and pushing it to 0 gave off the predicted heat. The marble settles in 0 and warms.",
+  "does_now": "A 0 and a 1 sit under the two hollows. When the glass ball settles in the left one the 0 turns gold and heat lines rise off the ball.",
+  "look": "Two hands made of light hold a glass bead with one eye over a saddle with two hollows, marked 0 and 1. They press the ridge flat, tip the bead into the 0 side, and rings of warmth rise from it.",
+  "reviewer": "Two dips marked 0 and 1 is how every text on the subject draws a bit, and strangers followed it at once. The hands are gone from this version, so the name no longer fits; something like Two-dip marble would.",
+  "work": "Let it start in 1 or in 0 at random and always end in 0, since erasing means ending in the same place whatever was there.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a glassy eyeball marble sitting in a two-dip trough labelled 0 and 1. The ball sits in the 0 dip, hops to the 1 dip and back, then heats up orange with wavy lines and the 0 lights up. (at once)",
+    "an eyeball marble rolling in a double-dip cradle labelled 0 and 1. The ball rolls between the 0 and 1 dips, then settles in 0, heats up, turns orange and the 0 lights up. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "jellyfish-landauer--rev",
+  "sketch": "jellyfish-landauer",
+  "layer": "landauer",
+  "moved_from": "",
+  "name": "Noise jelly",
+  "start_from": "v2",
+  "picture": "ideas/versions/jellyfish-landauer/v2.webp",
+  "code": "ideas/a10/sketches.js",
+  "older": true,
+  "means": "Thermal noise: anything warmer than absolute zero jitters, so even an idle wire carries a faint random signal, and a bit must stand out above it. Near the fire the jellyfish cannot keep still.",
+  "does_now": "",
+  "look": "A jellyfish whose bell is a striped electrical resistor with a stiff wire leg out of each end and ragged violet threads below. A thread draws a line under it that is flat in the cool and jagged by the campfire.",
+  "reviewer": "Warmer means shakier can be seen at a glance, and that jitter is why this bottom limit exists. Strangers saw it tremble, though it could pass for fear.",
+  "work": "Make the trembling grow step by step as it drifts closer and calm down as it drifts away, with the eyes staying relaxed, so it reads as heat and not fright.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A jellyfish drifts up to a campfire, then shivers with wide eyes and wavy tentacles."
+   },
+   {
+    "of": "v1",
+    "saw": "A jellyfish bobs and drifts in front of a glowing orange portal."
+   },
+   {
+    "of": "v3",
+    "saw": "A resistor with legs and tentacles stands by a fire, drawing a green signal line that gets jagged."
+   },
+   {
+    "of": "v2",
+    "saw": "A blue jellyfish drifts by a campfire, then suddenly trembles with huge eyes and settles down."
+   }
+  ],
+  "missed": ""
+ }
+]

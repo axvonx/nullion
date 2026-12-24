@@ -1,0 +1,42 @@
+[
+ {
+  "sketch": "dust-sleeper-libraries",
+  "rev": "dust-sleeper-libraries--rev",
+  "differs": "It sleeps beside an old telephone and stirs only when the phone rings. It sneezes off its dust, answers the call, hangs up and dozes off again.",
+  "done": "It no longer wakes by itself: the telephone calls it, it answers, and it goes back to sleep.",
+  "means": "Deprecated code: old functions marked as out of date but left in place because some program still calls them. The sleeper gathers dust until a call comes, does its job, and goes back to sleep."
+ },
+ {
+  "sketch": "runaway-quill-libraries",
+  "rev": "runaway-quill-libraries--rev",
+  "differs": "The inkpot writes along its own page, runs off the end and scribbles straight over the heart on the page next door. Then it stares at what it did.",
+  "done": "There is now a neighbour to harm: a second page with a heart on it, which the line runs over. The version for Memory management is a separate drawing.",
+  "means": "Buffer overflow: code writes more than the space set aside for it, and the extra lands on whatever is stored next door. The quill fills its own page and keeps going over its neighbour's."
+ },
+ {
+  "sketch": "book-gap-libraries",
+  "rev": "book-gap-libraries--rev",
+  "name": "Fragmented shelf",
+  "differs": "A round little shelver tries a fat red book in three gaps. Each is too narrow, a red cross pops up each time, and it sits down still holding the book.",
+  "done": "The gaps are now plainly empty shelf instead of black strips, and the walker has a plain round body, because the hollow frame looked like a phone. It stays here as you asked, and Memory management gets its own drawing.",
+  "means": "External fragmentation: there is enough free memory in total, but it is split into pieces too small to use. The book is refused by every narrow gap, though the gaps together would hold it."
+ },
+ {
+  "sketch": "silverfish-libraries",
+  "rev": "silverfish-libraries--rev",
+  "name": "Propping silverfish",
+  "differs": "One end of a bookshelf has no legs and lies on the floor. The silverfish shoves three odd blocks under it, one after another, until the shelf is level. The pile wobbles and gives way, the shelf crashes down, and it starts pushing blocks again.",
+  "done": "You asked for technical debt instead of rot: nothing gets eaten any more. The silverfish keeps propping the shelf up with odd blocks instead of giving it new legs, until the pile gives way.",
+  "means": "Technical debt: taking a quick fix now and leaving the proper repair for later, until the quick fixes pile up and give way. The blocks are the quick fixes; new legs would be the proper repair.",
+  "look": "A long silver-blue silverfish beside a small bookshelf that stands on legs at one end only. The other end rests on whatever blocks the silverfish has pushed under it.",
+  "why": "Quick fixes hold for a while, but each one makes the pile shakier, and in the end the shelf comes down anyway."
+ },
+ {
+  "sketch": "stand-in-linker",
+  "rev": "stand-in-linker--rev",
+  "name": "Cardboard stand-in",
+  "differs": "A flat cardboard copy of a lever keeps its place on a wooden stand. When the real one rolls up, the copy turns edge-on, thin as a card, and hops aside; when the real one leaves, it hops back.",
+  "done": "It moves to the Libraries in wood and brass, and now turns sideways as it hops, so you can see that it is only cardboard.",
+  "means": "Polyfill: a library that fills in for a feature the system lacks, and steps aside when the real one is there. The cardboard lever holds the place until the real lever rolls up."
+ }
+]

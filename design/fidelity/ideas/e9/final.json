@@ -1,0 +1,23 @@
+[
+ {
+  "id": "fair-jug",
+  "name": "The fair jug",
+  "tagline": "Least first.",
+  "look": "A plump cream jug on two long legs behind three glasses, one red, one yellow and one blue, each with a small face on its foot. It looks along the row and pours into whichever glass has the least, until all three stand level. Then the glasses drink, each a different amount.",
+  "why": "The scheduler gives the processor to the task that has had the least time so far, which keeps the shares even.",
+  "source": "from memory: the fair scheduler in Linux picks the task with the least running time so far",
+  "dup": "The four-hop robin gives everybody equal turns; the jug looks at who has had least.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-sched",
+    "form": "The fair jug",
+    "differs": "It fills the emptiest of three glasses, then whichever is lowest next, until they are level.",
+    "rarity": "common",
+    "sketch": "fair-jug-kernel-sched"
+   }
+  ],
+  "means": "Fair scheduling: processor time goes to whichever task has had the least so far. The glasses are the tasks and the water is their time."
+ }
+]

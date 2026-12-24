@@ -1,0 +1,34 @@
+[
+ {
+  "layer": "firmware",
+  "name": "The F2 key",
+  "does": "A big keyboard key marked F2 pops up out of the floor, looks round and ducks. A gloved hand slaps down just too late, waits, and misses it again.",
+  "means": "Press F2 to enter setup: a starting computer gives you a second or two to press the right key, and if you miss it you have to restart and try again.",
+  "why_here": "Nearly everybody who has used a PC has missed it. It is the one moment when people meet the firmware themselves, and nothing here shows it.",
+  "simple_because": "One key, one hand, one near miss. It is whack-a-mole, and the key says what it is."
+ },
+ {
+  "layer": "bus-fabric",
+  "name": "The sagging card",
+  "does": "A huge graphics card with three fans for eyes sticks out sideways from its slot. Its free end sinks slowly, it heaves itself level again, looks proud, and sinks.",
+  "means": "Graphics card sag: big cards are so heavy that they droop from the PCI Express slot that holds them, and people prop them up with little stands.",
+  "why_here": "The graphics card is what most people plug into PCI Express, and the layer has no creature for it.",
+  "simple_because": "One body that droops and pulls itself up. It is funny before you know why."
+ },
+ {
+  "layer": "vmm",
+  "name": "The instant photo",
+  "does": "A stack of blocks with a face takes a picture of itself, wobbles and falls to pieces. The photo flashes, and the stack stands there again exactly as in the picture.",
+  "means": "Snapshot: you save the whole state of a virtual machine, break something, and go back to the saved moment as if nothing had happened.",
+  "why_here": "It is what most people love virtual machines for. There is a prop for it, but no creature.",
+  "simple_because": "One character and one photo. Before and after look the same, so the photo explains itself."
+ },
+ {
+  "layer": "ring-1",
+  "name": "The noisy flat",
+  "does": "A block of three windows walks on short legs. One window swells, blazes and shakes with music while the lights in the other two go dim; it calms down and all three glow alike.",
+  "means": "Noisy neighbour: virtual machines on one computer share its processor and disks, so one greedy guest slows down all the others.",
+  "why_here": "The hypervisor shares the real machine among its guests, and this is the complaint everybody who rents a server knows. The place already shows its guests as houses and a tower block.",
+  "simple_because": "One body: one window gets loud and the others go dark."
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "blinking-owl",
+  "name": "Blinking owl",
+  "tagline": "One look a beat.",
+  "look": "A plump violet owl asleep on a stone, beside a lamp that goes on and off. Its round belly is lit or dark, as the lamp was the last time it looked.",
+  "why": "Nearly everything in a clocked chip is remembered this way: look on the tick, keep it until the next.",
+  "source": "from memory",
+  "dup": "The fence cat is what happens when the change comes right on the blink; this is the ordinary, well-behaved case.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "rtl",
+    "form": "Blinking owl",
+    "differs": "On each steady beat its eyes open for a moment, and its belly turns lit or dark to match the lamp right then. While the eyes are shut the lamp may go on or off, and the belly does not change.",
+    "rarity": "common",
+    "sketch": "blinking-owl-rtl"
+   }
+  ],
+  "means": "Flip-flop: the one-bit store that nearly all clocked logic is built from. It looks at its input, on or off, only on the clock tick and holds that value until the next one."
+ },
+ {
+  "id": "weather-house",
+  "name": "Weather-house pair",
+  "tagline": "One out, one in.",
+  "look": "A small wooden weather house with eyes in its gable, standing on two feet. A yellow figure and a dark blue one stand at the two ends of one swinging bar.",
+  "why": "The transistors on a chip come in pairs like this, and the technology is named for it.",
+  "source": "from memory",
+  "dup": "The contrary ostrich answers a lamp with its opposite; this shows the pair that does the work.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "cmos",
+    "form": "Weather-house pair",
+    "differs": "The house rocks and the bar swings: the yellow figure comes out as the blue one goes in, and back again. They are never both out and never both in.",
+    "rarity": "common",
+    "sketch": "weather-house-cmos"
+   }
+  ],
+  "means": "Complementary transistors, the C in CMOS: they work in pairs, one that connects the output to power and one that connects it to ground. When one is on the other is off, so almost no current is wasted while nothing changes."
+ }
+]

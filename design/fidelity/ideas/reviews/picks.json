@@ -1,0 +1,380 @@
+{
+ "shuffle-buntings@internet": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "shuffle-buntings-internet"
+ },
+ "full-windsock@internet": {
+  "pick": "keep",
+  "version": "simple",
+  "note": "",
+  "sketch": "full-windsock-internet"
+ },
+ "marmot@internet+2": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "marmot-internet"
+ },
+ "echo-hare@internet": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "echo-hare-internet"
+ },
+ "slime-mould@internet": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "slime-mould-internet"
+ },
+ "mayfly@internet+2": {
+  "pick": "keep",
+  "version": "simple",
+  "note": "",
+  "sketch": "mayfly-internet"
+ },
+ "possum@internet+2": {
+  "pick": "keep",
+  "version": "simple",
+  "note": "",
+  "sketch": "possum-internet"
+ },
+ "squeezebox@internet": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "squeezebox-internet"
+ },
+ "giraffe@internet+2": {
+  "pick": "keep",
+  "version": "v3",
+  "note": "",
+  "sketch": "giraffe-internet"
+ },
+ "dark-mode-pigeon@browser": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "dark-mode-pigeon-browser"
+ },
+ "refresh-finch@browser": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "refresh-finch-browser"
+ },
+ "private-fox@browser": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "private-fox-browser"
+ },
+ "late-frame@browser": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "late-frame-browser"
+ },
+ "teapot-418@browser": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "teapot-418-browser"
+ },
+ "cookie-mouse@browser": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "cookie-mouse-browser"
+ },
+ "endless-roll@browser": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "endless-roll-browser"
+ },
+ "fetch-dog@browser+2": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "fetch-dog-browser"
+ },
+ "angler@browser+2": {
+  "pick": "keep",
+  "version": "v2",
+  "note": "",
+  "sketch": "angler-browser"
+ },
+ "hoop-snake@browser+2": {
+  "pick": "keep",
+  "version": "v2",
+  "note": "",
+  "sketch": "hoop-snake-browser"
+ },
+ "unsaved-door@application": {
+  "pick": "keep",
+  "version": "simple",
+  "note": "",
+  "sketch": "unsaved-door-application"
+ },
+ "sloth@application+2": {
+  "pick": "keep",
+  "version": "simple",
+  "note": "",
+  "sketch": "sloth-application"
+ },
+ "bell-bird@application": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "bell-bird-application"
+ },
+ "loading-hen@application": {
+  "pick": "change",
+  "version": "v1",
+  "note": "I do not get why the hen has spikes, revise/remove that",
+  "sketch": "loading-hen-application"
+ },
+ "bin-bot@application": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "bin-bot-application"
+ },
+ "drag-trunk@application": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "drag-trunk-application"
+ },
+ "bouncing-slab@application": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "bouncing-slab-application"
+ },
+ "cat@application": {
+  "pick": "keep",
+  "version": "v2",
+  "note": "",
+  "sketch": "cat-application"
+ },
+ "hermit@application+2": {
+  "pick": "keep",
+  "version": "v2",
+  "note": "",
+  "sketch": "hermit-window"
+ },
+ "hat-toad@bytecode": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "hat-toad-bytecode"
+ },
+ "peephole-frame@bytecode": {
+  "pick": "drop",
+  "version": "sign",
+  "note": "feels more like browser than bytecode. but that's ok",
+  "sketch": "peephole-frame-bytecode"
+ },
+ "sum-nutcracker@bytecode": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "sum-nutcracker-bytecode"
+ },
+ "comment-mangle@bytecode": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "comment-mangle-bytecode"
+ },
+ "hound@bytecode+2": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "hound-bytecode"
+ },
+ "coffee-beetle@bytecode": {
+  "pick": "drop",
+  "version": "v1",
+  "note": "kind of cheesy to do a java bean. reads as a coffee bug and the connection to a programming language isn't clear",
+  "sketch": "coffee-beetle-bytecode"
+ },
+ "newt@bytecode+2": {
+  "pick": "change",
+  "version": "v1",
+  "note": "I like the animation and character, but crawling from water to land doesn't really give \"Write once, run anywhere\" vibes",
+  "sketch": "newt-bytecode"
+ },
+ "warmup-moth@jit": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "warmup-moth-jit"
+ },
+ "skate-bot@jit": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "skate-bot-jit"
+ },
+ "rut-roller@jit": {
+  "pick": "change",
+  "version": "v1",
+  "note": "haha, a silly guy. it just doesn't feel very \"active\"/dynamic in running",
+  "sketch": "rut-roller-jit"
+ },
+ "errand-smith@jit": {
+  "pick": "drop",
+  "version": "sign",
+  "note": "I can't really tell that this is hot path optimization",
+  "sketch": "errand-smith-jit"
+ },
+ "snail@jit+2": {
+  "pick": "drop",
+  "version": "v3",
+  "note": "Doesn't read easily",
+  "sketch": "snail-jit"
+ },
+ "chameleon@jit+2": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "chameleon-jit"
+ },
+ "loop-unroller@jit": {
+  "pick": "keep",
+  "version": "simple",
+  "note": "",
+  "sketch": "loop-unroller-jit"
+ },
+ "stencil-walker@jit": {
+  "pick": "drop",
+  "version": "v2",
+  "note": "I don't really get this as a means for the analogy",
+  "sketch": "stencil-walker-jit"
+ },
+ "whistle-bird@runtime": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "whistle-bird-runtime"
+ },
+ "moss-back@runtime": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "moss-back-runtime"
+ },
+ "one-key@runtime": {
+  "pick": "keep",
+  "version": "simple",
+  "note": "",
+  "sketch": "one-key-runtime"
+ },
+ "lazy-parcel@runtime": {
+  "pick": "drop",
+  "version": "sign",
+  "note": "Looks like an amazon package or something. Unclear.",
+  "sketch": "lazy-parcel-runtime"
+ },
+ "blobfish@runtime": {
+  "pick": "keep",
+  "version": "v2",
+  "note": "",
+  "sketch": "blobfish-runtime"
+ },
+ "self-ladder@runtime": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "self-ladder-runtime"
+ },
+ "pack-rat@runtime+2": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "pack-rat-runtime"
+ },
+ "walrus@runtime+2": {
+  "pick": "change",
+  "version": "v1",
+  "note": "Memory compaction? I don't think that fits so much for JIT compiler as much as it does MM in the OS or OS userspace (kcompactd)",
+  "sketch": "walrus-runtime"
+ },
+ "hoop-snake@runtime": {
+  "pick": "change",
+  "version": "v1",
+  "note": "It reads to me as \"cyclic dependency\" but maybe you can play into that more",
+  "sketch": "hoop-snake-runtime"
+ },
+ "fern@runtime+2": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "fern-runtime"
+ },
+ "card-bot@libraries": {
+  "pick": "keep",
+  "version": "sign",
+  "note": "",
+  "sketch": "card-bot-libraries"
+ },
+ "dust-sleeper@libraries": {
+  "pick": "change",
+  "version": "sign",
+  "note": "It seems to just \"wake up\" on its own, not by an alarm or something. Old code doesn't just magically \"start\", something has to call it",
+  "sketch": "dust-sleeper-libraries"
+ },
+ "runaway-quill@libraries": {
+  "pick": "change",
+  "version": "simple",
+  "note": "maybe have it show up at MM too",
+  "sketch": "runaway-quill-libraries"
+ },
+ "book-gap@libraries": {
+  "pick": "change",
+  "version": "sign",
+  "note": "more internal fragmentation analogies above MM? probably move it, though this analogy works in libraries so keep it here, same as the quill guy",
+  "sketch": "book-gap-libraries"
+ },
+ "silverfish@libraries+2": {
+  "pick": "change",
+  "version": "sign",
+  "note": "again, bit rot seems to be a deeper layer thing to me. this could work but with a different analogy of tech debt",
+  "sketch": "silverfish-libraries"
+ },
+ "book-flapper@libraries": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "book-flapper-libraries"
+ },
+ "hallucigenia@libraries": {
+  "pick": "drop",
+  "version": "v1",
+  "note": "doesn't really communicate that idea properly. you don't exactly just \"start executing a program backwards\"",
+  "sketch": "hallucigenia-libraries"
+ },
+ "tear-calendar@libraries": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "tear-calendar-libraries"
+ },
+ "kangaroo@libraries+2": {
+  "pick": "drop",
+  "version": "v1",
+  "note": "too abstract to communicate \"This is the vendor\"",
+  "sketch": "kangaroo-libraries"
+ },
+ "ant@libraries+2": {
+  "pick": "keep",
+  "version": "v2",
+  "note": "",
+  "sketch": "ant-libraries"
+ }
+}

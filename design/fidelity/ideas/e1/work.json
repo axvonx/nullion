@@ -1,0 +1,258 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "unsaved-door-application--rev",
+  "sketch": "unsaved-door-application",
+  "layer": "application",
+  "moved_from": "",
+  "name": "The door that will not shut",
+  "start_from": "sign",
+  "picture": "ideas/d1/unsaved-door-application--sign.webp",
+  "code": "ideas/d1/sketches.js",
+  "older": false,
+  "means": "The unsaved changes prompt: a program will not close straight away while you have work you have not saved. The door sticks its foot out to stay open, and shuts only when the work is safe.",
+  "does_now": "Swings to, sticks its big foot in the gap, has a think, then draws the foot back and shuts.",
+  "look": "A free-standing door with a lamp over its lintel for an eye, which frowns when pushed. It has a big yellow foot it can stick into its own doorway.",
+  "reviewer": "A great gag, but I would show the version with the floppy disk. In the simpler one you kept, the door changes its mind for no reason; the disk and its tick are what make it about saving.",
+  "work": "Shrink the disk to about half and set it beside the frame, clear of the lamp and the door, so the foot stays the main event.",
+  "owner": {
+   "pick": "keep",
+   "version": "simple",
+   "note": ""
+  },
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A doorway with an orange one-eyed guard head on top, a door man. The door is ajar, a big foot jams into it, a floppy disk with a green tick appears, the foot leaves, the guard goes grey and the door shuts. (after a moment)",
+    "a doorway with a teal door and a one-eyed guard in a cap on top. A big foot gets stuck in the door to stop it closing, a floppy disk with a check appears, the guard goes grey, the foot leaves and the door shuts. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "sloth-application--rev",
+  "sketch": "sloth-application",
+  "layer": "application",
+  "moved_from": "",
+  "name": "Debounce sloth",
+  "start_from": "v2",
+  "picture": "ideas/versions/sloth-application/v2.webp",
+  "code": "ideas/a2/sketches.js",
+  "older": true,
+  "means": "Debouncing: when many events come in a quick burst, a program waits until they stop and then acts once. The sloth lets the clicks go by, and presses its button a single time when all is quiet.",
+  "does_now": "Reaches slowly for a flower, starts over when the window shakes, and gets it when left alone.",
+  "look": "A sloth with a pale face and dark eye stripes, one of them with a furry hoop for a middle and a sand timer swinging inside it, the other hanging flat beneath a mill beam. One waits for the clicking to stop before pressing a button, and the other is woken, yawns and goes back to sleep.",
+  "reviewer": "I would show version 2, not the simpler one you kept. A sloth picking a flower is sweet, but nobody would get from there to debouncing; many clicks and one answer is the thing itself.",
+  "work": "Let the pointer click the button four or five times quickly and then leave the picture. After a clear pause the sloth presses once and one tick appears. Keep the pointer to the side so it never covers the button.",
+  "owner": {
+   "pick": "keep",
+   "version": "simple",
+   "note": ""
+  },
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A sloth hanging in a window with a flower and an hourglass. It very slowly reaches for the flower, the hourglass flips with a jolt and startles it, it tries again, finally picks the flower and then a new one sprouts. (after a moment)",
+    "a sloth hanging in a browser window with a flower and an hourglass. It very slowly reaches for the flower while the hourglass runs; twice the hourglass gets knocked and flipped, and at last it gets the flower just as the sand runs out. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "bell-bird-application--rev",
+  "sketch": "bell-bird-application",
+  "layer": "application",
+  "moved_from": "",
+  "name": "Notification bird",
+  "start_from": "v1",
+  "picture": "ideas/c0/bell-bird-application.webp",
+  "code": "ideas/c0/sketches.js",
+  "older": false,
+  "means": "Notifications: an app sounds a bell and puts up a mark to tell you that something new has arrived. The bird flies in and rings the bell on its collar.",
+  "does_now": "Flies in, hops, rings twice and flies back up.",
+  "look": "A small blue bird with a red collar and a gold bell. It flutters down, hops twice, gives its bell a shake, waits and shakes it once more.",
+  "reviewer": "Simple, lively and at home here. As drawn it could be a pet with a bell, and the drivers layer has a very similar bird with a bell collar, so it should have the one thing only an app has.",
+  "work": "When the bell rings, pop a small red badge with a white 1 onto its top corner, and let it vanish as the bird flies off.",
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A blue bird with a bell on a red collar hops down, pecks at the bell and rings it."
+   },
+   {
+    "of": "v1",
+    "saw": "A blue bird with a red collar and gold bell hops down, rings the bell and pecks at it."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "loading-hen-application--rev",
+  "sketch": "loading-hen-application",
+  "layer": "application",
+  "moved_from": "",
+  "name": "Settling hen",
+  "start_from": "v1",
+  "picture": "ideas/c0/loading-hen-application.webp",
+  "code": "ideas/c0/sketches.js",
+  "older": false,
+  "means": "The loading spinner: a ring of dots lights up in turn while you wait for something to be ready. The hen turns round and round with that ring for a tail, and it shines in full when she settles.",
+  "does_now": "Turns round while the light runs round its tail, then sits down with every dot lit.",
+  "look": "A fat speckled hen whose tail is a ring of dots that light one after another. It turns and turns, and when at last it sits, the whole ring shines.",
+  "reviewer": "The ring is recognised at once, and a hen turning before she sits is a lovely picture of waiting. You are right about the spikes: her dark speckles are raised lumps that stick out past her outline.",
+  "work": "Remove the raised lumps so her outline is smooth. Give her a few flat, soft-edged speckles painted on the feathers, or none, so the ring of dots is the only dotted thing about her.",
+  "owner": {
+   "pick": "change",
+   "version": "v1",
+   "note": "I do not get why the hen has spikes, revise/remove that"
+  },
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A spotted hen with a ring of lights for a tail struts, turns around, sits down and the whole ring lights up."
+   },
+   {
+    "of": "v1",
+    "saw": "A speckled hen with a ring of lamps for a tail turns about, sits, and the whole ring lights up yellow."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "new idea",
+  "draw": "hermit-window--rev",
+  "sketch": "hermit-window",
+  "layer": "application",
+  "moved_from": "",
+  "name": "Window crab",
+  "start_from": "v2",
+  "picture": "ideas/versions/hermit-window/v2.webp",
+  "code": "ideas/a0/sketches.js",
+  "older": true,
+  "means": "Minimising a window: the program steps out of the way and shrinks to a small icon, but it is still there and still running. As drawn, the crab only hides in its window, which stands for nothing in particular.",
+  "does_now": "",
+  "look": "One pink crab whose home does half the work of its body: in one place a claw is a window's resize handle, in another its container holds a whole street, in another its back half is a monitor. When something frightens it, it goes into itself and comes out again.",
+  "reviewer": "A lovely crab, and it sets up its relatives with other shells further down. The old reason, programs moving between machines, belongs to those relatives and is not shown here, so it needs something of its own to do.",
+  "work": "When startled, the crab ducks in and the whole window shrinks to a small square icon on the ground. Two eyes peep out, then it springs back to full size.",
+  "owner": {
+   "pick": "keep",
+   "version": "v2",
+   "note": ""
+  },
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A pink crab living in a blue app window startles and ducks into the doorway."
+   },
+   {
+    "of": "v3",
+    "saw": "A pink crab drags a window bigger with arrow claws until a cursor arrives, then hides behind it with a close button on its back."
+   },
+   {
+    "of": "v1",
+    "saw": "A pink crab wearing a blue window startles, pulls fully inside and creeps back out."
+   },
+   {
+    "of": "v1",
+    "saw": "A pink hermit crab with a browser window for a shell is startled, ducks inside and peeks out."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "application",
+  "name": "Not-responding snail",
+  "does": "A bright snail crawls along, stops dead in mid-step and turns pale. A pointer clicks it three times and nothing happens. Then its colour returns and it gives three hops in a row.",
+  "means": "A program that is not responding: it is busy and has stopped handling input, so the window goes pale. Your clicks wait in a queue (the event queue) and are all handled at once when it recovers.",
+  "why_here": "A frozen app is the thing every user and programmer expects to meet here, and nothing in the layer shows it.",
+  "simple_because": "It freezes, fades and catches up. Three clicks and three hops explain each other."
+ },
+ {
+  "kind": "redraw",
+  "draw": "comment-mangle-bytecode--rev",
+  "sketch": "comment-mangle-bytecode",
+  "layer": "bytecode",
+  "moved_from": "",
+  "name": "The note wringer",
+  "start_from": "v1",
+  "picture": "ideas/versions/comment-mangle-bytecode/v1.webp",
+  "code": "ideas/b1/sketches.js",
+  "older": false,
+  "means": "Comment stripping: the notes programmers write in their code are thrown away when it is compiled, so the bytecode does not contain them. The mangle wrings the scribbles out of the ribbon, and they drip away as ink.",
+  "does_now": "It sniffs a scrawled ribbon, winds it through while ink drips into a puddle, gets a short clean strip out the back and shakes itself.",
+  "look": "A walking laundry mangle with two fat rollers and a red crank wheel. A long scribbled ribbon goes in at the front.",
+  "reviewer": "A good character with one plain job. The weak spot is that the ribbon comes out blank, so it seems to erase the whole program and not just the notes.",
+  "work": "Put two or three short bold coloured bars (the code) among the grey scribbles (the notes). The bars come out the other side untouched, closer together, and only the scribbles end up in the puddle.",
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a little printing press or typewriter on wooden legs with a red wheel. A long printed sheet comes out one side; it gets pulled back through, a yellow speech bubble pops up, and the sheet comes out the other side blank, then a printed one comes out again. (had to work it out)",
+    "a printing press or typewriter on legs with a red crank wheel. It cranks out a printed sheet, then says something in a speech bubble, the paper flips over to the other side blank, and then new print comes out. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "new idea",
+  "draw": "newt-bytecode--rev",
+  "sketch": "newt-bytecode",
+  "layer": "bytecode",
+  "moved_from": "",
+  "name": "Mill newt",
+  "start_from": "v1",
+  "picture": "ideas/versions/newt-bytecode/v1.webp",
+  "code": "ideas/a2/sketches.js",
+  "older": true,
+  "means": "Write once, run anywhere: the same bytecode file runs unchanged on any computer that has a virtual machine for it. The newt is at home on land and in water, standing for two different kinds of computer.",
+  "does_now": "",
+  "look": "A teal newt with an orange belly and two big eyes on top of its head has two wooden paddle wheels, with spokes for toes, where its legs should be. It rolls down the boards, churns round the millrace on the same wheels and rolls back out.",
+  "reviewer": "The newt is worth keeping and the idea is central here, but you are right that a swim does not say it. What is missing is the program: one thing that stays the same while the machine around it changes.",
+  "work": "Keep the bank, the water and the slide. Give the newt one yellow card to carry in its mouth. It pushes the card into a square machine on the bank and a star lights up; it takes the card back, dives, pushes it into a round machine in the water, and the same star lights up.",
+  "owner": {
+   "pick": "change",
+   "version": "v1",
+   "note": "I like the animation and character, but crawling from water to land doesn't really give \"Write once, run anywhere\" vibes"
+  },
+  "strangers": [
+   {
+    "of": "v3",
+    "saw": "A round-eyed teal fish wearing a paddle wheel rolls from a ramp into water and back beside a second wheel."
+   },
+   {
+    "of": "v2",
+    "saw": "A teal mudskipper climbs a ribbed bank, puffs and slides into the water beside a water wheel."
+   },
+   {
+    "of": "v1",
+    "saw": "A teal mudskipper climbs a mud bank, puffs and slides into the water."
+   },
+   {
+    "of": "v2",
+    "saw": "A teal lizard walks down a ramp and slides into water beside a waterwheel."
+   }
+  ],
+  "missed": "Both readers saw a paddle-wheel newt taking a dip. They missed that the same wheels work on land and in water."
+ },
+ {
+  "kind": "new",
+  "layer": "bytecode",
+  "name": "The tile hopper",
+  "does": "A round chick hops along a row of tiles, one at a time, and does what each one shows: on an up arrow it jumps, on a curved arrow it spins, on a dot it blinks. At the last tile it runs back to the first.",
+  "means": "Bytecode interpreter: a virtual machine runs bytecode by reading one instruction, doing it, and going on to the next. The tiles are the instructions, and the chick obeys them one by one.",
+  "why_here": "It is what this layer does all day, and no critter shows it. There is a still piece of scenery for the interpreter, but nothing that carries out instructions.",
+  "simple_because": "One body, three plain signs, and each action follows its sign at once."
+ }
+]

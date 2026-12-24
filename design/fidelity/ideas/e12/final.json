@@ -1,0 +1,44 @@
+[
+ {
+  "id": "noisy-flat",
+  "name": "The noisy flat",
+  "tagline": "Some of us are trying to compute.",
+  "look": "A narrow brick block of three flats on two short feet, with a pair of eyes in every window. The middle window swells, blazes and thumps with music while the ones above and below are squeezed small and dark, and then all three glow alike again.",
+  "why": "Everybody on one real machine shares it, so one greedy guest leaves less for the others.",
+  "source": "checked: https://www.techtarget.com/searchcloudcomputing/definition/noisy-neighbor-cloud-computing-performance (search summary)",
+  "dup": "The tower block in the scenery stands still; this one walks, and its windows are guests.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "ring-1",
+    "form": "The noisy flat",
+    "differs": "It strolls along evenly lit, one window throws a party that takes the room and the light from the other two, and then it calms down.",
+    "rarity": "common",
+    "sketch": "noisy-flat-ring-1"
+   }
+  ],
+  "means": "Noisy neighbour: virtual machines on one computer share its processor and disks, so one greedy guest slows down all the others. Each window is one guest, and its size and light are its share."
+ },
+ {
+  "id": "half-hour-computer",
+  "name": "Half-hour computer",
+  "tagline": "Who needs that part?",
+  "look": "A little beige desktop computer with a face on its screen, two thin arms and two feet. It plucks a small blue chip out of its front, tosses it away and cheers. An hourglass marked 30 min runs out over its head, its screen goes black, and the chip hops back in and wakes it.",
+  "why": "The hidden processor cannot simply be thrown out, because on many machines the computer then switches itself off after half an hour.",
+  "source": "checked: https://github.com/corna/me_cleaner (search summary: without valid firmware the computer shuts off after 30 minutes)",
+  "dup": "It takes the place of the half-hour house: here the thing that goes dark is a computer, and you see why.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "ring-3",
+    "form": "Half-hour computer",
+    "differs": "It throws its own chip away, is pleased for a while, goes dark when the sand is out, and lights up when the chip is back.",
+    "rarity": "common",
+    "sketch": "half-hour-computer-ring-3"
+   }
+  ],
+  "means": "The management engine watchdog: remove the hidden processor's firmware on many Intel machines and the computer switches itself off after about 30 minutes. The blue chip is the hidden processor and the hourglass is the watchdog."
+ }
+]

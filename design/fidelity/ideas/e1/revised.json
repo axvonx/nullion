@@ -1,0 +1,52 @@
+[
+ {
+  "sketch": "unsaved-door-application",
+  "rev": "unsaved-door-application--rev",
+  "differs": "The door swings to and its big foot jams it open. A small floppy disk appears beside the frame, gets a green tick, and only then does the foot go back in and the door shut.",
+  "done": "I made the disk about half as big and moved it clear of the door and lamp, so the foot leads and the saving is still what lets the door close.",
+  "means": "The unsaved changes prompt: a program will not close straight away while you have work you have not saved. The door sticks its foot out to stay open, and shuts only when the work is safe."
+ },
+ {
+  "sketch": "sloth-application",
+  "rev": "sloth-application--rev",
+  "differs": "A pointer clicks the button five times in a quick burst and leaves. The sloth waits, looks about, then presses the button once, and one tick appears.",
+  "done": "I went back to the clicks and the button, kept the pointer at the side so the button stays in view, and took out the bursts around it.",
+  "means": "Debouncing: when many events come in a quick burst, a program waits until they stop and then acts once. The sloth lets the clicks go by, and presses its button a single time when all is quiet."
+ },
+ {
+  "sketch": "bell-bird-application",
+  "rev": "bell-bird-application--rev",
+  "differs": "It flies in, hops and rings its bell. A red badge with a 1 pops up at its head, a second ring turns it to 2, and the badge goes as the bird flies off.",
+  "done": "I added the red number badge that apps wear, which counts the rings, so it is no longer just a pet with a bell.",
+  "means": "Notifications: an app sounds a bell and shows a red badge with the number of new things waiting for you. The bird rings the bell on its collar, and the badge counts up."
+ },
+ {
+  "sketch": "loading-hen-application",
+  "rev": "loading-hen-application--rev",
+  "differs": "A smooth white hen turns round while a light runs round the ring of dots that is its tail. It sits down and the whole ring shines.",
+  "done": "The spikes were dark speckles raised off her feathers. I took them all away, so the ring is the only dotted thing about her.",
+  "means": "The loading spinner: a ring of dots lights up in turn while you wait for something to be ready. The hen turns round and round with that ring for a tail, and it shines in full when she settles."
+ },
+ {
+  "sketch": "hermit-window",
+  "rev": "hermit-window--rev",
+  "differs": "A pointer presses the yellow button on the window. The crab ducks in and the window shrinks to a small icon on the ground with the crab looking out. A click on the icon brings it back to full size.",
+  "done": "I gave the crab a job of its own: its window is now minimised and brought back by a pointer, in place of a fright from nowhere.",
+  "means": "Minimising a window: a click on its yellow button shrinks the program to a small icon, but it is still there and still running. The crab keeps looking out of the icon until a click brings it back."
+ },
+ {
+  "sketch": "comment-mangle-bytecode",
+  "rev": "comment-mangle-bytecode--rev",
+  "differs": "Paper runs down through its mouth with coloured lines and grey lines that start with //. The coloured lines come out below, close together. Each grey line is squeezed out at the side, and its eyes follow it as it drops to the floor.",
+  "done": "I turned it to face you and gave it eyes, with the rollers as its mouth. The code now comes out untouched in plain sight, only the notes marked // are thrown out, and the paper runs from reel to reel without a break.",
+  "means": "Comment stripping: the notes programmers write in their code are thrown away when it is compiled, so the bytecode does not contain them. The coloured bars are the code and pass through; the grey lines that start with //, the usual mark for a comment, are the notes and drop out at the side."
+ },
+ {
+  "sketch": "newt-bytecode",
+  "rev": "newt-bytecode--rev",
+  "name": "Courier newt",
+  "differs": "It carries a yellow card. It pushes the card into a square machine on the bank and a star lights up, takes it back, slides into the water, and the same card lights the same star on a round machine there.",
+  "done": "You were right that a swim does not say it. The newt and its slide stay, but now it takes one program to two different machines and gets the same result from both.",
+  "means": "Write once, run anywhere: the same bytecode file runs unchanged on any computer that has a virtual machine for it. The card is the file, the square and round machines are two different computers, and the same star is the same result."
+ }
+]

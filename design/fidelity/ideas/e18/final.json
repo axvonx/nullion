@@ -1,0 +1,53 @@
+[
+ {
+  "id": "leshy",
+  "name": "The leshy",
+  "tagline": "Ask him anything. It depends who he is.",
+  "idea": "owner",
+  "look": "A forest spirit with antlers, yellow eyes and a long green moss beard. The word speak() hangs over him, always the same. He laughs, winks, drops onto his hands and is a bear, who roars; the bear rears up and is an owl, who spreads its wings and hoots; the owl stretches back into him. The eyes, beard and brown tips stay in every shape.",
+  "why": "In the stories the leshy is a trickster who changes shape and borrows voices. Here one call gets a different answer from each shape, which is what programmers mean by polymorphism.",
+  "source": "checked: https://en.wikipedia.org/wiki/Leshy (takes the forms of bears, owls and other animals, laughs, mimics voices, plays tricks on travellers, sometimes has a green beard) | from memory: polymorphism, and speak() as its classroom example. The antlers come from the modern statue, not from the old tales.",
+  "dup": "The blobfish next door is one name that can hold any kind of thing. This is one call that each kind of thing answers in its own way.",
+  "refs": [
+   {
+    "file": "refs/leshy-1906.jpg",
+    "title": "Leshy (1906).jpg",
+    "author": "N. N. Brut, magazine \"Leshy\"",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Leshy_(1906).jpg"
+   },
+   {
+    "file": "refs/leshy-1904.jpg",
+    "title": "Leshiy by Ivan Yizhakevych.jpg",
+    "author": "Ivan Yizhakevych",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Leshiy_by_Ivan_Yizhakevych.jpg"
+   },
+   {
+    "file": "refs/leszy-bolkow.jpg",
+    "title": "Leszy, a statue by Dariusz Fluder in Bolków, Poland",
+    "author": "Γραφέας (photograph)",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Leszy,_autor_Dariusz_Fluder,_rzeźba_znajduje_się_w_Bolkowie_na_Dolnym_Śląsku.jpg"
+   },
+   {
+    "file": "refs/cohl.gif",
+    "title": "Fantasmagorie (Cohl).GIF",
+    "author": "Émile Cohl",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Fantasmagorie_(Cohl).GIF"
+   }
+  ],
+  "took": "The pale skin, wide yellow eyes and beard to the knees come from the 1906 picture, the mossy hair from the 1904 one, the antlers from the statue. From Cohl's 1908 film: each part of one drawing turns into a part of the next, with no cut. Three ways of telling it were tried: called to speak, called to move, and a lost hat landing on each shape. Speaking won, because the answers differ at a glance, and the hat hid the ears and antlers that tell the shapes apart.",
+  "layers": [
+   {
+    "layer": "runtime",
+    "form": "The leshy",
+    "differs": "Called three times with the same word, he answers as himself, as a bear and as an owl, and flows from each into the next: arms become front legs become wings, antlers become ears become tufts.",
+    "rarity": "mythic",
+    "sketch": "leshy-runtime"
+   }
+  ],
+  "means": "Polymorphism: the same call can be made on different kinds of thing, and each kind answers in its own way. Each of his shapes stands for one kind. The call here is always speak(); what comes back depends on what he is at that moment, and the caller never has to change."
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "layer": "rtl",
+  "name": "Blinking owl",
+  "does": "An owl sleeps with a lamp of changing colour drifting before it. On each steady beat its eyes snap open for an instant, its belly takes the colour the lamp has right then, and the eyes shut. The lamp goes on changing; the belly does not, until the next blink.",
+  "means": "Flip-flop: the one-bit store that nearly all clocked logic is built from. It looks at its input only on the clock tick and holds that value until the next one.",
+  "why_here": "After the clock itself, this is the first thing a chip designer would look for here, and no critter shows it. It also sets up the fence cat, which is what happens when the change comes right on the blink.",
+  "simple_because": "One bird, one blink, one colour. Look, copy, hold."
+ },
+ {
+  "layer": "cmos",
+  "name": "Weather-house pair",
+  "does": "A small weather house on two feet with two doors and one swinging bar between them. When the lit figure swings out, the dark one swings in, and back again; never both out, never both in.",
+  "means": "Complementary transistors, the C in CMOS: they work in pairs, one that connects the output to power and one that connects it to ground. When one is on the other is off, so almost no current is wasted while nothing changes.",
+  "why_here": "It is what the technology is named for, and nothing among the critters shows it. It also fills the gap if the ostrich moves to the logic gates.",
+  "simple_because": "A toy most people have seen, with a single motion: one out, one in."
+ }
+]

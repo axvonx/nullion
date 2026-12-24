@@ -1,0 +1,58 @@
+[
+ {
+  "sketch": "sun-beetle-firmware",
+  "rev": "sun-beetle-firmware--rev",
+  "differs": "The sun bleaches the 1, 0 and 1 off the beetle’s glass back. It stays blank until a stamp comes down and presses them in again.",
+  "done": "The cloud is gone: the wiped back stays empty until a stamp writes it. Its body is now a dark chip on silver pins, and its spots are ones and zeros.",
+  "means": "EPROM: an old kind of chip that held start-up software and was wiped by ultraviolet light through a little window on top. The sun wipes the ones and zeros, the data, off the beetle’s glass back, and they are only back once somebody writes them in again."
+ },
+ {
+  "sketch": "watch-pup-firmware",
+  "rev": "watch-pup-firmware--rev",
+  "differs": "A computer pats the pup, and every pat fills its ring of lights. Then the computer freezes with its hand in the air, the ring runs out, the pup barks, and the computer restarts.",
+  "done": "The pup now stays awake all the time. It is the computer that freezes, and the pup’s bark restarts it.",
+  "means": "Watchdog timer: a countdown that running software must keep resetting, which programmers call petting the watchdog. If the software hangs and the countdown runs out, the machine is restarted. The ring of lights is the countdown, and the pats reset it."
+ },
+ {
+  "sketch": "tortoise-firmware",
+  "rev": "tortoise-firmware--rev",
+  "differs": "The tortoise’s update stops halfway with a red cross, it pulls in its head and legs, and only a plain brick is left. The belt moves it along, and the next tortoise comes up behind it.",
+  "done": "Nothing springs back to life any more: the brick stays a brick, next to the one before it, while a new tortoise takes its place.",
+  "means": "Bricking: if a firmware update fails halfway, the device may never start again and is as useful as a brick. The tortoise’s update bar stops, it pulls in its head and legs, and only a brick is left, next to the last one."
+ },
+ {
+  "sketch": "coin-snail-firmware",
+  "rev": "coin-snail-firmware--rev",
+  "differs": "The computer beside the snail switches off and everything dims, but the red hand on its battery shell keeps going round.",
+  "done": "The shell is now plainly a coin battery, with a big plus and CR2032 on it, and one red hand. The street lamp has become a computer that switches off.",
+  "means": "The clock battery (CMOS battery): a coin cell on the motherboard keeps the time while the computer is off. The computer goes dark, and the hand on the snail’s battery shell keeps turning."
+ },
+ {
+  "sketch": "barnacle-firmware",
+  "rev": "barnacle-firmware--rev",
+  "differs": "A robot scrubs at the chip until its brush has lost its bristles, then fetches a new brush. The chip’s eye never shuts and calmly watches.",
+  "done": "The growths and the pink arm are gone, so nothing seems to come off and grow back. The chip just sits there and watches.",
+  "means": "Firmware rootkit: malicious code in the chip that starts the computer, so reinstalling the system, or even changing the disk, does not remove it. The robot scrubs until its brush is ruined, and the chip is still there, watching."
+ },
+ {
+  "sketch": "b6-vmm-costume-vmm",
+  "rev": "b6-vmm-costume-vmm--rev",
+  "differs": "The old network card shuffles along, then its front opens on a small modern robot pedalling hard inside. The robot notices it has been seen, and the door shuts.",
+  "done": "The opening is much bigger and there is now somebody in it. The lightning and the trailing plug are gone, and the door carries the name of a real old network card, NE2000.",
+  "means": "Emulated hardware: a virtual machine is often shown an old, well-known network card, such as the NE2000, because so many systems already have a driver for it. What does the work behind the front is modern."
+ },
+ {
+  "sketch": "hermit-guest",
+  "rev": "hermit-guest--rev",
+  "differs": "The crab hops from one computer case to another just like it. The old screen goes dark and the same green smile comes on in the new one.",
+  "done": "It no longer takes fright and hides: it moves house, which is what hermit crabs are known for and what a guest system can do.",
+  "means": "Guest system: the operating system in a virtual machine lives in a borrowed computer that is only a shell, and it can be moved to another one while it runs (live migration). The crab moves to a second case, and its smile moves with it."
+ },
+ {
+  "sketch": "horse-vmm",
+  "rev": "horse-vmm--rev",
+  "differs": "The two halves pull well apart, the two people inside pass a big parcel across the gap, and the horse closes up.",
+  "done": "The gap is wider and the parcel much bigger, so the handover is easy to see. Nothing else has changed.",
+  "means": "Split driver (paravirtual devices, such as virtio): the driver comes in two halves, one inside the virtual machine and one outside, which pass requests to each other. The horse comes apart and the person in front hands a parcel to the one behind."
+ }
+]

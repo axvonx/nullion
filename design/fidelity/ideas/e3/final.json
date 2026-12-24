@@ -1,0 +1,45 @@
+[
+ {
+  "id": "hot-potato",
+  "name": "The hot potato",
+  "tagline": "Not mine. Not mine. Mine.",
+  "look": "Three round blue fellows on three wooden steps. The top one holds up a potato with a face and short legs, which turns glowing red, and throws it, the middle one ducks flat, and the bottom one catches it in a pan, where it cools.",
+  "why": "Throw and catch are the words programmers use for errors, and passing one down until somebody can deal with it is the runtime's work.",
+  "source": "from memory: exceptions unwind through the calling functions until one has a handler",
+  "dup": "Nothing else in this layer shows an error being thrown and caught.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "runtime",
+    "form": "The hot potato",
+    "differs": "It is thrown from the top step, goes over the head of the one who ducks, and lands in the pan of the one at the bottom.",
+    "rarity": "uncommon",
+    "sketch": "hot-potato-runtime"
+   }
+  ],
+  "means": "Exception handling: when something goes wrong, the error is thrown and passes down through each waiting function until one is ready to catch it. The steps are the functions, the one who ducks has no answer for it, and the pan is the catch."
+ },
+ {
+  "id": "pointer-dog",
+  "name": "The pointer",
+  "tagline": "It is over there.",
+  "idea": "owner",
+  "look": "A lean pale dog with a brown head, hanging brown ears and brown patches on its back. Nose down on bare boards, it gets an exclamation mark, then freezes with nose, back and tail in one line and a front paw lifted, aimed at a glowing ball far off. It gallops across and skids to a stop with its nose at the ball.",
+  "why": "It is a pointer: it finds where the thing is, aims at it and goes there.",
+  "source": "the owner's idea; the breed's stance and what a pointer is are from memory",
+  "dup": "The browser's retriever brings things back before they are asked for. This one goes to the thing and carries nothing.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "runtime",
+    "form": "The pointer",
+    "differs": "It points at the ball at the far end, gallops to it, then sniffs its way back and does it again.",
+    "rarity": "uncommon",
+    "sketch": "pointer-dog-runtime"
+   }
+  ],
+  "means": "Pointer: a value that holds the address of something else in memory, so following it takes you to the thing. The dog is not the ball, but it knows where the ball is: it points there, and going where it points gets you to it."
+ }
+]

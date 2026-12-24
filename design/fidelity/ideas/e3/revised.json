@@ -1,0 +1,37 @@
+[
+ {
+  "sketch": "moss-back-runtime",
+  "rev": "moss-back-runtime--rev",
+  "differs": "It sleeps while fresh litter drops around it. A broom sweeps up to its back, pats the moss, leaves it be and goes round to clear the litter. Then a new sprig grows.",
+  "done": "The broom now reaches the sleeper, touches the moss and goes round it, so being spared is a choice and not luck. It also stays asleep in one place instead of walking about.",
+  "means": "Generational garbage collection: most objects are thrown away young, so the collector sweeps the new ones often and leaves the old survivors mostly alone. The broom takes the fresh litter while the mossy one sleeps on and grows another sprig."
+ },
+ {
+  "sketch": "blobfish-runtime",
+  "rev": "blobfish-runtime--rev",
+  "differs": "A line of code pops up, x = cat, and the blob becomes a cat and slumps back. Then x = mushroom, then x = teapot.",
+  "done": "The drifting words are gone. One short line at a time says what it will be, and the shape follows; the same x each time is the point.",
+  "means": "Dynamic typing: in languages like Python and JavaScript the same variable can hold one kind of thing now and another a moment later, and the kind is only known while the program runs. The blobfish is the variable x: whatever it is told to be, it becomes."
+ },
+ {
+  "sketch": "pack-rat-runtime",
+  "rev": "pack-rat-runtime--rev",
+  "differs": "It packs box after box into the sack until the sack is too heavy to move. The sack bursts in a puff, the rat falls flat, and it starts again with a small new one.",
+  "done": "Nothing is handed back any more: the sack bursts and everything in it is gone, which is the crash and the restart.",
+  "means": "Memory leak: a program holds on to things it will never use again, so the garbage collector may not clear them and memory keeps filling up. The rat packs a sack that only grows, until it bursts: the program crashes and starts again with nothing."
+ },
+ {
+  "sketch": "hoop-snake-runtime",
+  "rev": "hoop-snake-runtime--rev",
+  "differs": "Two snakes hang on a peg in a ring, each with the other's tail in its mouth. The number on each says how many things are holding it. The peg sets them down and slides back into the wall, and the green one's 2 drops to 1. There it stops, because the pink one still holds it.",
+  "done": "You read it as a cyclic dependency, so it plays into that: two plain colours, each snake holding the other and neither letting go. The numbers show why they stay after the peg has gone.",
+  "means": "Reference cycle: some runtimes count how many things point at each object and clear it away at zero. Two objects that point at each other never get there: when nothing outside points at them any more, each still holds the other, so both counts stay at 1 and they stay in memory."
+ },
+ {
+  "sketch": "fern-runtime",
+  "rev": "fern-runtime--rev",
+  "differs": "A dead fern rides a belt towards a fire. Just short of it one frond shoots out and hooks a rail, the green runs down it into the pot, and it walks back up the belt. When it lets go it dries out and rides again.",
+  "done": "It no longer wakes by itself: it turns green only because it caught hold of the rail, and goes brown again when it lets go. Face and legs are as in the version you kept.",
+  "means": "Object resurrection: in some languages an object about to be cleared away gets one last call, and in it can make the program hold on to it again, so it survives. The dead fern rides towards the furnace and comes back to life just before the fire."
+ }
+]

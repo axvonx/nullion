@@ -1,0 +1,26 @@
+[
+ {
+  "name": "Card-edge gecko",
+  "layer": "bus-fabric",
+  "does": "",
+  "why": "Hardware can be pulled out while the machine runs, and the system carries on. It brings magenta and cyan back to Drivers as a creature."
+ },
+ {
+  "name": "Roll-call anteater",
+  "layer": "bus-fabric",
+  "does": "",
+  "why": "When a computer starts, it goes round every possible place a part could be plugged in and asks who is there. Only the places that answer are added to its list."
+ },
+ {
+  "name": "Bellows puffer",
+  "layer": "vmm",
+  "does": "",
+  "why": "A file can have several names and lasts until the last name is gone and nothing still holds it open. In a virtual machine, a driver can swell up to claim memory so the real machine can hand it elsewhere."
+ },
+ {
+  "name": "Trap spider",
+  "layer": "ring-1",
+  "does": "Eight legs, two large and two small eyes, a hinged lid over a burrow.",
+  "why": "Some instructions are not allowed to run inside a virtual machine. The program underneath catches them, does the job itself and lets the machine carry on."
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "sketch": "shim-bot-drivers",
+  "rev": "shim-bot-drivers--rev",
+  "differs": "A box with one leg too short rocks like a bad table. It reaches out, pushes a wedge under the short leg and stands still, until a happy hop knocks the wedge out again.",
+  "done": "It no longer walks or climbs: one leg is plainly shorter, it rocks on the spot, and the rocking stops the moment the wedge is in.",
+  "means": "Hardware quirks: some devices are made slightly wrong and cannot be changed, so the driver carries a small workaround for each. The box with the short leg is the faulty device and the wedge is the workaround."
+ },
+ {
+  "sketch": "gecko",
+  "rev": "gecko--rev",
+  "differs": "Its tail is on a big two-pin plug. It walks off and leaves the tail behind, looks about, then backs up and plugs it in again.",
+  "done": "The plug and socket are about twice as large and always in view, and the same tail now goes back in, so nothing drops away or appears from nowhere.",
+  "means": "Hot-plugging: a device can be pulled out and plugged back in while the machine keeps running. The gecko loses its tail, carries on, and clicks it back in."
+ },
+ {
+  "sketch": "replay-reel-bus-fabric",
+  "rev": "replay-reel-bus-fabric--rev",
+  "differs": "A reel of cable with a face throws a parcel, which comes back broken, and its smile drops. Its arm lifts the spare off its head and throws that one, and it gets through.",
+  "done": "The reel now has a face, you see the arm lift the spare off its head before the second throw, and the next two parcels slide out of the reel.",
+  "means": "Link-level retry (the replay buffer): each end of a PCI Express link keeps a copy of every packet until the other end confirms it arrived intact. The parcel is the packet and the spare on the reel's head is the copy."
+ },
+ {
+  "sketch": "all-ones-bus-fabric",
+  "rev": "all-ones-bus-fabric--rev",
+  "differs": "Somebody asks the hollow card a question, and it answers FF FF, with every gold contact lit.",
+  "done": "FF FF replaces 111, and the frame now has a card's metal bracket and a row of gold contacts in place of the lamps.",
+  "means": "Reading from a missing device: when a PCI Express card is gone, reads from it come back with every bit set to one (0xFFFFFFFF). The hollow card is the one that is not there, and FF FF is the answer you get."
+ },
+ {
+  "sketch": "eels-bus-fabric",
+  "rev": "eels-bus-fabric--rev",
+  "differs": "Two eels swim as mirror images. A bolt goes through both and knocks them down together, and the arrow between their noses stays the same length.",
+  "done": "Back to the second version, where the bolt goes through both eels, without the bubbles, the dashed marks and the tick.",
+  "means": "Differential signalling: each PCI Express lane sends its signal on two wires, one the mirror image of the other, and the receiver reads only the difference. The bolt knocks both eels the same way, so the gap between them does not change."
+ },
+ {
+  "sketch": "centipede-bus-fabric",
+  "rev": "centipede-bus-fabric--rev",
+  "differs": "It carries a sign that says x16. Its back half flickers, goes grey and breaks off, the sign turns to x8, and it carries on until the halves join again.",
+  "done": "The x16 and x8 sign says what is being lost and replaces the lightning. It has sixteen body rings, and eight stay on the front.",
+  "means": "Link width dropping: when some lanes of a PCI Express link fail, the link carries on with fewer, for example 8 instead of 16. The centipede loses its back half, walks on with the front, and later picks it up again."
+ }
+]

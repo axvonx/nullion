@@ -1,0 +1,264 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "sun-beetle-firmware--rev",
+  "sketch": "sun-beetle-firmware",
+  "layer": "firmware",
+  "moved_from": "",
+  "name": "A beetle with a glass back",
+  "start_from": "sign",
+  "picture": "ideas/d9/sun-beetle-firmware--sign.webp",
+  "code": "ideas/d9/sketches.js",
+  "older": false,
+  "means": "EPROM: an old kind of chip that held start-up software and was wiped by ultraviolet light through a little window on top. The sun shines on the beetle's glass back and its spots, the data, fade away.",
+  "does_now": "The sun comes out and bleaches the spots off the beetle’s glass back. A cloud covers the sun and the spots come back.",
+  "look": "A dark green beetle with a spotted glass back. It basks until its back glows and the spots fade away, then ambles into the shade, where they come back.",
+  "reviewer": "A lovely idea that suits this layer, and the wiping reads at once. But the spots return when a cloud passes, and a wiped chip never fills itself again: somebody has to write it. That is the same slip as old code waking by itself.",
+  "work": "Leave out the cloud. Make the glass a round window in a dark chip-like back. Once the spots are gone, a small stamp comes down and presses a new set in.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a pale ladybug. The sun comes out and its spots fade away as its back glows, then a cloud covers the sun and the spots come back. (at once)",
+    "A green ladybird. It walks, the sun comes out and its shell soaks up light and loses its spots, a cloud covers the sun and the shell darkens and the spots return. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "new idea",
+  "draw": "watch-pup-firmware--rev",
+  "sketch": "watch-pup-firmware",
+  "layer": "firmware",
+  "moved_from": "",
+  "name": "A puppy bot with a ring lamp",
+  "start_from": "sign",
+  "picture": "ideas/d9/watch-pup-firmware--sign.webp",
+  "code": "ideas/d9/sketches.js",
+  "older": false,
+  "means": "Watchdog timer: a countdown that running software must keep resetting. If the software hangs and the countdown runs out, the machine is restarted. The ring of lights on the puppy's chest is the countdown.",
+  "does_now": "The puppy bot’s ring of lights runs low and it nods off. It springs up again with a restart arrow spinning beside its head.",
+  "look": "A square green puppy bot with a ring of lights on its chest that slowly run down. A shake fills them again; if it nods off, they all go out and it springs up as good as new.",
+  "reviewer": "The ring and the restart arrow are right, and the pup is charming. But here the watchdog itself falls asleep, when it is the one that stays awake. Viewers read a battery running flat.",
+  "work": "Same pup, awake throughout: a hand pats it and the ring fills up; the next pat does not come, the ring runs out, it barks once and the restart arrow spins. Programmers do say they pet the watchdog.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a green blocky puppy with a ring of yellow dots on its tummy. The ring of dots on its belly runs down as it gets sleepy, it dozes off, then it reboots and wakes up with a full ring. (at once)",
+    "a green blocky puppy with a ring of yellow dots on its tummy and a tail. The dot ring on its belly empties like a battery, it gets sleepy and dozes off, then a restart arrow appears and it pops up fresh with the ring full. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "tortoise-firmware--rev",
+  "sketch": "tortoise-firmware",
+  "layer": "firmware",
+  "moved_from": "",
+  "name": "Brick tortoise",
+  "start_from": "sign",
+  "picture": "ideas/d9/tortoise-firmware--sign.webp",
+  "code": "ideas/d9/sketches.js",
+  "older": false,
+  "means": "Bricking: if a firmware update fails halfway, the device may never start again and is as useful as a brick. The tortoise's update bar stops, it pulls in its head and legs, and only a brick is left.",
+  "does_now": "",
+  "look": "A green tortoise with a yellow cheek patch and big sleepy eyes, the same face in every place. What changes is the body around it: borrowed bird legs, a brick shell, a vault with a folding neck, a swivelling set of flippers under two heads, or a second head for a tail.",
+  "reviewer": "A widely known word, shown exactly. I would show the version with the sign, because there the update visibly fails; in the simpler one the bar just goes blank. In both it springs back to life, which a brick does not.",
+  "work": "Hold the plain brick much longer and take away the puff that revives it. Let the brick fade out, and a new tortoise walk in from the side.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a brick (or server box) turtle. A download arrow appears and a progress bar on its side fills green, then turns red with a big X, the turtle pulls its head and legs in so it is just a brick, then it poofs and comes back. (after a moment)",
+    "a turtle wearing a brick or memory stick as its shell. A download arrow appears and a bar on its side fills with green, then turns red with a big X, the head and legs vanish leaving a brick, and it pops back in a puff of smoke. (at once)"
+   ]
+  },
+  "missed": "Both readers thought it recovers: the fresh tortoise at the start of the next loop looks like the same one."
+ },
+ {
+  "kind": "redraw",
+  "draw": "coin-snail-firmware--rev",
+  "sketch": "coin-snail-firmware",
+  "layer": "firmware",
+  "moved_from": "",
+  "name": "A snail with a coin-cell shell",
+  "start_from": "v1",
+  "picture": "ideas/c4/coin-snail-firmware.webp",
+  "code": "ideas/c4/sketches.js",
+  "older": false,
+  "means": "The clock battery (CMOS battery): a coin cell on the motherboard keeps the time while the computer is off. The lamp goes out, and the hand on the snail's shell keeps turning.",
+  "does_now": "Creeps on through the dark with its clock hand still ticking.",
+  "look": "A pale green snail whose shell is a silver coin cell with a clock face. The lamp goes out and it dims, but the red hand keeps going round.",
+  "reviewer": "Lamp off, clock still going is a clear picture of something everybody has met. But both viewers saw only a clock, and the battery is half of the idea.",
+  "work": "Make the shell a coin cell first and a clock second: a flat silver disc with a big plus and CR2032 round the rim, and one red hand with no dial marks.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A snail with a clock for a shell turns around while a street lamp goes out and the scene dims."
+   },
+   {
+    "of": "v1",
+    "saw": "A snail with a clock for a shell sits by a lamp that goes out, turns round, and the light returns."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "barnacle-firmware--rev",
+  "sketch": "barnacle-firmware",
+  "layer": "firmware",
+  "moved_from": "",
+  "name": "Flash barnacle",
+  "start_from": "v3",
+  "picture": "ideas/versions/barnacle-firmware/v3.webp",
+  "code": "ideas/a6/sketches.js",
+  "older": false,
+  "means": "Firmware rootkit: malicious code in the chip that starts the computer, so reinstalling the system, or even changing the disk, does not remove it. The robot scrubs until its brush is ruined, and the chip opens its eye again.",
+  "does_now": "A robot clears the board, then attacks the chip again and again and wears out its brush; the chip, soldered through the board, does not move.",
+  "look": "A chip with thick legs soldered through a circuit board and a round window for an eye, with one pink feathery arm. A cleaning robot brushes the other growths off the board, then slams and scrubs the chip until its bristles fly out, and the chip opens its eye again and waves.",
+  "reviewer": "The threat is real (one called LoJax was found in 2018) and belongs exactly here. The frustrated cleaner is fun, but the scene is crowded, and viewers thought something had been brushed off and had grown back.",
+  "work": "Take the green and blue growths and the pink arm away. Leave the chip, its eye and the brush: the eye never closes and calmly follows the brush as it scrubs, loses its bristles and gives up.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "An eye in a stone socket hides while a blue toothed blade sweeps across, then peeks out and sprouts a pink frond."
+   },
+   {
+    "of": "v1",
+    "saw": "The same socket eye hides from a sweeping blue blade, then returns with a pink frond."
+   },
+   {
+    "of": "v3",
+    "saw": "A brush on a robot arm with eyes scrubs a chip with an eye in it until the brush breaks."
+   },
+   {
+    "of": "v1",
+    "saw": "A stone ring holding an eye is scraped by a passing blue comb until the eye goes and regrows with a pink frond."
+   }
+  ],
+  "missed": "Both readers thought the brush cleans off something that grows back. The chip never came off at all."
+ },
+ {
+  "kind": "new",
+  "layer": "firmware",
+  "name": "The F2 key",
+  "does": "A big keyboard key marked F2 pops up out of the floor, looks round and ducks. A gloved hand slaps down just too late, waits, and misses it again.",
+  "means": "Press F2 to enter setup: a starting computer gives you a second or two to press the right key, and if you miss it you have to restart and try again.",
+  "why_here": "Nearly everybody who has used a PC has missed it. It is the one moment when people meet the firmware themselves, and nothing here shows it.",
+  "simple_because": "One key, one hand, one near miss. It is whack-a-mole, and the key says what it is."
+ },
+ {
+  "kind": "redraw",
+  "draw": "b6-vmm-costume-vmm--rev",
+  "sketch": "b6-vmm-costume-vmm",
+  "layer": "vmm",
+  "moved_from": "",
+  "name": "Grandpa suit",
+  "start_from": "sign",
+  "picture": "ideas/d9/b6-vmm-costume-vmm--sign.webp",
+  "code": "ideas/d9/sketches.js",
+  "older": false,
+  "means": "Emulated hardware: a virtual machine is often shown an old, well-known network card, because every system already has a driver for it. What does the work behind the front is modern.",
+  "does_now": "The old network card shuffles along, then its little door opens on a fast wheel throwing sparks.",
+  "look": "A dusty cardboard front made up as a chunky old network card, with a grey moustache and round spectacles, takes a big old-fashioned plug from a puppet. Behind the front sits a sleek new little machine, pedalling hard.",
+  "reviewer": "The old gentleman of a circuit board is a great character, and pretending to be old hardware is what this layer is about. But behind his hatch there is only a blue wheel, so the disguise is not found out.",
+  "work": "When the hatch opens, show the small modern robot of version 2 pedalling behind it, and make the opening bigger. No puppet and no lightning.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an old circuit board man with glasses and a white moustache, plug on a cable. It waddles about, opens a hatch in its chest to show a spinning blue fan or wheel while lightning flashes, closes it and waddles on. (after a moment)",
+    "an old circuit board man with glasses and a white moustache, with a plug tail. He waddles about, then a hatch on his belly swings open to show a spinning blue wheel, lightning flashes, and the hatch shuts again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "new idea",
+  "draw": "hermit-guest--rev",
+  "sketch": "hermit-guest",
+  "layer": "vmm",
+  "moved_from": "",
+  "name": "Guest crab",
+  "start_from": "v1",
+  "picture": "ideas/versions/hermit-guest/v1.webp",
+  "code": "ideas/a0/sketches.js",
+  "older": true,
+  "means": "Guest system: the operating system in a virtual machine lives in a borrowed computer that is only a shell, and it can be moved to another one while it runs (live migration). The crab lives in a computer case.",
+  "does_now": "",
+  "look": "One pink crab whose home does half the work of its body: in one place a claw is a window's resize handle, in another its container holds a whole street, in another its back half is a monitor. When something frightens it, it goes into itself and comes out again.",
+  "reviewer": "A hermit crab in a computer case is the best picture of a guest in the whole layer. Now it only takes fright and hides, which says nothing about that. What hermit crabs are known for is changing shells.",
+  "work": "Give it a second, identical case. The crab hops from one to the other, the old screen goes dark and the same green face comes on in the new one, still smiling. No fright and no exclamation mark.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A hermit crab beside an old monitor, which shows a smaller copy of the scene, gets startled and tucks into it."
+   },
+   {
+    "of": "v3",
+    "saw": "A crab and a gull play in front of a screen that shows them again, smaller, and the crab jumps inside."
+   },
+   {
+    "of": "v1",
+    "saw": "A hermit crab beside a monitor with a green face gets startled, bolts into the case and creeps back out."
+   },
+   {
+    "of": "v1",
+    "saw": "A pink crab-like creature backs into an old monitor showing a green face, leaving a claw out, then peeks out again."
+   }
+  ],
+  "missed": "Both readers saw the crab hide in a screen that shows the same scene. They missed that the screen is its own back half."
+ },
+ {
+  "kind": "redraw",
+  "draw": "horse-vmm--rev",
+  "sketch": "horse-vmm",
+  "layer": "vmm",
+  "moved_from": "",
+  "name": "Stage horse",
+  "start_from": "v2",
+  "picture": "ideas/versions/horse-vmm/v2.webp",
+  "code": "ideas/a7/sketches.js",
+  "older": false,
+  "means": "Split driver (paravirtual devices, such as virtio): the driver comes in two halves, one inside the virtual machine and one outside, which pass requests to each other. The horse comes apart and the person in front hands a parcel to the one behind.",
+  "does_now": "A long cloth body on stockinged legs; the two halves pull apart, the two people inside hand a parcel across the gap, and they close up.",
+  "look": "A blue pantomime horse splits down the middle. The person in each half leans out, one hands a parcel to the other, and the horse closes up again.",
+  "reviewer": "In some systems the halves are really called the front end and the back end, so a pantomime horse is spot on, and it suits a layer that is a puppet theatre. Finding two people inside is a joke that works without knowing any of this.",
+  "work": "Move the halves a little further apart and make the parcel bigger, so the handover is easy to see.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A blue pantomime-style donkey splits into front and back halves, a gold token pops up, and it rejoins."
+   },
+   {
+    "of": "v2",
+    "saw": "A blue costume donkey splits to reveal two people inside who pass a yellow parcel across, then closes up."
+   },
+   {
+    "of": "v1",
+    "saw": "A blue pinata donkey splits into two halves that stand apart while a small wrapped sweet pops out above, then rejoins."
+   },
+   {
+    "of": "v2",
+    "saw": "A blue donkey splits and two people in the halves lean out to pass a parcel before it closes again."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "vmm",
+  "name": "The instant photo",
+  "does": "A stack of blocks with a face takes a picture of itself, wobbles and falls to pieces. The photo flashes, and the stack stands there again exactly as in the picture.",
+  "means": "Snapshot: you save the whole state of a virtual machine, break something, and go back to the saved moment as if nothing had happened.",
+  "why_here": "It is what most people love virtual machines for. There is a prop for it, but no creature.",
+  "simple_because": "One character and one photo. Before and after look the same, so the photo explains itself."
+ }
+]

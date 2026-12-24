@@ -1,0 +1,81 @@
+[
+ {
+  "sketch": "li-droplet-litho",
+  "rev": "li-droplet-litho--rev",
+  "differs": "A silver drop falls, a thin red flash from the side presses it into a flat disc in mid-air, and a stronger flash bursts it into violet light.",
+  "done": "The two laser flashes are back, so the drop no longer explodes by itself, and it is polished metal instead of water.",
+  "means": "Extreme ultraviolet light source: the newest chip printers make their light by hitting falling droplets of molten tin with a laser, once to flatten each and again to turn it into glowing plasma. The drop goes flat, then bursts into violet light."
+ },
+ {
+  "sketch": "salamander-litho",
+  "rev": "salamander-litho--rev",
+  "differs": "Bright specks fly in and knock the blocks ahead of it crooked, one after another, and it walks over them and leaves them straight and glowing.",
+  "done": "You now see what breaks the row before it is mended. The heat shows only in the glowing blocks, the legs are yellow so the walk can be seen, and the raised head has yellow-lidded dark eyes, so it is not taken for a log.",
+  "means": "Annealing: shooting atoms into silicon knocks its crystal out of order, and heating lets the atoms settle back into place. The hot salamander walks over crooked blocks and leaves them straight."
+ },
+ {
+  "sketch": "firefly-litho",
+  "rev": "firefly-litho--rev",
+  "differs": "Two flies shine on two identical printed plates; the print under the yellow one stays, and the print under the blue one fades to a blank.",
+  "done": "Back to two larger flies with one plate each, and the smoke, burning, tick and cross are gone; the spoiled plate is turned over for a fresh print.",
+  "means": "Yellow light in chip factories: the coating that takes the print (photoresist) reacts to blue and ultraviolet light, so those rooms are lit yellow. The yellow firefly may shine on a plate; the blue one spoils it."
+ },
+ {
+  "sketch": "wafer-roller-litho",
+  "rev": "wafer-roller-litho--rev",
+  "differs": "It naps on its flat side, heaves itself over, rolls once round with a rainbow sheen sliding across its chips, and clunks back down on the flat.",
+  "done": "It is now a thin, mirror-bright disc with a grid of chips and a rainbow sheen, so it looks like a wafer and not a purple blob.",
+  "means": "Silicon wafer: the thin round slice that chips are printed on. The flat edge is a real mark that shows which way the crystal runs; today's larger wafers use a small notch instead."
+ },
+ {
+  "sketch": "seed-spider-litho",
+  "rev": "seed-spider-litho--rev",
+  "differs": "It dips its seed into the melt and slowly draws up a shiny crystal with a thin neck, a sloping shoulder and a straight body, then lets it slide back and melt.",
+  "done": "The plain cone is now the real shape of a silicon crystal, turning slowly as it rises.",
+  "means": "Czochralski process: the silicon for chips is grown by dipping a small seed crystal into molten silicon and slowly pulling it up, with one large crystal forming beneath it. The bead dips and draws the crystal out of the pool."
+ },
+ {
+  "sketch": "wall-ghost-bandgap",
+  "rev": "wall-ghost-bandgap--rev",
+  "differs": "It bumps into the wall twice, and on the third try you see it faintly inside the wall as it comes through, surprised.",
+  "done": "It now shows through the wall while it is inside, so it no longer seems to slip behind it.",
+  "means": "Quantum tunnelling: a particle as small as an electron can sometimes turn up on the far side of a barrier it has no energy to climb. The blob bumps, bumps, and on the third try is through, as surprised as anybody."
+ },
+ {
+  "sketch": "bg-wide-bandgap",
+  "rev": "bg-wide-bandgap--rev",
+  "name": "Tall-step stools",
+  "differs": "Two step stools share a hot plate: both marbles start to hop, the near high step is soon reached, and the far one never is.",
+  "done": "The flames are gone and the plate simply glows; both stools have the same low step and a high one, one near and one far, so the marbles show the difference.",
+  "means": "Wide band gap materials, such as the gallium nitride in small phone chargers: electrons need a bigger jump to get loose, so the material stays in control in heat that makes silicon conduct by itself. The same heat lifts the marble onto the near step but not onto the far one."
+ },
+ {
+  "sketch": "coil-bandgap",
+  "rev": "coil-bandgap--rev",
+  "differs": "It lies still and gives a little shove, and one tight bunch of coils runs to its far end and back while its eyes follow.",
+  "done": "It no longer walks end over end; it stays put and passes a single squeeze along.",
+  "means": "Phonon: heat and sound cross a crystal as a ripple passed from atom to atom, and it comes in countable packets. A squeeze that runs along a spring is the classroom picture of such a wave."
+ },
+ {
+  "sketch": "slate-puff-landauer",
+  "rev": "slate-puff-landauer--rev",
+  "differs": "It rubs the 1 off a small turning board; the spot glows and heat rises from the board for as long as it rubs, and then it turns the board over to a fresh 1.",
+  "done": "The heat now comes from the board while the eraser moves and stops when it stops, so it does not look like hard thinking. The crumbs are gone.",
+  "means": "Landauer's principle: erasing a bit always gives off at least a tiny amount of heat, however good the machine. It wipes the 1 off its board, and the board gives off heat while it does."
+ },
+ {
+  "sketch": "la-tweezer-landauer",
+  "rev": "la-tweezer-landauer--rev",
+  "name": "Two-dip marble",
+  "differs": "It hops into 1 the first time and straight back into 0 the second; either way the cradle tips, it ends in 0, the 0 lights up and heat rises.",
+  "done": "It now starts once in 1 and once in 0 and always ends in 0, and the tipping cradle shows what puts it there. The hands were gone, so the name is new.",
+  "means": "The 2012 experiment that tested Landauer's principle: a tiny glass bead in two dips made of laser light stood for one bit, and pushing it to 0 gave off the predicted heat. Wherever the marble starts, it ends in 0 and warms."
+ },
+ {
+  "sketch": "jellyfish-landauer",
+  "rev": "jellyfish-landauer--rev",
+  "differs": "It drifts towards the fire in two steps and shakes more at each, then calms down step by step as it drifts away, half asleep all the while.",
+  "done": "The shaking now grows and fades in steps with the distance to the fire, and the eyes stay relaxed, so it reads as warmth and not fright.",
+  "means": "Thermal noise: anything warmer than absolute zero jitters, so even an idle wire carries a faint random signal, and a bit must stand out above it. Near the fire the jellyfish cannot keep still."
+ }
+]

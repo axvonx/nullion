@@ -1,0 +1,232 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "tin-comeback-mouse-me-minix-user--rev",
+  "sketch": "tin-comeback-mouse-me-minix-user",
+  "layer": "me-minix-user",
+  "moved_from": "",
+  "name": "A wind-up tin mouse",
+  "start_from": "v1",
+  "picture": "ideas/c7/tin-comeback-mouse-me-minix-user.webp",
+  "code": "ideas/c7/sketches.js",
+  "older": false,
+  "means": "Self-healing drivers: in MINIX 3 a helper called the reincarnation server notices when a driver or service has died and starts a fresh copy. The mouse is the service: it runs down, falls over, and is running again a moment later.",
+  "does_now": "It skitters, winds down, tips over, clicks and pops back up to skitter off.",
+  "look": "A small amber tin mouse on little wheels, with round ears and a wind-up key. It skitters until the key runs down, tips on its side, and pops up fresh.",
+  "reviewer": "A toy that stops and goes again is clear without help, and this is what MINIX 3 is best known for. The flaw is that the mouse gets up on its own; in MINIX something else starts a new one.",
+  "work": "Let the run-down mouse stay on its side and vanish in a small puff, then have an identical, freshly wound mouse roll in from the edge. No arrow or sign.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a wind-up toy mouse on wheels. It rolls to the right, flips over on its back, then turns around with a circular arrow and rolls back the other way. (at once)",
+    "a wind-up toy mouse on wheels. It rolls along, flips over flat, and turns around to go the other way. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "barrel-organ-me-minix-user--rev",
+  "sketch": "barrel-organ-me-minix-user",
+  "layer": "me-minix-user",
+  "moved_from": "",
+  "name": "The choosy barrel organ",
+  "start_from": "sign",
+  "picture": "ideas/d12/barrel-organ-me-minix-user--sign.webp",
+  "code": "ideas/d12/sketches.js",
+  "older": false,
+  "means": "Code signing: the Management Engine only loads programs that carry a valid signature, including the small add-on applets it can run. The organ spits out the unsealed card and plays the sealed one.",
+  "does_now": "It reads an unmarked card, shows a cross and spits it out. Then a sealed card arrives, gets a tick and it plays.",
+  "look": "A small red barrel organ on two wheels, with a fan of pipes for a crest, one round lens for an eye and a crank it turns itself. A slot under the lens is its mouth.",
+  "reviewer": "The seal, the cross and the tick tell the story in the right order, and refusing unsigned code matters here. It is close because Bytecode's hound and others also hand out crosses and ticks; the seal and the music set this one apart.",
+  "work": "Make the wax seal bigger, and let the refused card fly well clear of the slot. Make the pipes look like metal: they look like a box of fries now.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A little barrel organ cart with pipes and one eye. It holds out a printed paper that gets a red cross, swaps it for one with a red seal that gets a green tick, then plays music. (after a moment)",
+    "a red and gold barrel organ cart with one eye and pipes. It has a sheet of text in its slot, rejects it with a red X, takes a paper with a red seal instead, gets a green check and plays music. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "new idea",
+  "draw": "cricket-me-minix-user--rev",
+  "sketch": "cricket-me-minix-user",
+  "layer": "me-minix-user",
+  "moved_from": "",
+  "name": "Stowaway cricket",
+  "start_from": "v3",
+  "picture": "ideas/versions/cricket-me-minix-user/v3.webp",
+  "code": "ideas/a9/sketches.js",
+  "older": false,
+  "means": "The hidden operating system: Intel put MINIX inside the Management Engine of a great many PCs, and most owners never knew it was there. The cricket is the lodger in the box that you hear but do not see.",
+  "does_now": "The box opens on a row of matches; they stand up and join into a singer that strikes its own leg on the box and chirps, then lie back in a row before the lid shuts.",
+  "look": "A cricket made of matches, with match heads for knees and feet and two big eyes, that lives in a matchbox. It scrapes its own leg on the box, strikes a flame and chirps, and when it lies down the box holds only matches.",
+  "reviewer": "The fact is one of the best stories in this layer and the singer built out of the box's own contents is lovely. A matchbox says nothing about a computer, though, and both readers missed the point.",
+  "work": "Keep the trick, change the box. A plain shut computer case sits still while a note drifts out; its side panel swings open, spare cables and screws stand up into the cricket, it chirps, then they lie down as the panel shuts.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A grasshopper climbs out of a matchbox onto a little house, chirps, and leaps back."
+   },
+   {
+    "of": "simple",
+    "saw": "A grasshopper sits on a red matchbox lid, stands up, sings and settles."
+   },
+   {
+    "of": "v3",
+    "saw": "Matches climb out of a matchbox, assemble into a bug with eyes, chirp with a flame and pack themselves away."
+   },
+   {
+    "of": "v1",
+    "saw": "A grasshopper climbs from a matchbox onto a house, plays, leaps and returns to the box."
+   }
+  ],
+  "missed": "Both readers loved the matches that build a singer, but not why it sings."
+ },
+ {
+  "kind": "redraw",
+  "draw": "dormouse-me-minix-user--rev",
+  "sketch": "dormouse-me-minix-user",
+  "layer": "me-minix-user",
+  "moved_from": "",
+  "name": "One-eye dormouse",
+  "start_from": "v1",
+  "picture": "ideas/versions/dormouse-me-minix-user/v1.webp",
+  "code": "ideas/a9/sketches.js",
+  "older": true,
+  "means": "Always-on management: the Management Engine can keep running on standby power while the computer itself is switched off. The light goes out, and an eye opens.",
+  "does_now": "",
+  "look": "A plump ginger dormouse with round ears, black bead eyes and long whiskers, whose tail is a thick golden power cord ending in a big cream plug with two prongs. Each layer uses the plug and the body differently: its belly can even open as a trunk.",
+  "reviewer": "Light off, eye open is an instant joke and fits here. But a desk lamp hides that the thing switched off is the computer, and a sound sleep while it is on is wrong: this processor runs then too.",
+  "work": "Swap the lamp for a computer monitor that goes dark. While the screen is lit the dormouse dozes with one eye half open; when it goes dark both eyes open wide. No arm, plug or cable.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A curled hamster sleeps under a lamp, wakes and looks around when the light goes out, and dozes off when it comes back."
+   },
+   {
+    "of": "v3",
+    "saw": "A sleeping hamster plugged into a wall wakes when a gloved arm switches the lamp off, and raises a big eye on a jointed stalk."
+   },
+   {
+    "of": "v2",
+    "saw": "A sleeping hamster with a cord to a socket opens one eye when a gloved arm pulls the lamp cord, then sleeps again."
+   },
+   {
+    "of": "v1",
+    "saw": "A curled hamster under a lamp wakes when the light goes out, looks around, and sleeps when it comes back on."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "three-dial-porter-microcode--rev",
+  "sketch": "three-dial-porter-microcode",
+  "layer": "microcode",
+  "moved_from": "",
+  "name": "Three-dial porter",
+  "start_from": "sign",
+  "picture": "ideas/d13/three-dial-porter-microcode--sign.webp",
+  "code": "ideas/d13/sketches.js",
+  "older": false,
+  "means": "Interruptible string instructions, such as x86's rep movsb: one instruction copies a long run of memory, can be interrupted halfway and carries on, because its progress is kept in registers. The bar on the porter's chest is that progress.",
+  "does_now": "A bar on its chest fills as it rolls, stops while it sits under a pause sign, then fills on from the same place.",
+  "look": "A one-wheeled cart whose chest is a big rolling counter, with two small dials for eyes. It ferries blocks one at a time with a little scoop.",
+  "reviewer": "Pause and carry on from the same place reads at once, and a single instruction with a progress bar is a nice surprise. What is missing is the copying.",
+  "work": "Let it set down one small purple block per step behind it as the bar fills, and stop laying them while it is paused. Keep the pause sign.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a teal robot on a unicycle with a loading bar mouth. It rolls along while its bar fills, stops and puts down little feet with a pause sign, then carries on until full and starts over. (at once)",
+    "A teal robot on a unicycle with a loading bar for a mouth. It rides along while its bar fills, puts down two feet and pauses with the bar frozen, then rides on until full and starts again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "fine-work-cabinet-microcode--rev",
+  "sketch": "fine-work-cabinet-microcode",
+  "layer": "microcode",
+  "moved_from": "",
+  "name": "Fine-work cabinet",
+  "start_from": "sign",
+  "picture": "ideas/d13/fine-work-cabinet-microcode--sign.webp",
+  "code": "ideas/d13/sketches.js",
+  "older": false,
+  "means": "Microcode assists: some awkward cases, such as extremely small floating-point numbers (subnormals), are too rare for the fast circuits on many chips, so a slow built-in routine takes over. The chest stops and gets out its magnifying glass.",
+  "does_now": "The speck now sits inside the magnifying glass and shows large through it.",
+  "look": "A squat wooden chest dozing behind a rail of passing blocks. It unfolds into a tall brass stand of magnifying glasses and tweezers, then packs itself away again.",
+  "reviewer": "Getting out a magnifying glass for something tiny is clear at a glance, and nothing else in the game shows the rare slow path. The dot could be anything, so it should be a number.",
+  "work": "Make the speck a tiny number: a dot at normal size, a readable 0.0001 in the glass.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a treasure chest with one eye and little gold feet. The chest walks over to a floating yellow dot, opens up, pokes out a magnifying glass to inspect the dot, then closes and walks back. (after a moment)",
+    "a little wooden chest of drawers with one eye and gold feet. It walks along after a little floating yellow dot, then stretches up, opens a drawer, and pulls out an arm with a magnifying glass to look at the dot. Then it tucks the glass away and walks on. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "snail-microcode--rev",
+  "sketch": "snail-microcode",
+  "layer": "microcode",
+  "moved_from": "",
+  "name": "Patched snail",
+  "start_from": "sign",
+  "picture": "ideas/d13/snail-microcode--sign.webp",
+  "code": "ideas/d13/sketches.js",
+  "older": false,
+  "means": "Microcode updates: a chip's mistakes can be mended with a patch, but the patch is lost at power-off and has to be loaded again at every start. The bent peg on the shell is the mistake built into the chip.",
+  "does_now": "The wrong note comes out red, shakes and drops, with a red cross beside it.",
+  "look": "A butter-yellow snail with a coral stripe and two big eyes on stalks. Where it lives changes what it is made of: a shell that turns over between a mouth and a foot, a music-box drum with a bent pin, or a spire that pays out its body as a zip.",
+  "reviewer": "Patches are what most programmers know microcode for, so this layer needs it. The version shown has lost the patch: it only plays a wrong note. The older one had it but was too busy.",
+  "work": "Bent peg plays a red wrong note; a sticking plaster drops onto the peg; the next turn plays a good note; a power symbol blinks and the plaster falls off. No lamp, bench or cross.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a yellow snail with a blue spiral shell studded with pegs, like a music box. The shell turns, playing notes, until the red peg comes round wrong: the note goes red with a cross and the snail stops, then carries on. (after a moment)",
+    "a snail with a blue spiral shell like a ship's wheel. The shell turns, pale music notes come off it, then a red note with a red cross, the snail winces, and it goes back to turning. (at once)"
+   ]
+  },
+  "missed": "Both readers heard a good note with the lamp on and a bad one with it off. They missed that the sleeve mends one bent pin."
+ },
+ {
+  "kind": "redraw",
+  "draw": "coelacanth-microcode--rev",
+  "sketch": "coelacanth-microcode",
+  "layer": "microcode",
+  "moved_from": "",
+  "name": "Undocumented coelacanth",
+  "start_from": "sign",
+  "picture": "ideas/d13/coelacanth-microcode--sign.webp",
+  "code": "ideas/d13/sketches.js",
+  "older": false,
+  "means": "Undocumented instructions: processors accept some instructions that the manual never mentions, and researchers find them by trying byte patterns one after another. The coelacanth was thought extinct until one turned up in 1938.",
+  "does_now": "A pale torch beam swings up from the lamp onto the dark fish, which lights up bright blue with a big exclamation mark at its face, then goes dark as the light leaves.",
+  "look": "A heavy blue fish with fins on stalks, great yellow eyes and a row of tall keys growing out of its back, the last one blank. A searchlight presses the keys one by one until the blank one stays down and a hatch drops open in the fish's side on a small turning gear.",
+  "reviewer": "The torch finding a splendid fish in the dark is the best-looking moment here, and the comparison is short enough to tell in a sentence. It needs one small hint that this is about something missing from the manual.",
+  "work": "Replace the exclamation mark with a small blank name label that shows while the fish is lit. Drop the railing if the fish reads without it.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A dark fish with yellow eyes in front of a railing, above a pink spotlight. A lamp below switches on and sweeps across the fish, which lights up bright blue with white spots. Then the light moves on, and the fish goes dark again. (after a moment)",
+    "A dark fish in front of a bar fence, with a pink spotlight below. The lamp turns on and sweeps across the fish, which lights up bright blue with white spots and is startled. Then the light moves off and the fish goes dark again. (at once)"
+   ]
+  },
+  "missed": ""
+ }
+]

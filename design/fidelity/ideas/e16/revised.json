@@ -1,0 +1,80 @@
+[
+ {
+  "sketch": "tick-striders-rtl",
+  "rev": "tick-striders-rtl--rev",
+  "differs": "A metronome swings at the back of the pool. On every tick all three striders make one hop together, then hold still until the next. Once, the nearest one stays put on the tick and has to hop after the others.",
+  "done": "The clock is now a metronome you cannot miss, and the striders freeze between ticks instead of drifting.",
+  "means": "Synchronous logic: in a clocked circuit every part moves on the same tick and holds still in between. The metronome is the clock, the striders hop on its tick, and the one that hops late is a part that missed it.",
+  "name": "Three striders and a metronome"
+ },
+ {
+  "sketch": "glitch-spike-rtl",
+  "rev": "glitch-spike-rtl--rev",
+  "differs": "A white dot runs along a glowing signal line, over one tidy square pulse and on along the flat. There the line kinks up into a jagged pink creature that looks wildly about, then snaps flat again, and the dot runs on.",
+  "done": "The hole in the floor is gone: it now jumps out of a signal line, next to a proper pulse, so the spike looks as if it should not be there.",
+  "means": "Glitch (a hazard): when two signals reach a gate at slightly different times, its output can jump to a wrong value for an instant before it settles. The square pulse is a proper signal; the jagged bolt is the brief wrong spike, up and gone."
+ },
+ {
+  "sketch": "unknown-stain-rtl",
+  "rev": "unknown-stain-rtl--rev",
+  "differs": "A purple blot with two eyes and a pink X on its front shuffles up to three cards that read 0, 1, 0. It touches the first, which turns to X, and the X tips down the row from card to card. When the blot backs off, the numbers come back.",
+  "done": "Real 0s and 1s in place of the ticks and an X in place of every question mark, so it no longer looks like a quiz. The blot has a smooth outline and a face.",
+  "means": "Unknown values (X) in chip simulation: a register nobody ever set reads as X, and a result that hangs on it reads as X too. The blot touches one card and the X passes down the row."
+ },
+ {
+  "sketch": "cat-rtl",
+  "rev": "cat-rtl--rev",
+  "differs": "It teeters on the fence post with its paws out, leaning further each way, for as long as it can. Then it drops beside the 1, which lights up; the next time round it drops beside the 0.",
+  "done": "The balancing is now most of the loop, there is a 0 on one side and a 1 on the other, and it takes turns falling left and right. The washing is gone.",
+  "means": "Metastability: a flip-flop (a one-bit store) that is fed a change right on the clock tick can hang between 0 and 1 for a while before it falls to one of them. The cat wobbles on the post, then comes down on one side."
+ },
+ {
+  "sketch": "ostrich-cmos",
+  "rev": "ostrich-cmos--rev",
+  "differs": "A plain lamp switches on and its head snaps down; the lamp switches off and its head snaps up. It does this three times, at uneven intervals.",
+  "done": "Moved to the logic gates. The moon, the sun, the sleeping and the sand are gone; only the lamp and the head are left, each always the opposite of the other.",
+  "means": "Inverter, or NOT gate: the simplest logic gate, which always gives out the opposite of what goes in. Lamp on, head down; lamp off, head up."
+ },
+ {
+  "sketch": "hole-queue-cmos",
+  "rev": "hole-queue-cmos--rev",
+  "differs": "One bug after another hops into the space, and the ring that marks it walks the other way down the row, then back.",
+  "done": "The arrow is gone and the ring is a little bolder; the ring says it alone.",
+  "means": "Holes: in silicon a missing electron behaves like a particle of its own. As electrons hop into the gap one by one, the gap travels the other way, and half of all transistors on a chip run on that."
+ },
+ {
+  "sketch": "hover-gate-cmos",
+  "rev": "hover-gate-cmos--rev",
+  "differs": "Yellow beads wait in line beside a ledge. While the bird hovers low over it, they stream through underneath and out the other side. When it flies off, nobody follows: the line stands still and the space under the ledge is empty.",
+  "done": "On and off are now plain to see: a stream under the ledge while the bird is low, an empty gap and a waiting line when it is gone. The closed box is an open ledge, so no bead is cut off.",
+  "means": "Field effect: the gate of a transistor controls the current beneath it through an insulating layer, without touching it. Bird low, the current runs; bird gone, it stops. That is the switch."
+ },
+ {
+  "sketch": "fin-swimmer-cmos",
+  "rev": "fin-swimmer-cmos--rev",
+  "differs": "Three fins pass through a narrow arch that fits close round them, and each one lights only while it is inside. Then a round head surfaces and yawns.",
+  "done": "The arch now hugs each fin on both sides and over the top, a fin is lit only while it is under it, and you look into the opening. The puffs behind the fins are gone.",
+  "means": "FinFET: in modern transistors the channel stands up as a thin fin, so the gate can wrap round three sides of it. The stone arch is the gate, and the fins light up as they pass beneath it."
+ },
+ {
+  "sketch": "iron-snail-cmos",
+  "rev": "iron-snail-cmos--rev",
+  "differs": "A spark drops from above and it tucks in. The shell lights up, the light runs down through its iron plates and leaves through the floor as the three short lines of a ground sign, and it peeps out unharmed.",
+  "done": "The falling stone is now a static spark, so its iron armour has something to do with chips.",
+  "means": "ESD protection (electrostatic discharge): guard circuits at a chip's pins catch a static shock and lead it to ground before it reaches the delicate transistors. The shell takes the spark, the iron plates lead it down, and the soft snail inside is unharmed."
+ },
+ {
+  "sketch": "hamster-cmos",
+  "rev": "hamster-cmos--rev",
+  "differs": "It packs glowing beads into its cheeks. The lamp goes out, everything turns dark except the cheeks, and it sleeps; when the light comes back the cheeks are still full.",
+  "done": "The lamp is back, so you see the power go off and the charge stay. The sleeping Zs are gone.",
+  "means": "Floating-gate transistor, the cell in much flash memory: charge is trapped on an insulated island, so the bit stays with the power off. The hamster keeps its glowing beads in its cheeks while it sleeps."
+ },
+ {
+  "sketch": "cm-leak-cmos",
+  "rev": "cm-leak-cmos--rev",
+  "differs": "It rams its cork home, and single beads seep out through the smooth clay anyway. It looks from one to the next, checks the cork, which is firmly in, and watches its window run low.",
+  "done": "No cracks: the jug is sound and shut, and still loses its beads. It no longer plugs holes, it just gets more and more puzzled.",
+  "means": "Leakage current: a transistor that is switched off still lets a little current through, and across billions of them that wastes real power. The jug is whole and corked, and its beads get out anyway."
+ }
+]

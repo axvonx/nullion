@@ -1,0 +1,1022 @@
+[
+ {
+  "sketch": "card-bot-libraries",
+  "name": "Card-drawer bot",
+  "layer": "libraries",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Tidy, but it is not clear why the drawer opens."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The question and tick make it read as looking something up and finding it."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "sign",
+   "note": ""
+  },
+  "does": "A wooden drawer robot stops, wonders (a question mark), flicks through its cards and pops one up over its head with a green tick on it.",
+  "look": "A small wooden box robot with a drawer in its chest. It scoots, stops, slides the drawer out, flicks through its cards and holds one up.",
+  "why": "Programs keep a list of names and where to find them, and look things up in it.",
+  "dup": "Duplicate check. Kernel bot shares the darting; the drawer of cards is its own.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a little wooden filing cabinet robot with blue eyes. It gets a question mark, opens its drawer of papers, pulls one out, shows a green check, then closes and rolls about. (at once)",
+    "A little wooden drawer cabinet robot. It rolls along, wonders, pulls open its drawer of files, lifts one out, finds a card with a green tick and rolls on. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "dust-sleeper-libraries",
+  "name": "Old dust sleeper",
+  "layer": "libraries",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The roll and peek are cute and calm, but without any sleep sign it mostly reads as a lump tumbling."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The Z's make it read at once as a sleepy dust bunny, and the dust puffs stay light."
+   }
+  ],
+  "owner": {
+   "pick": "change",
+   "version": "sign",
+   "note": "It seems to just \"wake up\" on its own, not by an alarm or something. Old code doesn't just magically \"start\", something has to call it"
+  },
+  "does": "It sleeps with Zs floating up, rolls over, wakes, sneezes dust out to both sides and dozes off in the same spot.",
+  "look": "A round grey ball of dust with a faded ribbon, fast asleep. It rolls over, sneezes off a cloud and settles in exactly the same spot.",
+  "why": "Old code marked as out of date often stays for years because something might still use it.",
+  "dup": "Duplicate check. Dormouse remembers how it slept; this one is simply never cleared away.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a sleepy ball of dust or grey cloud with a pink bow. It sleeps, rolls over a bit, wakes and peers around, sneezes or poofs out some crumbs, then dozes off again. (at once)",
+    "a sleeping dust bunny (grey fluffy ball) with a pink bow. It dozes, tumbles round, wakes and squints, sneezes or skids out a puff of crumbs, and goes back to sleep. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "runaway-quill-libraries",
+  "name": "Overflowing quill",
+  "layer": "libraries",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The inkwell has no face and the toppling cards look messy."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Simple writing with a gentle overrun, easy to follow though the drip is small."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "It reads as running into an error, with a clear moment of alarm."
+   }
+  ],
+  "owner": {
+   "pick": "change",
+   "version": "simple",
+   "note": "maybe have it show up at MM too"
+  },
+  "does": "The inkpot writes one line right off the end of the board, then looks back at it.",
+  "look": "A tall white feather worked by a brass arm from an inkpot on wheels. It writes along a row of little cards and never looks up.",
+  "why": "Some old pieces of code write as much as they are handed, past the space set aside, and damage whatever is next door. This is called a buffer overflow.",
+  "dup": "Duplicate check. The inkwell prop stands for the standard library; this one walks and writes.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an ink bottle on wheels holding a quill, writing on a plank. It writes a blue line, crosses a red line, the ink starts bleeding red and dripping off the edge while it looks alarmed, then everything is wiped back to the start. (at once)",
+    "a blue ink bottle with a quill, on wheels, writing on a wooden plank. It writes a blue line until it crosses a red mark, then red ink spills and drips off the edge with an exclamation, and then it all clears and it rolls back. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "book-gap-libraries",
+  "name": "Fragmented gap",
+  "layer": "libraries",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The trying of places is visible but it is not obvious whether it finds one."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The small crosses explain the search immediately."
+   }
+  ],
+  "owner": {
+   "pick": "change",
+   "version": "sign",
+   "note": "more internal fragmentation analogies above MM? probably move it, though this analogy works in libraries so keep it here, same as the quill guy"
+  },
+  "does": "It tries its book at one space after another, a red cross popping up each time, then sits down still holding it.",
+  "look": "A book-shaped hole in a brass frame, walking on two little feet with a fat red book in its arms. It lives beside a shelf whose free spaces are all narrow dark slots.",
+  "why": "A computer's memory can have plenty of free room in total and still no single piece big enough for what you want to put in it. This is called fragmentation.",
+  "dup": "Duplicate check. No other creature or prop here is about free space in pieces.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a walking picture frame or phone carrying a red book. It tries the red book in three spots on the shelf, gets a red X each time, sits down tired, then goes back to start. (at once)",
+    "a walking empty picture frame or phone holding a red book in front of a bookshelf. It tries to put the book into several spots on the shelf, gets a red X each time, sits down tired, then starts over. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "silverfish-libraries",
+  "name": "Page silverfish",
+  "layer": "libraries",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Gentle but the damage is too small to notice."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The hole is a clear and simple result."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The letters make it readable but very crowded, with flipped characters that look like errors."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The bite out of the book is unmistakably a bookworm eating."
+   }
+  ],
+  "owner": {
+   "pick": "change",
+   "version": "sign",
+   "note": "again, bit rot seems to be a deeper layer thing to me. this could work but with a different analogy of tech debt"
+  },
+  "does": "The silverfish takes a big bite out of the edge of the red book, with paper crumbs flying, and strolls off.",
+  "look": "A long silver-blue silverfish with three blocks of metal type riding on its back walks along a row of books. Its letter A rolls over, and the A on the spine behind it turns upside down.",
+  "why": "Stored data can slowly go bad on its own, which people call bit rot. A silverfish really does eat old books, so the damage is easy to see.",
+  "dup": "Duplicate check. No silverfish or bit rot in the manual or layer code. Unused naming-desk proposals mention both: a 'Notched Silverfish' (me-minix-kern) and a 'Bit Rot' name for cracks (smram).",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a silverfish bug by a shelf of books. It creeps up to the last red book, chews a bite out of it, turns round and scurries back. (at once)",
+    "a silverfish bug in front of a row of books. It creeps to the red book, chews a bite out of it, then turns and crawls back. (at once)"
+   ]
+  },
+  "missed": "Both readers had to work out that the letter on its back and the one on the book are linked."
+ },
+ {
+  "sketch": "book-flapper-libraries",
+  "name": "Flapping book",
+  "layer": "libraries",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "It wakes when bumped, flies a small circle and goes back to being a shut book.",
+  "look": "A closed red book asleep on the floor. A drifting mote bumps it, it opens, flaps round on its pages and shuts again.",
+  "why": "Some shared code is only loaded at the moment a program asks for it.",
+  "dup": "Duplicate check. Bookworm blob wears a book as a hat; here the book is the whole creature.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A closed red book opens its eyes, flaps up into the air on its covers, loops and settles shut again."
+   },
+   {
+    "of": "v1",
+    "saw": "A red book with eyes opens its covers like wings, flaps up and settles back to sleep."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "hallucigenia-libraries",
+  "name": "Hallucigenia",
+  "layer": "libraries",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v1",
+  "versions": [],
+  "owner": {
+   "pick": "drop",
+   "version": "v1",
+   "note": "doesn't really communicate that idea properly. you don't exactly just \"start executing a program backwards\""
+  },
+  "does": "Walks on its legs, rocks to work itself up, tumbles right over, totters back tail first on its spines, and tumbles upright again.",
+  "look": "A lilac worm with a long neck, six pairs of pale spines on its back and six pairs of soft legs. It has two eyes and a small round mouth.",
+  "why": "This fossil was first rebuilt upside down and back to front. It suits old code in the libraries that people still have the wrong way round.",
+  "dup": "Duplicate check. None in the manual, the layers or the other sketches.",
+  "strangers": [],
+  "missed": ""
+ },
+ {
+  "sketch": "tear-calendar-libraries",
+  "name": "Year 2038 calendar",
+  "layer": "libraries",
+  "off_the_page": false,
+  "rarity": "mythic",
+  "version": "v1",
+  "versions": [],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "It tears off its last pages, finds 1901 underneath and topples over backwards.",
+  "look": "A tear-off wall calendar that walks on its two binding rings, with little brass arms and a clock hand for a tail. It rips off its own pages.",
+  "why": "Many old programs count seconds in a box that fills up on 19 January 2038, and the count then jumps back to 1901.",
+  "dup": "Duplicate check. The hourglass prop is about sharing out time, not running out of it.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A tear-off calendar on wheels sheds pages from 2038 until it shows 1901 and collapses."
+   },
+   {
+    "of": "v1",
+    "saw": "A tear-off calendar on wheels sheds its 2038 page, shows 1901 and collapses flat."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "kangaroo-libraries",
+  "name": "Vendor kangaroo",
+  "layer": "libraries",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Clean silhouette and a nice bouncy hop; the book is a small twist, though it is close to a plain kangaroo."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The book with a face is a sweet companion, though the shelf and red spines blur together with it."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "Many small identical books and a cross mark make it busy and hard to follow."
+   },
+   {
+    "version": "v4",
+    "called": "Version 4",
+    "reviewers": "The cabinet, shelf, mouse and cross look like a lesson about rules more than a creature."
+   }
+  ],
+  "owner": {
+   "pick": "drop",
+   "version": "v1",
+   "note": "too abstract to communicate \"This is the vendor\""
+  },
+  "does": "",
+  "look": "A teal kangaroo with a glass-fronted cupboard built into its belly, holding its own copy of a red book. Offered the same book by a mouse librarian, it opens the brass door to show the one it has, says no and shuts it.",
+  "why": "Some projects keep a private copy of a library inside themselves instead of borrowing the shared one, which is called vendoring. A pouch is the plainest picture of carrying your own.",
+  "dup": "Duplicate check. No kangaroo in the game. An unused naming-desk proposal 'Vendored Pile' (libraries) is a prop stack. The static binder props (libraries/lib-press, lib-ar-binder) are about binding, not keeping a private copy.",
+  "strangers": [
+   {
+    "of": "v4",
+    "saw": "A kangaroo with a cabinet in its belly refuses a book a mouse offers, with a red cross."
+   },
+   {
+    "of": "v2",
+    "saw": "A kangaroo carries a book with eyes past a shelf and hops away with it."
+   },
+   {
+    "of": "v3",
+    "saw": "A kangaroo and a mouse swap red books at a shelf, get a red cross, and the kangaroo leaves."
+   },
+   {
+    "of": "v1",
+    "saw": "A teal kangaroo hops around a mat with a book in its pouch, reading along."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "ant-libraries",
+  "name": "The load-bearing ant",
+  "layer": "libraries",
+  "off_the_page": false,
+  "rarity": "mythic",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The sway sells the weight nicely, but it is one note from start to finish."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "A clear and charming load, with a good lean, though nothing ever happens to it."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "A real event with a tumble; the ant reads as the culprit and the fall is worth waiting for."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "v2",
+   "note": ""
+  },
+  "does": "",
+  "look": "A small blue ant whose rear end is a wooden block, which is also the bottom piece of a tall tower. It unhooks and walks off with it, the tower comes down, and it backs in again for the pieces to stack.",
+  "why": "In 2016 one tiny shared package was withdrawn and thousands of projects stopped building. The ant shows how much can rest on something nobody looks at.",
+  "dup": "Duplicate check. No ant and no left-pad anywhere. Nearest prop is Diamond Dependency (libraries/lib-tangle), a graph shape, not this.",
+  "strangers": [
+   {
+    "of": "v3",
+    "saw": "A blue ant pulls the bottom crate out from under a tower of books, which topples and gets rebuilt."
+   },
+   {
+    "of": "v2",
+    "saw": "A blue ant carries a tall wobbling stack of books on its back."
+   },
+   {
+    "of": "v1",
+    "saw": "A blue ant carries a tall swaying stack of books on its back."
+   },
+   {
+    "of": "v1",
+    "saw": "An ant carries a tall stack of coloured books that sways and settles."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "two-trip-pigeon-linker",
+  "name": "Second-time pigeon",
+  "layer": "linker",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The pigeon is big, friendly and well drawn. Without any sign of its route, it only seems to hop on and off a post."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The two trails tell the whole joke: lost the first time, straight there the second. The yellow dots are a bit dense near the post but fade away."
+   }
+  ],
+  "owner": null,
+  "does": "The pigeon wonders, flies a long looping dotted path to the post, then has a bright idea and flies a straight one.",
+  "look": "A blue-grey pigeon with a small brass plug tag on its leg. Its first flight to the perch wanders all over; after that it flies dead straight.",
+  "why": "Some programs look up where a function lives only on the first call, then go straight there.",
+  "dup": "Duplicate check. Fetching dog fetches ahead of time; this one learns on the first call.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a pigeon and a little perch. It is puzzled, flies a loopy dotted path to the perch, goes back, gets an idea, then flies straight to it on a green dotted line. (at once)",
+    "A pigeon with a perch. It wonders how to get to the perch, flies a looping dotted route, lands, goes back, has an idea and takes a short straight line instead. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "stand-in-linker",
+  "name": "Weak stand-in",
+  "layer": "linker",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The takeover is clear once you study it, but the table, cabinet, floor and button are a lot of furniture. Without faces the two levers are only objects."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The shove is simple and funny, and the fallen lever's face helps. Because the newcomer leaves again, it looks like bullying rather than a replacement."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The green ring makes the contested place obvious, and both characters have friendly faces. The sparkles say new and improved without extra scenery."
+   }
+  ],
+  "owner": null,
+  "does": "A flat cardboard copy of a red lever holds a marked spot. When the real one rolls up, the copy hops off and the real one takes the spot with a sparkle; when it leaves, the copy hops back.",
+  "look": "A flat cardboard copy of a lever, with a folding leg behind it, holding the lever's place. The real one is brass, red-knobbed and on wheels.",
+  "why": "A program can carry a fill-in version of something that gives way, without complaint, when the real one is there. It is called a weak symbol.",
+  "dup": "Duplicate check. The cuckoo takes a place by force; this one gives it up politely.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A red ball-headed lever on a yellow cart, and a flat cardboard cutout of it. The cardboard cutout stands on a green-rimmed spot until the real one rolls up. The cutout hops aside, the real one takes the spot and sparkles, then it rolls away and the cutout hops back. (after a moment)",
+    "A red ball-headed joystick on a yellow cart, and a flat cardboard copy of it on a stand. The cardboard cut-out is standing on a green-ringed spot. The real one rolls up, the cut-out hops aside, the real one takes the spot and sparkles, then it rolls off and the cut-out hops back. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "missing-piece-linker",
+  "name": "Lost piece",
+  "layer": "linker",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The shapes are hard to compare at this angle and the red dot is tiny."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The crosses make it plain that neither side fits."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "A clean reshaping story with one socket and nothing extra."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Changing its own knobs to fit is visible and playful."
+   }
+  ],
+  "owner": null,
+  "does": "The puzzle piece turns each side to a notched post, finds none fits, shrugs and walks back.",
+  "look": "A bright green jigsaw piece with a worried face walks on two stubby legs between two grey blocks. Its round knob will not go into the pointed gap on one side, nor the square tab on the other into its hole, and a red cross pops up each time.",
+  "why": "A program that asks for something nobody provides cannot be put together until that missing part is found. A jigsaw piece with nowhere to go says it without any computing.",
+  "dup": "Duplicate check. No jigsaw or puzzle piece in the game. Related props: Symbol Switchboard (linker/ld-switchboard) and Relocation Splicer (linker/ld-splicer) join things; neither is something unmatched.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A green jigsaw piece with legs. It tries to fit into the notch of a grey post, gets red crosses, turns itself other ways, still fails and walks off. (at once)",
+    "a green jigsaw puzzle piece with legs. It tries to fit its bump into the notch of a grey post, fails with a red cross, turns round and tries other sides, then walks away. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "mole-linker",
+  "name": "Shuffle mole",
+  "layer": "linker",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Peek and pop between holes is clear and cheerful."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Pleasant, but the lid hides behind the body and the holes read less well."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The big black circle looks like a mirror or lens and confuses the popping."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The die explains the random choice, though it is tiny."
+   }
+  ],
+  "owner": null,
+  "does": "A die tumbles from one shut hole to another, that lid opens and the mole pops up there.",
+  "look": "A plum-coloured mole with a big pink nose and pink digging paws. In one place it carries its own hole about, a flat black disc it peels off the floor and slaps down somewhere else; in the other it tunnels into a fence, surfaces seeing stars and presses a button to get through.",
+  "why": "Libraries are put at a random address each time a program runs, so an attacker cannot know where they are. Deeper down, a fence limits which memory a device may dig into.",
+  "dup": "Duplicate check. No mole, ASLR or randomisation creature or prop. | No mole found. Same idea as ept prop ept-switchstand (DMA Switchstand), ring-1 prop r1-iommu (DMA Gatekeeper), vmm prop vmm-vfio (Passthrough Coupler) and drivers prop dr-dma (DMA Channel). bus-fabric also shows dr-dma.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a mole popping out of holes, with a die. A die rolls and the mole pops up from whichever hole, as if the die picks it. (after a moment)",
+    "a mole popping out of holes, with a die. A die is thrown and then the mole pops out of one of the three lids, different each time. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "blobfish-linker",
+  "name": "Half set",
+  "layer": "linker",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The blobby turn is funny and very readable. Nothing really happens beyond the turn."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The sleepy slump is a nice ending and the duller colour feels deeper or wearier. The tiny labels are hard to read and don't seem connected to anything the fish does."
+   }
+  ],
+  "owner": null,
+  "does": "Faded to a dusty pink, with a proper head and one fin, it rows itself once round under the section names .text, .data and .bss, then sags, dizzy, and pops back up.",
+  "look": "A soft fellow with small dark eyes, a big droopy nose and a downturned mouth. High up it is a pink wobbling lump, lower down it has set halfway and faded to a dusty pink, and at the bottom it is a firm little silver-grey fish.",
+  "why": "A real blobfish holds a fishier shape in the deep and sags when hauled up, and the same change runs through the stack: what can still be anything at run time is more fixed the further down it goes. The stack loses its colour on the way down, and the fish loses it too.",
+  "dup": "Duplicate check. Not the helper blobs or gel blob: those are round, plain jelly that hops; this one has a nose and a frown, and changes shape.",
+  "strangers": [],
+  "missed": ""
+ },
+ {
+  "sketch": "section-needle-linker",
+  "name": "Section needle",
+  "layer": "linker",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The shirts show where the red squares come from, but they crowd the needle so it gets lost among buttons and patches."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The eyes make the needle a character and the thread gathering the blocks is clear against the empty background."
+   }
+  ],
+  "owner": null,
+  "does": "The needle hops to three red scraps, gathers them on its thread and pulls them into one.",
+  "look": "A big brass needle that walks on its point and looks through its own eye. It trails a long red thread past a rail of coats.",
+  "why": "The linker, which joins a program's files together, takes the same kind of piece from every file and packs them side by side.",
+  "dup": "Duplicate check. The loom and splicer props join things; neither sorts like with like.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A giant needle pulls red pockets off hanging shirts, strings them on thread and stacks them."
+   },
+   {
+    "of": "simple",
+    "saw": "A needle with eyes strings three red blocks on its thread and bunches them together."
+   },
+   {
+    "of": "v1",
+    "saw": "A golden needle threads red pockets off three hanging coats and stacks them together."
+   },
+   {
+    "of": "simple",
+    "saw": "A golden needle with little eyes strings three red blocks on its thread and pulls them into one."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "sweep-shears-linker",
+  "name": "Dead code shears",
+  "layer": "linker",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The snip of the dull mobile is a clear event, but the scissors have no face and the two shape mobiles look like a diagram."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The eyes turn the scissors into a mischief-maker, and one string with one bead makes the snip unmistakable."
+   }
+  ],
+  "owner": null,
+  "does": "The shears walk up to a loose thread tied to nothing, snip it and trot on.",
+  "look": "A tall pair of shears that walks on its red handles with its blades held up like a beak. It minds a hanging mobile of paper shapes.",
+  "why": "The linker can throw away any code that nothing reachable from the start of the program ever uses.",
+  "dup": "Duplicate check. The garbage collector does a like job while a program runs; this happens when it is built.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A pair of red scissors hops between a coloured mobile and a grey one, and snips the grey one down."
+   },
+   {
+    "of": "simple",
+    "saw": "Scissors with little eyes stand on a block, lean over, cut a string holding a grey bead, and watch it fall before it hangs again."
+   },
+   {
+    "of": "v1",
+    "saw": "Red scissors walk along a shelf and snip the string of a grey hanging mobile while a coloured one stays."
+   },
+   {
+    "of": "simple",
+    "saw": "Scissors with eyes hop along a block and snip the string that holds up a grey bead."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "cuckoo-linker",
+  "name": "Preload cuckoo",
+  "layer": "linker",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v3",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The shove is strong and there is little clutter, but with no food in sight the gaping is unexplained."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The feeding is sweet, but the bush hides half of the visitor and the nudged chick is easy to miss."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The huge open mouth tells the whole cheat at a glance, with every bird in plain view."
+   },
+   {
+    "version": "v4",
+    "called": "Version 4",
+    "reviewers": "The horn is a clever stand-in that reads as an instrument and confuses the story."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A huge downy lilac chick, eggshell still on its head, with a brass gramophone horn on a long neck for a beak. When a mother bird brings a worm to her tiny chick, the horn swings in between and the worm drops into it.",
+  "why": "A library that is loaded first can quietly answer calls meant for another one. Cuckoos do the same thing in a nest that is not theirs.",
+  "dup": "Duplicate check. No cuckoo or preload anywhere. The songbird and pigeon are different birds and ideas. Symbol Switchboard (linker/ld-switchboard) is the honest lookup this one jumps ahead of.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A big purple bird on a nest and a chick are visited by a smaller bird with a worm that hides behind a bush."
+   },
+   {
+    "of": "v3",
+    "saw": "A big purple bird on a nest nudges the chick aside and gapes to take the worm a small bird brings."
+   },
+   {
+    "of": "v4",
+    "saw": "A purple bird holds up a golden horn like a giant mouth to catch a worm meant for the chick."
+   },
+   {
+    "of": "v1",
+    "saw": "A big striped purple bird shoves a chick off the nest and opens its beak beside floating blue rings."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "dipping-bird-userspace",
+  "name": "Yes bird",
+  "layer": "userspace",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The dipping bird toy is instantly recognisable and needs nothing else."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The tick rewards each dip and suggests something being confirmed by a bobbing bird."
+   }
+  ],
+  "owner": null,
+  "does": "Dips and dips, is knocked upright by a gust, wobbles and starts again.",
+  "look": "A toy drinking bird with a little top hat, dipping on the kerb without end. A gust stands it upright and knocks its hat up, and then it is dipping again.",
+  "why": "There is a command called yes that prints the same answer over and over until something stops it.",
+  "dup": "Duplicate check. The ducks (taken off) were a story about a parent; this is a desk toy with one habit.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A drinking-bird toy in a top hat. It dips again and again with a green tick each time, then something snaps, bits fly off, the tick goes away, and later it starts dipping and ticking again. (after a moment)",
+    "a drinking-bird toy in a top hat. It keeps dipping with a green check each time, then something breaks or flies off, the check goes away and it just stands and barely moves before dipping again. (had to work it out)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "hangup-umbrella-userspace",
+  "name": "Nohup umbrella",
+  "layer": "userspace",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The lamps going out show what the wind does, but the phone has no clear part in it. There is far too much on screen for one small action."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The open parasol keeps a clean, handsome shape and the flame stays safely below it. Leaves say wind less directly, but the sheltering is easy to see."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The wind lines make the reason for opening clear at once, and the flame shrinks and recovers. When it leans, the canopy and flame tangle and the shape gets messy."
+   }
+  ],
+  "owner": null,
+  "does": "A striped umbrella hops along on one boot, snaps open against a gust with its little flame still burning, and hops back.",
+  "look": "A striped umbrella standing in one old boot, with a small flame burning under its ribs. It waits beside a street phone.",
+  "why": "When you close the window you started a program from, the program is told to hang up and usually stops. One started with nohup ignores that and keeps running.",
+  "dup": "Duplicate check. The signal flag delivers messages; this one is about outliving one.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A closed beach umbrella hopping on one boot, with an orange flame or drop on its pole. The umbrella hops along on its boot until wind blows from behind. It opens and tips back against the wind to shield the flame, then closes, turns round and hops back. (after a moment)",
+    "A closed beach parasol standing in one brown boot, with an orange flame or drop on its pole. It hops along on its boot. Wind blows from behind, the parasol opens and tilts back to shield the flame, then it closes and hops back. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "dangling-shadow-userspace",
+  "name": "Dangling link",
+  "layer": "userspace",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "There is a proper little scene, but the wall, sign, lamp post, cart and platform are too much for one gesture. My eye went to the red mailbox and not to the hand."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Very clean, and the glove is easy to see. Nothing shows what should have been in the square, so I only see a hand pointing at the floor."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Something was there and now it is gone: the folder and the question mark make that clear. Only one prop is used, so it stays tidy."
+   }
+  ],
+  "owner": null,
+  "does": "The glove points at a folder on its square. While it looks away the folder hops off. It turns back, keeps poking the empty square, and a question mark pops up.",
+  "look": "A black angled arrow cast on a wall, ending in a white gloved finger. Nothing casts it.",
+  "why": "A shortcut file (a symbolic link) stores only the way to something. Move the thing and the shortcut still points at the empty place.",
+  "dup": "Duplicate check. The fork signpost is a sign and the loop prop goes round in circles; neither is a broken shortcut.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A black arm with a white cartoon glove, pointing at a folder. A gloved hand points at a blue folder. While it looks the other way the folder flies off, and when it turns back it pokes the empty spot and shrugs with a question mark, then the folder comes back. (after a moment)",
+    "A black bendy arm with a white cartoon glove, standing on two feet and pointing. It points at a blue folder. When it turns away the folder slips off, and when it turns back it pokes the empty spot and wonders where it went. Then the folder comes back. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "possum-userspace",
+  "name": "Zombie possum",
+  "layer": "userspace",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The note being collected is clear and the playing-dead pose is funny. The helper swelling up from a tiny figure is odd, and the puff makes the ending a bit grim."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Getting up again gives it a cheerful ending and explains that it was only pretending. The trunk takes up a lot of room for something that is only a way in and out."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "There are toys, a cup, a calendar sign and strings, and none of them helps the others. I could not work out the point."
+   },
+   {
+    "version": "v4",
+    "called": "Version 4",
+    "reviewers": "The matching sevens hint that the two belong together, but the cup, box and sign need explaining. The collapse itself is clear."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The halo says dead or pretending at once, and the parent looking away before it reads the note is a neat little story. There is no scenery in the way."
+   }
+  ],
+  "owner": null,
+  "does": "A little one trots out from its mother and flops under a halo, holding a note. She only comes later, takes the note, and the little one is gone in a puff.",
+  "look": "A grey possum with a white face and black eye patches. On the internet she wears a purple mask and her side is a block of numbered pigeonholes where her young ride; deeper down parent and little one are inflatable with seams, wear matching numbered brass tokens, and a finished little one lies flat under its token.",
+  "why": "A home router shows the world a single address for every device behind it and remembers who asked for what. A finished program stays on the books, neither running nor gone, until its parent picks up the result.",
+  "dup": "Duplicate check. No possum or zombie found in the game. The Horned Daemon is a running background program, the opposite state.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "An opossum in a red tie, with a smaller opossum playing dead. A small opossum comes out from the big one, walks ahead and drops dead with a halo and a note. The big one looks away, comes back, takes the note, and the small one vanishes in a puff. (after a moment)",
+    "An opossum standing upright in a red tie, with a smaller opossum. A small opossum walks out from behind the big one, rolls over and plays dead with a halo and a paper on it. The big one looks away, then comes and takes the paper, the small one vanishes in a puff, and the big one puts the paper away. (had to work it out)"
+   ]
+  },
+  "missed": "Both readers thought the big one takes over the dead one’s number. They missed that the body can only go once its parent has looked."
+ },
+ {
+  "sketch": "pipe-inchworm-userspace",
+  "name": "Pipe inchworm",
+  "layer": "userspace",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "Inches along, swallows a marble and passes it out of the back.",
+  "look": "A short green pipe with eyes that moves like an inchworm. It gulps a marble at the front, the bulge travels down it and the marble rolls out of the back.",
+  "why": "A pipe in a computer carries data one way, from whoever writes to whoever reads.",
+  "dup": "Duplicate check. Lattice looper also humps along but carries nothing; the giraffe has bulges in a neck, not one-way through the whole body.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A green pipe with eyes inches along like a caterpillar, swallowing a yellow ball that bulges through and pops out behind."
+   },
+   {
+    "of": "v1",
+    "saw": "A green pipe worm arches along, gulps an orange ball and passes the bulge through its body."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "core-cast-userspace",
+  "name": "Core dump mould",
+  "layer": "userspace",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "The drummer jams and falls, the mould shuts and opens on a white copy, and a lens looks it over.",
+  "look": "A faceless wind-up tin drummer standing between the two halves of a plaster mould. The mould waits open.",
+  "why": "When a program crashes, the computer can save a copy of everything it was holding at that moment, so someone can study it. This is called a core dump.",
+  "dup": "Duplicate check. No prop here keeps a copy of a crash.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A wind-up toy drummer between two doors plays, gets shut inside, and comes out as a white blank copy that a magnifying glass inspects."
+   },
+   {
+    "of": "v1",
+    "saw": "A wind-up toy drummer in a box is shut inside and comes out as a white plaster copy that gets inspected."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "hermit-container",
+  "name": "Container crab",
+  "layer": "userspace",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The quick full retreat is funny and the plainer roof keeps the eye on the crab."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The hermit-crab-in-a-container idea is clear, though the crab is a tangle of legs."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The sign, sun, road and number bury the crab in scenery that seems to be explaining something."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "One pink crab whose home does half the work of its body: in one place a claw is a window's resize handle, in another its container holds a whole street, in another its back half is a monitor. When something frightens it, it goes into itself and comes out again.",
+  "why": "It answers “share critters across layers in different form” most directly. Programs really do move between machines and containers and carry on.",
+  "dup": "Duplicate check. No crab or shell animal in the game. OS userspace has a shipping container prop, which the crab’s shell copies on purpose.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A pink crab at a shipping container gets startled and squeezes inside to peek out."
+   },
+   {
+    "of": "v3",
+    "saw": "A crab scuttles into a framed street scene with a big number 1 as the sky turns to sunset."
+   },
+   {
+    "of": "v1",
+    "saw": "A crab is startled by a mark and vanishes into a long green shed, leaving claws showing."
+   },
+   {
+    "of": "v1",
+    "saw": "A pink crab outside a green shipping container gets startled and scuttles inside, then peeks out."
+   }
+  ],
+  "missed": "Both readers saw a crab stepping into a picture. They missed that it believes it is alone in there."
+ },
+ {
+  "sketch": "rabbit",
+  "name": "Fork rabbit",
+  "layer": "userspace",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Calm and tidy multiplying, but it is very close to just rabbits."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The mixed sizes and the leaping one make it lively, though the size changes look a little random."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The flat joined cut-outs are a neat trick but look stiff and a bit eerie."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A rabbit cut from folded paper, with a dashed seam down its side. Copies unfold out of it as a paper chain, still holding paws, then tear free and crumple away.",
+  "why": "“Wabbit” is old hacker slang for a program that does nothing but copy itself. Catching it at three is a small event.",
+  "dup": "Duplicate check. No rabbit in the game. Runtime’s Heap Hopper hops too, but it is a blob that crosses the room. Userspace has a fork signpost prop for the same idea.",
+  "strangers": [
+   {
+    "of": "v3",
+    "saw": "A paper-doll rabbit unfolds copies holding hands, then one tumbles off and shrinks away."
+   },
+   {
+    "of": "v2",
+    "saw": "One rabbit becomes several that hop about, grow and shrink."
+   },
+   {
+    "of": "v1",
+    "saw": "One rabbit turns into a huddle of three, one hopping over the others."
+   },
+   {
+    "of": "v3",
+    "saw": "A paper-doll rabbit unfolds copies of itself holding hands, and one peels off and flutters away."
+   }
+  ],
+  "missed": ""
+ }
+]

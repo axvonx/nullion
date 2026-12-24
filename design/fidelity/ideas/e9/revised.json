@@ -1,0 +1,65 @@
+[
+ {
+  "sketch": "sch-sofa-kernel-sched",
+  "rev": "sch-sofa-kernel-sched--rev",
+  "differs": "The big sofa squeezes through a narrow doorway, one slow heave after another, while three little wind-up toys hop behind it. Once it is out and has stepped aside, they are through in a blink. Then it all goes back the other way.",
+  "done": "The sofa is now busy with something long, and there is only one doorway, so you can see why the three quick ones have to wait. It no longer dozes or lifts itself to let them pass.",
+  "means": "The convoy effect: one long job holds the processor while many quick ones wait behind it, far longer than their own work takes. The doorway is the processor, the sofa is the long job and the three wind-up toys are the quick ones."
+ },
+ {
+  "sketch": "sch-tongs-kernel-sched",
+  "rev": "sch-tongs-kernel-sched--rev",
+  "differs": "Each holds one ball and grabs the other's, and a padlock snaps shut over them. They stay stuck until a red cross strikes the blue one out. The lock opens, orange has both balls, and it throws one to a fresh blue.",
+  "done": "They are now locked for almost half the loop, and neither gives in: it takes somebody outside to end it.",
+  "means": "Deadlock: two tasks each hold something the other needs, and neither lets go, so both wait for ever. The padlock marks the moment they are stuck. The red cross is one of them being killed from outside, which frees what it held."
+ },
+ {
+  "sketch": "sheep-kernel-sched",
+  "rev": "sheep-kernel-sched--rev",
+  "differs": "All five sheep wake and run for one tuft of grass. The white one swallows it whole; the other four find bare ground, hang their heads and trudge back to sleep.",
+  "done": "Now you can see who got the grass: it hangs out of the white sheep's mouth, and only a patch of bare earth is left for the others.",
+  "means": "The thundering herd problem: many sleeping tasks are woken for one piece of work that only one can take, and the rest woke for nothing. The whole flock runs to a single tuft of grass."
+ },
+ {
+  "sketch": "tortoise-kernel-sched",
+  "rev": "tortoise-kernel-sched--rev",
+  "differs": "A red bird with a crown is waiting for the key the tortoise carries. It tosses the crown over, the tortoise dashes, and the bird gets crown and key. Then it throws the key back and the tortoise plods off.",
+  "done": "The crown no longer falls from the sky: it belongs to the bird who is waiting, and goes back to it as soon as the key is handed over.",
+  "means": "Priority inheritance: when an important task waits for a lock that an unimportant one holds, the holder borrows the higher priority until it lets go. The bird is the important task, the key is the lock and the crown is the priority."
+ },
+ {
+  "sketch": "b6-r1-key-ring-1",
+  "rev": "b6-r1-key-ring-1--rev",
+  "differs": "The top with the key stands still and beams. The other two whirl on the spot, faces and all, until the key hops to them.",
+  "done": "The face now turns with the top, so you can tell at a glance who is spinning and who has stopped.",
+  "means": "Spinlock: threads that wait for a lock do not sleep, they spin in place until it is free. Only the top with the key gets its turn; the others keep spinning."
+ },
+ {
+  "sketch": "arch-mosaic-kernel-arch",
+  "rev": "arch-mosaic-kernel-arch--rev",
+  "differs": "A spark arrives halfway through a blink. The blocks stack up out of its way, it takes one turn in the free space and leaves, and the face goes back together and finishes the blink.",
+  "done": "It now has a reason to take itself apart: the spark wants the room. The warning sign is gone.",
+  "means": "Saving and restoring registers: when an interrupt arrives, the values the processor was holding are pushed onto a stack, then put back exactly as they were. The spark is the interrupt, the nine blocks are the values and the pole is the stack."
+ },
+ {
+  "sketch": "arch-sign-kernel-arch",
+  "rev": "arch-sign-kernel-arch--rev",
+  "differs": "The sign goes from 19 to 20 one digit at a time. In between it shows 29, which gets a red cross; 20 gets a green tick.",
+  "done": "The wrong number is now one you can read and could believe, instead of a smear. The sign also stands still, so the digits do all the work.",
+  "means": "A torn read, and the sequence lock (seqlock) that catches it: a value read halfway through a change is nonsense, so the reader throws it away and reads again. The red cross marks the half-changed number and the green tick the finished one."
+ },
+ {
+  "sketch": "arch-tumble-kernel-arch",
+  "rev": "arch-tumble-kernel-arch--rev",
+  "differs": "The ball sags into the top net and rips it open, then the second, then the third. The whole stand goes dark, a restart arrow turns, and it lights up again with whole nets.",
+  "done": "Every net now tears, so nobody can think the ball is being passed down on purpose. The ball is orange so that it shows inside the nets, and the dark moment comes before the arrow.",
+  "means": "Triple fault: on a PC processor, if handling an error fails, and handling that failure fails as well, the machine resets. The ball is the error, each net is one attempt to catch it, and after the third miss everything restarts."
+ },
+ {
+  "sketch": "arch-shutter-kernel-arch",
+  "rev": "arch-shutter-kernel-arch--rev",
+  "differs": "The ear trumpet claps its lid shut and squeezes its eyes closed. A spark knocks three times, then hops in place beside it. When the lid opens the spark slips in, and the trumpet starts, with wide eyes and one exclamation mark.",
+  "done": "The trumpet has eyes now, so you can see it refuse to listen and then notice. The spark stays beside the lid until it opens, so it is plainly waiting and not sent away.",
+  "means": "Masked (disabled) interrupts: for a short while the processor refuses to listen, and anything that knocks has to wait. The spark is the interrupt. It is late but not lost, and three knocks are noticed once."
+ }
+]

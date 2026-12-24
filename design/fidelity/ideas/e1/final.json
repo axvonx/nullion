@@ -1,0 +1,44 @@
+[
+ {
+  "id": "frozen-snail",
+  "name": "Not-responding snail",
+  "tagline": "Your clicks are important to us.",
+  "look": "A bright orange snail with a pink shell. It stops dead in the middle of a stretch and turns pale while a pointer clicks it in vain, then gets its colour back and hops.",
+  "why": "A frozen app is something every user meets, and this layer had nothing that showed it.",
+  "source": "from memory: a window turns pale when its program stops handling input, and the waiting clicks are handled when it recovers",
+  "dup": "The other snail, among the just-in-time compiler's critters, is about choosing a branch; this one freezes and catches up.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "application",
+    "form": "Not-responding snail",
+    "differs": "It crawls, stops dead and goes pale. A pointer clicks it three times and nothing happens. Its colour comes back and it makes three hops in a row.",
+    "rarity": "common",
+    "sketch": "frozen-snail-application"
+   }
+  ],
+  "means": "A program that is not responding: it is busy and has stopped handling input, so the window goes pale. Your clicks wait in a queue (the event queue) and are all handled at once when it recovers."
+ },
+ {
+  "id": "tile-hopper",
+  "name": "The tile hopper",
+  "tagline": "One at a time.",
+  "look": "A round yellow chick on a row of three tiles, each with a white arrow on its front: up, round and down.",
+  "why": "Running instructions one by one is what this layer does all day, and only a still piece of scenery showed it.",
+  "source": "from memory: an interpreter reads one instruction, carries it out and goes on to the next",
+  "dup": "The cuckoo chick elsewhere is a nest story; this one obeys signs.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "bytecode",
+    "form": "The tile hopper",
+    "differs": "Each tile lights up as the chick lands. On the up arrow it leaps high, on the round arrow it spins, on the down arrow it ducks flat. Then it somersaults back to the first.",
+    "rarity": "common",
+    "sketch": "tile-hopper-bytecode"
+   }
+  ],
+  "means": "Bytecode interpreter: a virtual machine runs bytecode by reading one instruction, doing it, and going on to the next. The tiles are the instructions, the lit one is the one being run, and the chick obeys them one by one."
+ }
+]

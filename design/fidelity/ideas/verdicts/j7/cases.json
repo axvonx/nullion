@@ -1,0 +1,1125 @@
+[
+ {
+  "sketch": "tin-comeback-mouse-me-minix-user",
+  "name": "A wind-up tin mouse",
+  "layer": "me-minix-user",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The key, the wheels and the turn say everything without help, and the silhouette stays clean. Nothing in it needs explaining."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The wind-up mouse is immediately recognisable and likeable. The green arrow covers the key and the ears, the very parts it is meant to explain."
+   }
+  ],
+  "owner": null,
+  "does": "It skitters, winds down, tips over, clicks and pops back up to skitter off.",
+  "look": "A small amber tin mouse on little wheels, with round ears and a wind-up key. It skitters until the key runs down, tips on its side, and pops up fresh.",
+  "why": "In MINIX 3 a part of the system that stops working is replaced with a fresh copy and everything carries on.",
+  "dup": "Duplicate check. The daemons walk and perch but never run down.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a wind-up toy mouse on wheels. It rolls to the right, flips over on its back, then turns around with a circular arrow and rolls back the other way. (at once)",
+    "a wind-up toy mouse on wheels. It rolls along, flips over flat, and turns around to go the other way. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "paper-dart-swift-me-minix-user",
+  "name": "A folded paper bird",
+  "layer": "me-minix-user",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Pretty flight but nothing happens that can be named, and the edge-on frames turn the bird into sticks."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The delivery is understood at a glance thanks to the letter and the lit window."
+   }
+  ],
+  "owner": null,
+  "does": "It carries an envelope from one roof to another, drops it in, a window lights up, and it flies home for the next one.",
+  "look": "A swift folded from one amber sheet, with sharp creases, a forked tail and a dot of an eye. It rests on a little roof, takes a lap and comes back to ruffle its folds.",
+  "why": "Programs in MINIX talk to each other by sending messages; this one is the message.",
+  "dup": "Duplicate check. Another layer has a real swift; this one is plainly folded paper.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an orange paper-plane swallow. It carries a sealed letter from one little house to the other, drops it at the door, the window lights up, and it flies back. (at once)",
+    "an orange paper-plane bird carrying a sealed letter, over two little houses. The bird flies from the left house to the right one, drops the letter on it, the window lights up, and it turns round and flies back. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "ghost-tray-me-minix-user",
+  "name": "Thread drive",
+  "layer": "me-minix-user",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Too many devices and the robot is lost among them."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Simple and clear: something comes down and it receives it."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Fetching a disc from a cloud is understood at once."
+   }
+  ],
+  "owner": null,
+  "does": "A cloud appears and lets a shiny disc down onto the open tray, and the drive takes it in.",
+  "look": "A squat drive on ball feet with one eye and a tray it pokes out like a tongue. A bright thread ties the disc on the tray to another disc far away.",
+  "why": "A remote helper can make a disc that is somewhere else appear to be in this computer's own drive.",
+  "dup": "Duplicate check. No drive or tray elsewhere. The intercom prop is about calling from far away, not borrowing a disc.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a one-eyed box on wheels, like a small computer. A cloud drops a disc into its tray, it takes it in, a light turns green and it closes its eye. (at once)",
+    "A small grey computer box on wheels with one eye, a disc drive. A cloud drops a CD, it opens its tray, takes the disc in, a green light comes on and it dozes. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "barrel-organ-me-minix-user",
+  "name": "The choosy barrel organ",
+  "layer": "me-minix-user",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The hand and card are tiny and side-on, so the story is hard to follow."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Pleasant and clean but there is no event beyond playing."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Rejected unsigned and accepted sealed reads well through cross, seal and tick."
+   }
+  ],
+  "owner": null,
+  "does": "It reads an unmarked card, shows a cross and spits it out. Then a sealed card arrives, gets a tick and it plays.",
+  "look": "A small red barrel organ on two wheels, with a fan of pipes for a crest, one round lens for an eye and a crank it turns itself. A slot under the lens is its mouth.",
+  "why": "The engine can run small extra programs sent to it, but only ones its maker has signed.",
+  "dup": "Duplicate check. No organ or music box elsewhere.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A little barrel organ cart with pipes and one eye. It holds out a printed paper that gets a red cross, swaps it for one with a red seal that gets a green tick, then plays music. (after a moment)",
+    "a red and gold barrel organ cart with one eye and pipes. It has a sheet of text in its slot, rejects it with a red X, takes a paper with a red seal instead, gets a green check and plays music. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "rebuilding-house-me-minix-user",
+  "name": "The house that moves out of itself",
+  "layer": "me-minix-user",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "A nice transformation that keeps to one object. It is not obvious why it rebuilds itself."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The up arrow makes it clear this was an upgrade, at almost no cost in clutter."
+   }
+  ],
+  "owner": null,
+  "does": "As the new walls close up, a green update arrow rises from the roof.",
+  "look": "A squat town house with a gable roof, a lamp in its window and two bent legs, carrying a stack of spare walls on its roof. It is wider and lower than the other walking house.",
+  "why": "This small system can swap a running part for a new version without stopping it.",
+  "dup": "Duplicate check. A prop here restarts a part after it has crashed; this one never stops.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a little walking house with chicken legs. Planks unfold from the house, swap its paint and roof colours, fold away, and a green up arrow appears; then it does the same back to the first colours. (at once)",
+    "a little house walking on chicken-like legs. Panels unfold from the house, flip over to repaint it in new colours (orange with brown roof to cream with purple roof and back), with a green up-arrow badge each time it finishes. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "boot-small",
+  "name": "Bootee",
+  "layer": "me-minix-user",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The same idea but the lace covers the eyes and muddies it."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Simple, lively and clean: the boot retying itself can be seen."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The power sign suggests a restart, at small size."
+   }
+  ],
+  "owner": null,
+  "does": "When it has hauled itself off the floor, a power symbol lights above it, and dust puffs as it lands.",
+  "look": "An old brown boot with two eyes in its collar. Its laces work as arms: they haul, the boot hangs just off the floor, then drops.",
+  "why": "This is where the word “booting” comes from: a computer has to start itself with nothing running yet. In Firmware it would replace a drone, not add to the crowd.",
+  "dup": "Duplicate check. No boot or shoe in the game.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a green boot with eyes and yellow laces. Its laces loop up, it hops with a power symbol above it, lands with a puff, and settles. (after a moment)",
+    "a green hiking boot with eyes. Its lace loops up, it hops, a power symbol appears and it lands and settles, as if rebooted. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "cricket-me-minix-user",
+  "name": "Stowaway cricket",
+  "layer": "me-minix-user",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v3",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The leap back into the box closes the loop nicely, but it is still a small ordinary grasshopper."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "A clear trip out and back with a music moment, though it is mostly a real grasshopper."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "A bug built from matches is the one with real invention, and the box explains where it comes from."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Big and readable, but little happens and it is just the insect."
+   }
+  ],
+  "owner": null,
+  "does": "The box opens on a row of matches; they stand up and join into a singer that strikes its own leg on the box and chirps, then lie back in a row before the lid shuts.",
+  "look": "A cricket made of matches, with match heads for knees and feet and two big eyes, that lives in a matchbox. It scrapes its own leg on the box, strikes a flame and chirps, and when it lies down the box holds only matches.",
+  "why": "The small MINIX system shipped inside enormous numbers of computers without their owners, or even its author, knowing. A cricket is the lodger you hear and never see.",
+  "dup": "Duplicate check. No cricket or grasshopper in the game (searched).",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A grasshopper climbs out of a matchbox onto a little house, chirps, and leaps back."
+   },
+   {
+    "of": "simple",
+    "saw": "A grasshopper sits on a red matchbox lid, stands up, sings and settles."
+   },
+   {
+    "of": "v3",
+    "saw": "Matches climb out of a matchbox, assemble into a bug with eyes, chirp with a flame and pack themselves away."
+   },
+   {
+    "of": "v1",
+    "saw": "A grasshopper climbs from a matchbox onto a house, plays, leaps and returns to the box."
+   }
+  ],
+  "missed": "Both readers loved the matches that build a singer, but not why it sings."
+ },
+ {
+  "sketch": "dormouse-me-minix-user",
+  "name": "One-eye dormouse",
+  "layer": "me-minix-user",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "A cat-nap joke you get at once: light off, eyes open. It is very plainly a real animal, though."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The arm gives a clear cause for waking, but the dark lump barely changes and the cord only raises a question."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The periscope eye is a surprise, but the plugs, cable, wall, arm and Z's all compete with it."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A plump ginger dormouse with round ears, black bead eyes and long whiskers, whose tail is a thick golden power cord ending in a big cream plug with two prongs. Each layer uses the plug and the body differently: its belly can even open as a trunk.",
+  "why": "Computers are full of things that sleep in different ways: waiting tasks, suspended and hibernating machines, parked virtual processors, and a hidden processor that never quite sleeps. One animal that everyone knows as a sleeper lets a player tell those apart by how it lies.",
+  "dup": "Duplicate check. No dormouse in the game (searched; the drivers layer has a computer mouse prop, a different thing). Nearest props: the ACPI Power Relay (a switch, not sleep), the vCPU Cartridge and the Escapement Watchdog. The sleeping theme is close to the layer sound that stands for the reader going to sleep.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A curled hamster sleeps under a lamp, wakes and looks around when the light goes out, and dozes off when it comes back."
+   },
+   {
+    "of": "v3",
+    "saw": "A sleeping hamster plugged into a wall wakes when a gloved arm switches the lamp off, and raises a big eye on a jointed stalk."
+   },
+   {
+    "of": "v2",
+    "saw": "A sleeping hamster with a cord to a socket opens one eye when a gloved arm pulls the lamp cord, then sleeps again."
+   },
+   {
+    "of": "v1",
+    "saw": "A curled hamster under a lamp wakes when the light goes out, looks around, and sleeps when it comes back on."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "metronome-toddler-me-minix-kern",
+  "name": "A walking metronome",
+  "layer": "me-minix-kern",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Plain and clear as a metronome already."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The bursts read as a beat or click and help the swing."
+   }
+  ],
+  "owner": null,
+  "does": "It takes one step per tick, stops to tick on the spot, hops and walks back.",
+  "look": "A little wooden metronome on two brass feet, with a swinging brass arm for a quiff. It toddles in time, stops, gives one hop and toddles back.",
+  "why": "A steady tick from a timer is how the system knows when to give the next program its turn.",
+  "dup": "Duplicate check. The hourglass counts down one turn; this keeps a steady beat.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a metronome with a face and feet. It walks along swinging its arm side to side, with little tick marks at the ends of the swing. (at once)",
+    "a metronome with a face. It ticks its arm side to side while shuffling along. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "sandglass-runner-me-minix-kern",
+  "name": "The hourglass that asks",
+  "layer": "me-minix-kern",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Too many characters and props, and it is hard to tell who is doing what."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The flip is immediately clear and pleasant, with silver legs that separate reasonably from the glass."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Clear and clean, with the legs framing the glass so the sand and flip read very well."
+   }
+  ],
+  "owner": null,
+  "does": "The legs now go behind the glass and the glass has a bright outline, so it reads as an hourglass while it strolls and turns over.",
+  "look": "An hourglass on two bent legs, holding a little red passenger out on an arm. A desk lamp waits across the room.",
+  "why": "When a program's turn runs out, the tiny core only says so. A separate program decides what it gets next.",
+  "dup": "Duplicate check. No hourglass elsewhere. The ratchet prop is about who goes first, not where that is decided.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an hourglass on spider legs with one eye. Its sand runs out from top to bottom, it flips itself over, and the sand starts running again. (at once)",
+    "an hourglass with one eye and spider-like legs. It stands bobbing while its blue sand runs down, then flips itself over and starts again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "bolt-press-me-minix-kern",
+  "name": "Lightning folder",
+  "layer": "me-minix-kern",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Several objects and swaps make it hard to follow."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "A little story, but small and full of parts."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Clean but it looks like plain hopping around."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Simple and charming, and the letter arriving reads as a message waking it."
+   }
+  ],
+  "owner": null,
+  "does": "A lightning bolt darts in, squashes flat, springs up and a letter pops out of its top and flies on ahead.",
+  "look": "A walking fork of jagged bright rods with a ball of light and one eye for a head, beside an open press shaped like a waffle iron. Across the way a box sleeps.",
+  "why": "When a piece of hardware calls for attention, the tiny core turns that jolt into an ordinary message to the part that looks after it.",
+  "dup": "Duplicate check. No lightning elsewhere. The flag prop shows that something arrived, not a jolt becoming a message.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a yellow lightning bolt with one eye and legs. It squats down and springs up, a letter appears on its tip, it carries it and then flicks it away. (at once)",
+    "a lightning bolt with one eye and feet. It crouches down, springs up and a letter pops out on its tip, which it carries for a moment and flicks away. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "penguin-me-minix-kern",
+  "name": "After-you penguins",
+  "layer": "me-minix-kern",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The stop sign makes the taking of turns understandable and the scene is clean."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The blocks add clutter and the penguins overlap, so the order is harder to see."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The ring of dots and walls make a puzzle that needs working out."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Very simple, but it reads as play or an accident with no point."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Arrows make the head-on conflict and then the one-way turns clear at a glance."
+   }
+  ],
+  "owner": null,
+  "does": "Arrows show each penguin wants to go straight at the other; after the chick's sign one crosses under a green arrow, then the other.",
+  "look": "Two emperor penguins whose necks are long hinged arms with hooks meet at a narrow ice bridge and hook each other into a closed ring that cannot move. A chick reaches down, lifts one head out, the ring falls open and that one turns back so the other can cross.",
+  "why": "Two programs can each sit waiting for the other for ever. The MINIX kernel spots this and turns one of them away, so the other can go on.",
+  "dup": "Duplicate check. No penguin found in writing/manual, src/layers or design/naming, and no deadlock creature among the ideas used in the two MINIX layers. Same layer props Endpoint Jack, Pneumatic Tube and Grant Token are also about messages and permission.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "two adult penguins and a chick holding a no-entry sign. Both adults want to pass from opposite sides; the chick raises a stop sign to one and lets the other through first, then swaps. (after a moment)",
+    "two big penguins and a chick holding a no-entry sign. Both adults want to pass; the chick raises the sign to stop one and lets the other through with a green arrow, then swaps. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "glove-box-me-minix-kern",
+  "name": "The gloves in the glass",
+  "layer": "me-minix-kern",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Gloves, lever, slips, tick, lamp and a second creature make a procedure to follow, and none of it is large enough to read."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "A cabinet that plays with a ball using its own gloves is a delightful creature, and the tilt on its little feet sells it as alive."
+   }
+  ],
+  "owner": null,
+  "does": "The glass box waddles up, and its green gloves pass a red ball from one to the other and back.",
+  "look": "A glass case on thin legs with two green rubber gloves reaching in through two round ports, which also serve as its eyes. A switch sits inside.",
+  "why": "A driver is not allowed to touch the hardware itself. It asks the core to do it.",
+  "dup": "Duplicate check. No gloves elsewhere. The bell jar prop keeps a faulty driver apart; this is how a driver gets its work done.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A glovebox with green gloves fiddles with a red-topped lever while an orange box creature passes slips and a light turns yellow."
+   },
+   {
+    "of": "simple",
+    "saw": "A walking glovebox juggles a red ball with its two inside-out green hands and wobbles on its feet."
+   },
+   {
+    "of": "simple",
+    "saw": "A glovebox on little feet with two green arms plays with a red ball, juggling it between hands and rocking."
+   },
+   {
+    "of": "v1",
+    "saw": "A glovebox works a red lever while an orange block holds up notes, then a lamp lights and a tick appears."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "pantograph-me-minix-kern",
+  "name": "The pantograph",
+  "layer": "me-minix-kern",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "One pencil draws a house on its slate while the other draws the same house on the far side of the wall.",
+  "look": "A great eye on top of a thin wall, with two long criss-cross arms that stretch and fold. Each arm ends in a pencil.",
+  "why": "Programs never share one sheet. The core copies each message from one program's memory into the other's.",
+  "dup": "Duplicate check. No pantograph elsewhere. The message tube prop carries the message; this copies it.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A one-eyed orange creature with two long bead arms draws two little houses at once on a blackboard."
+   },
+   {
+    "of": "v1",
+    "saw": "A one-eyed orange creature with two long beaded arms draws a little house on each side of a blackboard at once."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "three-dial-porter-microcode",
+  "name": "Three-dial porter",
+  "layer": "microcode",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The numbers count down as blocks move, but there is a great deal to track."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Clean and cute, but the stop looks like simply resting."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Pausing part way and resuming is very clear."
+   }
+  ],
+  "owner": null,
+  "does": "A bar on its chest fills as it rolls, stops while it sits under a pause sign, then fills on from the same place.",
+  "look": "A one-wheeled cart whose chest is a big rolling counter, with two small dials for eyes. It ferries blocks one at a time with a little scoop.",
+  "why": "One instruction can copy a long run of memory in many small steps. It can be interrupted halfway and carry on, because how far it got is written down.",
+  "dup": "Duplicate check. The only idea here about pausing and resuming one instruction.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a teal robot on a unicycle with a loading bar mouth. It rolls along while its bar fills, stops and puts down little feet with a pause sign, then carries on until full and starts over. (at once)",
+    "A teal robot on a unicycle with a loading bar for a mouth. It rides along while its bar fills, puts down two feet and pauses with the bar frozen, then rides on until full and starts again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "finish-first-door-microcode",
+  "name": "Finish-first crossing",
+  "layer": "microcode",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The road with many cars is small and busy, and the arm and body overlap."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Big, plain and instantly readable stop and go."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Clear stop and go, though the tick is unnecessary with the eyes changing colour."
+   }
+  ],
+  "owner": null,
+  "does": "The striped keeper lowers its arm, one little cart goes by, its eyes turn green and it ambles after.",
+  "look": "A level crossing barrier on two stubby feet, with a pair of red lamps for eyes. It walks into the road and lowers its striped arm.",
+  "why": "Some instructions make the processor finish everything already started before it may begin anything newer.",
+  "dup": "Duplicate check. Other sets wait for many cores; this is one queue of instructions.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a toll barrier with eyes and small cars. A barrier lowers in front of a car while another car waits, a tick appears, its eyes turn green, the arm lifts and the car goes through. (at once)",
+    "a level-crossing barrier with eyes and toy cars. The barrier comes down with red eyes, holding a car on each side; a tick appears, its eyes turn green, it lifts and cars drive. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "fine-work-cabinet-microcode",
+  "name": "Fine-work cabinet",
+  "layer": "microcode",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The unfolding is inventive, but conveyor, blocks, frame, lift and bug are far too much at once. The chest itself nearly disappears."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The chest is simple and likeable, and the glass popping out is a nice surprise. The glass never covers the dot, so it looks as if it misses."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Everything reads at a glance: a chest, a lens, a tiny thing made large. The simple shape and single eye keep it pleasant."
+   }
+  ],
+  "owner": null,
+  "does": "The speck now sits inside the magnifying glass and shows large through it.",
+  "look": "A squat wooden chest dozing behind a rail of passing blocks. It unfolds into a tall brass stand of magnifying glasses and tweezers, then packs itself away again.",
+  "why": "A few awkward numbers are too fiddly for the chip's fast circuits. It halts the line and works them through a slow routine built into it.",
+  "dup": "Duplicate check. No other idea in the game tells the rare slow path.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a treasure chest with one eye and little gold feet. The chest walks over to a floating yellow dot, opens up, pokes out a magnifying glass to inspect the dot, then closes and walks back. (after a moment)",
+    "a little wooden chest of drawers with one eye and gold feet. It walks along after a little floating yellow dot, then stretches up, opens a drawer, and pulls out an arm with a magnifying glass to look at the dot. Then it tucks the glass away and walks on. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "snail-microcode",
+  "name": "Patched snail",
+  "layer": "microcode",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The climb is visible but its link to the sun and patch is not."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The hurt snail under a lamp reads as treatment, though tiny and busy."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "Too many parts changing at once to follow."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Cute, but the red peg and note do not clearly say what is wrong."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The red note and cross make the wrong note obvious."
+   }
+  ],
+  "owner": null,
+  "does": "The wrong note comes out red, shakes and drops, with a red cross beside it.",
+  "look": "A butter-yellow snail with a coral stripe and two big eyes on stalks. Where it lives changes what it is made of: a shell that turns over between a mouth and a foot, a music-box drum with a bent pin, or a spire that pays out its body as a zip.",
+  "why": "Each shell carries one idea: code that is filled or run but never both at once, a fix that has to be stuck on again at every start, and work tidied away by running it backwards. A snail takes its house with it, so what the house is made of can carry the idea.",
+  "dup": "Duplicate check. No snail animal in the game (an unused 'Flux Snail' name proposal in rtl). No patch or writable-or-runnable prop found; the Ballistic Pendulum and Phase Bellows props (la-pendulum, la-bellows) touch reversibility.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a yellow snail with a blue spiral shell studded with pegs, like a music box. The shell turns, playing notes, until the red peg comes round wrong: the note goes red with a cross and the snail stops, then carries on. (after a moment)",
+    "a snail with a blue spiral shell like a ship's wheel. The shell turns, pale music notes come off it, then a red note with a red cross, the snail winces, and it goes back to turning. (at once)"
+   ]
+  },
+  "missed": "Both readers heard a good note with the lamp on and a bad one with it off. They missed that the sleeve mends one bent pin."
+ },
+ {
+  "sketch": "coelacanth-microcode",
+  "name": "Undocumented coelacanth",
+  "layer": "microcode",
+  "off_the_page": false,
+  "rarity": "mythic",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The reveal still works, but the pale pink beam looks like a solid paper cone behind the fish. The lamp is hidden under the fins."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The colour change is lovely and there is no clutter. The dashes barely look like light, so the cause of the change is weaker."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The keys, ring, gear, lamp and railing are too much on one fish. I can tell something is being unlocked, but only after study."
+   },
+   {
+    "version": "v4",
+    "called": "Version 4",
+    "reviewers": "It looks like a puzzle or a lock being tried, but the symbols, hatch and gear need explaining. There is too much to read on a small creature."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The solid yellow beam makes the reveal obvious: a dull fish becomes a beautiful one in the light. The exclamation mark is not needed, but it is small."
+   }
+  ],
+  "owner": null,
+  "does": "A pale torch beam swings up from the lamp onto the dark fish, which lights up bright blue with a big exclamation mark at its face, then goes dark as the light leaves.",
+  "look": "A heavy blue fish with fins on stalks, great yellow eyes and a row of tall keys growing out of its back, the last one blank. A searchlight presses the keys one by one until the blank one stays down and a hatch drops open in the fish's side on a small turning gear.",
+  "why": "Processors carry instructions their makers never wrote down, and people have found them by trying byte patterns one after another. The coelacanth is the famous animal nobody knew was still there until someone looked.",
+  "dup": "Duplicate check. No fish of this kind and no prop for the idea (searched).",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A dark fish with yellow eyes in front of a railing, above a pink spotlight. A lamp below switches on and sweeps across the fish, which lights up bright blue with white spots. Then the light moves on, and the fish goes dark again. (after a moment)",
+    "A dark fish in front of a bar fence, with a pink spotlight below. The lamp turns on and sweeps across the fish, which lights up bright blue with white spots and is startled. Then the light moves off and the fish goes dark again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "three-bead-tumbler-microcode",
+  "name": "A stacking wind-up toy",
+  "layer": "microcode",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "It waddles, splits into three hoppers, then stacks itself again.",
+  "look": "Three pink blocks stacked into a wind-up toy, eyes on top and feet below. It comes apart, the three hop along in a row, and it clicks back into one.",
+  "why": "A processor often carries out one instruction as several smaller steps.",
+  "dup": "Duplicate check. The micro-ops are single gliding blocks that never join up.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A stack of three pink cubes comes apart, shuffles along and restacks itself with the eyed cube on top."
+   },
+   {
+    "of": "v1",
+    "saw": "A stack of three pink blocks with eyes comes apart, hops along as pieces and restacks further on."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "blobfish-microcode",
+  "name": "Set",
+  "layer": "microcode",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The flecks give a good sense of swimming. The eating barely registers."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The gulp is clear and the ghostly grey suits a deep creature. Without the flecks it feels more static, and the words read as floating captions."
+   }
+  ],
+  "owner": null,
+  "does": "Silver grey, with all its fins, it swims ahead with mov, add and ret drifting off behind its tail, then turns a little, opens wide and swallows a crumb.",
+  "look": "A soft fellow with small dark eyes, a big droopy nose and a downturned mouth. High up it is a pink wobbling lump, lower down it has set halfway and faded to a dusty pink, and at the bottom it is a firm little silver-grey fish.",
+  "why": "A real blobfish holds a fishier shape in the deep and sags when hauled up, and the same change runs through the stack: what can still be anything at run time is more fixed the further down it goes. The stack loses its colour on the way down, and the fish loses it too.",
+  "dup": "Duplicate check. Not the helper blobs or gel blob: those are round, plain jelly that hops; this one has a nose and a frown, and changes shape.",
+  "strangers": [],
+  "missed": ""
+ },
+ {
+  "sketch": "stage-fish-uarch",
+  "name": "A shoal in single file",
+  "layer": "uarch",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The bigger fish have more charm and the puff marks the moment they break apart. The white balls cover some of the fish and could be taken for eggs or large bubbles."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The line, the scatter and the return are clear, and there is space round each fish. The fish are small, and nothing shows why they scatter."
+   }
+  ],
+  "owner": null,
+  "does": "Five fish swim nose to tail, each copying the one ahead. When the leader turns sharply up, the ones behind scatter, then line up again.",
+  "look": "Five small round fish swim nose to tail, each its own shade. A hop starts at the front and travels back down the line.",
+  "why": "Processors work on several instructions at once in stages, and a sudden change of course throws out the ones following behind.",
+  "dup": "Duplicate check. The pelican has a row of fish as its food; here the shoal itself is the critter.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "Five little coloured fish in a line. They swim nose to tail with a wave running through the line. Then they break apart and scatter, some looking back, and line up again in the same order. (at once)",
+    "Five colourful round fish swimming in a line, nose to tail. A ripple passes along the line of fish a couple of times, then they break apart and scatter, look around, and line up again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "stubborn-puffin-uarch",
+  "name": "A puffin on a post",
+  "layer": "uarch",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Clean and pleasant; you watch the bird track the fish."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The lighting fish icons look like a score counter and are not obviously connected to the bird."
+   }
+  ],
+  "owner": null,
+  "does": "Ignores the first fish to leap behind it and swings round at the second.",
+  "look": "A dumpy black and white puffin with a big orange beak sits on a post in the water.",
+  "why": "Some processors only change their guess about which way a program will go after being wrong twice running.",
+  "dup": "Duplicate check. The folding rule changes its mind at once; this one is slow to.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a puffin on a post in water. Fish jump round it, it turns its head side to side to watch, and two fish icons above light up one at a time. (after a moment)",
+    "a puffin sitting on a post over water. Fish jump by and it looks left and right at them while two fish icons above light up one by one. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "unbuilder-uarch",
+  "name": "Unbuilder",
+  "layer": "uarch",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The lamps going on show that something is reached. There are too many parts at once, and the ruler is too small to follow; I could not tell what the arrow or the purple figure mean."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "There is a story here, but the sign, lamp, planks, ghost, note and fish all ask to be looked at. I had to work it out and still did not get the end."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "A lovely plain creature with a clear stretch and a lot of character. It looks as if it is just stretching, which is fine, but nothing shows that it is trying two directions."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Wrong way, then right way is clear at once from the signs. The creature is large and only one sign shows at a time."
+   }
+  ],
+  "owner": null,
+  "does": "The folding rule sets off the way an arrow points and gets a red cross. It folds up, tries the other way and gets a green tick.",
+  "look": "A yellow folding rule with a spirit level for a head and two eyes on it. It stretches toward where it guesses it will be sent, laying planks as it goes.",
+  "why": "A processor runs ahead on a guess and throws the work away if it guessed wrong. Traces left behind in its fast memory can give secrets away.",
+  "dup": "Duplicate check. The switch lever prop is the guess; this is the undoing and what is left behind.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A red-headed caterpillar made of folding ruler pieces, with googly eyes. It stretches out to the right and gets a red cross, folds back up, then stretches to the left and gets a green tick, looking pleased. (at once)",
+    "A red-headed folding thing with big eyes, like a folding ruler with a spirit level for a mouth. It unfolds to the right, that turns out wrong, and it folds up again. Then it unfolds to the left, that is right, and it folds up again. (at once)"
+   ]
+  },
+  "missed": "One of two readers saw it try left and then right, but not that the lamp it left on is what the hooded one was after."
+ },
+ {
+  "sketch": "tortoise-uarch",
+  "name": "Two-headed turtle",
+  "layer": "uarch",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Calm and clean, but the point of the second head and balls is faint."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Colourful but confusing about which head is doing what."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "It is a pile of colour with no readable turtle."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Half asleep taking turns is instantly clear."
+   }
+  ],
+  "owner": null,
+  "does": "A turtle with two heads. One head sleeps with Z's rising from it while the other paddles off to its fish, then they swap.",
+  "look": "A green tortoise with a yellow cheek patch and big sleepy eyes, the same face in every place. What changes is the body around it: borrowed bird legs, a brick shell, a vault with a folding neck, a swivelling set of flippers under two heads, or a second head for a tail.",
+  "why": "A tortoise is slow, patient and hard to move, which suits things that are stuck, stalled or hiding inside a shell. Everyone can tell what it is, so each new shell reads as a change to someone already known.",
+  "dup": "Duplicate check. No turtle or tortoise is in the game; only unused name proposals mention one. The firmware capsule prop is the update itself, not the failed one.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a sea turtle swimming with two orange fish. It swims while half of it sleeps: one side has closed eyes and Z's, the other side stays awake, and then the sides swap. (after a moment)",
+    "A sea turtle swimming with fish. It glides about half asleep with one flipper-head tucked, Zs moving from one side to the other, while little fish drift by. (had to work it out)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "hollow-bubble-uarch",
+  "name": "Bubble",
+  "layer": "uarch",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The machine does very little and the thin ring's outline tangles with its posts, so it is hard to say who the critter is."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The assembly line is cheerful and busy, but the little ring gets lost against claws, boxes and rollers of equal interest."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "A ring with one googly eye juggling a block through itself is a clean, odd little character. The burst into dots is a nice surprise."
+   }
+  ],
+  "owner": null,
+  "does": "A hollow ring with one eye bobs while a crate hops up through its empty middle and drops clean back through, then it pops and blows itself round again.",
+  "look": "A hollow ring with one eye, riding the conveyor where a block should be. The claws reach into it with their parts and have nowhere to put them.",
+  "why": "When one step has to wait, an empty slot travels down the processor's assembly line and each stage does nothing in turn.",
+  "dup": "Duplicate check. The conveyor prop shows the line; this is the stall.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A one-eyed ring rolls along a conveyor machine while two claws stack yellow tops and red cherries onto green boxes."
+   },
+   {
+    "of": "v1",
+    "saw": "A one-eyed ring rolls past an idle conveyor of green boxes as claws dip and a box tips off the end."
+   },
+   {
+    "of": "simple",
+    "saw": "A large one-eyed ring lets an orange block loop through and around it, then bursts into dots and reforms."
+   },
+   {
+    "of": "v1",
+    "saw": "A one-eyed ring rolls past a factory line where claws dip over green boxes."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "shortcut-tube-uarch",
+  "name": "Shortcut tube",
+  "layer": "uarch",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The spring is still nice, but the machines, flag and window bury it at small size."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Bouncy, bright and clear: the spring shape and the ball toss carry it. Very pleasant to watch loop."
+   }
+  ],
+  "owner": null,
+  "does": "A pink spring walks end over end like a slinky, tossing a glowing bead straight ahead of itself.",
+  "look": "A fat pink spring with a funnel mouth and two eyes at each end. It flips across and arches from the maker to the one waiting.",
+  "why": "A result can be passed straight to the next step that needs it, without being written away and read back first.",
+  "dup": "Duplicate check. The tag rack prop is the shelf it skips.",
+  "strangers": [
+   {
+    "of": "simple",
+    "saw": "A pink spring creature with eyes at both ends flips over in arches while balancing and tossing a yellow ball."
+   },
+   {
+    "of": "v1",
+    "saw": "A spring arches across a little contraption with a box, window, lever and wheel, passing a ball from one side to the other."
+   },
+   {
+    "of": "v1",
+    "saw": "A pink spring toy arches over a door between two small machines, moving a yellow disc from one to the other."
+   },
+   {
+    "of": "simple",
+    "saw": "A pink slinky with eyes juggles a yellow ball by arching from one end to the other."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "fever-haze-uarch",
+  "name": "Fever",
+  "layer": "uarch",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "The machine spins faster and turns red, the haze sits on it, it slows to a crawl and cools, and the haze lifts.",
+  "look": "A round heat cloud of glowing hoops with two white eyes and heat shimmering off its top. It watches the busy machine, then plonks itself on top.",
+  "why": "A chip that gets too hot slows itself down until it has cooled.",
+  "dup": "Duplicate check. Heat appears elsewhere as scenery; the slowing down is the event here.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A small flame creature in red rings hovers over a valve panel, swells and reddens as the dial turns, sits on it, then shrinks back."
+   },
+   {
+    "of": "v1",
+    "saw": "A little flame with rings around it hovers over a valve, swells up hot, and shrinks again."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "pelican-uarch",
+  "name": "Cache-line pelican",
+  "layer": "uarch",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The ballooning pouch full of little fish with one yellow face in it tells the whole story by shape alone."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The stiff yellow slats look like a tool bolted to the face, and the fish get lost in them."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A big white pelican whose lower bill is a long rigid tray with exactly eight wells, hinged at the mouth. It wants the gold fish, but the tray can only come up with the whole row.",
+  "why": "When a processor asks memory for one small thing, it is handed the whole block of neighbours around it. They are likely to be wanted next, so fetching them together saves trips.",
+  "dup": "Duplicate check. No pelican in the game (searched). Near the Quick-Draw Cubby prop, which is the cache itself; the pelican is how things get into it.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A pelican with a long toothed comb-like bill scoops fish from the water and is startled by a duckling in the catch."
+   },
+   {
+    "of": "v1",
+    "saw": "A pelican scoops a pouchful of fish, finds a duckling among them, and lets everything go."
+   },
+   {
+    "of": "v1",
+    "saw": "A pelican scoops a line of fish and a yellow duck into its pouch, then swallows them."
+   },
+   {
+    "of": "v2",
+    "saw": "A pelican with a toothed orange trough for a lower bill scoops up fish, and a duck pops up with an exclamation mark."
+   }
+  ],
+  "missed": "Both readers took the gold fish for a duckling and a surprise, not the one it wanted all along."
+ }
+]

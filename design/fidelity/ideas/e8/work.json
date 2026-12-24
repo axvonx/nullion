@@ -1,0 +1,175 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "walrus-runtime--rev",
+  "sketch": "walrus-runtime",
+  "layer": "kernel-mm",
+  "moved_from": "runtime",
+  "name": "Compacting walrus",
+  "start_from": "v1",
+  "picture": "ideas/versions/walrus-runtime/v1.webp",
+  "code": "ideas/a2/sketches.js",
+  "older": true,
+  "means": "Memory compaction: the pieces of memory in use are pushed together so the scattered gaps become one large free space. The walrus shoves the spread-out blocks against the wall.",
+  "does_now": "",
+  "look": "A big brown walrus whose middle is a telescope of three sleeves and whose tusks are joined into one wide pusher bar. It stretches the length of the floor, packs the crates into a tight row and draws back.",
+  "reviewer": "Compaction is real here too: the garbage collectors of Java and .NET do it. But I would still follow you and move it. The runtime already has four critters about cleaning up memory, and Memory management has none that makes room this way.",
+  "work": "Move it to Memory management and give it a payoff: the blocks become equal page tiles, the walrus packs them to one end, and one big tile that did not fit before drops into the free space. Replace the blocks flying into the air with the tiles sliding apart again.",
+  "owner": {
+   "pick": "change",
+   "version": "v1",
+   "note": "Memory compaction? I don't think that fits so much for JIT compiler as much as it does MM in the OS or OS userspace (kcompactd)"
+  },
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A walrus pushes three small parcels to a wall, rears back, and they burst into bubbles and reset."
+   },
+   {
+    "of": "v1",
+    "saw": "A walrus shoves three coloured blocks against a wall until they spring up into the air."
+   },
+   {
+    "of": "v3",
+    "saw": "A walrus built from tube segments stretches out to push three tiny boxes."
+   },
+   {
+    "of": "v1",
+    "saw": "A walrus shoves three parcels against a wall, then they fly into the air."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "copy",
+  "draw": "runaway-quill-mm-kernel-mm",
+  "creature": "runaway-quill-mm",
+  "layer": "kernel-mm",
+  "cousin_of": "runaway-quill-libraries",
+  "name": "Overflowing quill",
+  "start_from": "simple",
+  "picture": "ideas/c1/runaway-quill-libraries--simple.webp",
+  "code": "ideas/c1/sketches.js",
+  "older": false,
+  "means": "Buffer overflow: code writes more than the space set aside for it, and the extra lands on whatever is stored next door. The quill keeps writing past the end of its board.",
+  "does_now": "The inkpot writes one line right off the end of the board, then looks back at it.",
+  "look": "A tall white feather worked by a brass arm from an inkpot on wheels. It writes along a row of little cards and never looks up.",
+  "reviewer": "Its home is here, because old C library functions such as strcpy and gets are the classic cause. It also earns a place in Memory management, but with a different ending: there, a write that runs into forbidden memory gets stopped.",
+  "work": "Here: put a second small board, in another colour and with its own neat mark, right after the first, so the line runs on and scribbles over it. That damage is missing now. In Memory management: the same quill runs into a low red fence at the end of its board, bumps to a halt and a red cross pops up (a guard page).",
+  "owner": {
+   "pick": "change",
+   "version": "simple",
+   "note": "maybe have it show up at MM too"
+  },
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an ink bottle on wheels holding a quill, writing on a plank. It writes a blue line, crosses a red line, the ink starts bleeding red and dripping off the edge while it looks alarmed, then everything is wiped back to the start. (at once)",
+    "a blue ink bottle with a quill, on wheels, writing on a wooden plank. It writes a blue line until it crosses a red mark, then red ink spills and drips off the edge with an exclamation, and then it all clears and it rolls back. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "copy",
+  "draw": "book-gap-mm-kernel-mm",
+  "creature": "book-gap-mm",
+  "layer": "kernel-mm",
+  "cousin_of": "book-gap-libraries",
+  "name": "Fragmented gap",
+  "start_from": "sign",
+  "picture": "ideas/d3/book-gap-libraries--sign.webp",
+  "code": "ideas/d3/sketches.js",
+  "older": false,
+  "means": "Memory fragmentation: there is enough free space in total, but it is split into pieces too small to use. The book is refused by every narrow gap on the shelf, though the gaps together would hold it.",
+  "does_now": "It tries its book at one space after another, a red cross popping up each time, then sits down still holding it.",
+  "look": "A book-shaped hole in a brass frame, walking on two little feet with a fat red book in its arms. It lives beside a shelf whose free spaces are all narrow dark slots.",
+  "reviewer": "It belongs in both places: the C library hands out memory from its own heap, and the kernel has the same trouble with whole pages. One correction: this is external fragmentation (the free space is in pieces); internal means space wasted inside a block already given out.",
+  "work": "Make the free gaps wider and lighter so they are seen as empty space, not as black books. Give the walker a plain body, because the hollow frame looks like a phone. For Memory management, swap the shelf for a row of floor tiles with single tiles missing, and the book for a block two tiles wide.",
+  "owner": {
+   "pick": "change",
+   "version": "sign",
+   "note": "more internal fragmentation analogies above MM? probably move it, though this analogy works in libraries so keep it here, same as the quill guy"
+  },
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a walking picture frame or phone carrying a red book. It tries the red book in three spots on the shelf, gets a red X each time, sits down tired, then goes back to start. (at once)",
+    "a walking empty picture frame or phone holding a red book in front of a bookshelf. It tries to put the book into several spots on the shelf, gets a red X each time, sits down tired, then starts over. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "mm-wire-kernel-mm--rev",
+  "sketch": "mm-wire-kernel-mm",
+  "layer": "kernel-mm",
+  "moved_from": "",
+  "name": "The empty promise",
+  "start_from": "sign",
+  "picture": "ideas/d6/mm-wire-kernel-mm--sign.webp",
+  "code": "ideas/d6/sketches.js",
+  "older": false,
+  "means": "Demand paging and overcommit: a program is promised memory straight away, but gets real memory only when it first touches it. The cage has only the idea of a box until one drops in.",
+  "does_now": "An open cage with eyes daydreams of a box. The box drops out of the thought into the cage, it enjoys it for a moment, and then the box floats back to being only a thought.",
+  "look": "What looks like one massive golden block with a weight painted on it, four rod legs and one proud eye on a stalk. The paint is only a shell over nine empty compartments, and a compartment turns solid only when something lands in it.",
+  "reviewer": "A thing that is only imagined until it is needed is close to the truth, and it is sweet. At the moment it reads as wishing for something, not as having been promised it.",
+  "work": "Replace the thought bubble with a dotted outline of the box already sitting inside the cage. The cage reaches out a foot to touch it, and at that touch the outline turns solid.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "An empty glass box or cage with eyes, thinking of a yellow parcel. The box walks along thinking of a yellow parcel. The parcel drops into it, it closes its eyes contentedly, then the parcel rises out again and it goes back to thinking of it. (at once)",
+    "An empty glass tank or table frame with eyes. An open frame dreams of a yellow block in a thought bubble. The block drops into it, it closes its eyes contentedly, then the block floats out and it goes back to dreaming. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "cow-kernel-mm--rev",
+  "sketch": "cow-kernel-mm",
+  "layer": "kernel-mm",
+  "moved_from": "",
+  "name": "Copy-on-write cow",
+  "start_from": "v1",
+  "picture": "ideas/versions/cow-kernel-mm/v1.webp",
+  "code": "ideas/a5/sketches.js",
+  "older": true,
+  "means": "Copy-on-write, COW for short: two programs share one copy of memory until one of them changes something, and only then is a copy made. The two-headed cow is one body until one head bites, and then there are two cows.",
+  "does_now": "",
+  "look": "A cow built out of square tiles, cream and black, with a square head, yellow horns and a pink muzzle at each end of one body. It never tears in two: only the one square that somebody changes is made twice.",
+  "reviewer": "The initials give the joke, but the cow also does the thing: shared until somebody acts. One simplification is fine by me: really only the changed page is copied, not the whole animal.",
+  "work": "Make the change cause the split: the bite turns one patch orange first, and the bodies part at that instant.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A cow with a head at each end grazes and splits into two cows, one patched orange."
+   },
+   {
+    "of": "simple",
+    "saw": "A blocky two-headed cow tucks one head into its body and one patch turns orange."
+   },
+   {
+    "of": "v3",
+    "saw": "A blocky two-headed cow carries a framed tile that duplicates into an orange one."
+   },
+   {
+    "of": "v2",
+    "saw": "A blocky two-headed cow raises a cube from its back that turns orange."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "kernel-mm",
+  "name": "Two-armed juggler",
+  "does": "A small bot can hold only two pages but needs three. It runs to a far shelf to swap one, finds it needs the one it just put down, runs back, and gets redder and more breathless without ever reading a line.",
+  "means": "Thrashing: when programs need more memory than there is, the computer spends its time moving pages to and from the disk and hardly gets any work done.",
+  "why_here": "Everybody has sat in front of a machine doing this, and the critters here only show memory management going well.",
+  "simple_because": "One body and one habit: running to and fro with its arms full."
+ }
+]

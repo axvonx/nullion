@@ -1,0 +1,1267 @@
+[
+ {
+  "sketch": "posted-swift-bus-fabric",
+  "name": "A swift with an envelope",
+  "layer": "bus-fabric",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The dive is graceful, but the letter just disappears at the bin."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The letter visibly falls into the slot, so the delivery reads at once."
+   }
+  ],
+  "owner": null,
+  "does": "The bird now flies higher, so you see its letter fall into the post box as it goes on without stopping.",
+  "look": "A teal swift with a magenta throat carries a white envelope. It swoops over a little hatch, drops the letter in and flies away without looking back.",
+  "why": "Some writes on a computer’s bus are posted: the sender does not wait for any answer.",
+  "dup": "Duplicate check. replay-reel: that one keeps a copy and waits to hear; this one never waits.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a teal swallow carrying a letter. A swallow flies in with an envelope, drops it into a mailbox slot, and flies off. (at once)",
+    "a swallow carrying a letter over a letterbox. The bird flies in with an envelope, drops it into the box and flies off. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "replay-reel-bus-fabric",
+  "name": "The keep-a-copy reel",
+  "layer": "bus-fabric",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The flag explains the result but makes a second object to watch."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Uncluttered, but whether the parcel was rejected is easy to miss."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Clear at a glance: bad one refused, good one sent."
+   }
+  ],
+  "owner": null,
+  "does": "It sends a parcel, which comes back broken, so it sends the spare, and that one gets through.",
+  "look": "A cable reel on two legs with a crank arm that it points where it is looking. A pale spare parcel sits clipped on its head.",
+  "why": "A link can damage a packet on the way. The sender holds on to a copy until the other end says it arrived whole, and sends it again if not.",
+  "dup": "Duplicate check. Searched writing/manual, src/layers, design/naming and the earlier final.json files. Nothing on replay at link level. Near: TLP Capsule (the packet) and MSI-X Tapper.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a white round safe or cheese-wheel robot with pink legs and a parcel on its head. It throws a pink present out on a line, the first one comes back broken with a cross, so it sends a new copy and that one arrives with a tick. (after a moment)",
+    "a round white clock or dial on pink legs with a box on its head. It casts out a parcel on a line, the parcel turns dark and cracked with a cross, it throws the spare from its head, and that one succeeds with a tick before a new spare appears. (had to work it out)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "waiting-rings-bus-fabric",
+  "name": "The waiting wheels",
+  "layer": "bus-fabric",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "A string of pieces crossing over one at a time is clear, though the things have no life."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Cute, but what they wait for is not clear."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Hourglass and tick say waiting and then done."
+   }
+  ],
+  "owner": null,
+  "does": "Two wheels wait crossly for the third while an hourglass turns, then all three go.",
+  "look": "Four matching wheels joined by a stretchy band, each on its own track. The band zigzags while they are out of step and snaps into a straight line when they are level.",
+  "why": "Fast links split data across several lanes, and the pieces arrive slightly out of step. The receiver waits for the slowest and lines them up before reading.",
+  "dup": "Duplicate check. Searched writing/manual, src/layers, design/naming and the earlier final.json files. Nothing on lane deskew. Near: Lane centipede (losing lanes) and Lane eels (mirrored pair).",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "three teal and pink eyeball discs in a diagonal row behind a line. They look grumpy while an hourglass flips and one dozes, then they all get a green tick and close their eyes. (after a moment)",
+    "three round donut faces in a line beside a pink slanted line. The three wait, get grumpy while an hourglass turns, then get a tick and relax. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "all-ones-bus-fabric",
+  "name": "The empty answer",
+  "layer": "bus-fabric",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Far too much machinery to read at a glance."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Pleasant, but the bars are faint and mean little."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The question mark then ones gives a readable beat of undecided becoming set, and stays simple."
+   }
+  ],
+  "owner": null,
+  "does": "Someone asks the empty frame a question and its hollow middle fills with ones.",
+  "look": "The empty outline of a plug-in card, walking on two legs, with a row of small lamps along the bottom. It stands exactly where a card used to be.",
+  "why": "When a computer asks a part that has been pulled out, the answer comes back with every bit switched on. That full house is how it can tell nobody is there.",
+  "dup": "Duplicate check. Searched writing/manual, src/layers, design/naming and the earlier final.json files. Nothing on all-ones reads. Near: Hot-Plug Latch prop (the removal itself, not what reads return).",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a pink empty picture frame on legs with one eye. It walks, gets a question mark, then three yellow 1s fill the frame and the dots light up, then it goes back to empty. (after a moment)",
+    "a pink empty picture frame with an eye and legs. It walks, gets confused with a question mark, then yellow 1s appear inside it, then it is empty again. (had to work it out)"
+   ]
+  },
+  "missed": "Both readers saw a stand-in fail a test. They missed that every lamp lighting is how an empty slot answers."
+ },
+ {
+  "sketch": "bat-bus-fabric",
+  "name": "Pipe bat",
+  "layer": "bus-fabric",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The cube is too small to explain anything."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Old crossed out and new taken is understandable, though the bucket does little."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The replacing story is there but is very crowded around the face."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Clean, but you cannot tell why it throws the note away."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The red cross and dropping clearly say the old note is wrong, with little clutter."
+   }
+  ],
+  "owner": null,
+  "does": "A newer card zips past, so the bat crosses out its old one and drops it.",
+  "look": "A small amber bat hangs from a pipe by its ears, two big listening cups clamped round it, and its belly is an open card holder. When a card of a newer colour comes along the pipe, it crosses out its own and the new one is pushed in from the top, knocking the old one out of the bottom into a bin.",
+  "why": "Processor cores that share a connection keep listening to it. When one hears that another has changed some data, it throws away its own outdated copy.",
+  "dup": "Duplicate check. No bat creature (grep finds only a bat-handle lever on a firmware switch). No snooping idea in the manual; 'Boundary Snoop' is an unused rtl naming proposal about a different thing.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A bat hanging upside down from a bar. It sleeps wearing a yellow tag, a green message whizzes past, it wakes, shakes off the yellow tag which gets a red cross, then goes back to sleep and the tag returns. (after a moment)",
+    "a bat hanging upside down from a bar with a note stuck on it. It sleeps, a green message zips past, it wakes, flaps off the yellow note with a red cross, drops it and sleeps again. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "eels-bus-fabric",
+  "name": "Lane eels",
+  "layer": "bus-fabric",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Lovely and simple, but the point about keeping a gap is not visible."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Spacing, disturbance and recovery all read, but the dashes, bubbles and check make it fuller than needed."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "It looks like a cable and is too packed to tell what the creatures are doing."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The arrow shows they keep a distance and the bolt is a clear event."
+   }
+  ],
+  "owner": null,
+  "does": "Lightning knocks both eels down, but the gap between them measures the same all the way through.",
+  "look": "In one place, a dark cord and a pale cord twisted together end in two plug heads that mirror each other, with a ruled green band grown between their necks; lightning bends both and the band stays the same length. In the other, a dark eel and a pale eel turn in a wheel so that one wakes as the other dozes.",
+  "why": "Fast links send a signal twice, one copy flipped, and the receiver reads only the difference between the two. A disturbance that hits both copies alike cancels out.",
+  "dup": "Duplicate check. No eel (grep). Same idea as the bus-fabric prop bf-lane (Credit Clicker), described as a differential send/receive lane pair; the Complementary Tub (cm-tub) is a cmos prop about paired wells.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "two eels or worms, purple and yellow. Two eels swim side by side linked by a green double arrow; lightning strikes the purple one, both pass out briefly, then recover. (after a moment)",
+    "two snakes or eels, purple and yellow, swimming side by side. They swim in step, a lightning bolt zaps the purple one, both close their eyes, then both recover. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "centipede-bus-fabric",
+  "name": "Lane centipede",
+  "layer": "bus-fabric",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Quietly clear, though the grey part is easy to read as a shadow."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The tired or dead back half is visible but the cause is unclear."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "It reads as a toy train and the pieces are too small to follow."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The bolt and break make the failure and recovery obvious."
+   }
+  ],
+  "owner": null,
+  "does": "Lightning knocks out its back half, the front breaks off and carries on alone, then picks the rest up again.",
+  "look": "An orange and cream striped thing that is a row of parts. As a train of little contact carts it unhooks its dead half; as a chain of card drawers it opens them one after another, each pointing to the next; as a many-legged millipede it rears up at a flag and waits for a glowing ball before it can step past.",
+  "why": "Each form shows how something is done in steps or in parallel. Losing lanes on a link, walking two stacks of page tables and carrying a digit along are all things you can watch a row of segments do.",
+  "dup": "Duplicate check. No centipede or millipede in the game; unused naming proposals \"DIP Centipede\" and \"Silicon Centipede\" were for chip props. The nested form shares its idea with the Page Walker and Translation Matrix props, and the ripple form with the Carry Abacus prop.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an orange centipede walking on sleepers or tracks. Lightning strikes its back half which turns into a grey dead husk, it walks on shorter, then the husk joins back on and turns orange. (at once)",
+    "An orange centipede on sleepers or a track. Lightning hits its back half, which turns to grey stone or a shell and gets left behind; it looks back, returns and reattaches with a green flash. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "beep-wren-firmware",
+  "name": "A wren with a speaker",
+  "layer": "firmware",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Calm and clean but the ring alone says little."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Ticks then song reads as checks passing before it announces, pleasant and clear."
+   }
+  ],
+  "owner": null,
+  "does": "A tick pops up as the wren checks each wing, then a music note flies out with its one chirp.",
+  "look": "A small green wren with an upright tail and a speaker on its chest. It wakes, checks one wing, then the other, gives a single chirp and hops about.",
+  "why": "A starting computer tests itself, and one short beep commonly means everything passed.",
+  "dup": "Duplicate check. two-ticks, the Tuner (never drawn): that is about timing; this is a bird waking and saying all is well.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a green bird with a speaker on its belly. It wakes, gets one tick then two ticks, and chirps with a note. (after a moment)",
+    "a green bird with a speaker grille on its belly. It wakes, two ticks appear one after the other, then it chirps a note with a ring from the speaker. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "sun-beetle-firmware",
+  "name": "A beetle with a glass back",
+  "layer": "firmware",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The colour change is visible but nothing shows what causes it."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The sun and cloud explain the change at once."
+   }
+  ],
+  "owner": null,
+  "does": "The sun comes out and bleaches the spots off the beetle’s glass back. A cloud covers the sun and the spots come back.",
+  "look": "A dark green beetle with a spotted glass back. It basks until its back glows and the spots fade away, then ambles into the shade, where they come back.",
+  "why": "An old kind of memory chip is wiped by shining ultraviolet light through a window on its top.",
+  "dup": "Duplicate check. made-on-look: that fills in when seen; this one is emptied by light.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a pale ladybug. The sun comes out and its spots fade away as its back glows, then a cloud covers the sun and the spots come back. (at once)",
+    "A green ladybird. It walks, the sun comes out and its shell soaks up light and loses its spots, a cloud covers the sun and the shell darkens and the spots return. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "watch-pup-firmware",
+  "name": "A puppy bot with a ring lamp",
+  "layer": "firmware",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The draining ring and sparkle read as running out of energy and recharging."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Zzz makes the slump clearly sleep and the arrow clearly a restart."
+   }
+  ],
+  "owner": null,
+  "does": "The puppy bot’s ring of lights runs low and it nods off. It springs up again with a restart arrow spinning beside its head.",
+  "look": "A square green puppy bot with a ring of lights on its chest that slowly run down. A shake fills them again; if it nods off, they all go out and it springs up as good as new.",
+  "why": "A watchdog timer restarts a machine unless the software keeps resetting it.",
+  "dup": "Duplicate check. dormouse: that sleeps and remembers how; this one is punished for dozing by starting over.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a green blocky puppy with a ring of yellow dots on its tummy. The ring of dots on its belly runs down as it gets sleepy, it dozes off, then it reboots and wakes up with a full ring. (at once)",
+    "a green blocky puppy with a ring of yellow dots on its tummy and a tail. The dot ring on its belly empties like a battery, it gets sleepy and dozes off, then a restart arrow appears and it pops up fresh with the ring full. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "quick-shadow-firmware",
+  "name": "The fast shadow",
+  "layer": "firmware",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Reads as a little one laying tiles, pleasant and clear."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The dark shadow turning into a second chip reads as copying, but it is flat and busy with pins."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The bolts and lit slots show a copy powering off to work by itself."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A sleepy chip with pins down both sides, and its flat shadow on the wall behind it. The shadow peels off, turns pale, opens two wide eyes and dashes ahead.",
+  "why": "Reading from the chip that holds the start-up software is slow. The computer often copies it into fast memory and runs the copy.",
+  "dup": "Duplicate check. Searched writing/manual, src/layers, design/naming and the earlier final.json files. No shadowing idea in firmware props. 'shadow' elsewhere is the web's shadow DOM and others.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "two computer chip creatures, a grumpy dark one and a bright one. The bright one slides out from behind the dark one, dashes to a row of three lights with a lightning bolt while the dark one sweats, then goes back behind it. (after a moment)",
+    "two computer chips with faces, one dark and one pale. A pale chip sneaks out from behind the dark one, zips over to three lights and switches them on with a lightning bolt, while the dark one sweats; then it goes back to hide. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "boot",
+  "name": "Bootstrapper",
+  "layer": "firmware",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The lift is clear from the shadow dropping away."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Clean and clear; the raised lace looks like it is pulling itself up."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The arrows repeat what the floating already shows."
+   }
+  ],
+  "owner": null,
+  "does": "A tall old work boot.",
+  "look": "An old brown boot with two eyes in its collar. Its laces work as arms: they haul, the boot hangs just off the floor, then drops.",
+  "why": "This is where the word “booting” comes from: a computer has to start itself with nothing running yet. In Firmware it would replace a drone, not add to the crowd.",
+  "dup": "Duplicate check. No boot or shoe in the game.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a walking boot with eyes and laces. The boot sits, its lace loops up and it lifts itself off the ground by its own laces, floats, then drops with a puff. (at once)",
+    "a boot with eyes on top and laces for arms. It pulls up on its own laces and lifts itself off the ground, then drops back down with dust. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "tortoise-firmware",
+  "name": "Brick tortoise",
+  "layer": "firmware",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The bar and the tuck into a brick are clear and charming. Small dashes on the ground look like litter."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Very simple and pleasant, and the bar plus tuck is enough to suggest loading then becoming a brick."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "Screen, hand, cable and arrow are far too much and the story is muddy."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The arrow and cross explain download and failure at once, though turning into smoke is abrupt."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A green tortoise with a yellow cheek patch and big sleepy eyes, the same face in every place. What changes is the body around it: borrowed bird legs, a brick shell, a vault with a folding neck, a swivelling set of flippers under two heads, or a second head for a tail.",
+  "why": "A tortoise is slow, patient and hard to move, which suits things that are stuck, stalled or hiding inside a shell. Everyone can tell what it is, so each new shell reads as a change to someone already known.",
+  "dup": "Duplicate check. No turtle or tortoise is in the game; only unused name proposals mention one. The firmware capsule prop is the update itself, not the failed one.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a brick (or server box) turtle. A download arrow appears and a progress bar on its side fills green, then turns red with a big X, the turtle pulls its head and legs in so it is just a brick, then it poofs and comes back. (after a moment)",
+    "a turtle wearing a brick or memory stick as its shell. A download arrow appears and a bar on its side fills with green, then turns red with a big X, the head and legs vanish leaving a brick, and it pops back in a puff of smoke. (at once)"
+   ]
+  },
+  "missed": "Both readers thought it recovers: the fresh tortoise at the start of the next loop looks like the same one."
+ },
+ {
+  "sketch": "coin-snail-firmware",
+  "name": "A snail with a coin-cell shell",
+  "layer": "firmware",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "Creeps on through the dark with its clock hand still ticking.",
+  "look": "A pale green snail whose shell is a silver coin cell with a clock face. The lamp goes out and it dims, but the red hand keeps going round.",
+  "why": "A small coin battery keeps a computer’s clock running while the machine is off.",
+  "dup": "Duplicate check. a8 snail: that changes houses on every floor; this one keeps time in the dark.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A snail with a clock for a shell turns around while a street lamp goes out and the scene dims."
+   },
+   {
+    "of": "v1",
+    "saw": "A snail with a clock for a shell sits by a lamp that goes out, turns round, and the light returns."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "folding-stair-firmware",
+  "name": "The leaving stair",
+  "layer": "firmware",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The delivery gives the stairs a reason, but the dark post is scenery that barely reads and the ending is just the parcel vanishing."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The stairs unfolding and the parcel tumbling down make a complete little joke with nothing around it to distract."
+   }
+  ],
+  "owner": null,
+  "does": "A walker unfolds its own stair, a little cube hops up and off the top and back round behind, and the steps clap shut.",
+  "look": "A small green staircase on two feet with a lamp on a post. It walks up to a ledge, fans out its steps and folds them away again.",
+  "why": "The software built into a computer offers help while it starts. Once the operating system has taken over, that help is put away.",
+  "dup": "Duplicate check. Searched writing/manual, src/layers, design/naming and the earlier final.json files. Nothing on ExitBootServices in firmware. Near: Scaffold prop in Runtime (other layer).",
+  "strangers": [
+   {
+    "of": "simple",
+    "saw": "A one-eyed lamp-headed creature unfolds a staircase from its back and a little parcel rides up it and hops off."
+   },
+   {
+    "of": "v1",
+    "saw": "The same kind of creature unfolds its staircase to deliver the parcel up to a ledge on a post."
+   },
+   {
+    "of": "v1",
+    "saw": "A green bot with a hat unfolds steps from its back and a small puck rides up them toward a tall post."
+   },
+   {
+    "of": "simple",
+    "saw": "A green bot with a hat unfolds steps from its back, a puck climbs them, drops off and it folds up again."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "dormouse-firmware",
+  "name": "Suspend dormouse",
+  "layer": "firmware",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Carrying its own lamp is odd in a good way, and the long stretch is fun. The lamp looks stuck on and hides its back."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Sleep, light, huge yawn, sleep: every beat reads, with a calm nest that lets the animal stand out."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The big stretch is delightful. The board, cable and chips are busy and the dark sleeping hamster sinks into them."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A plump ginger dormouse with round ears, black bead eyes and long whiskers, whose tail is a thick golden power cord ending in a big cream plug with two prongs. Each layer uses the plug and the body differently: its belly can even open as a trunk.",
+  "why": "Computers are full of things that sleep in different ways: waiting tasks, suspended and hibernating machines, parked virtual processors, and a hidden processor that never quite sleeps. One animal that everyone knows as a sleeper lets a player tell those apart by how it lies.",
+  "dup": "Duplicate check. No dormouse in the game (searched; the drivers layer has a computer mouse prop, a different thing). Nearest props: the ACPI Power Relay (a switch, not sleep), the vCPU Cartridge and the Escapement Watchdog. The sleeping theme is close to the layer sound that stands for the reader going to sleep.",
+  "strangers": [
+   {
+    "of": "v3",
+    "saw": "A hamster sleeping on a circuit board wakes when a lamp lights, stretches with both arms up, and goes back to sleep."
+   },
+   {
+    "of": "v1",
+    "saw": "An orange curled animal with a lamp on its back wakes, stretches out long and curls up again."
+   },
+   {
+    "of": "v2",
+    "saw": "A hamster asleep in a round nest wakes when a lamp lights, throws its arms up, and settles again."
+   },
+   {
+    "of": "v1",
+    "saw": "A curled red panda with a lamp on its back sleeps, wakes, stretches into a run pose and curls up again."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "barnacle-firmware",
+  "name": "Flash barnacle",
+  "layer": "firmware",
+  "off_the_page": false,
+  "rarity": "mythic",
+  "version": "v3",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The eye closing up and sprouting back is striking, but the stone ring is hard to name and the gold lumps are clutter."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The comb standing there the whole time reads as a slab of interface and takes attention from the eye."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The busy scrubber is the most alive thing here and the story is plain. The small green and blue bits on the board could go."
+   }
+  ],
+  "owner": null,
+  "does": "A robot clears the board, then attacks the chip again and again and wears out its brush; the chip, soldered through the board, does not move.",
+  "look": "A chip with thick legs soldered through a circuit board and a round window for an eye, with one pink feathery arm. A cleaning robot brushes the other growths off the board, then slams and scrubs the chip until its bristles fly out, and the chip opens its eye again and waves.",
+  "why": "Some malicious code hides in the chip that starts the computer, not on the disk. Reinstalling the system, or even replacing the disk, leaves it in place.",
+  "dup": "Duplicate check. No barnacle (grep). Write-protect and verified-boot text on firmware props covers the defence, not the implant.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "An eye in a stone socket hides while a blue toothed blade sweeps across, then peeks out and sprouts a pink frond."
+   },
+   {
+    "of": "v1",
+    "saw": "The same socket eye hides from a sweeping blue blade, then returns with a pink frond."
+   },
+   {
+    "of": "v3",
+    "saw": "A brush on a robot arm with eyes scrubs a chip with an eye in it until the brush breaks."
+   },
+   {
+    "of": "v1",
+    "saw": "A stone ring holding an eye is scraped by a passing blue comb until the eye goes and regrows with a pink frond."
+   }
+  ],
+  "missed": "Both readers thought the brush cleans off something that grows back. The chip never came off at all."
+ },
+ {
+  "sketch": "bead-roller-vmm",
+  "name": "Bead beetle",
+  "layer": "vmm",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Pleasant, but it looks like idling and the ring's movement is hard to see."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The arrow shows the ring is turning, which is otherwise easy to miss."
+   }
+  ],
+  "owner": null,
+  "does": "The beetle nudges its hoop of beads round, and an arrow sweeps the same way with every nudge.",
+  "look": "A dome-backed dark beetle wearing a loose hoop of big gold beads around its middle. The beads are bright on one side and dull on the other.",
+  "why": "The hoop is the ring of buffers that a guest fills and a virtual device hands back.",
+  "dup": "Duplicate check. Unlike the endless paper roll, this is a walker that clicks its own necklace round.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a round purple bug wearing a ring of yellow and brown beads. The bead ring turns around it, shown by a blue arrow, while it looks about and blinks. (after a moment)",
+    "a round purple bug with antennae wearing a ring of yellow and dim beads. The bug sits while the bead ring around it gets nudged round, with a blue arrow sweeping under it now and then. (had to work it out)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "glass-sponge-vmm",
+  "name": "Glass sponge",
+  "layer": "vmm",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Nice, but the straining and the reunion are subtle among the wires."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The effort drops and heart make the feelings readable without covering anything."
+   }
+  ],
+  "owner": null,
+  "does": "One shrimp gets stuck squeezing out of the glass cage, gives up, and its mate comes to comfort it.",
+  "look": "A curved, see-through cage of glass threads with a domed lid and a beard of fine roots, and two shrimp living inside. One gets its head and claws out through a gap, sticks there and wriggles, pulls back in, and the other comes down to nuzzle it.",
+  "why": "A real glass sponge builds its skeleton of silica, the stuff chips start from, and often houses a pair of shrimp that grow too big to leave.",
+  "dup": "Duplicate check. A home that cannot be left, which suits guests in a virtual machine; no other sponge or cage lives among the critters here.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a wire fish trap with two shrimps. An orange and a pink shrimp sit in the cage; the pink one squeezes halfway out, sweating, gets back in and the two share a heart. (after a moment)",
+    "two little shrimp-like creatures in a wire cage trap. The pink one pokes its head out through the bars and strains with drops, goes back in, and the two come together with a heart. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "b6-vmm-cuckoo-vmm",
+  "name": "The catch-up clock",
+  "layer": "vmm",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The second dial and blanket compete with the clock and the idea gets muddy."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Cute, but the fast-moving hands are too small to tell what woke or changed."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The two small signs make sleeping and time skipping obvious without clutter."
+   }
+  ],
+  "owner": null,
+  "does": "The cuckoo clock dozes, wakes with a start, fast-forwards its hands to catch up and cuckoos.",
+  "look": "A cuckoo clock on two little legs stands beside a clock that keeps the right time. It pulls its curtain and nods off, then wakes, stares, and cuckoos madly while its hands race to catch up.",
+  "why": "A virtual machine that was paused misses ticks of the clock. When it runs again it has to hurry to get back to the right time.",
+  "dup": "Duplicate check. Searched writing/manual, layer files and ideas/*.json for cuckoo and tick: a cuckoo appears in ideas/a3 (another creature). Watchdog Bell is a different idea (hang detection); ring-2 tick thief is time stolen, not caught up.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a cuckoo clock with a nightcap. It snoozes, wakes, its hands spin fast forward, the bird pops out, and it goes back to sleep. (at once)",
+    "A cuckoo clock wearing a nightcap, with feet. It sleeps, wakes up groggy, its clock hands whizz forward, a red bird pops out to cuckoo, then it goes back to sleep. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "b6-vmm-costume-vmm",
+  "name": "Grandpa suit",
+  "layer": "vmm",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Too small to read; the lifting up onto a robot is easy to miss."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The reveal of a robot inside is clear and fun, but the puppet with strings is an extra thing to decode."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Simple and friendly: the old board has a fan inside. The action is small."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The flash makes the powering up readable at a glance while staying a single figure."
+   }
+  ],
+  "owner": null,
+  "does": "The old network card shuffles along, then its little door opens on a fast wheel throwing sparks.",
+  "look": "A dusty cardboard front made up as a chunky old network card, with a grey moustache and round spectacles, takes a big old-fashioned plug from a puppet. Behind the front sits a sleek new little machine, pedalling hard.",
+  "why": "A virtual machine is often shown an old, well-known device, so that the system inside is likely to know how to use it already. What does the work underneath is modern.",
+  "dup": "Duplicate check. VMM Mimic and Emulated gecko say the device is imitated; this says why it is an old one. Null-Modem and Machine Emulator props are near in subject.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an old circuit board man with glasses and a white moustache, plug on a cable. It waddles about, opens a hatch in its chest to show a spinning blue fan or wheel while lightning flashes, closes it and waddles on. (after a moment)",
+    "an old circuit board man with glasses and a white moustache, with a plug tail. He waddles about, then a hatch on his belly swings open to show a spinning blue wheel, lightning flashes, and the hatch shuts again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "b6-vmm-jack-vmm",
+  "name": "The way out",
+  "layer": "vmm",
+  "off_the_page": false,
+  "rarity": "mythic",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Punching a way through a door is clear enough, if a bit small."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The surprise is fun but the figure behind raises more questions than it answers."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The punch is nice but has no target or purpose."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "One glove, one lock, understood instantly."
+   }
+  ],
+  "owner": null,
+  "does": "The floppy disk creeps up under a padlock, and a boxing glove from its own lid knocks the lock open.",
+  "look": "A fat floppy disk on four feet peeks out through its sliding shutter and tiptoes toward a painted stage flat. A boxing glove on a long spring bursts from its lid and punches a ragged hole right through it.",
+  "why": "Virtual machines are given pretend devices, and a bug in one can let a program break out into the real computer. It happened with a pretend floppy drive.",
+  "dup": "Duplicate check. Searched for VENOM, jack-in and escape: nothing in this layer; escape in ideas/a2 and a9 is other material; jack-in in a4 is another thing.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a walking floppy disk. It meets a padlock, opens its lid, and a boxing glove on a spring punches the lock open. (at once)",
+    "a floppy disk with legs. It walks up to a padlock, peeks out from behind its shutter, and punches the lock open with a boxing glove on a spring. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "hermit-guest",
+  "name": "Guest crab",
+  "layer": "vmm",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "One fright, one hide, one shy return; the green face adds company without stealing attention."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The crab diving into the case is good, but the tiny picture-in-picture is too small to read."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "There are two animals, a rock, a screen and copies of them all, so the eye has nowhere to settle."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "One pink crab whose home does half the work of its body: in one place a claw is a window's resize handle, in another its container holds a whole street, in another its back half is a monitor. When something frightens it, it goes into itself and comes out again.",
+  "why": "It answers “share critters across layers in different form” most directly. Programs really do move between machines and containers and carry on.",
+  "dup": "Duplicate check. No crab or shell animal in the game. OS userspace has a shipping container prop, which the crab’s shell copies on purpose.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A hermit crab beside an old monitor, which shows a smaller copy of the scene, gets startled and tucks into it."
+   },
+   {
+    "of": "v3",
+    "saw": "A crab and a gull play in front of a screen that shows them again, smaller, and the crab jumps inside."
+   },
+   {
+    "of": "v1",
+    "saw": "A hermit crab beside a monitor with a green face gets startled, bolts into the case and creeps back out."
+   },
+   {
+    "of": "v1",
+    "saw": "A pink crab-like creature backs into an old monitor showing a green face, leaving a claw out, then peeks out again."
+   }
+  ],
+  "missed": "Both readers saw the crab hide in a screen that shows the same scene. They missed that the screen is its own back half."
+ },
+ {
+  "sketch": "horse-vmm",
+  "name": "Stage horse",
+  "layer": "vmm",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The split is a clean, strange joke that reads at once. The little gold token is hard to identify and adds little."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Finding two performers inside is a proper surprise that rewards a second look. The parcel handover is crowded at this size."
+   }
+  ],
+  "owner": null,
+  "does": "A long cloth body on stockinged legs; the two halves pull apart, the two people inside hand a parcel across the gap, and they close up.",
+  "look": "A blue pantomime horse splits down the middle. The person in each half leans out, one hands a parcel to the other, and the horse closes up again.",
+  "why": "A virtual machine often talks to its pretend hardware through a driver cut in two, one half inside the machine and one half outside. A two-person horse is that same arrangement, readable at a glance.",
+  "dup": "Duplicate check. No horse or pantomime animal found in writing/manual, src/layers or design/naming. Same idea as vmm prop vmm-virtio (Ring Conveyor) and ring-1 prop r1-paravirt (Virtio Belt Chute).",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A blue pantomime-style donkey splits into front and back halves, a gold token pops up, and it rejoins."
+   },
+   {
+    "of": "v2",
+    "saw": "A blue costume donkey splits to reveal two people inside who pass a yellow parcel across, then closes up."
+   },
+   {
+    "of": "v1",
+    "saw": "A blue pinata donkey splits into two halves that stand apart while a small wrapped sweet pops out above, then rejoins."
+   },
+   {
+    "of": "v2",
+    "saw": "A blue donkey splits and two people in the halves lean out to pass a parcel before it closes again."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "gecko-wire",
+  "name": "Emulated gecko",
+  "layer": "vmm",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The line-art lizard is striking and the final wriggle helps, but the green alarm mark is lost among the green lines."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The yellow mark catches the moment and the bare stump makes the regrowth clear; the ledge under it is busywork."
+   }
+  ],
+  "owner": null,
+  "does": "A wire outline of a gecko: there is no real one.",
+  "look": "A cyan and magenta gecko on the wall that can swap a piece of itself while it runs. Where it is built as a part, its tail is a drive that clicks out on a latch and a fresh one slides out of its back.",
+  "why": "Hardware can be pulled out while the machine runs, and the system carries on. It brings magenta and cyan back to Drivers as a creature.",
+  "dup": "Duplicate check. No lizard in the game. Close to two props: a drive bay in Drivers and a hot-plug latch in PCI Express.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A green line-drawn lizard in a maze sheds its tail, regrows it and wriggles."
+   },
+   {
+    "of": "v2",
+    "saw": "A green line-drawn lizard drops its tail with a yellow alarm mark and slowly grows a new one."
+   },
+   {
+    "of": "v2",
+    "saw": "A green wireframe lizard on a dark screen drops its tail, which drifts off, and grows a new one."
+   },
+   {
+    "of": "v1",
+    "saw": "A green wireframe lizard drops its tail, grows a new one, then curls its legs and wriggles."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "tagged-stork-ring-1",
+  "name": "Ankle-tag stork",
+  "layer": "ring-1",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Calm, plain and well drawn. You see it check its foot but not why, so it could be a sock, a shoe or a sore toe."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The buzz lines and exclamation mark give the reason for stopping, so it reads as getting a message or alert. The gadget itself is small and hard to name."
+   }
+  ],
+  "owner": null,
+  "does": "A pink band with a little lamp is clamped round its shin. When the stork bends to look, the lamp blinks and beeps and an exclamation mark pops up.",
+  "look": "A white and ice-blue stork on long orange legs with one bright pink ring on its ankle.",
+  "why": "A guest system can find out it is virtual from a single mark that a real processor never sets.",
+  "dup": "Duplicate check. No other ringed or long-legged bird lives on this floor.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A white and blue stork with a pink gadget strapped to its ankle. The stork walks along until the gadget on its leg lights up and buzzes. It lifts the leg, looks at the gadget, puts the leg down and turns round to walk back. (at once)",
+    "A white stork with a pink ankle tag. A stork walks along, then lifts its leg and looks at the pink band on it, which lights up and buzzes. It then turns round and walks back the other way. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "b6-r1-key-ring-1",
+  "name": "The key keeper",
+  "layer": "ring-1",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Everything is tiny and stacked, so the key is hard to follow."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The clearest and calmest: one key moving along."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The spin swirls show they are tops in motion and the key hand-off is clear."
+   }
+  ],
+  "owner": null,
+  "does": "Three spinning tops drift about, and the key one of them wears as a hat hops on to the next.",
+  "look": "Four spinning tops share a turntable and one big key. A crane lifts away the top that has the key, and the others spin themselves into a steaming wobble until it comes back and passes the key on.",
+  "why": "When a hidden layer pauses a virtual processor that holds a lock, the others burn time spinning while they wait for it.",
+  "dup": "Duplicate check. Searched overcommit and key: b4 has overcommit ideas in kernel layers. vCPU Cartridge prop is the processor itself; this is the harm of parking one.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "three spinning tops with a golden key. Three tops spin and take turns wearing the key, which hops from one to the next. (at once)",
+    "three spinning tops with faces and one gold key. The key hops from one spinning top to another, taking turns. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "b6-r1-knocker-ring-1",
+  "name": "The wall knocker",
+  "layer": "ring-1",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Filling the dial with red is a good way to show waiting. But the two boxes are confusing, and the dashes and rings on them are too small to understand."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "It is very simple and clean, and the clock is pleasant to look at. With nothing to hit and nothing that follows, the punch has no purpose."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Knock, wait and answer is a full little story, and the dots and the exclamation mark tell it clearly. The eyes on the clock and in the chest make both of them likeable."
+   }
+  ],
+  "owner": null,
+  "does": "It knocks twice on a trapdoor and waits while three dots count up. At last the lid lifts, someone looks out from underneath and it jumps.",
+  "look": "A big stopwatch on two feet has a brass fist on a long spring. It knocks on two blocks of floor, and when the second answer takes far too long it leaps back as someone peeks out from underneath.",
+  "why": "A program can suspect it is inside a virtual machine when something takes suspiciously long, because a hidden layer had to step in.",
+  "dup": "Duplicate check. Searched knock: used for other things in other layers. Blue pill louse is the hider; this is the finder.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "An alarm clock with a boxing glove on a spring, beside a wooden trunk. The clock walks up to a trunk, knocks on it with its spring fist, and waits while its hand spins. The lid opens, a purple creature peeks out, and the clock jumps in surprise before the lid shuts. (after a moment)",
+    "An alarm clock with eyes and a boxing glove on a spring, beside a small brown chest. The clock walks up and knocks on the chest with its spring fist, then waits. The lid opens, a purple thing with eyes looks out, the clock is startled, and the lid closes again. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "barreleye-ring-1",
+  "name": "Barreleye",
+  "layer": "ring-1",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v1",
+  "versions": [],
+  "owner": null,
+  "does": "Watches a glowing scrap drift down, swings its eyes from up to forward as it comes round, and snaps it up.",
+  "look": "A plum-coloured deep-sea fish with a clear dome for a forehead. Inside it sit two bright green tube eyes.",
+  "why": "Ring −1 sits underneath and watches what runs above it. This fish looks up through its own head, and swings its eyes round to the front when something comes down.",
+  "dup": "Duplicate check. None in the manual, the layers or the other sketches.",
+  "strangers": [],
+  "missed": ""
+ },
+ {
+  "sketch": "b6-r1-disguise-ring-1",
+  "name": "The plain chip",
+  "layer": "ring-1",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The belt, blue post and twin box add clutter and make it unclear which box to watch."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The open-and-shut is a clear, cheerful surprise with a good squat at the end."
+   }
+  ],
+  "owner": null,
+  "does": "The chip walks about flashing, lowers a plain grey box over itself, peeps out, and then shows itself again.",
+  "look": "A chip covered in fans, lamps and gadgets admires them, sighs, and lowers a plain grey box over the lot. Then it rides along and parks beside another box that looks exactly the same.",
+  "why": "A hidden layer can hide the newest features of a processor, so that a virtual machine can move to an older computer without breaking.",
+  "dup": "Duplicate check. Live-State Transfer prop is the move itself; this is what makes it safe. No CPU masking found in this layer.",
+  "strangers": [
+   {
+    "of": "simple",
+    "saw": "A box robot lifts its own top off to show a jumble of colourful tools and eyes inside, then closes up and hunkers down."
+   },
+   {
+    "of": "v1",
+    "saw": "A box robot on a conveyor lifts its lid beside a second plain box, then shuts and sits next to it."
+   },
+   {
+    "of": "simple",
+    "saw": "A small robot full of bright knobs lifts its grey box lid on long arms, then pulls it down over itself and hides."
+   },
+   {
+    "of": "v1",
+    "saw": "The same kind of knob-filled robot hides under its lid on a conveyor next to an identical closed box."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "dormouse-ring-1",
+  "name": "Parked dormouse",
+  "layer": "ring-1",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The claw job reads cleanly, but without sleep signs the passenger is just cargo, and the green one feels like an afterthought."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The cushion and the Zs make the joke land at once: it gets moved and never wakes."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The move from tray to table is clear, but the yellow ring, shoes and dark block crowd the sleeper so its outline gets muddy."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The sleeper is big and charming, but it barely goes anywhere, so the loop has little to wait for."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A plump ginger dormouse with round ears, black bead eyes and long whiskers, whose tail is a thick golden power cord ending in a big cream plug with two prongs. Each layer uses the plug and the body differently: its belly can even open as a trunk.",
+  "why": "Computers are full of things that sleep in different ways: waiting tasks, suspended and hibernating machines, parked virtual processors, and a hidden processor that never quite sleeps. One animal that everyone knows as a sleeper lets a player tell those apart by how it lies.",
+  "dup": "Duplicate check. No dormouse in the game (searched; the drivers layer has a computer mouse prop, a different thing). Nearest props: the ACPI Power Relay (a switch, not sleep), the vCPU Cartridge and the Escapement Watchdog. The sleeping theme is close to the layer sound that stands for the reader going to sleep.",
+  "strangers": [
+   {
+    "of": "v3",
+    "saw": "A grabber claw carries a sleeping nightcapped animal on a yellow ring from a tray to a table while a green watcher looks on."
+   },
+   {
+    "of": "v1",
+    "saw": "A claw moves an awake-looking orange animal between a tray and a table while a green creature pops up now and then."
+   },
+   {
+    "of": "v2",
+    "saw": "A claw lifts a snoozing animal on its brown cushion from tray to table, still asleep, while a green watcher follows it."
+   },
+   {
+    "of": "simple",
+    "saw": "A claw dips and lifts slightly over a large sleeping animal in a nightcap."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "woodlouse-ring-1",
+  "name": "Blue pill louse",
+  "layer": "ring-1",
+  "off_the_page": false,
+  "rarity": "mythic",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Solid bug, clear pickup, and the house stays put on its back. The rear-up is a good beat."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The curl is nice, but the sudden stilt arms look like glitches."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The floor itself rising on legs is a lovely surprise."
+   }
+  ],
+  "owner": null,
+  "does": "",
+  "look": "A violet woodlouse whose back is a flat tile painted like the icy floor backs under a sleeping house without waking it. Then it stands up on long legs, walks away with house and floor on its back, brings them back and slips out.",
+  "why": "A famous experiment called Blue Pill slid a hidden layer underneath a running computer, which carried on without noticing. Real woodlice turn blue when a virus takes hold of them.",
+  "dup": "Duplicate check. No woodlouse, pill bug or Blue Pill found. Silhouette is nearer the bus-beetle than the rest of this list. Its blue has to lean violet or it vanishes into the ice-blue hall.",
+  "strangers": [
+   {
+    "of": "v3",
+    "saw": "A purple bug slides out of a patterned mat and stands up tall, lifting a sleeping house on its back."
+   },
+   {
+    "of": "v1",
+    "saw": "A purple woodlouse picks up a little sleeping house, carries it and rears up."
+   },
+   {
+    "of": "v2",
+    "saw": "A purple woodlouse hoists a sleeping house on long thin arms, carries it and curls up."
+   },
+   {
+    "of": "v1",
+    "saw": "A purple woodlouse slides under a tiny sleeping house, carries it on its back and rears up."
+   }
+  ],
+  "missed": ""
+ }
+]

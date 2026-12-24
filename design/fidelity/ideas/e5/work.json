@@ -1,0 +1,164 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "dipping-bird-userspace--rev",
+  "sketch": "dipping-bird-userspace",
+  "layer": "userspace",
+  "moved_from": "",
+  "name": "Yes bird",
+  "start_from": "v1",
+  "picture": "ideas/c2/dipping-bird-userspace.webp",
+  "code": "ideas/c2/sketches.js",
+  "older": false,
+  "means": "The yes command: a tiny program that prints \"y\" over and over until something stops it, used to answer every \"are you sure?\". The toy bird nods without end until a gust interrupts it.",
+  "does_now": "Dips and dips, is knocked upright by a gust, wobbles and starts again.",
+  "look": "A toy drinking bird with a little top hat, dipping on the kerb without end. A gust stands it upright and knocks its hat up, and then it is dipping again.",
+  "reviewer": "The desk toy is known at once, and endless nodding suits the command. Without a \"y\" anywhere, though, it is only a toy.",
+  "work": "At the bottom of every dip a small \"y\" pops out by its beak and drops away, always the same. When the gust stands the bird up, no \"y\" comes until it dips again. No ticks.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A drinking-bird toy in a top hat. It dips again and again with a green tick each time, then something snaps, bits fly off, the tick goes away, and later it starts dipping and ticking again. (after a moment)",
+    "a drinking-bird toy in a top hat. It keeps dipping with a green check each time, then something breaks or flies off, the check goes away and it just stands and barely moves before dipping again. (had to work it out)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "possum-userspace--rev",
+  "sketch": "possum-userspace",
+  "layer": "userspace",
+  "moved_from": "",
+  "name": "Zombie possum",
+  "start_from": "sign",
+  "picture": "ideas/d4/possum-userspace--sign.webp",
+  "code": "ideas/d4/sketches.js",
+  "older": false,
+  "means": "Zombie process: a finished program stays on the system's list until the one that started it collects its result. The little one lies \"dead\" with its note until its mother comes for it.",
+  "does_now": "A little one trots out from its mother and flops under a halo, holding a note. She only comes later, takes the note, and the little one is gone in a puff.",
+  "look": "A grey possum with a white face and black eye patches. On the internet she wears a purple mask and her side is a block of numbered pigeonholes where her young ride; deeper down parent and little one are inflatable with seams, wear matching numbered brass tokens, and a finished little one lies flat under its token.",
+  "reviewer": "Playing dead is what everybody knows about possums, and the note waiting to be collected is the true heart of a zombie process.",
+  "work": "Put a single large 0 on the note, the code for \"finished without errors\". Hold the wait a little longer, with the mother plainly looking the other way, so it is clear that the little one can only go once she has taken the note.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "An opossum in a red tie, with a smaller opossum playing dead. A small opossum comes out from the big one, walks ahead and drops dead with a halo and a note. The big one looks away, comes back, takes the note, and the small one vanishes in a puff. (after a moment)",
+    "An opossum standing upright in a red tie, with a smaller opossum. A small opossum walks out from behind the big one, rolls over and plays dead with a halo and a paper on it. The big one looks away, then comes and takes the paper, the small one vanishes in a puff, and the big one puts the paper away. (had to work it out)"
+   ]
+  },
+  "missed": "Both readers thought the big one takes over the dead one’s number. They missed that the body can only go once its parent has looked."
+ },
+ {
+  "kind": "redraw",
+  "draw": "core-cast-userspace--rev",
+  "sketch": "core-cast-userspace",
+  "layer": "userspace",
+  "moved_from": "",
+  "name": "Core dump mould",
+  "start_from": "v1",
+  "picture": "ideas/versions/core-cast-userspace/v1.webp",
+  "code": "ideas/b2/sketches.js",
+  "older": false,
+  "means": "Core dump: when a program crashes, the system can save a copy of its memory at that moment, so that someone can find out what went wrong. The drummer jams and is left as a white plaster figure for the lens to study.",
+  "does_now": "The drummer jams and falls, the mould shuts and opens on a white copy, and a lens looks it over.",
+  "look": "A faceless wind-up tin drummer standing between the two halves of a plaster mould. The mould waits open.",
+  "reviewer": "Frozen at the moment of the crash and then examined is a true and good picture. The two large mould halves are what makes it heavy.",
+  "work": "Take away the mould. The drummer jams mid-beat, a puff of plaster dust covers it, and it stands there all white in the same broken pose while the magnifying glass passes over it. Then the plaster cracks off and it drums again.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A wind-up toy drummer between two doors plays, gets shut inside, and comes out as a white blank copy that a magnifying glass inspects."
+   },
+   {
+    "of": "v1",
+    "saw": "A wind-up toy drummer in a box is shut inside and comes out as a white plaster copy that gets inspected."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "rabbit--rev",
+  "sketch": "rabbit",
+  "layer": "userspace",
+  "moved_from": "",
+  "name": "Fork rabbit",
+  "start_from": "v2",
+  "picture": "ideas/versions/rabbit/v2.webp",
+  "code": "ideas/a0/sketches.js",
+  "older": true,
+  "means": "Fork bomb: a program that does nothing but start copies of itself until the machine is full. Old hacker slang even calls it a \"wabbit\". One rabbit becomes two, then three.",
+  "does_now": "",
+  "look": "A rabbit cut from folded paper, with a dashed seam down its side. Copies unfold out of it as a paper chain, still holding paws, then tear free and crumple away.",
+  "reviewer": "Rabbits that multiply are the obvious picture, and the slang makes it a real find. But the odd sizes make it look like a family growing up, not copies of one program.",
+  "work": "Make every rabbit exactly the same size and pose, and double them: one, two, four, each new one hopping straight out of an old one. When there is no room left they all bump together and vanish at once, leaving one.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v3",
+    "saw": "A paper-doll rabbit unfolds copies holding hands, then one tumbles off and shrinks away."
+   },
+   {
+    "of": "v2",
+    "saw": "One rabbit becomes several that hop about, grow and shrink."
+   },
+   {
+    "of": "v1",
+    "saw": "One rabbit turns into a huddle of three, one hopping over the others."
+   },
+   {
+    "of": "v3",
+    "saw": "A paper-doll rabbit unfolds copies of itself holding hands, and one peels off and flutters away."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "userspace",
+  "name": "The grep magnet",
+  "does": "A red horseshoe magnet on two feet walks along a row of mixed blocks. Only the steel ones jump up and stick to it, and the others stay where they are. It shakes them off in a neat row.",
+  "means": "The grep command: it goes through a text line by line and prints only the lines that match what you asked for. The magnet passes over everything and picks up only one kind.",
+  "why_here": "After the pipe, grep is the tool most people meet first at a command line, and with the umbrella gone there is room for one more everyday command. It would make a good neighbour for the pipe inchworm.",
+  "simple_because": "A magnet that picks out the metal is understood by anyone, with no sign."
+ },
+ {
+  "kind": "redraw",
+  "draw": "blk-retry-kernel-block--rev",
+  "sketch": "blk-retry-kernel-block",
+  "layer": "kernel-block",
+  "moved_from": "",
+  "name": "The reel that will not wait",
+  "start_from": "sign",
+  "picture": "ideas/d6/blk-retry-kernel-block--sign.webp",
+  "code": "ideas/d6/sketches.js",
+  "older": false,
+  "means": "Request timeout and retry: a disk request that gets no answer is given up after a set time and tried again, and in the end reported as an I/O error. Each cast is a try, the dial is the time limit, and the red cross is the error.",
+  "does_now": "Each cast starts a countdown dial that fills and goes red when the time is up. After the third, it sits down under a red cross.",
+  "look": "A big fishing reel on two legs with a sand glass on its head and a long rod for an arm. It dangles a crate into a well.",
+  "reviewer": "The three tries and the giving up read at once, and it really happens here. What is missing is the disk: without one it is just somebody fishing.",
+  "work": "Let it cast at a small dozing hard drive that never stirs, and show the last cross over the drive. Keep the dial; add nothing else.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an orange wheel-bodied creature with a crane arm and hook. It casts its hook out and waits while a timer fills, pulls it back empty, tries again, and finally collapses with a cross. (at once)",
+    "an orange wheel creature with a crane arm and hook. It lowers its hook while a timer fills; three times it pulls back in when the timer is full and tries again, and after the last one it gives up and collapses with a cross. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "kernel-block",
+  "name": "The disk that says done",
+  "does": "A small hard drive on legs is handed a page, hides it behind its back and shows a green tick straight away. It glances about, then hurriedly slips the page into its slot.",
+  "means": "Write cache and flush: a disk may report “written” while the data is still in its quick memory, and only a flush makes sure it is stored. The tick comes first and the storing second.",
+  "why_here": "Replaces the early stamper, whose tick was honest. This small lie is why databases insist on a flush.",
+  "simple_because": "One character, one page, one guilty look."
+ }
+]

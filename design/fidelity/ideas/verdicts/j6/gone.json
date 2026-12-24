@@ -1,0 +1,44 @@
+[
+ {
+  "name": "Nested crab",
+  "layer": "ept",
+  "does": "Lives in a box in a box: when a gull swoops it backs into the small one, the small one slides into the big one, the door shuts and the gull pecks at it in vain.",
+  "why": "It answers “share critters across layers in different form” most directly. Programs really do move between machines and containers and carry on."
+ },
+ {
+  "name": "Fenced mole",
+  "layer": "ept",
+  "does": "Long low body with goggles; slams into a fence underground, sees stars, presses the button and walks through the gate.",
+  "why": "Libraries are put at a random address each time a program runs, so an attacker cannot know where they are. Deeper down, a fence limits which memory a device may dig into."
+ },
+ {
+  "name": "Save-state water bear",
+  "layer": "smram",
+  "does": "",
+  "why": "Real water bears can dry into a barrel and come back to life, which is what a computer does when it tucks away its work and restores it. A small, tough animal also suits a system kept deliberately small so there is little to break."
+ },
+ {
+  "name": "Latch clam",
+  "layer": "smram",
+  "does": "Gapes open, then shuts and a latch swings across by itself; a crab heaves at it and gets nowhere, and only a restart sign opens it again.",
+  "why": "The hidden memory is left open while the machine starts up, then latched shut. Only a full reset opens the latch again."
+ },
+ {
+  "name": "Second-brain octopus",
+  "layer": "ring-3",
+  "does": "Sprawled flat on the shore rocks with its eyes shut, while loose arms sort pebbles and throw switches.",
+  "why": "An animal with many arms is a natural picture of many things handled at once. The same face turns up wherever the computer is juggling."
+ },
+ {
+  "name": "One-eye dolphin",
+  "layer": "ring-3",
+  "does": "Leaps one way with the near eye shut and floating z letters, turns under water, and leaps back showing the open eye.",
+  "why": "A second small computer inside stays awake, with its own way onto the network, while yours looks switched off but is still plugged in. Dolphins sleep with half their brain in much the same way."
+ },
+ {
+  "name": "Early rooster",
+  "layer": "ring-3",
+  "does": "Two legs, sickle tail and red comb; one leg tucked while asleep, wings flap, notes rise, the computer face wakes.",
+  "why": "A small computer inside the chipset starts first, and the main processor waits until it is let go. A rooster is up before the house, and everyone else starts when he says."
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "id": "runaway-quill-mm",
+  "name": "Fenced-in quill",
+  "tagline": "This far and no further.",
+  "look": "A round blue inkpot on brass wheels, holding a white feather pen. At the end of its board stands a red and white barrier, and behind that lies a green board with somebody else's writing.",
+  "why": "The kernel can leave a forbidden page next to a piece of memory. A program that writes past the end runs into it and is stopped before it reaches anything else.",
+  "means": "A guard page: a strip of forbidden memory right after a buffer, so a write that runs past the end is stopped at once instead of spoiling what is stored beyond it.",
+  "source": "from memory: guard pages, as used after thread stacks",
+  "dup": "Cousin of the overflowing quill in Libraries: there nothing stops the line, here the barrier does.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-mm",
+    "form": "Fenced-in quill",
+    "differs": "It writes to the end of its board without looking up, bumps into the barrier and gets a red cross. The writing next door stays clean.",
+    "rarity": "uncommon",
+    "sketch": "runaway-quill-mm-kernel-mm"
+   }
+  ]
+ },
+ {
+  "id": "book-gap-mm",
+  "name": "Two-tile porter",
+  "tagline": "Room for two, but not together.",
+  "look": "A plain brass box with eyes and long arms, holding a red block two tiles wide over its head. In front of it is a row of blue tiles with two single tiles missing.",
+  "why": "The kernel hands out memory in pages, and some requests need several pages side by side. Two free pages in different places do not help.",
+  "means": "External memory fragmentation: there is enough free space in total, but it lies in pieces too small to use. Two gaps of one tile each cannot take one block of two.",
+  "source": "from memory: external fragmentation of whole pages in the kernel",
+  "dup": "Cousin of the fragmented gap in Libraries, with floor tiles for the shelf and a double block for the book. The compacting walrus shows the cure.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-mm",
+    "form": "Two-tile porter",
+    "differs": "It tries the double block on one gap and then on the other. Each time the block lies across the tiles and a red cross pops up. Then it looks from gap to gap, still holding the block.",
+    "rarity": "common",
+    "sketch": "book-gap-mm-kernel-mm"
+   }
+  ]
+ },
+ {
+  "id": "two-armed-juggler",
+  "name": "Two-armed juggler",
+  "tagline": "Always one page short.",
+  "look": "A small round bot with a coloured page in each hand. On one side is a screen that says 0%, on the other a shelf with a third page.",
+  "why": "A computer that is short of memory can spend nearly all its time swapping pages in and out. Everybody has sat in front of one.",
+  "means": "Thrashing: when programs need more memory than there is, the computer keeps moving pages to and from the disk and hardly gets any work done. The work stays at 0%.",
+  "source": "from memory: thrashing in virtual memory",
+  "dup": "The sweeper clears memory out calmly; this one shows what happens when there is simply too little.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "kernel-mm",
+    "form": "Two-armed juggler",
+    "differs": "It runs to the shelf to swap a page, runs back, finds it needs the one it just put away, and runs again. It gets redder and the screen never leaves 0%.",
+    "rarity": "uncommon",
+    "sketch": "two-armed-juggler-kernel-mm"
+   }
+  ]
+ }
+]

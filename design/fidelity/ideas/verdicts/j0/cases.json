@@ -1,0 +1,1132 @@
+[
+ {
+  "sketch": "shuffle-buntings-internet",
+  "name": "Shuffling buntings",
+  "layer": "internet",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Charming, but you have to study it to notice the order."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The arrow says they are sorting from light to dark, which is otherwise easy to miss."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "sign",
+   "note": ""
+  },
+  "does": "Once the birds are in order, an arrow running from pale to dark draws itself under them.",
+  "look": "Four tiny round snow birds, each a different blue. They land one by one in a jumble, hop past one another until they run from pale to dark, and leave one by one.",
+  "why": "Pieces of a message can arrive out of order, and are put back in order before anyone reads them.",
+  "dup": "Duplicate check. The carrier is a single white bird.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "small birds in blue shades on a ledge. Four birds land, hop around until they are ordered from white to dark blue, then fly off. (at once)",
+    "coloured birds landing on a ledge. Four birds land in mixed order, swap places until they are sorted light to dark, a gradient arrow appears, and they fly off. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "full-windsock-internet",
+  "name": "The stuffed windsock",
+  "layer": "internet",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The see-through layers make a muddle and the balls are hard to track."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "The travelling bulge is delightful and the cloud makes what goes through easy to follow."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The same nice bulge, but the thin wind lines are fiddlier to read."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "simple",
+   "note": ""
+  },
+  "does": "Gulps one gust, which slides down the sock and puffs out of the tail.",
+  "look": "A striped windsock walking on a forked pole, with cloth thin enough to see what it has swallowed. A full one drags along the snow.",
+  "why": "A box in the network that holds on to everything makes every message wait, even the small urgent one. Here the urgent one is the red ball, stuck behind all the others.",
+  "dup": "Duplicate check. Searched 'bufferbloat': no hit. Near: Hamster (cheeks) and Pack rat hoard memory; neither is about delay.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a traffic cone megaphone on legs. It walks, sucks in a gust of wind at the wide end, a bulge travels down the cone, and the wind puffs out of the narrow end. (at once)",
+    "a traffic cone lying sideways on legs, like a megaphone or horn. It sucks wind in at the wide end, a big lump travels down the cone, and it puffs wind out the narrow end. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "marmot-internet",
+  "name": "Backoff marmot",
+  "layer": "internet",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The growing row of beads shows waiting longer each time, neatly."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Readable, though the dots are small enough to be missed."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "Tiny, crowded and the hourglasses cover the animals."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The bigger hourglass says wait longer at a glance."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "sign",
+   "note": ""
+  },
+  "does": "After each head bump an hourglass runs out over the holes, bigger every time.",
+  "look": "A plump brown marmot whose neck is an egg timer, with its furry head sitting on top, and a neighbour built the same way. After each head-bump they sink into their burrows until only the timers show, and each timer is bigger than the last.",
+  "why": "When two machines talk at once on a shared line, each pauses a random while before trying again. The pause range doubles after every new clash, which soon lets one of them through.",
+  "dup": "Duplicate check. No marmot or backoff item found in the game. Not the rabbit already proposed.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "two beavers popping out of holes in a table. They pop up and butt heads with a spark, an hourglass appears and they wait, try again and clash again, and finally they take turns, one at a time. (at once)",
+    "two beavers or bears popping out of holes, like whack-a-mole. They pop up and bonk heads, an hourglass appears while they wait, then they try again, and finally one comes up alone and then the other. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "echo-hare-internet",
+  "name": "Echo hare",
+  "layer": "internet",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "Thumps, holds very still while the ring goes out and returns, pricks an ear and hops.",
+  "look": "A white snow hare with long ears tipped in blue. A ring runs out from its thump and comes back before one ear flicks up and it hops.",
+  "why": "Ping sends a small message to a far machine and times how long the echo takes to return.",
+  "dup": "Duplicate check. The marmot also waits, but in a pair about clashing.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A white rabbit with blue-tipped ears sits on snow, closes its eyes while a blue ring spreads around it, then hops."
+   },
+   {
+    "of": "v1",
+    "saw": "A white rabbit with blue-tipped ears sits, shuts its eyes as a blue ring spreads out around it, then hops."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "slime-mould-internet",
+  "name": "Slime mould",
+  "layer": "internet",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "Feels two ways at once, finds nothing on one side and an oat flake on the other, then hauls the flake in and lets it sink into its body.",
+  "look": "A soft yellow blob with two round eyes. It puts out feelers that swell at the tips.",
+  "why": "A real slime mould grows towards food, thickens the path that reaches it and lets the others fade, much as traffic settles onto good routes.",
+  "dup": "Duplicate check. None in the manual, the layers or the other sketches.",
+  "strangers": [],
+  "missed": ""
+ },
+ {
+  "sketch": "mayfly-internet",
+  "name": "Hop mayfly",
+  "layer": "internet",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The pegs and tiny falling beads are hard to read, and it just disappears at the end."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The beads are small and dull next to the hoops, and the puff is abrupt."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The lights left in the hoops show plainly what it gave away, and the grey ending has some feeling."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Big face, one change, instantly clear; the sad grey droop and the relight are lovely."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "simple",
+   "note": ""
+  },
+  "does": "Flies with three lit beads that go out one by one, then fades and a fresh one rises.",
+  "look": "A golden mayfly with tall clear wings, whose tail is a stack of three lit glass pieces. Each relay ring it flies through keeps one piece, and when the last is gone it goes grey, drops and pops, and a fresh one appears.",
+  "why": "Every piece of data crossing the internet carries a count of how many more stops it may make. Each router takes one off, so a lost packet cannot wander forever.",
+  "dup": "Duplicate check. No mayfly or hop-limit item found in the game. The bird on this layer is the pigeon-like carrier.",
+  "strangers": [
+   {
+    "of": "v3",
+    "saw": "A firefly flies through three green hoops, leaving a glowing tail segment in each until it is spent and drops."
+   },
+   {
+    "of": "simple",
+    "saw": "A large firefly hovers while its tail segments go dark one by one, it slumps grey and then lights up again."
+   },
+   {
+    "of": "v2",
+    "saw": "A bug with a beaded tail flies through hoops, dropping a bead at each and puffing into smoke at the end."
+   },
+   {
+    "of": "v1",
+    "saw": "A bug with a beaded tail hovers over small green pegs, shedding beads until it vanishes."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "possum-internet",
+  "name": "Masquerade opossum",
+  "layer": "internet",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The feathers clutter her face and the little ones blur into one bump at this size."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Cute, but the mailbox, flag and parcel make a busy errand that is hard to follow when tiny."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The numbered boxes turn the babies into a filing shelf and hide the best part of the animal."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Big, clear and warm: one baby tumbling off and coming back is all the plot it needs."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "simple",
+   "note": ""
+  },
+  "does": "Ambles with three young on her back; one slides off, scampers and climbs on again.",
+  "look": "A grey possum with a white face and black eye patches. On the internet she wears a purple mask and her side is a block of numbered pigeonholes where her young ride; deeper down parent and little one are inflatable with seams, wear matching numbered brass tokens, and a finished little one lies flat under its token.",
+  "why": "A home router shows the world a single address for every device behind it and remembers who asked for what. A finished program stays on the books, neither running nor gone, until its parent picks up the result.",
+  "dup": "Duplicate check. No possum or zombie found in the game. The Horned Daemon is a running background program, the opposite state.",
+  "strangers": [
+   {
+    "of": "v3",
+    "saw": "A mother opossum carries three young in numbered boxes and takes parcels to a mailbox."
+   },
+   {
+    "of": "simple",
+    "saw": "A masked mother opossum walks with three babies on her back, one of which falls off and climbs back."
+   },
+   {
+    "of": "v1",
+    "saw": "A masked opossum with coloured feathers carries babies that hop off and juggle parcels."
+   },
+   {
+    "of": "v2",
+    "saw": "A small opossum family shuttles a flag and parcels between their backs and a mailbox."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "squeezebox-internet",
+  "name": "Squeezebox walker",
+  "layer": "internet",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "It inchworms through the snow growing longer each step, until a button pops and it springs back to half.",
+  "look": "A red concertina that walks on its own wooden end plates, adding a fold with every step. When it gets too long a brass button flies off and it snaps back short.",
+  "why": "Sending data works like this: speed up a little at a time, and halve your speed the moment something is lost. The body's length is the speed.",
+  "dup": "Duplicate check. Searched a*/final.json, the manual and the three layer files for 'congestion': no hit. Near: the Long-haul giraffe (data in flight) and the Lattice looper (a hump that moves).",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A red concertina with gold ends stretches and squeezes itself along, and its gold knob flies off near the end."
+   },
+   {
+    "of": "v1",
+    "saw": "A concertina stretches and squeezes itself along, and a yellow button pops off."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "giraffe-internet",
+  "name": "Long-haul giraffe",
+  "layer": "internet",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v3",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "A real giraffe with one nice gag; the heart says it enjoyed that without feeling like a notification."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The swallow travelling down the neck is a great visual, but the tick badge turns it into a status message."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The bellows neck and crossed barrel make it a contraption, and the tick adds explanation on top."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "v3",
+   "note": ""
+  },
+  "does": "Reels its neck out to the tree and bites four times; each mouthful slides down the hose as a long swelling into a bulging belly, one tick comes back, and the neck winds in.",
+  "look": "An orange giraffe with brown patches whose neck is a ribbed hose wound on a reel in its shoulder. The hose unrolls all the way to a tree, each mouthful swells it on the way down to the belly, and only when all have arrived does a single tick travel back up.",
+  "why": "On a long, fast connection a lot of data is on its way before the first word comes back to say it arrived. A sender that waits for each reply before sending more would leave that long road nearly empty.",
+  "dup": "Duplicate check. No giraffe or idea about data in flight found in the game.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A giraffe strips a tree, lumps travel down its neck with a tick, and the leaves grow back."
+   },
+   {
+    "of": "v3",
+    "saw": "A giraffe with a patched barrel body stretches an accordion neck to eat leaves down a trunk."
+   },
+   {
+    "of": "v1",
+    "saw": "A giraffe nibbles a small tree, a green mouthful slides down its neck and a heart pops up."
+   },
+   {
+    "of": "v2",
+    "saw": "A giraffe strips a tree and lumps travel down its neck, each marked with a check mark."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "dark-mode-pigeon-browser",
+  "name": "Two-tone pigeon",
+  "layer": "browser",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Nice starry look, but it could be read as illness or a costume."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Day and night explain the colour change at once."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "sign",
+   "note": ""
+  },
+  "does": "The spots and spikes are gone. A sun hangs over the white pigeon and gives way to a moon as the bird turns dark, then comes back.",
+  "look": "A plump market pigeon with an orange beak. It struts and pecks, puffs up and comes out dark with pale speckles, then ruffles itself white again.",
+  "why": "Many sites and apps have a light look and a dark look that swap all at once.",
+  "dup": "Duplicate check. The sky sprites never change colour.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a white dove or duck. Under the sun it is white and pecks; under the moon it turns dark and pecks lower, then turns white again. (at once)",
+    "a white goose that turns dark. Under a sun it is white and pecks, then under a moon it turns dark and pecks down, then back to day. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "refresh-finch-browser",
+  "name": "Reload finch",
+  "layer": "browser",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The somersault is lively and the bird is large. The difference between ruffled and smooth is small, so I could miss what the flip is for."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The grey bird turning green is seen at once, and the circling arrow says refresh or restart. The arrow stays large over its head a little longer than it needs to."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "sign",
+   "note": ""
+  },
+  "does": "A dull, drooping finch loops the loop and its flight draws a big reload arrow, which then stands over it. It lands bright green.",
+  "look": "A round green finch with a curled tail feather. It perches looking rumpled, flies one tight circle and lands smooth.",
+  "why": "The reload button, a circle with an arrow, asks for the page again and draws it fresh.",
+  "dup": "Duplicate check. The hoop snake makes a circle of its body; this one flies it.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A small green bird with a curly tail, on a perch. A dull grey-green bird sits drowsily on its perch, does a somersault, and lands bright green and sparkling. Then its colour starts to fade again. (at once)",
+    "A dull grey-green bird, like a parrot with a curly tail, on a perch. It sits looking tired and grey, then does a backflip in the air and lands bright green and sparkling. After a while its colour fades again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "private-fox-browser",
+  "name": "No-trace fox",
+  "layer": "browser",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "Simple and clean, and the tail erasing its own tracks reads well."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The disguise is fun but the hat and glasses hide the face and draw attention away from the tail sweeping the tracks."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "sign",
+   "note": ""
+  },
+  "does": "The fox wears the hat and round glasses of a private window, and walks on four short, sturdy legs. It still sweeps its paw marks away.",
+  "look": "An orange fox with a dark eye mask. It stops on a pale path, looks back and brushes its paw marks out with its long tail, the oldest one first.",
+  "why": "A private window keeps no history of where you have been.",
+  "dup": "Duplicate check. The lobster also wiped marks, walking backward to undo.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a fox dressed as a detective or spy, hat and dark glasses. The fox walks on a plank leaving paw prints, then turns, sweeps its tail over them to wipe them away, and carries on. (at once)",
+    "a fox in a purple hat and round sunglasses, on a plank. It walks leaving paw prints, stops, turns to us, sweeps the prints away with its tail, then carries on. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "late-frame-browser",
+  "name": "The late picture",
+  "layer": "browser",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The choosing is clear but there is a great deal of hardware around the frame."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "Very simple but the picture just pops in with no sense of loading."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "Loading then loaded is understood at once and stays charming."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "sign",
+   "note": ""
+  },
+  "does": "A loading spinner turns inside the empty frame until the picture pops in.",
+  "look": "An empty gilt picture frame on two stubby legs that hides behind a market stall. Its picture only appears once it has barged into place.",
+  "why": "A page that loads something late can push everything else down and make you press the wrong thing. Almost everyone has been caught by it.",
+  "dup": "Duplicate check. Searched 'layout': only address randomisation and the viewport prop (what fits on screen). No idea about things jumping.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a gold picture frame on legs with a loading spinner in it. It walks with a spinner going, then the picture loads in, grows to fill the frame, and it flops down with a puff before loading again. (at once)",
+    "a gold picture frame walking on little legs with a loading spinner inside. It walks with the spinner turning, then the picture appears and it sits down in a puff of dust, then gets up and is loading again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "teapot-418-browser",
+  "name": "Error 418",
+  "layer": "browser",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "sign",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The number sign hints at an error but does not clearly say the teapot is refusing coffee."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The red cross makes the refusal of coffee readable, and then the right cup gets filled."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "sign",
+   "note": ""
+  },
+  "does": "When the teapot turns the coffee down, a red cross appears over the cup.",
+  "look": "A round blue and white china teapot with no face, on three little feet. Its spout points like a nose and its lid clacks when it objects.",
+  "why": "One of the replies a web server can give is a joke from an April Fools' day: I'm a teapot, asked here to brew coffee. It is real enough that people fought to keep it.",
+  "dup": "Duplicate check. Searched 'teapot', '418': no hit.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A blue and white teapot with feet. It is offered a coffee mug, turns away with a red cross, shows 418, then pours tea into a tea mug. (at once)",
+    "a blue and white china teapot with little feet. A coffee mug shows up and the teapot refuses with a red cross and a 418 sign, turns round, and happily pours into a tea mug instead. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "cookie-mouse-browser",
+  "name": "Cookie mouse",
+  "layer": "browser",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "Scurries in, holds its cookie up high, hops twice, nibbles and goes home.",
+  "look": "A small brown mouse hugging a round cookie with a bite out of it. It scurries in, lifts the cookie high, hops and takes another nibble.",
+  "why": "A website leaves a small note called a cookie in your browser, so that it knows you next time.",
+  "dup": "Duplicate check. The cookie already on this layer lies still; nobody carries it.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A brown mouse sits holding a big cookie, lifts it over its head, nibbles it and turns away."
+   },
+   {
+    "of": "v1",
+    "saw": "A brown mouse carries a big cookie, lifts it, nibbles it and turns around with it."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "endless-roll-browser",
+  "name": "The endless roll",
+  "layer": "browser",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v1",
+  "versions": [],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "Each time the pointer nearly reaches the flag, the roll lets down another length of pictures, until the pointer wilts and the pleased roll reels itself back up.",
+  "look": "A fat roll of printed cloth up on a wooden stand, with a flag reading END sewn to the cloth's bottom edge. However much it lets down, it stays just as fat.",
+  "why": "Some pages add more just as you reach the end, so the end never comes. The roll staying the same size is the whole trick.",
+  "dup": "Duplicate check. Searched 'infinite scroll': no hit. Near: Fetching dog (prefetch) also loads early; this one is about never ending.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A paper scroll on a wooden stand unrolls coloured entries past an END sign while a mouse pointer nudges at it."
+   },
+   {
+    "of": "v1",
+    "saw": "A paper scroll on a wooden stand unrolls coloured blocks toward an END sign while a mouse cursor pokes at it."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "fetch-dog-browser",
+  "name": "Prefetch retriever",
+  "layer": "browser",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "A happy dog doing a dog thing with real bounce; you read it instantly."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The alert mark and the flop give the dog feeling, but the numbers ask to be decoded."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "Numbers, clock, bin and door make a puzzle of it at small size."
+   },
+   {
+    "version": "v4",
+    "called": "Version 4",
+    "reviewers": "The tape-measure body, clock and pictures are three ideas stacked on one dog."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "",
+  "look": "A golden dog with floppy brown ears and a brown patch over one eye, always the same face. In the browser its middle is a tape measure; elsewhere it is a long-legged racer on a forked jetty, or a round puppy chasing its own tail.",
+  "why": "Computers like to get ahead of you: a browser loads the next page early, and a processor guesses which way a program will go. Waiting can look just as busy, as when a processor spins in a loop asking whether it may go yet.",
+  "dup": "Duplicate check. No dog creature found in the game. The guessing idea is close to the Switchman's Lever prop, and the spinning puppy shares its idea with the Busy Wheel prop.",
+  "strangers": [
+   {
+    "of": "v4",
+    "saw": "A stretchy clock-bellied dog carries pictures from a tray to a person scanning them at a desk."
+   },
+   {
+    "of": "v3",
+    "saw": "A stretching dog with a clock in its middle fetches numbered cards past a bowl to someone by a door."
+   },
+   {
+    "of": "v1",
+    "saw": "A puppy trots up to a little signpost, grabs the card off it and plays with it."
+   },
+   {
+    "of": "v2",
+    "saw": "A puppy notices a numbered card, takes it to a seated person holding another, and flops down."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "angler-browser",
+  "name": "Phishing angler",
+  "layer": "browser",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The lure and the big jaw tell it all, and the pointer escaping gives the bite an ending."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The stretching lure and long open maw make a bigger, funnier gulp."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "A box with awning and padlock reads as a shop sign with teeth, and turning edge-on makes it nearly vanish."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "v2",
+   "note": ""
+  },
+  "does": "",
+  "look": "A flat painted stall front with bright eyes, a striped awning, two toothed shutters for jaws and a padlock dangling from a pole. It eats the mouse pointer that clicks the padlock, then turns side on and is as thin as card.",
+  "why": "A fake page copies the signs you trust so that you hand over your password. A padlock alone does not tell you who is behind it.",
+  "dup": "Duplicate check. No anglerfish or phishing item found in the game.",
+  "strangers": [
+   {
+    "of": "v3",
+    "saw": "A toothy purple door-like stall dangles a padlock as bait, bites the pointer and then turns flat."
+   },
+   {
+    "of": "v1",
+    "saw": "An anglerfish with a glowing lure draws the pointer in, snaps, and the pointer drops away."
+   },
+   {
+    "of": "v2",
+    "saw": "An anglerfish lures the pointer and swallows it in a wide gulp."
+   },
+   {
+    "of": "v2",
+    "saw": "An anglerfish watches the mouse pointer approach its glowing lure, then opens its jaws and swallows it."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "hoop-snake-browser",
+  "name": "Redirect hoop snake",
+  "layer": "browser",
+  "off_the_page": false,
+  "rarity": "mythic",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The cleanest hoop and the calmest colours, but the head is a green blob that hides the bite."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The toothed jaws make the tail bite easy to see, and the flat snake at the end is a good payoff."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The arrow segments turn the body into a spiky diagram, and it stops feeling like one animal."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "v2",
+   "note": ""
+  },
+  "does": "",
+  "look": "A snake with big amber eyes. In the browser it is a chain of arrows with a socket for a mouth and a plug for a tail, rolling as a hoop; as a pair of banded snakes, each holds the other's tail and they never stop.",
+  "why": "A web page that keeps sending you back to itself goes round until the browser gives up. Two objects that point at each other can keep each other alive for a computer that only counts who is pointing.",
+  "dup": "Duplicate check. No snake found in the game. The Reference Counter and Weak Reference props cover neighbouring ideas but do not show the loop.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A striped snake rolls as a hoop biting its tail, then lets go and lies out dizzy with stars."
+   },
+   {
+    "of": "v1",
+    "saw": "A striped snake rolls as a hoop holding its tail, then flops out dizzy with stars."
+   },
+   {
+    "of": "v3",
+    "saw": "A ring of little arrows with a snake head rolls, breaks open and stretches into a chain."
+   },
+   {
+    "of": "v2",
+    "saw": "A striped snake rolls as a hoop biting its own tail, then lets go and sits up seeing stars."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "unsaved-door-application",
+  "name": "The door that will not shut",
+  "layer": "application",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The pointer says it is being clicked, but it covers the door and hides the action."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "Pointer, paw, papers and flashing light compete for attention."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "A simple, funny and clear surprise from behind the door."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The disk and tick clearly say saved before sleeping, though the disk is large and covers the frame."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "simple",
+   "note": ""
+  },
+  "does": "Swings to, sticks its big foot in the gap, has a think, then draws the foot back and shuts.",
+  "look": "A free-standing door with a lamp over its lintel for an eye, which frowns when pushed. It has a big yellow foot it can stick into its own doorway.",
+  "why": "A program asks before closing when you have work you haven't saved. The lit lamp is the unsaved mark.",
+  "dup": "Duplicate check. Searched 'unsaved': no hit. Near: the Modal Dialog and Save Icon Relic props; neither is about refusing to close.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A doorway with an orange one-eyed guard head on top, a door man. The door is ajar, a big foot jams into it, a floppy disk with a green tick appears, the foot leaves, the guard goes grey and the door shuts. (after a moment)",
+    "a doorway with a teal door and a one-eyed guard in a cap on top. A big foot gets stuck in the door to stop it closing, a floppy disk with a check appears, the guard goes grey, the foot leaves and the door shuts. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "sloth-application",
+  "name": "Debounce sloth",
+  "layer": "application",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "simple",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The late press and the button turning green are clear. The pink balls look like stray decoration, so what the sloth responds to is lost."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The click followed by a very late response is a good joke that most people will know. The pointer hides the button at the moment it matters."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "The joke of a slow answer to a quick click is there. The hourglass covers the sloth's body, and pointer, sparks, button and tick crowd the rest."
+   },
+   {
+    "version": "simple",
+    "called": "Simpler",
+    "reviewers": "A sloth and a flower: sweet, simple and instantly understood. Its slowness comes from the animal itself, so nothing has to explain it."
+   },
+   {
+    "version": "sign",
+    "called": "With a sign",
+    "reviewers": "The hourglass makes the slowness certain, and picking a flower suits a sloth. The hourglass is as big as the sloth's body and hangs over the edge of the box."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "simple",
+   "note": ""
+  },
+  "does": "Reaches slowly for a flower, starts over when the window shakes, and gets it when left alone.",
+  "look": "A sloth with a pale face and dark eye stripes, one of them with a furry hoop for a middle and a sand timer swinging inside it, the other hanging flat beneath a mill beam. One waits for the clicking to stop before pressing a button, and the other is woken, yawns and goes back to sleep.",
+  "why": "Programs often wait for a burst of events to end before acting once, which is called debouncing. Machines also have an instruction that does nothing at all, called a no-op.",
+  "dup": "Duplicate check. No sloth or debounce item found. drivers has Key Matrix and DIP Switch props; this is the waiting, not the switch. No sloth and no NOP found; other agents' microcode or security ideas may overlap on NOP.",
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A sloth hanging in a window with a flower and an hourglass. It very slowly reaches for the flower, the hourglass flips with a jolt and startles it, it tries again, finally picks the flower and then a new one sprouts. (after a moment)",
+    "a sloth hanging in a browser window with a flower and an hourglass. It very slowly reaches for the flower while the hourglass runs; twice the hourglass gets knocked and flipped, and at last it gets the flower just as the sand runs out. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "sketch": "bell-bird-application",
+  "name": "Notification bird",
+  "layer": "application",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "Flies in, hops, rings twice and flies back up.",
+  "look": "A small blue bird with a red collar and a gold bell. It flutters down, hops twice, gives its bell a shake, waits and shakes it once more.",
+  "why": "An app rings a little bell to tell you something has arrived.",
+  "dup": "Duplicate check. The sky sprites have no collar and nothing to say.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A blue bird with a bell on a red collar hops down, pecks at the bell and rings it."
+   },
+   {
+    "of": "v1",
+    "saw": "A blue bird with a red collar and gold bell hops down, rings the bell and pecks at it."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "loading-hen-application",
+  "name": "Settling hen",
+  "layer": "application",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": {
+   "pick": "change",
+   "version": "v1",
+   "note": "I do not get why the hen has spikes, revise/remove that"
+  },
+  "does": "Turns round while the light runs round its tail, then sits down with every dot lit.",
+  "look": "A fat speckled hen whose tail is a ring of dots that light one after another. It turns and turns, and when at last it sits, the whole ring shines.",
+  "why": "The little spinning circle goes round while you wait for something to be ready.",
+  "dup": "Duplicate check. The fetching dog chases its tail; this hen is only getting comfortable.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A spotted hen with a ring of lights for a tail struts, turns around, sits down and the whole ring lights up."
+   },
+   {
+    "of": "v1",
+    "saw": "A speckled hen with a ring of lamps for a tail turns about, sits, and the whole ring lights up yellow."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "bin-bot-application",
+  "name": "Bin bot",
+  "layer": "application",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "Waddles up, swallows the paper, returns it and pats it.",
+  "look": "A little round wastebasket on two orange feet with a lid and two eyes. It gulps a paper ball, thinks, burps it out whole and pats it.",
+  "why": "A deleted file waits in the bin and can still be brought back.",
+  "dup": "Duplicate check. The bin already on this layer stands still.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A walking bin eyes a paper ball, opens its lid, takes it in and then kicks it back out."
+   },
+   {
+    "of": "v1",
+    "saw": "A walking bin with an eye opens its lid at a paper ball, catches it, and then kicks it back out."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "drag-trunk-application",
+  "name": "The dragged trunk",
+  "layer": "application",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v1",
+  "versions": [],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "The pointer drags its outline across the platform while it watches, then lets go and the trunk leaps into place.",
+  "look": "An old leather luggage trunk with brass corners and a lid it peeps out from under. A dashed outline of itself can be pulled away from it.",
+  "why": "When you drag something on a screen, you move a faint copy of it, and the real thing moves only when you let go.",
+  "dup": "Duplicate check. Searched 'drag': only the pack rat and centipede dragging things. None about drag and drop.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A treasure chest hops away from a mouse cursor while leaving a dashed outline of itself behind."
+   },
+   {
+    "of": "v1",
+    "saw": "A strapped suitcase dodges a mouse pointer while a dashed outline of itself gets dragged around."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "bouncing-slab-application",
+  "name": "The corner waiter",
+  "layer": "application",
+  "off_the_page": false,
+  "rarity": "rare",
+  "version": "v1",
+  "versions": [],
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "does": "It keeps just missing the corners, then hits one dead on and the whole screen celebrates.",
+  "look": "A single thick slab of bright colour with no features at all, drifting about a dark screen. It squashes against each wall and changes colour.",
+  "why": "A screen saver keeps the picture moving while nobody is there, at first to stop old screens keeping a ghost of a still picture. Waiting for it to hit the corner is a pastime of its own.",
+  "dup": "Duplicate check. Searched 'screensaver': no hit. The shape is a well-known one on disc players: use no logo or lettering.",
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A coloured block bounces around a screen changing colour until it hits the corner and confetti bursts."
+   },
+   {
+    "of": "v1",
+    "saw": "A coloured block bounces around a screen changing colour until it hits the corner and confetti bursts."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "cat-application",
+  "name": "Responsive cat",
+  "layer": "application",
+  "off_the_page": false,
+  "rarity": "common",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The same good joke, but it snaps from long to tall with less sense of the box pushing the cat around."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The box squashing through a half-way shape gives the change some spring, and the cat loafing into it is a joy."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "v2",
+   "note": ""
+  },
+  "does": "It pours itself to fit a window: long and flat in a wide one, a tall column in a narrow one, a round loaf in a square one, like a web page that reshapes to fit the screen.",
+  "look": "A cat with bright green eyes, plum ears and a ringed tail, usually cream. The face and tail stay the same everywhere, while what the body is made of and how it holds together change with the place: hollow glass in one, two halves on a spring in another.",
+  "why": "A cat is read at a glance by anyone, and cats are famous for filling containers, walking through ink and hovering on fences. Each of those habits matches something a computer really does.",
+  "dup": "Duplicate check. No cat among the current critters or props (the Card Catalogue is a cabinet). An unbuilt \"taint indicators\" lamp panel was once suggested for the kernel.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A cat lives in a blue box that reshapes itself long, tall and square, and the cat fills each shape."
+   },
+   {
+    "of": "v1",
+    "saw": "A cat in a blue box that goes long, then tall, then square, with the cat moulding to fit."
+   },
+   {
+    "of": "v1",
+    "saw": "A cat in a blue window frame lies long, then the frame turns tall and it stretches, then it curls square."
+   },
+   {
+    "of": "v2",
+    "saw": "A cat in a resizing blue window stretches wide, tall and round to fit it."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "sketch": "hermit-window",
+  "name": "Window crab",
+  "layer": "application",
+  "off_the_page": false,
+  "rarity": "uncommon",
+  "version": "v2",
+  "versions": [
+   {
+    "version": "v1",
+    "called": "Version 1",
+    "reviewers": "The window makes a good shell and the retreat is clear. The crab's legs and claws are a tangle."
+   },
+   {
+    "version": "v2",
+    "called": "Version 2",
+    "reviewers": "The open doorway makes it plainly a home, and the peeking eyes inside are the best moment."
+   },
+   {
+    "version": "v3",
+    "called": "Version 3",
+    "reviewers": "Arrows, a red close box, cursor and resizing window are many ideas at once, and it reads as interface icons."
+   }
+  ],
+  "owner": {
+   "pick": "keep",
+   "version": "v2",
+   "note": ""
+  },
+  "does": "",
+  "look": "One pink crab whose home does half the work of its body: in one place a claw is a window's resize handle, in another its container holds a whole street, in another its back half is a monitor. When something frightens it, it goes into itself and comes out again.",
+  "why": "It answers “share critters across layers in different form” most directly. Programs really do move between machines and containers and carry on.",
+  "dup": "Duplicate check. No crab or shell animal in the game. OS userspace has a shipping container prop, which the crab’s shell copies on purpose.",
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A pink crab living in a blue app window startles and ducks into the doorway."
+   },
+   {
+    "of": "v3",
+    "saw": "A pink crab drags a window bigger with arrow claws until a cursor arrives, then hides behind it with a close button on its back."
+   },
+   {
+    "of": "v1",
+    "saw": "A pink crab wearing a blue window startles, pulls fully inside and creeps back out."
+   },
+   {
+    "of": "v1",
+    "saw": "A pink hermit crab with a browser window for a shell is startled, ducks inside and peeks out."
+   }
+  ],
+  "missed": ""
+ }
+]

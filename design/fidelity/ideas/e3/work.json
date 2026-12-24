@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "moss-back-runtime--rev",
+  "sketch": "moss-back-runtime",
+  "layer": "runtime",
+  "moved_from": "",
+  "name": "Moss back",
+  "start_from": "sign",
+  "picture": "ideas/d2/moss-back-runtime--sign.webp",
+  "code": "ideas/d2/sketches.js",
+  "older": false,
+  "means": "Generational garbage collection: most objects are thrown away young, so the collector sweeps the new ones often and leaves the old survivors mostly alone. The broom takes the fresh litter while the mossy one sleeps on and grows another sprig.",
+  "does_now": "While it naps, a broom sweeps the litter away from beside it. It stays put and wakes with a new sprig.",
+  "look": "A low round creature with tufts of moss on its back. A gust sweeps past while it naps, and it wakes with one more sprig.",
+  "reviewer": "Moss for age is lovely and the broom does its part. But the broom sweeps beside the creature and never decides to spare it, so being left alone looks like luck.",
+  "work": "Let the broom come right up to the sleeper, touch the moss, stop, and go round it to the litter on the other side.",
+  "owner": {
+   "pick": "keep",
+   "version": "sign",
+   "note": ""
+  },
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A round blue-grey tortoise or mole with a little bush garden on its back. It dozes off while a broom sweeps up the litter beside it, then it wakes with a flower sprouting on its back, turns around and the litter is back. (after a moment)",
+    "a round blue mole or turtle with bushes on its back. It dozes while a broom sweeps away the bits of litter around it, then wakes with a new flower growing on its back, turns around, and litter turns up again. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "blobfish-runtime--rev",
+  "sketch": "blobfish-runtime",
+  "layer": "runtime",
+  "moved_from": "",
+  "name": "Shapeless",
+  "start_from": "v2",
+  "picture": "ideas/versions/blobfish-runtime/v2.webp",
+  "code": "ideas/c10/sketches.js",
+  "older": false,
+  "means": "Dynamic typing: in languages like Python and JavaScript the same variable can hold one kind of thing now and another a moment later, and the kind is only known while the program runs. The blobfish has no fixed shape and becomes a cat, a mushroom, a teapot.",
+  "does_now": "Wobbles on the floor, keeps half turning into a cat, a mushroom and a teapot, then slumps back, while the words class, new and if rise off it.",
+  "look": "A soft fellow with small dark eyes, a big droopy nose and a downturned mouth. High up it is a pink wobbling lump, lower down it has set halfway and faded to a dusty pink, and at the bottom it is a firm little silver-grey fish.",
+  "reviewer": "It is funny before you know what it means and right once you do. The words drift about without seeming to cause anything, which is the one thing to tidy.",
+  "work": "Show one word at a time and tie it to the change: the word new pops up, and the next shape follows. Leave out the word if.",
+  "owner": {
+   "pick": "keep",
+   "version": "v2",
+   "note": ""
+  },
+  "strangers": [],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "pack-rat-runtime--rev",
+  "sketch": "pack-rat-runtime",
+  "layer": "runtime",
+  "moved_from": "",
+  "name": "Pack rat",
+  "start_from": "v1",
+  "picture": "ideas/versions/pack-rat-runtime/v1.webp",
+  "code": "ideas/a2/sketches.js",
+  "older": true,
+  "means": "Memory leak: a program holds on to things it will never use again, so the garbage collector may not clear them and memory keeps filling up. The rat drags along a sack that only grows.",
+  "does_now": "",
+  "look": "A grey rat whose whole back half is an open string net, with its tail as the drawstring. Every box it swallows shows through the mesh, and the net swells until its feet leave the floor.",
+  "reviewer": "The huge sack behind the small rat is clear at once. Only the ending is wrong: it tosses everything back out, and giving things back is just what a leak does not do.",
+  "work": "Change the ending: the sack swells until the rat cannot move, then bursts in a puff and is gone, and the rat starts again with an empty one. That is the crash and the restart.",
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A mouse in a wire ball fills it with coloured blocks until it swells and bursts them out."
+   },
+   {
+    "of": "v1",
+    "saw": "A mouse drags a sack that swells as blocks go in, until it spits them out again."
+   },
+   {
+    "of": "v1",
+    "saw": "A mouse picks up blocks and the sack on its back swells until a little stack pops out of the top."
+   },
+   {
+    "of": "v2",
+    "saw": "A mouse with a wire cage on its back collects coloured blocks until the cage grows and bursts them out."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "hoop-snake-runtime--rev",
+  "sketch": "hoop-snake-runtime",
+  "layer": "runtime",
+  "moved_from": "",
+  "name": "Hoop snakes",
+  "start_from": "v1",
+  "picture": "ideas/versions/hoop-snake-runtime/v1.webp",
+  "code": "ideas/a1/sketches.js",
+  "older": true,
+  "means": "Reference cycle: two objects that point at each other keep each other alive, because a runtime that only counts who is pointing never gets down to zero. Each snake holds the other's tail, so neither is ever let go.",
+  "does_now": "",
+  "look": "A snake with big amber eyes. In the browser it is a chain of arrows with a socket for a mouth and a plug for a tail, rolling as a hoop; as a pair of banded snakes, each holds the other's tail and they never stop.",
+  "reviewer": "Your reading, cyclic dependency, is the same shape: A needs B and B needs A. At the moment the two snakes look like one ring, so the 'each other' gets lost. A copy also suits Libraries, where packages that need each other are an everyday trouble.",
+  "work": "Pull the snakes apart into two thick curved arrows, one marked A and one marked B, each biting the other's tail. One lets go and tries to leave; the other still holds on and tugs it back into the ring. In Libraries, the same pair with a small book on each back, for two packages that need each other.",
+  "owner": {
+   "pick": "change",
+   "version": "v1",
+   "note": "It reads to me as \"cyclic dependency\" but maybe you can play into that more"
+  },
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A two-headed striped worm curled into a ring on a walkway rolls and sways, its two faces peering at each other."
+   },
+   {
+    "of": "v2",
+    "saw": "A two-headed striped ring creature with yellow frills and a shadow rocks on a walkway."
+   },
+   {
+    "of": "v1",
+    "saw": "A two-headed striped snake forms a ring on a walkway and rolls so the heads trade places."
+   },
+   {
+    "of": "v2",
+    "saw": "A two-headed striped snake with yellow frills forms a ring and rolls on a walkway."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "fern-runtime--rev",
+  "sketch": "fern-runtime",
+  "layer": "runtime",
+  "moved_from": "",
+  "name": "Lazarus fern",
+  "start_from": "v1",
+  "picture": "ideas/versions/fern-runtime/v1.webp",
+  "code": "ideas/a2/sketches.js",
+  "older": true,
+  "means": "Object resurrection: in some languages an object about to be cleared away gets one last call, and in it can make the program hold on to it again, so it survives. The dead fern rides towards the furnace and comes back to life just before it.",
+  "does_now": "",
+  "look": "A potted fern with coiled cords for fronds, each ending in a hook, rides the belt towards the furnace brown and limp. Just short of the fire one cord shoots out, hooks a ring, turns green and reels the pot back.",
+  "reviewer": "Rubbish on its way to the fire that gets up and walks off is a fair picture of a strange, true thing, and that suits a mythic. But it seems to wake by itself, or from the warmth. The real object is saved only because something takes hold of it again.",
+  "work": "Just before the fire one frond shoots out and hooks the rail beside the belt. Only then does the green spread, from that frond to the rest, and it pulls itself off the belt. Keep the face and legs of this version.",
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A dry brown potted plant by a fire sprouts green fronds and legs."
+   },
+   {
+    "of": "v2",
+    "saw": "A potted plant by a fire stretches a tendril to a yellow ring and turns green."
+   },
+   {
+    "of": "v1",
+    "saw": "A dry brown bush in a pot by a fire sprouts green fronds and stands up on root legs with eyes."
+   },
+   {
+    "of": "v2",
+    "saw": "A wilted pot plant by a fire stretches a long tendril to a yellow ring lamp and turns green."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "runtime",
+  "name": "The hot potato",
+  "does": "A glowing potato on two legs tumbles down three steps. A sleeper on the first ducks, one on the second ducks, and one on the bottom step holds up a pan and catches it.",
+  "means": "Exception handling: when something goes wrong, the error is thrown and passes down through each waiting function until one is ready to catch it. The steps are the functions, and the pan is the catch.",
+  "why_here": "Throw and catch are words every programmer uses, the runtime does the work, and nothing in this layer shows it.",
+  "simple_because": "One thing falls, two let it pass, one catches it. The picture uses the same two words as the code."
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "name": "Gate hound",
+  "layer": "kernel-entry",
+  "does": "Tall on long legs with pricked ears, a studded red collar and a chain, guarding a shut door: a green bug creeps out from behind a rock, he sniffs it, rears up, stamps it flat at the end of his chain and flicks it away.",
+  "why": "Before code is allowed to run, something checks that it is safe, and the deeper the place the more that check matters. The guard at the bottom remembers a real flaw where an empty password was accepted."
+ },
+ {
+  "name": "Two-pocket mudskipper",
+  "layer": "kernel-entry",
+  "does": "It leaps out of the water onto the mud, sets its blue plates down at the edge and loads orange ones ashore, then puts those back, takes the blue ones and hops home.",
+  "why": "A running program keeps one stack of notes for its own work and a separate one for when the kernel is working on its behalf. A fish that lives in two worlds is the natural crosser of that line."
+ },
+ {
+  "name": "Journal beaver",
+  "layer": "kernel-vfs",
+  "does": "",
+  "why": "Many file systems write down what they are about to change before changing it, so that after a crash they can replay the note instead of guessing. A beaver with a plan of its log pile is a keeper of logs, which is what that note is called."
+ },
+ {
+  "name": "Path moulter",
+  "layer": "kernel-vfs",
+  "does": "",
+  "why": "The kernel can put a new version of some data in place at once, while programs that are still reading the old one carry on undisturbed. The old version is thrown away only after the last of them has finished."
+ },
+ {
+  "name": "Page crab",
+  "layer": "kernel-mm",
+  "does": "",
+  "why": "It answers “share critters across layers in different form” most directly. Programs really do move between machines and containers and carry on."
+ },
+ {
+  "name": "Readahead hamster",
+  "layer": "kernel-mm",
+  "does": "",
+  "why": "Each home shows a different way a computer works ahead or holds on: speeding up code that runs often, reading pages before they are asked for, and keeping data with the power off. A hamster’s habit of running and hoarding covers all three."
+ }
+]

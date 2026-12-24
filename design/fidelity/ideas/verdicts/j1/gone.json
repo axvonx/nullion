@@ -1,0 +1,14 @@
+[
+ {
+  "name": "No-op sloth",
+  "layer": "bytecode",
+  "does": "Hangs flat beneath a beam; a bell wakes it, it gives a huge yawn and one stretch, and goes back to sleep.",
+  "why": "Programs often wait for a burst of events to end before acting once, which is called debouncing. Machines also have an instruction that does nothing at all, called a no-op."
+ },
+ {
+  "name": "Hot-loop hamster",
+  "layer": "jit",
+  "does": "",
+  "why": "Each home shows a different way a computer works ahead or holds on: speeding up code that runs often, reading pages before they are asked for, and keeping data with the power off. A hamster’s habit of running and hoarding covers all three."
+ }
+]

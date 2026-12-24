@@ -1,0 +1,198 @@
+[
+ {
+  "kind": "copy",
+  "draw": "hoop-snake-libs-libraries",
+  "creature": "hoop-snake-libs",
+  "layer": "libraries",
+  "cousin_of": "hoop-snake-runtime",
+  "name": "Hoop snakes",
+  "start_from": "v1",
+  "picture": "ideas/versions/hoop-snake-runtime/v1.webp",
+  "code": "ideas/a1/sketches.js",
+  "older": true,
+  "means": "Reference cycle: two objects that point at each other keep each other alive, because a runtime that only counts who is pointing never gets down to zero. Each snake holds the other's tail, so neither is ever let go.",
+  "does_now": "",
+  "look": "A snake with big amber eyes. In the browser it is a chain of arrows with a socket for a mouth and a plug for a tail, rolling as a hoop; as a pair of banded snakes, each holds the other's tail and they never stop.",
+  "reviewer": "Your reading, cyclic dependency, is the same shape: A needs B and B needs A. At the moment the two snakes look like one ring, so the 'each other' gets lost. A copy also suits Libraries, where packages that need each other are an everyday trouble.",
+  "work": "Pull the snakes apart into two thick curved arrows, one marked A and one marked B, each biting the other's tail. One lets go and tries to leave; the other still holds on and tugs it back into the ring. In Libraries, the same pair with a small book on each back, for two packages that need each other.",
+  "owner": {
+   "pick": "change",
+   "version": "v1",
+   "note": "It reads to me as \"cyclic dependency\" but maybe you can play into that more"
+  },
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A two-headed striped worm curled into a ring on a walkway rolls and sways, its two faces peering at each other."
+   },
+   {
+    "of": "v2",
+    "saw": "A two-headed striped ring creature with yellow frills and a shadow rocks on a walkway."
+   },
+   {
+    "of": "v1",
+    "saw": "A two-headed striped snake forms a ring on a walkway and rolls so the heads trade places."
+   },
+   {
+    "of": "v2",
+    "saw": "A two-headed striped snake with yellow frills forms a ring and rolls on a walkway."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "new idea",
+  "draw": "dust-sleeper-libraries--rev",
+  "sketch": "dust-sleeper-libraries",
+  "layer": "libraries",
+  "moved_from": "",
+  "name": "Old dust sleeper",
+  "start_from": "sign",
+  "picture": "ideas/d3/dust-sleeper-libraries--sign.webp",
+  "code": "ideas/d3/sketches.js",
+  "older": false,
+  "means": "Deprecated code: old functions marked as out of date but left in place because some program still calls them. The sleeper gathers dust until a call comes, does its job, and goes back to sleep.",
+  "does_now": "It sleeps with Zs floating up, rolls over, wakes, sneezes dust out to both sides and dozes off in the same spot.",
+  "look": "A round grey ball of dust with a faded ribbon, fast asleep. It rolls over, sneezes off a cloud and settles in exactly the same spot.",
+  "reviewer": "Your point is right: old code never starts by itself. The sleepy dust ball is lovely and only needs something to call it.",
+  "work": "Put a small desk bell next to it. The bell rings, and only then does it wake, sneeze off its dust and hold up one little block with a green tick. The bell goes quiet and it dozes off in the same spot. It should never stir before the bell.",
+  "owner": {
+   "pick": "change",
+   "version": "sign",
+   "note": "It seems to just \"wake up\" on its own, not by an alarm or something. Old code doesn't just magically \"start\", something has to call it"
+  },
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a sleepy ball of dust or grey cloud with a pink bow. It sleeps, rolls over a bit, wakes and peers around, sneezes or poofs out some crumbs, then dozes off again. (at once)",
+    "a sleeping dust bunny (grey fluffy ball) with a pink bow. It dozes, tumbles round, wakes and squints, sneezes or skids out a puff of crumbs, and goes back to sleep. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "runaway-quill-libraries--rev",
+  "sketch": "runaway-quill-libraries",
+  "layer": "libraries",
+  "moved_from": "",
+  "name": "Overflowing quill",
+  "start_from": "simple",
+  "picture": "ideas/c1/runaway-quill-libraries--simple.webp",
+  "code": "ideas/c1/sketches.js",
+  "older": false,
+  "means": "Buffer overflow: code writes more than the space set aside for it, and the extra lands on whatever is stored next door. The quill keeps writing past the end of its board.",
+  "does_now": "The inkpot writes one line right off the end of the board, then looks back at it.",
+  "look": "A tall white feather worked by a brass arm from an inkpot on wheels. It writes along a row of little cards and never looks up.",
+  "reviewer": "Its home is here, because old C library functions such as strcpy and gets are the classic cause. It also earns a place in Memory management, but with a different ending: there, a write that runs into forbidden memory gets stopped.",
+  "work": "Here: put a second small board, in another colour and with its own neat mark, right after the first, so the line runs on and scribbles over it. That damage is missing now. In Memory management: the same quill runs into a low red fence at the end of its board, bumps to a halt and a red cross pops up (a guard page).",
+  "owner": {
+   "pick": "change",
+   "version": "simple",
+   "note": "maybe have it show up at MM too"
+  },
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an ink bottle on wheels holding a quill, writing on a plank. It writes a blue line, crosses a red line, the ink starts bleeding red and dripping off the edge while it looks alarmed, then everything is wiped back to the start. (at once)",
+    "a blue ink bottle with a quill, on wheels, writing on a wooden plank. It writes a blue line until it crosses a red mark, then red ink spills and drips off the edge with an exclamation, and then it all clears and it rolls back. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "book-gap-libraries--rev",
+  "sketch": "book-gap-libraries",
+  "layer": "libraries",
+  "moved_from": "",
+  "name": "Fragmented gap",
+  "start_from": "sign",
+  "picture": "ideas/d3/book-gap-libraries--sign.webp",
+  "code": "ideas/d3/sketches.js",
+  "older": false,
+  "means": "Memory fragmentation: there is enough free space in total, but it is split into pieces too small to use. The book is refused by every narrow gap on the shelf, though the gaps together would hold it.",
+  "does_now": "It tries its book at one space after another, a red cross popping up each time, then sits down still holding it.",
+  "look": "A book-shaped hole in a brass frame, walking on two little feet with a fat red book in its arms. It lives beside a shelf whose free spaces are all narrow dark slots.",
+  "reviewer": "It belongs in both places: the C library hands out memory from its own heap, and the kernel has the same trouble with whole pages. One correction: this is external fragmentation (the free space is in pieces); internal means space wasted inside a block already given out.",
+  "work": "Make the free gaps wider and lighter so they are seen as empty space, not as black books. Give the walker a plain body, because the hollow frame looks like a phone. For Memory management, swap the shelf for a row of floor tiles with single tiles missing, and the book for a block two tiles wide.",
+  "owner": {
+   "pick": "change",
+   "version": "sign",
+   "note": "more internal fragmentation analogies above MM? probably move it, though this analogy works in libraries so keep it here, same as the quill guy"
+  },
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a walking picture frame or phone carrying a red book. It tries the red book in three spots on the shelf, gets a red X each time, sits down tired, then goes back to start. (at once)",
+    "a walking empty picture frame or phone holding a red book in front of a bookshelf. It tries to put the book into several spots on the shelf, gets a red X each time, sits down tired, then starts over. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "new idea",
+  "draw": "silverfish-libraries--rev",
+  "sketch": "silverfish-libraries",
+  "layer": "libraries",
+  "moved_from": "",
+  "name": "Page silverfish",
+  "start_from": "sign",
+  "picture": "ideas/d3/silverfish-libraries--sign.webp",
+  "code": "ideas/d3/sketches.js",
+  "older": false,
+  "means": "Technical debt: taking a quick fix now and leaving the proper repair for later, until the quick fixes pile up. In the new version the silverfish bites a hole in a book and just sticks a plaster over it.",
+  "does_now": "The silverfish takes a big bite out of the edge of the red book, with paper crumbs flying, and strolls off.",
+  "look": "A long silver-blue silverfish with three blocks of metal type riding on its back walks along a row of books. Its letter A rolls over, and the A on the spine behind it turns upside down.",
+  "reviewer": "Agreed that data going bad by itself belongs deeper, with the disks. The insect and its bite read at once, so keep both and change what happens after the bite.",
+  "work": "The red book already wears three or four plasters. The silverfish takes its bite, looks at the hole, slaps one more plaster over it and strolls off, while an older plaster peels loose behind it. No letters and no signs.",
+  "owner": {
+   "pick": "change",
+   "version": "sign",
+   "note": "again, bit rot seems to be a deeper layer thing to me. this could work but with a different analogy of tech debt"
+  },
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a silverfish bug by a shelf of books. It creeps up to the last red book, chews a bite out of it, turns round and scurries back. (at once)",
+    "a silverfish bug in front of a row of books. It creeps to the red book, chews a bite out of it, then turns and crawls back. (at once)"
+   ]
+  },
+  "missed": "Both readers had to work out that the letter on its back and the one on the book are linked."
+ },
+ {
+  "kind": "redraw",
+  "draw": "stand-in-linker--rev",
+  "sketch": "stand-in-linker",
+  "layer": "libraries",
+  "moved_from": "linker",
+  "name": "Weak stand-in",
+  "start_from": "sign",
+  "picture": "ideas/d3/stand-in-linker--sign.webp",
+  "code": "ideas/d3/sketches.js",
+  "older": false,
+  "means": "Polyfill: a library that fills in for a feature the system lacks and steps aside when the real one is there. The cardboard lever holds the place, and hops off when the real lever rolls up.",
+  "does_now": "A flat cardboard copy of a red lever holds a marked spot. When the real one rolls up, the copy hops off and the real one takes the spot with a sparkle; when it leaves, the copy hops back.",
+  "look": "A flat cardboard copy of a lever, with a folding leg behind it, holding the lever's place. The real one is brass, red-knobbed and on wheels.",
+  "reviewer": "The cardboard copy is clear and charming, but the old explanation (weak symbols) is mostly wrong here: Linux's dynamic linker normally takes the first match, weak or not. That preference belongs to the build step. As a polyfill, the same action is true and far better known.",
+  "work": "Move it to the Libraries with the action unchanged. Repaint the green ring and the cart in the reading room's wood and brass. Make the copy more clearly flat by letting it turn edge-on as it hops aside.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A red ball-headed lever on a yellow cart, and a flat cardboard cutout of it. The cardboard cutout stands on a green-rimmed spot until the real one rolls up. The cutout hops aside, the real one takes the spot and sparkles, then it rolls away and the cutout hops back. (after a moment)",
+    "A red ball-headed joystick on a yellow cart, and a flat cardboard copy of it on a stand. The cardboard cut-out is standing on a green-ringed spot. The real one rolls up, the cut-out hops aside, the real one takes the spot and sparkles, then it rolls off and the cut-out hops back. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "libraries",
+  "name": "The tag-along books",
+  "does": "One tiny book trots in on two feet with a string tied to its back. The string pulls in a bigger book, then a bigger one, then a whole toppling cartload. The tiny one looks round, surprised.",
+  "means": "Transitive dependencies: you add one small library, and it brings along every library it needs, and all the ones those need. The tiny book comes in with a whole train behind it.",
+  "why_here": "Everyone who has installed a package has watched this happen, and nothing in the Libraries shows it. The ant shows how much can rest on one small thing; this is the other half, how much one small thing drags in.",
+  "simple_because": "One little walker, one string, one surprise. No signs needed."
+ }
+]

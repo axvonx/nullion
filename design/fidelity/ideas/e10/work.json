@@ -1,0 +1,176 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "shim-bot-drivers--rev",
+  "sketch": "shim-bot-drivers",
+  "layer": "drivers",
+  "moved_from": "",
+  "name": "The wedger",
+  "start_from": "sign",
+  "picture": "ideas/d8/shim-bot-drivers--sign.webp",
+  "code": "ideas/d8/sketches.js",
+  "older": false,
+  "means": "Hardware quirks: some devices are made slightly wrong and cannot be changed, so the driver carries a small workaround for each. The wobbly box is the faulty device and the wedge is the workaround.",
+  "does_now": "A wobbly box wedges a block of wood under its short leg and now stands straight, job done.",
+  "look": "A small cart with a fan of wedges on its back and a lamp that peers at things. It flicks one wedge out and slides it under whatever wobbles.",
+  "reviewer": "A wedge under a wobbly leg is a workaround everybody has used, and drivers are full of them. Strangers saw a box climbing a step, because its short leg does not look short.",
+  "work": "Give the box one plainly shorter leg, so it rocks on the spot. Slide the wedge under that leg, and let the rocking stop dead before the tick. It should not walk or stretch.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a one-eyed box on two legs, facing a step. It wobbles along, stretches a leg onto the step, a green tick appears, and it goes back to wobbling. (at once)",
+    "a one-eyed box with pink legs and a brown wedge-shaped step. It wobbles, stretches one leg out to rest on the wedge, gets a green check, then goes back. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "gecko--rev",
+  "sketch": "gecko",
+  "layer": "drivers",
+  "moved_from": "",
+  "name": "Hot-plug gecko",
+  "start_from": "sign",
+  "picture": "ideas/d8/gecko--sign.webp",
+  "code": "ideas/d8/sketches.js",
+  "older": false,
+  "means": "Hot-plugging: a device can be pulled out and plugged back in while the machine keeps running. The gecko loses its tail, carries on, and clicks it back in.",
+  "does_now": "",
+  "look": "A cyan and magenta gecko on the wall that can swap a piece of itself while it runs. Where it is built as a part, its tail is a drive that clicks out on a latch and a fresh one slides out of its back.",
+  "reviewer": "A tail that comes off without harm is a natural fit. I would show the version with the plug: in the plain one it is only a lizard losing its tail, and in this one a stranger saw it unplug and plug in again.",
+  "work": "Make the plug and its socket about twice as large, so the connector shows in the very first moment the tail comes off.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a gecko with a striped tail, seen from above. Its tail pops off and drifts away, then comes back and clicks on again. (at once)",
+    "A teal gecko with a striped tail on a board. Its tail snaps off as a plug, it waits, then the tail comes back and plugs in again with a green flash. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "drivers",
+  "name": "The unknown device",
+  "does": "A little gadget sits slumped and dark with a yellow warning sign over its head. A disc drops into its slot, the sign pops, its lights come on and it hops about.",
+  "means": "A missing driver: the system can see that a device is there but cannot use it until the right driver is loaded. The yellow sign is the “Unknown device” mark from Windows; the disc is the driver.",
+  "why_here": "It is the one thing about drivers that everybody has lived through, and nothing in the layer shows what a driver is for.",
+  "simple_because": "One body, one sign, one change from dead to alive."
+ },
+ {
+  "kind": "redraw",
+  "draw": "replay-reel-bus-fabric--rev",
+  "sketch": "replay-reel-bus-fabric",
+  "layer": "bus-fabric",
+  "moved_from": "",
+  "name": "The keep-a-copy reel",
+  "start_from": "sign",
+  "picture": "ideas/d8/replay-reel-bus-fabric--sign.webp",
+  "code": "ideas/d8/sketches.js",
+  "older": false,
+  "means": "Link-level retry (the replay buffer): each end of a PCI Express link keeps a copy of every packet until the other end confirms it arrived intact. The reel's first parcel comes back broken, so it sends the spare from its head.",
+  "does_now": "It sends a parcel, which comes back broken, so it sends the spare, and that one gets through.",
+  "look": "A cable reel on two legs with a crank arm that it points where it is looking. A pale spare parcel sits clipped on its head.",
+  "reviewer": "Send, broken, send the copy, done: a true story told with one character and one parcel. One viewer had to work out where the second parcel came from.",
+  "work": "Show the spare being lifted off its head and into its hand before the second throw, so the copy is clearly the thing that gets sent.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a white round safe or cheese-wheel robot with pink legs and a parcel on its head. It throws a pink present out on a line, the first one comes back broken with a cross, so it sends a new copy and that one arrives with a tick. (after a moment)",
+    "a round white clock or dial on pink legs with a box on its head. It casts out a parcel on a line, the parcel turns dark and cracked with a cross, it throws the spare from its head, and that one succeeds with a tick before a new spare appears. (had to work it out)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "all-ones-bus-fabric--rev",
+  "sketch": "all-ones-bus-fabric",
+  "layer": "bus-fabric",
+  "moved_from": "",
+  "name": "The empty answer",
+  "start_from": "sign",
+  "picture": "ideas/d8/all-ones-bus-fabric--sign.webp",
+  "code": "ideas/d8/sketches.js",
+  "older": false,
+  "means": "Reading from a missing device: when a PCI Express card is gone, reads from it come back with every bit set to one (0xFFFFFFFF). The empty card frame is asked something and fills up with ones.",
+  "does_now": "Someone asks the empty frame a question and its hollow middle fills with ones.",
+  "look": "The empty outline of a plug-in card, walking on two legs, with a row of small lamps along the bottom. It stands exactly where a card used to be.",
+  "reviewer": "Driver writers know this value by heart, and an empty slot that answers is a good joke. Three ones look like the number 111, though, so the point is lost on the very people who would enjoy it.",
+  "work": "Fill the frame from edge to edge with FF FF instead of 111, all lamps lit, and give the frame a card's metal bracket and gold contacts so it reads as a card that is not there.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a pink empty picture frame on legs with one eye. It walks, gets a question mark, then three yellow 1s fill the frame and the dots light up, then it goes back to empty. (after a moment)",
+    "a pink empty picture frame with an eye and legs. It walks, gets confused with a question mark, then yellow 1s appear inside it, then it is empty again. (had to work it out)"
+   ]
+  },
+  "missed": "Both readers saw a stand-in fail a test. They missed that every lamp lighting is how an empty slot answers."
+ },
+ {
+  "kind": "redraw",
+  "draw": "eels-bus-fabric--rev",
+  "sketch": "eels-bus-fabric",
+  "layer": "bus-fabric",
+  "moved_from": "",
+  "name": "Lane eels",
+  "start_from": "v2",
+  "picture": "ideas/versions/eels-bus-fabric/v2.webp",
+  "code": "ideas/a6/sketches.js",
+  "older": true,
+  "means": "Differential signalling: each PCI Express lane sends its signal on two wires, one the mirror image of the other, and the receiver reads only the difference. Lightning knocks both eels the same way, so the gap between them does not change.",
+  "does_now": "Lightning knocks both eels down, but the gap between them measures the same all the way through.",
+  "look": "In one place, a dark cord and a pale cord twisted together end in two plug heads that mirror each other, with a ruled green band grown between their necks; lightning bends both and the band stays the same length. In the other, a dark eel and a pale eel turn in a wheel so that one wakes as the other dozes.",
+  "reviewer": "I would show version 2, not the one with a sign. There the eels mirror each other and the bolt goes through both, which is the whole idea. In the version on the page they swim in parallel and only the purple one is hit, which says something untrue.",
+  "work": "Start from version 2: keep the mirrored swimming, the bolt through both and the green arrow; take out the bubbles, the dashed marks and the tick.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "two eels or worms, purple and yellow. Two eels swim side by side linked by a green double arrow; lightning strikes the purple one, both pass out briefly, then recover. (after a moment)",
+    "two snakes or eels, purple and yellow, swimming side by side. They swim in step, a lightning bolt zaps the purple one, both close their eyes, then both recover. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "centipede-bus-fabric--rev",
+  "sketch": "centipede-bus-fabric",
+  "layer": "bus-fabric",
+  "moved_from": "",
+  "name": "Lane centipede",
+  "start_from": "sign",
+  "picture": "ideas/d8/centipede-bus-fabric--sign.webp",
+  "code": "ideas/d8/sketches.js",
+  "older": false,
+  "means": "Link width dropping: when some lanes of a PCI Express link fail, the link carries on with fewer, for example 8 instead of 16. The centipede loses its back half, walks on with the front, and later picks it up again.",
+  "does_now": "Lightning knocks out its back half, the front breaks off and carries on alone, then picks the rest up again.",
+  "look": "An orange and cream striped thing that is a row of parts. As a train of little contact carts it unhooks its dead half; as a chain of card drawers it opens them one after another, each pointing to the next; as a many-legged millipede it rears up at a flag and waits for a glowing ball before it can step past.",
+  "reviewer": "The clearest animation in this layer: both viewers told the story at once, and it is what the hardware does. Only the link to lanes is missing.",
+  "work": "Give it a small x16 tag that turns to x8 while the back half is off. The tag can replace the lightning, which the eels need more.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an orange centipede walking on sleepers or tracks. Lightning strikes its back half which turns into a grey dead husk, it walks on shorter, then the husk joins back on and turns orange. (at once)",
+    "An orange centipede on sleepers or a track. Lightning hits its back half, which turns to grey stone or a shell and gets left behind; it looks back, returns and reattaches with a green flash. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "bus-fabric",
+  "name": "The sagging card",
+  "does": "A huge graphics card with three fans for eyes sticks out sideways from its slot. Its free end sinks slowly, it heaves itself level again, looks proud, and sinks.",
+  "means": "Graphics card sag: big cards are so heavy that they droop from the PCI Express slot that holds them, and people prop them up with little stands.",
+  "why_here": "The graphics card is what most people plug into PCI Express, and the layer has no creature for it.",
+  "simple_because": "One body that droops and pulls itself up. It is funny before you know why."
+ }
+]

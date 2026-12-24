@@ -1,0 +1,37 @@
+[
+ {
+  "sketch": "dipping-bird-userspace",
+  "rev": "dipping-bird-userspace--rev",
+  "differs": "Every dip knocks out one more \"y\", which shoves the row along until the last one tips off the kerb. It never stops.",
+  "done": "The bird now makes the y's the command prints, and the gust with its flying leaves is gone, because people took it for something breaking.",
+  "means": "The yes command: a tiny program that prints \"y\" over and over until something stops it, used to answer every \"are you sure?\". The toy bird nods without end, and every nod is one more \"y\"."
+ },
+ {
+  "sketch": "possum-userspace",
+  "rev": "possum-userspace--rev",
+  "differs": "The little one flops down dead and holds up a card with a big 0. Its mother stands with her back turned for a good while. Only when she has taken the card is it gone.",
+  "done": "The card is far bigger and carries one large 0, the code for \"finished without errors\", and the wait behind her back is longer.",
+  "means": "Zombie process: a finished program stays on the system's list until the one that started it collects its result. The little one lies \"dead\" with its 0, meaning finished without errors, until its mother takes it."
+ },
+ {
+  "sketch": "core-cast-userspace",
+  "rev": "core-cast-userspace--rev",
+  "differs": "The drummer jams with one stick in the air and turns to white plaster in that very pose. A magnifying glass passes over it and finds a red bug, then the plaster cracks off and it drums again.",
+  "done": "The heavy mould is gone, and the magnifying glass now finds something, which is what the frozen copy is for.",
+  "means": "Core dump: when a program crashes, the system can save a copy of its memory at that moment, so that someone can find out what went wrong. The drummer is frozen in the pose it jammed in, and the magnifying glass finds the bug."
+ },
+ {
+  "sketch": "rabbit",
+  "rev": "rabbit--rev",
+  "differs": "One rabbit becomes two and two become four, all exactly alike, on a computer with room for four. Its light goes red, they jostle, the copies vanish at once and one is left.",
+  "done": "All the rabbits are the same size and they double, and they now sit on a machine whose light shows when it is full.",
+  "means": "Fork bomb: a program that does nothing but start copies of itself until the machine is full. Old hacker slang even calls it a \"wabbit\". One rabbit becomes two, then four, and the red light is the machine giving up."
+ },
+ {
+  "sketch": "blk-retry-kernel-block",
+  "rev": "blk-retry-kernel-block--rev",
+  "differs": "It lowers its hook and knocks on a sleeping hard drive while a dial runs out. After three tries it sits down, and a red cross lands on the drive.",
+  "done": "There is now a disk at the end of the line, fast asleep, and the last cross is on the disk instead of over the reel.",
+  "means": "Request timeout and retry: a disk request that gets no answer is given up after a set time and tried again, and in the end reported as an I/O error. Each knock is a try, the dial is the time limit, and the red cross on the drive is the error."
+ }
+]

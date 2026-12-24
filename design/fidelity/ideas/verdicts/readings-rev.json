@@ -1,0 +1,3203 @@
+{
+ "echo-hare-internet": {
+  "stranger": {
+   "card": 5,
+   "is": "a white rabbit with blue ear tips, and a small old computer with a face",
+   "happens": "The rabbit sends a blue call to the computer; the computer lights up yellow and calls back. The rabbit hears it, perks its ears and gives a happy hop.",
+   "symbol": "blue wave arcs going out, yellow wave arcs coming back: a call and its answer",
+   "computing": "ping, or a request and its reply",
+   "glance": "at once",
+   "flaws": "The computer sits at the very edge of the picture and looks slightly cut off or crowded."
+  },
+  "reviewer": {
+   "card": 5,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The hare calls out, the computer lights up and answers, and the call comes back: that is ping. You picked the earlier drawing, but there the hare only thumps the ground and nobody answers, so half the meaning is missing.",
+   "mend": "Put the computer further away so the wait for the answer can be felt.",
+   "flaw": ""
+  }
+ },
+ "slime-mould-internet": {
+  "stranger": {
+   "card": 4,
+   "is": "a happy yellow slime blob",
+   "happens": "A flake of food drops nearby. The blob reaches for it with two arms, a straight one and a longer curved one; the straight one grows thick, the curved one withers, and it pulls the food in and eats it.",
+   "symbol": "none",
+   "computing": "shortest path finding, like slime mould picking the best route",
+   "glance": "after a moment",
+   "flaws": "The food could be a feather, an oat or a piece of bark."
+  },
+  "reviewer": {
+   "card": 4,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A friendly blob tries two ways to its food, thickens the short one and lets the long one wither, which is routing you can see. You liked the earlier drawing, but there it only grabs a biscuit; I would show the one with two visible paths.",
+   "mend": "",
+   "flaw": "The long path ends just beside the food rather than clearly on it. Real routers mostly compare costs they are told, instead of growing every path; the text says only that it is alike, which is fair."
+  }
+ },
+ "fetch-dog-browser": {
+  "stranger": {
+   "card": 10,
+   "is": "a happy brown puppy fetching a web page from a server box",
+   "happens": "The dog trots to a little server, pulls a page out with its mouth, carries it back and sets it down, looking pleased.",
+   "symbol": "the page with a blue bar is a web page; the box with green lights is a server",
+   "computing": "fetch, or an HTTP GET: getting a page from a server",
+   "glance": "at once",
+   "flaws": "The page grows when it is put down, and it is gone when the loop restarts"
+  },
+  "reviewer": {
+   "card": 10,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A dog that runs to a server and brings back a web page needs no explaining, and \"fetch\" is the actual word. You kept it already; the server cabinet in place of a stand makes it truer without adding clutter.",
+   "mend": "Let the page be drawn a little larger so it is plainly a web page",
+   "flaw": "The cabinet is small and could pass for a chest of drawers; the page vanishes at the end of the loop"
+  }
+ },
+ "angler-browser": {
+  "stranger": {
+   "card": 6,
+   "is": "A purple anglerfish with a golden padlock as its lure",
+   "happens": "A mouse cursor comes up to click the padlock, and the fish swallows the cursor. Then it chews and goes back to waiting.",
+   "symbol": "Padlock: the secure-site padlock used as bait. White arrow: you, the user.",
+   "computing": "Phishing, a fake secure site",
+   "glance": "at once",
+   "flaws": ""
+  },
+  "reviewer": {
+   "card": 6,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "An anglerfish dangling a padlock at the mouse pointer and then eating it explains phishing without a word. You liked the one with the tiny glowing lure, but there the padlock is too small to recognise, and the padlock is the whole trick; the big one reads at once.",
+   "mend": "Give the big padlock a little of the small one's glow, so it still looks like a lure.",
+   "flaw": "The padlock looks as large as the fish's face and hangs from the thin line without any pull on it."
+  }
+ },
+ "hoop-snake-browser": {
+  "stranger": {
+   "card": 9,
+   "is": "a green striped snake biting its own tail and rolling like a hoop",
+   "happens": "The snake rolls round and round as a wheel while '302' keeps flashing over it. Then it lets go, flops onto the ground seeing stars, and gets up to bite its tail again.",
+   "symbol": "302: the web code for a redirect; yellow stars: dizzy",
+   "computing": "an endless redirect loop that the browser finally gives up on",
+   "glance": "at once",
+   "flaws": ""
+  },
+  "reviewer": {
+   "card": 9,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A snake rolling in a circle after its own tail until it falls over dizzy is a natural joke for a redirect loop. I would show it with the 302 number, though you picked it without: the number is what turns a silly snake into a browser joke for those who know it, and it costs nothing for those who don't.",
+   "mend": "Make the snake clearly hold its own tail in its mouth while it rolls.",
+   "flaw": "The mouth does not close on the tail, so the ring looks simply joined to the head."
+  }
+ },
+ "syn-penguins-internet": {
+  "stranger": {
+   "card": 19,
+   "is": "two penguins on separate ice floes",
+   "happens": "One penguin calls SYN across the gap, the other answers SYN ACK, the first says ACK, and then a plank is dropped between the floes as a bridge and both flap happily.",
+   "symbol": "Speech bubbles SYN, SYN ACK, ACK. The plank is the open connection.",
+   "computing": "The TCP three-way handshake.",
+   "glance": "at once",
+   "flaws": "The stills are packed so tightly that neighbouring pictures run together. The upright plank stands on its own before it is used."
+  },
+  "reviewer": {
+   "card": 19,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "Two penguins on ice floes call SYN, SYN ACK and ACK to each other, and only then does a plank drop between them. The order is right, the plank as an open connection is a lovely touch, and everybody who has met TCP will get it.",
+   "mend": "Send something small across the plank once it is down, to show what the greeting was for.",
+   "flaw": ""
+  }
+ },
+ "tick-bot-browser": {
+  "stranger": {
+   "card": 19,
+   "is": "a teal tin robot in front of a big sign reading I'M NOT A ROBOT with an empty tick box",
+   "happens": "The robot walks up, looks around to see whether anyone is watching, ticks the box, and sneaks off looking innocent.",
+   "symbol": "a green tick in the box: it passed the test",
+   "computing": "a CAPTCHA, and a bot lying to it",
+   "glance": "at once",
+   "flaws": "The tick has to be cleared again for the loop, and the robot jumps back to the left."
+  },
+  "reviewer": {
+   "card": 19,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "A robot looks over its shoulder, ticks I'm not a robot, and walks off innocently. It is the joke everybody already knows, told perfectly, and it belongs in the browser.",
+   "mend": "",
+   "flaw": ""
+  }
+ },
+ "two-generals-internet": {
+  "stranger": {
+   "card": 5,
+   "is": "two Napoleon-like generals on hills with a cloud between them",
+   "happens": "One general sends a winged letter through the cloud and it arrives; the reply sets off back through the cloud but drops out of the bottom and is lost. Both are left with question marks, not knowing what the other knows.",
+   "symbol": "Question marks: neither is sure. Cloud: an unreliable stretch between them.",
+   "computing": "The Two Generals' Problem: agreement over an unreliable network",
+   "glance": "at once",
+   "flaws": "The fallen letter hangs in the air below the cloud."
+  },
+  "reviewer": {
+   "card": 5,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "Two generals, a winged letter that gets through the fog once and drops out of it the next time, and two question marks: the famous problem told almost literally. It suits the internet layer, where any message can be lost.",
+   "mend": "Dress the generals' coats in two different shades so the pair is easier to follow; they are allies, so keep the uniform the same.",
+   "flaw": "The fog is a small tidy cloud with clear air around it, so the letter looks as if it could simply go past."
+  }
+ },
+ "unsaved-door-application": {
+  "stranger": {
+   "card": 21,
+   "is": "a red doorway with a one-eyed doorman's head on top, and a big yellow foot",
+   "happens": "The door starts to close and a big foot jams it open while a floppy disk appears. Once the disk gets a green tick the foot pulls out, the door shuts, and the head goes grey as if switched off.",
+   "symbol": "a floppy disk for saving, a green tick for saved; the grey head means power off",
+   "computing": "holding up a shutdown until your work is saved",
+   "glance": "after a moment",
+   "flaws": "The foot comes through the door frame with no body behind it, and it first looked like a paw or a chicken leg. The cap on the head seems to break apart when it is startled."
+  },
+  "reviewer": {
+   "card": 21,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The door jams its own foot in the gap and will not shut until the floppy disk gets its green tick. Everyone has met the save-your-work question, and I agree with you that it is worth keeping.",
+   "mend": "Make the foot a plain shoe, because the big golden paw looks like an animal's.",
+   "flaw": "You asked for an earlier drawing that is not among the ones shown here."
+  }
+ },
+ "sloth-application": {
+  "stranger": {
+   "card": 15,
+   "is": "a sloth hanging inside an app window next to a big red button",
+   "happens": "The mouse cursor clicks the button and nothing happens. A good while later the sloth slowly reaches down, presses the button itself, and it turns green with a tick.",
+   "symbol": "cursor and click lines: the user clicked; green tick: finally handled",
+   "computing": "a slow, laggy interface that answers a click much too late",
+   "glance": "at once",
+   "flaws": "The cursor is partly outside the window and disappears after clicking."
+  },
+  "reviewer": {
+   "card": 15,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "Impatient clicks pile up on a button, the sloth lets them all pass, and then presses once, slowly, when it is quiet. A sloth is the right animal for waiting, and web developers will smile at once.",
+   "mend": "Show more clicks in the burst, so that many clicks and one press is unmistakable.",
+   "flaw": "The version recorded as your pick, called simple, is not among the ones shown here, so I could not compare it."
+  }
+ },
+ "bell-bird-application": {
+  "stranger": {
+   "card": 23,
+   "is": "a blue pigeon with a bell round its neck",
+   "happens": "A blue bird hops down, its bell rings and a red 1 appears on its head; the bell rings again and it becomes a 2. Then the badge goes away and it hops on.",
+   "symbol": "the red numbered circle is an unread notification count",
+   "computing": "push notifications",
+   "glance": "at once",
+   "flaws": "The badge vanishes without anybody reading it"
+  },
+  "reviewer": {
+   "card": 23,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A blue bird ringing a bell while a red badge counts 1, 2 is a notification to anyone with a phone. You kept it already; the badge is the one thing that turns a bird with a bell into the real sign.",
+   "mend": "Hold the last number a moment longer before it goes",
+   "flaw": "The badge touches the bird's head and shrinks away with nobody having read it"
+  }
+ },
+ "loading-hen-application": {
+  "stranger": {
+   "card": 12,
+   "is": "A white hen with a ring of beads for a tail",
+   "happens": "The hen turns around on the spot while a light runs round its tail ring like a loading spinner. Then it squats, shuts its eyes, the whole ring lights up, and it starts over.",
+   "symbol": "Loading spinner: still working. Whole ring lit: finished.",
+   "computing": "A loading spinner, waiting for something to finish",
+   "glance": "at once",
+   "flaws": "The ring sits in front of the hen's head and body when it turns, and hangs loose of the tail; nothing results when it sits, no egg"
+  },
+  "reviewer": {
+   "card": 12,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The dark spots you took for spikes are gone, and now the ring of dots is the only odd thing about her, so it reads as a loading spinner. Turning round and round and then settling is what hens and spinners both do.",
+   "mend": "Make the lit dot plainly run round the ring while she turns, since that is what makes it a spinner.",
+   "flaw": "In the stills the same top dot is lit every time until the end, so the ring looks as if it were standing still."
+  }
+ },
+ "hermit-window": {
+  "stranger": {
+   "card": 22,
+   "is": "a pink hermit crab living in a computer window",
+   "happens": "A mouse pointer clicks the yellow button on the crab's window-shell; the crab pulls in and the box shrinks small. The pointer clicks it again, it grows back and the crab comes out.",
+   "symbol": "mouse pointer and the red, yellow and green buttons: minimising and restoring a window",
+   "computing": "minimising an app window, with the program still alive inside",
+   "glance": "at once",
+   "flaws": "The minimised box just sits in mid-air rather than going to a dock or taskbar"
+  },
+  "reviewer": {
+   "card": 22,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A hermit crab whose shell is a program window is funny on sight, and clicking the yellow button to shrink it, then clicking to bring it back, is minimising exactly. You kept the older one; this one gives the same crab something true to do.",
+   "mend": "Let two eyes peer out of the small window more clearly, so \"still running\" is seen",
+   "flaw": "When small, the crab inside is only a few pink dots"
+  }
+ },
+ "comment-mangle-bytecode": {
+  "stranger": {
+   "card": 8,
+   "is": "An old mangle or printing press with eyes and a red crank wheel, feeding a paper scroll",
+   "happens": "A scroll of coloured bars and grey scribbles rolls down through the wooden roller. The bars come out below, but the scribbles are squeezed out and fall on the floor.",
+   "symbol": "Two slashes and a squiggle: a code comment. Coloured bars: real lines of code.",
+   "computing": "A compiler, preprocessor or minifier stripping comments out of source code",
+   "glance": "at once",
+   "flaws": "The dropped scribble lies on the floor and then vanishes. The scribbles slide across the front of the roller, not out of it."
+  },
+  "reviewer": {
+   "card": 8,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The page goes through the wringer, the coloured code comes out intact and the grey // notes are squeezed out at the side, so any programmer will get it in one look. You liked the earlier side view, but there the whole page comes out blank, which says that everything was erased rather than only the notes.",
+   "mend": "Let the squeezed-out notes fall into a small heap or a bin, so they are clearly thrown away.",
+   "flaw": ""
+  }
+ },
+ "newt-bytecode": {
+  "stranger": {
+   "card": 17,
+   "is": "a teal crocodile or newt between a beige computer on land and an orange barrel machine in water",
+   "happens": "The crocodile pokes its yellow snout into the computer on land and a star lights up, then it slides into the water, pokes the round machine there, and the same star lights up.",
+   "symbol": "the yellow star: it works, and it is the same result in both places",
+   "computing": "the same program running on two different machines: portable or cross-platform code",
+   "glance": "had to work it out",
+   "flaws": "Crowded, and the animal is dark, bends oddly and hides behind the machine in the water, so I couldn't tell what species it is. Its snout seems to go into the round machine"
+  },
+  "reviewer": {
+   "card": 17,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "You were right that crossing from land to water said nothing by itself. One card that lights the same star in two very different machines does say \"write once, run anywhere\", and your newt still gets to crawl and swim.",
+   "mend": "Make the card larger and the newt a little clearer of the machines",
+   "flaw": "The newt gets lost between the two machines and its card is tiny; the scene is close to crowded"
+  }
+ },
+ "frozen-snail-application": {
+  "stranger": {
+   "card": 23,
+   "is": "a pink and orange snail crawling along",
+   "happens": "It crawls along, then goes grey and freezes. A mouse pointer clicks on it again and again with no reaction, until it wakes up in colour and does all its hops at once.",
+   "symbol": "a mouse pointer with click marks: somebody clicking; the grey colour is a frozen window",
+   "computing": "an app that is not responding, then catches up on all the queued clicks",
+   "glance": "at once",
+   "flaws": "The dark slabs under it could be paving or its trail, and they come and go."
+  },
+  "reviewer": {
+   "card": 23,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "The snail goes pale and stiff, the cursor clicks at it in vain, and then it wakes and jumps for every click at once. Anyone who has clicked at a frozen window knows this feeling, and it is in the right place.",
+   "mend": "",
+   "flaw": ""
+  }
+ },
+ "tile-hopper-bytecode": {
+  "stranger": {
+   "card": 21,
+   "is": "a yellow chick hopping along three arrow buttons",
+   "happens": "The chick stands on the up arrow and jumps, steps to the round arrow and turns round, steps to the down arrow and flattens itself, then somersaults back to the start.",
+   "symbol": "the arrows are orders: jump, turn, squash; the red one is being carried out now",
+   "computing": "reading instructions one at a time and doing each: an interpreter or a program counter",
+   "glance": "after a moment",
+   "flaws": "Could just as well be a dance-mat game; the turn on the middle tile hardly shows"
+  },
+  "reviewer": {
+   "card": 21,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "A chick steps from tile to tile and does what each one says: jump, spin, duck. That is an interpreter anybody can follow, and it is one of the clearest ideas you could have for this place.",
+   "mend": "Light the active tile in a softer colour, since red looks like an error",
+   "flaw": "The spin hardly shows as a turn in the stills; the trip back to the first tile is a tumble that belongs to no instruction"
+  }
+ },
+ "rut-roller-jit": {
+  "stranger": {
+   "card": 3,
+   "is": "a round grey ball with orange duck feet running laps on a circular track",
+   "happens": "It wakes up and runs round and round a ring; the ring heats from dark to orange to white and throws sparks, until the ball is so fast it floats up as a streak. Then it slows and the ring goes dark again.",
+   "symbol": "the ring glowing hotter: it speeds up the more laps are run",
+   "computing": "a hot loop, maybe one that gets compiled and suddenly goes fast",
+   "glance": "after a moment",
+   "flaws": "In the fast part the feet vanish and it turns into a comet with a wedge tail, which looks like a different creature"
+  },
+  "reviewer": {
+   "card": 3,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "Running the same loop until it glows is a hot path made visible, and it is one body and one action. It now moves the way you asked: sparks, a rail and a speed streak make the run feel alive.",
+   "mend": "Make the rail stand up from the disc so the change from groove to rail is more than a colour",
+   "flaw": "The speed streak behind the ball looks like a beak or a horn in stills, partly because the eyes sit on its edge"
+  }
+ },
+ "loop-unroller-jit": {
+  "stranger": {
+   "card": 1,
+   "is": "A wheel with four stubby feet and an orange googly-eyed ball for a hub",
+   "happens": "It rolls along four floor tiles, stamping them alight one at a time. Then it jumps, uncurls into a flat strip and stamps all four at once, and curls back into a wheel.",
+   "symbol": "Four floor tiles that light up when stepped on: items of work done",
+   "computing": "Loop unrolling, or doing four items in one go instead of one by one (SIMD)",
+   "glance": "after a moment",
+   "flaws": "The hub face hangs in the open ring with barely visible spokes while it uncurls, so it looks loose for a moment."
+  },
+  "reviewer": {
+   "card": 1,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The wheel first stamps four plates one at a time, then flattens out and stamps all four in a single go, so the saving is visible and the word unroll is acted out literally. You liked the plainer drawing; the one with a face and dark plates that light up shows the before and after, which the plainer one leaves out.",
+   "mend": "Make the pause at each plate clearer while it is rolled up, so the four stops are felt against the one.",
+   "flaw": ""
+  }
+ },
+ "sweep-shears-linker": {
+  "stranger": {
+   "card": 24,
+   "is": "a pair of scissors with eyes, walking on its handles",
+   "happens": "The scissors look at a glowing bulb on a cord, leave it alone, walk past to a limp grey cord with nothing on it and snip that off, then walk back while a new grey cord grows.",
+   "symbol": "The lit bulb means in use; the dull loose cord means unused.",
+   "computing": "Removing dead code or cleaning up unused things: tree shaking, dead code elimination or garbage collection.",
+   "glance": "after a moment",
+   "flaws": "The scissors cover the bulb each time they pass it, and could look as if they cut its cord. The cut piece fades on the floor."
+  },
+  "reviewer": {
+   "card": 24,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A pair of scissors walks past the wire that lights a bulb and snips off the grey one that goes nowhere. You see at once why one stays and the other goes, which is the whole point of dead code elimination, and the optimising compiler is its home.",
+   "mend": "Have the scissors glance at the lit bulb before moving on, so the choice is seen to be made.",
+   "flaw": "The scissors cover the bulb as they pass in front of it."
+  }
+ },
+ "mole-linker": {
+  "stranger": {
+   "card": 6,
+   "is": "a purple mole popping out of lidded holes, with a big die",
+   "happens": "A die is thrown and lands on one of three lids, and the mole pops up out of that hole. The die is thrown again and it comes up somewhere else.",
+   "symbol": "die: a random choice",
+   "computing": "address space layout randomisation: the thing turns up at a random place each time",
+   "glance": "after a moment",
+   "flaws": "The die changes size a lot and appears and vanishes without a source."
+  },
+  "reviewer": {
+   "card": 6,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A die is thrown and a mole pops up from a different hole each time, so random place is clear at once. Somebody who knows how libraries are loaded will connect it with address randomisation, and it is a charming scene without that.",
+   "mend": "Keep the die the same large size through the whole throw.",
+   "flaw": "The die shrinks to a speck in some throws, so its landing on a hole is easily missed."
+  }
+ },
+ "blobfish-linker": {
+  "stranger": {
+   "card": 9,
+   "is": "a pink blobfish with labelled sections, like a butcher's chart",
+   "happens": "A blobfish floats along; lines divide its body into three parts and labels pop up one by one, .text, .data and .bss. Then the labels go and it is a plain fish again.",
+   "symbol": "the labels .text, .data and .bss: the sections of a program file",
+   "computing": "an executable or object file (a binary blob) and its sections",
+   "glance": "at once",
+   "flaws": "The .bss label is dark and hard to read against the background"
+  },
+  "reviewer": {
+   "card": 9,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A blobfish marked up like a butcher's chart into .text, .data and .bss is what a linker person sees in a program file, and it is funny. The labels do the explaining, but here they are the real names, so that is fair.",
+   "mend": "Draw .bss as an empty outlined part, since it is only reserved space",
+   "flaw": "The setting from soft to firm hardly shows without the other two fish beside it"
+  }
+ },
+ "shared-socket-linker": {
+  "stranger": {
+   "card": 10,
+   "is": "three light bulb people plugging themselves into a sleeping power strip",
+   "happens": "One after another the bulbs sit down, plug in their coloured cords and light up. When all three are lit the strip wakes up and smiles, then they unplug and it goes back to sleep.",
+   "symbol": "lit bulbs with rays: powered, connected and working",
+   "computing": "loading plugins, or devices being plugged in and started one by one",
+   "glance": "at once",
+   "flaws": "The rays of neighbouring bulbs touch and overlap a little."
+  },
+  "reviewer": {
+   "card": 10,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "Three little bulbs plug into one shared power strip and light up one by one, a friendly scene that is clear at a glance. Somebody who knows libraries will read it as one thing serving many programs, though it says sharing more than it says a single copy.",
+   "mend": "Have the strip wake up when the first bulb plugs in, so it is plainly one helper that serves all three.",
+   "flaw": "The rays of the lit bulbs run into each other, and the third bulb's plug sits very close to the edge of the strip."
+  }
+ },
+ "moss-back-runtime": {
+  "stranger": {
+   "card": 22,
+   "is": "A sleeping blue rock whale or mossy boulder with a face, and a broom moving by itself",
+   "happens": "It sleeps while coloured pebbles lie around it. A broom with nobody holding it sweeps them away, then it wakes, finds a pink flower on its head and dozes off again.",
+   "symbol": "Zs: asleep. Broom: tidying up while it sleeps.",
+   "computing": "Garbage collection or housekeeping done while the machine is idle",
+   "glance": "had to work it out",
+   "flaws": "The broom grows out of nothing and vanishes; nobody holds it; the pebbles pop off the rock; the flower and growing moss do not connect with the sweeping"
+  },
+  "reviewer": {
+   "card": 22,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "sign",
+   "reason": "The broom clears the fresh bits round a mossy old creature that sleeps on and grows another sprig: new things go, old things stay. I agree with you on this simpler telling; the broom going back and forth only adds steps.",
+   "mend": "Let one of the small bits survive a sweep and grow its first moss, so it is plain that old and new are the same kind of thing.",
+   "flaw": "The litter looks like random crumbs, not young objects, and the broom sweeps by itself across the creature's front."
+  }
+ },
+ "blobfish-runtime": {
+  "stranger": {
+   "card": 17,
+   "is": "a glum pink blobfish",
+   "happens": "Words appear over a blobfish and it squashes itself into whatever they say: a cat, then a mushroom, then a teapot, going back to a sad blob in between.",
+   "symbol": "Small text saying x = cat, x = mushroom, x = teapot: a variable being given a new value.",
+   "computing": "Dynamic typing: one variable that can become any kind of thing.",
+   "glance": "at once",
+   "flaws": "The text is small and thin. The nose hangs below the body in one still."
+  },
+  "reviewer": {
+   "card": 17,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The blobfish reads 'x = cat' and becomes a cat, then a mushroom, then a teapot. You already liked it; I would show the one with these assignments rather than the loose words 'if', 'class' and 'new' you picked, because now the caption explains the change by itself.",
+   "mend": "Make the caption larger; it is the key to the joke and it is the smallest thing in the picture.",
+   "flaw": "The caption is tiny and thin, so 'teapot' is hard to read."
+  }
+ },
+ "pack-rat-runtime": {
+  "stranger": {
+   "card": 23,
+   "is": "A packrat or mouse dragging a patched sack",
+   "happens": "It keeps throwing things into its sack, which swells until it is far bigger than the mouse and it can hardly pull. Then the sack bursts and it starts again with a small one.",
+   "symbol": "none",
+   "computing": "A memory leak: takes and never gives back until it crashes. A browser hoarding would fit too.",
+   "glance": "at once",
+   "flaws": "When the sack bursts the contents are gone, only puffs, so where the things went is odd; a new sack pops in"
+  },
+  "reviewer": {
+   "card": 23,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A rat that picks up everything and drags an ever larger sack is a memory leak anybody can follow. You kept the earlier one, but there the things simply come out of the sack again, which looks like memory being freed; the burst is the truer ending.",
+   "mend": "Let the sack strain and wobble before it bursts, so the crash is felt coming.",
+   "flaw": "The large sack hangs over the edge of the floor, and the burst is a plain white cloud that hides what happened to the contents."
+  }
+ },
+ "hoop-snake-runtime": {
+  "stranger": {
+   "card": 1,
+   "is": "Two snakes, one green and one pink, biting each other's tails to make a ring, like a double ouroboros or a wreath",
+   "happens": "The ring sinks from the air to the floor. A little tan peg behind the green snake's number slips away and its 2 drops to 1; the pink one stays at 1. The green snake blinks, they stay locked together, then the peg comes back and the number returns to 2.",
+   "symbol": "Round cream badges with numbers, one per snake: a count of something each one has, 2 falling to 1. The tan peg looks like a finger, cork or plug holding on from behind; I can't tell what it is.",
+   "computing": "A reference cycle: two objects holding each other, so their reference counts never reach zero after the outside reference goes away. My background says these are critters for a computing trivia game, and mentions a different critter (a leshy for polymorphism), but nothing in it says what this card is.",
+   "glance": "after a moment",
+   "flaws": "The tan peg is a small unreadable stub poking out from behind the badge, attached to nothing. It hides partly behind the number, so what causes the change is easy to miss. The 2 is thin and jagged and reads almost like a Z. The peg returns before the number changes back to 2."
+  },
+  "reviewer": {
+   "card": 1,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "Two snakes biting each other's tails is an instant picture of a cycle, and the counters that stop at 1 turn it from any cyclic dependency into the one that really happens in a runtime: two objects keeping each other in memory. Somebody who knows reference counting will get it; everybody else still gets a pleasant pair of snakes.",
+   "mend": "Make the peg that holds the ring up plainly the outside reference: bigger, clearly coming out of the wall, and pulled away in full view as the 2 turns to 1. Now it is a small tan stub that is easy to miss, so the change of number seems to have no cause.",
+   "flaw": "At game size the 2 looks like a 7 or a question mark. The peg seems to float inside the ring instead of carrying the green snake, and the bites are cluttered: jaws, teeth and tail tips overlap so it is hard to see who bites whom."
+  }
+ },
+ "fern-runtime": {
+  "stranger": {
+   "card": 15,
+   "is": "a dead potted plant on a conveyor belt heading for a furnace",
+   "happens": "A dried-up plant in a pot rides a belt towards the fire. At the last moment it throws a branch over a beam, turns green, opens its eyes, grows feet and walks back away from the fire.",
+   "symbol": "the furnace: being thrown away or destroyed; brown turning green: coming back to life",
+   "computing": "an object about to be garbage collected that comes back to life because something is holding on to it again",
+   "glance": "after a moment",
+   "flaws": "Crowded: belt, furnace, frame, pot and leaves all fight for space, and the leaves pass over the beam and furnace. The dried plant reads as a cactus or a ball of twigs"
+  },
+  "reviewer": {
+   "card": 15,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "A dead plant on the way to the furnace that springs up green and walks off is a resurrection anybody can enjoy, and people who know garbage collectors will name it. You kept it already, and the simple telling beats adding a rail to grab.",
+   "mend": "Show a small hint of why it wakes, without extra scaffolding",
+   "flaw": "The text speaks of a rail it catches hold of, and this version has none, so the text must change with it"
+  }
+ },
+ "hot-potato-runtime": {
+  "stranger": {
+   "card": 1,
+   "is": "three round blue birds on a staircase tossing a little orange creature",
+   "happens": "The top bird holds up a brown ball-creature that turns hot orange, then throws it. It bounces off the middle bird, who ducks flat, and lands in the bottom bird's pan, where it cools to brown and sinks away.",
+   "symbol": "the ball going from brown to glowing orange: it gets hot or angry, then cools down",
+   "computing": "an exception being thrown down the stack, skipping a frame and getting caught",
+   "glance": "after a moment",
+   "flaws": "Four characters plus stairs and a pan is a lot at this size; the thrown thing appears from nowhere on the top bird's head"
+  },
+  "reviewer": {
+   "card": 1,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "Throw, duck and catch is exactly how an exception travels, and it is funny before you know what it stands for. The one with the pan makes the catch plain.",
+   "mend": "Make the pan bigger and lighter so the catcher is seen from the start",
+   "flaw": "The potato appears over the thrower's head out of nowhere; the dark pan is lost against the steps"
+  }
+ },
+ "pointer-dog-runtime": {
+  "stranger": {
+   "card": 9,
+   "is": "A brown and white pointer dog on a wooden strip with a cyan ball at the end",
+   "happens": "The dog sniffs about, notices the ball and freezes with a paw up, pointing at it. Then it runs over, sniffs the ball and walks back.",
+   "symbol": "Yellow exclamation mark: it has noticed something",
+   "computing": "A pointer: it points at a thing, then follows the pointer to it (dereference)",
+   "glance": "at once",
+   "flaws": "The ending is flat: it reaches the ball, does nothing with it and walks back."
+  },
+  "reviewer": {
+   "card": 9,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "A pointer dog freezing in its famous pose towards a ball, then running straight to it, is a pun and a true picture at once: it is not the thing, it tells you where the thing is. One dog, one ball, understood immediately and a pleasure to watch.",
+   "mend": "Hold the pointing pose a little longer and aim the nose down at the ball, since it now looks out over the top of it.",
+   "flaw": "The dog reaches the ball, does nothing with it and walks back, so the ending feels a little empty."
+  }
+ },
+ "dust-sleeper-libraries": {
+  "stranger": {
+   "card": 7,
+   "is": "A sleepy grey boulder or dust ball next to a red rotary phone",
+   "happens": "It snoozes until the phone rings, wakes up, picks up the handset, listens, hangs up and falls asleep again.",
+   "symbol": "Zs: asleep. Yellow arcs: ringing.",
+   "computing": "Something idle woken by a call: an interrupt, or a sleeping process that wakes on an event",
+   "glance": "at once",
+   "flaws": "The puffs of dust midway come from nowhere obvious; the arms pop out of the body; the pinkish bits on top are unreadable; it wakes and then shuts its eyes again before answering"
+  },
+  "reviewer": {
+   "card": 7,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The old telephone answers your complaint: the sleeper now wakes only because something calls it, does its bit and dozes off again. It reads at once as old, dusty and still being called, though not as 'marked out of date'.",
+   "mend": "Hang a small 'old' or crossed-out tag on it, so it is out of date and not merely asleep.",
+   "flaw": "The creature is a grey lump that could be a stone, a sheep or a cloud; nothing says that it is dust."
+  }
+ },
+ "runaway-quill-libraries": {
+  "stranger": {
+   "card": 7,
+   "is": "a blue ink bottle with a quill, wearing what looks like a halo",
+   "happens": "The ink bottle writes a line on its own page, keeps going past the edge and scribbles all over the heart on the neighbouring page, then looks shocked and takes it back.",
+   "symbol": "A red heart on the next page: something precious or belonging to someone else, now spoiled. The gold ring on top read as an angel's halo before I saw it was the bottle's rim.",
+   "computing": "Buffer overflow: writing past the end of your own space into the next.",
+   "glance": "at once",
+   "flaws": "The ring at the top looks detached, like a halo. The scribble rewinds itself, which looks like undoing."
+  },
+  "reviewer": {
+   "card": 7,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The ink pot writes past the end of its own page and scribbles over the heart next door. The damage to a neighbour is what makes an overflow matter, and ink merely running off a table does not show it. Libraries, where careless copying functions live, is a fair home.",
+   "mend": "Let the pot notice what it did at the end, with a guilty look at the spoiled heart.",
+   "flaw": ""
+  }
+ },
+ "book-gap-libraries": {
+  "stranger": {
+   "card": 13,
+   "is": "a round orange potato person with a big red book under a bookshelf",
+   "happens": "It tries to fit a fat red book into three gaps on the shelf, but every gap is too narrow and gets a red cross. It gives up, sits down sadly and starts again.",
+   "symbol": "Red cross = doesn't fit",
+   "computing": "memory fragmentation: enough free space in total but no single gap is big enough",
+   "glance": "at once",
+   "flaws": ""
+  },
+  "reviewer": {
+   "card": 13,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "Someone tries a fat book against a shelf full of narrow gaps, and it fits in none of them although there is plenty of room overall. That is fragmentation in a single look, and I agree with you that the bookshelf earns its place in Libraries; the heap that program libraries manage has this very problem.",
+   "mend": "",
+   "flaw": "In some stills the book is held in front of the shelf and covers the gap it is being tried against."
+  }
+ },
+ "silverfish-libraries": {
+  "stranger": {
+   "card": 6,
+   "is": "a pale shrimp next to a table that is missing its legs at one end, with a pile of books on it",
+   "happens": "The shrimp pushes coloured blocks under the sagging end of the table one after another until it stands level and the books sit straight. Then it all sags again and the blocks are back on the floor.",
+   "symbol": "none",
+   "computing": "A shim: a small piece slipped in to prop up something that no longer fits (shrimp, shim)",
+   "glance": "after a moment",
+   "flaws": "The table drops back between two stills with no visible cause; the books lean steeply without sliding off."
+  },
+  "reviewer": {
+   "card": 6,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "It props a broken shelf with a stack of loose blocks, admires it, and the shelf falls down again: a quick fix that never lasts, which is the technical debt picture you asked for. It fits a libraries layer, books included.",
+   "mend": "Let each collapse leave the pile of blocks bigger, so the debt is seen to grow.",
+   "flaw": "The text says quick fixes pile up, but the same three blocks are used each time."
+  }
+ },
+ "stand-in-linker": {
+  "stranger": {
+   "card": 6,
+   "is": "a red arcade joystick on wheels and a cardboard cut-out of the same joystick",
+   "happens": "The flat cardboard joystick stands on a round stand. The real one rolls up, the cut-out turns edge-on and steps aside, and the real one takes the stand and sparkles. Then they swap back.",
+   "symbol": "yellow sparkles: the real thing has arrived, it works",
+   "computing": "a placeholder or stub being replaced by the real thing, perhaps a generic driver making way for the proper one",
+   "glance": "after a moment",
+   "flaws": "The cut-out thins to a stick when it turns, and for those stills I didn't know what I was looking at"
+  },
+  "reviewer": {
+   "card": 6,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A cardboard copy that keeps the spot and makes way when the real one rolls in is a fair, charming picture of a polyfill. It is understood as a stand-in at once, and turning edge-on proves it is only cardboard.",
+   "mend": "Let the cardboard one do the lever's job once, so it fills in for a feature and does not only keep a seat warm",
+   "flaw": "The two look so alike when facing you that the cardboard is noticed late; the real one leaves again, which is not how it goes"
+  }
+ },
+ "hoop-snake-libs-libraries": {
+  "stranger": {
+   "card": 4,
+   "is": "Two snakes, one green and one pink, biting each other's tails in a ring",
+   "happens": "Snake A lets go of B's tail and swings out while B keeps hold of A. Then A comes back and bites the tail again and the ring is closed.",
+   "symbol": "Letter plates A and B: two named things, each holding the other",
+   "computing": "A circular dependency, or a reference cycle between two objects",
+   "glance": "after a moment",
+   "flaws": "Nothing says why A lets go, so the opening reads as a yawn; half the loop is a still ring"
+  },
+  "reviewer": {
+   "card": 4,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "Two snakes labelled A and B, each with the other's tail in its mouth, is the drawing people already make for a circular dependency. One shape, two colours, understood at a glance.",
+   "mend": "Let the pink one visibly tug and get nowhere before it bites again, so it says that neither can leave.",
+   "flaw": "When the pink snake lets go it looks free for a moment, which weakens the point that neither can go without the other."
+  }
+ },
+ "tag-along-books-libraries": {
+  "stranger": {
+   "card": 9,
+   "is": "a little yellow book character pulling a chain of bigger books out of a cupboard",
+   "happens": "A small book steps out of a bookcase holding hands with a green book, which pulls a bigger blue one, which pulls a cart piled with books. Then they all back into the cupboard.",
+   "symbol": "none",
+   "computing": "dependencies: you ask for one small library and it drags in lots of others",
+   "glance": "at once",
+   "flaws": "The return goes fast: the cart and the blue book are gone within a frame or two."
+  },
+  "reviewer": {
+   "card": 9,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "One tiny book walks in pulling a bigger one, then a bigger one, then a whole trolley of books. Anybody who has installed a small package will laugh, it needs no sign, and it is the library joke that belongs in Libraries.",
+   "mend": "Give the little book a bigger look of surprise when it sees the trolley.",
+   "flaw": "At the end the whole train slides backwards into the door."
+  }
+ },
+ "dipping-bird-userspace": {
+  "stranger": {
+   "card": 11,
+   "is": "The drinking bird toy in a top hat",
+   "happens": "It bobs down again and again and each peck adds another letter y to a row, while the oldest y falls off the far end.",
+   "symbol": "y y y: \"yes\" typed over and over",
+   "computing": "The Unix \"yes\" command, which prints y forever; or Homer's bird pressing Y to every prompt",
+   "glance": "at once",
+   "flaws": "The new y squeezes in overlapping the others; the bobs are uneven in the stills"
+  },
+  "reviewer": {
+   "card": 11,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The famous nodding bird, pecking out one y after another in an endless row: silly, simple and exactly what the command does. Without the letters it is only a toy.",
+   "mend": "",
+   "flaw": "The row of letters falls off the far end of the slab, and the new y sits half under the beak as it appears."
+  }
+ },
+ "possum-userspace": {
+  "stranger": {
+   "card": 18,
+   "is": "a big opossum in a red tie and a small opossum playing dead",
+   "happens": "A young opossum steps out of its parent, drops on its back with a halo and holds up a card with 0. The parent looks the other way for a long time, finally turns and takes the card, and the little one disappears.",
+   "symbol": "halo and tongue out: dead; 0 on the card: exit code zero",
+   "computing": "a zombie process: a finished child that stays until its parent collects its exit status",
+   "glance": "after a moment",
+   "flaws": "The small one appears out of the parent's side. The parent's one raised leg looks like a permanent hop."
+  },
+  "reviewer": {
+   "card": 18,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A small possum plays dead with its result card held up while the mother looks away, and it is gone only once she takes the card. People who know Unix will grin at the parent that forgets to collect, and a possum playing dead keeps it light.",
+   "mend": "Make the mother's looking away longer and more obvious, since her neglect is the joke.",
+   "flaw": "The mother walks upright and the little one on four legs, so they do not quite look like the same animal."
+  }
+ },
+ "core-cast-userspace": {
+  "stranger": {
+   "card": 24,
+   "is": "a wind-up toy drummer in a red hat that turns into a white plaster statue",
+   "happens": "The drummer marches, gets a shock and is frozen in a white cloud into a statue. A magnifying glass looks it over and finds a red bug inside, then the white cracks off and it drums again.",
+   "symbol": "exclamation mark: something went wrong; magnifying glass with a bug: debugging",
+   "computing": "a crash dump, or a debugger stopping a program at a breakpoint to look inside",
+   "glance": "at once",
+   "flaws": "The magnifying glass floats with nobody holding it."
+  },
+  "reviewer": {
+   "card": 24,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A wind-up drummer jams, sets into a white cast in that very pose, and a magnifying glass finds a bug inside. Programmers will read it as a crash being frozen and examined afterwards, and the story holds up for everybody else.",
+   "mend": "Leave the cast standing beside the jammed drummer, so it is seen to be a copy.",
+   "flaw": "The drummer itself turns white, while the text says a copy is saved."
+  }
+ },
+ "rabbit": {
+  "stranger": {
+   "card": 17,
+   "is": "white rabbits multiplying on top of a server box",
+   "happens": "One rabbit becomes two and two become four, until the box is full and its light turns red. Then all but one vanish in puffs and the light goes green again.",
+   "symbol": "green light: fine; red light: overloaded; puffs: killed",
+   "computing": "a fork bomb: processes copying themselves until the machine is full",
+   "glance": "at once",
+   "flaws": "The leftmost and rightmost rabbits sit right at the ends of the box."
+  },
+  "reviewer": {
+   "card": 17,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "One rabbit becomes two, then four, until the machine they sit on is full and its light turns red. Rabbits already mean multiplying to everybody, and wabbit is real hacker slang, so the joke works twice.",
+   "mend": "Let the last doubling clearly run out of room, with rabbits crowding the edges, so the red light has a visible cause.",
+   "flaw": "Four rabbits do not look like too many, so the red light comes as a surprise."
+  }
+ },
+ "blk-retry-kernel-block": {
+  "stranger": {
+   "card": 14,
+   "is": "an orange wheel with eyes and legs holding a fishing rod over a sleeping hard disk",
+   "happens": "It casts its line at the hard disk three times, and each time a stopwatch runs out and turns red. After the third try the disk gets a big red cross and the wheel sits down.",
+   "symbol": "Stopwatch filling up = timeout; red cross = the disk is declared dead",
+   "computing": "retrying a disk read with a timeout and then giving up with an I/O error",
+   "glance": "after a moment",
+   "flaws": "I can't tell what the orange wheel is; it could be a citrus slice, a fan or a cable reel."
+  },
+  "reviewer": {
+   "card": 14,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "It taps a sleeping disk with its line, waits until the clock runs out, tries again, and after three goes slumps with a red cross on the drive. With the drive in the picture, try, time out and give up is easy to follow, and it is just what this layer does.",
+   "mend": "Let the drive's face carry the ending and shrink the cross, so the clock and the cross do not both compete with the creature.",
+   "flaw": "A fishing reel knocking on a drive is a slightly odd mixture; the hook never seems meant to catch anything."
+  }
+ },
+ "grep-magnet-userspace": {
+  "stranger": {
+   "card": 2,
+   "is": "a red horseshoe magnet with googly eyes, walking on two thin legs",
+   "happens": "It walks along a row of paper strips and pulls up only the ones with a red mark, leaving the plain ones. Then it lets them drop in a pile and carries on.",
+   "symbol": "the red block on some strips marks a match, like a highlighted word in a line of text",
+   "computing": "searching text and keeping only the matching lines, like grep or a filter",
+   "glance": "at once",
+   "flaws": "The feet pass over and behind the strips so it seems to wade through them; strips pop in as tiny slips at the right edge."
+  },
+  "reviewer": {
+   "card": 2,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "A magnet that walks over lines of text and picks up only the ones with the red word is exactly what grep does. It is simple, cheerful and lives where the command is used.",
+   "mend": "Leave the picked lines out of the pile at the end, so the last picture is the matches and nothing else.",
+   "flaw": "The strips shrink to specks as they come in at the right edge, and the pile overlaps the feet."
+  }
+ },
+ "hasty-disk-kernel-block": {
+  "stranger": {
+   "card": 9,
+   "is": "A hard drive with arms, legs and shifty eyes",
+   "happens": "It is handed a page, hides it behind its back while a green tick says all is done, and only later puts the page inside itself. Then it looks pleased.",
+   "symbol": "Green tick: saved, or claimed to be saved",
+   "computing": "A disk that says \"written\" while the data is still in its cache; a lying fsync",
+   "glance": "after a moment",
+   "flaws": "The tick shows for more than half the loop and then vanishes at the seam; easy to miss that it came too early, so it can read as plain \"saved\""
+  },
+  "reviewer": {
+   "card": 9,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "The disk hides the page behind its back, shows a green tick, and only then quietly puts the page away. That is exactly the little lie a write cache tells, and the shifty look makes it a character.",
+   "mend": "Hold the hidden page behind its back for longer with the tick up, so the gap between saying done and doing it is the joke.",
+   "flaw": "Nothing in the picture triggers the storing, so the flush that the text describes is not shown."
+  }
+ },
+ "cage-gerbil-userspace": {
+  "stranger": {
+   "card": 5,
+   "is": "A hamster or gerbil in a blue cage",
+   "happens": "It runs to one end, bumps the bars, turns round, runs to the other end and bumps those too. It never gets out.",
+   "symbol": "A small yellow burst at the bars each time it bumps them: a knock.",
+   "computing": "A container or sandbox: the ridged blue top and base look like a shipping container. Not a blind answer: background notes I was given with this task had already described this idea and its meaning.",
+   "glance": "at once",
+   "flaws": "The yellow burst sits partly outside the bars; otherwise nothing."
+  },
+  "reviewer": {
+   "card": 5,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "A gerbil runs about in a cage built like a blue shipping container and bumps off each end, so you understand it at once and the ribbed blue points to Docker. Userspace is the right place for it, since containers are ordinary programs that have been walled off.",
+   "mend": "Make the cage read more as a shipping container, for example with container doors at one end, so it isn't taken for a plain pet cage.",
+   "flaw": "The text goes a little too far: a container shares the machine's kernel and can be given folders and network ports, so it can reach what it is allowed to."
+  }
+ },
+ "sandbox-jerboa-runtime": {
+  "stranger": {
+   "card": 7,
+   "is": "A jerboa (long-eared desert mouse) in a glass tank with sand on the floor",
+   "happens": "It hops to one end, bumps the glass, turns round, hops to the other end and bumps that too. It never gets out.",
+   "symbol": "A small yellow burst at the glass each time it bumps: a knock.",
+   "computing": "A sandbox: the sand floor and glass walls say it. Not a blind answer: background notes I was given with this task had already described a rodent bumping its cage, meaning containerization.",
+   "glance": "at once",
+   "flaws": "The yellow burst sits partly outside the glass; otherwise nothing."
+  },
+  "reviewer": {
+   "card": 7,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "A jerboa hops about on sand inside a glass box and bumps the glass whenever it tries to leave, so the word sandbox is almost spelled out. It is simple and charming, and the runtime is where this kind of sandbox really sits.",
+   "mend": "Make it act differently from the caged gerbil, for example by playing or digging in the sand between bumps, because the two now move exactly alike.",
+   "flaw": "The glass is so clear that the box can look like an empty frame; only the edges and a tiny glint say there is a wall."
+  }
+ },
+ "panic-hen-kernel": {
+  "stranger": {
+   "card": 3,
+   "is": "A red chicken with two green bobble antennae",
+   "happens": "The chicken struts and pecks, then freezes and turns grey while its antennae flash. A circling arrow appears, the colour comes back and it carries on.",
+   "symbol": "A white circular arrow: restart or reload. The flashing green bobbles look like a heartbeat or a warning light.",
+   "computing": "A watchdog rebooting a hung system; the bobbles could be blinking status LEDs, as in a kernel panic",
+   "glance": "after a moment",
+   "flaws": "The arrow floats beside the head, attached to nothing. The purpose of the bobbles is unclear."
+  },
+  "reviewer": {
+   "card": 3,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A hen that goes stiff and grey with its lamps flashing, then only comes back after a restart arrow, says that everything stopped and nothing but a reboot helps. That is the point of a panic, whereas a hen that is merely startled and carries on would be untrue; the hen itself is funny at a glance.",
+   "mend": "Let the lamps blink several times while the hen is frozen, because the blinking is the detail people recognise.",
+   "flaw": "The text does not mention the restart that the picture shows, and Linux by default stays stopped until somebody restarts it."
+  }
+ },
+ "stone-sleeper-kernel": {
+  "stranger": {
+   "card": 3,
+   "is": "A sleeping stone garden lantern with a face and a little yellow bell on its side",
+   "happens": "It sleeps while red X badges bounce off it and pile up on the ground. Then its bell rings, it wakes up shocked, vanishes in a big puff of smoke, and a small fresh one comes out and grows back to full size.",
+   "symbol": "Z for asleep; red circles with a white X for errors; the ringing bell for an alarm; the smoke for a crash or a transformation.",
+   "computing": "Errors pile up unnoticed until an alarm goes off and the thing restarts itself, like a watchdog or a service being restarted.",
+   "glance": "after a moment",
+   "flaws": "Many signs at once (Z, X badges, bell, smoke). The X badges vanish with the smoke, and the big cloud hides everything for a beat."
+  },
+  "reviewer": {
+   "card": 3,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A stone lantern sleeps through every kill order thrown at it, and only when its bell rings do they take effect and it goes up in smoke. Anybody who has fought a stuck process will smile, and even without that, something that sleeps through everything reads straight away.",
+   "mend": "Show that the bell is the disk answering, for example with a small disk instead of a bell.",
+   "flaw": "The puff of smoke covers the whole picture, and the lantern is back straight after it as if it had survived. The red crosses vanish with the smoke. The text is slightly too absolute: some waits shown as state D on Linux can be ended by kill -9."
+  }
+ },
+ "raccoon-kernel": {
+  "stranger": {
+   "card": 8,
+   "is": "A raccoon washing written pages in a wooden tub",
+   "happens": "The raccoon takes a page of writing from a pile, dunks it in the tub until the ink comes off and the water turns blue, and puts the blank page on a second pile.",
+   "symbol": "Blue lines are writing; the blank page means it has been wiped clean",
+   "computing": "Wiping data so the space can be used again: zeroing memory pages or erasing a disk",
+   "glance": "at once",
+   "flaws": ""
+  },
+  "reviewer": {
+   "card": 8,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A raccoon takes a written page, washes the writing off in a tub and puts the blank page on a pile: you can see that a page is being wiped for reuse. Raccoons are known for washing things, so the animal suits the job, and the kernel is where this happens.",
+   "mend": "Have the clean page handed to somebody new instead of only stacked, if it can be done simply, because that is the reason for wiping it.",
+   "flaw": "The page hardly dips into the water, so it is held in front of the tub rather than washed in it."
+  }
+ },
+ "dormouse-kernel": {
+  "stranger": {
+   "card": 7,
+   "is": "A sleeping hamster or dormouse with acorns, plugged into a power post by a yellow cable",
+   "happens": "The hamster sleeps while plugged in, then the plug comes out, the light goes off and snow buries it and its acorns. The plug goes back in, the snow melts, and it wakes with everything still there.",
+   "symbol": "Zzz: asleep. Green light: power on. Snowflakes and a snow dome: frozen or hibernating.",
+   "computing": "Hibernate: the machine loses power with its state kept, and picks up where it was when power returns",
+   "glance": "after a moment",
+   "flaws": "The plug moves by itself with nobody pulling it. The snow dome is so smooth it could be an egg or an igloo."
+  },
+  "reviewer": {
+   "card": 7,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A sleeping dormouse gets snowed in with its plug pulled out, then the plug goes back in and it wakes with its acorns exactly where they were. That is hibernation in both senses at once, and the pulled plug shows that the power is really off and it is not just a nap.",
+   "mend": "Drop the snowflakes and let the mound simply rise, because plug, lamp, snow and acorns together are a lot for a small picture.",
+   "flaw": "The plug pulls itself out and puts itself back, and the cord seems to come out of the dormouse or its bed without a clear start. The acorns are easy to miss, so what is being saved hardly shows."
+  }
+ },
+ "heron-kernel": {
+  "stranger": {
+   "card": 2,
+   "is": "A heron standing over a tray of little cube creatures",
+   "happens": "One red cube swells up and squeezes its neighbours, so the heron leans down, plucks it out and swallows it. The others relax into the space, and then a new small red one is back in the tray.",
+   "symbol": "none",
+   "computing": "The out-of-memory killer: the process that grows too big gets killed.",
+   "glance": "at once",
+   "flaws": "The big cube shrinks a lot between the beak and the throat, and the new small red cube pops in at the very end."
+  },
+  "reviewer": {
+   "card": 2,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "One block swells until the tray is crammed, and the heron plucks out that one so the others have room again. That is the out-of-memory killer in one glance, in the kernel where it really happens, and the faces make it funny.",
+   "mend": "Let the tray look completely full just before the heron strikes, so it is clear that running out of room is the reason.",
+   "flaw": "The loop starts with four blocks and ends with three, so the red one has to pop back in. The swollen block also bulges past the tray and over its neighbours."
+  }
+ },
+ "cat-kernel": {
+  "stranger": {
+   "card": 3,
+   "is": "a glassy pale cat beside a padlocked black chest that leaks purple goo",
+   "happens": "The cat dips its paw in the purple puddle leaking from the locked chest and soaks the colour up through its body, then licks its paw. A circular arrow appears and the purple drains away, leaving it clean again.",
+   "symbol": "Padlock: secret contents. Circular arrow: restart or reset, which clears the cat.",
+   "computing": "Data leaking out of locked storage and being soaked up, then wiped by a reboot; a side-channel leak or malware living only in memory",
+   "glance": "had to work it out",
+   "flaws": "The chest looks more like a dark box or server than a chest; the puddle never shrinks though the cat drinks from it."
+  },
+  "reviewer": {
+   "card": 3,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A cat dips its paw in what leaks from a locked box, the stain spreads, licking does not shift it, and only the restart arrow clears it. Anybody who has seen a tainted kernel message will get it, and the cat is charming to everybody else.",
+   "mend": "Take the box away while the cat is still purple, to show the mark outlasting the driver.",
+   "flaw": "The box never leaves, so the text's point that the mark stays after the driver is removed is not shown."
+  }
+ },
+ "b6-ept-drawers-ept": {
+  "stranger": {
+   "card": 4,
+   "is": "A chest of drawers with goggly eyes and a yellow ball for a nose",
+   "happens": "It drops the yellow ball inside itself, then spins round to show a blue side where the drawers are numbered 3, 1, 2 instead of 1, 2, 3. The ball comes back out of the drawer marked 1, now in the middle, and it spins back to orange, pleased with itself.",
+   "symbol": "The numbers 1, 2, 3 on one side and 3, 1, 2 on the other: the same drawers in a different order.",
+   "computing": "Address mapping: one order on the outside and another underneath, as in virtual and physical memory. Also a shuffle or a sort.",
+   "glance": "had to work it out",
+   "flaws": "The ball seems to sink through the top and pop out through the drawer front rather than from an opened drawer. It reads as a nose, so its journey is easy to miss."
+  },
+  "reviewer": {
+   "card": 4,
+   "comes_across": "partly",
+   "verdict": "drop",
+   "version": "rev",
+   "reason": "The chest turns round to show the same numbered drawers in another order, which is a correct picture of the idea, but it needs the explanation. Without it you see a chest whose numbers shuffle, and the ball that goes in and comes out explains nothing.",
+   "mend": "Leave the ball out and let one numbered drawer open on the front while the same number opens in its other place on the back.",
+   "flaw": "The eyes face forward on both sides, so the back looks like a second front, and it is not clear that it has turned round at all."
+  }
+ },
+ "b6-ept-screen-ept": {
+  "stranger": {
+   "card": 6,
+   "is": "A walking picture of a pink flower with one eyeball on a stalk for a head",
+   "happens": "It strolls along looking about like a harmless flower painting. Then it flips to a spinning saw blade throwing sparks while the eye becomes a play button, and flips back to the innocent flower.",
+   "symbol": "The eye I take to mean being looked at; the green play triangle means running. The flower is harmless and the saw blade is dangerous.",
+   "computing": "Malware that looks harmless when you read it and does something else when it runs, like a trojan or a hidden code hook.",
+   "glance": "after a moment",
+   "flaws": "The flip to the blade and back is nearly instant, so it can look like two different creatures swapped. The sparks fly from the edge of the frame with nothing there being cut."
+  },
+  "reviewer": {
+   "card": 6,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The screen shows an innocent flower while the eye looks and a saw blade once the play sign comes up, which is exactly the trick: reading shows one thing, running does another. Somebody who knows hypervisors can get it, and anybody else still sees a two-faced thing with a nasty side.",
+   "mend": "Hold the saw blade and the play sign longer, so the switch between looking and running is seen as a pair.",
+   "flaw": "The middle post of the screen runs over the flower and the blade, so the picture looks stuck behind it."
+  }
+ },
+ "centipede-ept": {
+  "stranger": {
+   "card": 3,
+   "is": "A small blue caterpillar riding on the back of a big orange centipede",
+   "happens": "The big one walks along a row of tiles while the little one crawls up its back to the head, turns round and crawls back to the tail, over and over.",
+   "symbol": "none",
+   "computing": "Something small running inside or on top of something bigger, such as a loop inside a loop; only a loose link",
+   "glance": "after a moment",
+   "flaws": "The little one's legs sink into the big one's back, and it seems to flip direction with no turn. End tiles shrink and pop."
+  },
+  "reviewer": {
+   "card": 3,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A small caterpillar running up and down the back of a big one that is itself walking is a plain picture of a walk inside a walk, which is exactly what happens here. It is cheerful and easy to watch even if you never learn what it stands for.",
+   "mend": "Make the big one visibly take one single step only after each full run of the little one; now both just seem to walk at once.",
+   "flaw": "It reads as a caterpillar rather than a centipede, and the loose blocks at both ends of the floor look detached."
+  }
+ },
+ "big-slippers-ept": {
+  "stranger": {
+   "card": 1,
+   "is": "A little box-headed robot with an antenna in enormous red clown shoes or slippers",
+   "happens": "The robot stomps along on the spot over a moving floor of blue tiles, which look like keyboard keys. Big patches of floor turn green under and behind its feet, and tiles come and go at the ends.",
+   "symbol": "Green squares where it has stepped: I take them as footprints, or tiles it has claimed or switched on.",
+   "computing": "Something with a big footprint using up memory blocks; at first I thought of a keyboard being walked on.",
+   "glance": "after a moment",
+   "flaws": "Tiles at the two ends of the floor break off and pop in and out, and the floor looks ragged there. The white bits on the shoes are unclear: toes, socks or laces."
+  },
+  "reviewer": {
+   "card": 1,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A little robot in enormous slippers lights up a whole block of small tiles with each step, so you can see that one step covers many pages. It is funny on its own, and somebody who knows page tables can get to huge pages from the big square among small ones.",
+   "mend": "Make the lit square easier to see from under the slipper, with the small tile lines clearly merging into one.",
+   "flaw": "The slippers hide much of the lit squares, and tiles at the front edge of the floor hang loose from it."
+  }
+ },
+ "b6-ept-chalk-ept": {
+  "stranger": {
+   "card": 4,
+   "is": "A tin can on three legs with eyes and pink feet, like a paint tin or soup can",
+   "happens": "The can hops along a row of tiles, leaving pink footprints on the ones it lands on. At the end it looks back, and the marked tiles all lift out and are cleared away, then it does the same going the other way.",
+   "symbol": "Pink splodged tiles: marked or dirty blocks. They fly off to be taken away.",
+   "computing": "Dirty pages being marked and then flushed, or mark-and-sweep garbage collection",
+   "glance": "after a moment",
+   "flaws": "When the marked tiles lift, one hangs below the row under the can's feet and another overlaps the can; the can is close to the edge of the picture."
+  },
+  "reviewer": {
+   "card": 4,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A paint pot with wet feet hops along a row of clean tiles and leaves pink on just the ones it touched, so you see at a glance which ones changed. Somebody who knows this layer will get marked pages from that straight away.",
+   "mend": "Make the lifting of the pink tiles say more clearly that only those are being taken along, or leave it out; a tile rising by itself is a puzzle.",
+   "flaw": "The pink tiles turn clean again all at once between the two halves of the loop, without anything visibly clearing them."
+  }
+ },
+ "tile-hopper-ept": {
+  "stranger": {
+   "card": 2,
+   "is": "A round orange fox or kangaroo-like hopper on a moving belt of tiles",
+   "happens": "It hops in place while the tiles slide along under it, until it reaches a gap. It stops with an exclamation mark, a green tile drops in to fill the gap, and it hops on.",
+   "symbol": "Yellow exclamation mark: something is missing or wrong. The green tile is the missing piece being delivered.",
+   "computing": "A page fault or cache miss: the next block is not there, everything waits, it gets loaded, then work goes on",
+   "glance": "after a moment",
+   "flaws": "Tiles shrink away and pop in at the ends of the belt and float a little loose from it."
+  },
+  "reviewer": {
+   "card": 2,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "A little hopper stops at a gap, waits while a tile is flown in from above, and then hops on: that is the whole idea in one simple action. Anybody enjoys it as a small game, and somebody who knows the layer sees missing memory being filled in so that the same step can go on.",
+   "mend": "Let the hopper try the hop, bounce back from the gap and then make the same hop again, so that the retry shows.",
+   "flaw": "Tiles at the two ends of the row shrink to specks and pop in and out beyond the tray."
+  }
+ },
+ "slip-mouth-kernel-entry": {
+  "stranger": {
+   "card": 12,
+   "is": "a red British pillar box with one eye and two little hands",
+   "happens": "A letter goes in its slot, it blinks, and it spits out a yellow ticket saying -2; the next letter comes back as -13.",
+   "symbol": "Yellow tickets with -2 and -13: a negative number as the reply, so a score, a penalty or an error code.",
+   "computing": "Error codes: a request answered only with a negative number, like the kernel returning -ENOENT or -EACCES.",
+   "glance": "after a moment",
+   "flaws": "The letter and the tickets float beside the box; no hand really holds them. The ticket covers the slot and hand as it comes out."
+  },
+  "reviewer": {
+   "card": 12,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A red post box hands out a slip saying -2, then one saying -13. Anyone who has read system call results will recognise those numbers with a grin, and the kernel's door is where they are handed back.",
+   "mend": "Show a letter going in before each slip comes out, so it is clear the number is an answer to a request.",
+   "flaw": "No request is visible, so to anybody who doesn't know the numbers it is only a post box giving out numbers."
+  }
+ },
+ "ring-lizard-kernel-entry": {
+  "stranger": {
+   "card": 8,
+   "is": "a striped lizard or snake with legs, curled into a ring and running round through a gate",
+   "happens": "The lizard runs round and round in its ring, passing through a metal frame, while green and blue balls ride on it and drop on and off. I could not tell you what the goal is.",
+   "symbol": "green and blue balls: two kinds of thing being carried; yellow line: a finish line or a reading line",
+   "computing": "a ring buffer, or a token ring, only because of the ring",
+   "glance": "had to work it out",
+   "flaws": "Too crowded: ring, frame, legs and balls all overlap. The balls float in the air, change size and pass over the body, and the head and tail are hard to find."
+  },
+  "reviewer": {
+   "card": 8,
+   "comes_across": "no",
+   "verdict": "drop",
+   "version": "v1",
+   "reason": "A lizard bent into a ring, a gate and coloured balls do not add up to a story without the caption. You need to be told that the gate is the kernel and what each colour means, and that is too much for a creature seen in passing.",
+   "mend": "If you want the idea, start again with one plain picture: a tray of requests going through a hatch and coming back as answers in one go.",
+   "flaw": "The balls change from blue to green in mid-roll with no visible cause, and the ring passes tightly through the gate posts. It also shows one ring carried across, while the real queues are shared and stay put."
+  }
+ },
+ "card-swapper-kernel-entry": {
+  "stranger": {
+   "card": 1,
+   "is": "An inspector in a hat and monocle, holding a red rubber stamp",
+   "happens": "He checks a picture of a coffee cup and approves it, then looks away while a purple hand swaps it for a picture of a bomb. He stamps the bomb without looking and it blows up in his face.",
+   "symbol": "Green tick: checked and approved. Bomb picture: the thing is now dangerous.",
+   "computing": "Time-of-check to time-of-use, a race condition: checked one thing, used another",
+   "glance": "at once",
+   "flaws": "The purple swapper is only a sliver behind the card, so who it is stays unclear; the hat is a ragged blob"
+  },
+  "reviewer": {
+   "card": 1,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The inspector approves a picture of a cup, a hand swaps it for a bomb behind their back, and the stamp sets it off. Check, swap, use: that is the bug, told as a small joke.",
+   "mend": "Make the tick larger and leave it up until the swap, since it is the check the whole joke rests on.",
+   "flaw": "The stamp never clearly touches the picture before the explosion."
+  }
+ },
+ "dangling-shadow-userspace": {
+  "stranger": {
+   "card": 13,
+   "is": "a bent blue arm with a white gloved finger, pointing down like a desk lamp at a folder",
+   "happens": "The finger points at a folder on a marked spot. The folder walks away, the finger goes on pointing at the empty spot, pokes it, is puzzled, and then the folder comes back.",
+   "symbol": "question mark: where did it go?; white outline: the place where it used to be",
+   "computing": "a dangling pointer or a broken shortcut: it still points where the thing no longer is",
+   "glance": "at once",
+   "flaws": "The folder shrinks away to nothing instead of leaving. The arm grows out of the ground without a body."
+  },
+  "reviewer": {
+   "card": 13,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A pointing hand keeps pointing at the spot after its folder has walked off, pats the empty square and wonders. That is a broken shortcut in one look, and the puzzled hand is endearing.",
+   "mend": "Let the folder walk away at full size so its leaving is seen.",
+   "flaw": "The folder shrinks to a speck as it leaves and comes back the same way."
+  }
+ },
+ "gauge-crab-kernel-vfs": {
+  "stranger": {
+   "card": 16,
+   "is": "an orange toy truck with eyes hopping between two railway tracks",
+   "happens": "The truck sits on a narrow yellow track marked ext4, jumps to a wider blue one marked NTFS while its wheels spread out to fit, then jumps back and pulls them in again.",
+   "symbol": "Pairs of teal arrows pointing apart and then together: the wheels getting wider and narrower. The signs name two file systems.",
+   "computing": "A file system driver, or the layer that lets one program work with different file systems by adapting to each.",
+   "glance": "after a moment",
+   "flaws": "The signs cover the front of the tracks and part of the wheels, so the change of width is hard to see without the arrows."
+  },
+  "reviewer": {
+   "card": 16,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "One trolley hops between a wide track marked NTFS and a narrow one marked ext4, and its wheels adjust each time. One way of travelling, whatever file system lies below: the labels make it plain, and it is just what this layer does.",
+   "mend": "Drop the blue-green arrows; the wheels moving in and out say it already.",
+   "flaw": "The signs sit in front of the trolley and hide its wheels, which are the part that changes."
+  }
+ },
+ "lost-found-sack-kernel-vfs": {
+  "stranger": {
+   "card": 7,
+   "is": "a cardboard box with eyes labelled lost+found",
+   "happens": "A lightning bolt knocks the name tag a.txt off a page. The box sticks a number, #12, on the nameless page and puts it inside itself beside #11.",
+   "symbol": "Lightning bolt: a crash or power cut. The #12 tag: a number in place of the lost name.",
+   "computing": "The lost+found folder, where fsck puts orphaned files under their inode numbers after a crash",
+   "glance": "at once",
+   "flaws": "The name tag slides down and vanishes on the page; a new a.txt pops in from the right at the end."
+  },
+  "reviewer": {
+   "card": 7,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "Lightning knocks the name off a file, and a box marked lost+found gives it a number and tucks it away. It is almost a literal picture of what happens after a crash, and the box looks friendly.",
+   "mend": "Start with the file standing on its own, away from the box, so the box does not seem to hold it before the crash.",
+   "flaw": "The box's hand floats free of its arm in several stills."
+  }
+ },
+ "mount-pot-kernel-vfs": {
+  "stranger": {
+   "card": 3,
+   "is": "A flowerpot with eyes and a little sapling of blue folders",
+   "happens": "The pot hops onto a branch of a big tree that grows yellow folders. Sitting there, it sprouts its own blue folders, then shrinks back and hops off again.",
+   "symbol": "Folders as leaves: a directory tree. Blue against yellow: a different tree attached to the main one.",
+   "computing": "Mounting a filesystem at a mount point, then unmounting it",
+   "glance": "at once",
+   "flaws": "The full-grown blue folders bump into the yellow ones; the regrown tree collapses very suddenly"
+  },
+  "reviewer": {
+   "card": 3,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "Folders for leaves make it a file tree at once, and a small pot that hops onto a branch and opens its own blue folders is exactly what mounting a disk does. Without the folders it is only a plant sitting on a stump.",
+   "mend": "Leave a little more air between the blue folders and the yellow ones, so the two trees stay apart when the small one opens.",
+   "flaw": "The rightmost blue folder touches the yellow ones when the small tree is open."
+  }
+ },
+ "made-on-look-kernel-vfs": {
+  "stranger": {
+   "card": 19,
+   "is": "a sleeping green book on wooden legs labelled '0 B', and a small purple creature looking at it",
+   "happens": "When the little one looks, the book opens on an empty page, draws the little one's portrait with the time under it, then the drawing fades and the book shuts. The next look gives the same portrait with a new time.",
+   "symbol": "0 B: zero bytes, empty; the red time: made at that moment",
+   "computing": "a file in /proc: it has size zero and its contents are made up only when somebody reads it",
+   "glance": "had to work it out",
+   "flaws": "The portrait looks like a skull, so at first I took the time for a time of death. The '0 B' reads as '08' or 'OB'."
+  },
+  "reviewer": {
+   "card": 19,
+   "comes_across": "partly",
+   "verdict": "drop",
+   "version": "rev",
+   "reason": "A walking book that draws its reader and the time when opened is charming, but almost nobody would get from there to the files Linux writes on the spot. The one real clue, a size of zero, is a small label that is gone as soon as the book opens.",
+   "mend": "Keep the zero-size label in view while the page fills itself in, and leave out either the portrait or the time.",
+   "flaw": "The writing fades to a pale trace, so the page is hard to read just when it matters."
+  }
+ },
+ "cloakroom-crow-kernel-vfs": {
+  "stranger": {
+   "card": 2,
+   "is": "A crow at a numbered coat rack, like a cloakroom attendant",
+   "happens": "It hangs a sheet of paper on hook 3 and walks off with the number 3 tag. Later it brings the tag back and gets the paper again.",
+   "symbol": "Yellow number tags: cloakroom tickets for the hooks. 0, 1 and 2 are already taken by coats.",
+   "computing": "File descriptors: you hand over a file and get back the lowest free number, with 0, 1, 2 already in use",
+   "glance": "after a moment",
+   "flaws": "The paper pops into its beak and the tag grows out of nothing at the end of the beak"
+  },
+  "reviewer": {
+   "card": 2,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "Hand in a file, get number 3 because 0, 1 and 2 are taken: anybody who knows file descriptors will get it, and a cloakroom is a picture everyone understands. One calm bird and one rack.",
+   "mend": "Have somebody else hand over the file and take the number, or let the number leave the picture, so it is clear that the program gets it.",
+   "flaw": "The paper and the number tag appear and shrink away at the tip of the beak, and the crow stands in front of the rack's right post and the 4 tag."
+  }
+ },
+ "two-name-page-kernel-vfs": {
+  "stranger": {
+   "card": 7,
+   "is": "a sheet of paper with a face hanging from a wooden frame by two name tags",
+   "happens": "Scissors cut the first tag, and the paper swings but still hangs from the second. They cut the second and the paper falls and goes up in a puff. Then a new one appears with both tags.",
+   "symbol": "scissors: removing a name; name tags: file names; puff of dust: gone",
+   "computing": "hard links: a file has two names and is only deleted when the last name is unlinked",
+   "glance": "at once",
+   "flaws": "The new paper and tags grow out of nowhere in the middle of the frame."
+  },
+  "reviewer": {
+   "card": 7,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "One page hangs from two name tags; cut one and it still hangs, cut the last and it is gone. It is about the clearest picture of hard links I can think of, and the page's calm face makes it funny.",
+   "mend": "Let the page and tags drop in from the beam at the start of the loop and not grow out of a small dot.",
+   "flaw": "The whole set reappears by scaling up in mid-air."
+  }
+ },
+ "walrus-runtime": {
+  "stranger": {
+   "card": 18,
+   "is": "a walrus with a big yellow box on its head, on a shelf with three blue boxes",
+   "happens": "It tries to put the big box down but there is no gap wide enough between the blue ones. It shoves the blue boxes together against the end, and now the big box fits.",
+   "symbol": "none; small scrape marks on the floor where the boxes were",
+   "computing": "memory compaction or defragmentation: closing small gaps to make one big one",
+   "glance": "at once",
+   "flaws": "The big box hovers above the head and in front of the face rather than resting on it, and at the end it is picked up again so the job looks undone."
+  },
+  "reviewer": {
+   "card": 18,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The big box does not fit between the small ones, so the walrus shoves them together and then it does. That is memory compaction without a word, and it now lives with the operating system's memory, as you asked.",
+   "mend": "",
+   "flaw": "There is plenty of open floor behind the walrus, so the big box could have gone there all along."
+  }
+ },
+ "mm-wire-kernel-mm": {
+  "stranger": {
+   "card": 23,
+   "is": "a glass display case or cage with eyes, holding the dashed outline of a parcel",
+   "happens": "An empty frame with a dotted box shape inside waits, then reaches in and touches it, and the outline pops into a real yellow box; it dozes, and the box lifts out through the top, leaving the outline again.",
+   "symbol": "Dashed outline: something promised but not there yet. Small flash when it becomes real.",
+   "computing": "Memory promised but only made real on first touch: demand paging or lazy allocation.",
+   "glance": "had to work it out",
+   "flaws": "The box passes straight through the top bars as it leaves. The eyes hang on the bar and the thin arm is easy to miss."
+  },
+  "reviewer": {
+   "card": 23,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A dotted outline of a box sits on the shelf until a hand touches it, and at that touch it turns solid. Promised first, real on first touch: that is demand paging without a word, in the layer that does it.",
+   "mend": "End with the box fading back to its dotted outline, so 'taken back' reads as well.",
+   "flaw": "At the end the box floats up through the top of the frame, which looks like passing through the bars, and the hand is small and easy to miss."
+  }
+ },
+ "cow-kernel-mm": {
+  "stranger": {
+   "card": 2,
+   "is": "a cow with a head at each end",
+   "happens": "One end eats an orange flower and gets an orange spot, and the cow splits into two cows, only one with the orange spot. The spot fades, the two join up again and the flower grows back.",
+   "symbol": "The orange patch = the thing it ate, the change only that copy has",
+   "computing": "copy-on-write (COW): shared until one side changes",
+   "glance": "after a moment",
+   "flaws": ""
+  },
+  "reviewer": {
+   "card": 2,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The two-headed cow splits in two only when one half eats something that changes it, and only the changed half gets the orange patch. The pun on COW does half the work, and memory management is where this happens.",
+   "mend": "Let the pair stay apart a little longer before they merge, because two changed copies do not normally become one again.",
+   "flaw": "The rejoining at the end has no counterpart in real copy-on-write; the text does not mention it."
+  }
+ },
+ "runaway-quill-mm-kernel-mm": {
+  "stranger": {
+   "card": 8,
+   "is": "a blue ink bottle with a quill on a wooden dock, looking like a small angel with a halo and a wing",
+   "happens": "It writes a pale line along the boards until it runs into a red and white barrier, a red X pops up, and it backs away taking its line with it, never reaching the green patch beyond.",
+   "symbol": "A red X over a striped barrier: not allowed, stop.",
+   "computing": "A bounds check or memory protection stopping a write past the end.",
+   "glance": "after a moment",
+   "flaws": "The quill reads as a wing. The pale writing on brown is hard to see and looks like spilt water, and it rubs itself out."
+  },
+  "reviewer": {
+   "card": 8,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "The same ink pot runs up to a striped barrier and gets a red cross, and the writing beyond stays clean. It is a guard page plainly told, in the memory layer where it belongs, and it answers your wish to meet the pot there too.",
+   "mend": "Use the same two pages and the heart as the overflowing pot in Libraries, so players see that this time the neighbour is saved.",
+   "flaw": "The barrier is a thin fence, while the text describes a whole strip of forbidden memory."
+  }
+ },
+ "book-gap-mm-kernel-mm": {
+  "stranger": {
+   "card": 12,
+   "is": "a little yellow box man carrying a double red crate along a row of blue crates",
+   "happens": "He tries to put his two-wide red crate into a one-wide gap, gets a red X, tries the other gap, gets another X, and is left holding it.",
+   "symbol": "red X: it doesn't fit",
+   "computing": "memory fragmentation: enough free space in total, but no gap big enough",
+   "glance": "at once",
+   "flaws": "The blue crates hide his legs, and the gaps are shallow and easy to miss until they light up"
+  },
+  "reviewer": {
+   "card": 12,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "Two gaps of one, a box of two, and a red cross at each: anybody can see the problem, and it is exactly what memory fragmentation is. It is the kind of picture that teaches the term without words.",
+   "mend": "Let the lit gaps stay bright all through, so you see from the start that there are two of them",
+   "flaw": "The porter's legs sink behind and into the blue blocks as it walks along them"
+  }
+ },
+ "two-armed-juggler-kernel-mm": {
+  "stranger": {
+   "card": 13,
+   "is": "A stressed little round fellow holding two coloured pages between a screen and a shelf",
+   "happens": "It only has two hands and always wants the page it just put away, so it runs back and forth to the shelf swapping yellow for blue. It gets redder and sweatier while the screen stays at 0%.",
+   "symbol": "0%: no work getting done. Thought bubble: the page it needs now. Sweat and red: overheating.",
+   "computing": "Thrashing: memory too small, so it swaps pages in and out and makes no progress",
+   "glance": "after a moment",
+   "flaws": "The 0% screen is tiny and reads as \"0X\"; many small parts; the red fades abruptly at the loop seam"
+  },
+  "reviewer": {
+   "card": 13,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "It can hold two pages, always needs the third, and runs to and from the shelf getting redder while the work stays at 0%. That is thrashing told honestly, and the panic is funny, though it takes one full round to follow.",
+   "mend": "Drop the green page, which never moves, or let it take part, so there is less to keep track of.",
+   "flaw": "It is called a juggler but never juggles, and the 0% sign is small and far from the action."
+  }
+ },
+ "sch-sofa-kernel-sched": {
+  "stranger": {
+   "card": 5,
+   "is": "A big purple sofa with eyes and little legs, and three small coloured blocks queueing behind it",
+   "happens": "The sofa slowly squeezes through a doorway while three little ones wait behind it. Once it is through they dash past, and then the whole thing happens again the other way.",
+   "symbol": "none",
+   "computing": "A slow big job holding up quick small ones: head-of-line blocking or the convoy effect",
+   "glance": "after a moment",
+   "flaws": "The sofa and the door post overlap confusingly, so it is hard to tell whether it goes through the door or past it. The small ones seem to pass through or under the sofa as they dash by."
+  },
+  "reviewer": {
+   "card": 5,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A big slow sofa squeezing through a narrow doorway while three quick little toys pile up behind it is a situation everybody has stood in, and it matches one long job hogging the processor. The doorway and the queue are what make it a convoy; a lone toy bumping into a sofa only looks like a quarrel.",
+   "mend": "Let the three toys zip through the doorway in an instant once the sofa is out, so the unfairness of their wait is obvious.",
+   "flaw": "The toys and doorway are small and overlap the sofa at the turn, so it gets crowded there."
+  }
+ },
+ "sch-tongs-kernel-sched": {
+  "stranger": {
+   "card": 1,
+   "is": "two one-eyed walking-arm creatures, one orange and one blue, each holding a coloured ball",
+   "happens": "They walk up to each other and each grabs for the other's ball while keeping its own, and they lock up. Then the blue one vanishes in a puff of smoke, the orange one gets both balls, and the blue one comes back.",
+   "symbol": "a padlock that clicks shut over them (stuck, neither can move) and springs open when one is gone; a puff of smoke for being killed",
+   "computing": "deadlock, broken by killing one of the two processes",
+   "glance": "after a moment",
+   "flaws": "The tangle of hands and balls in the middle is hard to separate; the small red mark on the blue one just before the puff is easy to miss."
+  },
+  "reviewer": {
+   "card": 1,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "Two creatures each hold a ball and grab for the other's, and they stand locked together until one of them is removed. Anyone who knows deadlock will see it, and it belongs in the scheduler.",
+   "mend": "Make the red cross larger and put it above the blue one's head, because at the moment it is a speck on its body.",
+   "flaw": "The red cross is barely visible, so the blue one seems to turn into a puff for no reason."
+  }
+ },
+ "sheep-kernel-sched": {
+  "stranger": {
+   "card": 22,
+   "is": "five coloured sheep asleep in a ring",
+   "happens": "A single tuft of grass sprouts, all five sheep wake and rush at it, the white one eats it, and the others turn away with nothing and go back to sleep.",
+   "symbol": "none; the grass is the one prize everybody woke for.",
+   "computing": "The thundering herd: every waiting process wakes for one event and only one gets it.",
+   "glance": "at once",
+   "flaws": "The sheep overlap one another when crowded round the grass."
+  },
+  "reviewer": {
+   "card": 22,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A sleeping flock wakes for one tuft of grass, one sheep eats it, and the rest turn away with nothing. It is the textbook problem told by sheep, pleasant even without the meaning, and waking sleepers is the scheduler's business.",
+   "mend": "Bring back the small Z signs over the sleeping sheep, so waking for nothing is plain.",
+   "flaw": "The grass grows up right in front of the white sheep's face, so it seems to have an unfair head start."
+  }
+ },
+ "tortoise-kernel-sched": {
+  "stranger": {
+   "card": 1,
+   "is": "a tortoise with a key in its mouth and a red bird wearing a crown",
+   "happens": "The bird lends its crown to the slow tortoise, which then hurries over and hands the key to the bird. The bird gets its crown back and hops happily, and the tortoise wanders off the other way with a key.",
+   "symbol": "crown: importance or priority; key: a lock being held; white dashes: sudden speed",
+   "computing": "priority inheritance: a low-priority task holding a lock is boosted until it gives the lock up",
+   "glance": "after a moment",
+   "flaws": "After the handover the tortoise has a key in its mouth again and the bird's key is gone, with no visible exchange. The crown jumps between heads."
+  },
+  "reviewer": {
+   "card": 1,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A crowned bird waits for the key a slow tortoise is carrying, lends it the crown, and the tortoise speeds up. That is the whole idea in one short scene, and it is pleasant even if you do not know the term.",
+   "mend": "Hold the moment when the crown passes from the bird to the tortoise a little longer, since the whole meaning hangs on it.",
+   "flaw": "After handing over the key the tortoise turns round and has the key again, with nothing showing how it got it back."
+  }
+ },
+ "b6-r1-key-ring-1": {
+  "stranger": {
+   "card": 14,
+   "is": "Three spinning-top toys with faces, and one golden key",
+   "happens": "Two tops spin while the one with the key stands still and smiles. The key hops from one top to the next, and whoever has it stops spinning while the others whirl.",
+   "symbol": "Gold key: the one permission to go; only one can hold it. Whirl lines: spinning in place.",
+   "computing": "A spinlock: the others spin while they wait for the lock",
+   "glance": "after a moment",
+   "flaws": "The tops overlap each other and it is crowded; the key can be read as a wind-up key, which makes it odd that the one with the key is the one standing still"
+  },
+  "reviewer": {
+   "card": 14,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "One top has the key and stands calm, the others spin until the key reaches them: spinning tops for a spinlock is a plain, happy pun that also gets the behaviour right. The contented face on the holder makes the difference clear.",
+   "mend": "Move the tops further apart so that their spin lines do not run into each other.",
+   "flaw": "The spin lines and loose white bits of the eyes cross the neighbouring tops, and the holder balances upright without spinning."
+  }
+ },
+ "arch-mosaic-kernel-arch": {
+  "stranger": {
+   "card": 10,
+   "is": "a square face made of nine coloured tiles, like a toy block puzzle",
+   "happens": "A gold star floats by; the face shuts its eyes and its tiles come off one by one and stack into one tall thin column. The star passes, and the tiles go back into the square.",
+   "symbol": "a gold four-pointed star: magic, something shiny, or the AI sparkle",
+   "computing": "flattening a grid into one long line, like a 2D array in memory, or cutting a picture into patches for an AI model",
+   "glance": "had to work it out",
+   "flaws": "The column no longer reads as a creature. The star has no visible link to the change, and it shrinks to a dot and vanishes mid-air."
+  },
+  "reviewer": {
+   "card": 10,
+   "comes_across": "no",
+   "verdict": "drop",
+   "version": "rev",
+   "reason": "Coloured tiles that make a face pile up into a pole and then become a face again. Even somebody who knows about saving registers would see a sliding puzzle and a star, so it is too abstract to work at a glance.",
+   "mend": "If it stays, show a creature putting down what it holds in a pile, dealing with the spark, and picking everything up again.",
+   "flaw": "The face is hard to read as a face, and the spark drifts beside it without seeming to cause anything."
+  }
+ },
+ "arch-sign-kernel-arch": {
+  "stranger": {
+   "card": 9,
+   "is": "a flip clock on legs with eyes on top",
+   "happens": "It shows 19, flips only the first digit so it reads 29 and gets a red X, then flips the second digit to make 20 and gets a green tick.",
+   "symbol": "Red X for the wrong number, green tick for the right one.",
+   "computing": "A torn read, or a counter whose digits do not change together: for a moment you read a value that never existed.",
+   "glance": "after a moment",
+   "flaws": ""
+  },
+  "reviewer": {
+   "card": 9,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The counter goes from 19 to 20 but is caught halfway at 29, a number that never existed, which gets a cross and then a tick once it settles. That is a torn read in the plainest form there is, and the two-step number makes it easy to get.",
+   "mend": "Hold the half-changed 29 a little longer, since the whole joke is in that number.",
+   "flaw": "Nobody is seen reading, so the 'throws it away and reads again' part rests on the text alone."
+  }
+ },
+ "arch-tumble-kernel-arch": {
+  "stranger": {
+   "card": 4,
+   "is": "a lamp post with three basketball hoops, one above the other",
+   "happens": "A ball drops through all three nets, tearing each one, and hits the floor. The lamp post goes dark, a restart arrow spins, and it comes back with whole nets.",
+   "symbol": "a big yellow circular arrow: restart or reboot",
+   "computing": "three safety nets failing in a row and then a reset: a triple fault",
+   "glance": "after a moment",
+   "flaws": "Hardly a creature: the face is one black dot on a lamp. The torn nets are small and easy to miss, and the arrow covers everything"
+  },
+  "reviewer": {
+   "card": 4,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "Three nets, three tears, lights out and a restart arrow: anyone who has heard of a triple fault will get it, and anyone else still sees a small story of three failed catches. It is plain and in the right place.",
+   "mend": "Let the lamp head look down at each miss, so it is a creature and not only a stand",
+   "flaw": "It barely reads as a creature; it looks like a triple basketball hoop"
+  }
+ },
+ "arch-shutter-kernel-arch": {
+  "stranger": {
+   "card": 10,
+   "is": "a brass horn or bell on legs with eyes and a red no-entry lid",
+   "happens": "It shuts its lid and its eyes while a yellow spark bumps against the closed lid and waits. When the lid opens the spark goes in and the creature jumps with a surprised exclamation mark.",
+   "symbol": "No-entry sign: not now, do not disturb. Spark: a signal waiting outside. Exclamation mark: it finally got it.",
+   "computing": "Masking interrupts: a pending interrupt is held off and handled as soon as they are enabled again",
+   "glance": "after a moment",
+   "flaws": "The creature is hard to name (horn, bell or cannon); the spark appears from nowhere."
+  },
+  "reviewer": {
+   "card": 10,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "An ear trumpet shuts its no-entry lid, a spark knocks and has to wait, and when the lid opens the spark gets in and is noticed. Late but not lost is the heart of masked interrupts, and it shows without words.",
+   "mend": "Make the ear look more like an ear, because at first glance it is a gramophone horn or a megaphone.",
+   "flaw": "The shape reads as something that makes noise, not something that listens."
+  }
+ },
+ "fair-jug-kernel-sched": {
+  "stranger": {
+   "card": 14,
+   "is": "a tall jug on legs pouring water into three glasses with little faces",
+   "happens": "The jug walks behind the glasses and tops up whichever is lowest, a bit at a time, until all three are full. It closes its eyes contentedly, and the glasses are drained again.",
+   "symbol": "none",
+   "computing": "sharing something out fairly: a load balancer or a fair scheduler giving to whoever has least",
+   "glance": "after a moment",
+   "flaws": "The jug's legs are hidden behind the glasses, so it seems to stand on them. The water drops back suddenly at the end."
+  },
+  "reviewer": {
+   "card": 14,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "A jug looks over three glasses and always pours into the emptiest one until all are level. Fairness is clear with no signs at all, and it belongs exactly where the system shares out processor time.",
+   "mend": "Let the jug stand clearly behind the glasses so its legs do not end among them.",
+   "flaw": "The jug looks as if it floats on or stands in the glasses."
+  }
+ },
+ "shim-bot-drivers": {
+  "stranger": {
+   "card": 18,
+   "is": "a one-eyed box robot, like a wonky washing machine, with one short leg",
+   "happens": "It rocks back and forth because one leg is too short, then reaches out, pulls a wedge under the short leg, stands level with a green tick, and later the wedge goes away and it wobbles again.",
+   "symbol": "Green tick: now it is right.",
+   "computing": "A shim: a small piece slipped in between so things fit.",
+   "glance": "after a moment",
+   "flaws": "The wedge slides back out on its own near the end. The short foot looks sunk into the wedge in places."
+  },
+  "reviewer": {
+   "card": 18,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "sign",
+   "reason": "A lopsided box with one short leg gets a wedge under it, stands level and is content. The tilt makes the fault visible straight away, and a permanent little prop for something that can't be repaired is a fair picture of a driver workaround. The step from box to faulty device needs a hint, though.",
+   "mend": "Give the box a plug or a port so it reads as a piece of hardware.",
+   "flaw": "The faulty box fetches its own wedge, while in truth it is the driver that supplies the workaround."
+  }
+ },
+ "gecko": {
+  "stranger": {
+   "card": 21,
+   "is": "A bright blue gecko on a wall with a plug-in pink striped tail",
+   "happens": "Its tail comes unplugged, it carries on a bit without it, then backs up and plugs the tail in again with a green flash.",
+   "symbol": "USB-style plug and socket: a part you can pull out. Green sparks: connected again.",
+   "computing": "Hot-plugging a USB device while the machine keeps running",
+   "glance": "at once",
+   "flaws": "Nothing pulls the tail off, it just parts; the gecko barely moves; the loose wall lines look like stray scratches"
+  },
+  "reviewer": {
+   "card": 21,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A gecko whose tail pulls out like a plug and clicks back in while it carries on is a happy fit, since geckos really do drop their tails. The large plug and socket make it clear before anything moves.",
+   "mend": "Let the gecko walk on while the tail is off, because carrying on without it is the whole point of hot-plugging.",
+   "flaw": "The gecko only stands and waits while unplugged, although the text says that it carries on."
+  }
+ },
+ "replay-reel-bus-fabric": {
+  "stranger": {
+   "card": 1,
+   "is": "a smiling yo-yo or thread spool with legs, carrying gift boxes",
+   "happens": "It sends a present out along its string, the present arrives black and broken with a red cross, and it looks sad. Then it takes the spare present off its head and sends that one, which gets a green tick.",
+   "symbol": "Red cross: delivery failed. Green tick: the second try worked.",
+   "computing": "Resending a lost or corrupted packet; retry with a kept copy",
+   "glance": "at once",
+   "flaws": "The spare box on the head is back at the end without being seen to arrive."
+  },
+  "reviewer": {
+   "card": 1,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A parcel goes out, comes back broken, and the spare is sent instead: that is retry in one plain story, and the smile, frown and smile carry it even without the cross and tick.",
+   "mend": "Leave a copy on its head until the tick appears, because the real link keeps its copy until the other end confirms.",
+   "flaw": "The spare itself is sent off, so no copy is held during the second try, which contradicts the text."
+  }
+ },
+ "all-ones-bus-fabric": {
+  "stranger": {
+   "card": 21,
+   "is": "an empty pink picture frame on legs with one eye on top, a bit like an expansion card with nothing in it",
+   "happens": "The empty frame tilts as a question mark appears, looks into itself, and then big yellow letters FF FF fill it for a while before it goes empty again.",
+   "symbol": "Blue question mark: somebody is asking, or it is confused. FF FF in yellow: the answer, all ones.",
+   "computing": "Reading an empty slot or missing device and getting back FFFF, as on a PCI bus.",
+   "glance": "had to work it out",
+   "flaws": "It looks like a frame rather than a missing card. The question mark hangs off its corner, so it is not clear who asks."
+  },
+  "reviewer": {
+   "card": 21,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The hollow outline of a card is asked something and answers FF FF. People who have debugged hardware will smile at once, because that is just what a missing card tells you; for others it is an odd empty frame, so it only just earns its place.",
+   "mend": "Set the hollow card in a slot with a dotted outline, so it reads as a card that is not there.",
+   "flaw": "It walks about with an eye and solid gold contacts, so it looks present rather than missing. The picture shows FF FF while the text says 0xFFFFFFFF."
+  }
+ },
+ "eels-bus-fabric": {
+  "stranger": {
+   "card": 20,
+   "is": "two eels, a purple one and an upside-down yellow one, swimming as mirror images",
+   "happens": "The two eels wriggle side by side in opposite waves with a green measure between their noses. Lightning strikes both, they jolt and shut their eyes together, and the distance between them never changes.",
+   "symbol": "the lightning is a shock or interference; the green double arrow is a distance that stays the same",
+   "computing": "a differential pair: noise hits both wires and the difference between them stays the same",
+   "glance": "after a moment",
+   "flaws": "The upside-down eel looks like a mistake or a dead fish at first"
+  },
+  "reviewer": {
+   "card": 20,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "Two mirror-image eels with the gap between them measured, knocked by the same bolt while the gap stays put, is a differential pair as a hardware person would draw it. The eels swim nicely even for those who miss the point.",
+   "mend": "Make the knock bigger, so it is plain that both moved and the gap did not",
+   "flaw": "The shove from the bolt is so small that the bolt seems to do nothing"
+  }
+ },
+ "centipede-bus-fabric": {
+  "stranger": {
+   "card": 20,
+   "is": "an orange centipede carrying a sign that says x16",
+   "happens": "The centipede marches along until its back half goes grey and drops off, and the sign flips to a red x8. It walks on with half its body, then the back half joins up again and the sign says x16.",
+   "symbol": "x16 turning to a red x8 = half of it lost",
+   "computing": "a PCIe link dropping from 16 lanes to 8 and still working",
+   "glance": "at once",
+   "flaws": ""
+  },
+  "reviewer": {
+   "card": 20,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The centipede's back half goes grey and drops off, its sign flips from x16 to x8, and it walks on with what is left. Anyone who has put a graphics card in a PC knows those numbers, and losing legs but still walking is exactly the idea.",
+   "mend": "",
+   "flaw": "A real link usually gets its lanes back only when it is set up again, so the easy rejoining is a little generous."
+  }
+ },
+ "unknown-device-drivers": {
+  "stranger": {
+   "card": 12,
+   "is": "a grey broken computer box with a warning sign that turns into a happy pink one",
+   "happens": "A disc drops into the dead machine from above, and it lights up in colour, gets a face and dances. Then the disc comes out and it goes grey again.",
+   "symbol": "yellow warning triangle: not working, something is missing; disc: the software it needs",
+   "computing": "installing a driver so an unknown device works, or booting from a CD",
+   "glance": "at once",
+   "flaws": "The disc slides behind the front top edge as if there were a slot, but no slot is drawn."
+  },
+  "reviewer": {
+   "card": 12,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "A dull grey box with a yellow warning sign swallows a disc, turns bright and dances. Everybody who ever installed a driver knows this feeling, and it needs no caption to be fun.",
+   "mend": "",
+   "flaw": "The disc drops in through a solid lid, with no slot drawn for it."
+  }
+ },
+ "sagging-card-bus-fabric": {
+  "stranger": {
+   "card": 9,
+   "is": "a big graphics card with three fans held up by a little yellow prop",
+   "happens": "The prop shrinks and steps away, and the graphics card droops out of its slot. The prop comes back, pushes up and the card is straight again.",
+   "symbol": "none; the cyan patch under the prop looks like a suction foot or a glow",
+   "computing": "GPU sag and the anti-sag bracket",
+   "glance": "at once",
+   "flaws": "The card bends like rubber; the fans' white hubs turn into odd half-moons when it droops, like tired eyes."
+  },
+  "reviewer": {
+   "card": 9,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "A three-fan graphics card droops when its little stand wanders off and is pushed straight again when the stand returns. Anybody who has built a PC will laugh, and it happens right at the PCI Express slot.",
+   "mend": "Slow the droop down and give it a small tired sigh, since the sag is the joke.",
+   "flaw": "The card bends like rubber along its length; a real one mostly tilts at the slot."
+  }
+ },
+ "sun-beetle-firmware": {
+  "stranger": {
+   "card": 8,
+   "is": "A chip that is also a bug or turtle, with a glass dome on its back showing 101",
+   "happens": "The sun shines on the dome and the digits fade away. A big stamp comes down and prints 101 back on, and it trots off.",
+   "symbol": "Sun: light that wipes it. Stamp with 101: writing the bits back in.",
+   "computing": "EPROM, the chip with a window that you erase with UV light and then program again",
+   "glance": "at once",
+   "flaws": "The sun and stamp pop up out of the air"
+  },
+  "reviewer": {
+   "card": 8,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A chip on pin legs with a glass window, sunlight fading the ones and zeros, and a stamp writing them back: anyone who has seen an EPROM will smile. With plain beetle spots instead of digits it was just an insect sunbathing.",
+   "mend": "Tint the light violet, since it is the ultraviolet that wipes the chip.",
+   "flaw": "The text calls it a sun; real chips were wiped under an ultraviolet lamp in minutes, and plain sunlight takes about a week."
+  }
+ },
+ "watch-pup-firmware": {
+  "stranger": {
+   "card": 13,
+   "is": "a green dog with a dial on its chest being petted by a computer's robot arm",
+   "happens": "The computer keeps patting the dog and the dial stays full. The computer crashes to a blue X-eyed screen and stops patting, the dial runs down to red and empty, the dog barks, and the computer restarts and pats it again.",
+   "symbol": "the dial is a countdown, the blue screen with X eyes is a crash, the circular arrow is a restart",
+   "computing": "a watchdog timer",
+   "glance": "at once",
+   "flaws": "The petting hand looks like a small white cloud or a dollop of cream"
+  },
+  "reviewer": {
+   "card": 13,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The machine pets the dog, freezes with crossed-out eyes, the pats stop, and the dog barks it into a restart: that is a watchdog timer from start to finish, using the words programmers really use. It has more parts than most, but each one is needed.",
+   "mend": "Fill the ring visibly on every pat, so the pat and the countdown are linked",
+   "flaw": "The ring runs red and empty in a few frames and is small, so the countdown is easy to miss; the ring is still partly red when the patting has started again"
+  }
+ },
+ "tortoise-firmware": {
+  "stranger": {
+   "card": 15,
+   "is": "a tortoise with a brick for a shell",
+   "happens": "A down arrow appears over the tortoise and a progress bar fills on its brick shell, then it stops, turns red with an X, and the tortoise pulls in and becomes a plain dead brick like the one beside it.",
+   "symbol": "Blue down arrow: downloading or installing. Bar turning red and a red X: it failed.",
+   "computing": "Bricking a device: a firmware update that fails and leaves it useless.",
+   "glance": "at once",
+   "flaws": "At the loop point the bricks slide along and a new small one grows at the end, which is briefly confusing."
+  },
+  "reviewer": {
+   "card": 15,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A tortoise with a brick for a shell takes an update, the bar goes red, it pulls in its head and legs, and a brick is all that is left beside the last one. It is the word 'bricked' acted out, in the layer where it happens, and it stays bricked, as it should.",
+   "mend": "Hold the moment with two plain bricks a little longer; that is the punchline.",
+   "flaw": "When the next tortoise arrives its face runs into the brick in front."
+  }
+ },
+ "coin-snail-firmware": {
+  "stranger": {
+   "card": 20,
+   "is": "a green snail whose shell is a coin battery with a clock hand on it, beside a small monitor",
+   "happens": "The clock hand goes round while the smiling monitor is on. The monitor switches off and everything goes dark, but the hand keeps turning, and later the monitor comes back on.",
+   "symbol": "CR2032: the coin cell on a motherboard; red hand: a clock; smiling or black screen: computer on or off",
+   "computing": "the real-time clock that keeps time on its battery while the computer is off",
+   "glance": "at once",
+   "flaws": "The red hand runs over the lettering and the plus sign and makes them hard to read."
+  },
+  "reviewer": {
+   "card": 20,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A snail carries a coin cell for a shell, and its clock hand keeps turning while the computer beside it goes dark. The CR2032 print and the switched-off screen make it plain for anybody who has opened a computer.",
+   "mend": "Keep the shell bright while the computer is dark, since the battery is the one thing still going.",
+   "flaw": "The hand sweeps over the printed letters and is hard to follow there."
+  }
+ },
+ "barnacle-firmware": {
+  "stranger": {
+   "card": 16,
+   "is": "an angry little robot with a scrubbing brush arm scrubbing a chip that has a big orange eye",
+   "happens": "The robot scrubs the chip hard until the bristles fall off, and the chip just looks at it, unchanged. The robot droops with its bald brush, then gets new bristles and tries again.",
+   "symbol": "none; the red angry eyebrows show effort",
+   "computing": "memory that cannot be erased or rewritten, such as a ROM or a boot ROM",
+   "glance": "after a moment",
+   "flaws": "The brush and arm cross the eye all the time; the bristles grow back for no reason. At first I took it for cleaning the chip."
+  },
+  "reviewer": {
+   "card": 16,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "An eye stares out of a chip on the board, a robot scrubs at it until the brush has no bristles left, and the eye is still there. Something nasty in the chip that no cleaning removes is easy to feel, and it sits in the right layer.",
+   "mend": "Make the eye look like an intruder, with a sickly colour or a mean lid, because now it could be the chip's own friendly face.",
+   "flaw": "The name says barnacle, but nothing in the picture looks like one."
+  }
+ },
+ "b6-vmm-costume-vmm": {
+  "stranger": {
+   "card": 24,
+   "is": "An old expansion card with glasses and a moustache, like a grandpa",
+   "happens": "A little door in its belly opens and shows a small robot inside turning a steering wheel. The door closes and the old card carries on as if nothing happened.",
+   "symbol": "NE2000: an old network card. Steering wheel: something else is driving it.",
+   "computing": "An emulated network card in a virtual machine: looks like old hardware but is software inside",
+   "glance": "after a moment",
+   "flaws": "Without knowing what an NE2000 is it says nothing; the wheel and the robot's arms are cramped and hard to read as a steering wheel"
+  },
+  "reviewer": {
+   "card": 24,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "An old network card with glasses and a moustache opens its door and a small modern robot is pedalling inside: an old face with something new doing the work. The NE2000 label lands the joke for anybody who has set up a virtual machine, and it is pleasant even if you have not.",
+   "mend": "",
+   "flaw": "It is called a suit, but it reads as a cabinet with a door."
+  }
+ },
+ "hermit-guest": {
+  "stranger": {
+   "card": 12,
+   "is": "a pink hermit crab using old computer monitors as shells",
+   "happens": "The crab sits in one computer, whose screen shows a green smiley. It climbs out, the screen goes dark, it hops over and backs into the other computer, which lights up with the same smiley; then it goes back.",
+   "symbol": "Green smiley = this machine is on and working",
+   "computing": "live migration, moving a running virtual machine from one host to another",
+   "glance": "after a moment",
+   "flaws": ""
+  },
+  "reviewer": {
+   "card": 12,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A hermit crab leaves one computer case for another and the smile on the screen goes with it: the guest is the crab, the machine is only a shell. It is a natural picture for moving a running system, and it belongs with the virtual machines.",
+   "mend": "Let the smile stay lit during the move, since a live migration keeps the system running.",
+   "flaw": "Both screens are dark while the crab crosses, which suggests it was shut down and started again."
+  }
+ },
+ "horse-vmm": {
+  "stranger": {
+   "card": 11,
+   "is": "a pantomime horse with two people inside",
+   "happens": "The horse costume splits in the middle, the person in the front half hands a gift box to the person in the back half, and the two halves join up into one horse again.",
+   "symbol": "A yellow parcel with a ribbon: something being passed from one half to the other.",
+   "computing": "Two halves of one program passing a message, like a split driver or client and server that look like one thing from outside.",
+   "glance": "at once",
+   "flaws": "Around the hand-over the two people, arms and box are crowded together and hard to pick apart."
+  },
+  "reviewer": {
+   "card": 11,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A pantomime horse comes apart, the person in the front half hands a parcel to the one in the back, and it closes up into one horse. One driver from outside, two halves passing requests inside: it is the right idea in the right layer, and funny even if you know nothing.",
+   "mend": "Send something back the other way too, since the answers return through the same pair.",
+   "flaw": "Nothing shows that one half is inside the virtual machine and the other outside."
+  }
+ },
+ "f2-key-firmware": {
+  "stranger": {
+   "card": 9,
+   "is": "a whack-a-mole game where the mole is an F2 keyboard key with eyes, and a hand tries to slap it",
+   "happens": "The F2 key pops up out of a green box, looks around, and the hand slaps down. It ducks away each time and the hand hits an empty hole.",
+   "symbol": "yellow impact lines for the slap; F2 is the key for entering setup",
+   "computing": "mashing F2 at start-up to get into the BIOS before the moment passes",
+   "glance": "at once",
+   "flaws": "It is not clear whether the first slap hits or misses the key."
+  },
+  "reviewer": {
+   "card": 9,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "An F2 key pops up like a whack-a-mole and ducks away just before the hand lands. Everyone who has tried to get into a computer's setup screen will laugh, and it is in the right place.",
+   "mend": "",
+   "flaw": ""
+  }
+ },
+ "snapshot-stack-vmm": {
+  "stranger": {
+   "card": 3,
+   "is": "a little person made of toy blocks next to an instant camera",
+   "happens": "The camera takes the block person's photo, then the person wobbles and collapses into loose blocks. The photo lights up, a circular arrow appears, and the blocks stack back up just as in the picture.",
+   "symbol": "circular backward arrow: undo or restore",
+   "computing": "taking a snapshot and rolling back to it after a crash",
+   "glance": "at once",
+   "flaws": ""
+  },
+  "reviewer": {
+   "card": 3,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "A photo is taken, the little block figure falls to pieces, and the photo puts it back exactly as it was. Anyone who has used a virtual machine will think of a snapshot straight away, and everyone else still gets a cheerful small story.",
+   "mend": "",
+   "flaw": "The camera looks a little like a washing machine until the photo comes out."
+  }
+ },
+ "b6-r1-knocker-ring-1": {
+  "stranger": {
+   "card": 17,
+   "is": "a walking stopwatch with a fist on a spring, knocking on a trapdoor",
+   "happens": "The stopwatch knocks on a hatch in the floor and times how long the answer takes; the dial fills past the green into the red. At last a sleepy purple creature peeks out of the hatch and goes back in.",
+   "symbol": "Green slice then red = on time, then late",
+   "computing": "a ping or latency test: how long until something responds",
+   "glance": "after a moment",
+   "flaws": "The hatch looks like a drawer or a card slot until it opens."
+  },
+  "reviewer": {
+   "card": 17,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A stopwatch knocks on a hatch, the wait runs far past the green slice, and somebody peeks out from under the floor. Knock, too long, someone is there: that is a timing check, and the hidden one is where it should be, below.",
+   "mend": "The name says wall, but it knocks on a hatch in the floor; rename it or make it plain that the floor is what it tests.",
+   "flaw": "The coloured dial sits behind the eyes, so the green slice is partly covered, and a first-time viewer may just see an angry clock."
+  }
+ },
+ "b6-r1-disguise-ring-1": {
+  "stranger": {
+   "card": 1,
+   "is": "a little chip robot with a grey box it wears as a disguise",
+   "happens": "A chip with an AVX screen and two coloured lamps holds a grey box over its head, pulls it down over itself so only its eyes show through the holes, shuffles along as a plain box, then lifts it off again.",
+   "symbol": "A green screen reading AVX, which goes dark as the box comes down; I take it as the chip's feature being switched off or hidden.",
+   "computing": "A processor hiding its AVX instructions, or pretending to be a plainer CPU: feature masking or emulation.",
+   "glance": "after a moment",
+   "flaws": ""
+  },
+  "reviewer": {
+   "card": 1,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A chip pulls a plain grey shell over its lit AVX sign and passes for a duller one: a disguise anybody can follow, and the sign names the hidden feature. Hiding features from guests is the hypervisor's job, so it is in the right place.",
+   "mend": "Mark the grey shell as an older chip, for instance with a small old year on it, so it says 'older' and not only 'plain'.",
+   "flaw": ""
+  }
+ },
+ "b6-r2-padlock-ring-2": {
+  "stranger": {
+   "card": 8,
+   "is": "a yellow padlock with a face and feet",
+   "happens": "The open padlock waddles to a key, eats it and snaps shut. A circling arrow spins and it goes dark for a moment, then it opens and spits the key back out.",
+   "symbol": "Circling arrow = restart or refresh; going dark = switched off",
+   "computing": "a lock that stays shut until the next reboot, or a deadlock with the key locked inside, cleared by restarting",
+   "glance": "after a moment",
+   "flaws": "The arrow could just as well mean waiting or loading."
+  },
+  "reviewer": {
+   "card": 8,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A padlock swallows its own key and snaps shut, and only a restart brings the key back: funny, plain, and precisely how this lock behaves. The turning arrow and the brief blackout are needed, or it would seem the lock can simply spit the key out.",
+   "mend": "",
+   "flaw": ""
+  }
+ },
+ "standby-bot-ring-3": {
+  "stranger": {
+   "card": 3,
+   "is": "a sleeping laptop with a face, and a little box robot with a yellow antenna ball",
+   "happens": "The laptop snoozes while the small robot walks back and forth in front of it, like a night guard.",
+   "symbol": "Zs for sleep; the yellow ball on the antenna looks like a lamp that is on",
+   "computing": "something that stays awake while the computer sleeps: a management chip or a background service",
+   "glance": "at once",
+   "flaws": ""
+  },
+  "reviewer": {
+   "card": 3,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The laptop is fast asleep while a tiny robot with its light on keeps pacing in front of it. That is the hidden always-on computer in one picture, and it is charming as well.",
+   "mend": "",
+   "flaw": ""
+  }
+ },
+ "hound-ring-3": {
+  "stranger": {
+   "card": 5,
+   "is": "A guard dog in a blue blanket and a little green hooded goblin",
+   "happens": "The goblin tells the dog a password and is refused with a growl. It then says nothing at all and tickles the dog's chin, and the dog rolls over while the goblin slips through the orange door.",
+   "symbol": "Red cross: wrong password. Speech bubble with stars: a password. Blank bubble: an empty password. Green tick: let in.",
+   "computing": "A login that accepts an empty password, or sweet-talking your way past the guard (social engineering)",
+   "glance": "after a moment",
+   "flaws": "Crowded: two cabinets, dog, goblin, bubble and mark all touch; the dog's body on its back is a hard-to-read lump; the chin rub and the blank bubble compete as the reason it gets in"
+  },
+  "reviewer": {
+   "card": 5,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A guard dog that barks at a password and rolls over for an empty one is funny on its own and tells the real bug exactly. It has the most parts of any scene here, but each beat is clear and the bug really lives this deep.",
+   "mend": "Take out one of the two cabinets so that only the guarded door is left.",
+   "flaw": "The visitor walks through the rolled-over dog on the way to the door."
+  }
+ },
+ "noisy-flat-ring-1": {
+  "stranger": {
+   "card": 6,
+   "is": "a tall red apartment block with a pair of eyes in each window",
+   "happens": "Three lit windows blink out of the building, then the middle one grows big and bright and plays music while the ones above and below go small and dark; then all three go back to equal.",
+   "symbol": "Coloured music notes: a party or loud music. The big bright window is the one being favoured, or the noisy neighbour.",
+   "computing": "The noisy neighbour: one tenant on a shared machine taking resources from the others.",
+   "glance": "after a moment",
+   "flaws": "Some notes pass over the front of the building and across the big window, covering an eye."
+  },
+  "reviewer": {
+   "card": 6,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "One window in a block of flats swells and blares music while its neighbours shrink and go dark. It is the noisy neighbour taken at its word and it shows the unfair share too, right where guests share one machine.",
+   "mend": "Make the squeezed neighbours look annoyed, so the harm is felt and not only seen as dimming.",
+   "flaw": "The music notes pass over the big window's frame and one of its eyes."
+  }
+ },
+ "half-hour-computer-ring-3": {
+  "stranger": {
+   "card": 23,
+   "is": "a cheerful old beige computer with arms and a small blue chip in its chest",
+   "happens": "The computer pulls the little chip out, throws it on the floor and celebrates, while an hourglass counts 30 minutes. It gets sad and shuts off, then puts the chip back and works again.",
+   "symbol": "hourglass with 30 MIN: time running out; black screen: off",
+   "computing": "the Intel Management Engine: remove it and the machine turns itself off after 30 minutes",
+   "glance": "after a moment",
+   "flaws": "The hourglass touches the top of the computer's head."
+  },
+  "reviewer": {
+   "card": 23,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "A cheerful computer pulls out a watching chip, celebrates, and thirty minutes later it goes dark until the chip is put back. It has a real beginning, middle and end, and those who know Intel's hidden processor will recognise it at once.",
+   "mend": "",
+   "flaw": "The hourglass overlaps the top of the computer for a moment. The text says the firmware is removed while the picture shows the chip itself taken out, a fair simplification."
+  }
+ },
+ "held-moth-ring-2": {
+  "stranger": {
+   "card": 3,
+   "is": "a pale moth fluttering in the rain",
+   "happens": "The moth flaps about among falling raindrops. Suddenly it and the rain freeze and go grey while a yellow gear shows above its head, then everything carries on.",
+   "symbol": "Yellow gear with everything grey = the system is busy, everything is paused while it works",
+   "computing": "a stop-the-world pause, or an interrupt that freezes everything for a moment",
+   "glance": "after a moment",
+   "flaws": "The rain has nothing to do with the moth as far as I can see; a raindrop touches the wing."
+  },
+  "reviewer": {
+   "card": 3,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "Moth and rain freeze and go grey together, a gear turns, and everything carries on as if nothing happened: someone who knows the hidden mode will recognise it, and others still see time stopping. It is a calm little creature and sits in the right layer.",
+   "mend": "Hold the frozen moment longer, since it is the whole point and passes quickly.",
+   "flaw": "Raindrops around a moth look like weather, not like running programs."
+  }
+ },
+ "magpie-ring-2": {
+  "stranger": {
+   "card": 14,
+   "is": "a magpie stealing a slice out of a clock",
+   "happens": "A magpie peeks out from behind a clock, pulls an orange wedge out of the face like a slice of pizza, and slips off behind the clock with it, leaving a black hole. The hand sweeps on over the gap and the clock spins round.",
+   "symbol": "the orange wedge: a slice of time",
+   "computing": "stolen CPU time, somebody taking a time slice you never notice losing",
+   "glance": "at once",
+   "flaws": "The clock turning edge-on at the end is odd, as if it were just there to reset the scene"
+  },
+  "reviewer": {
+   "card": 14,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A magpie stealing a slice off a clock says \"stolen time\" straight away, and that is the name people use for it. The hand jumping over the hole is a neat touch, and the bird hiding behind the clock suits the hidden mode.",
+   "mend": "Give the clock a face that does not notice, since the point is that nobody is told",
+   "flaw": "The hand's jump over the gap is so quick that it can pass for normal ticking"
+  }
+ },
+ "meerkats-ring-2": {
+  "stranger": {
+   "card": 3,
+   "is": "meerkats popping out of burrows",
+   "happens": "Three meerkats pop up one after another from holes in a block of earth, then turn and stare at the fourth hole until the late one finally comes up, and all four face front together.",
+   "symbol": "none",
+   "computing": "Threads waiting at a barrier until the last one arrives, or start-up waiting for a slow member.",
+   "glance": "at once",
+   "flaws": "All four seem to vanish at once between the last still and the first."
+  },
+  "reviewer": {
+   "card": 3,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "Three meerkats are up and all stare at the empty hole until the last one turns up: waiting for the latecomer reads without words, and it is pleasant to watch. That they are processor cores called in by an interrupt has to be told, but someone who knows this layer will accept it readily.",
+   "mend": "Start with a visible call, such as a bell or a flash, so it is clear that something summoned them all at once.",
+   "flaw": "The meerkats are small on a big plain block, so the staring is easy to miss."
+  }
+ },
+ "goat-ring-2": {
+  "stranger": {
+   "card": 13,
+   "is": "a goat butting through a barrier",
+   "happens": "A goat lowers its horns, smashes through a striped fence with a no-entry sign on it, looks pleased, walks back round, and the fence puts itself back up.",
+   "symbol": "A red no-entry sign: you may not pass, and the goat does anyway.",
+   "computing": "Forcing past a protection: an override, a privilege escalation or ignoring a lock.",
+   "glance": "at once",
+   "flaws": "The fence jumps back into place by itself between two stills. The knocked-down rail runs up to the edge of its picture and may be cut off."
+  },
+  "reviewer": {
+   "card": 13,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A goat lowers its horns and smashes straight through a barrier with a no-entry sign. Something you cannot refuse is clear in a second, and the interrupt nobody can block is the very thing that opens this layer.",
+   "mend": "Pause for a beat after the smash with the goat looking quite unbothered, so the joke lands.",
+   "flaw": "While it charges, the goat's head disappears behind the round sign."
+  }
+ },
+ "elephant-ring-2": {
+  "stranger": {
+   "card": 10,
+   "is": "a purple elephant fanning a hot chip with its ears",
+   "happens": "A red-hot chip is steaming. The elephant flaps its ears at it until it turns blue and cool, rests, and the chip starts to heat up again.",
+   "symbol": "Orange wisps and red = hot; blue = cool; white dashes = the breeze",
+   "computing": "a CPU fan cooling the processor",
+   "glance": "at once",
+   "flaws": "The white breeze dashes sometimes sit on top of the ear and look like scratches."
+  },
+  "reviewer": {
+   "card": 10,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "An elephant fans a red-hot chip with its ears until it turns blue: pleasant, instantly readable, and the ears really are the fan. What does not show is that this happens behind the system's back, so the picture says cooling and only the text says hidden.",
+   "mend": "Show the secrecy with one small thing, such as the elephant tiptoeing in or glancing round before it fans.",
+   "flaw": "The small white air strokes hardly show and seem to come off the ears at random."
+  }
+ },
+ "pretend-typewriter-smram": {
+  "stranger": {
+   "card": 11,
+   "is": "a green typewriter with eyeballs for keys, wearing a red skirt",
+   "happens": "The typewriter jiggles about, then a USB plug on a cable pokes out from under its skirt like a tail. The eyes look at it, and it tucks the plug away again.",
+   "symbol": "the USB plug: it is secretly a modern USB device",
+   "computing": "a USB keyboard passing itself off as an old one, legacy keyboard emulation",
+   "glance": "had to work it out",
+   "flaws": "Nine eyes on the keys is busy and a bit creepy, and the red pleats could be a skirt, a curtain or a cushion"
+  },
+  "reviewer": {
+   "card": 11,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "An antique typewriter caught with a USB plug for a tail is the whole joke of legacy keyboard emulation in one look. The real USB sign means nobody has to guess what is hidden.",
+   "mend": "Let a key press happen as the plug peeks out, so the USB side is seen doing the typing",
+   "flaw": "The many eyes for keys are a bit unsettling and make it less clear where to look"
+  }
+ },
+ "sandglass-runner-me-minix-kern": {
+  "stranger": {
+   "card": 5,
+   "is": "a one-eyed hourglass on spider legs",
+   "happens": "Blue sand runs down until the top is empty, then a gloved hand reaches in from above, flips the hourglass over, and it starts again.",
+   "symbol": "the hourglass: waiting or time running out",
+   "computing": "a timer that somebody has to reset before or when it runs out, like a watchdog; or a time slice being renewed",
+   "glance": "at once",
+   "flaws": "The arm reads as a stiff blue pole cut off in mid-air above"
+  },
+  "reviewer": {
+   "card": 5,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "An hourglass that runs out and has to wait for somebody else's hand to turn it over is a clear time slice, and the outside hand is exactly the MINIX point. The time part lands at once; the \"separate scheduler\" part needs the caption.",
+   "mend": "Let the hand wait a beat before it comes, with the hourglass looking up for it, so the asking shows",
+   "flaw": "The hand is cut off at the sleeve with nothing behind it and turns into a hard-to-read claw"
+  }
+ },
+ "glove-box-me-minix-kern": {
+  "stranger": {
+   "card": 24,
+   "is": "a glass box on little legs with two green gloves inside and a red lever, a lab glovebox",
+   "happens": "One glove pushes the lever over and the lamp on top lights up; the box does a little dance. Then the other glove pushes the lever back and the lamp goes out.",
+   "symbol": "a lamp with rays: on",
+   "computing": "working something dangerous safely from outside, like a sandbox or a protected area",
+   "glance": "had to work it out",
+   "flaws": "Very crowded inside the box: gloves, sleeves, dark holes and lever overlap, and I first saw a green monster with a face in a cage."
+  },
+  "reviewer": {
+   "card": 24,
+   "comes_across": "no",
+   "verdict": "drop",
+   "version": "rev",
+   "reason": "Green gloves inside a glass case flip a switch and a lamp comes on. Nobody is seen wearing the gloves or asking for anything, so even someone who knows this kernel would not think of a driver kept away from its device.",
+   "mend": "If it stays, show the driver as a creature outside the glass who points, and a separate hand inside that does it.",
+   "flaw": "In a glove box your own hands do the work, but in the text the kernel does it for the driver, so the comparison does not hold. The case is also crowded and hard to read at this size."
+  }
+ },
+ "pantograph-me-minix-kern": {
+  "stranger": {
+   "card": 11,
+   "is": "a one-eyed orange creature on a post with two long rubbery arms, like a drawing machine, at two chalkboards",
+   "happens": "One hand follows the lines of a house drawing on the left board while the other draws the same house on the right board at the same time. Then the right board tips away and a blank one is there again.",
+   "symbol": "the little house drawing is just the thing being copied; a blue tip for reading, a yellow tip for writing",
+   "computing": "copying data stroke by stroke: a copy, a mirror, or a clone",
+   "glance": "after a moment",
+   "flaws": "The arms cover much of the drawing, the post splits the boards, and the arms look like loose chains. The right board swings off abruptly at the end."
+  },
+  "reviewer": {
+   "card": 11,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "One hand follows the house on the left while the other draws the same house on the right, with a wall between. Copying across a wall is clear at once, and that is how a small kernel passes messages between programs that cannot see each other.",
+   "mend": "Copy an envelope instead of a house, so it reads as a message.",
+   "flaw": "The jointed arms cross the drawing and make the middle of the action crowded."
+  }
+ },
+ "tin-comeback-mouse-me-minix-user": {
+  "stranger": {
+   "card": 1,
+   "is": "an orange wind-up toy mouse on wheels, coming out of a purple box with an eye over its door",
+   "happens": "The mouse rolls out of the box, slows, tips over on its side and vanishes in a puff of smoke. The eye looks down and a fresh mouse rolls out of the door.",
+   "symbol": "White puff = it died or disappeared; the eye over the door = something is watching it",
+   "computing": "a process that crashes and gets restarted by a supervisor or watchdog",
+   "glance": "at once",
+   "flaws": "The box is just a box with an eye; I can't tell what it is."
+  },
+  "reviewer": {
+   "card": 1,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A mouse conks out, goes up in a puff, and the watching kennel sends out a fresh one: that is a helper restarting a dead service, told in one simple loop. It belongs here, because MINIX is known for exactly this.",
+   "mend": "Make the old mouse clearly stop and fall over before the puff, so the new one reads as a replacement and not a trick.",
+   "flaw": "The puff covers the moment of dying, so the death is easy to miss."
+  }
+ },
+ "barrel-organ-me-minix-user": {
+  "stranger": {
+   "card": 6,
+   "is": "a one-eyed barrel organ on wheels",
+   "happens": "It inspects a plain grey sheet, rejects it with a red cross and spits it out. Then it gets a sheet with a red wax seal, gives it a green tick, swallows it and plays music.",
+   "symbol": "Red cross = refused; green tick = accepted; red rosette = signed or certified; notes = it runs",
+   "computing": "signature checking: only signed code is allowed to run, like secure boot",
+   "glance": "at once",
+   "flaws": ""
+  },
+  "reviewer": {
+   "card": 6,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The organ inspects each card, throws out the plain one and plays only the one with a wax seal, so the rule is clear without words. The metal pipes make it an organ at once; the older pipes looked like chips in a box.",
+   "mend": "",
+   "flaw": ""
+  }
+ },
+ "cricket-me-minix-user": {
+  "stranger": {
+   "card": 21,
+   "is": "a beige PC tower with a green cricket or frog inside",
+   "happens": "Music notes come out of a closed computer case. The side panel swings open and there is a green cricket inside making the noise, then it closes again.",
+   "symbol": "Music notes = chirping or whining",
+   "computing": "coil whine, or a PC making odd noises; possibly a literal bug in the computer",
+   "glance": "after a moment",
+   "flaws": "The cricket is dark green against a busy green and blue board, so I first saw a frog. The notes rise from the roof of the case rather than the insect."
+  },
+  "reviewer": {
+   "card": 21,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A plain beige PC chirps to itself, the side panel swings open, and there is a cricket living inside. A secret lodger in your own computer is the best-known fact about this layer, and this says it with one good reveal.",
+   "mend": "",
+   "flaw": "The text says you may hear it but never see it, while the picture opens the door and shows it. The cricket is also partly lost among the coloured cables."
+  }
+ },
+ "dormouse-me-minix-user": {
+  "stranger": {
+   "card": 8,
+   "is": "an orange tabby cat (or a hamster) curled up beside an old computer monitor",
+   "happens": "The cat sleeps while the screen is on. The screen switches off, the cat wakes and looks around, then the screen comes back on and it dozes off again.",
+   "symbol": "the green power light going out: the computer is off",
+   "computing": "something that is awake only while the computer is off or asleep, such as the management chip or wake-up circuitry",
+   "glance": "after a moment",
+   "flaws": "The cat's face is squashed to one side and its ears are hidden while asleep, so it could be a hamster or a loaf"
+  },
+  "reviewer": {
+   "card": 8,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The computer goes off and the little animal beside it opens its eyes: that is the uneasy fact about the Management Engine told in one beat. It is cute, simple and at the right depth.",
+   "mend": "Keep one eye open while the screen is on, so it is never fully asleep",
+   "flaw": "It sleeps while the computer is on, though the text says the engine runs then too; the name says one eye but both eyes open"
+  }
+ },
+ "three-dial-porter-microcode": {
+  "stranger": {
+   "card": 22,
+   "is": "a square teal robot on one wheel with a mouth that is a yellow progress bar",
+   "happens": "It rolls along dropping purple blocks in a row while its mouth fills up. Halfway it puts its feet down under a pause sign, then picks up where it left off, finishes the row, and starts over.",
+   "symbol": "a yellow pause button: stopped for now; the yellow bar shows how far it has got",
+   "computing": "a job or download that pauses and resumes without losing its place; maybe a coroutine or generator",
+   "glance": "after a moment",
+   "flaws": "The finished blocks shrink away for no reason at the end; the feet appear from nowhere."
+  },
+  "reviewer": {
+   "card": 22,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The little unicycle robot lays down blocks one by one, pauses halfway with its progress bar half full, and carries on from the same spot. A long job that can stop and resume is clear at once, even if few will name the instruction behind it.",
+   "mend": "Have a spark cause the pause, so it reads as an interrupt and not as a rest.",
+   "flaw": "The name promises three dials and there are none, and the bar looks like a mouth with teeth, not something on its chest."
+  }
+ },
+ "fine-work-cabinet-microcode": {
+  "stranger": {
+   "card": 17,
+   "is": "a treasure chest on little feet with one eye",
+   "happens": "It walks up to a tiny white speck in the air, opens up, takes out a big magnifying glass and holds it over the speck, which turns out to be the number 0.0001. Then it packs the glass away and walks on.",
+   "symbol": "a magnifying glass showing 0.0001: a very small number",
+   "computing": "very small numbers: floating-point precision, or a tiny amount of cryptocurrency (the chest made me think of money)",
+   "glance": "after a moment",
+   "flaws": "The speck is so small I took it for dust; the chest walks on the spot; the glass covers the lid as it comes out."
+  },
+  "reviewer": {
+   "card": 17,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A walking chest meets a speck, stops, and takes out a big magnifying glass to find that it is a very small number. Tiny numbers needing special, slower care comes through, and the little chest is pleasant to watch.",
+   "mend": "Send a few ordinary numbers past at speed first, so the stop for the tiny one is felt as slow.",
+   "flaw": "Nothing shows that the stop is the exception rather than the usual pace, which is the main point of the text."
+  }
+ },
+ "snail-microcode": {
+  "stranger": {
+   "card": 7,
+   "is": "a yellow snail whose shell is a turning blue music-box wheel with pegs, one of them red and bent",
+   "happens": "The wheel turns, and the bent red peg plays a sour red note. A sticking plaster lands on it and the next time round the note is green, then the snail nods off at a power sign, the plaster falls off and the bad peg is back.",
+   "symbol": "red note for wrong, green note for right, a plaster for a patch, a power symbol for switching off or restarting",
+   "computing": "a patch that only lasts until the next reboot, like a microcode update or a live patch",
+   "glance": "had to work it out",
+   "flaws": "Many signs for one small creature. The plaster is bigger than the peg it covers, and it passes in front of the snail's body as it goes round."
+  },
+  "reviewer": {
+   "card": 7,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The snail's music-box shell plays a sour note, a plaster makes it play a good one, and at power-off the plaster is gone and the fault is back. That is the whole odd truth about microcode patches, though it takes a few signs to tell it.",
+   "mend": "Hold the power sign longer and dim the snail with it, so it is clear that switching off is what loses the plaster.",
+   "flaw": "The plaster floats in from nowhere, and it sits beside the shell more than on the bent peg."
+  }
+ },
+ "coelacanth-microcode": {
+  "stranger": {
+   "card": 6,
+   "is": "a big dark old-looking fish (a coelacanth) above a purple searchlight or torch standing on the ground",
+   "happens": "The lamp switches on and sweeps under the fish, which turns from near black to bright spotted blue, and a sign with a question mark appears. The beam moves on and the fish goes dark again.",
+   "symbol": "a question mark on a framed sign, like a box for a missing picture or an unknown character: nobody knows what this is",
+   "computing": "an unknown or unrecognised thing turning up in a scan, maybe an old forgotten device; or the missing-character box",
+   "glance": "had to work it out",
+   "flaws": "The fish is almost invisible before the light comes; the beam stops at its belly yet the whole fish lights up."
+  },
+  "reviewer": {
+   "card": 6,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A dark shape turns out to be a strange fish when the torch finds it, and its name plate only says a question mark: something real that nobody wrote down. The living-fossil story is a pleasure to read, and it fits a layer about what is hidden in the processor.",
+   "mend": "Let the torch sweep past empty dark first, so it is a search and not a fish on show.",
+   "flaw": "The fish's yellow eye glows before the light reaches it, which gives the surprise away."
+  }
+ },
+ "bat-bus-fabric": {
+  "stranger": {
+   "card": 22,
+   "is": "a bat hanging upside down from a cable between two chips, with a note on its belly",
+   "happens": "A message in a new colour travels along the cable, the bat listens in with its big ears, throws away its old note and keeps a copy of the new one. Then the same happens with the other colour.",
+   "symbol": "red cross: the old copy is no longer valid; big ears: listening in; coloured cards: data",
+   "computing": "bus snooping: a cache listens on the bus and drops its stale copy",
+   "glance": "after a moment",
+   "flaws": "The message passes over the bat's feet, and the thrown away card vanishes just below its head."
+  },
+  "reviewer": {
+   "card": 22,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A big-eared bat hangs on the wire between two chips, hears a new note go by and throws its old one away. A bat is the perfect eavesdropper, and people who know caches will get it; others will see a bat swapping notes, which is still fun.",
+   "mend": "Leave the bat empty-handed for a moment between dropping the old note and having the new one.",
+   "flaw": "The picture shows the new note taken as it passes, while the text says it is picked up only the next time it is needed."
+  }
+ },
+ "finish-first-door-microcode": {
+  "stranger": {
+   "card": 4,
+   "is": "a railway crossing barrier with a face, watching two little carts on a road",
+   "happens": "It lets the orange cart through, then turns red and drops its arm in front of the blue one. When the orange cart is finished and gets a tick, its eyes go green, the arm lifts and the blue cart drives on.",
+   "symbol": "green tick: the first one is done; red and green eyes: stop and go",
+   "computing": "a memory barrier or a sync point: what is ahead must finish before the next may pass",
+   "glance": "at once",
+   "flaws": "The arm comes down over the back of the orange cart. The carts pop in and vanish at the ends of a short piece of road."
+  },
+  "reviewer": {
+   "card": 4,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A gate holds the blue cart until the orange one ahead is ticked off as finished, which is exactly what a fence does to instructions. Two colours make it clear that they are two different things in order, and a level crossing needs no explaining.",
+   "mend": "Leave clear road between the lowered barrier and the first cart.",
+   "flaw": "The barrier tip touches the first cart as it comes down."
+  }
+ },
+ "stage-fish-uarch": {
+  "stranger": {
+   "card": 7,
+   "is": "Orange and blue fish swimming toward two portholes in a wall",
+   "happens": "The top hatch slams shut and the orange fish pop into bubbles against it. The blue fish swim through the open porthole below.",
+   "symbol": "A white X on a red lid: blocked, not allowed",
+   "computing": "A firewall or packet filter: one port closed and its traffic dropped, another open",
+   "glance": "at once",
+   "flaws": "The red lid sticks out flat from the wall when open, with little sign of a hinge."
+  },
+  "reviewer": {
+   "card": 7,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "Orange fish swim in line for one hole, it slams shut with a cross, they vanish in bubbles, and blue fish set off for the other hole instead. A wrong guess, a thrown-out line and a fresh start are all visible, and people who know processors will recognise a flush; a line of fish that merely scatters says only that they were startled.",
+   "mend": "Let the front orange fish actually start into the hole before it closes, so it reads as a guess already under way rather than a door shut in their faces.",
+   "flaw": "The orange fish seem to pop against the lid instead of being swept away, which can look like they are being hurt."
+  }
+ },
+ "tortoise-uarch": {
+  "stranger": {
+   "card": 17,
+   "is": "A two-headed sea turtle, one head asleep and one awake",
+   "happens": "The heads take turns: one sleeps while the other is awake, and when a fish swims up to the sleeping head it wakes and eats the fish, and the other dozes off.",
+   "symbol": "Zs: that head is asleep",
+   "computing": "Hyper-threading: two threads sharing one core, one working while the other waits",
+   "glance": "after a moment",
+   "flaws": "The fish hangs right at the sleeping mouth for a long time, and the awake head does nothing, so it is unclear which one is working; the two necks cross into a V over the shell"
+  },
+  "reviewer": {
+   "card": 17,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "One body, two heads, and while one dozes waiting for its fish the other eats: that is one core running two threads, and the turtle is charming as well. Facing us, both heads can be seen at once.",
+   "mend": "Have both heads awake and busy for a moment, because the two threads normally run together and do not only take turns.",
+   "flaw": "It looks like strict turn-taking, which is closer to ordinary task switching than to what the text describes."
+  }
+ },
+ "hollow-bubble-uarch": {
+  "stranger": {
+   "card": 15,
+   "is": "a conveyor belt with a stamping machine, orange boxes and a white ring with an eye in it",
+   "happens": "Boxes move along the belt and a press stamps each one red on top. A white one-eyed bubble rides along in one slot, the press comes down through it and stamps nothing, and it pops at the end of the belt.",
+   "symbol": "Red top = stamped or processed; the small dots = the ring popping",
+   "computing": "a bubble in a CPU pipeline: an empty slot that passes through with no work done",
+   "glance": "had to work it out",
+   "flaws": "The ring looks like a toilet seat or a doughnut with an eyeball rather than a bubble. The new one appears at the left while the old one is still on the right."
+  },
+  "reviewer": {
+   "card": 15,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "On a small conveyor belt every box gets a red stamp, and when the empty ring comes along the stamper hits nothing. Anyone who knows processor pipelines will see the bubble, and everyone else sees a gap on a belt.",
+   "mend": "Make the ring a little bigger, since it is the creature here and gets lost among the boxes.",
+   "flaw": "In two stills the belt has a bare stretch on the right, as if a second slot were empty as well."
+  }
+ },
+ "fever-haze-uarch": {
+  "stranger": {
+   "card": 19,
+   "is": "A flame with a sleepy face hovering above a chip that has a clock on it",
+   "happens": "The chip's clock hand whirls and the chip turns red while the flame grows. The flame sits down on the chip, the hand slows, the chip cools back to blue and the flame shrinks.",
+   "symbol": "Clock dial: the chip's clock speed. Red: hot.",
+   "computing": "Thermal throttling: a hot processor slows its clock to cool down",
+   "glance": "at once",
+   "flaws": "The flame floats loose above the chip; a flame sitting on the chip to cool it is a little backwards"
+  },
+  "reviewer": {
+   "card": 19,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A chip works, the flame grows, sits down on it, the chip turns red and slows until it has cooled: everybody whose laptop has got hot knows this. The plain chip and flame say it far better than a machine with wheels and coils.",
+   "mend": "Make the slow part really slow, with the hand nearly stopping, so the slowdown is seen as much as the heat.",
+   "flaw": "The hand looks like a clock or a gauge, and the text still calls it a wheel."
+  }
+ },
+ "pelican-uarch": {
+  "stranger": {
+   "card": 7,
+   "is": "a pelican sitting on water beside a row of fish",
+   "happens": "The pelican thinks of one golden fish, then scoops up the whole row, golden one and blue neighbours together, and swallows them all.",
+   "symbol": "thought bubble with a golden fish: it only wants that one",
+   "computing": "asking for one item and fetching the whole row around it, like a cache line or prefetch",
+   "glance": "at once",
+   "flaws": "The fish are tiny, and the row pops back at the end"
+  },
+  "reviewer": {
+   "card": 7,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "It thinks of one yellow fish and comes up with the whole row, which is a cache line in one mouthful. The thought bubble makes the \"only wanted one\" part plain, and a pelican is the perfect animal for it.",
+   "mend": "Draw the row as exactly eight fish so the block has a fixed size",
+   "flaw": "The fish are tiny, so the yellow one is hard to pick out in the row and in the pouch"
+  }
+ },
+ "ghost-drawer-uarch": {
+  "stranger": {
+   "card": 20,
+   "is": "a little ghost at a chest of drawers",
+   "happens": "The ghost pulls open the middle drawer, where something gold is inside. A red cross cancels the ghost and it bursts into bits, but the drawer stays open with the gold showing.",
+   "symbol": "a red X: cancelled, not allowed; the gold ball is a secret or treasure",
+   "computing": "the Spectre attack: work that is thrown away still leaves a trace behind",
+   "glance": "after a moment",
+   "flaws": "The gold ball is a plain blob and hard to name. The ghost pops in, and the drawer closes by itself at the end."
+  },
+  "reviewer": {
+   "card": 20,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "A ghost pulls a drawer open, is cancelled, and disappears, but the drawer stays open with the gold showing. Whoever knows Spectre will get it at once: the work was undone, the trace was not.",
+   "mend": "Let a second creature peek into the open drawer at the end, since the leak only matters because somebody looks.",
+   "flaw": ""
+  }
+ },
+ "three-chicks-uarch": {
+  "stranger": {
+   "card": 19,
+   "is": "three yellow ducklings numbered 1, 2 and 3 on a conveyor",
+   "happens": "The ducklings come in order, each with a nut to crack. The third has the smallest nut and finishes first, then the second, then the first, but they still leave in the order 1, 2, 3.",
+   "symbol": "Green tick = done; numbers = their order",
+   "computing": "out-of-order execution with in-order retirement in a CPU",
+   "glance": "after a moment",
+   "flaws": "At the exit the duckling shrinks to a tiny one instead of walking off, and the others just vanish."
+  },
+  "reviewer": {
+   "card": 19,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "Three numbered chicks each crack a nut, the last one finishes first, and yet they walk off as one, two, three. Finish in any order, leave in order: it is sweet, needs no explaining to anyone who knows processors, and is in the right layer.",
+   "mend": "",
+   "flaw": "The leaving chicks shrink to nothing at the edge of the plank, which looks odd for a moment."
+  }
+ },
+ "tick-striders-rtl": {
+  "stranger": {
+   "card": 6,
+   "is": "Three skinny blue dog-like water striders on a pond, with a big metronome behind them",
+   "happens": "The metronome swings and the three little bugs step across the pond in line, all turning at the same moment and going back.",
+   "symbol": "The metronome: a shared beat",
+   "computing": "A clock signal keeping several parts in step",
+   "glance": "after a moment",
+   "flaws": "The insects are thin and hard to make out; they could be dogs or goats. They move so little per beat that the link to the metronome is weak."
+  },
+  "reviewer": {
+   "card": 6,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "With a metronome swinging and the striders moving in step to it, the idea of everything obeying one clock is easy to see, and this is the layer where that clock rules. Without the metronome it is only insects on a pond.",
+   "mend": "Make the late strider obvious, for example by a different colour or by leaving it clearly a hop behind before it catches up.",
+   "flaw": "The text says one strider hops late, but in the stills all three stay neatly in line, so that part cannot be seen. The rear strider also crowds the metronome's base."
+  }
+ },
+ "glitch-spike-rtl": {
+  "stranger": {
+   "card": 15,
+   "is": "a pink zigzag worm with one eye that springs out of a blue line",
+   "happens": "A white dot runs along a blue line, up over a square step and down again. On the flat part a pink wiggly creature jumps up, looks around, shrinks away, and the dot runs on.",
+   "symbol": "the blue line with a square step looks like a digital signal on a scope; the white dot is the point being traced",
+   "computing": "a glitch: a spike where the signal should be flat",
+   "glance": "after a moment",
+   "flaws": "The creature pops in nearly full size in one step; the white dot is tiny and easy to miss."
+  },
+  "reviewer": {
+   "card": 15,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "Along a clean square signal line a crooked pink spike jumps up where nothing should be, looks around and vanishes. Anyone who has looked at a signal trace will see a glitch, and the creature has a good mischievous look.",
+   "mend": "Make it far quicker, up and gone in a blink, and thinner like a spike.",
+   "flaw": "It stays up for almost half the loop, while the text says it lasts an instant."
+  }
+ },
+ "unknown-stain-rtl": {
+  "stranger": {
+   "card": 8,
+   "is": "a purple blob with a pink X for a mouth, next to three number tiles",
+   "happens": "The blob nudges up to a row reading 0 1 0 and the tiles flip one by one to purple with its own X. At the end they flip back to numbers.",
+   "symbol": "Pink X: silenced, taped shut, or no valid value; it spreads like an infection.",
+   "computing": "Unknown X values spreading through logic, poisoned memory, or bits being masked out",
+   "glance": "after a moment",
+   "flaws": "The blob slides sideways without any visible way of moving; nothing causes the tiles to turn back."
+  },
+  "reviewer": {
+   "card": 8,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A blob marked X touches a row of 0s and 1s and they turn into X one after another. Anybody who has simulated a chip will recognise it with a wince, and everybody else sees something spreading.",
+   "mend": "Have something visibly reset the cards at the end, since a reset is what clears unknowns in real life.",
+   "flaw": "The cards turn back to numbers by themselves."
+  }
+ },
+ "cat-rtl": {
+  "stranger": {
+   "card": 20,
+   "is": "a cat on a fence between a 0 and a 1",
+   "happens": "A cat teeters on a fence post, reaching one way and then the other, drops down on the 1 side and the 1 lights up; next time it wobbles again and comes down by the 0.",
+   "symbol": "A 0 and a 1, the chosen one lighting up yellow: the cat settles on a value.",
+   "computing": "Metastability: a signal stuck between 0 and 1 before falling to one of them. A layperson might say Schrodinger's cat or a random bit.",
+   "glance": "at once",
+   "flaws": "The tail covers part of the 0 when the cat lands on that side. The fence is only on the left of the post, so it looks lopsided."
+  },
+  "reviewer": {
+   "card": 20,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A cat teeters on a fence post between a 0 and a 1 and at last drops to one side, which lights up. It is the best everyday picture of metastability there is, and the two digits are all it takes to make it say so.",
+   "mend": "Add a clock tick just before the wobble, since the bad timing is what causes it.",
+   "flaw": "When the cat lands on the left its tail and body cover part of the 0."
+  }
+ },
+ "ostrich-cmos": {
+  "stranger": {
+   "card": 14,
+   "is": "an ostrich next to a street lamp",
+   "happens": "Whenever the lamp lights up the ostrich ducks its head to the ground, and when it goes dark it stands up again.",
+   "symbol": "the lamp with rays: a signal that is on",
+   "computing": "an inverter: signal on makes it go low, signal off makes it go high; my first thought was just hiding from a light",
+   "glance": "after a moment",
+   "flaws": "The ostrich faces away from the lamp, so the link between them rests on timing alone."
+  },
+  "reviewer": {
+   "card": 14,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The lamp goes on and the ostrich's head goes down; the lamp goes off and the head comes up. Always the opposite is all an inverter does, and a stubborn ostrich makes it funny.",
+   "mend": "Give the ostrich a small lamp of its own that lights when its head is up, so the output is a signal too.",
+   "flaw": "In the last still the lamp is already off while the head is still down, so for a moment the rule looks broken."
+  }
+ },
+ "hole-queue-cmos": {
+  "stranger": {
+   "card": 15,
+   "is": "A row of green beetles, or one caterpillar made of little bugs, with a yellow dashed ring",
+   "happens": "One by one each bug hops into the empty ring in front of it, so the ring travels down the line to the back. Then they all turn round and do it the other way.",
+   "symbol": "Dashed ring: an empty place, nobody there",
+   "computing": "A hole moving through a semiconductor while the electrons step the other way; also a bubble in a pipeline",
+   "glance": "had to work it out",
+   "flaws": "At first it reads as a caterpillar and a hoop it jumps through; the ring's dashes look like a gold ring, not a gap; the turnaround is sudden"
+  },
+  "reviewer": {
+   "card": 15,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "sign",
+   "reason": "The bugs hop one way and the dotted gap wanders the other way, which is the textbook picture of a hole, made cute. The arrow is worth having: without it you watch the bugs and miss that the empty place is the thing that moves.",
+   "mend": "Open the row up a little so the gap is a full bug wide and does not touch its neighbours.",
+   "flaw": "The dotted ring overlaps the bugs on either side, and the row turns round all at once at each end."
+  }
+ },
+ "hover-gate-cmos": {
+  "stranger": {
+   "card": 4,
+   "is": "a purple hummingbird hovering over a little table or bridge",
+   "happens": "While the bird hovers just above the table, yellow balls stream underneath it to the other side. When it flies off, the line breaks and only three balls wait on the left.",
+   "symbol": "Blue rings under the bird: its force or field pressing on the table without touching.",
+   "computing": "A transistor: the bird is the charge on the gate, and the electrons flow only while it is there",
+   "glance": "after a moment",
+   "flaws": "The balls look like coins or eggs; the bird never touches the table, so it is easy to miss that it causes the flow."
+  },
+  "reviewer": {
+   "card": 4,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "When the bird hovers low, the yellow balls run under the bridge without being touched; when it leaves, they stop. That is a transistor switching, laid out much like the textbook drawing, and it is pretty to watch.",
+   "mend": "",
+   "flaw": ""
+  }
+ },
+ "fin-swimmer-cmos": {
+  "stranger": {
+   "card": 10,
+   "is": "flames, or traffic cones, sliding through a stone gate and turning into an orange fish or dragon",
+   "happens": "Orange and yellow spikes come through a purple gateway piece by piece, line up in front of it, and then a round fishy head swells up at the front, yawns, and shrinks away.",
+   "symbol": "none",
+   "computing": "Parts arriving out of order and being put together on the other side, like packets or out-of-order execution. I had to reach for that.",
+   "glance": "had to work it out",
+   "flaws": "The head inflates out of nothing at the front. For most of the loop there is no creature, only spikes. Everything is gone at the loop point."
+  },
+  "reviewer": {
+   "card": 10,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "A goldfish's tall fins slide through a gate and light up under it, and then its face pops out of the floor. A fin through a gate is a good pun on the real shape of the transistor; without the name most people will only see a fish and an arch, but it stays charming.",
+   "mend": "Make the arch hug the fin closely on both sides and the top, because the wrapping is the whole idea.",
+   "flaw": "There is a wide gap between the arch and the fins, so the gate does not wrap anything, and the fish looks stranded on a slab rather than swimming."
+  }
+ },
+ "iron-snail-cmos": {
+  "stranger": {
+   "card": 18,
+   "is": "A snail with an armoured skirt of metal scales",
+   "happens": "It crawls along until lightning hits its shell. It ducks, the charge flashes down through the shell and out under its foot, and it carries on unhurt.",
+   "symbol": "Lightning bolt: a shock. Yellow lines underneath: the charge going into the ground (the earth symbol).",
+   "computing": "Static discharge protection, grounding a chip against a zap",
+   "glance": "after a moment",
+   "flaws": "Most of the loop is the snail standing the same; the ground lines are small, brief and easy to miss"
+  },
+  "reviewer": {
+   "card": 18,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A bolt hits the shell, the armour lights up, the ground sign appears below and the snail walks on unharmed: that is static protection from start to end in one small creature. The iron-footed snail is a real animal too, which is a nice extra.",
+   "mend": "Make the ground sign larger and let it stay longer, because it is what says where the shock went.",
+   "flaw": "The ground sign is tiny and hangs loose below the snail with no line to it."
+  }
+ },
+ "hamster-cmos": {
+  "stranger": {
+   "card": 23,
+   "is": "a hamster stuffing glowing blue balls in its cheeks under a lamp",
+   "happens": "The hamster packs blue glowing balls into its cheek until it bulges. The lamp goes out and it sleeps with the cheek still glowing; when the light returns it takes the balls out again.",
+   "symbol": "Lamp going off = power off; blue glow = saved charge or data",
+   "computing": "a backup battery or capacitor keeping data safe through a power cut; or hibernation",
+   "glance": "after a moment",
+   "flaws": "There is a second blue shape by its face, like a stream or trunk, that I can't make out; the blue covers its paws and muzzle."
+  },
+  "reviewer": {
+   "card": 23,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A hamster stuffs glowing beads in its cheeks, the lamp goes out, and the cheeks are still glowing when it comes back on. The lamp makes the difference between a sleeping pet and memory that survives the power going off, and it is the most charming way to say it.",
+   "mend": "",
+   "flaw": "The beads lie against the foot of the lamp and look like part of it at first."
+  }
+ },
+ "cm-leak-cmos": {
+  "stranger": {
+   "card": 4,
+   "is": "a round orange bottle with a face and a porthole belly full of blue balls",
+   "happens": "The bottle pushes its cork down hard, but the blue balls keep slipping out through its sides anyway; it checks the cork, looks around puzzled, and shrugs when it is nearly empty.",
+   "symbol": "Blue and white balls dribbling out of the sides: the contents leaking although the top is sealed.",
+   "computing": "A leak: data escaping something that is supposed to be sealed, like a container or a side channel. Memory leak was my first thought.",
+   "glance": "after a moment",
+   "flaws": "The balls appear on the outside of the body with no hole or crack to come from. The belly refills between the last still and the first."
+  },
+  "reviewer": {
+   "card": 4,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The jug corks itself tight, yet beads slip out through its whole sides, and it ends with a puzzled shrug. That is leakage as chip people know it: shut off, nothing broken, and still losing charge.",
+   "mend": "Turn the cork into something that says 'off', such as a small switch, to tie it to a transistor.",
+   "flaw": ""
+  }
+ },
+ "blinking-owl-rtl": {
+  "stranger": {
+   "card": 2,
+   "is": "A sleepy purple owl with a glowing belly, sitting beside a lamp",
+   "happens": "The owl dozes while the lamp goes on and off. Each time it opens its eyes, its belly changes to match the lamp, then it nods off and the belly is out of date again.",
+   "symbol": "The belly light is the owl's remembered copy of the lamp",
+   "computing": "Polling: checking now and then and missing what changes in between; or a stale cached value",
+   "glance": "after a moment",
+   "flaws": ""
+  },
+  "reviewer": {
+   "card": 2,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "The owl opens its eyes, copies the lamp onto its belly, then sleeps through whatever the lamp does next. That is exactly how the part behaves, with one calm animal and one lamp, and it is pleasant even to somebody who does not know the term.",
+   "mend": "Give the clock tick a small sign, such as a tick mark or click when the eyes open, since nothing says the looking is on a beat.",
+   "flaw": ""
+  }
+ },
+ "weather-house-cmos": {
+  "stranger": {
+   "card": 11,
+   "is": "a little house with eyes and feet, like a weather house, with a yellow figure and a blue figure in two doorways",
+   "happens": "The yellow figure stands out in the light while the blue one waits in the dark, then they swap, back and forth. The house shifts from foot to foot.",
+   "symbol": "none",
+   "computing": "switching between two states or two tasks where only one is out at a time: a flip-flop or context switch",
+   "glance": "after a moment",
+   "flaws": "The swap itself is not seen in the stills, the figures seem to jump."
+  },
+  "reviewer": {
+   "card": 11,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "Two figures in a little weather house take turns: when one is out the other is always in. That is just how the paired transistors behave, it is quiet and pretty, and it stays a nice toy for anyone who misses the link.",
+   "mend": "Mark what the two stand for, for instance a small light on the roof that is on for the yellow one and off for the blue one.",
+   "flaw": "The figure at the back is so dark that it nearly disappears, so the taking turns is easy to miss."
+  }
+ },
+ "li-droplet-litho": {
+  "stranger": {
+   "card": 21,
+   "is": "a silver drop of liquid metal with a face",
+   "happens": "The drop falls, a thin red laser hits it and flattens it into a disc, then a fat laser hits it again and it explodes in a purple flash. A new drop appears.",
+   "symbol": "red beams: laser shots; purple star: a burst of light",
+   "computing": "making chips with extreme ultraviolet light: a laser hits a tin droplet twice",
+   "glance": "after a moment",
+   "flaws": "The new drop grows out of nothing in mid air, and the lasers have no visible source."
+  },
+  "reviewer": {
+   "card": 21,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A shiny metal drop falls, a laser hits it, it goes flat and bursts into violet light. That is really how the newest chip printers make their light, so those who know will be delighted and the rest get a good pop.",
+   "mend": "Show the second laser hit just before the burst.",
+   "flaw": "In these stills only the first laser hit is visible, so the drop seems to burst by itself while the text speaks of two hits."
+  }
+ },
+ "salamander-litho": {
+  "stranger": {
+   "card": 2,
+   "is": "a black and yellow salamander walking on a row of purple blocks",
+   "happens": "Something like a little comet or icy drop hits the row and knocks the blocks crooked. The salamander walks over them with hot feet, they glow orange and settle flat again; then the same happens on the other side.",
+   "symbol": "White-blue streak: a strike from the sky, perhaps a cosmic ray. Orange glow: heat from its feet that mends the blocks.",
+   "computing": "Repairing memory cells after a cosmic ray hit; annealing flash or memory with heat",
+   "glance": "after a moment",
+   "flaws": "The salamander's head and tail stick out far past the row; it flips direction between two stills."
+  },
+  "reviewer": {
+   "card": 2,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A fire salamander walks over crooked blocks, they glow and settle into a neat row: heat puts order back, which is exactly what annealing does, and a salamander is the right animal for it.",
+   "mend": "Show what knocks the blocks crooked, such as a few atoms striking them, so the damage has a cause.",
+   "flaw": "The blocks go crooked by themselves with no visible cause."
+  }
+ },
+ "firefly-litho": {
+  "stranger": {
+   "card": 5,
+   "is": "two fireflies, one yellow and one blue, over two patterned tiles",
+   "happens": "Each firefly shines its light on the tile below it. The pattern survives the yellow light but the blue light wipes it off, and then the blank tile flips over to bring the pattern back.",
+   "symbol": "Green blocky pattern = data or code; the light cones = shining or scanning; blue erases",
+   "computing": "ultraviolet light erasing an EPROM chip while ordinary light does nothing",
+   "glance": "after a moment",
+   "flaws": "The tile flipping on a post at the end is confusing; it looks like a table for one frame."
+  },
+  "reviewer": {
+   "card": 5,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "Two fireflies shine side by side: under yellow light the pattern stays, under blue it disappears. The comparison is plain at a glance, and it explains why these rooms are lit yellow in the layer where it happens.",
+   "mend": "",
+   "flaw": "The last still shows the spoiled plate edge-on beside a loose grey stub, which looks broken. Unwanted light spoils the coating so that no clean pattern forms, rather than wiping out a finished one."
+  }
+ },
+ "wafer-roller-litho": {
+  "stranger": {
+   "card": 2,
+   "is": "a shiny rainbow disco ball with a face, or a silicon wafer with a flat edge",
+   "happens": "It sleeps on its flat edge while a rainbow sheen slides across it, wakes up, rolls over once all the way round and settles back to sleep.",
+   "symbol": "none; the rainbow is just light on a shiny surface",
+   "computing": "a silicon wafer with its grid of chips",
+   "glance": "after a moment",
+   "flaws": "The face stays upright while the disc turns under it, so the face looks stuck on. The floor is only a few loose dashes."
+  },
+  "reviewer": {
+   "card": 2,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A shiny disc with a grid of chips and a rainbow sheen is what everybody pictures as a silicon wafer, and the flat edge gives it a funny clunk as it rolls. It says one thing, simply, in the place where wafers belong.",
+   "mend": "Give the clunk onto the flat edge a clearer landing, so the flat reads as the joke and not as a cropped drawing.",
+   "flaw": "The closed eyes are nearly lost against the grid."
+  }
+ },
+ "seed-spider-litho": {
+  "stranger": {
+   "card": 24,
+   "is": "an orange ball on a string pulling a grey crystal out of a glowing dish",
+   "happens": "The orange ball lowers on a thread, dips into a bowl of molten stuff and slowly draws up a fat grey crystal column. Then it lets go, the crystal sinks back and it starts over.",
+   "symbol": "none",
+   "computing": "growing a silicon ingot for making chips",
+   "glance": "after a moment",
+   "flaws": "The finished crystal just sinks back into the bowl, which undoes the point. Without knowing about chip making it looks like a crayon or a candle"
+  },
+  "reviewer": {
+   "card": 24,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A bead dips into the melt and draws up a shining silicon ingot with the true shoulder and neck, so anyone who has seen a chip factory film knows it. It is calm, simple and lovely to watch even without that.",
+   "mend": "Turn the crystal slowly as it rises, as the real one does",
+   "flaw": "The finished crystal drops back into the melt at the end, the opposite of what happens; it belongs to making the wafer, a step before the light-printing this place is named for"
+  }
+ },
+ "wall-ghost-bandgap": {
+  "stranger": {
+   "card": 16,
+   "is": "a round blue ghost or bubble blob next to a wall",
+   "happens": "The blob bumps against a wall and squashes, tries again, then suddenly slips straight through it. On the far side it looks amazed, and goes back through the same way.",
+   "symbol": "none",
+   "computing": "quantum tunnelling: electrons leaking through a transistor's barrier",
+   "glance": "at once",
+   "flaws": ""
+  },
+  "reviewer": {
+   "card": 16,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A blob bumps into a wall twice, then slips through on the third go and looks more surprised than anyone. It is the simplest picture of tunnelling there could be, and seeing it ghostly inside the wall shows it goes through and not behind.",
+   "mend": "",
+   "flaw": "Real tunnelling happens by chance and not as a reward for the third try; the text's word \"sometimes\" covers that only loosely."
+  }
+ },
+ "bg-wide-bandgap": {
+  "stranger": {
+   "card": 18,
+   "is": "two chairs with eyes, one short-backed and one tall-backed, each with a yellow ball on its seat",
+   "happens": "The floor heats up red and the balls start bouncing. The ball hops up onto the short chair's back, but the tall one keeps its ball in; then the floor cools and everything settles.",
+   "symbol": "Red floor = heat",
+   "computing": "an energy barrier in a chip: electrons jump over a low one when it gets hot but not a high one (band gap)",
+   "glance": "had to work it out",
+   "flaws": "The ball only sits and bobs on top of the short back rather than clearly getting over, so the difference is hard to read."
+  },
+  "reviewer": {
+   "card": 18,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The floor heats up, both marbles bounce, and one reaches the low step while the other cannot reach the tall one. Someone who knows band gaps will connect it straight away because the step heights are the gap itself; to others it is still a fair little contest.",
+   "mend": "Give the marble a clear landing on the low step and let it rest there, so that one won and one failed shows at once.",
+   "flaw": "They look like chairs or sofas rather than stools."
+  }
+ },
+ "coil-bandgap": {
+  "stranger": {
+   "card": 16,
+   "is": "a rainbow slinky with eyes",
+   "happens": "A rainbow spring lies on its side; its head pushes in, a squeeze travels to the far end and back, and it blinks.",
+   "symbol": "none",
+   "computing": "a pulse sent down something and echoing back, maybe a ping or a signal in a wire",
+   "glance": "at once",
+   "flaws": "The travelling squeeze is hard to see among the coils; at a glance nothing seems to happen"
+  },
+  "reviewer": {
+   "card": 16,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A squeeze running along a spring is the picture physics teachers use, so anyone who knows what a phonon is will connect it, and it is a pleasant thing to watch. Everybody else sees a friendly spring, which does no harm.",
+   "mend": "Make the squeezed part brighter and tighter, and drop the rainbow, which hides it",
+   "flaw": "The travelling squeeze is hard to see among the coloured rings; the \"countable packets\" in the text are not shown"
+  }
+ },
+ "slate-puff-landauer": {
+  "stranger": {
+   "card": 16,
+   "is": "a round blue blob wiping a blackboard with a 1 on it",
+   "happens": "The blob rubs at the 1 with a pink eraser, and the board gets hot and gives off heat until the 1 is gone. Then it flips the board and there is a fresh 1.",
+   "symbol": "orange and yellow wiggles: heat; the 1: a bit",
+   "computing": "erasing a bit gives off heat (Landauer's principle), or erasing flash memory",
+   "glance": "after a moment",
+   "flaws": "The board flip is hard to read, the board just goes flat for a moment."
+  },
+  "reviewer": {
+   "card": 16,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The creature rubs a 1 off a board and the board glows hot while it does. That is the principle word for word, erasing makes heat, and it is simple enough for anyone to describe.",
+   "mend": "",
+   "flaw": "The 1 turns orange with the board and stays readable under the eraser, so for a moment it seems to be heated and not erased; then a new 1 is simply there again."
+  }
+ },
+ "la-tweezer-landauer": {
+  "stranger": {
+   "card": 13,
+   "is": "an eyeball marble in a wavy tray with two dips marked 0 and 1",
+   "happens": "The ball hops into one dip or the other, then the tray tips and rolls it into the 0 dip whichever it was in. Each time it lands on 0 it turns orange and gives off heat.",
+   "symbol": "orange wavy lines for heat; the 0 lights up gold when chosen",
+   "computing": "resetting a bit to 0, and that erasing a bit costs heat (Landauer's principle)",
+   "glance": "after a moment",
+   "flaws": "The marble turns from white to orange quite suddenly; the tray bends as it tips, which looks like rubber."
+  },
+  "reviewer": {
+   "card": 13,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "A marble sits in 0 or 1, the tray tips it into 0 whichever it was, and it comes out hot. That is erasing a bit and paying for it in heat, drawn almost exactly as the real experiment was, so it earns its place at the very bottom.",
+   "mend": "",
+   "flaw": ""
+  }
+ },
+ "jellyfish-landauer": {
+  "stranger": {
+   "card": 4,
+   "is": "a pale blue jellyfish floating beside a campfire",
+   "happens": "The jellyfish drifts towards the fire and starts to tremble, more the closer it gets, then drifts away and calms down.",
+   "symbol": "curved lines on both sides of it: shaking, or maybe buzzing or ringing",
+   "computing": "heat making something jitter, maybe a temperature sensor; I am not sure",
+   "glance": "after a moment",
+   "flaws": "It could be shivering, scared or ringing; the smile does not say which."
+  },
+  "reviewer": {
+   "card": 4,
+   "comes_across": "partly",
+   "verdict": "keep",
+   "version": "rev",
+   "reason": "The closer the jellyfish drifts to the fire the more it trembles, which is heat making things jitter, plain to see. The word noise needs the caption, but the idea fits the bottom of the stack, where heat is the limit.",
+   "mend": "Let it still shake a tiny bit when it is far from the fire, because the point is that the jitter never quite stops.",
+   "flaw": "The text says even an idle wire jitters, but away from the fire the jellyfish looks calm."
+  }
+ },
+ "leshy-runtime": {
+  "stranger": {
+   "card": 1,
+   "is": "A forest wizard with antlers and a long green beard, who turns into a bear and then an owl",
+   "happens": "The antlered man throws up his hands and laughs, melts into a bear that roars, then into an owl that spreads its wings and hoots, and then stretches back up into the man. The green beard and yellow eyes stay on him in every shape.",
+   "symbol": "The word speak() stays above him and lights up just before each sound: the same call each time. 'ha ha!', 'roar!' and 'hoo hoo!' in three colours are what each shape answers.",
+   "computing": "Polymorphism: one method call, speak(), answered differently by each type. Not a blind reading: my background included the owner's request for a leshy that stands for polymorphism, so I knew both the creature and the meaning before opening the card. The speak() label does point there by itself for a programmer.",
+   "glance": "at once",
+   "flaws": "The bear's beard hangs off to one side of the chin and reads a bit like a leaf or bib in its mouth. The in-between still from man to bear is a pale antlered figure with its arms merged into its legs, briefly a different creature. The bear is as pale as the man, so it could pass for a polar bear or a sheep before it roars."
+  },
+  "reviewer": {
+   "card": 1,
+   "comes_across": "yes",
+   "verdict": "keep",
+   "version": "v1",
+   "reason": "The same speak() stays overhead while he turns from forest man to bear to owl, and each shape answers in its own voice: ha ha, roar, hoo hoo. That is the textbook example of polymorphism, picking the answer by type really does happen in the runtime, and the green beard and yellow eyes keep him recognisably one trickster.",
+   "mend": "Make each call a visible event: speak() is on screen all the time and only brightens slightly, so have it blink or pop clearly just before each answer.",
+   "flaw": "Strictly, polymorphism is different objects answering the same call, while this is one creature changing its type, which most languages don't allow; fine as a shapeshifter joke, but the text could say each shape stands for a different kind of object. The small thin lettering may be hard to read at game size.",
+   "computing": "Not a blind read: my background quoted the owner's request for a leshy standing for polymorphism before I opened this card, and cases.json says it too. So 'comes_across' is my judgement of the picture, not a fresh guess."
+  }
+ }
+}

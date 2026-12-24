@@ -1,0 +1,245 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "slip-mouth-kernel-entry--rev",
+  "sketch": "slip-mouth-kernel-entry",
+  "layer": "kernel-entry",
+  "moved_from": "",
+  "name": "The slip-giver",
+  "start_from": "sign",
+  "picture": "ideas/d5/slip-mouth-kernel-entry--sign.webp",
+  "code": "ideas/d5/sketches.js",
+  "older": false,
+  "means": "Error codes (errno): when a system call fails, the program does not crash; it gets a small number back that says why. A request goes into the box, and a marked slip comes out.",
+  "does_now": "As its lid jumps a red cross pops up, drops onto the yellow ticket and is handed back with it.",
+  "look": "A squat red post box with one round dial for an eye, a flap for a mouth and two thin arms. Its belly is a little cupboard of numbered tags.",
+  "reviewer": "Request in, refusal out is easy to follow. It falls a little short because the slip only says no, while the point is that it says which no, and people thought the box threw it away.",
+  "work": "Put a short minus number, such as -2 (no such file), on the slip instead of the cross, and send it back along the path the letter came by.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a red post box with one eye and arms. A letter flies into its slot, it thinks, then its lid pops with a red cross and it pulls out a yellow envelope marked with an X and throws it away. (at once)",
+    "a red British postbox with one eye and arms. A letter flies in and it swallows it, then it blows its lid off and spits out a yellow letter marked with a cross, which it throws away. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "ring-lizard-kernel-entry--rev",
+  "sketch": "ring-lizard-kernel-entry",
+  "layer": "kernel-entry",
+  "moved_from": "",
+  "name": "Ring lizard",
+  "start_from": "v1",
+  "picture": "ideas/versions/ring-lizard-kernel-entry/v1.webp",
+  "code": "ideas/a4/sketches.js",
+  "older": true,
+  "means": "io_uring: a program and the Linux kernel share ring-shaped queues, so many requests go in and many answers come back without a separate call for each. The lizard is the ring; blue balls are requests and green ones are answers.",
+  "does_now": "",
+  "look": "A sand-and-brown lizard curled into a standing wheel with its tail in its mouth, with a belt of little cups running round its back. It stands between two boxes while blue balls ride over the top one way and green balls ride home underneath.",
+  "reviewer": "A ring that carries work over the line is how it really works, and the lizard is lovely. But rolling through the gate again and again looks like making a trip each time, which is what io_uring avoids.",
+  "work": "Set the ring in the gateway, half on each side, turning on the spot. Three blue balls ride over the top one way while three green ones ride back underneath. No boxes, cups or question mark.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a spiky caterpillar curled into a ring, like a hoop, around a question mark. The ring rolls through a little gate frame with a blue light on top; on the far side the question mark turns into a green check, and it rolls back. (after a moment)",
+    "a spiky caterpillar curled into a ring like a wheel. With a question mark in its middle it rolls through a narrow gate, the question mark turns into a green tick, then it rolls back. (at once)"
+   ]
+  },
+  "missed": "Both readers saw a sorting wheel, not requests going out and answers coming home at once."
+ },
+ {
+  "kind": "redraw",
+  "draw": "card-swapper-kernel-entry--rev",
+  "sketch": "card-swapper-kernel-entry",
+  "layer": "kernel-entry",
+  "moved_from": "",
+  "name": "The inspector and its shadow",
+  "start_from": "simple",
+  "picture": "ideas/c2/card-swapper-kernel-entry--simple.webp",
+  "code": "ideas/c2/sketches.js",
+  "older": false,
+  "means": "A time-of-check to time-of-use bug (a double fetch, when the kernel does it): the system checks a request, then reads it again, and it was changed in between. The inspector approves a cup and stamps a bomb.",
+  "does_now": "An inspector reads a card with a cup on it, looks away while it flips to a bomb, stamps it without looking and jumps.",
+  "look": "A tall robed inspector with a white round face, a monocle and a rubber stamp. Behind it, its own shadow on the wall grins and has long fingers.",
+  "reviewer": "The best joke in the layer, and it is the real bug step by step: check, look away, use. This version has no shadow in it, so the name should change to match.",
+  "work": "Hold the moment when the card flips a little longer, with the inspector plainly looking the other way. Call it The inspector.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A monocled figure with a red stamp inspects a mug picture while a horned shadow swaps in a bomb that blows up on them."
+   },
+   {
+    "of": "simple",
+    "saw": "A monocled figure looks at a mug card that flips into a bomb, stamps it and gets blasted."
+   },
+   {
+    "of": "simple",
+    "saw": "A monocled figure in a hat inspects a picture of a cup that turns out to be a bomb and blows up in its face."
+   },
+   {
+    "of": "v1",
+    "saw": "The same inspector works in front of a grinning shadow, gets blown up, then copies the cup and ticks it, and the shadow sulks."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "dangling-shadow-userspace--rev",
+  "sketch": "dangling-shadow-userspace",
+  "layer": "kernel-vfs",
+  "moved_from": "userspace",
+  "name": "Dangling link",
+  "start_from": "sign",
+  "picture": "ideas/d4/dangling-shadow-userspace--sign.webp",
+  "code": "ideas/d4/sketches.js",
+  "older": false,
+  "means": "Dangling symbolic link: a shortcut stores only the path to a file, so when the file is moved or deleted it points at nothing. The hand goes on pointing at the square after the folder has left.",
+  "does_now": "The glove points at a folder on its square. While it looks away the folder hops off. It turns back, keeps poking the empty square, and a question mark pops up.",
+  "look": "A black angled arrow cast on a wall, ending in a white gloved finger. Nothing casts it.",
+  "reviewer": "Pointing at something that has gone is exactly right. Following a link is the Virtual file system's job, and there it would sit beside the pufferfish, whose name ribbons are the other kind of link.",
+  "work": "Move it to the Virtual file system. Lighten the arm or give it a pale edge, since black vanishes against a dark place. Let the folder leave while the hand is still pointing, so that it need not look away and back.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A black arm with a white cartoon glove, pointing at a folder. A gloved hand points at a blue folder. While it looks the other way the folder flies off, and when it turns back it pokes the empty spot and shrugs with a question mark, then the folder comes back. (after a moment)",
+    "A black bendy arm with a white cartoon glove, standing on two feet and pointing. It points at a blue folder. When it turns away the folder slips off, and when it turns back it pokes the empty spot and wonders where it went. Then the folder comes back. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "gauge-crab-kernel-vfs--rev",
+  "sketch": "gauge-crab-kernel-vfs",
+  "layer": "kernel-vfs",
+  "moved_from": "",
+  "name": "Any-rail trolley",
+  "start_from": "sign",
+  "picture": "ideas/d5/gauge-crab-kernel-vfs--sign.webp",
+  "code": "ideas/d5/sketches.js",
+  "older": false,
+  "means": "The virtual file system: one common way to open, read and write files, whichever file system (ext4, NTFS, a network share) lies underneath. The trolley fits its wheels to each track and rolls on as before.",
+  "does_now": "Arrows push outwards as its wheels spread to fit the wide track, and inwards as they close up again.",
+  "look": "A low orange bot on two pairs of wheels. It hops from a narrow track to a wide one, its wheels click outwards to fit, and it rolls on as before.",
+  "reviewer": "It is the idea the layer is named after, and it suits a place that is already a rail yard. Two similar grey tracks undersell it.",
+  "work": "Give the two tracks different colours, borrowed from the coloured gates in the scene, so they are plainly two systems. Keep the arrows.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an orange rail handcart robot with eyes, on two pieces of track. It hops from the right track to the left, stretches its wheels wider to fit the wider rails, hops back and pulls them in again. (at once)",
+    "a little orange rail cart with eyes and big wheels. It sits on narrow track, hops over to a wider gap, stretches its axle out to fit the wide track, then hops back and squeezes narrow again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "lost-found-sack-kernel-vfs--rev",
+  "sketch": "lost-found-sack-kernel-vfs",
+  "layer": "kernel-vfs",
+  "moved_from": "",
+  "name": "Old nameless-keeper",
+  "start_from": "simple",
+  "picture": "ideas/c2/lost-found-sack-kernel-vfs--simple.webp",
+  "code": "ideas/c2/sketches.js",
+  "older": false,
+  "means": "lost+found: after a crash, the disk checker can find files that no longer have a name or a folder. It puts them in a folder called lost+found and names each by its number. The sack collects a stray and looks for a name.",
+  "does_now": "A patched sack waddles to a stray box, hooks it, turns it over to look for a name and tucks it inside.",
+  "look": "A huge patched sack with a stitched mouth, one button eye, thin legs and a long hooked arm. Spare boxes poke out of its seams.",
+  "reviewer": "Many people have wondered about that folder, and a shabby collector of strays suits it. The parcel spoils it: it looks like post, and nothing shows that the name is missing.",
+  "work": "Swap the parcel for a lone sheet of paper with a blank name tag. The sack turns it over, finds no name, hangs a # number on the tag and tucks it in.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A green money sack with one eye, a stitched mouth and a hook arm. It reaches out with the hook, picks up a small parcel, wonders about it, swings it up over its head and the parcel is gone; later a new one drops in. (after a moment)",
+    "a one-eyed patched green sack with a hook arm and stitched mouth. It hooks a little wrapped box, lifts it up beside itself and over its head, puzzles over it, and then the box is back on the ground. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "mount-pot-kernel-vfs--rev",
+  "sketch": "mount-pot-kernel-vfs",
+  "layer": "kernel-vfs",
+  "moved_from": "",
+  "name": "Walking tree pot",
+  "start_from": "v1",
+  "picture": "ideas/c2/mount-pot-kernel-vfs.webp",
+  "code": "ideas/c2/sketches.js",
+  "older": false,
+  "means": "Mounting: a disk's whole tree of files is attached at one spot in the main tree, and can be taken off again. The potted tree climbs on the stump, opens out, then folds up and leaves.",
+  "does_now": "Climbs onto a stump, opens its tree, folds it and leaves.",
+  "look": "A clay pot on two feet with a small folded tree. It hops onto a stump, the tree opens wide, and later it folds up and walks off.",
+  "reviewer": "File systems really are called trees, and one tree settling on a spot in another is what mounting does. Simple, and the unfolding is a pleasure.",
+  "work": "Turn the stump into a cut branch of a larger tree at the edge of the picture, so it is plain that one tree joins another. Little folders for leaves would settle it.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A walking flower pot with a sapling climbs onto a tree stump and briefly bursts into a full tree."
+   },
+   {
+    "of": "v1",
+    "saw": "A walking flowerpot with eyes sits on a stump and its sapling swells into a full tree, then shrinks back."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "made-on-look-kernel-vfs--rev",
+  "sketch": "made-on-look-kernel-vfs",
+  "layer": "kernel-vfs",
+  "moved_from": "",
+  "name": "The empty book",
+  "start_from": "v1",
+  "picture": "ideas/versions/made-on-look-kernel-vfs/v1.webp",
+  "code": "ideas/b3/sketches.js",
+  "older": false,
+  "means": "/proc: files in Linux that are stored nowhere and are written at the moment you read them. The book draws the reader and the current time each time it is opened.",
+  "does_now": "A visitor peers in, the covers swing open and draw its portrait and the time; it steps back and the page wipes, and the next look shows a later time.",
+  "look": "A walking lectern with a fat closed book for a head and two sleeping eyes on its covers. The spine reads zero.",
+  "reviewer": "A book that writes itself while you look is a good picture of it, and drawing the reader matches a real entry, /proc/self. What does not show yet is that the pages were empty.",
+  "work": "Open the covers on blank pages for a beat, then let the drawing appear stroke by stroke, and let it fade while the book is still open. The clock should clearly show a later time on the second look.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A walking book with a sleeping face swings its covers open to show a dark sprite and a clock while a fuzzball watches."
+   },
+   {
+    "of": "v1",
+    "saw": "A walking book on a lectern-like pair of legs opens to show a creature and a clock while a small fuzzball watches from the side."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "kernel-vfs",
+  "name": "Cloakroom crow",
+  "does": "A crow stands by a rail of pegs numbered 0 to 4. Pegs 0, 1 and 2 are always taken. It is handed a sheet, hangs it on peg 3 and gives back a tag with a 3; when the tag returns, the peg is free and the next sheet gets 3 again.",
+  "means": "File descriptors: when a program opens a file, it gets back a small number to use from then on, always the lowest one free. 0, 1 and 2 are already taken by input, output and errors.",
+  "why_here": "Every programmer has met these numbers, and nothing in this layer shows them.",
+  "simple_because": "One bird, one rail, one number. A cloakroom ticket already works this way."
+ },
+ {
+  "kind": "new",
+  "layer": "kernel-vfs",
+  "name": "The page with two names",
+  "does": "A sheet of paper with eyes hangs from two name tags. Scissors snip one, and it swings but stays exactly as it was. They snip the other, and it drops out of sight.",
+  "means": "Hard links: one file can have several names. Deleting a name leaves the file untouched; it goes only when the last name does (and no program still has it open).",
+  "why_here": "It replaces the pufferfish: the same idea, now with a file that looks like a file and does not shrink.",
+  "simple_because": "One sheet, two tags, two snips. No crabs, no air."
+ }
+]

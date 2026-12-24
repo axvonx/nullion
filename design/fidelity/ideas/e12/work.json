@@ -1,0 +1,172 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "b6-r1-knocker-ring-1--rev",
+  "sketch": "b6-r1-knocker-ring-1",
+  "layer": "ring-1",
+  "moved_from": "",
+  "name": "The wall knocker",
+  "start_from": "sign",
+  "picture": "ideas/d10/b6-r1-knocker-ring-1--sign.webp",
+  "code": "ideas/d10/sketches.js",
+  "older": false,
+  "means": "Timing check: a program can find out that it runs in a virtual machine because certain instructions take far too long, as the hidden layer steps in to handle them. The stopwatch knocks, waits too long, and somebody looks out from below.",
+  "does_now": "It knocks twice on a trapdoor and waits while three dots count up. At last the lid lifts, someone looks out from underneath and it jumps.",
+  "look": "A big stopwatch on two feet has a brass fist on a long spring. It knocks on two blocks of floor, and when the second answer takes far too long it leaps back as someone peeks out from underneath.",
+  "reviewer": "Knock on the floor and somebody underneath answers: that is this layer in one picture, even for people who miss the timing. As drawn, the floor is a wooden chest, so the one underneath looks like a thing in a box.",
+  "work": "Swap the chest for a hatch flush with the floor. While it waits, fill the dial with red as in the first version instead of showing three dots.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "An alarm clock with a boxing glove on a spring, beside a wooden trunk. The clock walks up to a trunk, knocks on it with its spring fist, and waits while its hand spins. The lid opens, a purple creature peeks out, and the clock jumps in surprise before the lid shuts. (after a moment)",
+    "An alarm clock with eyes and a boxing glove on a spring, beside a small brown chest. The clock walks up and knocks on the chest with its spring fist, then waits. The lid opens, a purple thing with eyes looks out, the clock is startled, and the lid closes again. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "b6-r1-disguise-ring-1--rev",
+  "sketch": "b6-r1-disguise-ring-1",
+  "layer": "ring-1",
+  "moved_from": "",
+  "name": "The plain chip",
+  "start_from": "simple",
+  "picture": "ideas/c5/b6-r1-disguise-ring-1--simple.webp",
+  "code": "ideas/c5/sketches.js",
+  "older": false,
+  "means": "Hiding processor features (CPU masking): the hypervisor can hide the newest abilities of a chip, so that a virtual machine can later move to an older computer. The chip pulls a plain grey box over its gadgets.",
+  "does_now": "The chip walks about flashing, lowers a plain grey box over itself, peeps out, and then shows itself again.",
+  "look": "A chip covered in fans, lamps and gadgets admires them, sighs, and lowers a plain grey box over the lot. Then it rides along and parks beside another box that looks exactly the same.",
+  "reviewer": "True, and well known to people who run many servers. The covering up is cheerful and easy to follow, but it is not clear what is being hidden or that the thing is a processor.",
+  "work": "Give it chip legs along the sides, and swap the jumble for two or three big lamps with one labelled AVX. They go dark as the plain box comes down.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "simple",
+    "saw": "A box robot lifts its own top off to show a jumble of colourful tools and eyes inside, then closes up and hunkers down."
+   },
+   {
+    "of": "v1",
+    "saw": "A box robot on a conveyor lifts its lid beside a second plain box, then shuts and sits next to it."
+   },
+   {
+    "of": "simple",
+    "saw": "A small robot full of bright knobs lifts its grey box lid on long arms, then pulls it down over itself and hides."
+   },
+   {
+    "of": "v1",
+    "saw": "The same kind of knob-filled robot hides under its lid on a conveyor next to an identical closed box."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "ring-1",
+  "name": "The noisy flat",
+  "does": "A block of three windows walks on short legs. One window swells, blazes and shakes with music while the lights in the other two go dim; it calms down and all three glow alike.",
+  "means": "Noisy neighbour: virtual machines on one computer share its processor and disks, so one greedy guest slows down all the others.",
+  "why_here": "The hypervisor shares the real machine among its guests, and this is the complaint everybody who rents a server knows. The place already shows its guests as houses and a tower block.",
+  "simple_because": "One body: one window gets loud and the others go dark."
+ },
+ {
+  "kind": "redraw",
+  "draw": "b6-r2-padlock-ring-2--rev",
+  "sketch": "b6-r2-padlock-ring-2",
+  "layer": "smram",
+  "moved_from": "ring-2",
+  "name": "The lock that eats its key",
+  "start_from": "simple",
+  "picture": "ideas/c6/b6-r2-padlock-ring-2--simple.webp",
+  "code": "ideas/c6/sketches.js",
+  "older": false,
+  "means": "The SMRAM lock bit (D_LCK): firmware locks the hidden memory while starting up, and nothing can unlock it until the machine is reset. The padlock shuts itself and swallows its only key.",
+  "does_now": "It waddles up to its little key, gulps it, clicks its shackle shut and looks very pleased, until a hiccup gives the key back.",
+  "look": "A fat padlock shuts a little hatch, locks it and swallows the key. A crowbar tries its luck and bounces off, and only after the light goes out and comes back does the padlock cough the key up.",
+  "reviewer": "One big face and one gag, and a lock that eats its key is just what this bit does. It guards the hidden memory itself, so it says more in that room, where the comparable clam has already been taken off. The hiccup spoils the truth: the key must not come back by accident.",
+  "work": "Move it to the hidden memory room. Replace the hiccup: it sits locked and smug, a restart arrow spins over it, it blinks awake open, and only then is the key back on the floor.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "simple",
+    "saw": "A padlock with feet looks about, dozes, and swallows a blue key with a gulp."
+   },
+   {
+    "of": "v1",
+    "saw": "A padlock with a lamp, a toolbox and a walking crowbar puts its key away in the box and naps."
+   },
+   {
+    "of": "simple",
+    "saw": "A padlock with feet looks at a cyan key, dozes, swallows the key and spits it back."
+   },
+   {
+    "of": "v1",
+    "saw": "A padlock under a street lamp uses a key on a small box while a red crowbar with legs watches and leans in."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "new idea",
+  "draw": "standby-bot-ring-3--rev",
+  "sketch": "standby-bot-ring-3",
+  "layer": "ring-3",
+  "moved_from": "",
+  "name": "White box bot",
+  "start_from": "sign",
+  "picture": "ideas/d12/standby-bot-ring-3--sign.webp",
+  "code": "ideas/d12/sketches.js",
+  "older": false,
+  "means": "The always-on management processor: a small second computer in the chipset keeps running on standby power while the main one sleeps. The little bot should be the one that is up.",
+  "does_now": "While it sits folded, sleep letters drift up from it and its lamp keeps blinking. Then it wakes, darts about and dozes off again.",
+  "look": "A small white box with a dark visor, one antenna with a lamp and two feet. Folded up and dark, its lamp still blinks; then it pops up, darts both ways and settles.",
+  "reviewer": "The fact is the heart of this layer, but the picture says the opposite: the bot is the one asleep. Turned round, it becomes the plainest introduction to Ring -3.",
+  "work": "Add a closed laptop with the Z letters rising from it, and keep the bot awake: it tiptoes round the laptop with its lamp lit, looks at us, and carries on. The bot never sleeps.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A small box robot with an antenna lamp. It sleeps, a light wakes it, it trundles around with glowing eyes, then nods off again, and a ring pings its antenna. (at once)",
+    "a little white robot with a lamp on a stalk. It sleeps, its lamp lights and it wakes and rolls about, then dozes again and the lamp pings. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "hound-ring-3--rev",
+  "sketch": "hound-ring-3",
+  "layer": "ring-3",
+  "moved_from": "",
+  "name": "Silent Bob's guard dog",
+  "start_from": "sign",
+  "picture": "ideas/d12/hound-ring-3--sign.webp",
+  "code": "ideas/d12/sketches.js",
+  "older": false,
+  "means": "Silent Bob is Silent (CVE-2017-5689): Intel's remote management compared only as many characters of the login response as the visitor sent, so an empty one always passed. The dog barks at a wrong password and rolls over for a blank one.",
+  "does_now": "A red cross shows while the dog barks back the password. A green tick shows when the empty one is accepted and the dog rolls over.",
+  "look": "A dog with a slate-blue back, a white blaze and a big black nose, in three builds: one whose body is an open ribbed gauge, a tall one on a chain and a guard whose middle is a row of loose slices, each with a shaped hole in its side. Each one checks what arrives before letting it through.",
+  "reviewer": "The most famous story of this layer, told with a dog, a door and a belly roll. The strangers took the blank for a secret password, so the emptiness needs to be plainer.",
+  "work": "For the second try, have the visitor open its empty hands or shrug under a large, clearly blank bubble with a blinking text cursor in it. Leave the rest alone.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a guard dog at a door and a small green visitor. A visitor says a password of stars, the dog barks and rejects it; the visitor says something else, gets a tick, the dog rolls over and the visitor goes in. (at once)",
+    "a dog guarding between two doors, and a little green hooded person. The person says a password; the dog barks and shows an X; on a second, hidden password it shows a tick, rolls over and lets them through the door. (after a moment)"
+   ]
+  },
+  "missed": "Both readers saw a password check. They thought the empty answer was the right one, not that the dog had nothing to check."
+ },
+ {
+  "kind": "new",
+  "layer": "ring-3",
+  "name": "Half-hour computer",
+  "does": "A little desktop computer on two legs plucks a small chip out of its own side and tosses it away, looking pleased. An hourglass runs out over its head and the screen goes black; the chip hops back in and it lights up again.",
+  "means": "The management engine watchdog: remove the hidden processor's firmware on many Intel machines and the computer switches itself off after about 30 minutes.",
+  "why_here": "It is the best-known fact about trying to get rid of this layer, and it takes the place of the half-hour house.",
+  "simple_because": "The thing that switches off is a computer, and the cause happens in front of you: part out, sand runs, screen dark."
+ }
+]

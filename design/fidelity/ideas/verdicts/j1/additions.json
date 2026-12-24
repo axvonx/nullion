@@ -1,0 +1,18 @@
+[
+ {
+  "layer": "bytecode",
+  "name": "The tile hopper",
+  "does": "A round chick hops along a row of tiles, one at a time, and does what each one shows: on an up arrow it jumps, on a curved arrow it spins, on a dot it blinks. At the last tile it runs back to the first.",
+  "means": "Bytecode interpreter: a virtual machine runs bytecode by reading one instruction, doing it, and going on to the next. The tiles are the instructions, and the chick obeys them one by one.",
+  "why_here": "It is what this layer does all day, and no critter shows it. There is a still piece of scenery for the interpreter, but nothing that carries out instructions.",
+  "simple_because": "One body, three plain signs, and each action follows its sign at once."
+ },
+ {
+  "layer": "runtime",
+  "name": "The hot potato",
+  "does": "A glowing potato on two legs tumbles down three steps. A sleeper on the first ducks, one on the second ducks, and one on the bottom step holds up a pan and catches it.",
+  "means": "Exception handling: when something goes wrong, the error is thrown and passes down through each waiting function until one is ready to catch it. The steps are the functions, and the pan is the catch.",
+  "why_here": "Throw and catch are words every programmer uses, the runtime does the work, and nothing in this layer shows it.",
+  "simple_because": "One thing falls, two let it pass, one catches it. The picture uses the same two words as the code."
+ }
+]

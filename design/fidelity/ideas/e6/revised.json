@@ -1,0 +1,79 @@
+[
+ {
+  "sketch": "panic-hen-kernel",
+  "rev": "panic-hen-kernel--rev",
+  "differs": "She pecks about, then stops dead in mid-step: the colour leaves her and only the two lamps keep blinking. When a restart arrow turns, her colour comes back and she starts again from the first peck.",
+  "done": "She stays frozen for a good while and only a restart brings her back, in full view; the warning triangle is gone.",
+  "means": "Kernel panic: Linux hits a fault it cannot recover from and stops everything until the machine is restarted. On many PCs the keyboard lights blink, which is what the hen's two lamps do."
+ },
+ {
+  "sketch": "stone-sleeper-kernel",
+  "rev": "stone-sleeper-kernel--rev",
+  "differs": "The crosses bounce off the sleeping lantern and wait at its foot. When its bell rings it wakes and looks down at them, they jump on it, and it goes up in a puff; a fresh one grows in its place.",
+  "done": "The ending is now true: the waiting kills take hold the moment it wakes, instead of it dozing off again.",
+  "means": "Uninterruptible sleep (state D in ps and top): a program waiting on a disk that not even kill -9 can end until the disk answers. The red crosses are the kill orders, which wait; the bell is the disk answering, and then they take effect."
+ },
+ {
+  "sketch": "raccoon-kernel",
+  "rev": "raccoon-kernel--rev",
+  "differs": "It holds up a page full of blue writing, scrubs it in the tub until the lines are gone and the water has turned inky, holds up the blank page and lays it on the clean pile.",
+  "done": "The thing it washes is now plainly a written page, shown before and after, and the sparkles are gone.",
+  "means": "Zeroing pages: before the kernel gives a program a piece of memory, it wipes it, so nothing left by the last owner can be read. The raccoon washes each scribbled page blank and stacks it."
+ },
+ {
+  "sketch": "dormouse-kernel",
+  "rev": "dormouse-kernel--rev",
+  "differs": "Its tail is a power cord. The plug comes out of the socket, the lamp and the Z's stop, and snow covers the nest. Plugged in again, the snow melts, it wakes, and every acorn is where it was.",
+  "done": "The power is now visibly off while it is buried; the scarf is gone, which made people see a fox.",
+  "means": "Hibernation (suspend to disk): the computer saves everything in memory to disk and switches off completely, then wakes up exactly where it was. The pulled plug is the power being off, and the acorns are what was in memory."
+ },
+ {
+  "sketch": "heron-kernel",
+  "rev": "heron-kernel--rev",
+  "differs": "Four little blocks with eyes share a tray. The red one swells until the others are squeezed against the sides, the heron swallows it, and the rest spread out again.",
+  "done": "You now see why it eats that one: there is no room left. The parcels and the red arrow are gone.",
+  "means": "The OOM killer (out-of-memory killer): when memory runs out, Linux picks one program, usually the biggest, and kills it so the rest can go on. The tray is the memory and the blocks are the programs."
+ },
+ {
+  "sketch": "cat-kernel",
+  "rev": "cat-kernel--rev",
+  "differs": "The glass cat dips a paw in ink leaking from a locked black box, and the ink fills it to a line. Licking does not lower it. Then a restart arrow turns, the cat shuts its eyes, and the ink runs out until it is clear again.",
+  "done": "The stain now comes from a box nobody can look inside, and you can see the restart take it away. It no longer walks off, so there is one thing to watch.",
+  "means": "A tainted kernel: once Linux has loaded something it cannot vouch for, such as a closed-source driver (the locked box), it marks itself as tainted. The mark stays even if the driver is taken out again, until the machine restarts."
+ },
+ {
+  "sketch": "b6-ept-drawers-ept",
+  "rev": "b6-ept-drawers-ept--rev",
+  "differs": "The front has drawers 1, 2, 3 and the ball goes into 1. The chest turns round: the back is numbered 3, 1, 2, and the ball comes out of 1, which is in another place there.",
+  "done": "The numbers now say what was only hinted at: the same drawer, in two different places.",
+  "means": "Guest-physical to host-physical address translation: a virtual machine believes its memory is one neat block in order (the front), while each piece really sits wherever the host had room (the back)."
+ },
+ {
+  "sketch": "b6-ept-screen-ept",
+  "rev": "b6-ept-screen-ept--rev",
+  "differs": "Its head is now a badge with two sides: an open eye over the flower, and a play button over the saw when it spins round.",
+  "done": "Each side now says what it is for, looking or running, without adding anything to the picture.",
+  "means": "Split-view memory hooks: a hypervisor can use the extended page tables to show one copy of a page to whoever reads it and run a different copy. The screen shows a flower when looked at, and a saw blade when it goes to work."
+ },
+ {
+  "sketch": "centipede-ept",
+  "rev": "centipede-ept--rev",
+  "differs": "A tiny blue centipede runs the whole length of the big one's back, and only then does the big one take one step. Four runs, four steps.",
+  "done": "A new action: a walk inside a walk. The spark, the green legs and the tick are gone.",
+  "means": "Two-dimensional page walk: inside a virtual machine every step through the guest's page tables needs its own walk through the host's tables, up to 24 memory reads instead of 4. The big one is the guest's walk and the little one is the host's."
+ },
+ {
+  "sketch": "big-slippers-ept",
+  "rev": "big-slippers-ept--rev",
+  "differs": "It walks over a floor of small tiles, and each slap of a slipper turns a whole block of nine into one big lit square.",
+  "done": "There is now a floor, so you can see how much one step covers.",
+  "means": "Huge pages: mapping memory in 2 MB pieces instead of 4 KB ones means one entry covers far more ground and the lookup is a step shorter. The small tiles are ordinary pages and each lit square is a huge one."
+ },
+ {
+  "sketch": "b6-ept-chalk-ept",
+  "rev": "b6-ept-chalk-ept--rev",
+  "differs": "The can hops along a row of tiles and each one it lands on turns pink; the one it jumps over stays clean. Then a copy of each pink tile lifts away and the row is clean again.",
+  "done": "The marks are now on tiles, and what happens to them shows why they are kept: only the marked ones are copied.",
+  "means": "Dirty bits: the processor marks every page that has been written to, so a virtual machine can be moved to another host by copying again only what changed. The pink tiles are the changed pages."
+ }
+]

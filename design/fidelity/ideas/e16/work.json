@@ -1,0 +1,328 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "tick-striders-rtl--rev",
+  "sketch": "tick-striders-rtl",
+  "layer": "rtl",
+  "moved_from": "",
+  "name": "Three striders on a pool",
+  "start_from": "v1",
+  "picture": "ideas/c8/tick-striders-rtl.webp",
+  "code": "ideas/c8/sketches.js",
+  "older": false,
+  "means": "Synchronous logic: in a clocked circuit every part moves on the same tick and holds still in between. The striders all push off on one beat, and the one that comes in late is a part that missed the clock.",
+  "does_now": "All dart forward together; one looks out at you, misses a beat, jumps and hurries to catch up.",
+  "look": "Three pale water striders with big eyes skate across a dark pool, all pushing off on the same beat. Now and then the nearest one misses the beat and has to dash after the others.",
+  "reviewer": "The shared beat is visible without the stopwatch, and marching to one clock is the central habit of this layer. It is also calm company for a common critter.",
+  "work": "Send one faint ring across the whole pool on each beat, so it is plain that something sets all three off at once.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "three pale blue water-strider bugs on a pond under a stopwatch. The stopwatch ticks round while the three walk about making ripples, and twice one notices something with a '!'. (after a moment)",
+    "Three little blue water-strider or dog bugs on a pond with a stopwatch. The three step around making ripples while the stopwatch ticks, one looks startled, they turn and go back the other way. (had to work it out)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "glitch-spike-rtl--rev",
+  "sketch": "glitch-spike-rtl",
+  "layer": "rtl",
+  "moved_from": "",
+  "name": "Glitch",
+  "start_from": "simple",
+  "picture": "ideas/c8/glitch-spike-rtl--simple.webp",
+  "code": "ideas/c8/sketches.js",
+  "older": false,
+  "means": "Glitch (a hazard): when two signals reach a gate at slightly different times, its output can jump to a wrong value for an instant before it settles. The jagged bolt is that brief wrong spike, up and gone.",
+  "does_now": "A jagged pink bolt jumps out of the floor, looks wildly about and is gone, leaving a little spark.",
+  "look": "A jagged pink bolt with one eye and a red flag. It leaps out of a gate and vanishes back into it.",
+  "reviewer": "One quick action, and a glitch really is a spike that should not be there. The hole in the floor is the only part that says nothing.",
+  "work": "Replace the hole with a flat glowing signal line that kinks upward to become the creature and snaps flat again, so it looks like a spike on a scope trace.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a pink zigzag worm with one big eye coming out of a hole. It pops up from the hole, gets surrounded by lightning bolts, then glitches and vanishes into a sparkle, leaving just a nub in the hole. (after a moment)",
+    "a pink one-eyed zigzag worm coming out of a hole. It pops up from the hole, lightning crackles around it, then it glitches apart into bars and sparkles and drops back into the hole. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "unknown-stain-rtl--rev",
+  "sketch": "unknown-stain-rtl",
+  "layer": "rtl",
+  "moved_from": "",
+  "name": "Unknown",
+  "start_from": "sign",
+  "picture": "ideas/d14/unknown-stain-rtl--sign.webp",
+  "code": "ideas/d14/sketches.js",
+  "older": false,
+  "means": "Unknown values (X) in chip simulation: a register nobody ever set reads as X, and everything calculated from it becomes X as well. The blot touches one card and the doubt spreads down the row.",
+  "does_now": "A blot with a question mark on it oozes up to three tiles that each show a tick. It touches the first, which turns into a question mark, and the doubt tips down the row from tile to tile. Then they come right again.",
+  "look": "A dark blot with a pink X in its middle, seeping from the one square that was never set. Every square it covers turns grey and loses its mark.",
+  "reviewer": "The spread is understood at once and is a real, daily nuisance for chip designers. Ticks and question marks make it look like a quiz, though; the real thing turns 0s and 1s into X.",
+  "work": "Put 0, 1, 0 on the cards in place of the ticks and a pink X in place of every question mark, on the blot too. Keep the size and timing.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A purple blob with a question mark on it, next to three cards. The blob shuffles up to three cards with green ticks. One after another they flip to purple question marks, then it backs off and they flip back to ticks. (after a moment)",
+    "A purple blob with a question mark on it, next to three cards. The blob shuffles up to three cards with green ticks and they flip one by one to purple question marks. It moves back and they flip back to ticks. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "cat-rtl--rev",
+  "sketch": "cat-rtl",
+  "layer": "rtl",
+  "moved_from": "",
+  "name": "Fence cat",
+  "start_from": "simple",
+  "picture": "ideas/c8/cat-rtl--simple.webp",
+  "code": "ideas/c8/sketches.js",
+  "older": false,
+  "means": "Metastability: a flip-flop (a one-bit store) that is fed a change right on the clock tick can hang between 0 and 1 for a while before it falls to one of them. The cat wobbles on the post, then comes down on one side.",
+  "does_now": "A cream cat teeters on a fence post for far too long, drops to one side, washes and hops back up.",
+  "look": "A cat with bright green eyes, plum ears and a ringed tail, usually cream. The face and tail stay the same everywhere, while what the body is made of and how it holds together change with the place: hollow glass in one, two halves on a spring in another.",
+  "reviewer": "Balancing on a fence is the right picture, and this is the famous ghost story of the layer. But strangers saw a cat that sits, hops down and washes: the wobble is too small and it always lands on the same side.",
+  "work": "Make the balancing the main event: a long, worsening wobble both ways. Paint a small 0 on the ground at one side and a 1 at the other, and let it fall left one time and right the next.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "simple",
+    "saw": "A round cat with green eyes sits on a fence post, hops down and sits grooming beside it."
+   },
+   {
+    "of": "v3",
+    "saw": "A cat on a stool stretches like a spring between a 0 and a 1, its front end turning orange."
+   },
+   {
+    "of": "v2",
+    "saw": "A cat on a stool flails and drops to one side while a big 0 and 1 swell in turn."
+   },
+   {
+    "of": "v1",
+    "saw": "A cat stands on a seesaw-like rail with two bowls below, shuffles, leaps and ends up caught across the bar."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "ostrich-cmos--rev",
+  "sketch": "ostrich-cmos",
+  "layer": "rtl",
+  "moved_from": "cmos",
+  "name": "Contrary ostrich",
+  "start_from": "sign",
+  "picture": "ideas/d15/ostrich-cmos--sign.webp",
+  "code": "ideas/d15/sketches.js",
+  "older": false,
+  "means": "Inverter, or NOT gate: the simplest logic gate, which always gives out the opposite of what goes in. Lamp on, head down; lamp off, head up.",
+  "does_now": "It does the opposite of the sky: awake under the moon, and when the sun comes out it buries its head and sleeps.",
+  "look": "A round brown bird with no tail: one long pink neck runs right through it, with a head at each end. One head holds the pull cord of a lamp on the far side; the other watches the lamp on the near side.",
+  "reviewer": "The up-down bird is a good NOT gate, but the moon, the sun and the Zs turn it into a bird that sleeps by day, which is all strangers saw. It would also say more in the layer named Logic gates, which has no plain gate among its critters.",
+  "work": "Move it to the logic gates layer. Swap moon and sun for one plain lamp that switches off and on, drop the Zs and the sand, and make the head snap down and up the instant the lamp changes, several times in a row.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an ostrich next to a lamp post with a moon on it and a mound of sand. It stands at night, then the lamp turns into a sun and it sticks its head in the sand and sleeps; when the moon comes back it pulls its head out. (at once)",
+    "an ostrich with a moon/sun sign on a pole and a sand mound. The moon turns into a sun, the ostrich sticks its head in the sand and sleeps, then the moon comes back and it gets up. (at once)"
+   ]
+  },
+  "missed": "Both readers saw two heads taking turns, not that one going down pushes the other up."
+ },
+ {
+  "kind": "new",
+  "layer": "rtl",
+  "name": "Blinking owl",
+  "does": "An owl sleeps with a lamp of changing colour drifting before it. On each steady beat its eyes snap open for an instant, its belly takes the colour the lamp has right then, and the eyes shut. The lamp goes on changing; the belly does not, until the next blink.",
+  "means": "Flip-flop: the one-bit store that nearly all clocked logic is built from. It looks at its input only on the clock tick and holds that value until the next one.",
+  "why_here": "After the clock itself, this is the first thing a chip designer would look for here, and no critter shows it. It also sets up the fence cat, which is what happens when the change comes right on the blink.",
+  "simple_because": "One bird, one blink, one colour. Look, copy, hold."
+ },
+ {
+  "kind": "redraw",
+  "draw": "hole-queue-cmos--rev",
+  "sketch": "hole-queue-cmos",
+  "layer": "cmos",
+  "moved_from": "",
+  "name": "A row of bugs with a space",
+  "start_from": "sign",
+  "picture": "ideas/d15/hole-queue-cmos--sign.webp",
+  "code": "ideas/d15/sketches.js",
+  "older": false,
+  "means": "Holes: in silicon a missing electron behaves like a particle of its own. As electrons hop into the gap one by one, the gap travels the other way, and half of all transistors on a chip run on that.",
+  "does_now": "Each bug still hops into the space. A dashed ring now marks the space, with an arrow showing it walking the opposite way.",
+  "look": "Six round teal bugs in a row with one space among them.",
+  "reviewer": "The picture is the textbook explanation itself, done with bugs. The ring makes the empty place the main character, and strangers followed it.",
+  "work": "The ring is enough. Try it without the arrow.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a teal caterpillar made of a row of identical little bugs. A dashed empty circle moves through the line one slot at a time as each bug hops into the gap, then it goes back the other way. (after a moment)",
+    "a teal caterpillar made of separate little bugs, with a dotted empty slot. The empty slot moves along the line one bug at a time as each bug hops forward into it, to one end, then back the other way. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "hover-gate-cmos--rev",
+  "sketch": "hover-gate-cmos",
+  "layer": "cmos",
+  "moved_from": "",
+  "name": "A hummingbird over a ledge",
+  "start_from": "sign",
+  "picture": "ideas/d15/hover-gate-cmos--sign.webp",
+  "code": "ideas/d15/sketches.js",
+  "older": false,
+  "means": "Field effect: the gate of a transistor controls the current beneath it through an insulating layer, without touching it. The bird hovers over the ledge and the lights below gather into a line.",
+  "does_now": "The bird hovers above the ledge and sends waves down to it, and the lights underneath line up.",
+  "look": "A tiny violet hummingbird hovers over a stone ledge with little yellow lights drifting underneath.",
+  "reviewer": "This is how every transistor on the chip works, and control from a distance reads well. What is missing is the switching: the beads line up but never get anywhere.",
+  "work": "Let the beads run through from one end of the ledge to the other while the bird hovers low, and stop dead and scatter when it leaves: on and off.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a purple hummingbird over a slotted rail with yellow beads. It hovers along beaming waves down, and the scattered yellow balls follow it and bunch into a line, then scatter again when it turns away. (after a moment)",
+    "a purple hummingbird over a box of yellow beads. It hovers along the box beating a wave downward, and the loose yellow balls line up in a row under it; when it leaves they scatter again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "fin-swimmer-cmos--rev",
+  "sketch": "fin-swimmer-cmos",
+  "layer": "cmos",
+  "moved_from": "",
+  "name": "Fins in the quarry floor",
+  "start_from": "v1",
+  "picture": "ideas/c8/fin-swimmer-cmos.webp",
+  "code": "ideas/c8/sketches.js",
+  "older": false,
+  "means": "FinFET: in modern transistors the channel stands up as a thin fin, so the gate can wrap round three sides of it. The stone arch is the gate, and the fins light up as they pass beneath it.",
+  "does_now": "Glides under the arch, then surfaces and yawns.",
+  "look": "Three tall orange fins cruise through the floor under a stone arch, lighting up as they pass. At the far side a small round head surfaces.",
+  "reviewer": "Fins under an arch is what the real part looks like in a drawing, so somebody who knows it will smile. For everybody else it is a fine fish.",
+  "work": "Bring the arch in close, so it hugs each fin on both sides and over the top, and light a fin only while it is under the arch.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "Fins pass through a stone arch one after another until a long orange fish's head slides out and gapes."
+   },
+   {
+    "of": "v1",
+    "saw": "An orange finned serpent swims into an archway, changes on the way through and pokes its head out the other side."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "new idea",
+  "draw": "iron-snail-cmos--rev",
+  "sketch": "iron-snail-cmos",
+  "layer": "cmos",
+  "moved_from": "",
+  "name": "Iron snail",
+  "start_from": "v1",
+  "picture": "ideas/c12/iron-snail-cmos.webp",
+  "code": "ideas/c12/sketches.js",
+  "older": false,
+  "means": "As drawn, no computing: it is the real iron-scaled snail of deep-sea vents. Proposed meaning, ESD protection (electrostatic discharge): guard circuits at a chip's pins catch a static shock and lead it to ground before it reaches the delicate transistors.",
+  "does_now": "Creeps along, flares its scales and tucks in when a stone falls, lets the stone clang off its shell, then peeps out and goes on.",
+  "look": "A dark snail with an orange spiral on its shell. Two rows of broad, dark iron plates with pale edges overlap round its foot.",
+  "reviewer": "A handsome animal with nothing to say yet, and metal on a soft body is a thin link. Armour that shrugs off a spark would be true here, and everyone knows static and chips do not mix. If it stays as it is, I would drop it.",
+  "work": "Swap the falling stone for a small static spark: it tucks in, the spark hits the shell, runs down through the iron plates into the floor and is gone, and it peeps out unharmed.",
+  "owner": null,
+  "strangers": [],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "hamster-cmos--rev",
+  "sketch": "hamster-cmos",
+  "layer": "cmos",
+  "moved_from": "",
+  "name": "Floating-gate hamster",
+  "start_from": "simple",
+  "picture": "ideas/c8/hamster-cmos--simple.webp",
+  "code": "ideas/c8/sketches.js",
+  "older": false,
+  "means": "Floating-gate transistor, the cell in much flash memory: charge is trapped on an insulated island, so the bit stays with the power off. The hamster keeps its glowing beads in its cheeks while it sleeps.",
+  "does_now": "A hamster packs glowing beads into its cheeks and curls up to sleep, cheeks still glowing.",
+  "look": "A ginger and cream hamster with a pink nose and big black eyes, the same face everywhere. It runs a wheel with a rocket in one place, stuffs pages into its cheeks in another, and in a third its cheeks are two sealed glass jars that hold charge while it sleeps on an unplugged chip.",
+  "reviewer": "Cheeks as storage is a quick, friendly picture. But this version never shows the power going off, so strangers saw only a hamster having a nap.",
+  "work": "Keep the big hamster, but bring back the lamp from the first version: the light goes out, everything dims except the cheeks, and they are still full when the light returns.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A hamster on a chip stuffs blue drops into its cheeks, falls asleep when the lamp goes out and wakes."
+   },
+   {
+    "of": "v2",
+    "saw": "A hamster on a chip stores bolts in its cheeks while a gloved hand unplugs the power and it sleeps."
+   },
+   {
+    "of": "simple",
+    "saw": "A big hamster stuffs blue balls into its cheeks and dozes off."
+   },
+   {
+    "of": "v3",
+    "saw": "A hamster holding two battery jars charges them while a gloved hand pulls the plug."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "cm-leak-cmos--rev",
+  "sketch": "cm-leak-cmos",
+  "layer": "cmos",
+  "moved_from": "",
+  "name": "Leaky jug",
+  "start_from": "v1",
+  "picture": "ideas/versions/cm-leak-cmos/v1.webp",
+  "code": "ideas/b9/sketches.js",
+  "older": false,
+  "means": "Leakage current: a transistor that is switched off still lets a little current through, and across billions of them that wastes real power. The jug is corked and its beads get out anyway.",
+  "does_now": "The beads slip out through its walls faster than it can plug the places.",
+  "look": "A round clay jug sitting flat on its base, with a window in its belly full of glowing blue beads. It rams its cork home, but beads burst out through cracks in its sides; it claps a hand over one place and then another, more break out lower down, and it watches its window run empty.",
+  "reviewer": "Shut, and still leaking, is the point, and strangers saw it. The cracks are slightly untrue: sound transistors leak too, not just broken ones.",
+  "work": "Leave out the cracks. Let single beads seep through the smooth clay while the cork is firmly in and the jug looks more and more puzzled.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A clay jar with a porthole of blue beads springs leaks, plugs them with its hands, and drains anyway."
+   },
+   {
+    "of": "v1",
+    "saw": "A round clay jug creature with a window belly full of blue beads leaks them out through cracks until it is empty."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "cmos",
+  "name": "Weather-house pair",
+  "does": "A small weather house on two feet with two doors and one swinging bar between them. When the lit figure swings out, the dark one swings in, and back again; never both out, never both in.",
+  "means": "Complementary transistors, the C in CMOS: they work in pairs, one that connects the output to power and one that connects it to ground. When one is on the other is off, so almost no current is wasted while nothing changes.",
+  "why_here": "It is what the technology is named for, and nothing among the critters shows it. It also fills the gap if the ostrich moves to the logic gates.",
+  "simple_because": "A toy most people have seen, with a single motion: one out, one in."
+ }
+]

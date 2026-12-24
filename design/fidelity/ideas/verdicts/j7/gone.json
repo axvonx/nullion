@@ -1,0 +1,44 @@
+[
+ {
+  "name": "Regrowing axolotl",
+  "layer": "me-minix-user",
+  "does": "Long body, paddle tail and six feathery gills; a leg and a gill fall off and grow back.",
+  "why": "The MINIX system checks on its drivers and starts a fresh copy when one stops answering. An axolotl can regrow a lost leg."
+ },
+ {
+  "name": "Bulkhead nautilus",
+  "layer": "me-minix-kern",
+  "does": "",
+  "why": "A small-kernel system keeps each part sealed off from the others. One part failing does not sink the rest."
+ },
+ {
+  "name": "Pocket water bear",
+  "layer": "me-minix-kern",
+  "does": "Tiny and short; a bell rings, it flinches, curls into a ringed barrel that bounces on the spot, then unrolls unharmed.",
+  "why": "Real water bears can dry into a barrel and come back to life, which is what a computer does when it tucks away its work and restores it. A small, tough animal also suits a system kept deliberately small so there is little to break."
+ },
+ {
+  "name": "Rendezvous monkeys",
+  "layer": "me-minix-kern",
+  "does": "",
+  "why": "In MINIX a message is passed only when the sender and receiver are both ready, so whoever arrives first waits. The pair shows the waiting itself, then the reply."
+ },
+ {
+  "name": "Micro-op ducks",
+  "layer": "microcode",
+  "does": "",
+  "why": "When a program ends before the ones it started, the first program on the system adopts them. Inside the processor, one instruction is carried out as a string of small steps, like ducklings in a line."
+ },
+ {
+  "name": "Eager dog",
+  "layer": "uarch",
+  "does": "",
+  "why": "Computers like to get ahead of you: a browser loads the next page early, and a processor guesses which way a program will go. Waiting can look just as busy, as when a processor spins in a loop asking whether it may go yet."
+ },
+ {
+  "name": "Out-of-order octopus",
+  "layer": "uarch",
+  "does": "",
+  "why": "An animal with many arms is a natural picture of many things handled at once. The same face turns up wherever the computer is juggling."
+ }
+]

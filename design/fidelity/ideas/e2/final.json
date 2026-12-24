@@ -1,0 +1,23 @@
+[
+ {
+  "id": "shared-socket",
+  "name": "The shared socket",
+  "tagline": "One is enough for everybody.",
+  "look": "A long cream power strip on stubby feet, dozing with a small smile. Three little light bulbs on legs stand behind it, each carrying its own coloured plug.",
+  "why": "Programs do not each need their own copy of common code. One copy in memory serves them all, and the dynamic linker is what connects them to it.",
+  "source": "from memory: how shared libraries work",
+  "dup": "Hot-plug gecko swaps a piece of itself; here three others share one strip that never changes.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "linker",
+    "form": "The shared socket",
+    "differs": "Three grey bulbs run up one after another and plug in, and each lights up. With all three lit the strip opens its eyes and smiles, then they unplug and go back.",
+    "rarity": "common",
+    "sketch": "shared-socket-linker"
+   }
+  ],
+  "means": "Shared library (a .so or .dll file): one copy in memory serves every program that uses it, instead of each carrying its own. Three bulbs light up from one strip."
+ }
+]

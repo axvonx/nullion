@@ -1,0 +1,34 @@
+[
+ {
+  "layer": "drivers",
+  "name": "The unknown device",
+  "does": "A little gadget sits slumped and dark with a yellow warning sign over its head. A disc drops into its slot, the sign pops, its lights come on and it hops about.",
+  "means": "A missing driver: the system can see that a device is there but cannot use it until the right driver is loaded. The yellow sign is the “Unknown device” mark from Windows; the disc is the driver.",
+  "why_here": "It is the one thing about drivers that everybody has lived through, and nothing in the layer shows what a driver is for.",
+  "simple_because": "One body, one sign, one change from dead to alive."
+ },
+ {
+  "layer": "kernel-sched",
+  "name": "The fair jug",
+  "does": "A plump jug walks along three glasses, one red, one yellow, one blue. It always pours a little into the emptiest one, looks again, and pours into whichever is lowest now.",
+  "means": "Fair scheduling: processor time goes to whichever task has had the least so far. The glasses are the tasks and the water is their time.",
+  "why_here": "Replaces the three-legged walker. Fairness is the main idea of the Linux scheduler, and the robin only shows equal turns.",
+  "simple_because": "Everybody knows how to share out a drink fairly, and the levels show the rule without a sign."
+ },
+ {
+  "layer": "kernel-block",
+  "name": "The disk that says done",
+  "does": "A small hard drive on legs is handed a page, hides it behind its back and shows a green tick straight away. It glances about, then hurriedly slips the page into its slot.",
+  "means": "Write cache and flush: a disk may report “written” while the data is still in its quick memory, and only a flush makes sure it is stored. The tick comes first and the storing second.",
+  "why_here": "Replaces the early stamper, whose tick was honest. This small lie is why databases insist on a flush.",
+  "simple_because": "One character, one page, one guilty look."
+ },
+ {
+  "layer": "kernel-arch",
+  "name": "The handle rattler",
+  "does": "A small bot stands at a locked door and rattles the handle without a pause, getting redder. The door opens, another bot strolls out, and it darts in at once.",
+  "means": "A spinlock: instead of going to sleep, a processor keeps checking the lock over and over until it is free. The rattling is the checking, and the red face is the effort it burns.",
+  "why_here": "Spinlocks are named in the layer's own description, and since the pup was taken off no critter shows one. The dormouse in the scheduler is the other way to wait.",
+  "simple_because": "Everybody has rattled a locked door, and there is no play on the word “spin” to decode."
+ }
+]

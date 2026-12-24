@@ -1,0 +1,37 @@
+[
+ {
+  "sketch": "b6-r1-knocker-ring-1",
+  "rev": "b6-r1-knocker-ring-1--rev",
+  "differs": "It knocks on a hatch set in the floor and waits while its dial fills, green for a moment and then red nearly all the way round. At last the hatch opens, somebody looks up from underneath, and it jumps.",
+  "done": "The chest is now a hatch flush with the floor with a real hole under it, and the wait shows on the clock's own dial instead of as dots.",
+  "means": "Timing check: a program can find out that it runs in a virtual machine because certain instructions take far too long, as the hidden layer steps in to handle them. The green slice is how long an answer should take, the red is how long it took, and the one under the floor is the hidden layer."
+ },
+ {
+  "sketch": "b6-r1-disguise-ring-1",
+  "rev": "b6-r1-disguise-ring-1--rev",
+  "differs": "A chip with its lamps on and an AVX sign on its front pulls a plain grey chip's shell down over itself, and the lights go out as it is covered. It strolls along as a plain chip, then lifts the shell again.",
+  "done": "It now has pins like a processor and two lamps and one sign instead of a jumble, and the cover is a plain older chip that it looks out of.",
+  "means": "Hiding processor features (CPU masking): the hypervisor can hide the newest abilities of a chip, such as AVX, so that a virtual machine can later move to an older computer. The lit sign is the new ability and the grey shell is the older chip it pretends to be."
+ },
+ {
+  "sketch": "b6-r2-padlock-ring-2",
+  "rev": "b6-r2-padlock-ring-2--rev",
+  "differs": "It walks up to its only key, swallows it, clicks shut and looks smug. Only when a restart arrow turns beside it and it goes dark and wakes again does it open and drop the key.",
+  "done": "The hiccup is gone: the key comes back only after a restart. It moves to the hidden memory room, which is what this lock guards.",
+  "means": "The SMRAM lock bit (D_LCK): firmware locks the hidden memory while starting up, and nothing can unlock it until the machine is reset. The swallowed key is the lock being set, and the turning arrow is the reset."
+ },
+ {
+  "sketch": "standby-bot-ring-3",
+  "rev": "standby-bot-ring-3--rev",
+  "differs": "A laptop sleeps, with Zs rising from it, while a little white bot with its lamp lit tiptoes back and forth in front of it and stops to look at you. The bot never sleeps.",
+  "done": "The bot used to be the one asleep, which said the opposite. Now the big computer sleeps and the bot is the one that is up. The laptop stays open so that it can be seen to be a sleeping computer.",
+  "means": "The always-on management processor: a small second computer in the chipset keeps running on standby power while the main one sleeps. The laptop is the main computer and the bot is the small one."
+ },
+ {
+  "sketch": "hound-ring-3",
+  "rev": "hound-ring-3--rev",
+  "differs": "The visitor says a password and the dog barks it away with a red cross. Then the visitor shrugs under an empty box with a blinking text cursor, and the dog gives it a green tick, rolls over and lets it in.",
+  "done": "The second answer is now plainly nothing: an empty text box with a blinking cursor, and a visitor showing its empty hands. The rest is as it was.",
+  "means": "Silent Bob is Silent (CVE-2017-5689): Intel's remote management compared only as many characters of the login response as the visitor sent, so an empty one always passed. The dog barks at a wrong password and rolls over for a blank one."
+ }
+]

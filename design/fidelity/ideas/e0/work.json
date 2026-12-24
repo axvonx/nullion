@@ -1,0 +1,200 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "echo-hare-internet--rev",
+  "sketch": "echo-hare-internet",
+  "layer": "internet",
+  "moved_from": "",
+  "name": "Echo hare",
+  "start_from": "v1",
+  "picture": "ideas/c0/echo-hare-internet.webp",
+  "code": "ideas/c0/sketches.js",
+  "older": false,
+  "means": "Ping: a small message is sent to another machine, which answers it, and the time until the answer returns says how far away it is. The hare thumps, a ring goes out and comes back, and its ear flicks when the echo lands.",
+  "does_now": "Thumps, holds very still while the ring goes out and returns, pricks an ear and hops.",
+  "look": "A white snow hare with long ears tipped in blue. A ring runs out from its thump and comes back before one ear flicks up and it hops.",
+  "reviewer": "One simple act, and ping is the first network tool most people learn. Strangers noticed the ring going out but not coming back, so the return needs help.",
+  "work": "Make the return plain: let the ring leave in blue, then close back in on the hare in a second, brighter colour, and flick the ear exactly as it arrives.",
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A white rabbit with blue-tipped ears sits on snow, closes its eyes while a blue ring spreads around it, then hops."
+   },
+   {
+    "of": "v1",
+    "saw": "A white rabbit with blue-tipped ears sits, shuts its eyes as a blue ring spreads out around it, then hops."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "new idea",
+  "draw": "slime-mould-internet--rev",
+  "sketch": "slime-mould-internet",
+  "layer": "internet",
+  "moved_from": "",
+  "name": "Slime mould",
+  "start_from": "v1",
+  "picture": "ideas/c12/slime-mould-internet.webp",
+  "code": "ideas/c12/sketches.js",
+  "older": false,
+  "means": "Shortest-path routing: routers compare the ways to a destination and send traffic along the cheapest. A real slime mould does something alike: it feels its way to food, keeps the good path and lets the others fade.",
+  "does_now": "Feels two ways at once, finds nothing on one side and an oat flake on the other, then hauls the flake in and lets it sink into its body.",
+  "look": "A soft yellow blob with two round eyes. It puts out feelers that swell at the tips.",
+  "reviewer": "A lovely character, and slime moulds really are known for finding short routes. At the moment it only finds a snack, because there is just one way to the food, so nothing is being chosen.",
+  "work": "Give it one oat flake and two feelers that both reach it, one straight and one taking a long bend. The straight one thickens and pulls the flake in while the bent one thins and withers.",
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "strangers": [],
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "internet",
+  "name": "Three-nod penguins",
+  "does": "Two penguins stand on two ice floes. The first waves, the second waves back with a nod, the first nods in return, and a plank drops into place between them.",
+  "means": "The TCP three-way handshake: before any data is sent, one side says hello (SYN), the other answers and says hello back (SYN-ACK), and the first confirms (ACK). The plank is the open connection.",
+  "why_here": "Almost every connection people learn about starts this way, and nothing in this layer shows one being opened. It also fills the space left by the giraffe and the windsock.",
+  "simple_because": "Wave, wave back, nod, and a bridge appears. It reads as two friends greeting even if you count nothing."
+ },
+ {
+  "kind": "redraw",
+  "draw": "fetch-dog-browser--rev",
+  "sketch": "fetch-dog-browser",
+  "layer": "browser",
+  "moved_from": "",
+  "name": "Prefetch retriever",
+  "start_from": "v1",
+  "picture": "ideas/versions/fetch-dog-browser/v1.webp",
+  "code": "ideas/a1/sketches.js",
+  "older": true,
+  "means": "Fetching a page: the browser asks a server for a page and brings it back (a GET request, or fetch() in a script). The dog trots to the stand, takes the page and carries it home.",
+  "does_now": "",
+  "look": "A golden dog with floppy brown ears and a brown patch over one eye, always the same face. In the browser its middle is a tape measure; elsewhere it is a long-legged racer on a forked jetty, or a round puppy chasing its own tail.",
+  "reviewer": "A dog fetching is perfect here, but nothing shows the page being fetched before you ask for it, so the name promises too much. Plain fetching is truer and needs no telling.",
+  "work": "Rename it Fetch retriever. Have it carry the page all the way back to where it started, lay it down facing us and wag, instead of dropping it beside the stand.",
+  "owner": {
+   "pick": "keep",
+   "version": "v1",
+   "note": ""
+  },
+  "strangers": [
+   {
+    "of": "v4",
+    "saw": "A stretchy clock-bellied dog carries pictures from a tray to a person scanning them at a desk."
+   },
+   {
+    "of": "v3",
+    "saw": "A stretching dog with a clock in its middle fetches numbered cards past a bowl to someone by a door."
+   },
+   {
+    "of": "v1",
+    "saw": "A puppy trots up to a little signpost, grabs the card off it and plays with it."
+   },
+   {
+    "of": "v2",
+    "saw": "A puppy notices a numbered card, takes it to a seated person holding another, and flops down."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "angler-browser--rev",
+  "sketch": "angler-browser",
+  "layer": "browser",
+  "moved_from": "",
+  "name": "Phishing angler",
+  "start_from": "v2",
+  "picture": "ideas/versions/angler-browser/v2.webp",
+  "code": "ideas/a1/sketches.js",
+  "older": true,
+  "means": "Phishing: a fake page copies the signs you trust so that you click and hand over your password. The fish dangles a glowing padlock, the pointer goes for it and is swallowed.",
+  "does_now": "",
+  "look": "A flat painted stall front with bright eyes, a striped awning, two toothed shutters for jaws and a padlock dangling from a pole. It eats the mouse pointer that clicks the padlock, then turns side on and is as thin as card.",
+  "reviewer": "Bait, click, gulp: the threat and the trick are both on screen. The lure is so small that it looks like a lamp, though, and the padlock is what makes it about trust. The written description still tells of the stall front from another version.",
+  "work": "Make the lure about twice as big and give it the plain shape of a closed padlock, so it is not taken for a lamp or a bell.",
+  "owner": {
+   "pick": "keep",
+   "version": "v2",
+   "note": ""
+  },
+  "strangers": [
+   {
+    "of": "v3",
+    "saw": "A toothy purple door-like stall dangles a padlock as bait, bites the pointer and then turns flat."
+   },
+   {
+    "of": "v1",
+    "saw": "An anglerfish with a glowing lure draws the pointer in, snaps, and the pointer drops away."
+   },
+   {
+    "of": "v2",
+    "saw": "An anglerfish lures the pointer and swallows it in a wide gulp."
+   },
+   {
+    "of": "v2",
+    "saw": "An anglerfish watches the mouse pointer approach its glowing lure, then opens its jaws and swallows it."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "hoop-snake-browser--rev",
+  "sketch": "hoop-snake-browser",
+  "layer": "browser",
+  "moved_from": "",
+  "name": "Redirect hoop snake",
+  "start_from": "v2",
+  "picture": "ideas/versions/hoop-snake-browser/v2.webp",
+  "code": "ideas/a1/sketches.js",
+  "older": true,
+  "means": "Redirect loop: a page sends you to another address, which sends you back again, until the browser stops with the message too many redirects. The snake rolls round after its own tail and then lies down dizzy.",
+  "does_now": "",
+  "look": "A snake with big amber eyes. In the browser it is a chain of arrows with a socket for a mouth and a plug for a tail, rolling as a hoop; as a pair of banded snakes, each holds the other's tail and they never stop.",
+  "reviewer": "Every web developer has met this error, and the dizzy ending is just right for a browser giving up. But a snake in a hoop says only going in circles, and the runtime has hoop snakes too, so this one needs a sign that it is about the web.",
+  "work": "Add one small sign, the number 302 (the reply that means go elsewhere), which pops up above the hoop on each turn. Nothing else changes, and the stars stay for the moment it gives up.",
+  "owner": {
+   "pick": "keep",
+   "version": "v2",
+   "note": ""
+  },
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A striped snake rolls as a hoop biting its tail, then lets go and lies out dizzy with stars."
+   },
+   {
+    "of": "v1",
+    "saw": "A striped snake rolls as a hoop holding its tail, then flops out dizzy with stars."
+   },
+   {
+    "of": "v3",
+    "saw": "A ring of little arrows with a snake head rolls, breaks open and stretches into a chain."
+   },
+   {
+    "of": "v2",
+    "saw": "A striped snake rolls as a hoop biting its own tail, then lets go and sits up seeing stars."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "new",
+  "layer": "browser",
+  "name": "Not-a-robot robot",
+  "does": "A small robot walks up to a card with an empty tick box, looks left and right, and ticks it with one finger. A green tick appears and it hurries off, relieved.",
+  "means": "CAPTCHA: a site asks you to prove you are a person, often by ticking I'm not a robot. Here a robot is the one ticking it.",
+  "why_here": "Everybody who browses has met this box, and no critter or prop in the layer mentions it.",
+  "simple_because": "One robot, one box, one tick. The joke is in who is doing the ticking."
+ }
+]

@@ -1,0 +1,20 @@
+// Set e6: kernel and extended page tables, the critters the reviewers wanted mended, and one new one.
+import { sketch } from '../lib/kit.js';
+import { sleeper, panicHen } from './src-c2.js';
+import { raccoon } from './src-raccoon.js';
+import { dmKernel } from './src-dormouse.js';
+import { heron } from './src-heron.js';
+import { catKernel } from './src-cat.js';
+import { drawers, screen, marker, millipede, slippers, hopper } from './src-ept.js';
+sketch('panic-hen-kernel--rev', panicHen, 1.26, 1.05, 0, 7);
+sketch('stone-sleeper-kernel--rev', sleeper, 1.4, 0.92, 0, 7);
+sketch('raccoon-kernel--rev', raccoon, 1.2, 0.68, 0, 7);
+sketch('dormouse-kernel--rev', dmKernel, 1.62, 0.95, 0, 7);
+sketch('heron-kernel--rev', heron, 1.6, 1.08, 0, 7);
+sketch('cat-kernel--rev', catKernel, 1.22, 0.8, 0, 7);
+sketch('b6-ept-drawers-ept--rev', drawers, 1.35, 1.12, 0, 7);
+sketch('b6-ept-screen-ept--rev', screen, 1.6, 1.38, 0, 7);
+sketch('centipede-ept--rev', millipede, 1.42, 0.6, 0, 7);
+sketch('big-slippers-ept--rev', slippers, 1.58, 0.78, 0, 6);
+sketch('b6-ept-chalk-ept--rev', marker, 1.35, 0.85, 0, 7);
+sketch('tile-hopper-ept', hopper, 1.38, 0.95, 0, 7);

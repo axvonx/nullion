@@ -1,0 +1,45 @@
+[
+ {
+  "id": "hoop-snake-libs",
+  "name": "Each-other snakes",
+  "tagline": "Neither can go without the other.",
+  "look": "A pink snake and a green snake make a ring, each with the other's tail in its mouth. Each has a book strapped to its side, one marked A and one marked B.",
+  "why": "Two libraries that need each other are an everyday trouble: neither can be loaded, built or updated on its own.",
+  "source": "inferred from general knowledge: circular dependencies between packages",
+  "dup": "Cousin of the hoop snakes in the runtime, which keep each other alive in memory; here one tries to leave and cannot.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "libraries",
+    "form": "Each-other snakes",
+    "differs": "The pink snake lets go and tries to crawl away. The green one still has its tail, tugs, and pulls it back into the ring.",
+    "rarity": "uncommon",
+    "sketch": "hoop-snake-libs-libraries"
+   }
+  ],
+  "means": "Circular dependency: package A needs package B, and B needs A, so neither can go anywhere without the other. Each snake holds the other's tail.",
+  "cousin_of": "hoop-snake-runtime"
+ },
+ {
+  "id": "tag-along-books",
+  "name": "The tag-along books",
+  "tagline": "You asked for the small one.",
+  "look": "A tiny yellow book on two feet, with a rope tied behind it. On the rope come a green book, a taller blue one and a cart piled with more.",
+  "why": "Adding one small library often brings in a long train of others that it needs.",
+  "source": "inferred from general knowledge: transitive dependencies in package managers",
+  "dup": "The load-bearing ant shows how much rests on one small thing; this shows how much one small thing drags in.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "libraries",
+    "form": "The tag-along books",
+    "differs": "The tiny book trots out of a cupboard. A bigger book follows on its rope, then a bigger one, then a whole cartload. It looks round, startled, and the load rolls back in and takes it along.",
+    "rarity": "common",
+    "sketch": "tag-along-books-libraries"
+   }
+  ],
+  "means": "Transitive dependencies: you add one small library, and it brings along every library it needs, and all the ones those need. The tiny book comes in with a whole train behind it."
+ }
+]

@@ -1,0 +1,294 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "held-moth-ring-2--rev",
+  "sketch": "held-moth-ring-2",
+  "layer": "ring-2",
+  "moved_from": "",
+  "name": "Grey moth",
+  "start_from": "v1",
+  "picture": "ideas/c6/held-moth-ring-2.webp",
+  "code": "ideas/c6/sketches.js",
+  "older": false,
+  "means": "System management interrupt: the processor drops into its hidden mode, every program stops mid-step, and then all of it carries on unaware. The moth halts in mid-wingbeat and finishes the same beat.",
+  "does_now": "It flutters in loops, hangs perfectly still in mid-air for a beat, then carries on as if nothing happened.",
+  "look": "A pale grey moth with two big triangle wings, a fat little body and two feathery feelers. It loops about, stops dead in the air, and then finishes the very same wingbeat.",
+  "reviewer": "Quiet company that suits a place of stopped clocks. The pause sign is not needed, but the stop is easy to miss as it is.",
+  "work": "Make the stop longer and total: wings half way, feelers bent, with three specks of dust falling beside it that freeze and resume at the same instant.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A grey moth with paper-like wings. It flutters about, then freezes in mid-air for a moment, and then flies on. (at once)",
+    "A grey moth. It flutters about, then stops dead in mid-air with a pause sign over it, and then flutters on. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "magpie-ring-2--rev",
+  "sketch": "magpie-ring-2",
+  "layer": "ring-2",
+  "moved_from": "",
+  "name": "Tick thief",
+  "start_from": "sign",
+  "picture": "ideas/d11/magpie-ring-2--sign.webp",
+  "code": "ideas/d11/sketches.js",
+  "older": false,
+  "means": "SMI latency, or stolen time: while the hidden mode runs, the operating system loses that stretch and is never told. The magpie takes a slice out of the clock and walks off with it.",
+  "does_now": "It plucks a gold slice out of a clock and struts off with it, leaving a dark gap in the face.",
+  "look": "A magpie with watchmaker's tweezers for a beak and an open glass watch case for a belly. It picks the gold minute marks off a dial, drops them into itself where you can see them pile up, and snaps the lid shut.",
+  "reviewer": "The best of the four critters about missing time: a known thief, one object, and a hole left behind. It also belongs in front of this place's great clock.",
+  "work": "Do not let the slice grow back in view, since lost time never returns. Walk the bird off, leave the dark gap, and have the clock's hand jump over it before the loop starts again.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a magpie beside a clock. The clock runs, the magpie pecks off the orange slice of the clock face and runs off with it, and it shrinks away as the clock gets it back. (at once)",
+    "a magpie next to a clock. The bird waits, turns, snatches the orange slice off the clock face, walks off with it and it shrinks away as time returns. (after a moment)"
+   ]
+  },
+  "missed": "Both readers saw ticks being put in a case. They missed that nobody notices the time is gone."
+ },
+ {
+  "kind": "redraw",
+  "draw": "meerkats-ring-2--rev",
+  "sketch": "meerkats-ring-2",
+  "layer": "ring-2",
+  "moved_from": "",
+  "name": "Roll-call meerkats",
+  "start_from": "v2",
+  "picture": "ideas/versions/meerkats-ring-2/v2.webp",
+  "code": "ideas/a8/sketches.js",
+  "older": true,
+  "means": "SMM rendezvous: when the interrupt arrives, every processor core is called in, and the work usually waits until the last one has turned up. The meerkats pop up one by one until the row is full.",
+  "does_now": "",
+  "look": "Meerkats on telescopes: each one is a brass-coloured tube that rises out of a floor socket with a meerkat-eared lamp for a head. All four beams have to meet on one shutter before it will open.",
+  "reviewer": "Four figures answering a roll call is a natural picture of cores checking in, and the block gives them somewhere to come from. It lacks only the waiting and the pay-off.",
+  "work": "Make the last one late: the other three turn and stare at the empty hole. When it pops up, all four duck down together.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "Four meerkats pop up one after another on four pads and look about."
+   },
+   {
+    "of": "v3",
+    "saw": "Four periscope-necked animals rise and aim yellow beams at a round hatch that bursts open with a flash."
+   },
+   {
+    "of": "v2",
+    "saw": "Four meerkats pop up in turn along a wooden block and stand watch."
+   },
+   {
+    "of": "v1",
+    "saw": "Four meerkats pop up one by one on round holes and look about."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "goat-ring-2--rev",
+  "sketch": "goat-ring-2",
+  "layer": "ring-2",
+  "moved_from": "",
+  "name": "Barge-in goat",
+  "start_from": "v2",
+  "picture": "ideas/versions/goat-ring-2/v2.webp",
+  "code": "ideas/a8/sketches.js",
+  "older": true,
+  "means": "The unmaskable system management interrupt: the operating system can hold off ordinary interrupts, but it has no way to refuse this one. The goat goes straight through the barrier.",
+  "does_now": "",
+  "look": "A goat made of a wooden sawhorse on hinged legs, with big curled ring horns and an iron-capped battering log for a head slung between them. It draws the log back, swings it through a striped barrier and steps into the gap.",
+  "reviewer": "Funny and understood at once, and unstoppable is exactly what sets this interrupt apart from the others.",
+  "work": "Smash the barrier once per loop and leave a clear pause before it is whole again. The run back through a second barrier blurs the joke.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A small goat charges a striped fence, knocks the bars flying and turns back to do it again."
+   },
+   {
+    "of": "v3",
+    "saw": "A goat built around a log battering ram on stilts knocks a fence apart."
+   },
+   {
+    "of": "v1",
+    "saw": "A bigger goat headbutts a fence, tumbles through it and trots back."
+   },
+   {
+    "of": "v1",
+    "saw": "A ram butts through a striped fence gate that swings round with it."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "elephant-ring-2--rev",
+  "sketch": "elephant-ring-2",
+  "layer": "ring-2",
+  "moved_from": "",
+  "name": "Fan-ear elephant",
+  "start_from": "v1",
+  "picture": "ideas/versions/elephant-ring-2/v1.webp",
+  "code": "ideas/a8/sketches.js",
+  "older": true,
+  "means": "Hidden housekeeping: on many machines, laptops above all, the hidden mode has handled temperature and fan chores behind the operating system's back. The elephant cools a hot chip without being asked.",
+  "does_now": "",
+  "look": "A big lilac elephant with two spinning fans for ears, a ribbed hose for a trunk and a chimney on her back. She sucks the heat off a red-hot chip and sends it up out of the chimney.",
+  "reviewer": "Kind, plain and quickly understood. The claim holds for many machines but not all, since on others a separate small controller runs the fans. The name no longer matches: this version has ordinary ears and an ice cube.",
+  "work": "Drop the ice cube and let it flap its big ears like a fan until the chip goes from red to blue. That earns the name back with no extra parts.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "An elephant with fans for ears and a vent in its side sucks the heat from a red chip until it turns blue."
+   },
+   {
+    "of": "v1",
+    "saw": "An elephant puts an ice cube on a smoking red chip with its trunk and it cools to blue."
+   },
+   {
+    "of": "v3",
+    "saw": "An elephant with fan ears and a chimney on its back cools a chip and puffs the heat out of the top."
+   },
+   {
+    "of": "v1",
+    "saw": "A purple elephant puffs on a red-hot chip with its trunk until it turns blue."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "pretend-typewriter-smram--rev",
+  "sketch": "pretend-typewriter-smram",
+  "layer": "ring-2",
+  "moved_from": "smram",
+  "name": "Borrowed typewriter",
+  "start_from": "simple",
+  "picture": "ideas/c6/pretend-typewriter-smram--simple.webp",
+  "code": "ideas/c6/sketches.js",
+  "older": false,
+  "means": "USB legacy keyboard emulation: the hidden mode catches old software reaching for an old-style keyboard and answers on behalf of a modern USB one. An antique typewriter turns out to be wearing new sneakers.",
+  "does_now": "It trundles along with its keys rippling until its skirt lifts and shows two small sneakers, and it tugs the skirt down again.",
+  "look": "An old typewriter with round keys, a red cloth skirt and short legs. Under the skirt sits a squat orange gadget with one eye and two pushing rods.",
+  "reviewer": "New shoes under an old machine is a charming way to say 'something modern in disguise', and it is a classic chore of the hidden mode. It is work done, not memory kept, so it belongs one layer up and fills a gap there.",
+  "work": "Move it to Ring -2. Swap the sneakers for a USB plug on a short cord peeping out from under the skirt, which it hurriedly tucks away again, so that the disguise is a keyboard's.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A typewriter creature on a cable is poked by a mechanical arm, lifts its skirt to show an eye and legs, and types lines."
+   },
+   {
+    "of": "simple",
+    "saw": "A typewriter with a red skirt taps its little shoes and hops up on its legs."
+   },
+   {
+    "of": "simple",
+    "saw": "A typewriter with a skirt shuffles on white sneakers and stands up to walk."
+   },
+   {
+    "of": "v1",
+    "saw": "A typewriter types lines while a mechanical hand presses a button and an orange eye peeks from under its skirt."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "sandglass-runner-me-minix-kern--rev",
+  "sketch": "sandglass-runner-me-minix-kern",
+  "layer": "me-minix-kern",
+  "moved_from": "",
+  "name": "The hourglass that asks",
+  "start_from": "sign",
+  "picture": "ideas/d13/sandglass-runner-me-minix-kern--sign.webp",
+  "code": "ideas/d13/sketches.js",
+  "older": false,
+  "means": "Time slices, with the policy kept outside the kernel: the MINIX kernel notices that a program has used up its turn, and a separate scheduler program decides what happens next. The sand running out is the turn ending.",
+  "does_now": "The legs now go behind the glass and the glass has a bright outline, so it reads as an hourglass while it strolls and turns over.",
+  "look": "An hourglass on two bent legs, holding a little red passenger out on an arm. A desk lamp waits across the room.",
+  "reviewer": "Sand running out is the right picture for a turn on the processor. As drawn it turns itself over, which is the opposite of the point: this kernel hands that decision to somebody else.",
+  "work": "When the sand runs out, let the hourglass stop and look up, and have one gloved hand reach in from above and turn it over. Nothing else in the scene.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "an hourglass on spider legs with one eye. Its sand runs out from top to bottom, it flips itself over, and the sand starts running again. (at once)",
+    "an hourglass with one eye and spider-like legs. It stands bobbing while its blue sand runs down, then flips itself over and starts again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "glove-box-me-minix-kern--rev",
+  "sketch": "glove-box-me-minix-kern",
+  "layer": "me-minix-kern",
+  "moved_from": "",
+  "name": "The gloves in the glass",
+  "start_from": "simple",
+  "picture": "ideas/c7/glove-box-me-minix-kern--simple.webp",
+  "code": "ideas/c7/sketches.js",
+  "older": false,
+  "means": "Drivers kept away from the hardware: a MINIX driver is an ordinary program, so it asks the kernel to touch the device's controls for it. A glove box is how you handle something without being able to touch it directly.",
+  "does_now": "The glass box waddles up, and its green gloves pass a red ball from one to the other and back.",
+  "look": "A glass case on thin legs with two green rubber gloves reaching in through two round ports, which also serve as its eyes. A switch sits inside.",
+  "reviewer": "A glove box is a good picture for reaching in without touching, and the walking cabinet is a delight. Playing with a ball loses the point; the older version had it but buried it in slips and lamps.",
+  "work": "Replace the ball with one large switch inside the glass. The gloves flip it, a single lamp on top of the box lights, they flip it back, and the box rocks on its feet. No second creature and no slips.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A glovebox with green gloves fiddles with a red-topped lever while an orange box creature passes slips and a light turns yellow."
+   },
+   {
+    "of": "simple",
+    "saw": "A walking glovebox juggles a red ball with its two inside-out green hands and wobbles on its feet."
+   },
+   {
+    "of": "simple",
+    "saw": "A glovebox on little feet with two green arms plays with a red ball, juggling it between hands and rocking."
+   },
+   {
+    "of": "v1",
+    "saw": "A glovebox works a red lever while an orange block holds up notes, then a lamp lights and a tick appears."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "pantograph-me-minix-kern--rev",
+  "sketch": "pantograph-me-minix-kern",
+  "layer": "me-minix-kern",
+  "moved_from": "",
+  "name": "The pantograph",
+  "start_from": "v1",
+  "picture": "ideas/versions/pantograph-me-minix-kern/v1.webp",
+  "code": "ideas/b7/sketches.js",
+  "older": false,
+  "means": "Message copying: each program has its own memory and cannot see its neighbour's, so the kernel copies a message from one to the other. The eye sits on the wall between them and draws the same house on both sides.",
+  "does_now": "One pencil draws a house on its slate while the other draws the same house on the far side of the wall.",
+  "look": "A great eye on top of a thin wall, with two long criss-cross arms that stretch and fold. Each arm ends in a pencil.",
+  "reviewer": "One creature, one wall, the same picture on both sides: strangers described it correctly and it is what the kernel does. Drawing both at once hides which is the original.",
+  "work": "Have the left house already drawn when it begins. One arm traces over it while the other draws the copy on the empty right slate, then only the copy is wiped for the next round.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A one-eyed orange creature with two long bead arms draws two little houses at once on a blackboard."
+   },
+   {
+    "of": "v1",
+    "saw": "A one-eyed orange creature with two long beaded arms draws a little house on each side of a blackboard at once."
+   }
+  ],
+  "missed": ""
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "syn-penguins",
+  "name": "Three-nod penguins",
+  "tagline": "Hello. Hello back. Right, then.",
+  "look": "Two small round blue penguins on two ice floes. The first waves, the second waves back and nods, the first nods, and then it tips a plank across the gap.",
+  "why": "Almost every connection people learn about starts this way, and nothing else in this layer shows one being opened.",
+  "source": "from memory: the three steps of opening a TCP connection",
+  "dup": "The two emperor penguins further down wait for each other on one strip of ice; these two are small and blue, stand on separate floes and agree at once.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "internet",
+    "form": "Three-nod penguins",
+    "differs": "A wave, a wave back with a nod, a nod, and the plank goes down. A small sign over each says SYN, SYN ACK and ACK.",
+    "rarity": "common",
+    "sketch": "syn-penguins-internet"
+   }
+  ],
+  "means": "The TCP three-way handshake: before any data is sent, one side says hello (SYN), the other answers and says hello back (SYN-ACK), and the first confirms (ACK). The plank is the open connection."
+ },
+ {
+  "id": "tick-bot",
+  "name": "Not-a-robot robot",
+  "tagline": "Nothing to see here.",
+  "look": "A small teal robot with a red-tipped aerial, beside a white card that says I'm not a robot.",
+  "why": "Everybody who browses has met this box, and nothing else in the layer mentions it.",
+  "source": "from memory: the tick box many sites show to keep robots out",
+  "dup": "The other small robots here carry, sort or skate; this one tells a fib.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "browser",
+    "form": "Not-a-robot robot",
+    "differs": "It walks up to the card, looks both ways, ticks the box with one finger and hurries off.",
+    "rarity": "common",
+    "sketch": "tick-bot-browser"
+   }
+  ],
+  "means": "CAPTCHA: a site asks you to prove you are a person, often by ticking I'm not a robot. Here a robot is the one ticking it."
+ },
+ {
+  "id": "two-generals",
+  "name": "Two generals",
+  "tagline": "After you. No, after you.",
+  "look": "Two small round generals in big hats, each on a hill, with a bank of fog hanging between them. Their letters fly across on small wings.",
+  "why": "Every link in this layer can lose a message, and this is the oldest story about what that costs. It sits beside the three-nod penguins, who settle for good enough.",
+  "source": "from memory: the two generals problem",
+  "dup": "The penguins agree and go ahead; these two never do.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "internet",
+    "form": "Two generals",
+    "differs": "A winged letter flies through the fog and arrives. The answer flies into the fog and drops out of it to the ground. Both lift a foot to charge, wonder, and put it down again.",
+    "rarity": "common",
+    "sketch": "two-generals-internet"
+   }
+  ],
+  "means": "The two generals problem: both must attack at the same moment, but any messenger may be lost, so no number of confirmations makes both of them sure. In the same way, two computers on a link that can lose messages can never be certain that they agree. The fog is the unreliable link.",
+  "idea": "owner"
+ }
+]

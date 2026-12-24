@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "redraw",
+  "draw": "bat-bus-fabric--rev",
+  "sketch": "bat-bus-fabric",
+  "layer": "uarch",
+  "moved_from": "bus-fabric",
+  "name": "Pipe bat",
+  "start_from": "sign",
+  "picture": "ideas/d8/bat-bus-fabric--sign.webp",
+  "code": "ideas/d8/sketches.js",
+  "older": false,
+  "means": "Bus snooping: processor cores listen to each other's memory traffic, and when one hears that another has changed some data, it throws away its own outdated copy. The bat hears a newer card go by and drops its old one.",
+  "does_now": "A newer card zips past, so the bat crosses out its old one and drops it.",
+  "look": "A small amber bat hangs from a pipe by its ears, two big listening cups clamped round it, and its belly is an open card holder. When a card of a newer colour comes along the pipe, it crosses out its own and the new one is pushed in from the top, knocking the old one out of the bottom into a bin.",
+  "reviewer": "A listening bat is a very good fit, but this is what processor caches do among themselves, not what the card slots do. It would say more next to the cache-line pelican.",
+  "work": "Move it to the processor layer. The loop now ends with the same old note back on its chest: let it pick up the new green note after dropping the old one, then swap back when a yellow one passes, so every turn ends up to date.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "A bat hanging upside down from a bar. It sleeps wearing a yellow tag, a green message whizzes past, it wakes, shakes off the yellow tag which gets a red cross, then goes back to sleep and the tag returns. (after a moment)",
+    "a bat hanging upside down from a bar with a note stuck on it. It sleeps, a green message zips past, it wakes, flaps off the yellow note with a red cross, drops it and sleeps again. (after a moment)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "finish-first-door-microcode--rev",
+  "sketch": "finish-first-door-microcode",
+  "layer": "uarch",
+  "moved_from": "microcode",
+  "name": "Finish-first crossing",
+  "start_from": "sign",
+  "picture": "ideas/d13/finish-first-door-microcode--sign.webp",
+  "code": "ideas/d13/sketches.js",
+  "older": false,
+  "means": "Fence instructions, such as x86's lfence: later instructions must wait until the earlier ones have finished. The barrier holds the second cart until the first is done.",
+  "does_now": "The striped keeper lowers its arm, one little cart goes by, its eyes turn green and it ambles after.",
+  "look": "A level crossing barrier on two stubby feet, with a pair of red lamps for eyes. It walks into the road and lowers its striped arm.",
+  "reviewer": "A barrier is what programmers already call this, so the picture lands. It is about the order in which instructions run, which is Microarchitecture's business. I would show the version with the tick: in the plain one a cart rolls past the lowered arm.",
+  "work": "Move it to Microarchitecture. Give the two carts different colours, and let the tick appear over the first cart as it finishes, just before the arm lifts for the second.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a toll barrier with eyes and small cars. A barrier lowers in front of a car while another car waits, a tick appears, its eyes turn green, the arm lifts and the car goes through. (at once)",
+    "a level-crossing barrier with eyes and toy cars. The barrier comes down with red eyes, holding a car on each side; a tick appears, its eyes turn green, it lifts and cars drive. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "stage-fish-uarch--rev",
+  "sketch": "stage-fish-uarch",
+  "layer": "uarch",
+  "moved_from": "",
+  "name": "A shoal in single file",
+  "start_from": "sign",
+  "picture": "ideas/d14/stage-fish-uarch--sign.webp",
+  "code": "ideas/d14/sketches.js",
+  "older": false,
+  "means": "The instruction pipeline and its flush: a processor works on several instructions at once, each a stage behind the last, and a wrong guess about where the program goes throws out the ones following. The fish are the instructions in line.",
+  "does_now": "Five fish swim nose to tail, each copying the one ahead. When the leader turns sharply up, the ones behind scatter, then line up again.",
+  "look": "Five small round fish swim nose to tail, each its own shade. A hop starts at the front and travels back down the line.",
+  "reviewer": "A line that breaks when the leader turns is simple and lively. But the same fish come back, while flushed instructions are thrown away and others take their place.",
+  "work": "When the leader turns, let the fish behind it pop into bubbles, then have new fish in fresh colours swim in and form up behind it on the new course.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "Five little coloured fish in a line. They swim nose to tail with a wave running through the line. Then they break apart and scatter, some looking back, and line up again in the same order. (at once)",
+    "Five colourful round fish swimming in a line, nose to tail. A ripple passes along the line of fish a couple of times, then they break apart and scatter, look around, and line up again. (at once)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "tortoise-uarch--rev",
+  "sketch": "tortoise-uarch",
+  "layer": "uarch",
+  "moved_from": "",
+  "name": "Two-headed turtle",
+  "start_from": "sign",
+  "picture": "ideas/d14/tortoise-uarch--sign.webp",
+  "code": "ideas/d14/sketches.js",
+  "older": false,
+  "means": "Simultaneous multithreading (Intel calls it Hyper-Threading): one processor core runs two threads, and while one waits for memory the other can use the parts it leaves idle. Two heads share one body.",
+  "does_now": "A turtle with two heads. One head sleeps with Z's rising from it while the other paddles off to its fish, then they swap.",
+  "look": "A green tortoise with a yellow cheek patch and big sleepy eyes, the same face in every place. What changes is the body around it: borrowed bird legs, a brick shell, a vault with a folding neck, a swivelling set of flippers under two heads, or a second head for a tail.",
+  "reviewer": "Two heads on one body is an immediate picture of two threads on one core. Strangers saw a half-asleep turtle and did not always notice the second head.",
+  "work": "Make the two heads plainly equal, both in full green and lifted clear of the flippers. Let the resting one look out for a fish that is slow to arrive, and wake when it does.",
+  "owner": null,
+  "strangers": {
+   "of": "sign",
+   "saw": [
+    "a sea turtle swimming with two orange fish. It swims while half of it sleeps: one side has closed eyes and Z's, the other side stays awake, and then the sides swap. (after a moment)",
+    "A sea turtle swimming with fish. It glides about half asleep with one flipper-head tucked, Zs moving from one side to the other, while little fish drift by. (had to work it out)"
+   ]
+  },
+  "missed": ""
+ },
+ {
+  "kind": "new idea",
+  "draw": "hollow-bubble-uarch--rev",
+  "sketch": "hollow-bubble-uarch",
+  "layer": "uarch",
+  "moved_from": "",
+  "name": "Bubble",
+  "start_from": "simple",
+  "picture": "ideas/c8/hollow-bubble-uarch--simple.webp",
+  "code": "ideas/c8/sketches.js",
+  "older": false,
+  "means": "Pipeline bubble: when one step has to wait, an empty slot travels down the processor's line and each stage has nothing to do as it passes. The ring is that empty slot.",
+  "does_now": "A hollow ring with one eye bobs while a crate hops up through its empty middle and drops clean back through, then it pops and blows itself round again.",
+  "look": "A hollow ring with one eye, riding the conveyor where a block should be. The claws reach into it with their parts and have nowhere to put them.",
+  "reviewer": "Bubble is the real term, and a ring with nothing in it is a good body for it. At present it juggles a crate, which says nothing about a gap in a line, and the older versions drowned it in machinery.",
+  "work": "Put it in a short queue: crate, ring, crate, crate, all hopping along in step. A stamp comes down on each crate in turn and passes straight through the ring, which pops at the end. No claws or hoppers.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A one-eyed ring rolls along a conveyor machine while two claws stack yellow tops and red cherries onto green boxes."
+   },
+   {
+    "of": "v1",
+    "saw": "A one-eyed ring rolls past an idle conveyor of green boxes as claws dip and a box tips off the end."
+   },
+   {
+    "of": "simple",
+    "saw": "A large one-eyed ring lets an orange block loop through and around it, then bursts into dots and reforms."
+   },
+   {
+    "of": "v1",
+    "saw": "A one-eyed ring rolls past a factory line where claws dip over green boxes."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "fever-haze-uarch--rev",
+  "sketch": "fever-haze-uarch",
+  "layer": "uarch",
+  "moved_from": "",
+  "name": "Fever",
+  "start_from": "v1",
+  "picture": "ideas/versions/fever-haze-uarch/v1.webp",
+  "code": "ideas/b8/sketches.js",
+  "older": false,
+  "means": "Thermal throttling: a chip that gets too hot slows itself down until it has cooled. The heat sits on the machine, and its wheel slows to a crawl.",
+  "does_now": "The machine spins faster and turns red, the haze sits on it, it slows to a crawl and cools, and the haze lifts.",
+  "look": "A round heat cloud of glowing hoops with two white eyes and heat shimmering off its top. It watches the busy machine, then plonks itself on top.",
+  "reviewer": "Everybody who has owned a laptop knows this one, and hot, slow, cool, fast again is easy to follow. Strangers took the machine for a valve, so it needs to look like a chip.",
+  "work": "Redraw the machine as one square chip with pins and a single spinning hand on its face. Drop the side panels and dials, and make the slowing down much stronger than the change of colour.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v1",
+    "saw": "A small flame creature in red rings hovers over a valve panel, swells and reddens as the dial turns, sits on it, then shrinks back."
+   },
+   {
+    "of": "v1",
+    "saw": "A little flame with rings around it hovers over a valve, swells up hot, and shrinks again."
+   }
+  ],
+  "missed": ""
+ },
+ {
+  "kind": "redraw",
+  "draw": "pelican-uarch--rev",
+  "sketch": "pelican-uarch",
+  "layer": "uarch",
+  "moved_from": "",
+  "name": "Cache-line pelican",
+  "start_from": "v1",
+  "picture": "ideas/versions/pelican-uarch/v1.webp",
+  "code": "ideas/a9/sketches.js",
+  "older": true,
+  "means": "Cache lines: ask memory for one byte and the processor fetches the whole block around it, commonly 64 bytes, because the neighbours are likely to be wanted next. The pelican wants one fish and comes up with the row.",
+  "does_now": "",
+  "look": "A big white pelican whose lower bill is a long rigid tray with exactly eight wells, hinged at the mouth. It wants the gold fish, but the tray can only come up with the whole row.",
+  "reviewer": "One wanted, a whole row fetched: true, funny and told by the shape of the pouch. Both readers took the gold fish for a duckling, which spoils who was wanted.",
+  "work": "Make the gold one plainly a fish, the same shape as the others. Have the pelican look straight at it before the scoop, and swallow it first while the rest wait in the pouch.",
+  "owner": null,
+  "strangers": [
+   {
+    "of": "v2",
+    "saw": "A pelican with a long toothed comb-like bill scoops fish from the water and is startled by a duckling in the catch."
+   },
+   {
+    "of": "v1",
+    "saw": "A pelican scoops a pouchful of fish, finds a duckling among them, and lets everything go."
+   },
+   {
+    "of": "v1",
+    "saw": "A pelican scoops a line of fish and a yellow duck into its pouch, then swallows them."
+   },
+   {
+    "of": "v2",
+    "saw": "A pelican with a toothed orange trough for a lower bill scoops up fish, and a duck pops up with an exclamation mark."
+   }
+  ],
+  "missed": "Both readers took the gold fish for a duckling and a surprise, not the one it wanted all along."
+ },
+ {
+  "kind": "new",
+  "layer": "uarch",
+  "name": "The ghost and the open drawer",
+  "does": "A little ghost darts up to a row of three shut drawers and pulls one open. It vanishes in a puff, and the drawer stays open.",
+  "means": "Spectre: a processor that guessed wrong throws the work away, but what it fetched can stay in the fast memory, and an attacker can work out secrets from that. The ghost is the cancelled work, and the open drawer is what it left behind.",
+  "why_here": "Spectre is the most famous thing ever to happen at this layer, and no critter tells it now. The folding ruler shows the guess and the undoing; this shows what the undoing misses.",
+  "simple_because": "One small body, one row of drawers, and one thing that has changed when it is gone."
+ },
+ {
+  "kind": "new",
+  "layer": "uarch",
+  "name": "Three out of order",
+  "does": "Three chicks numbered 1, 2 and 3 set off to peck open a seed each. 3 finishes first and 1 last, but the early ones wait at the gate, and they leave as 1, 2, 3.",
+  "means": "Out-of-order execution: a processor runs whichever instructions are ready first, but makes their results final in the program's order. The chicks finish in any order and leave in the right one.",
+  "why_here": "It is a basic trick of modern processors and nothing alive here shows it since the octopus went. The ticket rail prop is only the waiting list.",
+  "simple_because": "Everybody can count to three, and the numbers are the only sign it needs."
+ }
+]

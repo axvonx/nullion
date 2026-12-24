@@ -1,0 +1,44 @@
+[
+ {
+  "id": "unknown-device",
+  "name": "The unknown device",
+  "tagline": "Needs a driver.",
+  "look": "A little box with a screen, sitting grey and limp with a yellow warning sign on its screen. A disc drops into the slot on top, a face comes up in place of the sign, and it jumps about in colour.",
+  "why": "A device without its driver is plugged in and useless. Load the driver and it works.",
+  "source": "checked: Microsoft Learn on Device Manager (a yellow triangle with an exclamation mark when a driver is missing); the driver disc is from memory",
+  "dup": "The wedger is about faulty devices; this one is about a device with no driver at all.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "drivers",
+    "form": "The unknown device",
+    "differs": "A disc drops in and the warning sign gives way to a happy face. When the disc comes out it goes dead again.",
+    "rarity": "common",
+    "sketch": "unknown-device-drivers"
+   }
+  ],
+  "means": "A missing driver: the system can see that a device is there but cannot use it until the right driver is loaded. The yellow sign is the mark Windows puts on such a device, and the disc is the driver."
+ },
+ {
+  "id": "sagging-card",
+  "name": "The sagging card",
+  "tagline": "So heavy at the far end.",
+  "look": "A big graphics card held at one end, with three fans for eyes. Its free end sinks and its eyes droop, until a little yellow stand on two feet steps under it and pushes it level.",
+  "why": "A big graphics card is held at one end, and its own weight pulls the far end down. People put a little stand under it.",
+  "source": "checked: Corsair and SlashGear on GPU sag",
+  "dup": "The empty answer is the outline of a card that is gone; this is a card that is very much there.",
+  "refs": [],
+  "took": "",
+  "layers": [
+   {
+    "layer": "bus-fabric",
+    "form": "The sagging card",
+    "differs": "The stand walks off, the free end droops, and the stand comes back and pushes it up again.",
+    "rarity": "common",
+    "sketch": "sagging-card-bus-fabric"
+   }
+  ],
+  "means": "Graphics card sag: big cards are so heavy that they droop from the PCI Express slot that holds them, and people prop them up with little stands. The yellow post is the stand."
+ }
+]
